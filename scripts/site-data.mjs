@@ -1754,7 +1754,7 @@ export const quizzes = [
       { value: "1902", label: "Founded" },
     ],
     imageAlt:
-      "Retro poster of a round football and a white, blue and gold scarf in front of a floodlit white stadium with a curved roof, with Madrid's leaning towers and skyscrapers on the skyline",
+      "Retro poster of a football and a white, blue and gold scarf on the pitch in front of the Santiago Bernabéu at night, its steel-ribbed facade glowing gold under a truss roof, with Madrid's leaning towers on the skyline",
     colors: {
       primary: "#f3efe4",
       deep: "#141a3a",
