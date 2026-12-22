@@ -1,0 +1,694 @@
+{
+  "id": "bradford-city",
+  "questions": [
+    {
+      "theme": "Club Identity",
+      "level": 1,
+      "q": "What is Bradford City's nickname?",
+      "options": [
+        "The Bantams",
+        "The Tykes",
+        "The Seasiders",
+        "The Dons"
+      ],
+      "answer": 0,
+      "fact": "Bradford City are known as the Bantams. A bantam appears on the club crest, which also carries the words 'The Bantams'."
+    },
+    {
+      "theme": "Club Identity",
+      "level": 1,
+      "q": "What are Bradford City's famous home colours?",
+      "options": [
+        "Red and white",
+        "Claret and amber",
+        "Blue and yellow",
+        "Tangerine and white"
+      ],
+      "answer": 1,
+      "fact": "Bradford City are the only professional club in England to wear claret and amber, colours inherited from Manningham FC."
+    },
+    {
+      "theme": "Club Identity",
+      "level": 1,
+      "q": "Which stadium is Bradford City's home ground?",
+      "options": [
+        "Bloomfield Road",
+        "Plough Lane",
+        "Valley Parade",
+        "Oakwell"
+      ],
+      "answer": 2,
+      "fact": "Bradford City have played at Valley Parade since the club was formed in 1903. The ground holds 24,840 fans."
+    },
+    {
+      "theme": "Club History",
+      "level": 1,
+      "q": "In which year was Bradford City formed?",
+      "options": [
+        "1887",
+        "1899",
+        "1911",
+        "1903"
+      ],
+      "answer": 3,
+      "fact": "Bradford City were formed in 1903 and were elected straight into the Football League Second Division."
+    },
+    {
+      "theme": "Records & Origins",
+      "level": 1,
+      "q": "Bradford City took over the colours and ground of which rugby league club in 1903?",
+      "options": [
+        "Manningham FC",
+        "Bradford Park Avenue",
+        "Bradford Northern",
+        "Keighley"
+      ],
+      "answer": 0,
+      "fact": "Manningham FC switched from rugby league to football in 1903, becoming Bradford City and keeping its claret and amber colours and Valley Parade ground."
+    },
+    {
+      "theme": "Honours",
+      "level": 1,
+      "q": "In which year did Bradford City win the FA Cup?",
+      "options": [
+        "1913",
+        "1911",
+        "1910",
+        "1912"
+      ],
+      "answer": 1,
+      "fact": "Bradford City won the FA Cup in 1911, beating Newcastle United 1-0 in a replay at Old Trafford. It remains their only major trophy."
+    },
+    {
+      "theme": "Cup Glory",
+      "level": 1,
+      "q": "Which club did Bradford City beat in the 1911 FA Cup final replay?",
+      "options": [
+        "Burnley",
+        "Barnsley",
+        "Newcastle United",
+        "West Bromwich Albion"
+      ],
+      "answer": 2,
+      "fact": "After a 0-0 draw with Newcastle United at Crystal Palace, Bradford City won the replay 1-0 at Old Trafford on 26 April 1911."
+    },
+    {
+      "theme": "Legends",
+      "level": 1,
+      "q": "Who scored Bradford City's winning goal in the 1911 FA Cup final replay?",
+      "options": [
+        "Bobby Campbell",
+        "Ces Podd",
+        "Stuart McCall",
+        "Jimmy Speirs"
+      ],
+      "answer": 3,
+      "fact": "Captain Jimmy Speirs scored the only goal of the 1911 FA Cup final replay, heading in after a mistake by Newcastle's goalkeeper."
+    },
+    {
+      "theme": "Rivalries",
+      "level": 1,
+      "q": "Which other Bradford club was the Bantams' local rival in the early 20th century?",
+      "options": [
+        "Bradford Park Avenue",
+        "Leeds United",
+        "Halifax Town",
+        "Huddersfield Town"
+      ],
+      "answer": 0,
+      "fact": "Bradford City and Bradford Park Avenue met in the Bradford derby in the 1910s and 1920s, when both clubs played in the First Division."
+    },
+    {
+      "theme": "Modern Era",
+      "level": 1,
+      "q": "In which year did Bradford City win promotion to the Premier League?",
+      "options": [
+        "2013",
+        "1999",
+        "1996",
+        "2001"
+      ],
+      "answer": 1,
+      "fact": "Bradford City finished runners-up in Division One in 1998-99 to reach the Premier League for the first time in 77 years."
+    },
+    {
+      "theme": "Legends",
+      "level": 1,
+      "q": "Which manager led Bradford City to the Premier League in 1999?",
+      "options": [
+        "Phil Parkinson",
+        "Stuart McCall",
+        "Paul Jewell",
+        "Chris Hutchings"
+      ],
+      "answer": 2,
+      "fact": "Paul Jewell took charge in 1998 and guided Bradford City to the Premier League in his first full season as manager."
+    },
+    {
+      "theme": "Modern Era",
+      "level": 1,
+      "q": "Which club did Bradford City beat 1-0 on the final day of 1999-2000 to stay in the Premier League?",
+      "options": [
+        "Manchester United",
+        "Arsenal",
+        "Chelsea",
+        "Liverpool"
+      ],
+      "answer": 3,
+      "fact": "Bradford City beat Liverpool 1-0 at Valley Parade on 14 May 2000 to stay in the Premier League on the final day of the season."
+    },
+    {
+      "theme": "Cup Glory",
+      "level": 1,
+      "q": "Which major cup final did Bradford City reach at Wembley in February 2013?",
+      "options": [
+        "The League Cup final",
+        "The FA Cup final",
+        "The EFL Trophy final",
+        "The FA Trophy final"
+      ],
+      "answer": 0,
+      "fact": "Bradford City reached the 2013 League Cup final as a fourth-tier club, losing 5-0 to Swansea City at Wembley."
+    },
+    {
+      "theme": "Modern Era",
+      "level": 1,
+      "q": "In which division did Bradford City play the 2026-27 season?",
+      "options": [
+        "Premier League",
+        "EFL League One",
+        "EFL League Two",
+        "EFL Championship"
+      ],
+      "answer": 1,
+      "fact": "Bradford City played the 2026-27 season in EFL League One, after winning promotion from League Two in 2025."
+    },
+    {
+      "theme": "Honours",
+      "level": 1,
+      "q": "How many major trophies (the FA Cup) has Bradford City won?",
+      "options": [
+        "Three",
+        "None",
+        "One",
+        "Two"
+      ],
+      "answer": 2,
+      "fact": "The 1911 FA Cup is Bradford City's only major honour. The club were also League Cup runners-up in 2013."
+    },
+    {
+      "theme": "Cup Glory",
+      "level": 2,
+      "q": "Which Premier League club did Bradford City beat 3-2 on penalties in the 2012-13 League Cup quarter-final?",
+      "options": [
+        "Wigan Athletic",
+        "Aston Villa",
+        "Everton",
+        "Arsenal"
+      ],
+      "answer": 3,
+      "fact": "After a 1-1 draw at Valley Parade, Bradford City beat Arsenal 3-2 on penalties to reach the League Cup semi-finals."
+    },
+    {
+      "theme": "Cup Glory",
+      "level": 2,
+      "q": "Which club did Bradford City beat 4-3 on aggregate in the 2012-13 League Cup semi-final?",
+      "options": [
+        "Aston Villa",
+        "Arsenal",
+        "Wigan Athletic",
+        "Chelsea"
+      ],
+      "answer": 0,
+      "fact": "Bradford City beat Aston Villa 3-1 at home and lost 2-1 away, winning the semi-final 4-3 on aggregate."
+    },
+    {
+      "theme": "Cup Glory",
+      "level": 2,
+      "q": "Which club beat Bradford City 5-0 in the 2013 League Cup final?",
+      "options": [
+        "Cardiff City",
+        "Swansea City",
+        "Aston Villa",
+        "Arsenal"
+      ],
+      "answer": 1,
+      "fact": "Swansea City beat Bradford City 5-0 at Wembley on 24 February 2013 in the League Cup final."
+    },
+    {
+      "theme": "Honours",
+      "level": 2,
+      "q": "Which club did Bradford City beat 3-0 in the 2013 League Two play-off final?",
+      "options": [
+        "Fleetwood Town",
+        "Exeter City",
+        "Northampton Town",
+        "Notts County"
+      ],
+      "answer": 2,
+      "fact": "Bradford City beat Northampton Town 3-0 at Wembley on 18 May 2013, three months after the League Cup final."
+    },
+    {
+      "theme": "Legends",
+      "level": 2,
+      "q": "Which manager led Bradford City to the 2013 League Cup final and promotion in the same season?",
+      "options": [
+        "Paul Jewell",
+        "Stuart McCall",
+        "Michael Duff",
+        "Phil Parkinson"
+      ],
+      "answer": 3,
+      "fact": "Phil Parkinson managed Bradford City from 2011 to 2016, masterminding the 2013 League Cup run and the 2013 play-off final win."
+    },
+    {
+      "theme": "Honours",
+      "level": 2,
+      "q": "Which league title did Bradford City win in 1907-08?",
+      "options": [
+        "The Second Division",
+        "The First Division",
+        "The Third Division North",
+        "The Fourth Division"
+      ],
+      "answer": 0,
+      "fact": "Bradford City won the Second Division in 1907-08 and were promoted to the First Division for the first time."
+    },
+    {
+      "theme": "Stadium & Fans",
+      "level": 2,
+      "q": "Which club were Bradford City playing when the Valley Parade fire broke out on 11 May 1985?",
+      "options": [
+        "Halifax Town",
+        "Lincoln City",
+        "Huddersfield Town",
+        "Leeds United"
+      ],
+      "answer": 1,
+      "fact": "On 11 May 1985, during the final match of the season against Lincoln City, a fire in the main stand at Valley Parade killed 56 supporters. The club remembers the victims every year."
+    },
+    {
+      "theme": "Honours",
+      "level": 2,
+      "q": "Which club did Bradford City beat 2-0 in the 1996 Division Two play-off final?",
+      "options": [
+        "Huddersfield Town",
+        "Bury",
+        "Notts County",
+        "Blackpool"
+      ],
+      "answer": 2,
+      "fact": "Bradford City beat Notts County 2-0 at Wembley in 1996 to return to Division One under manager Chris Kamara."
+    },
+    {
+      "theme": "Modern Era",
+      "level": 2,
+      "q": "In which year were Bradford City relegated from the Premier League?",
+      "options": [
+        "2000",
+        "2002",
+        "2004",
+        "2001"
+      ],
+      "answer": 3,
+      "fact": "Bradford City were relegated from the Premier League at the end of the 2000-01 season after two years in the top flight."
+    },
+    {
+      "theme": "Cup Glory",
+      "level": 2,
+      "q": "Which Premier League leaders did Bradford City beat 4-2 away in the 2014-15 FA Cup?",
+      "options": [
+        "Chelsea",
+        "Manchester City",
+        "Arsenal",
+        "Liverpool"
+      ],
+      "answer": 0,
+      "fact": "On 24 January 2015 Bradford City beat Chelsea 4-2 at Stamford Bridge in the fourth round of the FA Cup."
+    },
+    {
+      "theme": "Cup Glory",
+      "level": 2,
+      "q": "Which club did Bradford City beat 2-0 at home in the fifth round of the 2014-15 FA Cup?",
+      "options": [
+        "Newcastle United",
+        "Sunderland",
+        "Chelsea",
+        "Aston Villa"
+      ],
+      "answer": 1,
+      "fact": "Bradford City beat Sunderland 2-0 at Valley Parade on 15 February 2015 to reach the FA Cup quarter-finals."
+    },
+    {
+      "theme": "Modern Era",
+      "level": 2,
+      "q": "In which year were Bradford City relegated from League One to League Two?",
+      "options": [
+        "2020",
+        "2016",
+        "2019",
+        "2018"
+      ],
+      "answer": 2,
+      "fact": "Bradford City were relegated to League Two at the end of the 2018-19 season."
+    },
+    {
+      "theme": "Modern Era",
+      "level": 2,
+      "q": "Which club did Bradford City beat on the final day of the 2024-25 season to win promotion to League One?",
+      "options": [
+        "AFC Wimbledon",
+        "Walsall",
+        "Notts County",
+        "Fleetwood Town"
+      ],
+      "answer": 3,
+      "fact": "Bradford City beat Fleetwood Town on the final day of 2024-25 to secure third place in League Two and promotion to League One."
+    },
+    {
+      "theme": "Legends",
+      "level": 2,
+      "q": "Which manager led Bradford City to promotion from League Two in 2025?",
+      "options": [
+        "Graham Alexander",
+        "Mark Hughes",
+        "Phil Parkinson",
+        "Michael Duff"
+      ],
+      "answer": 0,
+      "fact": "Graham Alexander was appointed in November 2023 and guided Bradford City to promotion in 2024-25."
+    },
+    {
+      "theme": "Records & Origins",
+      "level": 2,
+      "q": "Who holds Bradford City's record for most appearances, with 574?",
+      "options": [
+        "Wayne Jacobs",
+        "Ces Podd",
+        "Bobby Campbell",
+        "Stuart McCall"
+      ],
+      "answer": 1,
+      "fact": "Ces Podd made 574 appearances, including 502 league games, for Bradford City between 1970 and 1984."
+    },
+    {
+      "theme": "Records & Origins",
+      "level": 2,
+      "q": "Who is Bradford City's all-time top scorer, with 143 goals?",
+      "options": [
+        "Jimmy Speirs",
+        "Dean Windass",
+        "Bobby Campbell",
+        "Ces Podd"
+      ],
+      "answer": 2,
+      "fact": "Northern Ireland striker Bobby Campbell scored 143 goals for Bradford City between 1979 and 1984."
+    },
+    {
+      "theme": "Records & Origins",
+      "level": 2,
+      "q": "What is Bradford City's record home attendance?",
+      "options": [
+        "24,840 against Leeds United in 1999",
+        "40,255 against Stoke City in 1936",
+        "38,555 against Newcastle United in 1911",
+        "39,146 against Burnley in 1911"
+      ],
+      "answer": 3,
+      "fact": "The record crowd at Valley Parade was 39,146 for the FA Cup tie against Burnley on 11 March 1911."
+    },
+    {
+      "theme": "Stadium & Fans",
+      "level": 2,
+      "q": "What is the capacity of Bradford City's Valley Parade stadium?",
+      "options": [
+        "24,840",
+        "18,000",
+        "32,000",
+        "39,146"
+      ],
+      "answer": 0,
+      "fact": "Valley Parade holds 24,840 spectators and is built into a hillside in the centre of Bradford."
+    },
+    {
+      "theme": "Rivalries",
+      "level": 2,
+      "q": "Which Yorkshire club is Bradford City's main modern rival?",
+      "options": [
+        "Doncaster Rovers",
+        "Leeds United",
+        "Sheffield Wednesday",
+        "York City"
+      ],
+      "answer": 1,
+      "fact": "Bradford City's main rivalry today is with Leeds United, while Huddersfield Town and Bradford Park Avenue are also local rivals."
+    },
+    {
+      "theme": "Legends",
+      "level": 2,
+      "q": "Which Scotland midfielder starred for Bradford City in the late 1980s and later managed the club?",
+      "options": [
+        "Gary Jones",
+        "Wayne Jacobs",
+        "Stuart McCall",
+        "Peter Beagrie"
+      ],
+      "answer": 2,
+      "fact": "Stuart McCall played for Bradford City from 1982 to 1988 and returned as manager in 2007 and again in 2016."
+    },
+    {
+      "theme": "Legends",
+      "level": 3,
+      "q": "Which manager led Bradford City to the Second Division title in 1908 and the FA Cup in 1911?",
+      "options": [
+        "Robert Campbell",
+        "Jimmy Speirs",
+        "David Menzies",
+        "Peter O'Rourke"
+      ],
+      "answer": 3,
+      "fact": "Peter O'Rourke managed Bradford City from 1905 to 1921, winning the Second Division in 1908 and the FA Cup in 1911."
+    },
+    {
+      "theme": "Club History",
+      "level": 3,
+      "q": "Which German businessman became Bradford City's chairman and owner?",
+      "options": [
+        "Stefan Rupp",
+        "Edin Rahic",
+        "Geoffrey Richmond",
+        "Graham Alexander"
+      ],
+      "answer": 0,
+      "fact": "Stefan Rupp bought into Bradford City with Edin Rahic in 2016 and took full control in 2018."
+    },
+    {
+      "theme": "Club History",
+      "level": 3,
+      "q": "How many years had Bradford City been away from the top flight when they won promotion in 1999?",
+      "options": [
+        "99 years",
+        "77 years",
+        "50 years",
+        "62 years"
+      ],
+      "answer": 1,
+      "fact": "Bradford City had not played in the top division since 1921-22, so the 1999 promotion ended a 77-year absence."
+    },
+    {
+      "theme": "Cup Glory",
+      "level": 3,
+      "q": "Where was the replay of the 1911 FA Cup final played?",
+      "options": [
+        "Bramall Lane, Sheffield",
+        "Villa Park, Birmingham",
+        "Old Trafford, Manchester",
+        "Crystal Palace, London"
+      ],
+      "answer": 2,
+      "fact": "After a 0-0 draw at Crystal Palace, the replay took place at Old Trafford on 26 April 1911 in front of 66,646 fans."
+    },
+    {
+      "theme": "Honours",
+      "level": 3,
+      "q": "What is Bradford City's highest ever league finish?",
+      "options": [
+        "2nd in the First Division in 1999",
+        "Champions of England in 1911",
+        "4th in the Premier League in 2000",
+        "5th in the First Division in 1910-11"
+      ],
+      "answer": 3,
+      "fact": "Bradford City finished fifth in the First Division in 1910-11, the same season they won the FA Cup."
+    },
+    {
+      "theme": "Cup Glory",
+      "level": 3,
+      "q": "What was the score of the first 1911 FA Cup final between Bradford City and Newcastle United at Crystal Palace?",
+      "options": [
+        "0-0",
+        "1-0 to Bradford City",
+        "1-1",
+        "0-1 to Newcastle United"
+      ],
+      "answer": 0,
+      "fact": "The first match at Crystal Palace ended 0-0, so a replay was needed four days later at Old Trafford."
+    },
+    {
+      "theme": "Cup Glory",
+      "level": 3,
+      "q": "Which club ended Bradford City's defence of the FA Cup in 1912 after a run of 12 consecutive clean sheets?",
+      "options": [
+        "Burnley",
+        "Barnsley",
+        "Newcastle United",
+        "Sheffield United"
+      ],
+      "answer": 1,
+      "fact": "Bradford City won the 1911 FA Cup without conceding a goal, and their defence ended against Barnsley in a run that reached 12 clean sheets."
+    },
+    {
+      "theme": "Cup Glory",
+      "level": 3,
+      "q": "Which club was the last fourth-tier side to reach the League Cup final before Bradford City in 2013?",
+      "options": [
+        "Wigan Athletic",
+        "Aston Villa",
+        "Rochdale",
+        "Swansea City"
+      ],
+      "answer": 2,
+      "fact": "Bradford City were the first fourth-tier club to reach a major final at Wembley. Rochdale, in 1962, were the previous fourth-tier League Cup finalists."
+    },
+    {
+      "theme": "Cup Glory",
+      "level": 3,
+      "q": "Which First Division giant did Bradford City beat in the first season of the League Cup in 1960-61?",
+      "options": [
+        "Liverpool",
+        "Arsenal",
+        "Tottenham Hotspur",
+        "Manchester United"
+      ],
+      "answer": 3,
+      "fact": "Bradford City upset First Division side Manchester United in the inaugural League Cup season, 1960-61, as they were relegated from Division Three."
+    },
+    {
+      "theme": "Modern Era",
+      "level": 3,
+      "q": "What nickname did critics give Paul Jewell's Bradford City team in the Premier League?",
+      "options": [
+        "Dad's Army",
+        "The Crazy Gang",
+        "The Entertainers",
+        "The Rejects"
+      ],
+      "answer": 0,
+      "fact": "Critics called Bradford City 'Dad's Army' in 1999-2000 because of their veteran squad, but the team stayed up on the final day."
+    },
+    {
+      "theme": "Cup Glory",
+      "level": 3,
+      "q": "Which European competition did Bradford City reach the semi-finals of in 2000?",
+      "options": [
+        "The Cup Winners' Cup",
+        "The UEFA Intertoto Cup",
+        "The UEFA Cup",
+        "The Champions League"
+      ],
+      "answer": 1,
+      "fact": "After reaching the Premier League, Bradford City entered the 2000 UEFA Intertoto Cup and reached the semi-finals."
+    },
+    {
+      "theme": "Records & Origins",
+      "level": 3,
+      "q": "Bradford City's record league victory was 11-1 against which club in 1928?",
+      "options": [
+        "Halifax Town",
+        "York City",
+        "Rotherham United",
+        "Doncaster Rovers"
+      ],
+      "answer": 2,
+      "fact": "Bradford City beat Rotherham United 11-1 in the Third Division North on 25 August 1928."
+    },
+    {
+      "theme": "Honours",
+      "level": 3,
+      "q": "Which league title did Bradford City win in 1984-85, the season of the Valley Parade fire?",
+      "options": [
+        "The Fourth Division",
+        "The Second Division",
+        "The First Division",
+        "The Third Division"
+      ],
+      "answer": 3,
+      "fact": "Bradford City won the Third Division title in 1984-85, but the final day was overshadowed by the Valley Parade fire in which 56 supporters died."
+    },
+    {
+      "theme": "Legends",
+      "level": 3,
+      "q": "Which 1911 FA Cup-winning captain of Bradford City was killed in the First World War?",
+      "options": [
+        "Jimmy Speirs",
+        "Bobby Campbell",
+        "Peter O'Rourke",
+        "Ces Podd"
+      ],
+      "answer": 0,
+      "fact": "Jimmy Speirs, who scored the 1911 FA Cup final winner, was killed in action in the First World War in 1917."
+    },
+    {
+      "theme": "Modern Era",
+      "level": 3,
+      "q": "Which manager was appointed Bradford City head coach for the 2026-27 season?",
+      "options": [
+        "Phil Parkinson",
+        "Michael Duff",
+        "Graham Alexander",
+        "Mark Hughes"
+      ],
+      "answer": 1,
+      "fact": "Michael Duff took charge of Bradford City for the 2026-27 season after the club's fourth-place finish in League One in 2025-26."
+    },
+    {
+      "theme": "Legends",
+      "level": 3,
+      "q": "Which club did Paul Jewell join after leaving Bradford City in 2001?",
+      "options": [
+        "Derby County",
+        "Portsmouth",
+        "Wigan Athletic",
+        "Sheffield Wednesday"
+      ],
+      "answer": 2,
+      "fact": "Paul Jewell left Bradford City in 2001 and took over at Wigan Athletic, where he later won promotion to the Premier League."
+    },
+    {
+      "theme": "Records & Origins",
+      "level": 3,
+      "q": "Which club beat Bradford City 8-0 in a record league defeat in May 1927?",
+      "options": [
+        "Manchester United",
+        "Leeds United",
+        "Sheffield United",
+        "Manchester City"
+      ],
+      "answer": 3,
+      "fact": "Manchester City beat Bradford City 8-0 in the Second Division on 7 May 1927. Bradford also lost 9-1 at Colchester United in 1961."
+    },
+    {
+      "theme": "Legends",
+      "level": 3,
+      "q": "Which Bradford City manager died of a heart attack in training in 1967?",
+      "options": [
+        "Grenville Hair",
+        "Peter O'Rourke",
+        "Robert Campbell",
+        "Chris Kamara"
+      ],
+      "answer": 0,
+      "fact": "Grenville Hair, Bradford City's manager and a former player, died after a heart attack in training in 1967."
+    }
+  ]
+}

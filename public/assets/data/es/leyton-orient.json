@@ -1,0 +1,694 @@
+{
+  "id": "leyton-orient",
+  "questions": [
+    {
+      "theme": "Identidad del club",
+      "level": 1,
+      "q": "¿Cuál es el estadio del Leyton Orient?",
+      "options": [
+        "Brisbane Road",
+        "Loftus Road",
+        "Griffin Park",
+        "Boleyn Ground"
+      ],
+      "answer": 0,
+      "fact": "El Orient juega en Brisbane Road, en Leyton, desde 1937; el estadio tiene capacidad para 9.271 espectadores."
+    },
+    {
+      "theme": "Identidad del club",
+      "level": 1,
+      "q": "¿Cuál es el apodo del Leyton Orient?",
+      "options": [
+        "The Dons",
+        "The O's",
+        "The Hatters",
+        "The Blues"
+      ],
+      "answer": 1,
+      "fact": "Al Leyton Orient se le conoce como los O's, una forma corta de su nombre que los aficionados usan desde hace décadas."
+    },
+    {
+      "theme": "Identidad del club",
+      "level": 1,
+      "q": "¿Qué viste el Leyton Orient en casa?",
+      "options": [
+        "Todo rojo con detalles blancos",
+        "Granate y azul claro",
+        "Amarillo y verde",
+        "Rayas azules y blancas"
+      ],
+      "answer": 0,
+      "fact": "La equipación actual del Orient es toda roja con tirantes y detalles blancos."
+    },
+    {
+      "theme": "Récords y orígenes",
+      "level": 1,
+      "q": "¿En qué año se fundó el Leyton Orient?",
+      "options": [
+        "1905",
+        "1898",
+        "1888",
+        "1881"
+      ],
+      "answer": 3,
+      "fact": "El club nació en 1881 como el Glyn Cricket Club antes de pasarse al fútbol y profesionalizarse."
+    },
+    {
+      "theme": "Récords y orígenes",
+      "level": 1,
+      "q": "¿De qué club surgió el Leyton Orient?",
+      "options": [
+        "Glyn Cricket Club",
+        "Leyton Fosse",
+        "Clapton Rovers",
+        "Orient Athletic"
+      ],
+      "answer": 0,
+      "fact": "Miembros del Glyn Cricket Club fundaron el club en 1881; muchos eran antiguos alumnos del Homerton College."
+    },
+    {
+      "theme": "Identidad del club",
+      "level": 1,
+      "q": "¿En qué zona de Londres juega el Leyton Orient?",
+      "options": [
+        "El norte de Londres",
+        "El sur de Londres",
+        "El este de Londres",
+        "El oeste de Londres"
+      ],
+      "answer": 2,
+      "fact": "Leyton está en el distrito de Waltham Forest, en el este de Londres."
+    },
+    {
+      "theme": "Historia del club",
+      "level": 1,
+      "q": "¿En qué temporada jugó el Leyton Orient en la máxima categoría inglesa por única vez?",
+      "options": [
+        "1955-56",
+        "1962-63",
+        "1969-70",
+        "1977-78"
+      ],
+      "answer": 1,
+      "fact": "El Orient ascendió como subcampeón de la Second Division en 1962 y descendió tras una sola temporada en la First Division."
+    },
+    {
+      "theme": "Copas",
+      "level": 1,
+      "q": "¿Qué título de liga ganó el Leyton Orient en 2022-23?",
+      "options": [
+        "National League",
+        "FA Trophy",
+        "League One",
+        "League Two"
+      ],
+      "answer": 3,
+      "fact": "El Orient ganó el título de la League Two con Richie Wellens, cuatro años después de volver del fútbol no profesional."
+    },
+    {
+      "theme": "Era moderna",
+      "level": 1,
+      "q": "¿Qué entrenador falleció en junio de 2019 justo después de ganar la National League con el Orient?",
+      "options": [
+        "Justin Edinburgh",
+        "Russell Slade",
+        "Kenny Jackett",
+        "Ross Embleton"
+      ],
+      "answer": 0,
+      "fact": "Justin Edinburgh sufrió un paro cardiaco y murió a los 49 años, semanas después de que el Orient ganara la National League 2018-19."
+    },
+    {
+      "theme": "Estadio y afición",
+      "level": 1,
+      "q": "¿Qué cántico es el más asociado a los aficionados del Leyton Orient?",
+      "options": [
+        "You'll Never Walk Alone",
+        "When You're Smiling",
+        "Orient, Orient, Orient",
+        "Blue Moon"
+      ],
+      "answer": 2,
+      "fact": "Los seguidores del Orient repiten simplemente el nombre del club, que crece hasta un largo \"¡Orient!\" final."
+    },
+    {
+      "theme": "Identidad del club",
+      "level": 1,
+      "q": "¿Qué animales aparecen en el escudo del Leyton Orient?",
+      "options": [
+        "Dos leones",
+        "Dos wyverns",
+        "Dos águilas",
+        "Dos caballos"
+      ],
+      "answer": 1,
+      "fact": "El escudo del Orient muestra dos wyverns frente a frente sobre un balón."
+    },
+    {
+      "theme": "Récords y orígenes",
+      "level": 1,
+      "q": "¿Qué nombre adoptó el club en 1898?",
+      "options": [
+        "Leyton FC",
+        "Clapton Rovers",
+        "Leyton Athletic",
+        "Clapton Orient"
+      ],
+      "answer": 3,
+      "fact": "El club pasó a llamarse Clapton Orient en 1898, dos años después de entrar en la London League."
+    },
+    {
+      "theme": "Era moderna",
+      "level": 1,
+      "q": "¿En qué año volvió el Leyton Orient a la Football League?",
+      "options": [
+        "2019",
+        "2017",
+        "2023",
+        "2014"
+      ],
+      "answer": 0,
+      "fact": "El Orient ganó la National League en 2018-19 con Justin Edinburgh, dos años después de salir de la Football League."
+    },
+    {
+      "theme": "Leyendas",
+      "level": 1,
+      "q": "¿Qué delantero marcó un récord de 35 goles de liga con el Orient en 1957-58?",
+      "options": [
+        "Jobi McAnuff",
+        "Chris Tate",
+        "Tommy Johnston",
+        "Lee Steele"
+      ],
+      "answer": 2,
+      "fact": "Tommy Johnston marcó 35 goles de liga en 1957-58 y 121 en total con el Orient."
+    },
+    {
+      "theme": "Estadio y afición",
+      "level": 1,
+      "q": "¿En qué año se mudó el Leyton Orient a Brisbane Road?",
+      "options": [
+        "1937",
+        "1929",
+        "1945",
+        "1905"
+      ],
+      "answer": 0,
+      "fact": "El Orient dejó Lea Bridge Road y se instaló en Brisbane Road para la temporada 1937-38."
+    },
+    {
+      "theme": "Historia del club",
+      "level": 2,
+      "q": "¿Qué entrenador llevó al Leyton Orient a la First Division en 1961-62?",
+      "options": [
+        "Jimmy Bloomfield",
+        "Johnny Carey",
+        "Frank Clark",
+        "Martin Ling"
+      ],
+      "answer": 1,
+      "fact": "El Orient de Johnny Carey acabó segundo en la Second Division en 1961-62."
+    },
+    {
+      "theme": "Historia del club",
+      "level": 2,
+      "q": "¿Qué entrenador llevó al Leyton Orient al título de la Third Division en 1969-70?",
+      "options": [
+        "Johnny Carey",
+        "Frank Clark",
+        "Jimmy Bloomfield",
+        "Russell Slade"
+      ],
+      "answer": 2,
+      "fact": "Jimmy Bloomfield dirigió al Orient de 1969 a 1971 y ganó la Third Division en 1969-70."
+    },
+    {
+      "theme": "Historia del club",
+      "level": 2,
+      "q": "¿En qué temporada ganó el Orient el título de la Third Division South?",
+      "options": [
+        "1955-56",
+        "1961-62",
+        "1969-70",
+        "1988-89"
+      ],
+      "answer": 0,
+      "fact": "El Orient ganó la Third Division South en 1955-56, su primer título en la tercera categoría."
+    },
+    {
+      "theme": "Copas",
+      "level": 2,
+      "q": "¿A qué club venció el Leyton Orient por 3-2 en la FA Cup en 1972 tras ir perdiendo 2-0?",
+      "options": [
+        "Arsenal",
+        "Liverpool",
+        "Manchester United",
+        "Chelsea"
+      ],
+      "answer": 3,
+      "fact": "El Orient remontó un 2-0 en Brisbane Road para eliminar al Chelsea en la quinta ronda en 1972."
+    },
+    {
+      "theme": "Copas",
+      "level": 2,
+      "q": "¿En qué año llegó el Leyton Orient a la semifinal de la FA Cup, su mejor resultado histórico?",
+      "options": [
+        "1972",
+        "1978",
+        "1981",
+        "2011"
+      ],
+      "answer": 1,
+      "fact": "El Orient llegó a semifinales en 1977-78, pero perdió 3-0 contra el Arsenal en Stamford Bridge."
+    },
+    {
+      "theme": "Historia del club",
+      "level": 2,
+      "q": "¿Qué club venció 3-0 al Leyton Orient en abril de 2017 y confirmó su descenso de la Football League?",
+      "options": [
+        "Crewe Alexandra",
+        "Hartlepool United",
+        "Colchester United",
+        "Newport County"
+      ],
+      "answer": 0,
+      "fact": "La derrota puso fin a 112 años del Orient en la Football League y lo mandó a la National League."
+    },
+    {
+      "theme": "Era moderna",
+      "level": 2,
+      "q": "¿En qué año ganó el Leyton Orient el título de la National League?",
+      "options": [
+        "2017",
+        "2018",
+        "2020",
+        "2019"
+      ],
+      "answer": 3,
+      "fact": "El Orient ganó la National League en 2018-19, dos años después de descender."
+    },
+    {
+      "theme": "Era moderna",
+      "level": 2,
+      "q": "¿A qué club venció el Orient por 2-0 para proclamarse campeón de la League Two en abril de 2023?",
+      "options": [
+        "Crewe Alexandra",
+        "Gillingham",
+        "Stockport County",
+        "Bradford City"
+      ],
+      "answer": 0,
+      "fact": "El Orient perdió 2-0 en Gillingham pero ya había ascendido, y luego ganó 2-0 en casa al Crewe Alexandra para llevarse el título."
+    },
+    {
+      "theme": "Era moderna",
+      "level": 2,
+      "q": "¿Qué club venció 1-0 al Leyton Orient en la final de los play-offs de la League One de 2025?",
+      "options": [
+        "Stockport County",
+        "Reading",
+        "Charlton Athletic",
+        "Wycombe Wanderers"
+      ],
+      "answer": 2,
+      "fact": "El Charlton Athletic ganó la final en Wembley por 1-0, después de que el Orient eliminara al Stockport en los penaltis en la semifinal."
+    },
+    {
+      "theme": "Récords y orígenes",
+      "level": 2,
+      "q": "¿Quién es el internacional más veces convocado del Leyton Orient, con 22 partidos con Jamaica en el club?",
+      "options": [
+        "Chris Tate",
+        "Jobi McAnuff",
+        "Tommy Johnston",
+        "Lee Steele"
+      ],
+      "answer": 1,
+      "fact": "Jobi McAnuff sumó 22 de sus 32 internacionalidades con Jamaica jugando en el Orient y después fue entrenador interino del club."
+    },
+    {
+      "theme": "Récords y orígenes",
+      "level": 2,
+      "q": "¿Cuál es el récord de asistencia del Leyton Orient en casa?",
+      "options": [
+        "38.219",
+        "28.500",
+        "45.000",
+        "33.000"
+      ],
+      "answer": 0,
+      "fact": "El récord de 38.219 se logró en Brisbane Road contra el Tottenham Hotspur en la Second Division en marzo de 1929."
+    },
+    {
+      "theme": "Récords y orígenes",
+      "level": 2,
+      "q": "¿Cuál es la mayor victoria del Leyton Orient?",
+      "options": [
+        "6-0",
+        "9-1",
+        "7-0",
+        "8-0"
+      ],
+      "answer": 3,
+      "fact": "El Orient ha ganado 8-0 cuatro veces, entre ellas al Crystal Palace en 1955 y al Doncaster Rovers en 1997."
+    },
+    {
+      "theme": "Estadio y afición",
+      "level": 2,
+      "q": "¿Cómo se llamó Brisbane Road con el acuerdo de patrocinio desde 2025?",
+      "options": [
+        "Matchroom Stadium",
+        "Gaughan Group Stadium",
+        "BetWright Stadium",
+        "Breyer Group Stadium"
+      ],
+      "answer": 2,
+      "fact": "Brisbane Road se llamó Gaughan Group Stadium desde 2023 y pasó a ser BetWright Stadium en 2025."
+    },
+    {
+      "theme": "Historia del club",
+      "level": 2,
+      "q": "¿Qué entrenador dirigió al Orient en su ascenso de la League Two en 2005-06?",
+      "options": [
+        "Russell Slade",
+        "Martin Ling",
+        "Paul Brush",
+        "Tommy Taylor"
+      ],
+      "answer": 1,
+      "fact": "Martin Ling tomó el equipo en octubre de 2003 y llevó al Orient al ascenso automático en 2005-06."
+    },
+    {
+      "theme": "Leyendas",
+      "level": 2,
+      "q": "¿Qué jugador del Orient se convirtió en el primer jugador negro del club en agosto de 1973 y jugó 384 partidos?",
+      "options": [
+        "Bobby Fisher",
+        "Jobi McAnuff",
+        "Laurie Cunningham",
+        "John Chiedozie"
+      ],
+      "answer": 0,
+      "fact": "Bobby Fisher debutó el 28 de agosto de 1973 y es uno de los jugadores con más partidos del Orient."
+    },
+    {
+      "theme": "Leyendas",
+      "level": 2,
+      "q": "¿Qué delantero del Orient marcó el gol más rápido de la historia del club, a los 12 segundos, en marzo de 2005?",
+      "options": [
+        "Chris Tate",
+        "Tommy Johnston",
+        "Lee Steele",
+        "Jobi McAnuff"
+      ],
+      "answer": 2,
+      "fact": "Lee Steele marcó a los 12 segundos contra su antiguo club, el Oxford United, en el Kassam Stadium el 28 de marzo de 2005."
+    },
+    {
+      "theme": "Rivalidades",
+      "level": 2,
+      "q": "¿Qué club disputa el derbi de la A13 con el Leyton Orient?",
+      "options": [
+        "Dagenham & Redbridge",
+        "Southend United",
+        "Colchester United",
+        "Brentford"
+      ],
+      "answer": 1,
+      "fact": "El Southend United y el Orient disputan el derbi de la A13, una rivalidad que creció cuando fueron rivales de liga cercanos entre 1998 y 2005."
+    },
+    {
+      "theme": "Historia del club",
+      "level": 2,
+      "q": "¿Qué presidente compró el Orient por 5 libras en 1995?",
+      "options": [
+        "Francesco Becchetti",
+        "Nigel Travis",
+        "David Gandler",
+        "Barry Hearn"
+      ],
+      "answer": 3,
+      "fact": "Barry Hearn compró el club por 5 libras en 1995, una etapa filmada en el documental Orient: Club for a Fiver."
+    },
+    {
+      "theme": "Era moderna",
+      "level": 2,
+      "q": "¿Quién lideró el consorcio estadounidense que compró el Leyton Orient en abril de 2025?",
+      "options": [
+        "David Gandler",
+        "Nigel Travis",
+        "Barry Hearn",
+        "Francesco Becchetti"
+      ],
+      "answer": 0,
+      "fact": "David Gandler, empresario afincado en Nueva York, tomó la mayoría en abril de 2025 y Nigel Travis siguió como presidente."
+    },
+    {
+      "theme": "Cultura de aficionados",
+      "level": 2,
+      "q": "¿Qué compositor y aficionado del Orient escribió Variations tras una apuesta sobre el último partido del club en 1976-77?",
+      "options": [
+        "Elton John",
+        "Tim Rice",
+        "Andrew Lloyd Webber",
+        "Paul McCartney"
+      ],
+      "answer": 2,
+      "fact": "Andrew Lloyd Webber compuso Variations para su hermano Julian tras una apuesta sobre el partido del Orient contra el Hull City."
+    },
+    {
+      "theme": "Copas",
+      "level": 3,
+      "q": "¿A qué club aguantó el Orient un empate 1-1 en casa en la quinta ronda de la FA Cup de 2011?",
+      "options": [
+        "Chelsea",
+        "Arsenal",
+        "Liverpool",
+        "Manchester United"
+      ],
+      "answer": 1,
+      "fact": "El gol in extremis de Jonathan Téhoué sorprendió al Arsenal en Brisbane Road; el Arsenal ganó 5-0 la repetición en el Emirates."
+    },
+    {
+      "theme": "Historia del club",
+      "level": 3,
+      "q": "¿Cuántas temporadas ha jugado el Leyton Orient en la máxima categoría inglesa?",
+      "options": [
+        "Dos",
+        "Tres",
+        "Cuatro",
+        "Una"
+      ],
+      "answer": 3,
+      "fact": "La única temporada del Orient en la máxima categoría fue la 1962-63, cuando descendió tras un solo año."
+    },
+    {
+      "theme": "Historia del club",
+      "level": 3,
+      "q": "¿A qué club venció el Orient en casa durante su única temporada en la máxima categoría, la 1962-63?",
+      "options": [
+        "Tottenham Hotspur",
+        "Arsenal",
+        "West Ham United",
+        "Chelsea"
+      ],
+      "answer": 2,
+      "fact": "El Orient ganó al West Ham United, su rival local, en Brisbane Road en su única temporada en la First Division."
+    },
+    {
+      "theme": "Historia del club",
+      "level": 3,
+      "q": "¿Qué club ganó 8-0 al Orient en la FA Cup de 1929, su mayor derrota?",
+      "options": [
+        "Aston Villa",
+        "Arsenal",
+        "Tottenham Hotspur",
+        "Chelsea"
+      ],
+      "answer": 0,
+      "fact": "El Orient perdió 0-8 en casa del Aston Villa en la cuarta ronda de la FA Cup el 30 de enero de 1929."
+    },
+    {
+      "theme": "Copas",
+      "level": 3,
+      "q": "¿Qué club eliminó al Orient en la semifinal de la FA Cup de 1978?",
+      "options": [
+        "Ipswich Town",
+        "Liverpool",
+        "Manchester United",
+        "Arsenal"
+      ],
+      "answer": 3,
+      "fact": "El Arsenal ganó 3-0 en Stamford Bridge y puso fin a la mejor andadura del Orient en la FA Cup."
+    },
+    {
+      "theme": "Historia del club",
+      "level": 3,
+      "q": "¿A qué club venció el Orient en la final de los play-offs de la Fourth Division de 1989?",
+      "options": [
+        "Scunthorpe United",
+        "Wrexham",
+        "Burnley",
+        "Torquay United"
+      ],
+      "answer": 1,
+      "fact": "El Orient ganó 2-1 en el global al Wrexham con Frank Clark y ascendió en 1989."
+    },
+    {
+      "theme": "Historia del club",
+      "level": 3,
+      "q": "¿Quién marcó el gol más rápido registrado en una final de play-offs, a los 27 segundos con el Orient en 2001?",
+      "options": [
+        "Lee Steele",
+        "Tommy Johnston",
+        "Chris Tate",
+        "Jobi McAnuff"
+      ],
+      "answer": 2,
+      "fact": "Chris Tate marcó a los 27 segundos en el Millennium Stadium, aunque el Orient acabó perdiendo la final de 2001."
+    },
+    {
+      "theme": "Historia del club",
+      "level": 3,
+      "q": "¿Qué empresario italiano fue dueño del Leyton Orient de 2014 a 2017?",
+      "options": [
+        "Massimo Cellino",
+        "Andrea Radrizzani",
+        "Alessandro Proto",
+        "Francesco Becchetti"
+      ],
+      "answer": 3,
+      "fact": "La etapa de Francesco Becchetti trajo dos descensos en tres años y la salida de la Football League."
+    },
+    {
+      "theme": "Historia del club",
+      "level": 3,
+      "q": "¿Qué club venció 3-0 al Orient en abril de 2017 y confirmó su descenso de la Football League?",
+      "options": [
+        "Hartlepool United",
+        "Crewe Alexandra",
+        "Newport County",
+        "Colchester United"
+      ],
+      "answer": 1,
+      "fact": "El Orient perdió 3-0 contra el Crewe Alexandra y puso fin a 112 años en la Football League."
+    },
+    {
+      "theme": "Era moderna",
+      "level": 3,
+      "q": "¿A qué club venció el Orient en los penaltis en la semifinal de los play-offs de la League One de 2025?",
+      "options": [
+        "Charlton Athletic",
+        "Reading",
+        "Stockport County",
+        "Wycombe Wanderers"
+      ],
+      "answer": 2,
+      "fact": "El Orient ganó la tanda al Stockport County, pero perdió la final 1-0 contra el Charlton."
+    },
+    {
+      "theme": "Historia del club",
+      "level": 3,
+      "q": "¿Qué entrenador dirigía al Orient cuando ganó la National League en 2019?",
+      "options": [
+        "Russell Slade",
+        "Kenny Jackett",
+        "Ross Embleton",
+        "Justin Edinburgh"
+      ],
+      "answer": 3,
+      "fact": "Justin Edinburgh llegó en noviembre de 2017 y devolvió al Orient a la Football League como campeón en 2019."
+    },
+    {
+      "theme": "Copas",
+      "level": 3,
+      "q": "¿A qué club galés venció el Orient por 2-1 fuera en la cuarta ronda de la FA Cup de 2011?",
+      "options": [
+        "Cardiff City",
+        "Swansea City",
+        "Newport County",
+        "Wrexham"
+      ],
+      "answer": 1,
+      "fact": "El Orient ganó 2-1 en casa del Swansea City y se ganó el famoso duelo de quinta ronda contra el Arsenal."
+    },
+    {
+      "theme": "Era moderna",
+      "level": 3,
+      "q": "¿A qué club vendió el Orient a Dom Ballard por un récord de 5 millones de libras en agosto de 2026?",
+      "options": [
+        "Bristol Rovers",
+        "Plymouth Argyle",
+        "Bristol City",
+        "Southampton"
+      ],
+      "answer": 2,
+      "fact": "Dom Ballard fichó por el Bristol City en agosto de 2026 por un traspaso récord del club."
+    },
+    {
+      "theme": "Identidad del club",
+      "level": 3,
+      "q": "¿En qué año se introdujo el símbolo del wyvern en el escudo del Orient?",
+      "options": [
+        "1956",
+        "1962",
+        "1987",
+        "1976"
+      ],
+      "answer": 3,
+      "fact": "El wyvern, vinculado a la City de Londres y al Támesis, se añadió al escudo en 1976."
+    },
+    {
+      "theme": "Historia del club",
+      "level": 3,
+      "q": "¿Cuántos años llevaba el Orient en la Football League cuando descendió en 2017?",
+      "options": [
+        "100",
+        "50",
+        "112",
+        "90"
+      ],
+      "answer": 2,
+      "fact": "El Orient entró en la Football League en 1905 y estuvo hasta 2017, un total de 112 años."
+    },
+    {
+      "theme": "Era moderna",
+      "level": 3,
+      "q": "¿Qué entrenador llevó al Orient a la final de los play-offs de la League One de 2025?",
+      "options": [
+        "Kenny Jackett",
+        "Richie Wellens",
+        "Ross Embleton",
+        "Russell Slade"
+      ],
+      "answer": 1,
+      "fact": "Richie Wellens, nombrado en febrero de 2022, ganó la League Two en 2022-23 y llegó a la final de los play-offs de 2025."
+    },
+    {
+      "theme": "Era moderna",
+      "level": 3,
+      "q": "¿En qué año perdió el Orient la final de los play-offs de la League One contra el Charlton Athletic?",
+      "options": [
+        "2023",
+        "2024",
+        "2026",
+        "2025"
+      ],
+      "answer": 3,
+      "fact": "El Charlton ganó 1-0 al Orient en Wembley en la final de los play-offs de la League One de 2025."
+    },
+    {
+      "theme": "Era moderna",
+      "level": 3,
+      "q": "¿En qué puesto quedó el Orient en la League One en 2025-26?",
+      "options": [
+        "6.º",
+        "3.º",
+        "12.º",
+        "20.º"
+      ],
+      "answer": 3,
+      "fact": "El Orient acabó 20.º en la League One en 2025-26 con 52 puntos."
+    }
+  ]
+}

@@ -1,0 +1,694 @@
+{
+  "id": "barnsley",
+  "questions": [
+    {
+      "theme": "Identidad del club",
+      "level": 1,
+      "q": "¿Cuál es el apodo principal del Barnsley?",
+      "options": [
+        "The Tykes",
+        "The Bantams",
+        "The Seasiders",
+        "The Dons"
+      ],
+      "answer": 0,
+      "fact": "Al Barnsley se le conoce como los Tykes y los Reds. En sus primeros años también se les llamaba los Colliers."
+    },
+    {
+      "theme": "Identidad del club",
+      "level": 1,
+      "q": "¿Cuál es el color principal de la camiseta del Barnsley como local?",
+      "options": [
+        "Naranja tangerina",
+        "Rojo",
+        "Azul",
+        "Granate y ámbar"
+      ],
+      "answer": 1,
+      "fact": "El Barnsley ha vestido camiseta roja durante la mayor parte de su historia, normalmente con detalles blancos."
+    },
+    {
+      "theme": "Identidad del club",
+      "level": 1,
+      "q": "¿Cuál es el estadio del Barnsley?",
+      "options": [
+        "Bloomfield Road",
+        "Plough Lane",
+        "Oakwell",
+        "Valley Parade"
+      ],
+      "answer": 2,
+      "fact": "El Barnsley juega en Oakwell desde 1888. El estadio está en la localidad de Barnsley, en South Yorkshire."
+    },
+    {
+      "theme": "Récords y orígenes",
+      "level": 1,
+      "q": "¿En qué año se fundó el Barnsley?",
+      "options": [
+        "1878",
+        "1898",
+        "1903",
+        "1887"
+      ],
+      "answer": 3,
+      "fact": "El Barnsley se fundó en 1887 por el reverendo Tiverton Preedy como Barnsley St Peter's."
+    },
+    {
+      "theme": "Récords y orígenes",
+      "level": 1,
+      "q": "¿Cuál era el nombre original del club en 1887?",
+      "options": [
+        "Barnsley St Peter's",
+        "Barnsley Rovers",
+        "Barnsley United",
+        "Barnsley Wanderers"
+      ],
+      "answer": 0,
+      "fact": "El club se creó como Barnsley St Peter's y no se quitó la parte de St Peter's del nombre hasta 1897."
+    },
+    {
+      "theme": "Historia del club",
+      "level": 1,
+      "q": "¿En qué año entró el Barnsley en la Football League?",
+      "options": [
+        "1920",
+        "1898",
+        "1887",
+        "1912"
+      ],
+      "answer": 1,
+      "fact": "El Barnsley entró en la Football League en 1898 y pasó sus primeros años en la Second Division."
+    },
+    {
+      "theme": "Estadio y afición",
+      "level": 1,
+      "q": "El Barnsley se mudó a Oakwell el año siguiente a su fundación. ¿Cuándo?",
+      "options": [
+        "1898",
+        "1901",
+        "1888",
+        "1887"
+      ],
+      "answer": 2,
+      "fact": "El Barnsley se mudó a Oakwell en 1888, un año después de la creación del club."
+    },
+    {
+      "theme": "Palmarés",
+      "level": 1,
+      "q": "¿En qué año ganó el Barnsley la FA Cup?",
+      "options": [
+        "1910",
+        "1936",
+        "1998",
+        "1912"
+      ],
+      "answer": 3,
+      "fact": "El Barnsley ganó la FA Cup en 1912 al vencer 1-0 al West Bromwich Albion en el partido de desempate en Bramall Lane."
+    },
+    {
+      "theme": "Identidad del club",
+      "level": 1,
+      "q": "¿Qué color vestía el Barnsley antes de cambiar al rojo a principios del siglo XX?",
+      "options": [
+        "Azul",
+        "Granate y ámbar",
+        "Verde y blanco",
+        "Rayas blancas y negras"
+      ],
+      "answer": 0,
+      "fact": "El Barnsley jugaba originalmente de azul, con una etapa de rayas marrón y blanco, antes de que el rojo se convirtiera en su color a principios de los años 1900."
+    },
+    {
+      "theme": "Palmarés",
+      "level": 1,
+      "q": "¿Cuántas FA Cup ha ganado el Barnsley?",
+      "options": [
+        "Ninguna",
+        "Una",
+        "Dos",
+        "Tres"
+      ],
+      "answer": 1,
+      "fact": "El Barnsley ha ganado una FA Cup, en 1912. También fue subcampeón en 1910."
+    },
+    {
+      "theme": "Rivalidades",
+      "level": 1,
+      "q": "¿Cuál de estos es un rival de Yorkshire del Barnsley?",
+      "options": [
+        "Cardiff City",
+        "Swansea City",
+        "Sheffield Wednesday",
+        "Liverpool"
+      ],
+      "answer": 2,
+      "fact": "Los principales rivales del Barnsley son otros clubes de Yorkshire: Sheffield Wednesday, Sheffield United y Leeds United."
+    },
+    {
+      "theme": "Era moderna",
+      "level": 1,
+      "q": "¿En qué división jugó el Barnsley en la temporada 2026-27?",
+      "options": [
+        "EFL Championship",
+        "EFL League Two",
+        "Premier League",
+        "EFL League One"
+      ],
+      "answer": 3,
+      "fact": "El Barnsley disputó la temporada 2026-27 en la EFL League One, la tercera categoría del fútbol inglés."
+    },
+    {
+      "theme": "Palmarés",
+      "level": 1,
+      "q": "¿Cuál es el mejor puesto de liga de la historia del Barnsley?",
+      "options": [
+        "Subcampeón de la First Division",
+        "Campeón de Inglaterra",
+        "Tercero en la Premier League",
+        "Campeón de la Championship"
+      ],
+      "answer": 0,
+      "fact": "El Barnsley terminó subcampeón de la First Division en 1996-97 y ascendió a la Premier League por primera vez."
+    },
+    {
+      "theme": "Leyendas",
+      "level": 1,
+      "q": "¿Qué delantero del Barnsley se marchó al Manchester United en abril de 1953?",
+      "options": [
+        "Ernie Hine",
+        "Tommy Taylor",
+        "Danny Blanchflower",
+        "John Hendrie"
+      ],
+      "answer": 1,
+      "fact": "Tommy Taylor marcó 26 goles en 44 partidos con el Barnsley antes de que Matt Busby lo fichara para el Manchester United por 29.999 libras."
+    },
+    {
+      "theme": "Historia del club",
+      "level": 1,
+      "q": "¿En qué temporada jugó el Barnsley en la Premier League?",
+      "options": [
+        "1998-99",
+        "1999-2000",
+        "1997-98",
+        "1996-97"
+      ],
+      "answer": 2,
+      "fact": "La única temporada del Barnsley en la Premier League fue la 1997-98, después de terminar subcampeón de la First Division."
+    },
+    {
+      "theme": "Gloria en la copa",
+      "level": 2,
+      "q": "¿A qué club venció el Barnsley en el desempate de la final de la FA Cup de 1912?",
+      "options": [
+        "Newcastle United",
+        "Sheffield United",
+        "Swindon Town",
+        "West Bromwich Albion"
+      ],
+      "answer": 3,
+      "fact": "El Barnsley venció 1-0 al West Bromwich Albion tras la prórroga en el desempate en Bramall Lane el 24 de abril de 1912."
+    },
+    {
+      "theme": "Gloria en la copa",
+      "level": 2,
+      "q": "¿A qué club de la Premier League venció el Barnsley por 2-1 en Anfield en la FA Cup 2007-08?",
+      "options": [
+        "Liverpool",
+        "Chelsea",
+        "Arsenal",
+        "Manchester United"
+      ],
+      "answer": 0,
+      "fact": "El Barnsley venció 2-1 al Liverpool en Anfield en la quinta ronda de la FA Cup 2007-08."
+    },
+    {
+      "theme": "Gloria en la copa",
+      "level": 2,
+      "q": "¿A qué vigente campeón de la FA Cup venció el Barnsley por 1-0 en Oakwell en la edición 2007-08?",
+      "options": [
+        "Tottenham Hotspur",
+        "Chelsea",
+        "Liverpool",
+        "Arsenal"
+      ],
+      "answer": 1,
+      "fact": "El Barnsley venció 1-0 al vigente campeón Chelsea en Oakwell en los cuartos de final de la FA Cup 2007-08."
+    },
+    {
+      "theme": "Gloria en la copa",
+      "level": 2,
+      "q": "¿Qué club venció al Barnsley en la semifinal de la FA Cup de 2008 en Wembley?",
+      "options": [
+        "West Bromwich Albion",
+        "Hull City",
+        "Cardiff City",
+        "Swansea City"
+      ],
+      "answer": 2,
+      "fact": "El Cardiff City venció 1-0 al Barnsley en la semifinal de la FA Cup de 2008 en Wembley."
+    },
+    {
+      "theme": "Gloria en la copa",
+      "level": 2,
+      "q": "¿Qué entrenador dirigía al Barnsley en la trayectoria de la FA Cup 2007-08?",
+      "options": [
+        "Andy Ritchie",
+        "Danny Wilson",
+        "Mark Robins",
+        "Simon Davey"
+      ],
+      "answer": 3,
+      "fact": "Simon Davey se hizo cargo del equipo en noviembre de 2006 y dirigió a los Reds durante la trayectoria de la FA Cup 2007-08."
+    },
+    {
+      "theme": "Palmarés",
+      "level": 2,
+      "q": "¿A qué club venció el Barnsley por 3-2 en la final del EFL Trophy de 2016 en Wembley?",
+      "options": [
+        "Oxford United",
+        "Millwall",
+        "Walsall",
+        "Bristol Rovers"
+      ],
+      "answer": 0,
+      "fact": "El Barnsley venció 3-2 al Oxford United en Wembley para ganar el EFL Trophy 2015-16."
+    },
+    {
+      "theme": "Palmarés",
+      "level": 2,
+      "q": "¿A qué club venció el Barnsley por 3-1 en la final del play-off de la League One de 2016?",
+      "options": [
+        "Swansea City",
+        "Millwall",
+        "Oxford United",
+        "Walsall"
+      ],
+      "answer": 1,
+      "fact": "El Barnsley venció 3-1 al Millwall en Wembley en mayo de 2016 y regresó a la Championship."
+    },
+    {
+      "theme": "Palmarés",
+      "level": 2,
+      "q": "¿A qué club venció el Barnsley en la final del play-off de la League One de 2006?",
+      "options": [
+        "Ipswich Town",
+        "Cardiff City",
+        "Swansea City",
+        "Millwall"
+      ],
+      "answer": 2,
+      "fact": "El Barnsley venció al Swansea City en los penaltis tras el 2-2 en el Millennium Stadium de Cardiff y ganó la final del play-off de 2006."
+    },
+    {
+      "theme": "Palmarés",
+      "level": 2,
+      "q": "¿Qué club venció al Barnsley en la final del play-off de la First Division de 2000, la última en el viejo Wembley?",
+      "options": [
+        "Bolton Wanderers",
+        "Leicester City",
+        "Sheffield Wednesday",
+        "Ipswich Town"
+      ],
+      "answer": 3,
+      "fact": "El Ipswich Town venció al Barnsley en la final del play-off de la First Division de 2000, la última en el viejo Wembley antes de su reconstrucción."
+    },
+    {
+      "theme": "Leyendas",
+      "level": 2,
+      "q": "¿Qué entrenador llevó al Barnsley al ascenso automático a la Premier League en 1997?",
+      "options": [
+        "Danny Wilson",
+        "Dave Bassett",
+        "John Hendrie",
+        "Viv Anderson"
+      ],
+      "answer": 0,
+      "fact": "Danny Wilson, nombrado en 1994, llevó al Barnsley al subcampeonato en 1996-97 y a la Premier League en el año 99 de la historia del club."
+    },
+    {
+      "theme": "Era moderna",
+      "level": 2,
+      "q": "¿Qué entrenador llevó al Barnsley a los play-offs de la Championship en 2021?",
+      "options": [
+        "Poya Asbaghi",
+        "Valérien Ismaël",
+        "Gerhard Struber",
+        "Daniel Stendel"
+      ],
+      "answer": 1,
+      "fact": "Valérien Ismaël llevó al Barnsley al quinto puesto en 2020-21, sus primeros play-offs de la Championship en 24 años."
+    },
+    {
+      "theme": "Era moderna",
+      "level": 2,
+      "q": "¿Qué entrenador llevó al Barnsley al ascenso desde la League One en 2019?",
+      "options": [
+        "Lee Johnson",
+        "José Morais",
+        "Daniel Stendel",
+        "Paul Heckingbottom"
+      ],
+      "answer": 2,
+      "fact": "El técnico alemán Daniel Stendel llevó al Barnsley al segundo puesto de la League One en 2018-19 y al ascenso a la Championship."
+    },
+    {
+      "theme": "Récords y orígenes",
+      "level": 2,
+      "q": "¿Qué adolescente del Barnsley se convirtió en 2008 en el jugador más joven de la historia de la Football League?",
+      "options": [
+        "Tommy Taylor",
+        "Barry Murphy",
+        "Gerry Taggart",
+        "Reuben Noble-Lazarus"
+      ],
+      "answer": 3,
+      "fact": "Reuben Noble-Lazarus salió al campo contra el Ipswich Town en octubre de 2008 con 15 años y 45 días."
+    },
+    {
+      "theme": "Récords y orígenes",
+      "level": 2,
+      "q": "¿Quién tiene el récord de partidos disputados con el Barnsley, con 569?",
+      "options": [
+        "Barry Murphy",
+        "Ernie Hine",
+        "Gerry Taggart",
+        "Cecil McCormack"
+      ],
+      "answer": 0,
+      "fact": "Barry Murphy disputó 569 partidos con el Barnsley y fue elegido jugador de la temporada del club en 1972."
+    },
+    {
+      "theme": "Récords y orígenes",
+      "level": 2,
+      "q": "¿Quién es el máximo goleador histórico del Barnsley, con 131 goles?",
+      "options": [
+        "Tommy Taylor",
+        "Ernie Hine",
+        "Cecil McCormack",
+        "Barry Murphy"
+      ],
+      "answer": 1,
+      "fact": "Ernie Hine marcó 131 goles con el Barnsley entre 1921 y 1938."
+    },
+    {
+      "theme": "Récords y orígenes",
+      "level": 2,
+      "q": "¿Qué jugador marcó un récord del club de 33 goles de liga con el Barnsley en 1950-51?",
+      "options": [
+        "Tommy Taylor",
+        "John Hendrie",
+        "Cecil McCormack",
+        "Ernie Hine"
+      ],
+      "answer": 2,
+      "fact": "El delantero irlandés Cecil McCormack marcó 33 goles de liga en la temporada 1950-51 de la Second Division, un récord del Barnsley."
+    },
+    {
+      "theme": "Récords y orígenes",
+      "level": 2,
+      "q": "¿Quién salvó al Barnsley de la desaparición en 2002 al comprar el club tras la administración?",
+      "options": [
+        "Patrick Cryne",
+        "Neerav Parekh",
+        "Chien Lee",
+        "Peter Doyle"
+      ],
+      "answer": 3,
+      "fact": "Peter Doyle, entonces alcalde de Barnsley, compró el club en 2002 después de que entrara en administración tras el colapso de ITV Digital."
+    },
+    {
+      "theme": "Estadio y afición",
+      "level": 2,
+      "q": "¿De dónde viene el nombre de Oakwell?",
+      "options": [
+        "Un pozo y un roble que había en el lugar cuando se construyó el campo",
+        "El nombre del fundador del Barnsley",
+        "Una mina cercana",
+        "La calle donde está la tribuna principal"
+      ],
+      "answer": 0,
+      "fact": "Oakwell debe su nombre a un roble y un pozo que había en el lugar cuando se construyó el estadio."
+    },
+    {
+      "theme": "Estadio y afición",
+      "level": 2,
+      "q": "¿Cuál es la capacidad del estadio Oakwell del Barnsley?",
+      "options": [
+        "40,255",
+        "23,287",
+        "32,000",
+        "18,000"
+      ],
+      "answer": 1,
+      "fact": "Oakwell tiene capacidad para 23.287 espectadores. El ayuntamiento de Barnsley compró el estadio tras la administración del club en 2002."
+    },
+    {
+      "theme": "Récords y orígenes",
+      "level": 2,
+      "q": "¿Qué defensa inglés empezó su carrera en el Barnsley antes de fichar por el Everton en 2013?",
+      "options": [
+        "Ben Mee",
+        "Michael Keane",
+        "John Stones",
+        "Harry Maguire"
+      ],
+      "answer": 2,
+      "fact": "John Stones salió de la cantera del Barnsley y fichó por el Everton en enero de 2013 antes de marcharse al Manchester City."
+    },
+    {
+      "theme": "Gloria en la copa",
+      "level": 3,
+      "q": "¿Qué club venció al Barnsley en la final de la FA Cup de 1910?",
+      "options": [
+        "West Bromwich Albion",
+        "Manchester United",
+        "Aston Villa",
+        "Newcastle United"
+      ],
+      "answer": 3,
+      "fact": "El Barnsley perdió la final de la FA Cup de 1910 contra el Newcastle United en Crystal Palace. Ganó el trofeo dos años después."
+    },
+    {
+      "theme": "Gloria en la copa",
+      "level": 3,
+      "q": "¿En qué estadio ganó el Barnsley la final del play-off de la League One de 2006?",
+      "options": [
+        "Millennium Stadium, Cardiff",
+        "Wembley Stadium",
+        "City of Manchester Stadium",
+        "Bramall Lane"
+      ],
+      "answer": 0,
+      "fact": "La final de 2006 se jugó en el Millennium Stadium de Cardiff mientras se reconstruía Wembley. El Barnsley venció al Swansea City en los penaltis."
+    },
+    {
+      "theme": "Récords y orígenes",
+      "level": 3,
+      "q": "¿Cuál es el récord de asistencia del Barnsley en casa?",
+      "options": [
+        "32.000 ante el Sheffield United en 1998",
+        "40.255 ante el Stoke City en 1936",
+        "38.555 ante el West Bromwich Albion en 1912",
+        "39.146 ante el Burnley en 1911"
+      ],
+      "answer": 1,
+      "fact": "La mayor asistencia en Oakwell fueron 40.255 espectadores en la quinta ronda de la FA Cup contra el Stoke City el 15 de febrero de 1936."
+    },
+    {
+      "theme": "Rivalidades",
+      "level": 3,
+      "q": "Según la encuesta 'League of Love and Hate' de 2019, ¿qué trío forma la mayor rivalidad del Barnsley?",
+      "options": [
+        "Leicester City, Nottingham Forest y Derby County",
+        "Burnley, Preston North End y Blackburn Rovers",
+        "Sheffield Wednesday, Sheffield United y Leeds United",
+        "Huddersfield Town, Rotherham United y Doncaster Rovers"
+      ],
+      "answer": 2,
+      "fact": "Los aficionados del Barnsley nombraron al Sheffield Wednesday, al Sheffield United y al Leeds United como sus mayores rivales, seguidos del Huddersfield y el Rotherham."
+    },
+    {
+      "theme": "Era moderna",
+      "level": 3,
+      "q": "¿Qué ejecutivo del béisbol, famoso por 'Moneyball', entró en el grupo propietario del Barnsley en diciembre de 2017?",
+      "options": [
+        "Theo Epstein",
+        "Brian Cashman",
+        "Sandy Alderson",
+        "Billy Beane"
+      ],
+      "answer": 3,
+      "fact": "Billy Beane formó parte del consorcio, junto a Chien Lee y Neerav Parekh, que compró el 80% de las acciones a la familia de Patrick Cryne en diciembre de 2017."
+    },
+    {
+      "theme": "Récords y orígenes",
+      "level": 3,
+      "q": "El Barnsley ha pasado más temporadas y ha jugado más partidos que ningún otro club en qué categoría del fútbol inglés?",
+      "options": [
+        "La segunda categoría",
+        "La tercera categoría",
+        "La primera división",
+        "La cuarta categoría"
+      ],
+      "answer": 0,
+      "fact": "El Barnsley ha disputado más temporadas y más partidos en la segunda categoría del fútbol inglés que ningún otro club."
+    },
+    {
+      "theme": "Leyendas",
+      "level": 3,
+      "q": "¿Quién era el entrenador del Barnsley cuando ganó las dos finales de Wembley en 2016?",
+      "options": [
+        "Simon Davey",
+        "Paul Heckingbottom",
+        "Lee Johnson",
+        "Andy Ritchie"
+      ],
+      "answer": 1,
+      "fact": "Paul Heckingbottom se hizo cargo del equipo en febrero de 2016 y llevó al Barnsley a ganar el EFL Trophy y la final del play-off de la League One."
+    },
+    {
+      "theme": "Récords y orígenes",
+      "level": 3,
+      "q": "¿Qué jugador vendió el Barnsley al Swansea City por un récord del club de 5 millones de libras en 2017?",
+      "options": [
+        "Mason Holgate",
+        "Adam Phillips",
+        "Alfie Mawson",
+        "John Stones"
+      ],
+      "answer": 2,
+      "fact": "El defensa Alfie Mawson fichó por el Swansea City en enero de 2017 por 5 millones de libras, un récord de venta para el Barnsley."
+    },
+    {
+      "theme": "Récords y orígenes",
+      "level": 3,
+      "q": "La mayor victoria del Barnsley en liga es 9-0, lograda ante el Loughborough Town en 1899 y ante qué club fuera en 1934?",
+      "options": [
+        "Chesterfield",
+        "Rotherham United",
+        "Doncaster Rovers",
+        "Accrington Stanley"
+      ],
+      "answer": 3,
+      "fact": "El Barnsley ganó 9-0 en casa al Loughborough Town el 28 de enero de 1899 y 9-0 fuera al Accrington Stanley el 3 de febrero de 1934."
+    },
+    {
+      "theme": "Récords y orígenes",
+      "level": 3,
+      "q": "¿Qué club venció al Barnsley por un récord de 9-0 en liga en enero de 1927?",
+      "options": [
+        "Notts County",
+        "Derby County",
+        "Manchester United",
+        "Sheffield United"
+      ],
+      "answer": 0,
+      "fact": "El Notts County venció 9-0 al Barnsley en la Second Division el 19 de enero de 1927, la mayor derrota liguera del Barnsley."
+    },
+    {
+      "theme": "Era moderna",
+      "level": 3,
+      "q": "¿Qué club de Yorkshire venció 2-1 al Barnsley en abril de 2022 y lo descendió de la Championship?",
+      "options": [
+        "Middlesbrough",
+        "Huddersfield Town",
+        "Rotherham United",
+        "Sheffield Wednesday"
+      ],
+      "answer": 1,
+      "fact": "El Huddersfield Town venció 2-1 al Barnsley en abril de 2022 y confirmó su descenso de la Championship."
+    },
+    {
+      "theme": "Historia del club",
+      "level": 3,
+      "q": "¿Qué entrenador fue sustituido por Simon Davey en noviembre de 2006 con el Barnsley en zona de descenso?",
+      "options": [
+        "Danny Wilson",
+        "John Hendrie",
+        "Andy Ritchie",
+        "Paul Hart"
+      ],
+      "answer": 2,
+      "fact": "Andy Ritchie había llevado al Barnsley a la final del play-off de 2006, pero fue destituido en noviembre de 2006 y sustituido por Simon Davey."
+    },
+    {
+      "theme": "Gloria en la copa",
+      "level": 3,
+      "q": "¿Dónde se jugó el desempate de la final de la FA Cup de 1912?",
+      "options": [
+        "Old Trafford, Manchester",
+        "Crystal Palace, London",
+        "Villa Park, Birmingham",
+        "Bramall Lane, Sheffield"
+      ],
+      "answer": 3,
+      "fact": "Tras el empate 0-0 en Crystal Palace, el desempate se jugó en Bramall Lane, en Sheffield, el 24 de abril de 1912."
+    },
+    {
+      "theme": "Gloria en la copa",
+      "level": 3,
+      "q": "¿Quién marcó el gol de la victoria del Barnsley en el desempate de la final de la FA Cup de 1912?",
+      "options": [
+        "Harry Tufnell",
+        "George Utley",
+        "Bob Glendinning",
+        "Wilfred Bartrop"
+      ],
+      "answer": 0,
+      "fact": "Harry Tufnell marcó el único gol a dos minutos del final de la prórroga y batió al portero del West Brom, Hubert Pearson."
+    },
+    {
+      "theme": "Gloria en la copa",
+      "level": 3,
+      "q": "¿Cómo se decidió el desempate de la final de la FA Cup de 1912?",
+      "options": [
+        "Hizo falta otro desempate",
+        "Un gol en los últimos minutos de la prórroga",
+        "Un penalti en el tiempo reglamentario",
+        "Un gol en el primer tiempo"
+      ],
+      "answer": 1,
+      "fact": "El desempate iba 0-0 al final del tiempo reglamentario y el Barnsley marcó en el minuto 118 de la prórroga para levantar la copa."
+    },
+    {
+      "theme": "Récords y orígenes",
+      "level": 3,
+      "q": "¿Qué jugador del Barnsley logró un récord del club de 35 internacionalidades con Irlanda del Norte?",
+      "options": [
+        "Ernie Hine",
+        "Cecil McCormack",
+        "Gerry Taggart",
+        "Barry Murphy"
+      ],
+      "answer": 2,
+      "fact": "El defensa Gerry Taggart logró 35 internacionalidades con Irlanda del Norte mientras jugaba en el Barnsley."
+    },
+    {
+      "theme": "Leyendas",
+      "level": 3,
+      "q": "¿Qué futuro capitán del Tottenham fichó por el Barnsley procedente del Glentoran en 1949?",
+      "options": [
+        "Tommy Taylor",
+        "Ronnie Glavin",
+        "John Hendrie",
+        "Danny Blanchflower"
+      ],
+      "answer": 3,
+      "fact": "Danny Blanchflower llegó al Barnsley desde el Glentoran en 1949, pasó al Aston Villa en 1951 y después capitaneó al Tottenham en su doblete."
+    },
+    {
+      "theme": "Era moderna",
+      "level": 3,
+      "q": "¿A qué club se fue Danny Wilson como entrenador tras dejar el Barnsley en 1998?",
+      "options": [
+        "Sheffield Wednesday",
+        "Sheffield United",
+        "Leeds United",
+        "Nottingham Forest"
+      ],
+      "answer": 0,
+      "fact": "Danny Wilson dejó el Barnsley en 1998 para entrenar al Sheffield Wednesday y más tarde también dirigió al Sheffield United."
+    }
+  ]
+}

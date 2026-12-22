@@ -1,0 +1,694 @@
+{
+  "id": "huddersfield-town",
+  "questions": [
+    {
+      "theme": "Club Identity",
+      "level": 1,
+      "q": "Which stadium is Huddersfield Town's home ground?",
+      "options": [
+        "Accu Stadium",
+        "Elland Road",
+        "Oakwell",
+        "Valley Parade"
+      ],
+      "answer": 0,
+      "fact": "Town have played at the Kirklees Stadium since 1994; it has been called the Accu Stadium since 2025."
+    },
+    {
+      "theme": "Club Identity",
+      "level": 1,
+      "q": "What is Huddersfield Town's nickname?",
+      "options": [
+        "The Bantams",
+        "The Terriers",
+        "The Tykes",
+        "The Owls"
+      ],
+      "answer": 1,
+      "fact": "The Terriers name, taken from the Yorkshire terrier, was adopted by the club in 1969."
+    },
+    {
+      "theme": "Club Identity",
+      "level": 1,
+      "q": "What are Huddersfield Town's traditional home colours?",
+      "options": [
+        "Claret and blue",
+        "Red and white stripes",
+        "Blue and white stripes",
+        "Black and white stripes"
+      ],
+      "answer": 2,
+      "fact": "Huddersfield adopted blue and white stripes in 1913 and have worn them for most of their history."
+    },
+    {
+      "theme": "Club Identity",
+      "level": 1,
+      "q": "In which English county is Huddersfield?",
+      "options": [
+        "Yorkshire",
+        "Lancashire",
+        "Derbyshire",
+        "Nottinghamshire"
+      ],
+      "answer": 0,
+      "fact": "Huddersfield is a town in West Yorkshire, on the edge of the Pennines."
+    },
+    {
+      "theme": "Records & Origins",
+      "level": 1,
+      "q": "In which year was Huddersfield Town founded?",
+      "options": [
+        "1895",
+        "1889",
+        "1919",
+        "1908"
+      ],
+      "answer": 3,
+      "fact": "Huddersfield Town was founded on 15 August 1908 and joined the Football League in 1910."
+    },
+    {
+      "theme": "Records & Origins",
+      "level": 1,
+      "q": "Which ground did Huddersfield Town leave in 1994?",
+      "options": [
+        "Fartown",
+        "Leeds Road",
+        "Spring Grove",
+        "Belle Vue"
+      ],
+      "answer": 1,
+      "fact": "Town played at Leeds Road from 1908 until 1994, when they moved to the new Kirklees Stadium."
+    },
+    {
+      "theme": "Club History",
+      "level": 1,
+      "q": "How many successive First Division titles did Huddersfield win between 1923 and 1926?",
+      "options": [
+        "Two",
+        "Four",
+        "Three",
+        "Five"
+      ],
+      "answer": 2,
+      "fact": "Town won the title in 1923-24, 1924-25 and 1925-26, the first club to win three in a row."
+    },
+    {
+      "theme": "Cup Glory",
+      "level": 1,
+      "q": "Which trophy did Huddersfield Town win in 1922?",
+      "options": [
+        "FA Cup",
+        "League Cup",
+        "FA Trophy",
+        "League Trophy"
+      ],
+      "answer": 0,
+      "fact": "Huddersfield beat Preston North End 1-0 in the 1922 FA Cup final at Stamford Bridge."
+    },
+    {
+      "theme": "Cup Glory",
+      "level": 1,
+      "q": "Who did Huddersfield Town beat in the 1922 FA Cup final?",
+      "options": [
+        "Bolton Wanderers",
+        "Preston North End",
+        "Arsenal",
+        "Aston Villa"
+      ],
+      "answer": 1,
+      "fact": "Preston North End were beaten 1-0 at Stamford Bridge in the 1922 final."
+    },
+    {
+      "theme": "Stadium & Fans",
+      "level": 1,
+      "q": "Which song has been Huddersfield Town's anthem since 1920?",
+      "options": [
+        "Abide With Me",
+        "You'll Never Walk Alone",
+        "On Ilkla Moor Baht 'at",
+        "Smile A While"
+      ],
+      "answer": 3,
+      "fact": "Smile A While was written by G. W. Chappell and first sung before the 1920 FA Cup final."
+    },
+    {
+      "theme": "Club Identity",
+      "level": 1,
+      "q": "Which animal appears on Huddersfield Town's crest?",
+      "options": [
+        "A lion",
+        "A fox",
+        "A terrier",
+        "A canary"
+      ],
+      "answer": 2,
+      "fact": "The club crest shows a Yorkshire terrier above the shield, matching the Terriers nickname."
+    },
+    {
+      "theme": "Club History",
+      "level": 1,
+      "q": "Which manager led Huddersfield to their first league titles before moving to Arsenal?",
+      "options": [
+        "Bill Shankly",
+        "Herbert Chapman",
+        "Brian Clough",
+        "Matt Busby"
+      ],
+      "answer": 1,
+      "fact": "Herbert Chapman managed Town from 1921 to 1925, then left for Arsenal."
+    },
+    {
+      "theme": "Modern Era",
+      "level": 1,
+      "q": "In which year did Huddersfield win promotion to the Premier League?",
+      "options": [
+        "2017",
+        "2012",
+        "2004",
+        "2022"
+      ],
+      "answer": 0,
+      "fact": "Town went up through the Championship play-offs in 2017, beating Reading on penalties."
+    },
+    {
+      "theme": "Legends",
+      "level": 1,
+      "q": "Which Huddersfield striker was sold to Manchester City for a British record fee in 1961?",
+      "options": [
+        "Andy Booth",
+        "Jordan Rhodes",
+        "Marcus Stewart",
+        "Denis Law"
+      ],
+      "answer": 3,
+      "fact": "Denis Law joined Manchester City in 1961 for £55,000, then a British record."
+    },
+    {
+      "theme": "Stadium & Fans",
+      "level": 1,
+      "q": "What is the official name of Huddersfield Town's stadium, without the sponsor?",
+      "options": [
+        "Kirklees Stadium",
+        "Leeds Road Arena",
+        "Galpharm Arena",
+        "Huddersfield Park"
+      ],
+      "answer": 0,
+      "fact": "The ground opened in 1994 as the Kirklees Stadium and has had several sponsored names since."
+    },
+    {
+      "theme": "Club History",
+      "level": 2,
+      "q": "Which Huddersfield player became the first in English football to score directly from a corner, in 1924?",
+      "options": [
+        "Wilf Mannion",
+        "Billy Smith",
+        "Clem Stephenson",
+        "George Brown"
+      ],
+      "answer": 1,
+      "fact": "Billy Smith scored straight from a corner against Manchester City in October 1924."
+    },
+    {
+      "theme": "Club History",
+      "level": 2,
+      "q": "Huddersfield beat Cardiff City to the 1923-24 title on what tie-breaker?",
+      "options": [
+        "Goal difference",
+        "Play-off",
+        "Goal average",
+        "Coin toss"
+      ],
+      "answer": 2,
+      "fact": "Both clubs finished on 57 points and Town won the title by 0.024 on goal average."
+    },
+    {
+      "theme": "Honours",
+      "level": 2,
+      "q": "How many times were Huddersfield runners-up in the First Division?",
+      "options": [
+        "Three",
+        "Two",
+        "Four",
+        "One"
+      ],
+      "answer": 0,
+      "fact": "Town finished second in 1926-27, 1927-28 and 1933-34."
+    },
+    {
+      "theme": "Honours",
+      "level": 2,
+      "q": "How many FA Cup finals did Huddersfield lose in the 1920s and 1930s?",
+      "options": [
+        "One",
+        "Two",
+        "Three",
+        "Four"
+      ],
+      "answer": 3,
+      "fact": "Town lost the finals of 1920, 1928, 1930 and 1938 after winning it in 1922."
+    },
+    {
+      "theme": "Records & Origins",
+      "level": 2,
+      "q": "What was Huddersfield Town's record home attendance?",
+      "options": [
+        "45,500",
+        "67,037",
+        "38,000",
+        "24,121"
+      ],
+      "answer": 1,
+      "fact": "A crowd of 67,037 watched an FA Cup tie against Arsenal at Leeds Road in 1932."
+    },
+    {
+      "theme": "Legends",
+      "level": 2,
+      "q": "Who is Huddersfield Town's all-time record goalscorer?",
+      "options": [
+        "Wilf Mannion",
+        "Andy Booth",
+        "George Brown",
+        "Jordan Rhodes"
+      ],
+      "answer": 2,
+      "fact": "George Brown scored 159 goals for Town after joining the club in 1921."
+    },
+    {
+      "theme": "Legends",
+      "level": 2,
+      "q": "Which Huddersfield and England inside-forward was nicknamed the \"Golden Boy\"?",
+      "options": [
+        "Wilf Mannion",
+        "Billy Smith",
+        "Ray Wilson",
+        "Clem Stephenson"
+      ],
+      "answer": 0,
+      "fact": "Wilf Mannion, a star of the 1940s and 1950s, was known as the Golden Boy."
+    },
+    {
+      "theme": "Legends",
+      "level": 2,
+      "q": "Which Huddersfield left-back won the 1966 World Cup with England?",
+      "options": [
+        "Roy Goodall",
+        "Trevor Cherry",
+        "Ron Staniforth",
+        "Ray Wilson"
+      ],
+      "answer": 3,
+      "fact": "Ray Wilson played for Town from 1964 to 1969 and won the World Cup with England in 1966."
+    },
+    {
+      "theme": "Legends",
+      "level": 2,
+      "q": "Which future Liverpool manager played for Huddersfield before managing the club from 1956 to 1959?",
+      "options": [
+        "Don Welsh",
+        "Bill Shankly",
+        "Bob Paisley",
+        "Joe Fagan"
+      ],
+      "answer": 1,
+      "fact": "Bill Shankly played for Town from 1932 and managed the club until leaving for Liverpool in December 1959."
+    },
+    {
+      "theme": "Club History",
+      "level": 2,
+      "q": "Which manager returned in 2023 to save Huddersfield from relegation?",
+      "options": [
+        "Carlos Corberán",
+        "David Wagner",
+        "Neil Warnock",
+        "Darren Moore"
+      ],
+      "answer": 2,
+      "fact": "Neil Warnock took over in February 2023 and kept Town in the Championship."
+    },
+    {
+      "theme": "Modern Era",
+      "level": 2,
+      "q": "Which head coach led Huddersfield to the 2022 Championship play-off final?",
+      "options": [
+        "Carlos Corberán",
+        "Danny Cowley",
+        "Mark Fotheringham",
+        "Jan Siewert"
+      ],
+      "answer": 0,
+      "fact": "Carlos Corberán took Town to third place in 2021-22; they lost the final 1-0 to Nottingham Forest."
+    },
+    {
+      "theme": "Modern Era",
+      "level": 2,
+      "q": "How many points did Huddersfield win in their 2018-19 Premier League season?",
+      "options": [
+        "24",
+        "30",
+        "22",
+        "16"
+      ],
+      "answer": 3,
+      "fact": "Town were relegated in 20th place with just 16 points and three wins."
+    },
+    {
+      "theme": "Rivalries",
+      "level": 2,
+      "q": "Which two West Yorkshire clubs are Huddersfield Town's main rivals?",
+      "options": [
+        "Sheffield United and Barnsley",
+        "Leeds United and Bradford City",
+        "Hull City and York City",
+        "Doncaster and Rotherham"
+      ],
+      "answer": 1,
+      "fact": "Leeds United and Bradford City are considered Town's main rivals."
+    },
+    {
+      "theme": "Stadium & Fans",
+      "level": 2,
+      "q": "In which year did Huddersfield become sole owner of their stadium?",
+      "options": [
+        "2025",
+        "2019",
+        "2010",
+        "2022"
+      ],
+      "answer": 0,
+      "fact": "Town bought out Kirklees Council and the Huddersfield Giants to own the Accu Stadium in September 2025."
+    },
+    {
+      "theme": "Club History",
+      "level": 2,
+      "q": "What happened to Huddersfield Town in 1912?",
+      "options": [
+        "They won the FA Cup",
+        "They moved to Leeds",
+        "They went into liquidation",
+        "They joined the Premier League"
+      ],
+      "answer": 2,
+      "fact": "A new limited company took over the club's assets in 1912 after the original company collapsed."
+    },
+    {
+      "theme": "Club History",
+      "level": 2,
+      "q": "Which club did Huddersfield hold talks with over a merger in 1919?",
+      "options": [
+        "Bradford City",
+        "Barnsley",
+        "Sheffield Wednesday",
+        "Leeds United"
+      ],
+      "answer": 3,
+      "fact": "Chairman Hilton Crowther planned to merge Town with Leeds United and move to Leeds; fan fundraising stopped it."
+    },
+    {
+      "theme": "Records & Origins",
+      "level": 2,
+      "q": "Which Huddersfield striker scored 36 league goals in the 2011-12 season?",
+      "options": [
+        "Nahki Wells",
+        "Jordan Rhodes",
+        "James Vaughan",
+        "Andy Booth"
+      ],
+      "answer": 1,
+      "fact": "Jordan Rhodes scored 36 league goals in League One in 2011-12 before joining Blackburn Rovers."
+    },
+    {
+      "theme": "Modern Era",
+      "level": 2,
+      "q": "Which defender scored the winning penalty in the 2017 Championship play-off final shoot-out?",
+      "options": [
+        "Christopher Schindler",
+        "Michael Hefele",
+        "Chris Löwe",
+        "Jonas Lössl"
+      ],
+      "answer": 0,
+      "fact": "Christopher Schindler scored the decisive penalty as Town beat Reading 4-3 on penalties at Wembley."
+    },
+    {
+      "theme": "Club History",
+      "level": 2,
+      "q": "Which manager was in charge for Huddersfield's first Premier League season?",
+      "options": [
+        "Simon Grayson",
+        "Jan Siewert",
+        "David Wagner",
+        "Chris Powell"
+      ],
+      "answer": 2,
+      "fact": "David Wagner managed Town from 2015 to 2019, including their 2017-18 Premier League season."
+    },
+    {
+      "theme": "Cup Glory",
+      "level": 2,
+      "q": "Which club did Huddersfield beat in the 2004 play-off final?",
+      "options": [
+        "Mansfield Town",
+        "Bristol Rovers",
+        "Sheffield United",
+        "Reading"
+      ],
+      "answer": 0,
+      "fact": "Town beat Mansfield Town on penalties after a 0-0 draw in the 2004 Division Three play-off final."
+    },
+    {
+      "theme": "Club History",
+      "level": 3,
+      "q": "Huddersfield led 5-1 at Charlton in December 1957 but lost by what score?",
+      "options": [
+        "6-5",
+        "7-6",
+        "5-4",
+        "8-7"
+      ],
+      "answer": 1,
+      "fact": "Town led 5-1 with 30 minutes left at Charlton but lost 7-6 in one of the league's wildest games."
+    },
+    {
+      "theme": "Club History",
+      "level": 3,
+      "q": "What was significant about the 1938 FA Cup final Huddersfield lost to Preston?",
+      "options": [
+        "First final at Wembley",
+        "First decided on penalties",
+        "First with a replay",
+        "First shown in full on television"
+      ],
+      "answer": 3,
+      "fact": "The 1938 final, lost 1-0 after extra time, was the first FA Cup final broadcast in full on television."
+    },
+    {
+      "theme": "Club History",
+      "level": 3,
+      "q": "Which Huddersfield player scored a hat-trick for Scotland against England at Wembley in 1928?",
+      "options": [
+        "Alex Jackson",
+        "Bob Kelly",
+        "Tom Wilson",
+        "Roy Goodall"
+      ],
+      "answer": 0,
+      "fact": "Alex Jackson's hat-trick helped Scotland, the \"Wembley Wizards\", beat England 5-1 in 1928."
+    },
+    {
+      "theme": "Modern Era",
+      "level": 3,
+      "q": "Where did Huddersfield finish in League One in 2025-26?",
+      "options": [
+        "3rd",
+        "18th",
+        "9th",
+        "6th"
+      ],
+      "answer": 2,
+      "fact": "Town finished ninth in League One in 2025-26, changing head coach in January."
+    },
+    {
+      "theme": "Legends",
+      "level": 3,
+      "q": "Which Huddersfield defender was named Player of the Year in both 2023 and 2024?",
+      "options": [
+        "Jonathan Hogg",
+        "Michal Helik",
+        "Lee Nicholls",
+        "Christopher Schindler"
+      ],
+      "answer": 1,
+      "fact": "Polish centre-back Michal Helik won the Hargreaves Memorial Trophy in 2022-23 and 2023-24."
+    },
+    {
+      "theme": "Legends",
+      "level": 3,
+      "q": "Which midfielder joined Town in 2013 and later captained the club for several seasons?",
+      "options": [
+        "Lewis O'Brien",
+        "Aaron Mooy",
+        "Michal Helik",
+        "Jonathan Hogg"
+      ],
+      "answer": 3,
+      "fact": "Jonathan Hogg joined from Watford in 2013 and went on to make over 300 appearances for Town."
+    },
+    {
+      "theme": "Club History",
+      "level": 3,
+      "q": "Huddersfield lost 10-1 away to which club in November 1987?",
+      "options": [
+        "Manchester City",
+        "Liverpool",
+        "Everton",
+        "Arsenal"
+      ],
+      "answer": 0,
+      "fact": "Town lost 10-1 at Maine Road in November 1987 on their way to relegation from the Second Division."
+    },
+    {
+      "theme": "Club History",
+      "level": 3,
+      "q": "Which manager's Huddersfield won the Fourth Division in 1979-80 with 101 goals?",
+      "options": [
+        "Tom Johnston",
+        "Neil Warnock",
+        "Mick Buxton",
+        "Ian Greaves"
+      ],
+      "answer": 2,
+      "fact": "Mick Buxton took over in 1978 and led Town to the Fourth Division title with 101 goals scored."
+    },
+    {
+      "theme": "Club History",
+      "level": 3,
+      "q": "Which club did Huddersfield beat in the 1995 play-off final at Wembley?",
+      "options": [
+        "Sheffield United",
+        "Bristol Rovers",
+        "Mansfield Town",
+        "Reading"
+      ],
+      "answer": 1,
+      "fact": "Town beat Bristol Rovers 2-1 at Wembley in 1995 to return to the second tier."
+    },
+    {
+      "theme": "Club History",
+      "level": 3,
+      "q": "Which club did Huddersfield beat on penalties in the 2012 League One play-off final?",
+      "options": [
+        "Reading",
+        "Bristol Rovers",
+        "Mansfield Town",
+        "Sheffield United"
+      ],
+      "answer": 3,
+      "fact": "Town won 8-7 on penalties after a 0-0 draw against Sheffield United at Wembley in 2012."
+    },
+    {
+      "theme": "Modern Era",
+      "level": 3,
+      "q": "Which American businessman completed a takeover of Huddersfield Town in 2023?",
+      "options": [
+        "Kevin Nagle",
+        "Dean Hoyle",
+        "Barry Rubery",
+        "Ken Davy"
+      ],
+      "answer": 0,
+      "fact": "Kevin Nagle, owner of USL side Sacramento Republic, completed his takeover in June 2023."
+    },
+    {
+      "theme": "Modern Era",
+      "level": 3,
+      "q": "Which forward was Town's top scorer in 2025-26 with 12 goals in all competitions?",
+      "options": [
+        "Callum Marshall",
+        "Bojan Radulović",
+        "Leo Castledine",
+        "Murray Wallace"
+      ],
+      "answer": 2,
+      "fact": "Leo Castledine scored 12 goals in 2025-26, 10 of them in League One."
+    },
+    {
+      "theme": "Modern Era",
+      "level": 3,
+      "q": "Which head coach was sacked by Huddersfield in January 2026?",
+      "options": [
+        "Michael Duff",
+        "Lee Grant",
+        "Darren Moore",
+        "Liam Manning"
+      ],
+      "answer": 1,
+      "fact": "Lee Grant was dismissed on 17 January 2026 after 36 games in charge."
+    },
+    {
+      "theme": "Honours",
+      "level": 3,
+      "q": "Which former Town star managed the club to the 1930 and 1938 FA Cup finals?",
+      "options": [
+        "Herbert Chapman",
+        "Cecil Potter",
+        "Ian Greaves",
+        "Clem Stephenson"
+      ],
+      "answer": 3,
+      "fact": "Clem Stephenson, a star of the 1920s title teams, managed Town from 1929 to 1942."
+    },
+    {
+      "theme": "Rivalries",
+      "level": 3,
+      "q": "Huddersfield's rivalry with Peterborough United grew from play-off meetings in which years?",
+      "options": [
+        "1992 and 2011",
+        "2004 and 2012",
+        "1995 and 2017",
+        "1988 and 2000"
+      ],
+      "answer": 0,
+      "fact": "Town met Peterborough in the play-offs in 1992 and 2011, fuelling an unlikely rivalry."
+    },
+    {
+      "theme": "Fan Culture",
+      "level": 3,
+      "q": "Which Prime Minister born in Huddersfield supported the club?",
+      "options": [
+        "Winston Churchill",
+        "Harold Wilson",
+        "Clement Attlee",
+        "Anthony Eden"
+      ],
+      "answer": 1,
+      "fact": "Harold Wilson, Prime Minister in 1964-70 and 1974-76, was born in Huddersfield and supported the club."
+    },
+    {
+      "theme": "Club History",
+      "level": 3,
+      "q": "In which year were Huddersfield relegated to the Fourth Division for the first time?",
+      "options": [
+        "1965",
+        "1980",
+        "1975",
+        "1988"
+      ],
+      "answer": 2,
+      "fact": "Huddersfield were relegated to the Fourth Division for the first time in 1974-75."
+    },
+    {
+      "theme": "Records & Origins",
+      "level": 3,
+      "q": "Which player became Huddersfield's first black player when he made his debut in February 1974?",
+      "options": [
+        "Lloyd Maitland",
+        "Albert Johanneson",
+        "Clyde Best",
+        "Viv Anderson"
+      ],
+      "answer": 0,
+      "fact": "Lloyd Maitland made his Town debut against Hereford United on 8 February 1974."
+    }
+  ]
+}

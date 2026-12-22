@@ -1,0 +1,474 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Three Lions Quiz — The ultimate Bradford City quiz</title>
+  <meta name="description" content="From 1903 to today: 53 questions to find out if you really know Bradford City. Play solo, in a duel, with 3 or 4 mates in Multi, or open an online room and play from your own phones. 53 questions, four formats and four game modes.">
+  <meta name="theme-color" content="#060b17">
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/img/icons/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="/assets/img/icons/icon-192.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/assets/img/icons/apple-touch-icon.png">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Three Lions">
+  <link rel="preload" href="/assets/fonts/anton-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/outfit-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/img/quizzes/bradford-city.jpg" as="image">
+  <link rel="stylesheet" href="/assets/css/base.css">
+  <link rel="stylesheet" href="/assets/css/quiz.css">
+    <script>window.TL_API_BASE="https://football-quizz-threelions.freebuff.site";</script>
+<script src="/assets/js/quiz.js" defer></script>
+  <script src="/assets/js/online.js" defer></script>
+  <script src="/assets/js/visits.js" defer></script>
+</head>
+<body data-view="quiz" data-quiz="bradford-city" data-badge="Bradford City" data-scribble="City till I die!" style="--theme-primary:#7a1c2e;--theme-deep:#24060c;--theme-accent:#f2b233;--theme-hi:#ffcf7a;--theme-on:#ffffff">
+  <div class="bg" aria-hidden="true">
+    <div class="bg__cross"></div>
+    <div class="bg__stripes"></div>
+    <div class="bg__halftone"></div>
+    <div class="bg__ghost">1903</div>
+    
+    <svg class="bg__skyline" viewBox="0 0 1440 230" preserveAspectRatio="xMidYMax slice" aria-hidden="true" focusable="false">
+      <g fill="currentColor">
+        <path d="M0 230v-52c76-24 186-36 314-36 130 0 240 12 318 36v52H0Z"/>
+        <path d="M0 178c92-20 198-30 314-30s222 10 318 30v10c-96-19-202-29-318-29S92 169 0 188v-10Z" opacity=".55"/>
+        <path d="M704 230v-58h26v-44h18v-20h-7V91l10-23 10 23v17h-7v20h17v44h22v-28h20v28h17v-26h17v26h17v-24h17v24h21v-8h17v8h22v-50h8V76h-4V51l12-25 12 25v25h-4v27h8v50h17v77H704Z"/>
+        <path d="M1120 230v-88h20v-35l-8-11 8-14 8 14-8 11v35h20v88h-14v-38h-12v38h-14Zm78 0v-88h20v-35l-8-11 8-14 8 14-8 11v35h20v88h-14v-38h-12v38h-14Z"/>
+        <rect x="1168" y="140" width="28" height="8"/>
+        <rect x="1168" y="166" width="28" height="8"/>
+        <path d="M1068 230v-15l20-7h50v22h-70Zm192 0v-18l20-7h50v25h-70Z"/>
+        <rect x="920" y="122" width="8" height="108"/>
+      </g>
+      <g fill="none" stroke="currentColor" stroke-width="3">
+        <path d="M150 180C238 70 366 24 520 22c52-1 92 10 122 28"/>
+        <circle cx="924" cy="112" r="63"/>
+        <circle cx="924" cy="112" r="53"/>
+        <path d="M924 49v126M861 112h126M879 68l90 88M969 68l-90 88"/>
+        <path d="M1122 158l37-22 37 22M1278 158l37-22 37 22"/>
+      </g>
+    </svg>
+  </div>
+  <a class="skip-link" href="#main">Skip to content</a>
+  
+  <header class="topbar">
+    
+    <a class="brand" href="/" aria-label="Three Lions Quiz — home">
+      <span class="brand__badge" aria-hidden="true"><img src="/assets/img/crest-logo.jpg" alt="" width="1024" height="1024"></span>
+      <span class="brand__text">
+        <span class="brand__name">Three <em>Lions</em> Quiz</span>
+        <span class="brand__sub">The England football quiz</span>
+      </span>
+    </a>
+    <nav class="topbar__nav" aria-label="Quiz navigation">
+      <a class="topbar__link topbar__link--home" href="/"><svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true"><path d="M19 12H6M12 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg> All quizzes</a>
+      <a class="topbar__link site-link" href="/quiz/england/" style="--dot:#e2202f"><span class="site-link__dot" aria-hidden="true"></span>Three Lions</a>
+        <a class="topbar__link site-link" href="/quiz/arsenal/" style="--dot:#e32636"><span class="site-link__dot" aria-hidden="true"></span>Arsenal</a>
+        <a class="topbar__link site-link" href="/quiz/liverpool/" style="--dot:#d5182b"><span class="site-link__dot" aria-hidden="true"></span>Liverpool</a>
+        <a class="topbar__link site-link" href="/quiz/manchester-city/" style="--dot:#69c5f2"><span class="site-link__dot" aria-hidden="true"></span>Man City</a>
+        <a class="topbar__link site-link" href="/quiz/manchester-united/" style="--dot:#e1242c"><span class="site-link__dot" aria-hidden="true"></span>Man United</a>
+        <a class="topbar__link site-link" href="/quiz/chelsea/" style="--dot:#2e6be0"><span class="site-link__dot" aria-hidden="true"></span>Chelsea</a>
+        <a class="topbar__link site-link" href="/quiz/tottenham/" style="--dot:#3f6ed8"><span class="site-link__dot" aria-hidden="true"></span>Spurs</a>
+        <a class="topbar__link site-link" href="/quiz/newcastle-united/" style="--dot:#f3efe4"><span class="site-link__dot" aria-hidden="true"></span>Newcastle</a>
+        <a class="topbar__link site-link" href="/quiz/aston-villa/" style="--dot:#8a1f4e"><span class="site-link__dot" aria-hidden="true"></span>Aston Villa</a>
+        <a class="topbar__link site-link" href="/quiz/bournemouth/" style="--dot:#d81e2c"><span class="site-link__dot" aria-hidden="true"></span>Bournemouth</a>
+        <a class="topbar__link site-link" href="/quiz/brentford/" style="--dot:#e30613"><span class="site-link__dot" aria-hidden="true"></span>Brentford</a>
+        <a class="topbar__link site-link" href="/quiz/brighton/" style="--dot:#1268d8"><span class="site-link__dot" aria-hidden="true"></span>Brighton</a>
+        <a class="topbar__link site-link" href="/quiz/crystal-palace/" style="--dot:#1b4bb5"><span class="site-link__dot" aria-hidden="true"></span>Crystal Palace</a>
+        <a class="topbar__link site-link" href="/quiz/everton/" style="--dot:#1d4ed8"><span class="site-link__dot" aria-hidden="true"></span>Everton</a>
+        <a class="topbar__link site-link" href="/quiz/fulham/" style="--dot:#f3efe4"><span class="site-link__dot" aria-hidden="true"></span>Fulham</a>
+        <a class="topbar__link site-link" href="/quiz/nottingham-forest/" style="--dot:#e32636"><span class="site-link__dot" aria-hidden="true"></span>Forest</a>
+        <a class="topbar__link site-link" href="/quiz/leeds-united/" style="--dot:#5a8ff5"><span class="site-link__dot" aria-hidden="true"></span>Leeds</a>
+        <a class="topbar__link site-link" href="/quiz/hull-city/" style="--dot:#f2a900"><span class="site-link__dot" aria-hidden="true"></span>Hull</a>
+        <a class="topbar__link site-link" href="/quiz/coventry-city/" style="--dot:#57b9e6"><span class="site-link__dot" aria-hidden="true"></span>Coventry</a>
+        <a class="topbar__link site-link" href="/quiz/sunderland/" style="--dot:#e32636"><span class="site-link__dot" aria-hidden="true"></span>Sunderland</a>
+        <a class="topbar__link site-link" href="/quiz/ipswich-town/" style="--dot:#3a75d6"><span class="site-link__dot" aria-hidden="true"></span>Ipswich</a>
+        <a class="topbar__link site-link" href="/quiz/west-ham-united/" style="--dot:#7f2c5a"><span class="site-link__dot" aria-hidden="true"></span>West Ham</a>
+        <a class="topbar__link site-link" href="/quiz/wolves/" style="--dot:#e0a526"><span class="site-link__dot" aria-hidden="true"></span>Wolves</a>
+        <a class="topbar__link site-link" href="/quiz/middlesbrough/" style="--dot:#e32636"><span class="site-link__dot" aria-hidden="true"></span>Middlesbrough</a>
+        <a class="topbar__link site-link" href="/quiz/west-bromwich-albion/" style="--dot:#1b3f8b"><span class="site-link__dot" aria-hidden="true"></span>West Brom</a>
+        <a class="topbar__link site-link" href="/quiz/stoke-city/" style="--dot:#e32636"><span class="site-link__dot" aria-hidden="true"></span>Stoke City</a>
+        <a class="topbar__link site-link" href="/quiz/birmingham-city/" style="--dot:#1d4ed8"><span class="site-link__dot" aria-hidden="true"></span>Birmingham</a>
+        <a class="topbar__link site-link" href="/quiz/southampton/" style="--dot:#d71920"><span class="site-link__dot" aria-hidden="true"></span>Southampton</a>
+        <a class="topbar__link site-link" href="/quiz/swansea-city/" style="--dot:#eaf0f2"><span class="site-link__dot" aria-hidden="true"></span>Swansea</a>
+        <a class="topbar__link site-link" href="/quiz/norwich-city/" style="--dot:#ffe14b"><span class="site-link__dot" aria-hidden="true"></span>Norwich</a>
+        <a class="topbar__link site-link" href="/quiz/sheffield-united/" style="--dot:#e32636"><span class="site-link__dot" aria-hidden="true"></span>Sheffield Utd</a>
+        <a class="topbar__link site-link" href="/quiz/qpr/" style="--dot:#1b4bb5"><span class="site-link__dot" aria-hidden="true"></span>QPR</a>
+        <a class="topbar__link site-link" href="/quiz/wrexham/" style="--dot:#e32636"><span class="site-link__dot" aria-hidden="true"></span>Wrexham</a>
+        <a class="topbar__link site-link" href="/quiz/bolton-wanderers/" style="--dot:#f4efe2"><span class="site-link__dot" aria-hidden="true"></span>Bolton</a>
+        <a class="topbar__link site-link" href="/quiz/portsmouth/" style="--dot:#2f6fd6"><span class="site-link__dot" aria-hidden="true"></span>Portsmouth</a>
+        <a class="topbar__link site-link" href="/quiz/blackburn-rovers/" style="--dot:#1b4bb5"><span class="site-link__dot" aria-hidden="true"></span>Blackburn</a>
+        <a class="topbar__link site-link" href="/quiz/cardiff-city/" style="--dot:#1b6fd6"><span class="site-link__dot" aria-hidden="true"></span>Cardiff</a>
+        <a class="topbar__link site-link" href="/quiz/charlton-athletic/" style="--dot:#e32636"><span class="site-link__dot" aria-hidden="true"></span>Charlton</a>
+        <a class="topbar__link site-link" href="/quiz/millwall/" style="--dot:#0b2f6b"><span class="site-link__dot" aria-hidden="true"></span>Millwall</a>
+        <a class="topbar__link site-link" href="/quiz/lincoln-city/" style="--dot:#e32636"><span class="site-link__dot" aria-hidden="true"></span>Lincoln City</a>
+        <a class="topbar__link site-link" href="/quiz/watford/" style="--dot:#ffe14b"><span class="site-link__dot" aria-hidden="true"></span>Watford</a>
+        <a class="topbar__link site-link" href="/quiz/derby-county/" style="--dot:#f4efe2"><span class="site-link__dot" aria-hidden="true"></span>Derby County</a>
+        <a class="topbar__link site-link" href="/quiz/bristol-city/" style="--dot:#e32636"><span class="site-link__dot" aria-hidden="true"></span>Bristol City</a>
+        <a class="topbar__link site-link" href="/quiz/burnley/" style="--dot:#7a1f3d"><span class="site-link__dot" aria-hidden="true"></span>Burnley</a>
+        <a class="topbar__link site-link" href="/quiz/preston-north-end/" style="--dot:#f4efe2"><span class="site-link__dot" aria-hidden="true"></span>Preston</a>
+        <a class="topbar__link site-link" href="/quiz/afc-wimbledon/" style="--dot:#1d3fbf"><span class="site-link__dot" aria-hidden="true"></span>AFC Wimbledon</a>
+        <a class="topbar__link site-link" href="/quiz/barnsley/" style="--dot:#d81e2c"><span class="site-link__dot" aria-hidden="true"></span>Barnsley</a>
+        <a class="topbar__link site-link" href="/quiz/blackpool/" style="--dot:#f5820b"><span class="site-link__dot" aria-hidden="true"></span>Blackpool</a>
+        <a class="topbar__link site-link is-current" href="/quiz/bradford-city/" style="--dot:#7a1c2e" aria-current="page"><span class="site-link__dot" aria-hidden="true"></span>Bradford City</a>
+        <a class="topbar__link site-link" href="/quiz/bromley/" style="--dot:#f2f0e8"><span class="site-link__dot" aria-hidden="true"></span>Bromley</a>
+        <a class="topbar__link site-link" href="/quiz/burton-albion/" style="--dot:#f5c400"><span class="site-link__dot" aria-hidden="true"></span>Burton</a>
+        <a class="topbar__link site-link" href="/quiz/cambridge-united/" style="--dot:#f2a516"><span class="site-link__dot" aria-hidden="true"></span>Cambridge</a>
+        <a class="topbar__link site-link" href="/quiz/doncaster-rovers/" style="--dot:#e21f2f"><span class="site-link__dot" aria-hidden="true"></span>Doncaster</a>
+        <a class="topbar__link site-link" href="/quiz/huddersfield-town/" style="--dot:#1767d2"><span class="site-link__dot" aria-hidden="true"></span>Huddersfield</a>
+        <a class="topbar__link site-link" href="/quiz/leicester-city/" style="--dot:#0d47a6"><span class="site-link__dot" aria-hidden="true"></span>Leicester</a>
+        <a class="topbar__link site-link" href="/quiz/leyton-orient/" style="--dot:#d6202c"><span class="site-link__dot" aria-hidden="true"></span>Leyton Orient</a>
+        <a class="topbar__link site-link" href="/quiz/luton-town/" style="--dot:#f26a1b"><span class="site-link__dot" aria-hidden="true"></span>Luton</a>
+        <a class="topbar__link site-link" href="/quiz/mansfield-town/" style="--dot:#f2b21b"><span class="site-link__dot" aria-hidden="true"></span>Mansfield</a>
+        <a class="topbar__link site-link" href="/quiz/milton-keynes-dons/" style="--dot:#e2232f"><span class="site-link__dot" aria-hidden="true"></span>MK Dons</a>
+        <a class="topbar__link site-link" href="/quiz/notts-county/" style="--dot:#f3f1ea"><span class="site-link__dot" aria-hidden="true"></span>Notts County</a>
+        <a class="topbar__link site-link" href="/quiz/oxford-united/" style="--dot:#f5c518"><span class="site-link__dot" aria-hidden="true"></span>Oxford</a>
+        <a class="topbar__link site-link" href="/quiz/peterborough-united/" style="--dot:#0057b8"><span class="site-link__dot" aria-hidden="true"></span>Peterborough</a>
+        <a class="topbar__link site-link" href="/quiz/plymouth-argyle/" style="--dot:#0b6e3b"><span class="site-link__dot" aria-hidden="true"></span>Plymouth</a>
+        <a class="topbar__link site-link" href="/quiz/reading/" style="--dot:#1d5fbf"><span class="site-link__dot" aria-hidden="true"></span>Reading</a>
+        <a class="topbar__link site-link" href="/quiz/sheffield-wednesday/" style="--dot:#1b4f9e"><span class="site-link__dot" aria-hidden="true"></span>Sheffield Wed.</a>
+        <a class="topbar__link site-link" href="/quiz/stevenage/" style="--dot:#d7262f"><span class="site-link__dot" aria-hidden="true"></span>Stevenage</a>
+        <a class="topbar__link site-link" href="/quiz/stockport-county/" style="--dot:#1b3fa0"><span class="site-link__dot" aria-hidden="true"></span>Stockport</a>
+        <a class="topbar__link site-link" href="/quiz/wigan-athletic/" style="--dot:#1b4fd1"><span class="site-link__dot" aria-hidden="true"></span>Wigan</a>
+        <a class="topbar__link site-link" href="/quiz/wycombe-wanderers/" style="--dot:#2447a8"><span class="site-link__dot" aria-hidden="true"></span>Wycombe</a>
+        <a class="topbar__link site-link" href="/quiz/south-liverpool/" style="--dot:#e32636"><span class="site-link__dot" aria-hidden="true"></span>South Liverpool</a>
+        <a class="topbar__link site-link" href="/quiz/moorside-rangers/" style="--dot:#1f5bd8"><span class="site-link__dot" aria-hidden="true"></span>Moorside Rangers</a>
+        <a class="topbar__link site-link" href="/quiz/heaton-stannington/" style="--dot:#f3efe4"><span class="site-link__dot" aria-hidden="true"></span>Heaton Stannington</a>
+        <a class="topbar__link site-link" href="/quiz/barcelona/" style="--dot:#c81e3a"><span class="site-link__dot" aria-hidden="true"></span>Barcelona</a>
+        <a class="topbar__link site-link" href="/quiz/real-madrid/" style="--dot:#f3efe4"><span class="site-link__dot" aria-hidden="true"></span>Real Madrid</a>
+        <a class="topbar__link site-link" href="/quiz/atletico-madrid/" style="--dot:#cb3524"><span class="site-link__dot" aria-hidden="true"></span>Atlético Madrid</a>
+        <a class="topbar__link site-link" href="/quiz/sevilla/" style="--dot:#d81e2c"><span class="site-link__dot" aria-hidden="true"></span>Sevilla</a>
+        <a class="topbar__link site-link" href="/quiz/real-betis/" style="--dot:#169c53"><span class="site-link__dot" aria-hidden="true"></span>Real Betis</a>
+        <a class="topbar__link site-link" href="/quiz/sporting-cp/" style="--dot:#1f8a4c"><span class="site-link__dot" aria-hidden="true"></span>Sporting CP</a>
+        <a class="topbar__link site-link" href="/quiz/benfica/" style="--dot:#d81e2c"><span class="site-link__dot" aria-hidden="true"></span>Benfica</a>
+        <a class="topbar__link site-link" href="/quiz/porto/" style="--dot:#2b6fe0"><span class="site-link__dot" aria-hidden="true"></span>Porto</a>
+        <a class="topbar__link site-link" href="/quiz/psg/" style="--dot:#2b4ea8"><span class="site-link__dot" aria-hidden="true"></span>PSG</a>
+        <a class="topbar__link site-link" href="/quiz/marseille/" style="--dot:#2e8bd6"><span class="site-link__dot" aria-hidden="true"></span>Marseille</a>
+        <a class="topbar__link site-link" href="/quiz/nantes/" style="--dot:#f7d417"><span class="site-link__dot" aria-hidden="true"></span>Nantes</a>
+        <a class="topbar__link site-link" href="/quiz/ac-milan/" style="--dot:#c8102e"><span class="site-link__dot" aria-hidden="true"></span>AC Milan</a>
+        <a class="topbar__link site-link" href="/quiz/juventus/" style="--dot:#f3efe4"><span class="site-link__dot" aria-hidden="true"></span>Juventus</a>
+        <a class="topbar__link site-link" href="/quiz/napoli/" style="--dot:#49b6e8"><span class="site-link__dot" aria-hidden="true"></span>Napoli</a>
+        <a class="topbar__link site-link" href="/quiz/inter-milan/" style="--dot:#1f5fd6"><span class="site-link__dot" aria-hidden="true"></span>Inter Milan</a>
+        <a class="topbar__link site-link" href="/quiz/as-roma/" style="--dot:#b81f2c"><span class="site-link__dot" aria-hidden="true"></span>AS Roma</a>
+        <a class="topbar__link site-link" href="/quiz/bayern-munich/" style="--dot:#e32636"><span class="site-link__dot" aria-hidden="true"></span>Bayern Munich</a>
+        <a class="topbar__link site-link" href="/quiz/borussia-dortmund/" style="--dot:#f7d02c"><span class="site-link__dot" aria-hidden="true"></span>Dortmund</a>
+        <a class="topbar__link site-link" href="/quiz/bayer-leverkusen/" style="--dot:#e3222b"><span class="site-link__dot" aria-hidden="true"></span>Leverkusen</a>
+        <a class="topbar__link site-link" href="/quiz/ajax/" style="--dot:#d2122e"><span class="site-link__dot" aria-hidden="true"></span>Ajax</a>
+        <a class="topbar__link site-link" href="/quiz/psv-eindhoven/" style="--dot:#d62839"><span class="site-link__dot" aria-hidden="true"></span>PSV</a>
+        <a class="topbar__link site-link" href="/quiz/celtic/" style="--dot:#1a9e5c"><span class="site-link__dot" aria-hidden="true"></span>Celtic</a>
+        <a class="topbar__link site-link" href="/quiz/rangers/" style="--dot:#1f5fd6"><span class="site-link__dot" aria-hidden="true"></span>Rangers</a>
+      <p class="topbar__pill"><span class="star" aria-hidden="true">★</span> Unofficial quiz</p>
+    </nav>
+    <a class="lang-switch" href="/es/quiz/bradford-city/" hreflang="es" lang="es" aria-label="View the site in Spanish" title="View the site in Spanish"><svg class="lang-switch__flag" viewBox="0 0 24 16" aria-hidden="true" focusable="false"><rect width="24" height="16" fill="#aa151b"/><rect y="4" width="24" height="8" fill="#f1bf00"/><path d="M6.4 5.3h2.2v5.4H6.4z" fill="#aa151b"/><path d="M4.5 6.3h6v1.5h-6zM4.5 8.2h6v1.5h-6z" fill="#aa151b"/></svg><span>Español</span></a>
+  </header>
+
+  <main id="main">
+    <!-- ============================ QUIZ HOME ============================ -->
+    <section class="screen screen--home" id="screen-home" aria-labelledby="home-title">
+      <div class="hero">
+        <div class="hero__copy">
+          <p class="kicker">Since 1903 · 53 questions</p>
+          <h1 class="hero__title" id="home-title">
+            <span>The ultimate quiz</span>
+            <span class="hero__title-accent">for Bradford City</span>
+          </h1>
+          <p class="hero__lead">From 1903 to today: <strong>53 questions</strong> to find out if you really know Bradford City. Play solo, in a duel, with 3 or 4 mates in Multi, or open an online room and play from your own phones.</p>
+          <ul class="hero__stats" aria-label="Quiz in numbers">
+            <li><strong>1</strong><span>FA Cups</span></li>
+            <li><strong>1903</strong><span>Founded</span></li>
+            <li><strong>53</strong><span>questions</span></li>
+            <li><strong>4</strong><span>game modes</span></li>
+          </ul>
+          <p class="hero__scribble">City till I die!</p>
+        </div>
+
+        <div class="hero__side">
+          <figure class="poster">
+            <div class="poster__frame">
+              <img src="/assets/img/quizzes/bradford-city.jpg" alt="Retro poster of a football and a claret-and-amber scarf in front of Bradford City's Valley Parade stadium at dusk, with the town hall clock tower and a mill chimney on the skyline" width="1184" height="880" fetchpriority="high" decoding="async">
+            </div>
+            <figcaption class="poster__tag">100% claret &amp; amber</figcaption>
+            <span class="poster__stamp"><span class="star" aria-hidden="true">★</span> EST. 1903 · 1 FA CUP</span>
+          </figure>
+
+          <div class="console" id="console" data-mode="solo">
+            <div class="console__top">
+              <div>
+                <p class="console__kicker">Match sheet</p>
+                <h2 class="console__title">Choose your format</h2>
+              </div>
+              <span class="console__badge" aria-hidden="true">53 Q</span>
+            </div>
+
+            <fieldset class="modes">
+              <legend class="visually-hidden">Game mode</legend>
+              <label class="mode"><input type="radio" name="mode" value="solo" checked><span>Solo</span></label>
+              <label class="mode"><input type="radio" name="mode" value="duel"><span>Duel</span></label>
+              <label class="mode"><input type="radio" name="mode" value="multi"><span>Multi</span></label>
+              <label class="mode"><input type="radio" name="mode" value="online"><span>Online</span></label>
+            </fieldset>
+
+            <p class="mode-hint" id="mode-hint">Solo run. Your score can go in the hall of fame.</p>
+
+            <form class="setup" id="setup-form" novalidate>
+              <fieldset class="formulas">
+                <legend class="visually-hidden">Quiz format</legend>
+              <label class="formula">
+                <input type="radio" name="formula" value="warmup" checked>
+                <span class="formula__body">
+                  <span class="formula__top">
+                    <span class="formula__index">01</span>
+                    <span class="formula__dots" aria-hidden="true"><i class="is-on"></i><i></i><i></i></span>
+                  </span>
+                  <span class="formula__name">Warm-up</span>
+                  <span class="formula__meta">8 questions · 25 s</span>
+                  <span class="formula__duel" data-split="warmup"></span>
+                </span>
+              </label>
+              <label class="formula">
+                <input type="radio" name="formula" value="starter">
+                <span class="formula__body">
+                  <span class="formula__top">
+                    <span class="formula__index">02</span>
+                    <span class="formula__dots" aria-hidden="true"><i class="is-on"></i><i class="is-on"></i><i></i></span>
+                  </span>
+                  <span class="formula__name">Starter</span>
+                  <span class="formula__meta">10 questions · 20 s</span>
+                  <span class="formula__duel" data-split="starter"></span>
+                </span>
+              </label>
+              <label class="formula">
+                <input type="radio" name="formula" value="legend">
+                <span class="formula__body">
+                  <span class="formula__top">
+                    <span class="formula__index">03</span>
+                    <span class="formula__dots" aria-hidden="true"><i class="is-on"></i><i class="is-on"></i><i class="is-on"></i></span>
+                  </span>
+                  <span class="formula__name">Legend</span>
+                  <span class="formula__meta">12 questions · 15 s</span>
+                  <span class="formula__duel" data-split="legend"></span>
+                </span>
+              </label>
+              <label class="formula">
+                <input type="radio" name="formula" value="marathon">
+                <span class="formula__body">
+                  <span class="formula__top">
+                    <span class="formula__index">04</span>
+                    <span class="formula__dots" aria-hidden="true"><i class="is-on"></i><i class="is-on"></i><i class="is-on"></i></span>
+                  </span>
+                  <span class="formula__name">Marathon</span>
+                  <span class="formula__meta">30 questions · 20 s</span>
+                  <span class="formula__duel" data-split="marathon"></span>
+                </span>
+              </label>
+              </fieldset>
+
+              <div class="online-setup" id="online-setup">
+                <fieldset class="online-action">
+                  <legend class="visually-hidden">Online action</legend>
+                  <label class="online-choice">
+                    <input type="radio" name="onlineAction" value="create" checked>
+                    <span>Create a room</span>
+                  </label>
+                  <label class="online-choice">
+                    <input type="radio" name="onlineAction" value="join">
+                    <span>Join a room</span>
+                  </label>
+                </fieldset>
+                <label class="field online-code">
+                  <span class="field__label">Room code</span>
+                  <input type="text" id="input-online-code" name="onlineCode" maxlength="4" placeholder="e.g. K7M2" autocomplete="off" autocapitalize="characters" spellcheck="false">
+                </label>
+                <p class="online-error" id="online-error" role="alert" hidden></p>
+              </div>
+
+              <div class="multi-setup">
+                <span class="multi-setup__label">Number of players</span>
+                <fieldset class="count-toggle">
+                  <legend class="visually-hidden">Number of players</legend>
+                  <label class="count"><input type="radio" name="playerCount" value="3"><span>3</span></label>
+                  <label class="count"><input type="radio" name="playerCount" value="4" checked><span>4</span></label>
+                </fieldset>
+              </div>
+
+              <div class="fields">
+                <label class="field" data-field="p1">
+                  <span class="field__label" data-label-for="p1">Your nickname</span>
+                  <input type="text" id="input-p1" name="player1" maxlength="16" placeholder="e.g. Alex" autocomplete="off" autocapitalize="words" spellcheck="false">
+                </label>
+                <label class="field" data-field="p2">
+                  <span class="field__label" data-label-for="p2">Player 2</span>
+                  <input type="text" id="input-p2" name="player2" maxlength="16" placeholder="e.g. Sam" autocomplete="off" autocapitalize="words" spellcheck="false">
+                </label>
+                <label class="field" data-field="p3">
+                  <span class="field__label" data-label-for="p3">Player 3</span>
+                  <input type="text" id="input-p3" name="player3" maxlength="16" placeholder="e.g. Jordan" autocomplete="off" autocapitalize="words" spellcheck="false">
+                </label>
+                <label class="field" data-field="p4">
+                  <span class="field__label" data-label-for="p4">Player 4</span>
+                  <input type="text" id="input-p4" name="player4" maxlength="16" placeholder="e.g. Casey" autocomplete="off" autocapitalize="words" spellcheck="false">
+                </label>
+              </div>
+
+              <p class="setup-error" id="setup-error" role="alert" hidden></p>
+
+              <p class="rules" id="rules"><strong>100 pts</strong> per correct answer, plus up to <strong>+50 pts</strong> speed bonus. The top five solo scores go in the hall of fame.</p>
+
+              <button class="btn btn--primary btn--xl btn--block" id="start-btn" type="submit">
+                <span id="start-label">Kick-off</span>
+                <svg class="btn__arrow" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M5 12h13M12 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </button>
+              <p class="console__foot" id="console-foot">No account, no ads. Just Bradford City.</p>
+            </form>
+          </div>
+        </div>
+      </div>
+
+      <section class="wall" aria-labelledby="wall-title">
+        <div class="wall__head">
+          <div>
+            <p class="kicker">Hall of fame</p>
+            <h2 class="wall__title" id="wall-title">The <em>Bradford City</em> hall of fame</h2>
+          </div>
+          <div class="wall__intro">
+            <p>The five best solo scores, saved on this device. Enter your name, then challenge your friends.</p>
+            <button class="wall__clear" id="wall-clear" type="button">Clear list</button>
+          </div>
+        </div>
+        <ol class="wall__list" id="hall-list"></ol>
+      </section>
+
+      <section class="more" aria-labelledby="more-title">
+        <div class="more__head">
+          <div>
+            <p class="kicker">More quizzes</p>
+            <h2 class="more__title" id="more-title">Keep the ball rolling</h2>
+          </div>
+          <a class="more__all" href="/">See all 95 quizzes <svg class="more__arrow" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M5 12h13M12 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        </div>
+        <div class="more__grid">
+          <a class="mini-card" href="/quiz/afc-wimbledon/" style="--c-primary:#1d3fbf;--c-hi:#ffd86b;--c-on:#ffffff">
+            <span class="mini-card__media"><img src="/assets/img/quizzes/afc-wimbledon.jpg" alt="" width="1184" height="880" loading="lazy" decoding="async"></span>
+            <span class="mini-card__body">
+              <span class="mini-card__kicker">AFC Wimbledon</span>
+              <span class="mini-card__title">The ultimate AFC Wimbledon quiz</span>
+              <span class="mini-card__link">Play <svg class="mini-card__arrow" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M5 12h13M12 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+            </span>
+          </a>
+          <a class="mini-card" href="/quiz/barnsley/" style="--c-primary:#d81e2c;--c-hi:#ffb3a8;--c-on:#ffffff">
+            <span class="mini-card__media"><img src="/assets/img/quizzes/barnsley.jpg" alt="" width="1184" height="880" loading="lazy" decoding="async"></span>
+            <span class="mini-card__body">
+              <span class="mini-card__kicker">Barnsley</span>
+              <span class="mini-card__title">The ultimate Barnsley quiz</span>
+              <span class="mini-card__link">Play <svg class="mini-card__arrow" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M5 12h13M12 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+            </span>
+          </a>
+          <a class="mini-card" href="/quiz/blackpool/" style="--c-primary:#f5820b;--c-hi:#ffd0a0;--c-on:#1a1206">
+            <span class="mini-card__media"><img src="/assets/img/quizzes/blackpool.jpg" alt="" width="1184" height="880" loading="lazy" decoding="async"></span>
+            <span class="mini-card__body">
+              <span class="mini-card__kicker">Blackpool</span>
+              <span class="mini-card__title">The ultimate Blackpool quiz</span>
+              <span class="mini-card__link">Play <svg class="mini-card__arrow" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M5 12h13M12 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+            </span>
+          </a>
+        </div>
+      </section>
+    </section>
+
+    <!-- ============================ LOBBY / PASS THE PHONE ============================ -->
+    <section class="screen screen--lobby" id="screen-lobby" hidden aria-labelledby="lobby-title">
+      <div class="pass">
+        <div class="pass__crest"><img src="/assets/img/crest-logo.jpg" alt="" width="1024" height="1024"></div>
+        <p class="kicker" id="lobby-kicker">Pass the phone</p>
+        <h1 class="pass__title" id="lobby-title" tabindex="-1">Your turn</h1>
+        <p class="pass__text" id="lobby-text"></p>
+        <div class="pass__room" id="lobby-room" hidden>
+          <span class="pass__room-label">Room code</span>
+          <strong class="pass__room-code" id="lobby-code">----</strong>
+          <div class="pass__room-actions">
+            <button class="btn btn--ghost btn--small" id="lobby-copy" type="button">Copy code</button>
+            <button class="btn btn--primary btn--small" id="lobby-share" type="button">Share link</button>
+          </div>
+        </div>
+        <div class="pass__tokens" id="lobby-tokens"></div>
+        <p class="pass__status" id="lobby-status" role="status" aria-live="polite" hidden></p>
+        <button class="btn btn--primary btn--xl" id="lobby-ready" type="button">I'm ready <svg class="btn__arrow" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M5 12h13M12 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+        <button class="btn btn--primary btn--xl" id="lobby-start" type="button" hidden>Start the game <svg class="btn__arrow" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M5 12h13M12 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+        <button class="pass__quit" id="lobby-quit" type="button">Back to match sheet</button>
+      </div>
+    </section>
+
+    <!-- ============================ QUIZ ============================ -->
+    <section class="screen screen--quiz" id="screen-quiz" hidden aria-labelledby="q-question">
+      <div class="quiz">
+        <div class="quiz__top">
+          <div class="quiz__meta">
+            <div class="quiz__meta-row">
+              <span class="quiz__brand">Bradford City quiz</span>
+              <span class="quiz__sep" aria-hidden="true">·</span>
+              <span id="q-formula-label">Warm-up · 25 s</span>
+            </div>
+            <div class="progress-track" id="progress-track" role="progressbar" aria-label="Quiz progress" aria-valuemin="0" aria-valuemax="8" aria-valuenow="0">
+              <div class="progress-track__fill" id="progress-fill"></div>
+            </div>
+          </div>
+          <div class="timer" id="timer" role="timer" aria-label="Time left">
+            <svg class="timer__ring" viewBox="0 0 48 48" aria-hidden="true">
+              <circle class="timer__bg" cx="24" cy="24" r="20"></circle>
+              <circle class="timer__fg" id="timer-circle" cx="24" cy="24" r="20"></circle>
+            </svg>
+            <span class="timer__num" id="timer-num">25</span>
+          </div>
+        </div>
+
+        <div class="scorebar" id="scorebar"></div>
+
+        <article class="qcard" id="qcard" aria-label="Question">
+          <header class="qcard__head">
+            <div class="qcard__meta">
+              <span class="chip chip--theme" id="q-theme"></span>
+              <span class="chip chip--diff" id="q-diff"></span>
+              <span class="chip chip--turn" id="q-turn" hidden></span>
+            </div>
+            <span class="qcard__count" id="q-counter">Question 1 / 8</span>
+          </header>
+          <h2 class="qcard__question" id="q-question" tabindex="-1"></h2>
+          <div class="answers" id="answers"></div>
+          <div class="feedback" id="feedback" hidden>
+            <div class="feedback__head">
+              <span class="feedback__icon" id="feedback-icon" aria-hidden="true"></span>
+              <div class="feedback__text">
+                <p class="feedback__title" id="feedback-title"></p>
+                <p class="feedback__sub" id="feedback-sub"></p>
+              </div>
+              <span class="feedback__pts" id="feedback-pts"></span>
+            </div>
+            <p class="feedback__exp" id="feedback-exp"></p>
+            <button class="btn btn--ink" id="next-btn" type="button">
+              <span id="next-label">Next question</span>
+              <svg class="btn__arrow" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M5 12h13M12 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+          </div>
+        </article>
+
+        <p class="quiz__hint">Keyboard tip: press 1–4 (or A–D) to answer, Enter to continue.</p>
+      </div>
+    </section>
+
+    <!-- ============================ RESULT ============================ -->
+    <section class="screen screen--result" id="screen-result" hidden aria-labelledby="result-title">
+      <div class="result" id="result-content"></div>
+      <canvas class="confetti" id="confetti" aria-hidden="true"></canvas>
+    </section>
+  </main>
+
+  
+  <footer class="footer">
+    <p>Three Lions Quiz — an unofficial quiz made by fans, not linked to Bradford City AFC.</p>
+    <p class="footer__hand">Made with love in England.</p>
+  </footer>
+  <p class="visually-hidden" id="a11y-live" aria-live="polite"></p>
+</body>
+</html>

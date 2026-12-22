@@ -1,15 +1,15 @@
 # Three Lions Quiz
 
-A football quiz site with an England-inspired look: 71 quizzes, 3734
+A football quiz site with an England-inspired look: 95 quizzes, 5006
 questions, four formats and four game modes. The site is available in English
-and in Spanish (all 71 quizzes and the whole interface are translated). All twenty Premier League clubs,
-all twenty-four Championship clubs, the three amateur clubs (South Liverpool,
+and in Spanish (all 95 quizzes and the whole interface are translated). All twenty Premier League clubs,
+all twenty-four Championship clubs, all twenty-four League One clubs, the three amateur clubs (South Liverpool,
 Moorside Rangers and Heaton Stannington) and the twenty-three European clubs from
 seven countries have 53 questions; the England quiz has 24.
 
 ## What is inside
 
-  - `/` — English hub page with tabs for Premier League, Championship, Amateur Club, Europe and Three Lions. The Europe tab has one sub-tab per country (Spain, Portugal, France, Italy, Germany, Netherlands, Scotland).
+  - `/` — English hub page with tabs for Premier League, Championship, League One, Amateur Club, Europe and Three Lions. The Europe tab has one sub-tab per country (Spain, Portugal, France, Italy, Germany, Netherlands, Scotland).
 - `/es/` — Spanish hub page (same tabs and countries). A flag button in the top bar switches between English and Spanish on the hub and on every quiz page.
 - `/quiz/<slug>/` — one playable quiz per club or competition (English).
 - `/es/quiz/<slug>/` — the Spanish version of each quiz.

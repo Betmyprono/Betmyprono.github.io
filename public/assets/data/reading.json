@@ -1,0 +1,694 @@
+{
+  "id": "reading",
+  "questions": [
+    {
+      "theme": "Club Identity",
+      "level": 1,
+      "q": "Which stadium is Reading's home ground?",
+      "options": [
+        "Select Car Leasing Stadium",
+        "Elm Park",
+        "Deepdale",
+        "Home Park"
+      ],
+      "answer": 0,
+      "fact": "Reading moved into the Madejski Stadium in 1998. The ground was renamed the Select Car Leasing Stadium in 2021."
+    },
+    {
+      "theme": "Club Identity",
+      "level": 1,
+      "q": "What is Reading's nickname?",
+      "options": [
+        "The Pilgrims",
+        "The Royals",
+        "The Biscuitmen",
+        "The Posh"
+      ],
+      "answer": 1,
+      "fact": "Reading are nicknamed The Royals after the Royal County of Berkshire. They were once known as The Biscuitmen after the town's biscuit factory."
+    },
+    {
+      "theme": "Club Identity",
+      "level": 1,
+      "q": "What are Reading's traditional home colours?",
+      "options": [
+        "Claret and blue",
+        "Green and white",
+        "Blue and white hoops",
+        "Red and white stripes"
+      ],
+      "answer": 2,
+      "fact": "Reading have long worn blue and white hoops, the colours of the club's crest."
+    },
+    {
+      "theme": "Records & Origins",
+      "level": 1,
+      "q": "In which year was Reading founded?",
+      "options": [
+        "1886",
+        "1895",
+        "1920",
+        "1871"
+      ],
+      "answer": 3,
+      "fact": "Reading Football Club was formed on Christmas Day 1871 at the Bridge Street Rooms in the town."
+    },
+    {
+      "theme": "Club Identity",
+      "level": 1,
+      "q": "In which county is Reading?",
+      "options": [
+        "Berkshire",
+        "Hampshire",
+        "Surrey",
+        "Oxfordshire"
+      ],
+      "answer": 0,
+      "fact": "Reading is the largest town in Berkshire, the Royal County of Berkshire."
+    },
+    {
+      "theme": "Club Identity",
+      "level": 1,
+      "q": "Which biscuit company gave Reading their old nickname The Biscuitmen?",
+      "options": [
+        "Fox's",
+        "Huntley & Palmers",
+        "McVitie's",
+        "Crawford's"
+      ],
+      "answer": 1,
+      "fact": "Huntley & Palmers had a huge biscuit factory in Reading, and the club's old nickname The Biscuitmen came from it."
+    },
+    {
+      "theme": "Stadium & Fans",
+      "level": 1,
+      "q": "What was the name of Reading's ground for 102 years between 1896 and 1998?",
+      "options": [
+        "Caversham",
+        "Bearwood Park",
+        "Elm Park",
+        "Coley Park"
+      ],
+      "answer": 2,
+      "fact": "Reading played at Elm Park from 1896 until 1998, when the club moved to the Madejski Stadium."
+    },
+    {
+      "theme": "Club History",
+      "level": 1,
+      "q": "In which year did Reading move into their current stadium?",
+      "options": [
+        "1996",
+        "2001",
+        "2004",
+        "1998"
+      ],
+      "answer": 3,
+      "fact": "The Madejski Stadium opened on 22 August 1998 with a 3-0 win over Luton Town."
+    },
+    {
+      "theme": "Club History",
+      "level": 1,
+      "q": "What is Reading's highest league finish, achieved in 2006-07?",
+      "options": [
+        "8th in the Premier League",
+        "6th in the Premier League",
+        "10th in the Premier League",
+        "4th in the Premier League"
+      ],
+      "answer": 0,
+      "fact": "Reading finished eighth with 55 points in 2006-07, their first season in the Premier League."
+    },
+    {
+      "theme": "Honours",
+      "level": 1,
+      "q": "Which manager led Reading to the 2005-06 Championship title?",
+      "options": [
+        "Brendan Rodgers",
+        "Steve Coppell",
+        "Alan Pardew",
+        "Brian McDermott"
+      ],
+      "answer": 1,
+      "fact": "Steve Coppell managed Reading from 2003 to 2009 and led them to the Championship title in 2005-06."
+    },
+    {
+      "theme": "Honours",
+      "level": 1,
+      "q": "How many points did Reading set a record with in the 2005-06 Championship?",
+      "options": [
+        "98",
+        "105",
+        "106",
+        "100"
+      ],
+      "answer": 2,
+      "fact": "Reading collected 106 points in 2005-06, a record for a professional league season in England at the time."
+    },
+    {
+      "theme": "Honours",
+      "level": 1,
+      "q": "Which trophy did Reading win at Wembley in 1988?",
+      "options": [
+        "FA Cup",
+        "League Cup",
+        "EFL Trophy",
+        "Simod Cup"
+      ],
+      "answer": 3,
+      "fact": "Reading won the 1987-88 Simod Cup, also called the Full Members Cup, beating Luton Town at Wembley."
+    },
+    {
+      "theme": "Cup Glory",
+      "level": 1,
+      "q": "Which club beat Reading 2-1 after extra time in the 2015 FA Cup semi-final at Wembley?",
+      "options": [
+        "Arsenal",
+        "Aston Villa",
+        "Liverpool",
+        "Chelsea"
+      ],
+      "answer": 0,
+      "fact": "Arsenal beat Reading 2-1 after extra time at Wembley in the 2014-15 FA Cup semi-final."
+    },
+    {
+      "theme": "Stadium & Fans",
+      "level": 1,
+      "q": "Which stand at Reading's stadium is named after the club's former chairman?",
+      "options": [
+        "Maiwand Stand",
+        "Sir John Madejski Stand",
+        "Steve Coppell Stand",
+        "Robin Friday Stand"
+      ],
+      "answer": 1,
+      "fact": "In 2021 the East Stand was renamed the Sir John Madejski Stand in honour of the former chairman."
+    },
+    {
+      "theme": "Club Identity",
+      "level": 1,
+      "q": "Which animal appears on Reading's crest alongside a crown?",
+      "options": [
+        "Owl",
+        "Stag",
+        "Lion",
+        "Eagle"
+      ],
+      "answer": 2,
+      "fact": "Reading's crest includes the Maiwand Lion, a famous Reading statue, and a crown for the Royal County of Berkshire."
+    },
+    {
+      "theme": "Club History",
+      "level": 2,
+      "q": "Which chairman had the stadium named after him when it opened in 1998?",
+      "options": [
+        "Dai Yongge",
+        "Rob Couhig",
+        "Tommy Burns",
+        "Sir John Madejski"
+      ],
+      "answer": 3,
+      "fact": "Sir John Madejski became Reading chairman in 1990 and the new stadium was named in his honour in 1998."
+    },
+    {
+      "theme": "Club History",
+      "level": 2,
+      "q": "Which future West Ham and Newcastle manager left Reading in September 2003?",
+      "options": [
+        "Alan Pardew",
+        "Steve Coppell",
+        "Brian McDermott",
+        "Brendan Rodgers"
+      ],
+      "answer": 0,
+      "fact": "Alan Pardew managed Reading from 1999 to 2003 before joining West Ham United."
+    },
+    {
+      "theme": "Club History",
+      "level": 2,
+      "q": "In which year did Reading first win promotion to the Premier League?",
+      "options": [
+        "2012",
+        "2006",
+        "2002",
+        "1995"
+      ],
+      "answer": 1,
+      "fact": "Reading won the Championship in 2005-06 to reach the top flight for the first time in their history."
+    },
+    {
+      "theme": "Club History",
+      "level": 2,
+      "q": "Which club beat Reading 2-1 after extra time in the 1995 First Division play-off final at Wembley?",
+      "options": [
+        "Sunderland",
+        "Crystal Palace",
+        "Bolton Wanderers",
+        "Leicester City"
+      ],
+      "answer": 2,
+      "fact": "Bolton Wanderers beat Reading 2-1 after extra time at Wembley in the 1995 First Division play-off final."
+    },
+    {
+      "theme": "Club History",
+      "level": 2,
+      "q": "Which club knocked Reading out in the 2009 Championship play-off semi-final, hours before Steve Coppell resigned?",
+      "options": [
+        "Sheffield United",
+        "Birmingham City",
+        "Preston North End",
+        "Burnley"
+      ],
+      "answer": 3,
+      "fact": "Burnley beat Reading in the 2009 play-off semi-final, and Steve Coppell resigned hours after the second leg."
+    },
+    {
+      "theme": "Club History",
+      "level": 2,
+      "q": "Which future Liverpool manager was appointed Reading boss in June 2009?",
+      "options": [
+        "Brendan Rodgers",
+        "Steve Coppell",
+        "Brian McDermott",
+        "Nigel Adkins"
+      ],
+      "answer": 0,
+      "fact": "Brendan Rodgers managed Reading from June to December 2009 and later went on to manage Liverpool."
+    },
+    {
+      "theme": "Club History",
+      "level": 2,
+      "q": "Which manager led Reading to the 2011-12 Championship title and promotion to the Premier League?",
+      "options": [
+        "Steve Coppell",
+        "Brian McDermott",
+        "Brendan Rodgers",
+        "Jaap Stam"
+      ],
+      "answer": 1,
+      "fact": "Brian McDermott took over in December 2009 and won the Championship title in 2011-12."
+    },
+    {
+      "theme": "Club History",
+      "level": 2,
+      "q": "Which former Manchester United and Netherlands defender managed Reading to the 2017 play-off final?",
+      "options": [
+        "Paul Clement",
+        "José Gomes",
+        "Jaap Stam",
+        "Nigel Adkins"
+      ],
+      "answer": 2,
+      "fact": "Jaap Stam managed Reading from 2016 to 2018 and led the club to the 2016-17 Championship play-off final."
+    },
+    {
+      "theme": "Club History",
+      "level": 2,
+      "q": "Which club beat Reading on penalties in the 2017 Championship play-off final?",
+      "options": [
+        "Fulham",
+        "Aston Villa",
+        "Middlesbrough",
+        "Huddersfield Town"
+      ],
+      "answer": 3,
+      "fact": "The 2017 final finished 0-0 after extra time and Huddersfield Town won the shoot-out 4-3."
+    },
+    {
+      "theme": "Legends",
+      "level": 2,
+      "q": "Which Irish striker scored 13 Premier League goals in Reading's first top-flight season, 2006-07?",
+      "options": [
+        "Kevin Doyle",
+        "Shane Long",
+        "Leroy Lita",
+        "Dave Kitson"
+      ],
+      "answer": 0,
+      "fact": "Kevin Doyle was Reading's top league scorer in 2006-07 with 13 goals in the Premier League."
+    },
+    {
+      "theme": "Legends",
+      "level": 2,
+      "q": "Which American goalkeeper was Reading's first choice in the 2006-07 Premier League season?",
+      "options": [
+        "Ali Al-Habsi",
+        "Marcus Hahnemann",
+        "Adam Federici",
+        "Alex McCarthy"
+      ],
+      "answer": 1,
+      "fact": "Marcus Hahnemann played every league match for Reading in 2006-07 and was part of the USA squad at the 2006 World Cup."
+    },
+    {
+      "theme": "Legends",
+      "level": 2,
+      "q": "Which academy graduate joined Crystal Palace from Reading in 2021 before moving on to Bayern Munich?",
+      "options": [
+        "Ovie Ejaria",
+        "Danny Loader",
+        "Michael Olise",
+        "John Swift"
+      ],
+      "answer": 2,
+      "fact": "Michael Olise came through the Reading academy and joined Crystal Palace in 2021 before moving to Bayern Munich in 2024."
+    },
+    {
+      "theme": "Legends",
+      "level": 2,
+      "q": "Which striker scored 41 goals in 1983-84 and is Reading's record goalscorer?",
+      "options": [
+        "Ronnie Blackman",
+        "Jamie Cureton",
+        "Kevin Doyle",
+        "Trevor Senior"
+      ],
+      "answer": 3,
+      "fact": "Trevor Senior scored 41 goals in 1983-84, the most by a Reading player in a single season."
+    },
+    {
+      "theme": "Legends",
+      "level": 2,
+      "q": "Who was voted Reading's Player of the Millennium by supporters in 1999?",
+      "options": [
+        "Robin Friday",
+        "Trevor Senior",
+        "Steve Death",
+        "Shaka Hislop"
+      ],
+      "answer": 0,
+      "fact": "Robin Friday, the maverick forward who played for Reading from 1974 to 1976, topped the supporters' Player of the Millennium poll in 1999."
+    },
+    {
+      "theme": "Records & Origins",
+      "level": 2,
+      "q": "Which goalkeeper made 537 appearances for Reading between 1969 and 1982?",
+      "options": [
+        "Martin Hicks",
+        "Steve Death",
+        "Shaka Hislop",
+        "Marcus Hahnemann"
+      ],
+      "answer": 1,
+      "fact": "Steve Death made 537 appearances for Reading and kept 26 clean sheets in the 1978-79 season."
+    },
+    {
+      "theme": "Records & Origins",
+      "level": 2,
+      "q": "Which defender made a club-record 603 appearances for Reading between 1978 and 1991?",
+      "options": [
+        "Steve Death",
+        "Michael Gilkes",
+        "Martin Hicks",
+        "Dick Spiers"
+      ],
+      "answer": 2,
+      "fact": "Martin Hicks made 603 appearances in all competitions for Reading, including 500 league games."
+    },
+    {
+      "theme": "Club History",
+      "level": 2,
+      "q": "Reading lost 7-4 to which club in September 2007 in a record Premier League goal-fest?",
+      "options": [
+        "Tottenham Hotspur",
+        "Arsenal",
+        "Manchester United",
+        "Portsmouth"
+      ],
+      "answer": 3,
+      "fact": "Portsmouth beat Reading 7-4 on 29 September 2007. Reading also lost 6-4 to Tottenham Hotspur later that season."
+    },
+    {
+      "theme": "Honours",
+      "level": 2,
+      "q": "In which season did Reading finish runners-up in the third tier and return to the second tier under Alan Pardew?",
+      "options": [
+        "2001-02",
+        "1993-94",
+        "2005-06",
+        "2011-12"
+      ],
+      "answer": 0,
+      "fact": "Reading finished second in Division Two in 2001-02 and returned to Division One."
+    },
+    {
+      "theme": "Club History",
+      "level": 2,
+      "q": "Which former owner sold Reading to Redwood Holdings in May 2025?",
+      "options": [
+        "Todd Trosclair",
+        "Dai Yongge",
+        "Sir John Madejski",
+        "Rob Couhig"
+      ],
+      "answer": 1,
+      "fact": "Dai Yongge had been majority owner since 2017. Redwood Holdings, owned by Rob Couhig and Todd Trosclair, completed its takeover on 14 May 2025."
+    },
+    {
+      "theme": "Cup Glory",
+      "level": 2,
+      "q": "Which manager led Reading to the 2014-15 FA Cup semi-final?",
+      "options": [
+        "Nigel Adkins",
+        "Paul Ince",
+        "Steve Clarke",
+        "Jaap Stam"
+      ],
+      "answer": 2,
+      "fact": "Steve Clarke took charge in December 2014 and led Reading to the FA Cup semi-final at Wembley in 2015."
+    },
+    {
+      "theme": "Records & Origins",
+      "level": 3,
+      "q": "Who holds Reading's record for most league goals, with 158 between 1947 and 1954?",
+      "options": [
+        "Trevor Senior",
+        "Jimmy Wheeler",
+        "Jamie Cureton",
+        "Ronnie Blackman"
+      ],
+      "answer": 3,
+      "fact": "Ronnie Blackman scored 158 league goals for Reading, including 39 in the 1951-52 Division Three South season."
+    },
+    {
+      "theme": "Records & Origins",
+      "level": 3,
+      "q": "In which season did Reading win their first 13 league games, a record start in English football?",
+      "options": [
+        "1985-86",
+        "2005-06",
+        "1978-79",
+        "1993-94"
+      ],
+      "answer": 0,
+      "fact": "Reading won their first 13 league games of the 1985-86 Third Division season, a record at the time."
+    },
+    {
+      "theme": "Records & Origins",
+      "level": 3,
+      "q": "Who founded Reading Football Club in 1871?",
+      "options": [
+        "Charles Dickens",
+        "Joseph Edward Sydenham",
+        "Sir John Madejski",
+        "Alan Pardew"
+      ],
+      "answer": 1,
+      "fact": "Reading Football Club was formed on 25 December 1871 by Joseph Edward Sydenham and other local men at the Bridge Street Rooms."
+    },
+    {
+      "theme": "Cup Glory",
+      "level": 3,
+      "q": "Which club did Reading beat in the 1988 Simod Cup final at Wembley?",
+      "options": [
+        "Coventry City",
+        "Wimbledon",
+        "Luton Town",
+        "Oxford United"
+      ],
+      "answer": 2,
+      "fact": "Reading beat Luton Town at Wembley to win the 1988 Simod Cup, also known as the Full Members Cup."
+    },
+    {
+      "theme": "Records & Origins",
+      "level": 3,
+      "q": "What was Reading's record attendance at Elm Park, set in 1927 against Brentford?",
+      "options": [
+        "24,184",
+        "43,596",
+        "30,096",
+        "33,042"
+      ],
+      "answer": 3,
+      "fact": "A crowd of 33,042 watched Reading beat Brentford 1-0 at Elm Park in 1927, the ground's record attendance."
+    },
+    {
+      "theme": "Records & Origins",
+      "level": 3,
+      "q": "What is the record attendance at Reading's current stadium, set against Everton in November 2012?",
+      "options": [
+        "24,184",
+        "24,161",
+        "33,042",
+        "20,000"
+      ],
+      "answer": 0,
+      "fact": "The record attendance at the Madejski Stadium is 24,184 for the Premier League game with Everton on 17 November 2012."
+    },
+    {
+      "theme": "Club History",
+      "level": 3,
+      "q": "Which club beat Reading 6-4 at White Hart Lane in December 2007?",
+      "options": [
+        "Arsenal",
+        "Tottenham Hotspur",
+        "Portsmouth",
+        "Manchester United"
+      ],
+      "answer": 1,
+      "fact": "Tottenham Hotspur beat Reading 6-4 on 29 December 2007, another of the highest-scoring Premier League matches."
+    },
+    {
+      "theme": "Cup Glory",
+      "level": 3,
+      "q": "Reading lost 5-7 after extra time to which club in the League Cup in October 2012, the highest-scoring match in the competition's history?",
+      "options": [
+        "Liverpool",
+        "Manchester City",
+        "Arsenal",
+        "Chelsea"
+      ],
+      "answer": 2,
+      "fact": "Arsenal won 7-5 after extra time at Reading in October 2012, the highest-scoring League Cup tie ever."
+    },
+    {
+      "theme": "Cup Glory",
+      "level": 3,
+      "q": "Which Arsenal forward scored both goals against Reading in the 2015 FA Cup semi-final?",
+      "options": [
+        "Theo Walcott",
+        "Olivier Giroud",
+        "Mesut Özil",
+        "Alexis Sánchez"
+      ],
+      "answer": 3,
+      "fact": "Alexis Sánchez scored twice as Arsenal beat Reading 2-1 after extra time in the 2015 FA Cup semi-final."
+    },
+    {
+      "theme": "Stadium & Fans",
+      "level": 3,
+      "q": "Which club did Reading beat 3-0 in the first match at their new stadium in August 1998?",
+      "options": [
+        "Luton Town",
+        "Norwich City",
+        "Brentford",
+        "Oxford United"
+      ],
+      "answer": 0,
+      "fact": "Reading opened the Madejski Stadium on 22 August 1998 with a 3-0 win over Luton Town."
+    },
+    {
+      "theme": "Stadium & Fans",
+      "level": 3,
+      "q": "Which club played Reading in the last competitive match at Elm Park in May 1998?",
+      "options": [
+        "Crystal Palace",
+        "Norwich City",
+        "Luton Town",
+        "Barnsley"
+      ],
+      "answer": 1,
+      "fact": "Reading lost 1-0 to Norwich City at Elm Park on 3 May 1998 in the last competitive match at the old ground."
+    },
+    {
+      "theme": "Records & Origins",
+      "level": 3,
+      "q": "How many goals did Reading score in their 106-point Championship season of 2005-06?",
+      "options": [
+        "88",
+        "94",
+        "99",
+        "106"
+      ],
+      "answer": 2,
+      "fact": "Reading scored 99 league goals and lost only twice on their way to 106 points in 2005-06."
+    },
+    {
+      "theme": "Records & Origins",
+      "level": 3,
+      "q": "Which Reading player became the club's youngest ever debutant at 16 years and 49 days in April 2003?",
+      "options": [
+        "Michael Olise",
+        "Danny Loader",
+        "Jem Karacan",
+        "Peter Castle"
+      ],
+      "answer": 3,
+      "fact": "Peter Castle came on against Watford on 30 April 2003 at 16 years and 49 days, a Reading record."
+    },
+    {
+      "theme": "Club History",
+      "level": 3,
+      "q": "Against which club did Reading play their first Football League match in August 1920?",
+      "options": [
+        "Newport County",
+        "Swansea Town",
+        "Cardiff City",
+        "Plymouth Argyle"
+      ],
+      "answer": 0,
+      "fact": "Reading played Newport in South Wales in their first Football League match in August 1920 as founder members of the Third Division."
+    },
+    {
+      "theme": "Honours",
+      "level": 3,
+      "q": "Which title did Reading win in 1925-26?",
+      "options": [
+        "FA Cup",
+        "Third Division South",
+        "Second Division",
+        "Fourth Division"
+      ],
+      "answer": 1,
+      "fact": "Reading won the Third Division South title in 1925-26."
+    },
+    {
+      "theme": "Cup Glory",
+      "level": 3,
+      "q": "In which year did Reading reach the FA Cup semi-finals for the first time?",
+      "options": [
+        "1988",
+        "1947",
+        "1927",
+        "2015"
+      ],
+      "answer": 2,
+      "fact": "Reading reached the FA Cup semi-finals for the first time in 1926-27 and returned to the last four in 2014-15."
+    },
+    {
+      "theme": "Honours",
+      "level": 3,
+      "q": "Which cup did Reading win in 1938 by beating Bristol City in a two-legged final?",
+      "options": [
+        "London War Cup",
+        "Simod Cup",
+        "FA Trophy",
+        "Third Division South Cup"
+      ],
+      "answer": 3,
+      "fact": "Reading won the Third Division South Cup in 1937-38, beating Bristol City in the two-legged final."
+    },
+    {
+      "theme": "Honours",
+      "level": 3,
+      "q": "Which wartime cup did Reading win in 1941 by beating Brentford 3-2 at Stamford Bridge?",
+      "options": [
+        "London War Cup",
+        "Football League War Cup",
+        "FA Cup",
+        "Simod Cup"
+      ],
+      "answer": 0,
+      "fact": "Reading beat Brentford 3-2 at Stamford Bridge to win the 1941 London War Cup."
+    }
+  ]
+}

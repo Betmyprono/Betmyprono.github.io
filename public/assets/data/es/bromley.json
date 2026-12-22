@@ -1,0 +1,694 @@
+{
+  "id": "bromley",
+  "questions": [
+    {
+      "theme": "Identidad del club",
+      "level": 1,
+      "q": "¿Cuál es el estadio del Bromley?",
+      "options": [
+        "Hayes Lane",
+        "Priestfield Stadium",
+        "The Valley",
+        "Kingsmeadow"
+      ],
+      "answer": 0,
+      "fact": "El Bromley juega en Hayes Lane, en el sureste de Londres. El campo es su casa desde 1938."
+    },
+    {
+      "theme": "Identidad del club",
+      "level": 1,
+      "q": "¿Cuál es el apodo principal del Bromley?",
+      "options": [
+        "The U's",
+        "The Brewers",
+        "The Imps",
+        "The Ravens"
+      ],
+      "answer": 3,
+      "fact": "Al Bromley se le conoce como los Ravens (cuervos) y también como los Lillywhites, en alusión a su camiseta blanca."
+    },
+    {
+      "theme": "Identidad del club",
+      "level": 1,
+      "q": "¿En qué año se fundó el Bromley?",
+      "options": [
+        "1912",
+        "1904",
+        "1892",
+        "1879"
+      ],
+      "answer": 2,
+      "fact": "El Bromley se fundó en 1892 y jugó por primera vez en la South London League."
+    },
+    {
+      "theme": "Identidad del club",
+      "level": 1,
+      "q": "¿Qué apodo refleja la tradicional camiseta blanca del Bromley?",
+      "options": [
+        "The Tigers",
+        "The Lillywhites",
+        "The Baggies",
+        "The Blues"
+      ],
+      "answer": 1,
+      "fact": "Al Bromley se le llama a veces los Lillywhites, en referencia a sus camisetas blancas."
+    },
+    {
+      "theme": "Identidad del club",
+      "level": 1,
+      "q": "¿En qué municipio londinense juega el Bromley FC?",
+      "options": [
+        "Bromley",
+        "Croydon",
+        "Greenwich",
+        "Wandsworth"
+      ],
+      "answer": 0,
+      "fact": "El Bromley FC está en el municipio londinense de Bromley, en el Gran Londres."
+    },
+    {
+      "theme": "Récords y orígenes",
+      "level": 1,
+      "q": "¿De qué liga fue miembro fundador el Bromley en 1894?",
+      "options": [
+        "Football League",
+        "The Conference",
+        "Kent League",
+        "Southern League"
+      ],
+      "answer": 3,
+      "fact": "El Bromley fue miembro fundador de la Southern League en 1894 y empezó en la División Dos."
+    },
+    {
+      "theme": "Era moderna",
+      "level": 1,
+      "q": "¿En qué película de 2018 se basa el libro del aficionado del Bromley Dave Roberts?",
+      "options": [
+        "The Damned United",
+        "Fever Pitch",
+        "The Bromley Boys",
+        "Green Street"
+      ],
+      "answer": 2,
+      "fact": "Dave Roberts escribió 'The Bromley Boys' sobre su infancia siguiendo al club. Se convirtió en película en 2018."
+    },
+    {
+      "theme": "Historia del club",
+      "level": 1,
+      "q": "¿A qué liga se unió el Bromley en 1908 tras dejar la Spartan League?",
+      "options": [
+        "Northern Premier League",
+        "Isthmian League",
+        "Kent League",
+        "Athenian League"
+      ],
+      "answer": 1,
+      "fact": "El Bromley se unió a la Isthmian League en 1908 y ganó el título en 1908-09 y 1909-10."
+    },
+    {
+      "theme": "Historia del club",
+      "level": 1,
+      "q": "¿Qué liga ganó el Bromley en 2014-15?",
+      "options": [
+        "Conference South",
+        "National League",
+        "League Two",
+        "Isthmian Premier"
+      ],
+      "answer": 0,
+      "fact": "El Bromley ganó la Conference South en 2014-15 y ascendió a la National League, la quinta categoría."
+    },
+    {
+      "theme": "Palmarés",
+      "level": 1,
+      "q": "¿Cuántas FA Amateur Cup ganó el Bromley?",
+      "options": [
+        "1",
+        "2",
+        "5",
+        "3"
+      ],
+      "answer": 3,
+      "fact": "El Bromley ganó la FA Amateur Cup en 1910-11, 1937-38 y 1948-49."
+    },
+    {
+      "theme": "Palmarés",
+      "level": 1,
+      "q": "¿Qué trofeo ganó el Bromley en Wembley en 2022?",
+      "options": [
+        "EFL Trophy",
+        "FA Vase",
+        "FA Trophy",
+        "FA Cup"
+      ],
+      "answer": 2,
+      "fact": "El Bromley ganó la final de la FA Trophy 2021-22 por 1-0 al Wrexham en Wembley."
+    },
+    {
+      "theme": "Palmarés",
+      "level": 1,
+      "q": "¿Qué título ganó el Bromley en 2025-26 para ascender a League One?",
+      "options": [
+        "League One",
+        "League Two",
+        "National League",
+        "FA Trophy"
+      ],
+      "answer": 1,
+      "fact": "El Bromley ganó el título de League Two 2025-26, al vencer 3-1 al Walsall, y subió por primera vez a League One."
+    },
+    {
+      "theme": "Era moderna",
+      "level": 1,
+      "q": "¿Quién marcó el primer gol del Bromley en la Football League?",
+      "options": [
+        "Michael Cheek",
+        "Omar Sowunmi",
+        "Ben Krauhaus",
+        "Byron Webster"
+      ],
+      "answer": 0,
+      "fact": "Michael Cheek marcó el primer gol de liga del club en el 2-0 en Harrogate Town del 10 de agosto de 2024."
+    },
+    {
+      "theme": "Era moderna",
+      "level": 1,
+      "q": "¿En qué año jugó el Bromley por primera vez en la English Football League?",
+      "options": [
+        "2019",
+        "2022",
+        "2026",
+        "2024"
+      ],
+      "answer": 3,
+      "fact": "El Bromley llegó por primera vez a la EFL en 2024 tras ganar la final del play-off de la National League."
+    },
+    {
+      "theme": "Estadio y afición",
+      "level": 1,
+      "q": "¿Contra qué selección se logró el récord de asistencia del Bromley en casa?",
+      "options": [
+        "Escocia",
+        "Irlanda",
+        "Nigeria XI",
+        "Gales"
+      ],
+      "answer": 2,
+      "fact": "En septiembre de 1948, 10.789 espectadores vieron al Bromley contra un Nigeria XI en Hayes Lane."
+    },
+    {
+      "theme": "Gloria en copas",
+      "level": 2,
+      "q": "¿Quién marcó el gol del Bromley en la final de la FA Trophy de 2022?",
+      "options": [
+        "George Brown",
+        "Michael Cheek",
+        "Omar Sowunmi",
+        "Ben Krauhaus"
+      ],
+      "answer": 1,
+      "fact": "Michael Cheek marcó el único gol en el 1-0 del Bromley al Wrexham en la final de la FA Trophy 2021-22 en Wembley."
+    },
+    {
+      "theme": "Era moderna",
+      "level": 2,
+      "q": "¿A quién venció el Bromley en la final del play-off de la National League de 2024?",
+      "options": [
+        "Solihull Moors",
+        "Woking",
+        "Chesterfield",
+        "Hartlepool United"
+      ],
+      "answer": 0,
+      "fact": "El Bromley venció al Solihull Moors por 4-3 en penaltis tras el 2-2 en Wembley y llegó por primera vez a la EFL."
+    },
+    {
+      "theme": "Era moderna",
+      "level": 2,
+      "q": "¿Qué resultado había tras la prórroga en la final del play-off de la National League de 2024?",
+      "options": [
+        "1–1",
+        "3–3",
+        "0–0",
+        "2–2"
+      ],
+      "answer": 3,
+      "fact": "Bromley y Solihull Moors empataron 2-2 tras la prórroga antes de que el Bromley ganara la tanda por 4-3."
+    },
+    {
+      "theme": "Palmarés",
+      "level": 2,
+      "q": "¿En qué temporada ganó el Bromley su primera FA Amateur Cup?",
+      "options": [
+        "1922–23",
+        "1937–38",
+        "1910–11",
+        "1907–08"
+      ],
+      "answer": 2,
+      "fact": "La primera FA Amateur Cup del Bromley llegó en 1910-11, al vencer 1-0 al Bishop Auckland en la final."
+    },
+    {
+      "theme": "Gloria en copas",
+      "level": 2,
+      "q": "¿A quién venció el Bromley por 1-0 en la final de la FA Amateur Cup de 1911?",
+      "options": [
+        "King's Lynn",
+        "Bishop Auckland",
+        "Erith & Belvedere",
+        "Barking"
+      ],
+      "answer": 1,
+      "fact": "El Bromley venció 1-0 al Bishop Auckland para levantar la FA Amateur Cup en 1910-11."
+    },
+    {
+      "theme": "Gloria en copas",
+      "level": 2,
+      "q": "¿A quién venció el Bromley por 1-0 en la final de la FA Amateur Cup de 1938?",
+      "options": [
+        "Erith & Belvedere",
+        "Bishop Auckland",
+        "Redhill",
+        "Wrexham"
+      ],
+      "answer": 0,
+      "fact": "El Bromley ganó la FA Amateur Cup 1937-38 al vencer 1-0 al Erith & Belvedere en la final."
+    },
+    {
+      "theme": "Gloria en copas",
+      "level": 2,
+      "q": "¿Qué club venció al Bromley en penaltis en la final de la FA Trophy de 2018?",
+      "options": [
+        "Wrexham",
+        "Solihull Moors",
+        "Billericay Town",
+        "Brackley Town"
+      ],
+      "answer": 3,
+      "fact": "El Brackley Town ganó la final de la FA Trophy de 2018 por 5-4 en penaltis tras el 1-1 con el Bromley en Wembley."
+    },
+    {
+      "theme": "Gloria en copas",
+      "level": 2,
+      "q": "¿A qué club venció el Bromley en la final del play-off de la Isthmian League 2006-07?",
+      "options": [
+        "Horsham",
+        "Woking",
+        "Billericay Town",
+        "AFC Wimbledon"
+      ],
+      "answer": 2,
+      "fact": "El Bromley venció al Billericay Town en penaltis en la final del play-off 2006-07 y llegó a la Conference South."
+    },
+    {
+      "theme": "Récords y orígenes",
+      "level": 2,
+      "q": "¿En qué temporada alcanzó el Bromley por primera vez la primera ronda de la FA Cup?",
+      "options": [
+        "1976–77",
+        "1937–38",
+        "1910–11",
+        "1948–49"
+      ],
+      "answer": 1,
+      "fact": "El Bromley alcanzó por primera vez la primera ronda de la FA Cup en 1937-38: ganó al King's Lynn y cayó en Scarborough."
+    },
+    {
+      "theme": "Récords y orígenes",
+      "level": 2,
+      "q": "¿Cuál es la victoria récord del Bromley?",
+      "options": [
+        "13–1",
+        "11–1",
+        "8–1",
+        "7–0"
+      ],
+      "answer": 0,
+      "fact": "El Bromley venció 13-1 al Redhill en la Athenian League en 1945-46."
+    },
+    {
+      "theme": "Era moderna",
+      "level": 2,
+      "q": "¿A qué club vendió el Bromley a Ben Krauhaus en enero de 2024?",
+      "options": [
+        "Crystal Palace",
+        "Millwall",
+        "Charlton Athletic",
+        "Brentford"
+      ],
+      "answer": 3,
+      "fact": "Ben Krauhaus pasó del Bromley al Brentford de la Premier League en enero de 2024 por un traspaso no revelado."
+    },
+    {
+      "theme": "Palmarés",
+      "level": 2,
+      "q": "¿Cuántos títulos de la Isthmian League ha ganado el Bromley?",
+      "options": [
+        "3",
+        "6",
+        "4",
+        "2"
+      ],
+      "answer": 2,
+      "fact": "El Bromley ganó la Isthmian League en 1908-09, 1909-10, 1953-54 y 1960-61."
+    },
+    {
+      "theme": "Era moderna",
+      "level": 2,
+      "q": "¿A qué club venció el Bromley por 2-0 para lograr su primera victoria en la EFL?",
+      "options": [
+        "Walsall",
+        "Harrogate Town",
+        "AFC Wimbledon",
+        "Morecambe"
+      ],
+      "answer": 1,
+      "fact": "El primer partido del Bromley en la EFL fue un 2-0 en Harrogate Town el 10 de agosto de 2024."
+    },
+    {
+      "theme": "Leyendas",
+      "level": 2,
+      "q": "¿En qué temporada ganó Michael Cheek la Bota de Oro de la National League?",
+      "options": [
+        "2020–21",
+        "2019–20",
+        "2022–23",
+        "2023–24"
+      ],
+      "answer": 0,
+      "fact": "Cheek ganó la Bota de Oro de la National League con 21 goles de liga en 2020-21."
+    },
+    {
+      "theme": "Leyendas",
+      "level": 2,
+      "q": "¿Cuántos goles de liga marcó Michael Cheek en 2024-25 para ganar la Bota de Oro de League Two?",
+      "options": [
+        "16",
+        "21",
+        "32",
+        "25"
+      ],
+      "answer": 3,
+      "fact": "Cheek marcó 25 goles de liga en 2024-25, su primera temporada en la EFL, y fue nombrado Jugador de la Temporada de League Two."
+    },
+    {
+      "theme": "Leyendas",
+      "level": 2,
+      "q": "¿De qué club llegó Michael Cheek al Bromley en 2019?",
+      "options": [
+        "Braintree Town",
+        "Woking",
+        "Ebbsfleet United",
+        "Dagenham & Redbridge"
+      ],
+      "answer": 2,
+      "fact": "Michael Cheek fichó por el Bromley procedente del Ebbsfleet United en mayo de 2019."
+    },
+    {
+      "theme": "Era moderna",
+      "level": 2,
+      "q": "¿Quién era el entrenador del Bromley a finales de 2026?",
+      "options": [
+        "Gary Bowyer",
+        "Karl Robinson",
+        "Neil Harris",
+        "Grant McCann"
+      ],
+      "answer": 1,
+      "fact": "Karl Robinson era el entrenador del Bromley, con Craig Short como ayudante."
+    },
+    {
+      "theme": "Gloria en copas",
+      "level": 2,
+      "q": "¿Qué club eliminó al Bromley en la segunda ronda de la FA Cup 1937-38?",
+      "options": [
+        "Scarborough",
+        "Swindon Town",
+        "Lincoln City",
+        "Gillingham"
+      ],
+      "answer": 0,
+      "fact": "Tras ganar al King's Lynn en la primera ronda, el Bromley perdió 4-1 en Scarborough en la segunda."
+    },
+    {
+      "theme": "Leyendas",
+      "level": 2,
+      "q": "¿Qué premio ganó Michael Cheek por su temporada 2024-25?",
+      "options": [
+        "League One Player of the Season",
+        "National League Player of the Season",
+        "EFL Young Player of the Season",
+        "League Two Player of the Season"
+      ],
+      "answer": 3,
+      "fact": "Cheek fue elegido Jugador de la Temporada de League Two y Jugador del Año de la PFA de League Two en 2024-25."
+    },
+    {
+      "theme": "Estadio y afición",
+      "level": 2,
+      "q": "¿Cuál de estas es una grada de Hayes Lane, el campo del Bromley?",
+      "options": [
+        "The Shelf",
+        "Kop End",
+        "John Fiorini Stand",
+        "Sir Tom Finney Stand"
+      ],
+      "answer": 2,
+      "fact": "Hayes Lane tiene cuatro gradas: la John Fiorini Stand, la North Terrace, la Glyn Beverly Stand y la East Terrace."
+    },
+    {
+      "theme": "Leyendas",
+      "level": 3,
+      "q": "¿Qué años abarcó la carrera récord de George Brown en el Bromley?",
+      "options": [
+        "1930–1945",
+        "1938–1961",
+        "1922–1938",
+        "1946–1959"
+      ],
+      "answer": 1,
+      "fact": "George Brown jugó en el Bromley de 1938 a 1961 y tiene el récord de partidos del club."
+    },
+    {
+      "theme": "Leyendas",
+      "level": 3,
+      "q": "¿Cuántos goles marcó George Brown con el Bromley?",
+      "options": [
+        "570",
+        "120",
+        "320",
+        "1,000"
+      ],
+      "answer": 0,
+      "fact": "George Brown marcó 570 goles con el Bromley entre 1938 y 1961, un récord del club."
+    },
+    {
+      "theme": "Récords y orígenes",
+      "level": 3,
+      "q": "¿Cuál fue la derrota más dura registrada del Bromley?",
+      "options": [
+        "8–1 vs Lincoln City",
+        "7–0 vs Swindon Town",
+        "13–1 vs Redhill",
+        "11–1 vs Barking"
+      ],
+      "answer": 3,
+      "fact": "El Bromley perdió 11-1 contra el Barking en la Athenian League en 1933-34."
+    },
+    {
+      "theme": "Récords y orígenes",
+      "level": 3,
+      "q": "¿A qué club venció el Bromley por 13-1 en 1945-46?",
+      "options": [
+        "Bishop Auckland",
+        "King's Lynn",
+        "Redhill",
+        "Barking"
+      ],
+      "answer": 2,
+      "fact": "La victoria récord del Bromley fue un 13-1 al Redhill en la Athenian League en 1945-46."
+    },
+    {
+      "theme": "Gloria en copas",
+      "level": 3,
+      "q": "¿A qué club venció el Bromley en la semifinal del play-off de la Isthmian League 2006-07?",
+      "options": [
+        "Woking",
+        "AFC Wimbledon",
+        "Horsham",
+        "Billericay Town"
+      ],
+      "answer": 1,
+      "fact": "El Bromley venció 1-0 al AFC Wimbledon en la semifinal y luego al Billericay Town en penaltis en la final."
+    },
+    {
+      "theme": "Gloria en copas",
+      "level": 3,
+      "q": "¿Cómo ganó el Bromley la final del play-off de la Isthmian League 2006-07 ante el Billericay Town?",
+      "options": [
+        "En penaltis",
+        "2-0 tras la prórroga",
+        "3-1 en el tiempo reglamentario",
+        "Con un gol de oro"
+      ],
+      "answer": 0,
+      "fact": "El Bromley ganó la final del play-off 2006-07 al Billericay Town en penaltis y ascendió a la Conference South."
+    },
+    {
+      "theme": "Historia del club",
+      "level": 3,
+      "q": "¿En qué otra temporada ganó el Bromley la Athenian League, además de 1922-23 y 1948-49?",
+      "options": [
+        "1937–38",
+        "1953–54",
+        "1960–61",
+        "1950–51"
+      ],
+      "answer": 3,
+      "fact": "El Bromley ganó la Athenian League tres veces: en 1922-23, 1948-49 y 1950-51."
+    },
+    {
+      "theme": "Historia del club",
+      "level": 3,
+      "q": "¿Qué liga ganó el Bromley como miembro fundador en 1907-08?",
+      "options": [
+        "Isthmian League",
+        "London League",
+        "Spartan League",
+        "Athenian League"
+      ],
+      "answer": 2,
+      "fact": "El Bromley fue miembro fundador de la Spartan League en 1907 y se proclamó su primer campeón."
+    },
+    {
+      "theme": "Era moderna",
+      "level": 3,
+      "q": "¿A qué club venció el Bromley por 2-0 el 17 de agosto de 2024 para su primera victoria de liga en casa en la EFL?",
+      "options": [
+        "Morecambe",
+        "AFC Wimbledon",
+        "Harrogate Town",
+        "Walsall"
+      ],
+      "answer": 1,
+      "fact": "El Bromley venció 2-0 al AFC Wimbledon en Hayes Lane cuatro días después de perder 2-1 con ellos en la EFL Cup."
+    },
+    {
+      "theme": "Estadio y afición",
+      "level": 3,
+      "q": "¿Cuándo se completó la East Terrace de Hayes Lane?",
+      "options": [
+        "2025",
+        "2014",
+        "2019",
+        "2022"
+      ],
+      "answer": 0,
+      "fact": "La East Terrace de Hayes Lane se completó a finales de 2025, con lo que el campo tiene cuatro gradas."
+    },
+    {
+      "theme": "Gloria en copas",
+      "level": 3,
+      "q": "¿En qué club perdió el Bromley 8-1 en la segunda ronda de la FA Cup 1938-39?",
+      "options": [
+        "Scarborough",
+        "Swindon Town",
+        "Rochdale",
+        "Lincoln City"
+      ],
+      "answer": 3,
+      "fact": "En 1938-39 el Bromley se enfrentó por primera vez a un rival de la Football League y perdió 8-1 en Lincoln City."
+    },
+    {
+      "theme": "Gloria en copas",
+      "level": 3,
+      "q": "¿En qué club perdió el Bromley 7-0 en la primera ronda de la FA Cup 1976-77?",
+      "options": [
+        "Scarborough",
+        "Gillingham",
+        "Swindon Town",
+        "Lincoln City"
+      ],
+      "answer": 2,
+      "fact": "El Bromley volvió a la primera ronda de la FA Cup en 1976-77 tras más de veinte años y perdió 7-0 en Swindon Town."
+    },
+    {
+      "theme": "Gloria en copas",
+      "level": 3,
+      "q": "¿Contra qué club cayó el Bromley en la primera ronda de la FA Cup 2017-18?",
+      "options": [
+        "Fleetwood Town",
+        "Rochdale",
+        "Colchester United",
+        "Leyton Orient"
+      ],
+      "answer": 1,
+      "fact": "El Bromley perdió 4-0 en Rochdale en la primera ronda de la FA Cup 2017-18."
+    },
+    {
+      "theme": "Récords y orígenes",
+      "level": 3,
+      "q": "¿Cuál es la mejor actuación del Bromley en la EFL Cup?",
+      "options": [
+        "Segunda ronda",
+        "Semifinal",
+        "Cuartos de final",
+        "Tercera ronda"
+      ],
+      "answer": 0,
+      "fact": "La mejor trayectoria del Bromley en la EFL Cup llegó en 2025-26, cuando alcanzó la segunda ronda."
+    },
+    {
+      "theme": "Estadio y afición",
+      "level": 3,
+      "q": "¿Qué récord de asistencia se estableció en Hayes Lane en septiembre de 1948?",
+      "options": [
+        "8.500",
+        "12.400",
+        "6.912",
+        "10,789"
+      ],
+      "answer": 3,
+      "fact": "10.789 espectadores vieron al Bromley contra un Nigeria XI el 24 de septiembre de 1948, récord del club."
+    },
+    {
+      "theme": "Identidad del club",
+      "level": 3,
+      "q": "¿Quién era el presidente del Bromley en 2026?",
+      "options": [
+        "Paul Barry",
+        "Wouter Gudde",
+        "Robin Stanton-Gleaves",
+        "Terry Bramall"
+      ],
+      "answer": 2,
+      "fact": "Robin Stanton-Gleaves era el presidente del Bromley cuando el club llegó a League One en 2026."
+    },
+    {
+      "theme": "Leyendas",
+      "level": 3,
+      "q": "¿En qué año se incorporó Michael Cheek al Bromley?",
+      "options": [
+        "2021",
+        "2019",
+        "2014",
+        "2017"
+      ],
+      "answer": 1,
+      "fact": "Michael Cheek se incorporó al Bromley en mayo de 2019 y se convirtió en el máximo goleador del club en la era moderna."
+    },
+    {
+      "theme": "Récords y orígenes",
+      "level": 3,
+      "q": "¿Cuál es la mejor actuación del Bromley en la FA Cup?",
+      "options": [
+        "Tercera ronda",
+        "Cuarta ronda",
+        "Cuartos de final",
+        "Semifinal"
+      ],
+      "answer": 0,
+      "fact": "El Bromley alcanzó la tercera ronda de la FA Cup por primera vez en 2024-25."
+    }
+  ]
+}

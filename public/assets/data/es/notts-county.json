@@ -1,0 +1,694 @@
+{
+  "id": "notts-county",
+  "questions": [
+    {
+      "theme": "Identidad del club",
+      "level": 1,
+      "q": "¿Cuál es el apodo del Notts County?",
+      "options": [
+        "The Magpies (las Urracas)",
+        "The Stags",
+        "The U's",
+        "The Dons"
+      ],
+      "answer": 0,
+      "fact": "Al Notts County se le conoce como las Urracas (The Magpies), un nombre que viene de su camiseta a rayas blancas y negras."
+    },
+    {
+      "theme": "Identidad del club",
+      "level": 1,
+      "q": "¿Cuál es el estadio del Notts County?",
+      "options": [
+        "Trent Bridge",
+        "Meadow Lane",
+        "Field Mill",
+        "Kassam Stadium"
+      ],
+      "answer": 1,
+      "fact": "El Notts County juega en Meadow Lane, en Nottingham, desde 1910. El estadio tiene capacidad para 19.841 espectadores."
+    },
+    {
+      "theme": "Identidad del club",
+      "level": 1,
+      "q": "¿Cuáles son los colores tradicionales del Notts County en casa?",
+      "options": [
+        "Rayas rojas y blancas",
+        "Granate y azul claro",
+        "Rayas blancas y negras",
+        "Amarillo y azul"
+      ],
+      "answer": 2,
+      "fact": "El Notts County ha vestido camiseta a rayas blancas y negras durante gran parte de su historia, y ese estilo le dio el apodo de Urracas."
+    },
+    {
+      "theme": "Récords y orígenes",
+      "level": 1,
+      "q": "¿En qué año se fundó el Notts County?",
+      "options": [
+        "1888",
+        "1894",
+        "1877",
+        "1862"
+      ],
+      "answer": 3,
+      "fact": "La fecha tradicional de fundación del Notts County es 1862, aunque el club se organizó formalmente el 7 de diciembre de 1864."
+    },
+    {
+      "theme": "Palmarés",
+      "level": 1,
+      "q": "¿En qué año ganó el Notts County la FA Cup?",
+      "options": [
+        "1894",
+        "1891",
+        "1888",
+        "1995"
+      ],
+      "answer": 0,
+      "fact": "El Notts County venció al Bolton Wanderers por 4-1 en la final de la FA Cup de 1894, su único título en la competición."
+    },
+    {
+      "theme": "Identidad del club",
+      "level": 1,
+      "q": "¿De qué ciudad inglesa es el Notts County?",
+      "options": [
+        "Derby",
+        "Nottingham",
+        "Leicester",
+        "Mansfield"
+      ],
+      "answer": 1,
+      "fact": "El Notts County está en Nottingham, en el lado sur del río Trent, junto a Meadow Lane."
+    },
+    {
+      "theme": "Récords y orígenes",
+      "level": 1,
+      "q": "¿Qué récord ostenta el Notts County entre los clubes de fútbol?",
+      "options": [
+        "Primer club en ganar la Copa de Europa",
+        "Primer club en jugar en Wembley",
+        "Club profesional más antiguo del mundo",
+        "Club más antiguo de la Premier League"
+      ],
+      "answer": 2,
+      "fact": "Fundado en 1862, el Notts County está reconocido como el club de fútbol profesional más antiguo del mundo."
+    },
+    {
+      "theme": "Palmarés",
+      "level": 1,
+      "q": "¿Qué copa ganó el Notts County en 1995?",
+      "options": [
+        "FA Cup",
+        "EFL Trophy",
+        "Copa de la Liga",
+        "Copa Anglo-Italiana"
+      ],
+      "answer": 3,
+      "fact": "El Notts County ganó la Copa Anglo-Italiana en la temporada 1994-95, una competición entre clubes ingleses e italianos."
+    },
+    {
+      "theme": "Historia del club",
+      "level": 1,
+      "q": "¿En qué año fue el Notts County miembro fundador de la Football League?",
+      "options": [
+        "1888",
+        "1862",
+        "1894",
+        "1901"
+      ],
+      "answer": 0,
+      "fact": "El Notts County fue uno de los 12 clubes que fundaron la Football League en 1888."
+    },
+    {
+      "theme": "Rivalidades",
+      "level": 1,
+      "q": "¿Quiénes son los principales rivales locales del Notts County?",
+      "options": [
+        "Mansfield Town",
+        "Nottingham Forest",
+        "Derby County",
+        "Leicester City"
+      ],
+      "answer": 1,
+      "fact": "El Notts County y el Nottingham Forest disputan el derbi de Nottingham. Se enfrentaron por primera vez en marzo de 1866, en el primer partido del Forest."
+    },
+    {
+      "theme": "Leyendas",
+      "level": 1,
+      "q": "¿Quién tiene el récord de partidos jugados con el Notts County?",
+      "options": [
+        "Les Bradd",
+        "Don Masson",
+        "Albert Iremonger",
+        "Tommy Lawton"
+      ],
+      "answer": 2,
+      "fact": "El portero Albert Iremonger jugó 601 partidos con el Notts County entre 1904 y 1926, 564 de ellos de liga."
+    },
+    {
+      "theme": "Leyendas",
+      "level": 1,
+      "q": "¿Quién es el máximo goleador histórico del Notts County?",
+      "options": [
+        "Tommy Lawton",
+        "Harry Cursham",
+        "Macaulay Langstaff",
+        "Les Bradd"
+      ],
+      "answer": 3,
+      "fact": "Les Bradd marcó 137 goles con el Notts County entre 1967 y 1978."
+    },
+    {
+      "theme": "Era moderna",
+      "level": 1,
+      "q": "¿En qué división juega el Notts County en la temporada 2026-27?",
+      "options": [
+        "League One",
+        "League Two",
+        "Championship",
+        "National League"
+      ],
+      "answer": 0,
+      "fact": "El Notts County ascendió a la League One al ganar la final de los play-off de la League Two de 2026 en Wembley."
+    },
+    {
+      "theme": "Estadio y afición",
+      "level": 1,
+      "q": "¿Cómo se llama la grada de animación detrás de la portería en Meadow Lane?",
+      "options": [
+        "The Trent End",
+        "The Kop",
+        "The Sirrel End",
+        "The Holte End"
+      ],
+      "answer": 1,
+      "fact": "Los aficionados locales más ruidosos del Notts County ocupan la Kop, detrás de la portería, donde se instaló espacio de pie seguro para 2025-26."
+    },
+    {
+      "theme": "Era moderna",
+      "level": 1,
+      "q": "¿Qué competición ganó el Notts County en Wembley en 2023 para volver a la Football League?",
+      "options": [
+        "Final de la FA Trophy",
+        "Final de la Copa de la Liga",
+        "Final de los play-off de la National League",
+        "Final del EFL Trophy"
+      ],
+      "answer": 2,
+      "fact": "El Notts County venció al Chesterfield en los penaltis en la final de los play-off de la National League de 2023 en Wembley y volvió a la League Two."
+    },
+    {
+      "theme": "Gestas de copa",
+      "level": 2,
+      "q": "¿A qué club venció el Notts County por 4-1 en la final de la FA Cup de 1894?",
+      "options": [
+        "Blackburn Rovers",
+        "Aston Villa",
+        "West Bromwich Albion",
+        "Bolton Wanderers"
+      ],
+      "answer": 3,
+      "fact": "El Notts County venció al Bolton Wanderers por 4-1 en la final de la FA Cup de 1894 y se convirtió en el primer club de fuera de la primera división en ganar el trofeo."
+    },
+    {
+      "theme": "Gestas de copa",
+      "level": 2,
+      "q": "¿En qué año perdió el Notts County una final de la FA Cup?",
+      "options": [
+        "1891",
+        "1888",
+        "1894",
+        "1901"
+      ],
+      "answer": 0,
+      "fact": "El Notts County perdió la final de la FA Cup de 1891 por 3-1 ante el Blackburn Rovers en Kennington Oval, una semana después de ganar al Blackburn por 7-1 en liga."
+    },
+    {
+      "theme": "Estadio y afición",
+      "level": 2,
+      "q": "¿En qué año se mudó el Notts County a Meadow Lane?",
+      "options": [
+        "1888",
+        "1910",
+        "1925",
+        "1902"
+      ],
+      "answer": 1,
+      "fact": "El Notts County se mudó a Meadow Lane en 1910, después de que no se renovara su alquiler en Trent Bridge."
+    },
+    {
+      "theme": "Estadio y afición",
+      "level": 2,
+      "q": "¿En qué campo jugaba el Notts County antes de mudarse a Meadow Lane?",
+      "options": [
+        "The City Ground",
+        "Field Mill",
+        "Trent Bridge",
+        "Basford Park"
+      ],
+      "answer": 2,
+      "fact": "El Notts County jugó en Trent Bridge, el campo de críquet, hasta 1910. La Football League le exigió tener un único campo principal."
+    },
+    {
+      "theme": "Leyendas",
+      "level": 2,
+      "q": "¿Qué delantero inglés fichó por el Notts County procedente del Chelsea en 1947 por un récord británico?",
+      "options": [
+        "Jackie Sewell",
+        "Tony Hateley",
+        "Don Masson",
+        "Tommy Lawton"
+      ],
+      "answer": 3,
+      "fact": "Tommy Lawton llegó al Notts County desde el Chelsea en 1947 por 20.000 libras, récord británico de traspaso en aquel momento."
+    },
+    {
+      "theme": "Récords y orígenes",
+      "level": 2,
+      "q": "¿Cuánto pagó el Notts County por Tommy Lawton en 1947?",
+      "options": [
+        "20.000 libras",
+        "10.000 libras",
+        "34.500 libras",
+        "50.000 libras"
+      ],
+      "answer": 0,
+      "fact": "El Notts County pagó 20.000 libras al Chelsea por Tommy Lawton en 1947, récord británico de traspaso entonces."
+    },
+    {
+      "theme": "Récords y orígenes",
+      "level": 2,
+      "q": "¿Qué jugador del Notts County tiene el récord de goles en la FA Cup?",
+      "options": [
+        "Les Bradd",
+        "Harry Cursham",
+        "Tommy Lawton",
+        "Albert Iremonger"
+      ],
+      "answer": 1,
+      "fact": "Harry Cursham marcó 49 goles en la FA Cup con el Notts County en los primeros años del torneo, un récord que sigue vigente."
+    },
+    {
+      "theme": "Leyendas",
+      "level": 2,
+      "q": "¿Qué entrenador llevó al Notts County a dos ascensos consecutivos por los play-off en 1990 y 1991?",
+      "options": [
+        "Sam Allardyce",
+        "Jimmy Sirrel",
+        "Neil Warnock",
+        "Howard Wilkinson"
+      ],
+      "answer": 2,
+      "fact": "Neil Warnock ascendió al Notts County por los play-off en 1990 y 1991 y lo llevó a la First Division para la temporada 1991-92."
+    },
+    {
+      "theme": "Leyendas",
+      "level": 2,
+      "q": "¿Qué futuro seleccionador de Inglaterra ganó el título de la Third Division con el Notts County en 1997-98?",
+      "options": [
+        "Steve McClaren",
+        "Nigel Clough",
+        "Martin O'Neill",
+        "Sam Allardyce"
+      ],
+      "answer": 3,
+      "fact": "Sam Allardyce dirigió al Notts County entre 1997 y 1999 y ganó el título de la Third Division en 1997-98."
+    },
+    {
+      "theme": "Leyendas",
+      "level": 2,
+      "q": "¿Qué entrenador legendario del Notts County da nombre a una grada de Meadow Lane?",
+      "options": [
+        "Jimmy Sirrel",
+        "Jack Wheeler",
+        "Neil Warnock",
+        "Howard Wilkinson"
+      ],
+      "answer": 0,
+      "fact": "Jimmy Sirrel dirigió al Notts County en dos etapas y una grada de Meadow Lane lleva su nombre. Una estatua de Sirrel y Jack Wheeler está junto al estadio."
+    },
+    {
+      "theme": "Historia del club",
+      "level": 3,
+      "q": "¿Cuántos años llevaba el Notts County fuera de la primera división cuando ascendió en 1980-81?",
+      "options": [
+        "35",
+        "55",
+        "45",
+        "65"
+      ],
+      "answer": 1,
+      "fact": "El Notts County fue subcampeón de la Second Division en 1980-81 y volvió a la First Division tras 55 años de ausencia."
+    },
+    {
+      "theme": "Historia del club",
+      "level": 3,
+      "q": "¿En qué temporada disputó el Notts County su última campaña en la máxima categoría?",
+      "options": [
+        "1980-81",
+        "1985-86",
+        "1991-92",
+        "1995-96"
+      ],
+      "answer": 2,
+      "fact": "El Notts County jugó en la First Division en 1991-92. Descendió y se perdió la primera temporada de la Premier League."
+    },
+    {
+      "theme": "Palmarés",
+      "level": 2,
+      "q": "¿Cuál es la mejor posición liguera de la historia del Notts County?",
+      "options": [
+        "Primero",
+        "Quinto",
+        "Séptimo",
+        "Tercero"
+      ],
+      "answer": 3,
+      "fact": "El Notts County terminó tercero en la máxima categoría en 1890-91 y de nuevo en 1900-01."
+    },
+    {
+      "theme": "Era moderna",
+      "level": 2,
+      "q": "¿Quién marcó un récord de 42 goles con el Notts County en la temporada 2022-23 de la National League?",
+      "options": [
+        "Macaulay Langstaff",
+        "Kyle Wootton",
+        "Ruben Rodrigues",
+        "Les Bradd"
+      ],
+      "answer": 0,
+      "fact": "Macaulay Langstaff marcó 42 goles con el Notts County en 2022-23, récord del club en una temporada."
+    },
+    {
+      "theme": "Era moderna",
+      "level": 2,
+      "q": "¿A qué club persiguió el Notts County en la National League de 2022-23, en la que acabó segundo?",
+      "options": [
+        "Chesterfield",
+        "Wrexham",
+        "Bromley",
+        "Solihull Moors"
+      ],
+      "answer": 1,
+      "fact": "El Notts County sumó 107 puntos en 2022-23, pero acabó cuatro por detrás del campeón, el Wrexham."
+    },
+    {
+      "theme": "Gestas de copa",
+      "level": 2,
+      "q": "¿A qué club venció el Notts County en los penaltis en la final de los play-off de la National League de 2023?",
+      "options": [
+        "Wrexham",
+        "Halifax Town",
+        "Chesterfield",
+        "Boreham Wood"
+      ],
+      "answer": 2,
+      "fact": "El Notts County empató 2-2 con el Chesterfield en Wembley y ganó la final de los play-off de la National League de 2023 por 4-3 en los penaltis."
+    },
+    {
+      "theme": "Era moderna",
+      "level": 2,
+      "q": "¿A qué club venció el Notts County por 3-0 en la final de los play-off de la League Two de 2026?",
+      "options": [
+        "Grimsby Town",
+        "AFC Wimbledon",
+        "Harrogate Town",
+        "Salford City"
+      ],
+      "answer": 3,
+      "fact": "El Notts County venció al Salford City por 3-0 en Wembley en mayo de 2026 y ascendió a la League One."
+    },
+    {
+      "theme": "Era moderna",
+      "level": 2,
+      "q": "¿Quién fue nombrado entrenador del Notts County en junio de 2025 y lo llevó a la League One en 2026?",
+      "options": [
+        "Martin Paterson",
+        "Luke Williams",
+        "Neal Ardley",
+        "Ian Burchnall"
+      ],
+      "answer": 0,
+      "fact": "Martin Paterson fue nombrado entrenador del Notts County en junio de 2025 y ganó la final de los play-off de la League Two de 2026 en su primera temporada."
+    },
+    {
+      "theme": "Era moderna",
+      "level": 2,
+      "q": "¿Qué hermanos daneses compraron el Notts County en 2019?",
+      "options": [
+        "Pete y John Winkelman",
+        "Christoffer y Alexander Reedtz",
+        "Ray y Alan Trew",
+        "Robert y Kevin Maxwell"
+      ],
+      "answer": 1,
+      "fact": "Los hermanos daneses Christoffer y Alexander Reedtz compraron el Notts County en julio de 2019 y dirigen el club desde entonces."
+    },
+    {
+      "theme": "Estadio y afición",
+      "level": 2,
+      "q": "¿Cuál es el aforo de Meadow Lane?",
+      "options": [
+        "Unos 12.500",
+        "Unos 10.000",
+        "Unos 19.800",
+        "Unos 30.500"
+      ],
+      "answer": 2,
+      "fact": "Meadow Lane tiene capacidad para 19.841 espectadores, con 20.211 asientos en total."
+    },
+    {
+      "theme": "Era moderna",
+      "level": 2,
+      "q": "¿En qué año descendió el Notts County de la Football League por primera vez?",
+      "options": [
+        "2004",
+        "2015",
+        "2023",
+        "2019"
+      ],
+      "answer": 3,
+      "fact": "El Notts County acabó último de la League Two en 2018-19 y cayó a la National League por primera vez; volvió en 2023."
+    },
+    {
+      "theme": "Estadio y afición",
+      "level": 3,
+      "q": "¿Contra qué club logró el Notts County su récord de asistencia en casa, 47.310 espectadores, en 1955?",
+      "options": [
+        "York City",
+        "Nottingham Forest",
+        "Liverpool",
+        "Tottenham Hotspur"
+      ],
+      "answer": 0,
+      "fact": "47.310 personas vieron al Notts County perder 1-0 ante el York City en cuartos de la FA Cup en Meadow Lane el 12 de marzo de 1955."
+    },
+    {
+      "theme": "Récords y orígenes",
+      "level": 3,
+      "q": "¿Qué resultado consiguió el Notts County ante el Rotherham Town en la FA Cup en octubre de 1885?",
+      "options": [
+        "10-0",
+        "15-0",
+        "11-1",
+        "9-0"
+      ],
+      "answer": 1,
+      "fact": "El Notts County venció al Rotherham Town por 15-0 el 24 de octubre de 1885, su mayor goleada histórica."
+    },
+    {
+      "theme": "Leyendas",
+      "level": 3,
+      "q": "¿Qué portero del Notts County jugó 222 partidos consecutivos entre 1907 y 1912?",
+      "options": [
+        "Les Bradd",
+        "John Mounteney",
+        "Albert Iremonger",
+        "Jack Wheeler"
+      ],
+      "answer": 2,
+      "fact": "Albert Iremonger jugó 222 partidos seguidos con el Notts County hasta que una sanción cortó la racha en 1912. Medía 1,96 metros."
+    },
+    {
+      "theme": "Historia del club",
+      "level": 3,
+      "q": "¿Qué resultado hubo en el primer partido entre el Notts County y el Nottingham Forest en marzo de 1866?",
+      "options": [
+        "1-0",
+        "2-1",
+        "3-0",
+        "0-0"
+      ],
+      "answer": 3,
+      "fact": "El primer enfrentamiento entre ambos clubes, el primer partido del Forest, terminó 0-0, con 17 jugadores del Forest frente a 11 del Notts."
+    },
+    {
+      "theme": "Historia del club",
+      "level": 3,
+      "q": "¿Qué famoso entrenador sueco se convirtió en director de fútbol del Notts County en 2009?",
+      "options": [
+        "Sven-Göran Eriksson",
+        "Lars Lagerbäck",
+        "Roy Hodgson",
+        "Tommy Svensson"
+      ],
+      "answer": 0,
+      "fact": "Sven-Göran Eriksson, exseleccionador de Inglaterra, llegó al Notts County como director de fútbol en 2009 con la compra de Munto Finance."
+    },
+    {
+      "theme": "Leyendas",
+      "level": 2,
+      "q": "¿Qué delantero del Notts County era apodado 'Rey de los Cielos' por su juego aéreo?",
+      "options": [
+        "Tommy Lawton",
+        "Tony Hateley",
+        "Jackie Sewell",
+        "Les Bradd"
+      ],
+      "answer": 1,
+      "fact": "Tony Hateley, fichado como medio centro, se convirtió en un delantero goleador conocido como el Rey de los Cielos por su remate de cabeza. Marcó 22 goles en la temporada del título de la Fourth Division de 1970-71."
+    },
+    {
+      "theme": "Récords y orígenes",
+      "level": 3,
+      "q": "¿Qué jugador del Notts County fue vendido al Sheffield Wednesday en 1951 por un récord mundial?",
+      "options": [
+        "Tommy Lawton",
+        "Don Masson",
+        "Jackie Sewell",
+        "Harry Cursham"
+      ],
+      "answer": 2,
+      "fact": "Jackie Sewell pasó del Notts County al Sheffield Wednesday en marzo de 1951 por 34.500 libras, récord mundial de traspaso entonces."
+    },
+    {
+      "theme": "Historia del club",
+      "level": 3,
+      "q": "¿Qué entrenador devolvió al Notts County a la Football League en 2023?",
+      "options": [
+        "Martin Paterson",
+        "Neal Ardley",
+        "Ian Burchnall",
+        "Luke Williams"
+      ],
+      "answer": 3,
+      "fact": "Luke Williams era el entrenador cuando el Notts County sumó 107 puntos en 2022-23 y luego ganó al Chesterfield en la final de los play-off."
+    },
+    {
+      "theme": "Identidad del club",
+      "level": 3,
+      "q": "¿De dónde viene el nombre 'Notts'?",
+      "options": [
+        "Es la abreviatura de Nottinghamshire",
+        "Era el apellido del fundador",
+        "Es una palabra antigua para urraca",
+        "Era el nombre del primer campo"
+      ],
+      "answer": 0,
+      "fact": "'Notts' es la abreviatura de Nottinghamshire, el condado que representa el club."
+    },
+    {
+      "theme": "Identidad del club",
+      "level": 3,
+      "q": "¿Cómo se apodaba al Notts County antes de ser las Urracas?",
+      "options": [
+        "The Tricky Trees",
+        "The Lambs (los Corderos)",
+        "The Rams",
+        "The Foxes"
+      ],
+      "answer": 1,
+      "fact": "Antes de que las rayas blancas y negras los convirtieran en las Urracas, al Notts County se le conocía como los Corderos; un diario de 1883 los llamó Patricians."
+    },
+    {
+      "theme": "Historia del club",
+      "level": 3,
+      "q": "¿Cuántos días estuvo el Notts County en concurso de acreedores entre 2002 y 2003, récord británico?",
+      "options": [
+        "134",
+        "334",
+        "534",
+        "734"
+      ],
+      "answer": 2,
+      "fact": "El Notts County estuvo 534 días en concurso de acreedores entre 2002 y 2003, récord de un club británico, pero evitó la quiebra."
+    },
+    {
+      "theme": "Palmarés",
+      "level": 3,
+      "q": "¿En qué competición fue subcampeón el Notts County en 1980-81?",
+      "options": [
+        "Copa Anglo-Italiana",
+        "FA Cup",
+        "Copa de la Liga",
+        "Copa Anglo-Escocesa"
+      ],
+      "answer": 3,
+      "fact": "El Notts County fue subcampeón de la Copa Anglo-Escocesa en 1980-81; perdió la final ante el Chesterfield."
+    },
+    {
+      "theme": "Historia del club",
+      "level": 3,
+      "q": "¿A qué club venció el Notts County en la final de los play-off de la Second Division de 1991 para subir a la máxima categoría?",
+      "options": [
+        "Brighton & Hove Albion",
+        "Tranmere Rovers",
+        "Leicester City",
+        "Blackburn Rovers"
+      ],
+      "answer": 0,
+      "fact": "El Notts County venció al Brighton & Hove Albion por 3-1 en Wembley en la final de los play-off de 1991 y ascendió a la First Division."
+    },
+    {
+      "theme": "Era moderna",
+      "level": 3,
+      "q": "¿Contra quién perdió el Notts County la final de los play-off de la National League de 2020?",
+      "options": [
+        "Chesterfield",
+        "Harrogate Town",
+        "Wrexham",
+        "Torquay United"
+      ],
+      "answer": 1,
+      "fact": "El Notts County perdió la final de los play-off de la National League de 2020 por 3-1 ante el Harrogate Town en Wembley."
+    },
+    {
+      "theme": "Estadio y afición",
+      "level": 3,
+      "q": "¿Cómo se llama la grada familiar de Meadow Lane?",
+      "options": [
+        "Derek Pavis Stand",
+        "Herbert Chapman Stand",
+        "Haydn Green Family Stand",
+        "Brian Clough Stand"
+      ],
+      "answer": 2,
+      "fact": "La Haydn Green Family Stand está en el extremo de Meadow Lane, detrás de la portería opuesta a la Kop."
+    },
+    {
+      "theme": "Récords y orígenes",
+      "level": 3,
+      "q": "¿Cuántos clubes fundaron la Football League en 1888?",
+      "options": [
+        "10",
+        "14",
+        "20",
+        "12"
+      ],
+      "answer": 3,
+      "fact": "Doce clubes fundaron la Football League en 1888, entre ellos el Notts County. El Notts acabó 11º en la primera temporada y tuvo que pedir la reelección."
+    },
+    {
+      "theme": "Gestas de copa",
+      "level": 3,
+      "q": "¿En qué año invitó la Juventus al Notts County para jugar el primer partido de su nuevo estadio?",
+      "options": [
+        "2011",
+        "1995",
+        "2003",
+        "2017"
+      ],
+      "answer": 0,
+      "fact": "La Juventus invitó al Notts County a estrenar su nuevo estadio en 2011 porque el club italiano adoptó sus rayas blancas y negras del Notts en 1901."
+    }
+  ]
+}

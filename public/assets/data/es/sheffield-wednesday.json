@@ -1,0 +1,694 @@
+{
+  "id": "sheffield-wednesday",
+  "questions": [
+    {
+      "theme": "Identidad del club",
+      "level": 1,
+      "q": "¿Cuál es el estadio del Sheffield Wednesday?",
+      "options": [
+        "Hillsborough",
+        "Bramall Lane",
+        "Elland Road",
+        "Oakwell"
+      ],
+      "answer": 0,
+      "fact": "El Sheffield Wednesday juega en Hillsborough desde 1899, cuando se inauguró como Owlerton. Su capacidad es de 39.732 espectadores."
+    },
+    {
+      "theme": "Identidad del club",
+      "level": 1,
+      "q": "¿Cuál es el apodo del Sheffield Wednesday?",
+      "options": [
+        "The Pilgrims",
+        "The Owls",
+        "The Blades",
+        "The Posh"
+      ],
+      "answer": 1,
+      "fact": "Al Wednesday se le conoce como The Owls (los búhos). Antes se llamaba The Blades, apodo que después conservó el Sheffield United."
+    },
+    {
+      "theme": "Identidad del club",
+      "level": 1,
+      "q": "¿Cuáles son los colores tradicionales del Sheffield Wednesday en casa?",
+      "options": [
+        "Granate y azul claro",
+        "Rayas negras y blancas",
+        "Rayas azules y blancas",
+        "Rayas rojas y blancas"
+      ],
+      "answer": 2,
+      "fact": "El Wednesday siempre ha jugado de azul y blanco, tradicionalmente con rayas verticales."
+    },
+    {
+      "theme": "Récords y orígenes",
+      "level": 1,
+      "q": "¿En qué año se fundó el Sheffield Wednesday?",
+      "options": [
+        "1871",
+        "1886",
+        "1889",
+        "1867"
+      ],
+      "answer": 3,
+      "fact": "El club se fundó el 4 de septiembre de 1867, en un principio como The Wednesday."
+    },
+    {
+      "theme": "Identidad del club",
+      "level": 1,
+      "q": "¿En qué ciudad juega el Sheffield Wednesday?",
+      "options": [
+        "Sheffield",
+        "Leeds",
+        "Nottingham",
+        "Barnsley"
+      ],
+      "answer": 0,
+      "fact": "El Wednesday juega en Sheffield, en South Yorkshire, y disputa el derbi de la ciudad contra el Sheffield United."
+    },
+    {
+      "theme": "Identidad del club",
+      "level": 1,
+      "q": "¿Por qué se llamaba The Wednesday el club en sus orígenes?",
+      "options": [
+        "Su primer capitán se llamaba Wednesday",
+        "Los fundadores tenían media tarde libre los miércoles",
+        "El club se fundó un miércoles",
+        "Su primer campo estaba en Wednesday Street"
+      ],
+      "answer": 1,
+      "fact": "El club nació como equipo de críquet cuyos miembros tenían media tarde libre los miércoles y por eso jugaban ese día."
+    },
+    {
+      "theme": "Identidad del club",
+      "level": 1,
+      "q": "¿Qué ave da su apodo al Sheffield Wednesday?",
+      "options": [
+        "Águila",
+        "Urraca",
+        "Búho",
+        "Petirrojo"
+      ],
+      "answer": 2,
+      "fact": "El nombre The Owls se consolidó tras el traslado a Owlerton en 1899 y con la mascota de búho que George Robertson regaló al club en 1912."
+    },
+    {
+      "theme": "Rivalidades",
+      "level": 1,
+      "q": "¿Qué club es el principal rival del Sheffield Wednesday en el derbi de la ciudad?",
+      "options": [
+        "Barnsley",
+        "Rotherham United",
+        "Doncaster Rovers",
+        "Sheffield United"
+      ],
+      "answer": 3,
+      "fact": "El Sheffield United nació en Bramall Lane en 1889 tras la marcha del Wednesday del campo, y los dos clubes comparten el derbi de Sheffield."
+    },
+    {
+      "theme": "Palmarés",
+      "level": 1,
+      "q": "¿Cuántos títulos de liga ha ganado el Sheffield Wednesday?",
+      "options": [
+        "4",
+        "2",
+        "3",
+        "6"
+      ],
+      "answer": 0,
+      "fact": "El Wednesday fue campeón de Inglaterra cuatro veces: 1902-03, 1903-04, 1928-29 y 1929-30."
+    },
+    {
+      "theme": "Palmarés",
+      "level": 1,
+      "q": "¿Cuántas FA Cups ha ganado el Sheffield Wednesday?",
+      "options": [
+        "1",
+        "3",
+        "4",
+        "2"
+      ],
+      "answer": 1,
+      "fact": "El Wednesday ganó la FA Cup en 1896, 1907 y 1935."
+    },
+    {
+      "theme": "Palmarés",
+      "level": 1,
+      "q": "¿En qué año ganó el Sheffield Wednesday la League Cup, su único título en el torneo?",
+      "options": [
+        "1984",
+        "2005",
+        "1991",
+        "1993"
+      ],
+      "answer": 2,
+      "fact": "El Wednesday venció 1-0 al Manchester United en la final de la League Cup de 1991 en Wembley, siendo un equipo de segunda categoría."
+    },
+    {
+      "theme": "Estadio y afición",
+      "level": 1,
+      "q": "¿Cómo se llamaba el campo del Sheffield Wednesday antes de mudarse a Hillsborough en 1899?",
+      "options": [
+        "Bramall Lane",
+        "Hyde Park",
+        "Owlerton Park",
+        "Olive Grove"
+      ],
+      "answer": 3,
+      "fact": "El Wednesday jugó en Olive Grove entre 1887 y 1899, cuando el contrato de alquiler expiró y el club se mudó a Owlerton, hoy Hillsborough."
+    },
+    {
+      "theme": "Historia del club",
+      "level": 1,
+      "q": "¿En qué año cambió el nombre oficial del club de The Wednesday a Sheffield Wednesday?",
+      "options": [
+        "1929",
+        "1899",
+        "1867",
+        "1912"
+      ],
+      "answer": 0,
+      "fact": "The Wednesday Football Club pasó a llamarse oficialmente Sheffield Wednesday Football Club en 1929."
+    },
+    {
+      "theme": "Estadio y afición",
+      "level": 1,
+      "q": "¿Qué estadio de Sheffield fue sede del Mundial de 1966?",
+      "options": [
+        "Millmoor",
+        "Hillsborough",
+        "Bramall Lane",
+        "Olive Grove"
+      ],
+      "answer": 1,
+      "fact": "Hillsborough fue uno de los estadios del Mundial de 1966 en Inglaterra y acogió partidos del torneo."
+    },
+    {
+      "theme": "Copas",
+      "level": 1,
+      "q": "¿Qué club venció al Sheffield Wednesday en el partido de desempate de la final de la FA Cup de 1993?",
+      "options": [
+        "Liverpool",
+        "Manchester United",
+        "Arsenal",
+        "Everton"
+      ],
+      "answer": 2,
+      "fact": "La final de la FA Cup de 1993 acabó 1-1 y el Arsenal ganó 2-1 el desempate. El Arsenal también venció 2-1 al Wednesday en la final de la League Cup de esa temporada."
+    },
+    {
+      "theme": "Historia del club",
+      "level": 2,
+      "q": "¿Qué entrenador llevó al Wednesday a ganar la League Cup de 1991 y a ascender en la misma temporada?",
+      "options": [
+        "Trevor Francis",
+        "Howard Wilkinson",
+        "Jack Charlton",
+        "Ron Atkinson"
+      ],
+      "answer": 3,
+      "fact": "El Wednesday de Ron Atkinson venció 1-0 al Manchester United en la final de la League Cup de 1991 y ascendió de la Second Division esa misma temporada."
+    },
+    {
+      "theme": "Historia del club",
+      "level": 2,
+      "q": "¿Quién era el entrenador del Sheffield Wednesday cuando perdió las dos finales de copa contra el Arsenal en 1993?",
+      "options": [
+        "Trevor Francis",
+        "Ron Atkinson",
+        "David Pleat",
+        "Danny Wilson"
+      ],
+      "answer": 0,
+      "fact": "Trevor Francis fue jugador-entrenador entre 1991 y 1995, y su equipo perdió en 1993 las finales de la League Cup y de la FA Cup ante el Arsenal."
+    },
+    {
+      "theme": "Historia del club",
+      "level": 2,
+      "q": "¿En qué año jugó el Sheffield Wednesday por última vez en la Premier League?",
+      "options": [
+        "2007",
+        "2000",
+        "1995",
+        "2003"
+      ],
+      "answer": 1,
+      "fact": "El Wednesday descendió de la Premier League al final de la temporada 1999-2000 tras acabar 19.º."
+    },
+    {
+      "theme": "Palmarés",
+      "level": 2,
+      "q": "¿En qué año ganó el Sheffield Wednesday la FA Cup por primera vez?",
+      "options": [
+        "1935",
+        "1890",
+        "1896",
+        "1907"
+      ],
+      "answer": 2,
+      "fact": "El Wednesday ganó su primera FA Cup en 1896 al vencer 2-1 al Wolverhampton Wanderers en Crystal Palace."
+    },
+    {
+      "theme": "Copas",
+      "level": 2,
+      "q": "¿A qué club venció el Wednesday 4-2 en la final de la FA Cup de 1935 en Wembley?",
+      "options": [
+        "Newcastle United",
+        "Preston North End",
+        "Wolverhampton Wanderers",
+        "West Bromwich Albion"
+      ],
+      "answer": 3,
+      "fact": "El Wednesday venció 4-2 al West Bromwich Albion en Wembley en la final de la FA Cup de 1935, su tercer título."
+    },
+    {
+      "theme": "Historia del club",
+      "level": 2,
+      "q": "¿En qué temporada quedó segundo el Wednesday en la First Division, su mejor puesto liguero de la posguerra?",
+      "options": [
+        "1960-61",
+        "1958-59",
+        "1929-30",
+        "1989-90"
+      ],
+      "answer": 0,
+      "fact": "El Wednesday acabó segundo tras el Tottenham Hotspur en 1960-61 y fue el primer equipo en vencer a los Spurs esa temporada."
+    },
+    {
+      "theme": "Historia del club",
+      "level": 2,
+      "q": "¿Qué exentrenador del Leeds United fue nombrado técnico del Wednesday en octubre de 1977 y lo sacó de la Third Division en 1980?",
+      "options": [
+        "Danny Wilson",
+        "Jack Charlton",
+        "Howard Wilkinson",
+        "Ron Atkinson"
+      ],
+      "answer": 1,
+      "fact": "Jack Charlton dirigió al Wednesday entre 1977 y 1983 y logró el ascenso de la Third Division en 1979-80."
+    },
+    {
+      "theme": "Historia del club",
+      "level": 2,
+      "q": "¿Qué entrenador sustituyó a Jack Charlton en 1983 y devolvió al Wednesday a la First Division en su primera temporada?",
+      "options": [
+        "Trevor Francis",
+        "David Pleat",
+        "Howard Wilkinson",
+        "Ron Atkinson"
+      ],
+      "answer": 2,
+      "fact": "Howard Wilkinson logró el ascenso a la First Division en 1983-84 tras 14 años de ausencia, y después entrenó al Leeds United y a Inglaterra."
+    },
+    {
+      "theme": "Historia del club",
+      "level": 2,
+      "q": "¿Qué entrenador llevó al Wednesday a ganar la final de los play-offs de la League One de 2005 en el Millennium Stadium?",
+      "options": [
+        "Dave Jones",
+        "Gary Megson",
+        "Brian Laws",
+        "Paul Sturrock"
+      ],
+      "answer": 3,
+      "fact": "Paul Sturrock llevó al Wednesday a la final de los play-offs de la League One de 2005, donde venció al Hartlepool United en Cardiff y volvió a la Championship."
+    },
+    {
+      "theme": "Historia del club",
+      "level": 2,
+      "q": "¿Qué entrenador llevó al Wednesday a ascender de nuevo a la Championship en 2011-12?",
+      "options": [
+        "Dave Jones",
+        "Gary Megson",
+        "Carlos Carvalhal",
+        "Stuart Gray"
+      ],
+      "answer": 0,
+      "fact": "Dave Jones sustituyó a Gary Megson en marzo de 2012 y llevó al Wednesday al segundo puesto de la League One."
+    },
+    {
+      "theme": "Historia del club",
+      "level": 2,
+      "q": "¿Qué entrenador portugués llevó al Wednesday a la final de los play-offs de la Championship de 2016?",
+      "options": [
+        "Bruno Lage",
+        "Carlos Carvalhal",
+        "Marco Silva",
+        "José Gomes"
+      ],
+      "answer": 1,
+      "fact": "Carlos Carvalhal dirigió al Wednesday entre 2015 y 2017 y lo llevó a la final de los play-offs de la Championship de 2016."
+    },
+    {
+      "theme": "Historia del club",
+      "level": 2,
+      "q": "¿Qué club venció 1-0 al Wednesday en la final de los play-offs de la Championship de 2016 en Wembley?",
+      "options": [
+        "Brighton & Hove Albion",
+        "Derby County",
+        "Hull City",
+        "Leeds United"
+      ],
+      "answer": 2,
+      "fact": "El Hull City venció 1-0 al Sheffield Wednesday en Wembley en la final de los play-offs de la Championship de 2016."
+    },
+    {
+      "theme": "Palmarés",
+      "level": 2,
+      "q": "¿Cuántos puntos sumó el Wednesday en la temporada 2022-23 de League One, récord del club?",
+      "options": [
+        "90",
+        "88",
+        "101",
+        "96"
+      ],
+      "answer": 3,
+      "fact": "El Wednesday acabó tercero de la League One en 2022-23 con 96 puntos, récord del club."
+    },
+    {
+      "theme": "Copas",
+      "level": 2,
+      "q": "El Wednesday perdió 4-0 en Peterborough en la ida de la semifinal de los play-offs de la League One de 2023. ¿Qué pasó en la vuelta en Hillsborough?",
+      "options": [
+        "El Wednesday ganó 5-1 y la tanda de penaltis",
+        "El Wednesday ganó 5-0 en el tiempo reglamentario",
+        "El Peterborough pasó 4-3 en el global",
+        "El Wednesday ganó 4-1 en la prórroga"
+      ],
+      "answer": 0,
+      "fact": "El Wednesday ganó 5-1 la vuelta en Hillsborough para empatar 5-5 el global y venció 5-3 en los penaltis, una noche recordada como el Milagro de Hillsborough."
+    },
+    {
+      "theme": "Copas",
+      "level": 2,
+      "q": "¿Qué delantero del Wednesday marcó el único gol de la final de los play-offs de la League One de 2023 contra el Barnsley?",
+      "options": [
+        "Lee Gregory",
+        "Josh Windass",
+        "Michael Smith",
+        "Barry Bannan"
+      ],
+      "answer": 1,
+      "fact": "Josh Windass marcó en la prórroga y el Wednesday venció 1-0 al Barnsley en Wembley el 29 de mayo de 2023 para volver a la Championship."
+    },
+    {
+      "theme": "Leyendas",
+      "level": 2,
+      "q": "¿Qué delantero del Wednesday empujó al árbitro Paul Alcock en 1998 y recibió una larga sanción?",
+      "options": [
+        "David Hirst",
+        "Chris Waddle",
+        "Paolo Di Canio",
+        "Benito Carbone"
+      ],
+      "answer": 2,
+      "fact": "Paolo Di Canio empujó al árbitro Paul Alcock en Hillsborough en septiembre de 1998 y fue sancionado con una suspensión ampliada."
+    },
+    {
+      "theme": "Leyendas",
+      "level": 2,
+      "q": "¿Qué delantero italiano jugó junto a Paolo Di Canio en Hillsborough entre 1997 y 1999?",
+      "options": [
+        "Gianfranco Zola",
+        "Roberto Di Matteo",
+        "Fabrizio Ravanelli",
+        "Benito Carbone"
+      ],
+      "answer": 3,
+      "fact": "Benito Carbone llegó al Sheffield Wednesday en 1997 y formó una sociedad muy técnica con Paolo Di Canio."
+    },
+    {
+      "theme": "Récords y orígenes",
+      "level": 2,
+      "q": "¿Qué portero del Wednesday fue expulsado a los 13 segundos contra el Wolves en agosto de 2000, la expulsión más rápida del fútbol inglés?",
+      "options": [
+        "Kevin Pressman",
+        "Chris Turner",
+        "Chris Woods",
+        "Scott Carson"
+      ],
+      "answer": 0,
+      "fact": "Kevin Pressman fue expulsado a los 13 segundos por tocar el balón con la mano fuera del área contra el Wolverhampton Wanderers en agosto de 2000."
+    },
+    {
+      "theme": "Leyendas",
+      "level": 2,
+      "q": "¿Qué centrocampista inglés llegó al Wednesday desde el Olympique de Marsella en 1992?",
+      "options": [
+        "Steve McManaman",
+        "Chris Waddle",
+        "John Barnes",
+        "Peter Beardsley"
+      ],
+      "answer": 1,
+      "fact": "Chris Waddle fichó por el Sheffield Wednesday desde el Olympique de Marsella en 1992 y jugó en Hillsborough hasta 1996."
+    },
+    {
+      "theme": "Leyendas",
+      "level": 2,
+      "q": "¿Qué delantero del Wednesday marcó 62 goles en 61 partidos de liga entre 1950 y 1953?",
+      "options": [
+        "Andrew Wilson",
+        "David Hirst",
+        "Derek Dooley",
+        "John Fantham"
+      ],
+      "answer": 2,
+      "fact": "Derek Dooley marcó 62 goles en 61 partidos de liga con el Wednesday antes de que una grave lesión acabara con su carrera en 1953."
+    },
+    {
+      "theme": "Récords y orígenes",
+      "level": 3,
+      "q": "¿Qué jugador tiene el récord de goles del Wednesday en todas las competiciones, con 216 entre 1900 y 1920?",
+      "options": [
+        "John Fantham",
+        "Derek Dooley",
+        "David Hirst",
+        "Andrew Wilson"
+      ],
+      "answer": 3,
+      "fact": "Andrew Wilson marcó 216 goles con el Wednesday, 199 de ellos en liga, entre 1900 y 1920."
+    },
+    {
+      "theme": "Récords y orígenes",
+      "level": 3,
+      "q": "¿Quién es el máximo goleador del Sheffield Wednesday en la posguerra, con 167 goles entre 1957 y 1970?",
+      "options": [
+        "John Fantham",
+        "Andrew Wilson",
+        "Derek Dooley",
+        "David Hirst"
+      ],
+      "answer": 0,
+      "fact": "John Fantham marcó 167 goles con el Wednesday, 147 en liga, entre 1957 y 1970."
+    },
+    {
+      "theme": "Récords y orígenes",
+      "level": 3,
+      "q": "¿Qué jugador del Wednesday marcó seis goles en un partido de Division Two contra el Norwich City en noviembre de 1938?",
+      "options": [
+        "Jimmy Dailey",
+        "Douglas Hunt",
+        "Jimmy Trotter",
+        "Derek Dooley"
+      ],
+      "answer": 1,
+      "fact": "Douglas Hunt marcó seis goles con el Wednesday contra el Norwich City en Division Two el 19 de noviembre de 1938."
+    },
+    {
+      "theme": "Estadio y afición",
+      "level": 3,
+      "q": "¿Cuál es el récord de asistencia del Sheffield Wednesday en Hillsborough?",
+      "options": [
+        "55.000",
+        "80.000",
+        "72.841",
+        "60.000"
+      ],
+      "answer": 2,
+      "fact": "72.841 espectadores vieron al Wednesday contra el Manchester City en la quinta ronda de la FA Cup en Hillsborough el 17 de febrero de 1934."
+    },
+    {
+      "theme": "Récords y orígenes",
+      "level": 3,
+      "q": "¿A qué club venció el Wednesday 12-0 en la primera ronda de la FA Cup de 1891, récord de victoria del club?",
+      "options": [
+        "Chesterfield",
+        "Barnsley",
+        "Notts County",
+        "Halliwell"
+      ],
+      "answer": 3,
+      "fact": "El Wednesday venció 12-0 al Halliwell en Olive Grove en la primera ronda de la FA Cup el 18 de enero de 1891."
+    },
+    {
+      "theme": "Récords y orígenes",
+      "level": 3,
+      "q": "¿Cuál es la mayor victoria del Sheffield Wednesday en liga?",
+      "options": [
+        "9-1 al Birmingham City",
+        "8-0 al Barnsley",
+        "10-0 al Rotherham United",
+        "7-0 al Leeds United"
+      ],
+      "answer": 0,
+      "fact": "El Wednesday venció 9-1 al Birmingham City en Hillsborough en la Division One el 13 de diciembre de 1930."
+    },
+    {
+      "theme": "Récords y orígenes",
+      "level": 3,
+      "q": "La mayor derrota liguera del Wednesday fue 10-0 en 1912 contra qué club?",
+      "options": [
+        "West Bromwich Albion",
+        "Aston Villa",
+        "Everton",
+        "Sunderland"
+      ],
+      "answer": 1,
+      "fact": "El Aston Villa venció 10-0 al Wednesday en Villa Park el 5 de octubre de 1912, récord de derrota liguera del club."
+    },
+    {
+      "theme": "Récords y orígenes",
+      "level": 3,
+      "q": "¿Cuántos goles marcó el Wednesday en la temporada 1958-59, récord del club en una sola campaña?",
+      "options": [
+        "96",
+        "112",
+        "106",
+        "100"
+      ],
+      "answer": 2,
+      "fact": "El Wednesday marcó 106 goles en la temporada 1958-59, récord del club, camino del título de la Second Division."
+    },
+    {
+      "theme": "Récords y orígenes",
+      "level": 3,
+      "q": "¿Qué portero del Wednesday ganó 33 internacionalidades con Inglaterra en Hillsborough, el máximo de un inglés en el club?",
+      "options": [
+        "Kevin Pressman",
+        "Chris Woods",
+        "Peter Shilton",
+        "Ron Springett"
+      ],
+      "answer": 3,
+      "fact": "Ron Springett ganó 33 internacionalidades con Inglaterra mientras jugaba en el Sheffield Wednesday."
+    },
+    {
+      "theme": "Récords y orígenes",
+      "level": 3,
+      "q": "El escocés James Lang, que llegó al Wednesday en 1876, es reconocido como qué?",
+      "options": [
+        "El primer futbolista profesional de Inglaterra",
+        "El primer capitán de Escocia",
+        "El primer entrenador del club",
+        "El primer jugador en marcar en Hillsborough"
+      ],
+      "answer": 0,
+      "fact": "James Lang está reconocido hoy como el primer futbolista profesional de Inglaterra."
+    },
+    {
+      "theme": "Historia del club",
+      "level": 3,
+      "q": "¿Qué entrenador estuvo al frente del Wednesday durante 29 años, de 1891 a 1920, récord del club?",
+      "options": [
+        "Jack Charlton",
+        "Arthur Dickinson",
+        "Robert Brown",
+        "Eric Taylor"
+      ],
+      "answer": 1,
+      "fact": "Arthur Dickinson entrenó al Wednesday entre 1891 y 1920 y dirigió 919 partidos."
+    },
+    {
+      "theme": "Palmarés",
+      "level": 3,
+      "q": "¿Cuál fue el último título importante del Sheffield Wednesday?",
+      "options": [
+        "League Cup 1993",
+        "FA Cup 1935",
+        "League Cup 1991",
+        "FA Cup 1993"
+      ],
+      "answer": 2,
+      "fact": "La League Cup de 1991 es el último título importante del Wednesday. En 1993 perdió las finales de la FA Cup y de la League Cup."
+    },
+    {
+      "theme": "Leyendas",
+      "level": 3,
+      "q": "¿Qué lateral izquierdo del Wednesday ganó 50 internacionalidades con Irlanda del Norte en Hillsborough?",
+      "options": [
+        "Roland Nilsson",
+        "Des Walker",
+        "Jon Newsome",
+        "Nigel Worthington"
+      ],
+      "answer": 3,
+      "fact": "Nigel Worthington ganó 50 internacionalidades con Irlanda del Norte como jugador del Wednesday y después fue seleccionador de Irlanda del Norte."
+    },
+    {
+      "theme": "Leyendas",
+      "level": 3,
+      "q": "¿Qué lateral derecho sueco capitaneó a su selección hasta el tercer puesto del Mundial de 1994 mientras jugaba en el Wednesday?",
+      "options": [
+        "Roland Nilsson",
+        "Dan Petrescu",
+        "Siggi Jonsson",
+        "Emerson Thome"
+      ],
+      "answer": 0,
+      "fact": "Roland Nilsson jugó en el Wednesday entre 1989 y 1994 y capitaneó a Suecia hasta el tercer puesto del Mundial de 1994."
+    },
+    {
+      "theme": "Historia del club",
+      "level": 3,
+      "q": "¿Cuántos puntos le restaron al Wednesday al inicio de la temporada 2020-21 antes de que se redujeran a seis en apelación?",
+      "options": [
+        "15",
+        "12",
+        "6",
+        "9"
+      ],
+      "answer": 1,
+      "fact": "Al Wednesday le quitaron 12 puntos por incumplir las normas financieras de la EFL antes de la temporada 2020-21, rebajados a seis en apelación."
+    },
+    {
+      "theme": "Historia del club",
+      "level": 3,
+      "q": "¿Qué entrenador dejó el Wednesday en 1988 rumbo al Leeds United y después fue seleccionador interino de Inglaterra?",
+      "options": [
+        "Trevor Francis",
+        "Jack Charlton",
+        "Howard Wilkinson",
+        "Ron Atkinson"
+      ],
+      "answer": 2,
+      "fact": "Howard Wilkinson se marchó del Wednesday al Leeds United en 1988 y más tarde fue seleccionador interino de Inglaterra."
+    },
+    {
+      "theme": "Copas",
+      "level": 3,
+      "q": "¿Quién marcó el único gol con el que el Wednesday venció al Manchester United en la final de la League Cup de 1991?",
+      "options": [
+        "David Hirst",
+        "Chris Waddle",
+        "Nigel Pearson",
+        "John Sheridan"
+      ],
+      "answer": 3,
+      "fact": "John Sheridan marcó el gol del 1-0 del Sheffield Wednesday al Manchester United en la final de la League Cup de 1991 en Wembley."
+    },
+    {
+      "theme": "Historia del club",
+      "level": 3,
+      "q": "¿Qué entrenador estaba al frente del Wednesday cuando descendió de la Premier League al final de 1999-2000?",
+      "options": [
+        "Danny Wilson",
+        "Trevor Francis",
+        "Ron Atkinson",
+        "David Pleat"
+      ],
+      "answer": 0,
+      "fact": "Danny Wilson dirigió al Wednesday entre 1998 y 2000, y el club acabó 19.º en la Premier League de 1999-2000 y descendió."
+    }
+  ]
+}

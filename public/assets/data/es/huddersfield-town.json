@@ -1,0 +1,694 @@
+{
+  "id": "huddersfield-town",
+  "questions": [
+    {
+      "theme": "Identidad del club",
+      "level": 1,
+      "q": "¿Cuál es el estadio del Huddersfield Town?",
+      "options": [
+        "Accu Stadium",
+        "Elland Road",
+        "Oakwell",
+        "Valley Parade"
+      ],
+      "answer": 0,
+      "fact": "El Town juega en el Kirklees Stadium desde 1994; desde 2025 se llama Accu Stadium."
+    },
+    {
+      "theme": "Identidad del club",
+      "level": 1,
+      "q": "¿Cuál es el apodo del Huddersfield Town?",
+      "options": [
+        "The Bantams",
+        "The Terriers",
+        "The Tykes",
+        "The Owls"
+      ],
+      "answer": 1,
+      "fact": "El nombre de Terriers, tomado del Yorkshire terrier, lo adoptó el club en 1969."
+    },
+    {
+      "theme": "Identidad del club",
+      "level": 1,
+      "q": "¿Cuáles son los colores tradicionales del Huddersfield Town como local?",
+      "options": [
+        "Granate y azul claro",
+        "Rayas rojas y blancas",
+        "Rayas azules y blancas",
+        "Rayas negras y blancas"
+      ],
+      "answer": 2,
+      "fact": "El Huddersfield adoptó las rayas azules y blancas en 1913 y las ha vestido durante casi toda su historia."
+    },
+    {
+      "theme": "Identidad del club",
+      "level": 1,
+      "q": "¿En qué condado inglés está Huddersfield?",
+      "options": [
+        "Yorkshire",
+        "Lancashire",
+        "Derbyshire",
+        "Nottinghamshire"
+      ],
+      "answer": 0,
+      "fact": "Huddersfield es una ciudad de West Yorkshire, en el borde de los Pennines."
+    },
+    {
+      "theme": "Récords y orígenes",
+      "level": 1,
+      "q": "¿En qué año se fundó el Huddersfield Town?",
+      "options": [
+        "1895",
+        "1889",
+        "1919",
+        "1908"
+      ],
+      "answer": 3,
+      "fact": "El Huddersfield Town se fundó el 15 de agosto de 1908 y se unió a la Football League en 1910."
+    },
+    {
+      "theme": "Récords y orígenes",
+      "level": 1,
+      "q": "¿Qué estadio dejó el Huddersfield Town en 1994?",
+      "options": [
+        "Fartown",
+        "Leeds Road",
+        "Spring Grove",
+        "Belle Vue"
+      ],
+      "answer": 1,
+      "fact": "El Town jugó en Leeds Road desde 1908 hasta 1994, cuando se mudó al nuevo Kirklees Stadium."
+    },
+    {
+      "theme": "Historia del club",
+      "level": 1,
+      "q": "¿Cuántos títulos consecutivos de la First Division ganó el Huddersfield entre 1923 y 1926?",
+      "options": [
+        "Dos",
+        "Cuatro",
+        "Tres",
+        "Cinco"
+      ],
+      "answer": 2,
+      "fact": "El Town ganó el título en 1923-24, 1924-25 y 1925-26, siendo el primer club en ganar tres seguidos."
+    },
+    {
+      "theme": "Copas",
+      "level": 1,
+      "q": "¿Qué trofeo ganó el Huddersfield Town en 1922?",
+      "options": [
+        "FA Cup",
+        "League Cup",
+        "FA Trophy",
+        "League Trophy"
+      ],
+      "answer": 0,
+      "fact": "El Huddersfield venció 1-0 al Preston North End en la final de la FA Cup de 1922 en Stamford Bridge."
+    },
+    {
+      "theme": "Copas",
+      "level": 1,
+      "q": "¿A quién venció el Huddersfield Town en la final de la FA Cup de 1922?",
+      "options": [
+        "Bolton Wanderers",
+        "Preston North End",
+        "Arsenal",
+        "Aston Villa"
+      ],
+      "answer": 1,
+      "fact": "El Preston North End cayó 1-0 en Stamford Bridge en la final de 1922."
+    },
+    {
+      "theme": "Estadio y afición",
+      "level": 1,
+      "q": "¿Qué canción es el himno del Huddersfield Town desde 1920?",
+      "options": [
+        "Abide With Me",
+        "You'll Never Walk Alone",
+        "On Ilkla Moor Baht 'at",
+        "Smile A While"
+      ],
+      "answer": 3,
+      "fact": "Smile A While la escribió G. W. Chappell y se cantó por primera vez antes de la final de la FA Cup de 1920."
+    },
+    {
+      "theme": "Identidad del club",
+      "level": 1,
+      "q": "¿Qué animal aparece en el escudo del Huddersfield Town?",
+      "options": [
+        "Un león",
+        "Un zorro",
+        "Un terrier",
+        "Un canario"
+      ],
+      "answer": 2,
+      "fact": "El escudo del club muestra un Yorkshire terrier sobre la pancarta, a juego con el apodo Terriers."
+    },
+    {
+      "theme": "Historia del club",
+      "level": 1,
+      "q": "¿Qué entrenador llevó al Huddersfield a sus primeros títulos de liga antes de marcharse al Arsenal?",
+      "options": [
+        "Bill Shankly",
+        "Herbert Chapman",
+        "Brian Clough",
+        "Matt Busby"
+      ],
+      "answer": 1,
+      "fact": "Herbert Chapman dirigió al Town de 1921 a 1925 y después se fue al Arsenal."
+    },
+    {
+      "theme": "Era moderna",
+      "level": 1,
+      "q": "¿En qué año ascendió el Huddersfield a la Premier League?",
+      "options": [
+        "2017",
+        "2012",
+        "2004",
+        "2022"
+      ],
+      "answer": 0,
+      "fact": "El Town subió por los play-offs de la Championship en 2017, ganando al Reading en los penaltis."
+    },
+    {
+      "theme": "Leyendas",
+      "level": 1,
+      "q": "¿Qué delantero del Huddersfield fue vendido al Manchester City por un récord británico en 1961?",
+      "options": [
+        "Andy Booth",
+        "Jordan Rhodes",
+        "Marcus Stewart",
+        "Denis Law"
+      ],
+      "answer": 3,
+      "fact": "Denis Law llegó al Manchester City en 1961 por 55.000 libras, récord británico de la época."
+    },
+    {
+      "theme": "Estadio y afición",
+      "level": 1,
+      "q": "¿Cuál es el nombre oficial del estadio del Huddersfield Town, sin patrocinador?",
+      "options": [
+        "Kirklees Stadium",
+        "Leeds Road Arena",
+        "Galpharm Arena",
+        "Huddersfield Park"
+      ],
+      "answer": 0,
+      "fact": "El campo se inauguró en 1994 como Kirklees Stadium y desde entonces ha tenido varios nombres patrocinados."
+    },
+    {
+      "theme": "Historia del club",
+      "level": 2,
+      "q": "¿Qué jugador del Huddersfield fue el primero del fútbol inglés en marcar directamente de córner, en 1924?",
+      "options": [
+        "Wilf Mannion",
+        "Billy Smith",
+        "Clem Stephenson",
+        "George Brown"
+      ],
+      "answer": 1,
+      "fact": "Billy Smith marcó directo desde un córner contra el Manchester City en octubre de 1924."
+    },
+    {
+      "theme": "Historia del club",
+      "level": 2,
+      "q": "¿Cómo se decidió el título de 1923-24 que el Huddersfield ganó al Cardiff City?",
+      "options": [
+        "Diferencia de goles",
+        "Play-off",
+        "Promedio de goles",
+        "Lanzamiento de moneda"
+      ],
+      "answer": 2,
+      "fact": "Ambos clubes sumaron 57 puntos y el Town se llevó el título por 0,024 de promedio de goles."
+    },
+    {
+      "theme": "Palmarés",
+      "level": 2,
+      "q": "¿Cuántas veces quedó subcampeón de la First Division el Huddersfield?",
+      "options": [
+        "Tres",
+        "Dos",
+        "Cuatro",
+        "Una"
+      ],
+      "answer": 0,
+      "fact": "El Town terminó segundo en 1926-27, 1927-28 y 1933-34."
+    },
+    {
+      "theme": "Palmarés",
+      "level": 2,
+      "q": "¿Cuántas finales de la FA Cup perdió el Huddersfield en los años 1920 y 1930?",
+      "options": [
+        "Una",
+        "Dos",
+        "Tres",
+        "Cuatro"
+      ],
+      "answer": 3,
+      "fact": "El Town perdió las finales de 1920, 1928, 1930 y 1938 después de ganarla en 1922."
+    },
+    {
+      "theme": "Récords y orígenes",
+      "level": 2,
+      "q": "¿Cuál fue la mayor entrada de la historia del Huddersfield Town en casa?",
+      "options": [
+        "45.500",
+        "67.037",
+        "38.000",
+        "24.121"
+      ],
+      "answer": 1,
+      "fact": "67.037 personas vieron un partido de la FA Cup contra el Arsenal en Leeds Road en 1932."
+    },
+    {
+      "theme": "Leyendas",
+      "level": 2,
+      "q": "¿Quién es el máximo goleador histórico del Huddersfield Town?",
+      "options": [
+        "Wilf Mannion",
+        "Andy Booth",
+        "George Brown",
+        "Jordan Rhodes"
+      ],
+      "answer": 2,
+      "fact": "George Brown marcó 159 goles con el Town después de llegar al club en 1921."
+    },
+    {
+      "theme": "Leyendas",
+      "level": 2,
+      "q": "¿Qué interior inglés del Huddersfield era apodado el \"Golden Boy\"?",
+      "options": [
+        "Wilf Mannion",
+        "Billy Smith",
+        "Ray Wilson",
+        "Clem Stephenson"
+      ],
+      "answer": 0,
+      "fact": "Wilf Mannion, estrella de los años 1940 y 1950, era conocido como el Golden Boy."
+    },
+    {
+      "theme": "Leyendas",
+      "level": 2,
+      "q": "¿Qué lateral izquierdo del Huddersfield ganó el Mundial de 1966 con Inglaterra?",
+      "options": [
+        "Roy Goodall",
+        "Trevor Cherry",
+        "Ron Staniforth",
+        "Ray Wilson"
+      ],
+      "answer": 3,
+      "fact": "Ray Wilson jugó en el Town de 1964 a 1969 y ganó el Mundial con Inglaterra en 1966."
+    },
+    {
+      "theme": "Leyendas",
+      "level": 2,
+      "q": "¿Qué futuro entrenador del Liverpool jugó en el Huddersfield antes de dirigir al club entre 1956 y 1959?",
+      "options": [
+        "Don Welsh",
+        "Bill Shankly",
+        "Bob Paisley",
+        "Joe Fagan"
+      ],
+      "answer": 1,
+      "fact": "Bill Shankly jugó en el Town desde 1932 y dirigió al club hasta marcharse al Liverpool en diciembre de 1959."
+    },
+    {
+      "theme": "Historia del club",
+      "level": 2,
+      "q": "¿Qué entrenador volvió en 2023 para salvar al Huddersfield del descenso?",
+      "options": [
+        "Carlos Corberán",
+        "David Wagner",
+        "Neil Warnock",
+        "Darren Moore"
+      ],
+      "answer": 2,
+      "fact": "Neil Warnock tomó el equipo en febrero de 2023 y mantuvo al Town en la Championship."
+    },
+    {
+      "theme": "Era moderna",
+      "level": 2,
+      "q": "¿Qué entrenador llevó al Huddersfield a la final de los play-offs de la Championship de 2022?",
+      "options": [
+        "Carlos Corberán",
+        "Danny Cowley",
+        "Mark Fotheringham",
+        "Jan Siewert"
+      ],
+      "answer": 0,
+      "fact": "Carlos Corberán llevó al Town al tercer puesto en 2021-22; perdieron la final 1-0 contra el Nottingham Forest."
+    },
+    {
+      "theme": "Era moderna",
+      "level": 2,
+      "q": "¿Cuántos puntos sumó el Huddersfield en su temporada 2018-19 de la Premier League?",
+      "options": [
+        "24",
+        "30",
+        "22",
+        "16"
+      ],
+      "answer": 3,
+      "fact": "El Town descendió en el puesto 20 con solo 16 puntos y tres victorias."
+    },
+    {
+      "theme": "Rivalidades",
+      "level": 2,
+      "q": "¿Qué dos clubes de West Yorkshire son los principales rivales del Huddersfield Town?",
+      "options": [
+        "Sheffield United y Barnsley",
+        "Leeds United y Bradford City",
+        "Hull City y York City",
+        "Doncaster y Rotherham"
+      ],
+      "answer": 1,
+      "fact": "El Leeds United y el Bradford City están considerados los principales rivales del Town."
+    },
+    {
+      "theme": "Estadio y afición",
+      "level": 2,
+      "q": "¿En qué año pasó el Huddersfield a ser dueño único de su estadio?",
+      "options": [
+        "2025",
+        "2019",
+        "2010",
+        "2022"
+      ],
+      "answer": 0,
+      "fact": "El Town compró su parte al Kirklees Council y a los Huddersfield Giants para ser dueño del Accu Stadium en septiembre de 2025."
+    },
+    {
+      "theme": "Historia del club",
+      "level": 2,
+      "q": "¿Qué le ocurrió al Huddersfield Town en 1912?",
+      "options": [
+        "Ganó la FA Cup",
+        "Se mudó a Leeds",
+        "Entró en liquidación",
+        "Se unió a la Premier League"
+      ],
+      "answer": 2,
+      "fact": "Una nueva sociedad limitada asumió los activos del club en 1912 tras el colapso de la empresa original."
+    },
+    {
+      "theme": "Historia del club",
+      "level": 2,
+      "q": "¿Con qué club negoció el Huddersfield una fusión en 1919?",
+      "options": [
+        "Bradford City",
+        "Barnsley",
+        "Sheffield Wednesday",
+        "Leeds United"
+      ],
+      "answer": 3,
+      "fact": "El presidente Hilton Crowther planeó fusionar al Town con el Leeds United y mudarse a Leeds; la recaudación de los aficionados lo impidió."
+    },
+    {
+      "theme": "Récords y orígenes",
+      "level": 2,
+      "q": "¿Qué delantero del Huddersfield marcó 36 goles de liga en la temporada 2011-12?",
+      "options": [
+        "Nahki Wells",
+        "Jordan Rhodes",
+        "James Vaughan",
+        "Andy Booth"
+      ],
+      "answer": 1,
+      "fact": "Jordan Rhodes marcó 36 goles de liga en la League One en 2011-12 antes de fichar por el Blackburn Rovers."
+    },
+    {
+      "theme": "Era moderna",
+      "level": 2,
+      "q": "¿Qué defensa marcó el penalti decisivo de la tanda en la final de los play-offs de la Championship de 2017?",
+      "options": [
+        "Christopher Schindler",
+        "Michael Hefele",
+        "Chris Löwe",
+        "Jonas Lössl"
+      ],
+      "answer": 0,
+      "fact": "Christopher Schindler marcó el penalti decisivo en la tanda en la que el Town ganó al Reading por 4-3 en Wembley."
+    },
+    {
+      "theme": "Historia del club",
+      "level": 2,
+      "q": "¿Qué entrenador dirigió al Huddersfield en su primera temporada en la Premier League?",
+      "options": [
+        "Simon Grayson",
+        "Jan Siewert",
+        "David Wagner",
+        "Chris Powell"
+      ],
+      "answer": 2,
+      "fact": "David Wagner dirigió al Town de 2015 a 2019, incluida su temporada 2017-18 en la Premier League."
+    },
+    {
+      "theme": "Copas",
+      "level": 2,
+      "q": "¿A qué club venció el Huddersfield en la final de los play-offs de 2004?",
+      "options": [
+        "Mansfield Town",
+        "Bristol Rovers",
+        "Sheffield United",
+        "Reading"
+      ],
+      "answer": 0,
+      "fact": "El Town ganó al Mansfield Town en los penaltis tras un 0-0 en la final de los play-offs de la Division Three de 2004."
+    },
+    {
+      "theme": "Historia del club",
+      "level": 3,
+      "q": "El Huddersfield ganaba 5-1 en Charlton en diciembre de 1957, pero perdió por qué resultado?",
+      "options": [
+        "6-5",
+        "7-6",
+        "5-4",
+        "8-7"
+      ],
+      "answer": 1,
+      "fact": "El Town ganaba 5-1 con 30 minutos por jugar en Charlton, pero perdió 7-6 en uno de los partidos más locos de la liga."
+    },
+    {
+      "theme": "Historia del club",
+      "level": 3,
+      "q": "¿Qué tuvo de especial la final de la FA Cup de 1938 que el Huddersfield perdió contra el Preston?",
+      "options": [
+        "Primera final en Wembley",
+        "Primera decidida en los penaltis",
+        "Primera con partido de desempate",
+        "Primera emitida entera por televisión"
+      ],
+      "answer": 3,
+      "fact": "La final de 1938, perdida 1-0 tras la prórroga, fue la primera final de la FA Cup emitida completa por televisión."
+    },
+    {
+      "theme": "Historia del club",
+      "level": 3,
+      "q": "¿Qué jugador del Huddersfield marcó un triplete con Escocia contra Inglaterra en Wembley en 1928?",
+      "options": [
+        "Alex Jackson",
+        "Bob Kelly",
+        "Tom Wilson",
+        "Roy Goodall"
+      ],
+      "answer": 0,
+      "fact": "El triplete de Alex Jackson ayudó a Escocia, los \"Wembley Wizards\", a ganar 5-1 a Inglaterra en 1928."
+    },
+    {
+      "theme": "Era moderna",
+      "level": 3,
+      "q": "¿En qué puesto terminó el Huddersfield en la League One en 2025-26?",
+      "options": [
+        "3.º",
+        "18.º",
+        "9.º",
+        "6.º"
+      ],
+      "answer": 2,
+      "fact": "El Town acabó noveno en la League One en 2025-26 y cambió de entrenador en enero."
+    },
+    {
+      "theme": "Leyendas",
+      "level": 3,
+      "q": "¿Qué defensa del Huddersfield fue elegido Jugador del Año en 2023 y en 2024?",
+      "options": [
+        "Jonathan Hogg",
+        "Michal Helik",
+        "Lee Nicholls",
+        "Christopher Schindler"
+      ],
+      "answer": 1,
+      "fact": "El central polaco Michal Helik ganó el trofeo Hargreaves Memorial en 2022-23 y 2023-24."
+    },
+    {
+      "theme": "Leyendas",
+      "level": 3,
+      "q": "¿Qué centrocampista llegó al Town en 2013 y después fue capitán del club varias temporadas?",
+      "options": [
+        "Lewis O'Brien",
+        "Aaron Mooy",
+        "Michal Helik",
+        "Jonathan Hogg"
+      ],
+      "answer": 3,
+      "fact": "Jonathan Hogg llegó del Watford en 2013 y sumó más de 300 partidos con el Town."
+    },
+    {
+      "theme": "Historia del club",
+      "level": 3,
+      "q": "¿Contra qué club perdió el Huddersfield por 10-1 en noviembre de 1987?",
+      "options": [
+        "Manchester City",
+        "Liverpool",
+        "Everton",
+        "Arsenal"
+      ],
+      "answer": 0,
+      "fact": "El Town perdió 10-1 en Maine Road en noviembre de 1987 camino del descenso a la Second Division."
+    },
+    {
+      "theme": "Historia del club",
+      "level": 3,
+      "q": "¿Con qué entrenador ganó el Huddersfield la Fourth Division en 1979-80 con 101 goles?",
+      "options": [
+        "Tom Johnston",
+        "Neil Warnock",
+        "Mick Buxton",
+        "Ian Greaves"
+      ],
+      "answer": 2,
+      "fact": "Mick Buxton tomó el equipo en 1978 y llevó al Town al título de la Fourth Division con 101 goles marcados."
+    },
+    {
+      "theme": "Historia del club",
+      "level": 3,
+      "q": "¿A qué club venció el Huddersfield en la final de los play-offs de 1995 en Wembley?",
+      "options": [
+        "Sheffield United",
+        "Bristol Rovers",
+        "Mansfield Town",
+        "Reading"
+      ],
+      "answer": 1,
+      "fact": "El Town ganó 2-1 al Bristol Rovers en Wembley en 1995 para volver a la segunda categoría."
+    },
+    {
+      "theme": "Historia del club",
+      "level": 3,
+      "q": "¿A qué club venció el Huddersfield en los penaltis en la final de los play-offs de la League One de 2012?",
+      "options": [
+        "Reading",
+        "Bristol Rovers",
+        "Mansfield Town",
+        "Sheffield United"
+      ],
+      "answer": 3,
+      "fact": "El Town ganó 8-7 en los penaltis tras un 0-0 contra el Sheffield United en Wembley en 2012."
+    },
+    {
+      "theme": "Era moderna",
+      "level": 3,
+      "q": "¿Qué empresario estadounidense compró el Huddersfield Town en 2023?",
+      "options": [
+        "Kevin Nagle",
+        "Dean Hoyle",
+        "Barry Rubery",
+        "Ken Davy"
+      ],
+      "answer": 0,
+      "fact": "Kevin Nagle, dueño del Sacramento Republic de la USL, completó la compra en junio de 2023."
+    },
+    {
+      "theme": "Era moderna",
+      "level": 3,
+      "q": "¿Qué delantero fue el máximo goleador del Town en 2025-26 con 12 goles en todas las competiciones?",
+      "options": [
+        "Callum Marshall",
+        "Bojan Radulović",
+        "Leo Castledine",
+        "Murray Wallace"
+      ],
+      "answer": 2,
+      "fact": "Leo Castledine marcó 12 goles en 2025-26, 10 de ellos en la League One."
+    },
+    {
+      "theme": "Era moderna",
+      "level": 3,
+      "q": "¿Qué entrenador fue destituido por el Huddersfield en enero de 2026?",
+      "options": [
+        "Michael Duff",
+        "Lee Grant",
+        "Darren Moore",
+        "Liam Manning"
+      ],
+      "answer": 1,
+      "fact": "Lee Grant fue destituido el 17 de enero de 2026 tras 36 partidos al frente."
+    },
+    {
+      "theme": "Palmarés",
+      "level": 3,
+      "q": "¿Qué antigua estrella del Town dirigió al club en las finales de la FA Cup de 1930 y 1938?",
+      "options": [
+        "Herbert Chapman",
+        "Cecil Potter",
+        "Ian Greaves",
+        "Clem Stephenson"
+      ],
+      "answer": 3,
+      "fact": "Clem Stephenson, estrella de los equipos campeones de los años 1920, dirigió al Town de 1929 a 1942."
+    },
+    {
+      "theme": "Rivalidades",
+      "level": 3,
+      "q": "¿En qué años creció la rivalidad del Huddersfield con el Peterborough United por los play-offs?",
+      "options": [
+        "1992 y 2011",
+        "2004 y 2012",
+        "1995 y 2017",
+        "1988 y 2000"
+      ],
+      "answer": 0,
+      "fact": "El Town se midió al Peterborough en los play-offs de 1992 y 2011, alimentando una rivalidad inesperada."
+    },
+    {
+      "theme": "Cultura de aficionados",
+      "level": 3,
+      "q": "¿Qué primer ministro nacido en Huddersfield era aficionado del club?",
+      "options": [
+        "Winston Churchill",
+        "Harold Wilson",
+        "Clement Attlee",
+        "Anthony Eden"
+      ],
+      "answer": 1,
+      "fact": "Harold Wilson, primer ministro en 1964-70 y 1974-76, nació en Huddersfield y era seguidor del club."
+    },
+    {
+      "theme": "Historia del club",
+      "level": 3,
+      "q": "¿En qué año descendió el Huddersfield a la Fourth Division por primera vez?",
+      "options": [
+        "1965",
+        "1980",
+        "1975",
+        "1988"
+      ],
+      "answer": 2,
+      "fact": "El Huddersfield descendió a la Fourth Division por primera vez en 1974-75."
+    },
+    {
+      "theme": "Récords y orígenes",
+      "level": 3,
+      "q": "¿Qué jugador se convirtió en el primer jugador negro del Huddersfield cuando debutó en febrero de 1974?",
+      "options": [
+        "Lloyd Maitland",
+        "Albert Johanneson",
+        "Clyde Best",
+        "Viv Anderson"
+      ],
+      "answer": 0,
+      "fact": "Lloyd Maitland debutó con el Town contra el Hereford United el 8 de febrero de 1974."
+    }
+  ]
+}
