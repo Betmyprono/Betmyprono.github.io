@@ -1,0 +1,694 @@
+{
+  "id": "birmingham-city",
+  "questions": [
+    {
+      "theme": "Club Identity",
+      "level": 1,
+      "q": "Which stadium is Birmingham City's home ground?",
+      "options": [
+        "St Andrew's",
+        "Villa Park",
+        "The Hawthorns",
+        "Molineux"
+      ],
+      "answer": 0,
+      "fact": "St Andrew's has been Birmingham City's home since 1906 and sits in the Bordesley area of the city."
+    },
+    {
+      "theme": "Club Identity",
+      "level": 1,
+      "q": "What is Birmingham City's main nickname?",
+      "options": [
+        "The Baggies",
+        "The Potters",
+        "Blues",
+        "The Hornets"
+      ],
+      "answer": 2,
+      "fact": "The club is known as Blues after its royal blue kit, and supporters are often called Bluenoses."
+    },
+    {
+      "theme": "Club Identity",
+      "level": 1,
+      "q": "What is Birmingham City's main home kit colour?",
+      "options": [
+        "Claret and blue",
+        "Royal blue",
+        "Red and white stripes",
+        "Yellow and green"
+      ],
+      "answer": 1,
+      "fact": "Birmingham have worn royal blue as their main home colour since the early years of the 20th century."
+    },
+    {
+      "theme": "Rivalries",
+      "level": 1,
+      "q": "Which club is Birmingham City's main rival in the Second City derby?",
+      "options": [
+        "Wolverhampton Wanderers",
+        "West Bromwich Albion",
+        "Coventry City",
+        "Aston Villa"
+      ],
+      "answer": 3,
+      "fact": "The Second City derby against Aston Villa is one of English football's fiercest local rivalries, with meetings dating back to the 1880s."
+    },
+    {
+      "theme": "Club Culture",
+      "level": 1,
+      "q": "Which song is Birmingham City's famous club anthem?",
+      "options": [
+        "Keep Right On",
+        "Delilah",
+        "Hi Ho Silver Lining",
+        "Mull of Kintyre"
+      ],
+      "answer": 0,
+      "fact": "Keep Right On (To the End of the Road) has been the club's signature anthem since it was adopted by supporters in the 1950s."
+    },
+    {
+      "theme": "Cup Glory",
+      "level": 1,
+      "q": "Which major trophy did Birmingham City win at Wembley in 2011?",
+      "options": [
+        "FA Cup",
+        "League Cup",
+        "Europa League",
+        "Full Members Cup"
+      ],
+      "answer": 1,
+      "fact": "Birmingham beat Arsenal 2-1 at Wembley on 27 February 2011 to win the League Cup, their first major trophy since 1963."
+    },
+    {
+      "theme": "Modern Era",
+      "level": 1,
+      "q": "Which league title did Birmingham City win in the 2024-25 season?",
+      "options": [
+        "Premier League",
+        "Championship",
+        "League One",
+        "League Two"
+      ],
+      "answer": 2,
+      "fact": "Birmingham won the 2024-25 League One title under Chris Davies and returned to the Championship."
+    },
+    {
+      "theme": "Club Identity",
+      "level": 1,
+      "q": "In which city is Birmingham City based?",
+      "options": [
+        "Wolverhampton",
+        "Coventry",
+        "Stoke-on-Trent",
+        "Birmingham"
+      ],
+      "answer": 3,
+      "fact": "The club was formed in Birmingham in 1875 and has played in the Bordesley district since moving to St Andrew's in 1906."
+    },
+    {
+      "theme": "Records & Origins",
+      "level": 2,
+      "q": "In which year was Birmingham City founded?",
+      "options": [
+        "1875",
+        "1888",
+        "1892",
+        "1906"
+      ],
+      "answer": 0,
+      "fact": "The club was founded in 1875 as Small Heath Alliance, became Small Heath in 1888, Birmingham in 1905 and Birmingham City in 1943."
+    },
+    {
+      "theme": "Records & Origins",
+      "level": 2,
+      "q": "What was Birmingham City's original name when the club was formed in 1875?",
+      "options": [
+        "Birmingham St George's",
+        "Small Heath Alliance",
+        "Saltley Rovers",
+        "Bordesley Wanderers"
+      ],
+      "answer": 1,
+      "fact": "Small Heath Alliance was formed in 1875 by members of a local cricket club before the name changed to Small Heath in 1888."
+    },
+    {
+      "theme": "Cup Glory",
+      "level": 2,
+      "q": "In which year did Birmingham City first reach an FA Cup final?",
+      "options": [
+        "1911",
+        "1921",
+        "1931",
+        "1956"
+      ],
+      "answer": 2,
+      "fact": "Birmingham lost 2-1 to West Bromwich Albion in the 1931 FA Cup final, with Joe Bradford scoring their only goal."
+    },
+    {
+      "theme": "Cup Glory",
+      "level": 2,
+      "q": "Which Manchester City goalkeeper famously played on with a broken neck in the 1956 FA Cup final against Birmingham?",
+      "options": [
+        "Frank Swift",
+        "Peter Shilton",
+        "Gordon Banks",
+        "Bert Trautmann"
+      ],
+      "answer": 3,
+      "fact": "Bert Trautmann broke a vertebra late in the 1956 final but stayed on the pitch as Manchester City beat Birmingham 3-1."
+    },
+    {
+      "theme": "Legends",
+      "level": 2,
+      "q": "Which Birmingham City forward became Britain's first £1 million footballer when he joined Nottingham Forest in 1979?",
+      "options": [
+        "Trevor Francis",
+        "Bob Latchford",
+        "Kevin Phillips",
+        "Christophe Dugarry"
+      ],
+      "answer": 0,
+      "fact": "Trevor Francis moved from Birmingham to Nottingham Forest in February 1979 and scored the winner in that season's European Cup final."
+    },
+    {
+      "theme": "Records & Origins",
+      "level": 2,
+      "q": "Who is Birmingham City's all-time record goalscorer?",
+      "options": [
+        "Trevor Francis",
+        "Joe Bradford",
+        "Gil Merrick",
+        "Bob Latchford"
+      ],
+      "answer": 1,
+      "fact": "Joe Bradford scored 267 goals in 445 appearances for Birmingham between 1920 and 1935, including 249 league goals."
+    },
+    {
+      "theme": "Cup Glory",
+      "level": 2,
+      "q": "Which manager led Birmingham City to League Cup glory in 2011?",
+      "options": [
+        "Steve Bruce",
+        "Chris Hughton",
+        "Alex McLeish",
+        "Gary Rowett"
+      ],
+      "answer": 2,
+      "fact": "Alex McLeish was Birmingham's manager for the 2-1 win over Arsenal in the 2011 final, and he left for Aston Villa later that summer."
+    },
+    {
+      "theme": "Modern Era",
+      "level": 2,
+      "q": "Which NFL legend became a minority investor in Birmingham City in 2023?",
+      "options": [
+        "Peyton Manning",
+        "Joe Montana",
+        "Patrick Mahomes",
+        "Tom Brady"
+      ],
+      "answer": 3,
+      "fact": "Tom Brady became a minority owner and board adviser at Birmingham City in August 2023 after Knighthead Capital's takeover."
+    },
+    {
+      "theme": "Records & Origins",
+      "level": 3,
+      "q": "Who holds Birmingham City's record for the most senior appearances, with 551 games?",
+      "options": [
+        "Gil Merrick",
+        "Frank Womack",
+        "Joe Bradford",
+        "Ken Green"
+      ],
+      "answer": 0,
+      "fact": "Goalkeeper Gil Merrick made 551 senior appearances for Birmingham between 1946 and 1959; Frank Womack holds the league record with 491."
+    },
+    {
+      "theme": "Cup Glory",
+      "level": 3,
+      "q": "Birmingham City beat which local rival in the 1963 League Cup final, and by what aggregate score?",
+      "options": [
+        "Aston Villa 2-0",
+        "Aston Villa 3-1",
+        "West Bromwich Albion 3-1",
+        "Wolverhampton Wanderers 3-2"
+      ],
+      "answer": 1,
+      "fact": "Birmingham beat Aston Villa 3-1 at St Andrew's and drew 0-0 at Villa Park to win the two-legged 1963 League Cup final 3-1 on aggregate."
+    },
+    {
+      "theme": "Cup Glory",
+      "level": 3,
+      "q": "Which Birmingham City player scored twice in the first leg of the 1963 League Cup final against Aston Villa?",
+      "options": [
+        "Jimmy Bloomfield",
+        "Bobby Thomson",
+        "Ken Leek",
+        "Bertie Auld"
+      ],
+      "answer": 2,
+      "fact": "Ken Leek scored twice in Birmingham's 3-1 first-leg win at St Andrew's, with Jimmy Bloomfield scoring the other goal."
+    },
+    {
+      "theme": "Cup Glory",
+      "level": 3,
+      "q": "Who scored Birmingham City's opening goal in their 2-1 League Cup final win over Arsenal in 2011?",
+      "options": [
+        "Obafemi Martins",
+        "Craig Gardner",
+        "Barry Ferguson",
+        "Nikola Zigic"
+      ],
+      "answer": 3,
+      "fact": "Nikola Zigic headed Birmingham ahead in the 28th minute; Robin van Persie equalised before Obafemi Martins scored the 89th-minute winner."
+    },
+    {
+      "theme": "Cup Glory",
+      "level": 3,
+      "q": "Who was named man of the match in the 2011 League Cup final for Birmingham City?",
+      "options": [
+        "Ben Foster",
+        "Roger Johnson",
+        "Stephen Carr",
+        "Sebastian Larsson"
+      ],
+      "answer": 0,
+      "fact": "Goalkeeper Ben Foster, on loan from Manchester United, made several key saves and won the Alan Hardaker Trophy as man of the match."
+    },
+    {
+      "theme": "Cup Glory",
+      "level": 3,
+      "q": "Which club beat Birmingham City 5-4 on penalties in the 2001 League Cup final?",
+      "options": [
+        "Tottenham Hotspur",
+        "Liverpool",
+        "Arsenal",
+        "Chelsea"
+      ],
+      "answer": 1,
+      "fact": "The 2001 final at Cardiff's Millennium Stadium finished 1-1 after extra time, and Liverpool won the shoot-out 5-4."
+    },
+    {
+      "theme": "Legends",
+      "level": 3,
+      "q": "Which club did Jude Bellingham join when he left Birmingham City in 2020?",
+      "options": [
+        "Bayern Munich",
+        "Manchester United",
+        "Borussia Dortmund",
+        "Real Madrid"
+      ],
+      "answer": 2,
+      "fact": "Bellingham joined Birmingham's academy at 11, made his first-team debut at 16 and moved to Borussia Dortmund in July 2020 for an initial £25 million."
+    },
+    {
+      "theme": "Modern Era",
+      "level": 3,
+      "q": "How many points did Birmingham City collect in winning the 2024-25 League One title?",
+      "options": [
+        "100",
+        "103",
+        "106",
+        "111"
+      ],
+      "answer": 3,
+      "fact": "Birmingham won 34, drew 9 and lost 3 of their 46 league games to reach 111 points, breaking Reading's EFL record of 106 from 2005-06."
+    },
+    {
+      "theme": "Club Identity",
+      "level": 1,
+      "q": "What nickname are Birmingham City supporters known by?",
+      "options": [
+        "Bluenoses",
+        "Baggies",
+        "Villans",
+        "Tractor Boys"
+      ],
+      "answer": 0,
+      "fact": "Birmingham City fans are called Bluenoses, a name linked to the club's royal blue kit."
+    },
+    {
+      "theme": "Records & Origins",
+      "level": 1,
+      "q": "In which year did Birmingham City move to St Andrew's?",
+      "options": [
+        "1895",
+        "1906",
+        "1920",
+        "1931"
+      ],
+      "answer": 1,
+      "fact": "Birmingham City moved into St Andrew's in 1906, shortly after changing their name from Small Heath."
+    },
+    {
+      "theme": "Cup Glory",
+      "level": 1,
+      "q": "In which year did Birmingham City win the League Cup for the first time?",
+      "options": [
+        "1956",
+        "1963",
+        "2001",
+        "2011"
+      ],
+      "answer": 1,
+      "fact": "Birmingham City won the 1963 League Cup by beating local rivals Aston Villa 3-1 on aggregate."
+    },
+    {
+      "theme": "Cup Glory",
+      "level": 1,
+      "q": "Which trophy did Birmingham City win at Wembley in 1995?",
+      "options": [
+        "The Football League Trophy",
+        "The League Cup",
+        "The FA Cup",
+        "The Full Members Cup"
+      ],
+      "answer": 0,
+      "fact": "Birmingham City beat Carlisle United 1-0 in the 1995 Auto Windscreens Shield final, with Paul Tait scoring a golden goal."
+    },
+    {
+      "theme": "Cup Glory",
+      "level": 1,
+      "q": "Who scored Birmingham City's winning goal in the 2-1 League Cup final win over Arsenal in 2011?",
+      "options": [
+        "Nikola Zigic",
+        "Obafemi Martins",
+        "Craig Gardner",
+        "Cameron Jerome"
+      ],
+      "answer": 1,
+      "fact": "Obafemi Martins scored the 89th-minute winner against Arsenal at Wembley after Nikola Zigic had headed Birmingham ahead."
+    },
+    {
+      "theme": "Records & Origins",
+      "level": 1,
+      "q": "What was Birmingham City called between 1888 and 1905?",
+      "options": [
+        "Small Heath Alliance",
+        "Small Heath",
+        "Birmingham United",
+        "Bordesley Rovers"
+      ],
+      "answer": 1,
+      "fact": "The club was founded as Small Heath Alliance in 1875, became Small Heath in 1888, Birmingham in 1905 and Birmingham City in 1943."
+    },
+    {
+      "theme": "Cup Glory",
+      "level": 1,
+      "q": "How many times have Birmingham City won the League Cup?",
+      "options": [
+        "Zero",
+        "One",
+        "Two",
+        "Three"
+      ],
+      "answer": 2,
+      "fact": "Birmingham City won the League Cup in 1963 and 2011, and were runners-up in 2001."
+    },
+    {
+      "theme": "Modern Era",
+      "level": 2,
+      "q": "Which club did Birmingham City beat in the 2002 Division One play-off final?",
+      "options": [
+        "Norwich City",
+        "Wolverhampton Wanderers",
+        "West Bromwich Albion",
+        "Millwall"
+      ],
+      "answer": 0,
+      "fact": "Birmingham City beat Norwich City 4-2 on penalties after a 1-1 draw at the Millennium Stadium in May 2002."
+    },
+    {
+      "theme": "Cup Glory",
+      "level": 2,
+      "q": "Which club did Birmingham City beat in the 2011 League Cup semi-final?",
+      "options": [
+        "Aston Villa",
+        "West Ham United",
+        "Stoke City",
+        "Manchester City"
+      ],
+      "answer": 1,
+      "fact": "Birmingham City beat West Ham United 4-3 on aggregate, with Craig Gardner scoring the extra-time winner at St Andrew's."
+    },
+    {
+      "theme": "Records & Origins",
+      "level": 2,
+      "q": "In which year did Birmingham City win the Second Division title for the second time?",
+      "options": [
+        "1921",
+        "1933",
+        "1948",
+        "1955"
+      ],
+      "answer": 3,
+      "fact": "Birmingham City won the Second Division in 1948 and again in 1955."
+    },
+    {
+      "theme": "Modern Era",
+      "level": 2,
+      "q": "Which club did Birmingham City sell goalkeeper Jack Butland to in January 2013?",
+      "options": [
+        "Everton",
+        "Stoke City",
+        "West Bromwich Albion",
+        "Aston Villa"
+      ],
+      "answer": 1,
+      "fact": "Jack Butland joined Stoke City in January 2013 and was loaned back to Birmingham for the rest of the season."
+    },
+    {
+      "theme": "Modern Era",
+      "level": 2,
+      "q": "Who was appointed Birmingham City manager in October 2023?",
+      "options": [
+        "John Eustace",
+        "Wayne Rooney",
+        "Chris Davies",
+        "Neil Warnock"
+      ],
+      "answer": 1,
+      "fact": "Wayne Rooney was appointed in October 2023 and left the club in January 2024 after 15 matches in charge."
+    },
+    {
+      "theme": "Modern Era",
+      "level": 2,
+      "q": "Which investment firm led the takeover of Birmingham City in 2023?",
+      "options": [
+        "Trillion Trophy Asia",
+        "Knighthead Capital",
+        "Fenway Sports Group",
+        "RedBird Capital"
+      ],
+      "answer": 1,
+      "fact": "Knighthead Capital Management, led by Tom Wagner, completed its takeover of Birmingham City in July 2023."
+    },
+    {
+      "theme": "Legends",
+      "level": 2,
+      "q": "Which club did Birmingham City sign striker Mikael Forssell from on loan in 2003?",
+      "options": [
+        "Bayern Munich",
+        "Chelsea",
+        "Borussia Mönchengladbach",
+        "Crystal Palace"
+      ],
+      "answer": 1,
+      "fact": "Mikael Forssell joined Birmingham City on loan from Chelsea in 2003-04 and scored 17 Premier League goals that season."
+    },
+    {
+      "theme": "Modern Era",
+      "level": 2,
+      "q": "Which club did Birmingham City sign Nikola Zigic from in 2010?",
+      "options": [
+        "Racing Santander",
+        "Valencia",
+        "Red Star Belgrade",
+        "Real Betis"
+      ],
+      "answer": 1,
+      "fact": "Serbian striker Nikola Zigic joined Birmingham City from Valencia in May 2010."
+    },
+    {
+      "theme": "Cup Glory",
+      "level": 2,
+      "q": "Which club beat Birmingham City in the 1956 FA Cup final?",
+      "options": [
+        "Manchester United",
+        "Manchester City",
+        "Bolton Wanderers",
+        "Newcastle United"
+      ],
+      "answer": 1,
+      "fact": "Manchester City beat Birmingham City 3-1 at Wembley in the 1956 FA Cup final, a match remembered for Bert Trautmann's broken neck."
+    },
+    {
+      "theme": "Modern Era",
+      "level": 2,
+      "q": "Which club did Birmingham City sign Jay Stansfield from in August 2024?",
+      "options": [
+        "Tottenham Hotspur",
+        "Fulham",
+        "Exeter City",
+        "Aston Villa"
+      ],
+      "answer": 1,
+      "fact": "Jay Stansfield joined Birmingham City from Fulham in August 2024 for a reported fee of around £15 million after a loan spell."
+    },
+    {
+      "theme": "Cup Glory",
+      "level": 2,
+      "q": "Which club did Birmingham City beat 2-1 in the quarter-final of the 2010-11 League Cup?",
+      "options": [
+        "Arsenal",
+        "Aston Villa",
+        "Manchester City",
+        "West Ham United"
+      ],
+      "answer": 1,
+      "fact": "Birmingham City beat Aston Villa 2-1 at St Andrew's in December 2010 to reach the League Cup semi-finals."
+    },
+    {
+      "theme": "Legends",
+      "level": 2,
+      "q": "Which club did Birmingham City sign midfielder Barry Ferguson from in 2009?",
+      "options": [
+        "Celtic",
+        "Rangers",
+        "Blackburn Rovers",
+        "Hibernian"
+      ],
+      "answer": 1,
+      "fact": "Scotland captain Barry Ferguson joined Birmingham City from Rangers in July 2009 and helped them win the 2011 League Cup."
+    },
+    {
+      "theme": "Legends",
+      "level": 3,
+      "q": "Who was Birmingham City's manager when they won the 1963 League Cup?",
+      "options": [
+        "Harry Storer",
+        "Gil Merrick",
+        "Ron Saunders",
+        "Freddie Goodwin"
+      ],
+      "answer": 1,
+      "fact": "Gil Merrick, Birmingham City's record appearance holder, managed the club from 1960 to 1964 and led them to the 1963 League Cup."
+    },
+    {
+      "theme": "Legends",
+      "level": 3,
+      "q": "Which manager took Birmingham City to the 2001 League Cup final?",
+      "options": [
+        "Barry Fry",
+        "Trevor Francis",
+        "Steve Bruce",
+        "Alex McLeish"
+      ],
+      "answer": 1,
+      "fact": "Trevor Francis managed his former club from 1996 to 2001 and led Birmingham City to the 2001 League Cup final, where they lost to Liverpool on penalties."
+    },
+    {
+      "theme": "Cup Glory",
+      "level": 3,
+      "q": "Who scored Birmingham City's goal in the 1-1 draw with Liverpool in the 2001 League Cup final?",
+      "options": [
+        "Geoff Horsfield",
+        "Darren Purse",
+        "Martin Grainger",
+        "Stan Lazaridis"
+      ],
+      "answer": 1,
+      "fact": "Darren Purse scored for Birmingham City in the 2001 League Cup final, which finished 1-1 before Liverpool won the shoot-out 5-4."
+    },
+    {
+      "theme": "Cup Glory",
+      "level": 3,
+      "q": "Who captained Birmingham City in the 2011 League Cup final win over Arsenal?",
+      "options": [
+        "Barry Ferguson",
+        "Lee Bowyer",
+        "Stephen Carr",
+        "Roger Johnson"
+      ],
+      "answer": 2,
+      "fact": "Republic of Ireland defender Stephen Carr captained Birmingham City at Wembley in February 2011."
+    },
+    {
+      "theme": "Modern Era",
+      "level": 3,
+      "q": "Which club did Birmingham City sign Obafemi Martins on loan from in January 2011?",
+      "options": [
+        "Newcastle United",
+        "Rubin Kazan",
+        "VfL Wolfsburg",
+        "Levante"
+      ],
+      "answer": 1,
+      "fact": "Obafemi Martins joined Birmingham City on loan from Rubin Kazan in January 2011 and scored the winner in the League Cup final."
+    },
+    {
+      "theme": "Records & Origins",
+      "level": 3,
+      "q": "Who holds Birmingham City's record for league appearances with 491?",
+      "options": [
+        "Gil Merrick",
+        "Joe Bradford",
+        "Frank Womack",
+        "Ken Green"
+      ],
+      "answer": 2,
+      "fact": "Frank Womack made 491 league appearances for Birmingham City between 1908 and 1928."
+    },
+    {
+      "theme": "Modern Era",
+      "level": 3,
+      "q": "Which manager led Birmingham City to promotion via the 2002 play-offs?",
+      "options": [
+        "Trevor Francis",
+        "Gary Rowett",
+        "Steve Bruce",
+        "Chris Hughton"
+      ],
+      "answer": 2,
+      "fact": "Steve Bruce took over as Birmingham City manager in December 2001 and won the play-offs five months later."
+    },
+    {
+      "theme": "Legends",
+      "level": 3,
+      "q": "Which club did Birmingham City sell Craig Gardner to in 2011?",
+      "options": [
+        "Aston Villa",
+        "West Bromwich Albion",
+        "Sunderland",
+        "Stoke City"
+      ],
+      "answer": 2,
+      "fact": "Midfielder Craig Gardner joined Sunderland in June 2011 after scoring the extra-time winner in the 2011 League Cup semi-final."
+    },
+    {
+      "theme": "Modern Era",
+      "level": 3,
+      "q": "Which club did Birmingham City sign Emile Heskey from in 2012?",
+      "options": [
+        "Liverpool",
+        "Wigan Athletic",
+        "Aston Villa",
+        "Leicester City"
+      ],
+      "answer": 2,
+      "fact": "Emile Heskey joined Birmingham City in 2012 after leaving Aston Villa on a free transfer."
+    },
+    {
+      "theme": "Legends",
+      "level": 3,
+      "q": "Which club did Birmingham City sell Liam Ridgewell to in January 2012?",
+      "options": [
+        "Aston Villa",
+        "Stoke City",
+        "Wolverhampton Wanderers",
+        "West Bromwich Albion"
+      ],
+      "answer": 3,
+      "fact": "Defender Liam Ridgewell joined West Bromwich Albion from Birmingham City in January 2012."
+    }
+  ]
+}

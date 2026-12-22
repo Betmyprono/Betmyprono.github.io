@@ -1,0 +1,694 @@
+{
+  "id": "marseille",
+  "questions": [
+    {
+      "theme": "Club Identity",
+      "level": 1,
+      "q": "In which city does Olympique de Marseille play?",
+      "options": [
+        "Marseille",
+        "Lyon",
+        "Nice",
+        "Bordeaux"
+      ],
+      "answer": 0,
+      "fact": "Olympique de Marseille were founded in Marseille in 1899 and have played at the Stade Vélodrome since it opened in 1937."
+    },
+    {
+      "theme": "Club Identity",
+      "level": 1,
+      "q": "What are Olympique de Marseille's traditional home colours?",
+      "options": [
+        "Red and black",
+        "White and sky blue",
+        "Blue and white",
+        "Yellow and green"
+      ],
+      "answer": 1,
+      "fact": "OM play in white with sky-blue trim, which is why the team is often called les Blancs et Bleus."
+    },
+    {
+      "theme": "Club Identity",
+      "level": 1,
+      "q": "Which French nickname is used for Olympique de Marseille?",
+      "options": [
+        "Les Canaris",
+        "Les Dogues",
+        "Les Phocéens",
+        "Les Sang et Or"
+      ],
+      "answer": 2,
+      "fact": "Les Phocéens refers to Phocaea in Asia Minor, the Greek city whose sailors founded Marseille around 600 BC."
+    },
+    {
+      "theme": "Club Identity",
+      "level": 1,
+      "q": "In which year was Olympique de Marseille founded?",
+      "options": [
+        "1889",
+        "1905",
+        "1901",
+        "1899"
+      ],
+      "answer": 3,
+      "fact": "The club was founded in 1899 under the leadership of René Dufaure de Montmirail."
+    },
+    {
+      "theme": "Club Identity",
+      "level": 2,
+      "q": "What does OM's motto 'Droit au but' mean in English?",
+      "options": [
+        "Straight to the goal",
+        "Always forward",
+        "Victory at all costs",
+        "Together we win"
+      ],
+      "answer": 0,
+      "fact": "'Droit au but' means 'straight to the goal' and has appeared on the OM badge for decades."
+    },
+    {
+      "theme": "Club Identity",
+      "level": 3,
+      "q": "Which Marseille supporters' group was founded in 1984 and is based in the south stand, the Virage Sud?",
+      "options": [
+        "Boulogne Boys",
+        "Commando Ultra 84",
+        "Supras Auteuil",
+        "North Side"
+      ],
+      "answer": 1,
+      "fact": "Commando Ultra 84 (CU84) was founded in 1984 and is one of OM's oldest ultras groups, based in the Virage Sud at the Stade Vélodrome."
+    },
+    {
+      "theme": "The Vélodrome",
+      "level": 1,
+      "q": "What is the name of Marseille's home stadium?",
+      "options": [
+        "Stade de France",
+        "Stade Geoffroy-Guichard",
+        "Stade Vélodrome",
+        "Parc Olympique Lyonnais"
+      ],
+      "answer": 2,
+      "fact": "The Stade Vélodrome opened in 1937 and has been OM's home ever since."
+    },
+    {
+      "theme": "The Vélodrome",
+      "level": 1,
+      "q": "Which sport gave the Stade Vélodrome its name?",
+      "options": [
+        "Rugby",
+        "Athletics",
+        "Tennis",
+        "Cycling"
+      ],
+      "answer": 3,
+      "fact": "A vélodrome is a cycling track, and a cycling track was part of the original project for the 1937 stadium."
+    },
+    {
+      "theme": "The Vélodrome",
+      "level": 2,
+      "q": "In which year did the Stade Vélodrome open?",
+      "options": [
+        "1937",
+        "1933",
+        "1940",
+        "1929"
+      ],
+      "answer": 0,
+      "fact": "The Stade Vélodrome was inaugurated in 1937, and OM began playing there that year."
+    },
+    {
+      "theme": "The Vélodrome",
+      "level": 3,
+      "q": "What is the approximate capacity of the Stade Vélodrome after its 2014 renovation?",
+      "options": [
+        "55,000",
+        "67,000",
+        "80,000",
+        "45,000"
+      ],
+      "answer": 1,
+      "fact": "The renovation finished in 2014 raised the capacity to around 67,000, making it one of France's largest stadiums."
+    },
+    {
+      "theme": "The Vélodrome",
+      "level": 2,
+      "q": "Which tournament did the Stade Vélodrome host in 2016, including a semi-final?",
+      "options": [
+        "2018 World Cup",
+        "2012 Olympics",
+        "UEFA Euro 2016",
+        "2023 Rugby World Cup"
+      ],
+      "answer": 2,
+      "fact": "The Vélodrome hosted six matches at Euro 2016, including the semi-final in which France beat Germany 2-0."
+    },
+    {
+      "theme": "The Vélodrome",
+      "level": 3,
+      "q": "What was the approximate capacity of the Stade Vélodrome before its 2014 renovation?",
+      "options": [
+        "42,000",
+        "48,000",
+        "75,000",
+        "60,000"
+      ],
+      "answer": 3,
+      "fact": "Before the renovation the Vélodrome held around 60,000 fans; the rebuild raised it to roughly 67,000."
+    },
+    {
+      "theme": "Trophies & Titles",
+      "level": 1,
+      "q": "How many French league titles have Olympique de Marseille won?",
+      "options": [
+        "9",
+        "10",
+        "8",
+        "11"
+      ],
+      "answer": 0,
+      "fact": "OM have won nine Ligue 1 titles: 1937, 1948, 1971, 1972, 1989, 1990, 1991, 1992 and 2010."
+    },
+    {
+      "theme": "Trophies & Titles",
+      "level": 1,
+      "q": "In which year did Marseille last win the French league title?",
+      "options": [
+        "1993",
+        "2010",
+        "2004",
+        "2013"
+      ],
+      "answer": 1,
+      "fact": "OM won the 2009-10 Ligue 1 title under Didier Deschamps, their first since 1992."
+    },
+    {
+      "theme": "Trophies & Titles",
+      "level": 2,
+      "q": "Which competition have Olympique de Marseille won ten times?",
+      "options": [
+        "Coupe de la Ligue",
+        "Trophée des Champions",
+        "Coupe de France",
+        "UEFA Europa League"
+      ],
+      "answer": 2,
+      "fact": "OM have won the Coupe de France ten times: 1924, 1926, 1927, 1935, 1938, 1943, 1969, 1972, 1976 and 1989."
+    },
+    {
+      "theme": "Trophies & Titles",
+      "level": 2,
+      "q": "How many Coupe de la Ligue titles did Marseille win between 2010 and 2012?",
+      "options": [
+        "1",
+        "2",
+        "5",
+        "3"
+      ],
+      "answer": 3,
+      "fact": "OM won three Coupe de la Ligue titles in a row, in 2010, 2011 and 2012."
+    },
+    {
+      "theme": "Trophies & Titles",
+      "level": 2,
+      "q": "In which year did Marseille win their first Coupe de France?",
+      "options": [
+        "1924",
+        "1926",
+        "1918",
+        "1932"
+      ],
+      "answer": 0,
+      "fact": "The 1924 Coupe de France was OM's first major trophy."
+    },
+    {
+      "theme": "Trophies & Titles",
+      "level": 3,
+      "q": "Which French league title was not attributed after the VA-OM bribery affair?",
+      "options": [
+        "1991",
+        "1993",
+        "1992",
+        "2010"
+      ],
+      "answer": 1,
+      "fact": "After the VA-OM affair, the 1992-93 French championship was not attributed and OM were relegated to Division 2 for 1994-95."
+    },
+    {
+      "theme": "European Nights",
+      "level": 1,
+      "q": "In which year did Marseille win the Champions League?",
+      "options": [
+        "1991",
+        "1996",
+        "1993",
+        "2004"
+      ],
+      "answer": 2,
+      "fact": "OM beat AC Milan 1-0 in Munich on 26 May 1993 to win their only European Cup."
+    },
+    {
+      "theme": "European Nights",
+      "level": 1,
+      "q": "Which club did Marseille beat in the 1993 Champions League final?",
+      "options": [
+        "Juventus",
+        "Bayern Munich",
+        "Ajax",
+        "AC Milan"
+      ],
+      "answer": 3,
+      "fact": "Marseille beat holders AC Milan 1-0 in the Olympiastadion in Munich to become the first French club to win the European Cup."
+    },
+    {
+      "theme": "European Nights",
+      "level": 3,
+      "q": "Where was the 1993 Champions League final played?",
+      "options": [
+        "Munich",
+        "Wembley",
+        "Rome",
+        "Vienna"
+      ],
+      "answer": 0,
+      "fact": "The 1993 final took place at the Olympiastadion in Munich."
+    },
+    {
+      "theme": "European Nights",
+      "level": 2,
+      "q": "Who scored Marseille's winner in the 1993 Champions League final?",
+      "options": [
+        "Jean-Pierre Papin",
+        "Basile Boli",
+        "Abedi Pelé",
+        "Rudi Völler"
+      ],
+      "answer": 1,
+      "fact": "Basile Boli headed in from a corner in the 43rd minute against AC Milan."
+    },
+    {
+      "theme": "European Nights",
+      "level": 3,
+      "q": "Which club did Marseille face in the 1991 European Cup final?",
+      "options": [
+        "Partizan Belgrade",
+        "Benfica",
+        "Red Star Belgrade",
+        "Sampdoria"
+      ],
+      "answer": 2,
+      "fact": "The 1991 final in Bari ended 0-0 after extra time, and Red Star Belgrade won 5-3 on penalties."
+    },
+    {
+      "theme": "European Nights",
+      "level": 3,
+      "q": "Which manager led Marseille to the 1993 Champions League title?",
+      "options": [
+        "Michel Hidalgo",
+        "Franz Beckenbauer",
+        "Didier Deschamps",
+        "Raymond Goethals"
+      ],
+      "answer": 3,
+      "fact": "The Belgian Raymond Goethals, who was 71, was Marseille's coach for the 1993 final."
+    },
+    {
+      "theme": "European Nights",
+      "level": 3,
+      "q": "Which club beat Marseille 3-0 in the 2018 Europa League final?",
+      "options": [
+        "Atlético Madrid",
+        "Sevilla",
+        "Valencia",
+        "Lyon"
+      ],
+      "answer": 0,
+      "fact": "Atlético Madrid won the 2018 final in Lyon 3-0, with Antoine Griezmann scoring twice."
+    },
+    {
+      "theme": "Legends",
+      "level": 1,
+      "q": "Which Marseille striker won the Ballon d'Or in 1991?",
+      "options": [
+        "Rudi Völler",
+        "Jean-Pierre Papin",
+        "Didier Deschamps",
+        "Éric Cantona"
+      ],
+      "answer": 1,
+      "fact": "Jean-Pierre Papin won the 1991 Ballon d'Or after a prolific spell in Marseille colours."
+    },
+    {
+      "theme": "Legends",
+      "level": 1,
+      "q": "Which Ghanaian winger, named African Footballer of the Year in 1991, 1992 and 1993, starred for Marseille?",
+      "options": [
+        "Tony Yeboah",
+        "Nii Lamptey",
+        "Abedi Pelé",
+        "Anthony Annan"
+      ],
+      "answer": 2,
+      "fact": "Abedi Pelé (Abedi Ayew) starred for OM in the early 1990s and won the African Footballer of the Year award three years running."
+    },
+    {
+      "theme": "Legends",
+      "level": 1,
+      "q": "Which future France World Cup-winning captain played for Marseille in the 1993 final?",
+      "options": [
+        "Laurent Blanc",
+        "Marcel Desailly",
+        "Youri Djorkaeff",
+        "Didier Deschamps"
+      ],
+      "answer": 3,
+      "fact": "Didier Deschamps, born in Bayonne, captained OM in 1993 and later lifted the 1998 World Cup as France's captain."
+    },
+    {
+      "theme": "Legends",
+      "level": 2,
+      "q": "Which Ivorian striker fired Marseille to the 2004 UEFA Cup final before joining Chelsea?",
+      "options": [
+        "Didier Drogba",
+        "Salomon Kalou",
+        "Samuel Eto'o",
+        "Nicolas Anelka"
+      ],
+      "answer": 0,
+      "fact": "Didier Drogba's goals in 2003-04 helped OM reach the UEFA Cup final, and he moved to Chelsea that summer."
+    },
+    {
+      "theme": "Legends",
+      "level": 2,
+      "q": "Which France playmaker returned to Marseille in 2013 and later became club captain?",
+      "options": [
+        "Mathieu Valbuena",
+        "Dimitri Payet",
+        "Samir Nasri",
+        "Florian Thauvin"
+      ],
+      "answer": 1,
+      "fact": "Dimitri Payet joined OM from Lille in 2013, had a spell at West Ham, then returned in 2017 and became captain."
+    },
+    {
+      "theme": "Legends",
+      "level": 3,
+      "q": "Which England winger, signed from Tottenham in 1989, played in Marseille's 1991 European Cup final?",
+      "options": [
+        "Steve McManaman",
+        "David Beckham",
+        "Chris Waddle",
+        "John Barnes"
+      ],
+      "answer": 2,
+      "fact": "Chris Waddle joined OM from Tottenham Hotspur in 1989 and started the 1991 European Cup final against Red Star Belgrade."
+    },
+    {
+      "theme": "Managers",
+      "level": 1,
+      "q": "Which manager led Marseille to the 2009-10 French league title?",
+      "options": [
+        "Éric Gerets",
+        "Marcelino",
+        "Rudi Garcia",
+        "Didier Deschamps"
+      ],
+      "answer": 3,
+      "fact": "Didier Deschamps coached OM from 2009 to 2012 and won Ligue 1 in 2010."
+    },
+    {
+      "theme": "Managers",
+      "level": 2,
+      "q": "Which manager took Marseille to the 2018 Europa League final?",
+      "options": [
+        "Rudi Garcia",
+        "Jorge Sampaoli",
+        "Michel",
+        "André Villas-Boas"
+      ],
+      "answer": 0,
+      "fact": "Rudi Garcia was OM's head coach from 2016 to 2019 and led the club to the 2018 Europa League final."
+    },
+    {
+      "theme": "Managers",
+      "level": 2,
+      "q": "Which manager was in charge when Marseille reached the 2004 UEFA Cup final?",
+      "options": [
+        "Didier Deschamps",
+        "José Anigo",
+        "Jean Fernandez",
+        "Éric Gerets"
+      ],
+      "answer": 1,
+      "fact": "José Anigo took charge during the 2003-04 season and guided OM to the UEFA Cup final against Valencia."
+    },
+    {
+      "theme": "Managers",
+      "level": 3,
+      "q": "Which manager led Marseille to the 1999 UEFA Cup final?",
+      "options": [
+        "Gérard Houllier",
+        "Bernard Tapie",
+        "Rolland Courbis",
+        "Jean Tigana"
+      ],
+      "answer": 2,
+      "fact": "Rolland Courbis coached OM from 1997 to 1999, when they lost the UEFA Cup final 3-0 to Parma."
+    },
+    {
+      "theme": "Managers",
+      "level": 2,
+      "q": "Which Portuguese coach, a former Porto and Chelsea manager, took charge of Marseille in 2019?",
+      "options": [
+        "Leonardo Jardim",
+        "Marco Silva",
+        "Paulo Fonseca",
+        "André Villas-Boas"
+      ],
+      "answer": 3,
+      "fact": "André Villas-Boas coached OM from May 2019 until February 2021."
+    },
+    {
+      "theme": "Managers",
+      "level": 2,
+      "q": "Which Argentine manager, a Copa América winner with Chile, took over Marseille in 2021?",
+      "options": [
+        "Jorge Sampaoli",
+        "Marcelo Bielsa",
+        "Mauricio Pochettino",
+        "Diego Simeone"
+      ],
+      "answer": 0,
+      "fact": "Jorge Sampaoli took charge in March 2021 and led OM to second place in Ligue 1 in 2021-22."
+    },
+    {
+      "theme": "Managers",
+      "level": 3,
+      "q": "Who was appointed Marseille head coach in February 2026?",
+      "options": [
+        "Jacques Abardonado",
+        "Habib Beye",
+        "Marcelo Bielsa",
+        "Jean-Pierre Papin"
+      ],
+      "answer": 1,
+      "fact": "After Roberto De Zerbi left in February 2026, Habib Beye was appointed as OM's new head coach."
+    },
+    {
+      "theme": "Club Culture",
+      "level": 1,
+      "q": "Which club is Olympique de Marseille's biggest rival?",
+      "options": [
+        "Paris FC",
+        "Red Star",
+        "Paris Saint-Germain",
+        "Créteil"
+      ],
+      "answer": 2,
+      "fact": "Matches between OM and Paris Saint-Germain are known as Le Classique, the biggest rivalry in French football."
+    },
+    {
+      "theme": "Club Culture",
+      "level": 2,
+      "q": "Which Côte d'Azur club are Marseille's historic Mediterranean rivals?",
+      "options": [
+        "Montpellier",
+        "Nîmes",
+        "Toulon",
+        "OGC Nice"
+      ],
+      "answer": 3,
+      "fact": "Nice and Marseille have contested the Mediterranean derby for decades."
+    },
+    {
+      "theme": "Club Culture",
+      "level": 2,
+      "q": "Which striker left Marseille for AC Milan in 1992?",
+      "options": [
+        "Jean-Pierre Papin",
+        "Abedi Pelé",
+        "Basile Boli",
+        "Chris Waddle"
+      ],
+      "answer": 0,
+      "fact": "Jean-Pierre Papin joined AC Milan in 1992 after six seasons as OM's leading striker."
+    },
+    {
+      "theme": "Club Culture",
+      "level": 2,
+      "q": "Which 1998 World Cup winner was born in Marseille, though he never played for OM?",
+      "options": [
+        "Thierry Henry",
+        "Zinedine Zidane",
+        "Patrick Vieira",
+        "Laurent Blanc"
+      ],
+      "answer": 1,
+      "fact": "Zinedine Zidane was born in Marseille's La Castellane district in June 1972."
+    },
+    {
+      "theme": "Club Culture",
+      "level": 3,
+      "q": "What is the name of Marseille's training ground?",
+      "options": [
+        "Le Château",
+        "La Turbie",
+        "La Commanderie",
+        "Camp des Loges"
+      ],
+      "answer": 2,
+      "fact": "OM train at La Commanderie, in the 12th arrondissement of Marseille; La Turbie is Monaco's training base."
+    },
+    {
+      "theme": "Club Culture",
+      "level": 3,
+      "q": "Which club did Marseille beat 1-0 in the 2012 Coupe de la Ligue final?",
+      "options": [
+        "Montpellier",
+        "Lorient",
+        "Bordeaux",
+        "Lyon"
+      ],
+      "answer": 3,
+      "fact": "OM beat Lyon 1-0 at the Stade de France in April 2012 to win a third straight Coupe de la Ligue."
+    },
+    {
+      "theme": "Club Culture",
+      "level": 2,
+      "q": "Which American businessman bought Olympique de Marseille in 2016?",
+      "options": [
+        "Frank McCourt",
+        "Todd Boehly",
+        "John W. Henry",
+        "Stan Kroenke"
+      ],
+      "answer": 0,
+      "fact": "Frank McCourt completed his takeover of OM in October 2016; Pablo Longoria later became club president."
+    },
+    {
+      "theme": "History",
+      "level": 2,
+      "q": "In which year did Marseille move into the Stade Vélodrome?",
+      "options": [
+        "1929",
+        "1937",
+        "1948",
+        "1955"
+      ],
+      "answer": 1,
+      "fact": "OM left the Stade de l'Huveaune and moved into the new Stade Vélodrome in 1937."
+    },
+    {
+      "theme": "History",
+      "level": 3,
+      "q": "Which stadium was Marseille's home before the Stade Vélodrome?",
+      "options": [
+        "Stade Gaston-Gérard",
+        "Stade Pierre-Dubois",
+        "Stade de l'Huveaune",
+        "Stade de la Beaujoire"
+      ],
+      "answer": 2,
+      "fact": "OM played at the Stade de l'Huveaune in the 1920s and early 1930s before the Vélodrome opened in 1937."
+    },
+    {
+      "theme": "History",
+      "level": 2,
+      "q": "Marseille were relegated to Division 2 in 1994 as a punishment for which affair?",
+      "options": [
+        "Calciopoli",
+        "The Heysel affair",
+        "The Fairs Cup affair",
+        "The VA-OM bribery affair"
+      ],
+      "answer": 3,
+      "fact": "OM were relegated to Division 2 for 1994-95 after the VA-OM bribery scandal."
+    },
+    {
+      "theme": "History",
+      "level": 2,
+      "q": "In which year did Marseille win the Division 2 title after that relegation?",
+      "options": [
+        "1995",
+        "1994",
+        "1996",
+        "1997"
+      ],
+      "answer": 0,
+      "fact": "OM won Division 2 in 1995 and returned to the top flight."
+    },
+    {
+      "theme": "History",
+      "level": 3,
+      "q": "Which Italian club beat Marseille 3-0 in the 1999 UEFA Cup final?",
+      "options": [
+        "Juventus",
+        "Parma",
+        "Lazio",
+        "Roma"
+      ],
+      "answer": 1,
+      "fact": "Parma beat OM 3-0 in the 1999 UEFA Cup final in Moscow."
+    },
+    {
+      "theme": "History",
+      "level": 3,
+      "q": "Which Spanish club beat Marseille 2-0 in the 2004 UEFA Cup final?",
+      "options": [
+        "Sevilla",
+        "Newcastle United",
+        "Valencia",
+        "Liverpool"
+      ],
+      "answer": 2,
+      "fact": "Valencia beat OM 2-0 in Gothenburg to win the 2004 UEFA Cup final."
+    },
+    {
+      "theme": "Trophies & Titles",
+      "level": 3,
+      "q": "Which European trophy did Marseille win in 2005 to earn a place in the UEFA Cup?",
+      "options": [
+        "UEFA Super Cup",
+        "Coupe de la Ligue",
+        "Trophée des Champions",
+        "UEFA Intertoto Cup"
+      ],
+      "answer": 3,
+      "fact": "OM won the 2005 UEFA Intertoto Cup, which gave them a place in the 2005-06 UEFA Cup."
+    },
+    {
+      "theme": "European Nights",
+      "level": 3,
+      "q": "In which season did Marseille reach their first European Cup final?",
+      "options": [
+        "1989-90",
+        "1990-91",
+        "1991-92",
+        "1992-93"
+      ],
+      "answer": 1,
+      "fact": "OM reached the 1991 European Cup final in the 1990-91 season, losing to Red Star Belgrade on penalties."
+    }
+  ]
+}

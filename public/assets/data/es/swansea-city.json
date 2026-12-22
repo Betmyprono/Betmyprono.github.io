@@ -1,0 +1,429 @@
+{
+  "id": "swansea-city",
+  "questions": [
+    {
+      "theme": "Identidad del club",
+      "level": 1,
+      "q": "¿Cuál es el estadio del Swansea City?",
+      "options": ["Vetch Field", "Swansea.com Stadium", "Cardiff City Stadium", "Racecourse Ground"],
+      "answer": 1,
+      "fact": "El Swansea se mudó en 2005 al estadio hoy conocido como Swansea.com Stadium, después de haber jugado en Vetch Field desde 1912."
+    },
+    {
+      "theme": "Identidad del club",
+      "level": 1,
+      "q": "¿Cuál es el apodo principal del Swansea City?",
+      "options": ["Los Swans", "Los Bluebirds", "Los Baggies", "Los Potters"],
+      "answer": 0,
+      "fact": "Al Swansea City se le conoce como los Swans, y a sus seguidores también se les llama los Jacks."
+    },
+    {
+      "theme": "Identidad del club",
+      "level": 1,
+      "q": "¿Cuáles son los colores tradicionales del Swansea City como local?",
+      "options": ["Rayas rojas y blancas", "Granate y azul claro", "Blanco y negro", "Amarillo y verde"],
+      "answer": 2,
+      "fact": "Los Swans han jugado durante mucho tiempo con camiseta blanca y pantalón negro, un uniforme que les dio su apodo más famoso."
+    },
+    {
+      "theme": "Identidad del club",
+      "level": 1,
+      "q": "¿Con qué nombre se fundó el Swansea City en 1912?",
+      "options": ["Swansea Rovers", "Swansea United", "Swansea Athletic", "Swansea Town"],
+      "answer": 3,
+      "fact": "El club se fundó como Swansea Town en 1912 y pasó a llamarse Swansea City en 1970, cuando Swansea se convirtió en ciudad."
+    },
+    {
+      "theme": "Estadio y afición",
+      "level": 1,
+      "q": "¿Qué estadio dejó el Swansea City en 2005 después de 93 años allí?",
+      "options": ["Ninian Park", "Somerton Park", "Vetch Field", "Underhill"],
+      "answer": 2,
+      "fact": "Vetch Field fue el hogar del Swansea desde 1912 hasta 2005, cuando el club se mudó al nuevo estadio de Morfa."
+    },
+    {
+      "theme": "Leyendas",
+      "level": 1,
+      "q": "¿Quién es el máximo goleador histórico del Swansea City, con 166 goles?",
+      "options": ["Alan Curtis", "Ivor Allchurch", "Michu", "Robbie James"],
+      "answer": 1,
+      "fact": "Ivor Allchurch marcó 166 goles con el Swansea en dos etapas entre 1947 y 1968."
+    },
+    {
+      "theme": "Cultura de aficionados",
+      "level": 1,
+      "q": "¿Cuál es un famoso himno de la afición del Swansea City?",
+      "options": ["Blue Moon", "You'll Never Walk Alone", "I'm Forever Blowing Bubbles", "Hymns and Arias"],
+      "answer": 3,
+      "fact": "Los seguidores del Swansea cantan 'Hymns and Arias', de Max Boyce, junto con el himno galés 'Hen Wlad Fy Nhadau'."
+    },
+    {
+      "theme": "Copas y Europa",
+      "level": 1,
+      "q": "¿A qué club venció el Swansea City por 4-2 en la final del play-off del Championship de 2011?",
+      "options": ["Reading", "Cardiff City", "West Ham United", "Nottingham Forest"],
+      "answer": 0,
+      "fact": "El Swansea venció al Reading por 4-2 en Wembley en mayo de 2011 y llegó a la Premier League por primera vez."
+    },
+    {
+      "theme": "Récords y orígenes",
+      "level": 2,
+      "q": "¿En qué año cambió el Swansea Town su nombre por el de Swansea City?",
+      "options": ["1962", "1967", "1970", "1974"],
+      "answer": 2,
+      "fact": "El club se convirtió en Swansea City en 1970 para reflejar el nuevo estatus de Swansea como ciudad."
+    },
+    {
+      "theme": "Copas y Europa",
+      "level": 2,
+      "q": "¿Quién marcó un triplete con el Swansea City en la final del play-off del Championship de 2011?",
+      "options": ["Michu", "Nathan Dyer", "Danny Graham", "Scott Sinclair"],
+      "answer": 3,
+      "fact": "Scott Sinclair marcó tres goles en Wembley en la victoria por 4-2 sobre el Reading que dio el ascenso al Swansea en 2011."
+    },
+    {
+      "theme": "Copas y Europa",
+      "level": 2,
+      "q": "¿Quién era el entrenador del Swansea City cuando ganó la Copa de la Liga de 2013?",
+      "options": ["Brendan Rodgers", "Michael Laudrup", "Roberto Martínez", "Garry Monk"],
+      "answer": 1,
+      "fact": "El danés Michael Laudrup llevó al Swansea a ganar por 5-0 al Bradford City en la final de la Copa de la Liga de 2013 en Wembley."
+    },
+    {
+      "theme": "Copas y Europa",
+      "level": 2,
+      "q": "¿Cuál fue el resultado de la victoria del Swansea City sobre el Bradford City en la final de la Copa de la Liga de 2013?",
+      "options": ["1-0", "2-1", "3-2", "5-0"],
+      "answer": 3,
+      "fact": "El Swansea ganó 5-0 en Wembley, la mayor diferencia de goles en una final de la Copa de la Liga."
+    },
+    {
+      "theme": "Copas y Europa",
+      "level": 2,
+      "q": "¿A qué club español venció el Swansea City por 3-0 a domicilio en la fase de grupos de la Europa League 2013-14?",
+      "options": ["Sevilla", "Villarreal", "Valencia", "Real Betis"],
+      "answer": 2,
+      "fact": "El Swansea ganó 3-0 en Mestalla, el estadio del Valencia, en septiembre de 2013, en su primer partido de la fase de grupos de la Europa League."
+    },
+    {
+      "theme": "Récords y orígenes",
+      "level": 2,
+      "q": "¿Qué portero tiene el récord de partidos con el Swansea City, logrado en dos etapas entre 1989 y 2004?",
+      "options": ["Roger Freestone", "Michel Vorm", "Lukasz Fabianski", "Carl Rushworth"],
+      "answer": 0,
+      "fact": "Roger Freestone disputó más de 700 partidos oficiales con el Swansea, la cifra más alta de cualquier jugador en la historia del club."
+    },
+    {
+      "theme": "Leyendas",
+      "level": 2,
+      "q": "¿Qué centrocampista regresó al Swansea City procedente del Sheffield United en 2011 y ayudó al equipo a llegar a la Premier League?",
+      "options": ["Joe Allen", "Leon Britton", "Jonathan de Guzman", "Ferrie Bodde"],
+      "answer": 1,
+      "fact": "Leon Britton disputó más de 450 partidos con el Swansea en dos etapas y fue una pieza clave en su ascenso a la élite."
+    },
+    {
+      "theme": "Estadio y afición",
+      "level": 2,
+      "q": "¿Cuál es el principal rival del Swansea City en el derbi del sur de Gales?",
+      "options": ["Newport County", "Wrexham", "Bristol City", "Cardiff City"],
+      "answer": 3,
+      "fact": "El derbi del sur de Gales contra el Cardiff City es una de las rivalidades más intensas del fútbol galés y se remonta a 1912."
+    },
+    {
+      "theme": "Récords y orígenes",
+      "level": 3,
+      "q": "¿Qué jugador del Swansea City marcó 35 goles de liga en la temporada 1931-32, récord del club?",
+      "options": ["Cyril Pearce", "Ivor Allchurch", "Jack Fowler", "Trevor Ford"],
+      "answer": 0,
+      "fact": "Cyril Pearce marcó 35 goles de liga en 1931-32, un récord del Swansea, y 40 goles oficiales en total esa temporada."
+    },
+    {
+      "theme": "Copas y Europa",
+      "level": 3,
+      "q": "¿A qué club venció el Swansea City por 12-0 en una eliminatoria de la Recopa de Europa de 1982, su mayor victoria histórica?",
+      "options": ["Lokeren", "Panathinaikos", "Ferencváros", "Sliema Wanderers"],
+      "answer": 3,
+      "fact": "El Swansea ganó 12-0 al Sliema Wanderers de Malta en Vetch Field en la ida de su eliminatoria de la Recopa de Europa de 1982."
+    },
+    {
+      "theme": "Copas y Europa",
+      "level": 3,
+      "q": "¿Qué club italiano eliminó al Swansea City de la Europa League en los dieciseisavos de final de 2014?",
+      "options": ["Napoli", "Juventus", "Fiorentina", "Lazio"],
+      "answer": 0,
+      "fact": "El Swansea empató 0-0 en casa con el Napoli y luego perdió 3-1 en Nápoles en febrero de 2014."
+    },
+    {
+      "theme": "Leyendas",
+      "level": 3,
+      "q": "¿Qué entrenador llevó al Swansea City de la Cuarta División a la Primera a finales de los años 70 y principios de los 80?",
+      "options": ["Harry Griffiths", "John Toshack", "Terry Yorath", "Colin Addison"],
+      "answer": 1,
+      "fact": "John Toshack fue jugador y entrenador del Swansea de 1978 a 1983 y llevó al club de la Cuarta División a la Primera."
+    },
+    {
+      "theme": "Récords y orígenes",
+      "level": 3,
+      "q": "¿Cuál es la mejor posición final del Swansea City en la Premier League?",
+      "options": ["6.º en 1981-82", "10.º en 2016-17", "8.º en 2014-15", "12.º en 2013-14"],
+      "answer": 2,
+      "fact": "El Swansea terminó octavo en la Premier League 2014-15 con Garry Monk, su mejor clasificación en la competición."
+    },
+    {
+      "theme": "Leyendas",
+      "level": 3,
+      "q": "¿Qué delantero español marcó en la victoria del Swansea City por 5-0 en la final de la Copa de la Liga y fue su máximo goleador en 2012-13?",
+      "options": ["Michu", "Nathan Dyer", "Jonathan de Guzman", "Wilfried Bony"],
+      "answer": 0,
+      "fact": "Michu marcó 22 goles oficiales en 2012-13, incluido uno en la victoria por 5-0 sobre el Bradford City en la final de la Copa de la Liga."
+    },
+    {
+      "theme": "Era moderna",
+      "level": 3,
+      "q": "¿Quién fue el máximo goleador del Swansea City en 2025-26, con 25 goles oficiales?",
+      "options": ["Liam Cullen", "Gonçalo Franco", "Žan Vipotnik", "Josh Tymon"],
+      "answer": 2,
+      "fact": "El delantero esloveno Žan Vipotnik marcó 25 goles oficiales en 2025-26, una temporada en la que el Swansea terminó 11.º en el Championship."
+    },
+    {
+      "theme": "Copas y Europa",
+      "level": 3,
+      "q": "¿En qué año ganó el Swansea City el Football League Trophy por primera vez?",
+      "options": ["1984", "1994", "1986", "1991"],
+      "answer": 1,
+      "fact": "El Swansea ganó el Football League Trophy por primera vez en 1994 y volvió a levantarlo en 2006."
+    },
+    {
+      "theme": "Identidad del club",
+      "level": 1,
+      "q": "¿En qué país tiene su sede el Swansea City?",
+      "options": ["Inglaterra", "Gales", "Escocia", "Irlanda del Norte"],
+      "answer": 1,
+      "fact": "El Swansea City compite en el sistema de ligas inglés, pero tiene su sede en Swansea, Gales."
+    },
+    {
+      "theme": "Estadio y afición",
+      "level": 1,
+      "q": "¿Cómo se llamaba el estadio del Swansea City cuando se inauguró en 2005?",
+      "options": ["Morfa Park", "The Liberty Stadium", "White Rock Stadium", "Vetch Park"],
+      "answer": 1,
+      "fact": "El estadio se inauguró en 2005 como Liberty Stadium y pasó a llamarse Swansea.com Stadium en 2021."
+    },
+    {
+      "theme": "Copas y Europa",
+      "level": 1,
+      "q": "¿Qué gran trofeo ganó el Swansea City en Wembley en 2013?",
+      "options": ["La FA Cup", "El Football League Trophy", "La Copa de la Liga", "El FA Trophy"],
+      "answer": 2,
+      "fact": "El Swansea City ganó la Copa de la Liga de 2013 al vencer por 5-0 al Bradford City en Wembley."
+    },
+    {
+      "theme": "Leyendas",
+      "level": 1,
+      "q": "¿Qué exentrenador del Swansea City dirigió después al Liverpool y al Leicester City?",
+      "options": ["Michael Laudrup", "Brendan Rodgers", "Roberto Martínez", "Garry Monk"],
+      "answer": 1,
+      "fact": "Brendan Rodgers dirigió al Swansea City de 2010 a 2012; después entrenó al Liverpool y más tarde al Leicester City."
+    },
+    {
+      "theme": "Leyendas",
+      "level": 1,
+      "q": "¿Qué exentrenador del Swansea City dirigió después al Everton y a Bélgica?",
+      "options": ["Garry Monk", "Paulo Sousa", "Roberto Martínez", "Francesco Guidolin"],
+      "answer": 2,
+      "fact": "Roberto Martínez dirigió al Swansea City de 2007 a 2009; después entrenó al Wigan Athletic, al Everton y a Bélgica."
+    },
+    {
+      "theme": "Leyendas",
+      "level": 1,
+      "q": "¿A qué club vendió el Swansea City a Joe Allen en 2012?",
+      "options": ["Arsenal", "Tottenham Hotspur", "Liverpool", "Chelsea"],
+      "answer": 2,
+      "fact": "El centrocampista galés Joe Allen siguió a Brendan Rodgers del Swansea City al Liverpool en agosto de 2012."
+    },
+    {
+      "theme": "Leyendas",
+      "level": 1,
+      "q": "¿A qué club vendió el Swansea City a Wilfried Bony en enero de 2015?",
+      "options": ["Manchester United", "Liverpool", "Manchester City", "Everton"],
+      "answer": 2,
+      "fact": "Wilfried Bony pasó del Swansea City al Manchester City en enero de 2015 por unos 28 millones de libras, según informaciones de la época."
+    },
+    {
+      "theme": "Leyendas",
+      "level": 2,
+      "q": "¿A qué club fichó el Swansea City a Michu en 2012?",
+      "options": ["Real Oviedo", "Rayo Vallecano", "Celta de Vigo", "Getafe"],
+      "answer": 1,
+      "fact": "Michu llegó al Swansea City procedente del Rayo Vallecano en julio de 2012 por 2 millones de libras y marcó 22 goles en su primera temporada."
+    },
+    {
+      "theme": "Leyendas",
+      "level": 2,
+      "q": "¿A qué club fichó el Swansea City a Wilfried Bony en 2013?",
+      "options": ["Ajax", "Vitesse Arnhem", "Feyenoord", "AZ Alkmaar"],
+      "answer": 1,
+      "fact": "Wilfried Bony llegó al Swansea City procedente del Vitesse Arnhem en julio de 2013 y marcó 25 goles en su primera temporada."
+    },
+    {
+      "theme": "Leyendas",
+      "level": 2,
+      "q": "¿A qué club vendió el Swansea City a Ashley Williams en 2016?",
+      "options": ["Liverpool", "Crystal Palace", "Everton", "West Bromwich Albion"],
+      "answer": 2,
+      "fact": "El capitán del Swansea City, Ashley Williams, se unió al Everton en agosto de 2016 después de más de 300 partidos con los Swans."
+    },
+    {
+      "theme": "Leyendas",
+      "level": 2,
+      "q": "¿A qué club vendió el Swansea City a Gylfi Sigurðsson en 2017?",
+      "options": ["Leicester City", "West Ham United", "Everton", "Newcastle United"],
+      "answer": 2,
+      "fact": "Gylfi Sigurðsson pasó del Swansea City al Everton en agosto de 2017 por unos 45 millones de libras, un récord de venta del club."
+    },
+    {
+      "theme": "Copas y Europa",
+      "level": 2,
+      "q": "¿A qué club venció el Swansea City en la final del Football League Trophy de 2006?",
+      "options": ["Wrexham", "Southend United", "Carlisle United", "Colchester United"],
+      "answer": 2,
+      "fact": "El Swansea City venció al Carlisle United por 2-1 en el Millennium Stadium en abril de 2006, con goles de Lee Trundle y Adebayo Akinfenwa."
+    },
+    {
+      "theme": "Era moderna",
+      "level": 2,
+      "q": "¿Qué club venció al Swansea City en la final del play-off del Championship de 2021?",
+      "options": ["Barnsley", "Brentford", "Bournemouth", "Reading"],
+      "answer": 1,
+      "fact": "El Brentford venció al Swansea City por 2-0 en Wembley en mayo de 2021 y ascendió a la Premier League."
+    },
+    {
+      "theme": "Era moderna",
+      "level": 2,
+      "q": "¿A qué club vendió el Swansea City a Daniel James en 2019?",
+      "options": ["Leeds United", "Manchester United", "Everton", "Brighton & Hove Albion"],
+      "answer": 1,
+      "fact": "El extremo galés Daniel James pasó del Swansea City al Manchester United en junio de 2019."
+    },
+    {
+      "theme": "Leyendas",
+      "level": 2,
+      "q": "¿A qué club vendió el Swansea City a Scott Sinclair en 2012?",
+      "options": ["Aston Villa", "West Ham United", "Manchester City", "Sunderland"],
+      "answer": 2,
+      "fact": "Scott Sinclair, héroe con un triplete en la final del play-off de 2011, se unió al Manchester City en agosto de 2012."
+    },
+    {
+      "theme": "Leyendas",
+      "level": 2,
+      "q": "¿A qué club fichó el Swansea City a Ashley Williams en 2008?",
+      "options": ["Wrexham", "Stockport County", "Bristol Rovers", "Hednesford Town"],
+      "answer": 1,
+      "fact": "Ashley Williams llegó al Swansea City procedente del Stockport County en marzo de 2008 por unos 400.000 libras y se convirtió en capitán del club."
+    },
+    {
+      "theme": "Era moderna",
+      "level": 2,
+      "q": "¿Qué entrenador dejó el Swansea City para unirse al Brighton & Hove Albion en 2019?",
+      "options": ["Steve Cooper", "Graham Potter", "Garry Monk", "Michael Duff"],
+      "answer": 1,
+      "fact": "Graham Potter dirigió al Swansea City en 2018-19 antes de hacerse cargo del Brighton & Hove Albion."
+    },
+    {
+      "theme": "Leyendas",
+      "level": 2,
+      "q": "¿A qué club fichó el Swansea City a Gylfi Sigurðsson en 2014?",
+      "options": ["Reading", "Liverpool", "Tottenham Hotspur", "Everton"],
+      "answer": 2,
+      "fact": "Gylfi Sigurðsson regresó al Swansea City procedente del Tottenham Hotspur en julio de 2014 por un traspaso récord del club en aquel momento."
+    },
+    {
+      "theme": "Era moderna",
+      "level": 2,
+      "q": "¿A qué club vendió el Swansea City a Jordan Ayew en 2019?",
+      "options": ["Aston Villa", "West Ham United", "Crystal Palace", "Cardiff City"],
+      "answer": 2,
+      "fact": "Jordan Ayew se unió al Crystal Palace procedente del Swansea City en julio de 2019 tras una cesión de éxito."
+    },
+    {
+      "theme": "Copas y Europa",
+      "level": 3,
+      "q": "¿Qué entrenador llevó al Swansea City a ganar el Football League Trophy de 2006?",
+      "options": ["Roberto Martínez", "Kenny Jackett", "Brian Flynn", "Jan Mølby"],
+      "answer": 1,
+      "fact": "Kenny Jackett dirigió al Swansea City de 2004 a 2007 y lo llevó a ganar la final del Football League Trophy de 2006 contra el Carlisle United."
+    },
+    {
+      "theme": "Copas y Europa",
+      "level": 3,
+      "q": "¿En qué temporada ganó el Swansea City la Copa de la Liga?",
+      "options": ["2011-12", "2012-13", "2013-14", "2014-15"],
+      "answer": 1,
+      "fact": "El Swansea City ganó la Copa de la Liga 2012-13 con Michael Laudrup al vencer por 5-0 al Bradford City en la final."
+    },
+    {
+      "theme": "Leyendas",
+      "level": 3,
+      "q": "¿Qué jugador del Swansea City levantó la Copa de la Liga como capitán del club en 2013?",
+      "options": ["Ashley Williams", "Leon Britton", "Garry Monk", "Alan Tate"],
+      "answer": 2,
+      "fact": "El capitán del club, Garry Monk, levantó la Copa de la Liga de 2013 en Wembley; más tarde fue entrenador del Swansea City."
+    },
+    {
+      "theme": "Récords y orígenes",
+      "level": 3,
+      "q": "¿En qué temporada jugó el Swansea City por primera vez en la Primera División?",
+      "options": ["1978-79", "1981-82", "1983-84", "2011-12"],
+      "answer": 1,
+      "fact": "El Swansea City de John Toshack jugó por primera vez en la élite en 1981-82 y terminó sexto en la Primera División."
+    },
+    {
+      "theme": "Leyendas",
+      "level": 3,
+      "q": "¿A qué club fichó el Swansea City a Jonjo Shelvey en 2013?",
+      "options": ["Aston Villa", "Charlton Athletic", "Liverpool", "Chelsea"],
+      "answer": 2,
+      "fact": "Jonjo Shelvey llegó al Swansea City procedente del Liverpool en julio de 2013 y ayudó al equipo a alcanzar la Europa League."
+    },
+    {
+      "theme": "Leyendas",
+      "level": 3,
+      "q": "¿A qué club fichó el Swansea City a Michel Vorm en 2011?",
+      "options": ["Ajax", "Feyenoord", "Utrecht", "PSV Eindhoven"],
+      "answer": 2,
+      "fact": "El portero neerlandés Michel Vorm llegó al Swansea City procedente del Utrecht en agosto de 2011 y más tarde se unió al Tottenham Hotspur."
+    },
+    {
+      "theme": "Leyendas",
+      "level": 3,
+      "q": "¿A qué club fichó el Swansea City a Łukasz Fabiański en 2014?",
+      "options": ["Legia de Varsovia", "Arsenal", "Chelsea", "Southampton"],
+      "answer": 1,
+      "fact": "El portero polaco Łukasz Fabiański llegó al Swansea City procedente del Arsenal en junio de 2014 y más tarde se unió al West Ham United."
+    },
+    {
+      "theme": "Era moderna",
+      "level": 3,
+      "q": "¿A qué club fichó el Swansea City a Jordan Ayew en enero de 2017?",
+      "options": ["Crystal Palace", "Aston Villa", "Marseille", "Lorient"],
+      "answer": 1,
+      "fact": "Jordan Ayew llegó al Swansea City procedente del Aston Villa en enero de 2017 en una operación que llevó a Neil Taylor al Villa Park."
+    },
+    {
+      "theme": "Leyendas",
+      "level": 3,
+      "q": "¿Quién marcó el agónico gol de la victoria del Swansea City en la final del Football League Trophy de 2006?",
+      "options": ["Lee Trundle", "Adebayo Akinfenwa", "Leon Britton", "Alan Tate"],
+      "answer": 1,
+      "fact": "Adebayo Akinfenwa marcó en el minuto 81 el gol de la victoria ante el Carlisle United, después de que Lee Trundle abriera el marcador."
+    },
+    {
+      "theme": "Copas y Europa",
+      "level": 3,
+      "q": "¿Qué centrocampista del Swansea City marcó dos goles en la victoria por 5-0 en la final de la Copa de la Liga de 2013?",
+      "options": ["Michu", "Wayne Routledge", "Jonathan de Guzmán", "Leon Britton"],
+      "answer": 2,
+      "fact": "Jonathan de Guzmán marcó dos de los cinco goles del Swansea City en la final de la Copa de la Liga de 2013 contra el Bradford City."
+    }
+  ]
+}

@@ -1,0 +1,694 @@
+{
+  "id": "watford",
+  "questions": [
+    {
+      "theme": "Club Identity",
+      "level": 1,
+      "q": "Which stadium is Watford's home ground?",
+      "options": [
+        "Vicarage Road",
+        "The Valley",
+        "Loftus Road",
+        "Selhurst Park"
+      ],
+      "answer": 0,
+      "fact": "Watford have played at Vicarage Road since 1922, and the ground has been gradually rebuilt into a modern all-seater stadium."
+    },
+    {
+      "theme": "Club Identity",
+      "level": 1,
+      "q": "What is Watford's nickname?",
+      "options": [
+        "Bees",
+        "Hornets",
+        "Canaries",
+        "Robins"
+      ],
+      "answer": 1,
+      "fact": "Watford are known as the Hornets, a nickname reflected in the club's yellow and black colours and its hornet mascot."
+    },
+    {
+      "theme": "Club Identity",
+      "level": 1,
+      "q": "Which colours do Watford traditionally wear at home?",
+      "options": [
+        "Red and white",
+        "Blue and white",
+        "Yellow and black",
+        "Claret and blue"
+      ],
+      "answer": 2,
+      "fact": "Watford's familiar yellow shirts and black shorts have been the club's home colours for much of its history."
+    },
+    {
+      "theme": "Club Identity",
+      "level": 1,
+      "q": "Which famous singer was Watford's chairman from 1976 and is the club's honorary life president?",
+      "options": [
+        "Elton John",
+        "Rod Stewart",
+        "Sting",
+        "David Bowie"
+      ],
+      "answer": 0,
+      "fact": "Elton John became Watford chairman in 1976, and the Sir Elton John Stand at Vicarage Road was named in his honour in 2014."
+    },
+    {
+      "theme": "Cup Glory",
+      "level": 1,
+      "q": "Which competition did Watford reach the final of in both 1984 and 2019?",
+      "options": [
+        "League Cup",
+        "FA Cup",
+        "UEFA Cup",
+        "FA Trophy"
+      ],
+      "answer": 1,
+      "fact": "Watford lost the 1984 FA Cup final 2-0 to Everton and the 2019 final 6-0 to Manchester City."
+    },
+    {
+      "theme": "Stadium & Fans",
+      "level": 1,
+      "q": "In which county is Watford located?",
+      "options": [
+        "Essex",
+        "Kent",
+        "Surrey",
+        "Hertfordshire"
+      ],
+      "answer": 3,
+      "fact": "Watford sits in Hertfordshire, just north-west of London, and the town's name appears in the Domesday Book."
+    },
+    {
+      "theme": "Legends",
+      "level": 1,
+      "q": "Which manager led Watford from the Fourth Division to the First Division between 1977 and 1987?",
+      "options": [
+        "Aidy Boothroyd",
+        "Graham Taylor",
+        "Malky Mackay",
+        "Sean Dyche"
+      ],
+      "answer": 1,
+      "fact": "Graham Taylor managed Watford from 1977 to 1987, winning three promotions and finishing second in the First Division in 1982-83."
+    },
+    {
+      "theme": "Stadium & Fans",
+      "level": 1,
+      "q": "What is the name of Watford's mascot?",
+      "options": [
+        "Harry the Hornet",
+        "Billy the Bee",
+        "Chirpy the Canary",
+        "Fred the Red"
+      ],
+      "answer": 0,
+      "fact": "Harry the Hornet is Watford's mascot and appears at Vicarage Road on matchdays."
+    },
+    {
+      "theme": "Records & Origins",
+      "level": 2,
+      "q": "Who holds Watford's record for most appearances, with 503 games between 1976 and 1992?",
+      "options": [
+        "John Barnes",
+        "Luther Blissett",
+        "Troy Deeney",
+        "Nigel Callaghan"
+      ],
+      "answer": 1,
+      "fact": "Luther Blissett made 503 appearances and scored 186 goals for Watford, making him the club's record appearance maker and top scorer."
+    },
+    {
+      "theme": "Records & Origins",
+      "level": 2,
+      "q": "Who holds Watford's record for most league goals in a single season, with 42 in 1959-60?",
+      "options": [
+        "Luther Blissett",
+        "Mo Johnston",
+        "Troy Deeney",
+        "Cliff Holton"
+      ],
+      "answer": 3,
+      "fact": "Cliff Holton scored 42 league goals in the 1959-60 season, a club record that still stands."
+    },
+    {
+      "theme": "Cup Glory",
+      "level": 2,
+      "q": "Which club did Watford beat 3-2 after extra time in the 2019 FA Cup semi-final?",
+      "options": [
+        "Everton",
+        "Leicester City",
+        "Wolverhampton Wanderers",
+        "Brighton & Hove Albion"
+      ],
+      "answer": 2,
+      "fact": "Gerard Deulofeu scored twice and Troy Deeney added a late penalty as Watford beat Wolves 3-2 at Wembley to reach their first FA Cup final since 1984."
+    },
+    {
+      "theme": "Modern Era",
+      "level": 2,
+      "q": "Which head coach led Watford to promotion back to the Premier League in 2020-21?",
+      "options": [
+        "Nigel Pearson",
+        "Vladimir Ivić",
+        "Quique Sánchez Flores",
+        "Xisco Muñoz"
+      ],
+      "answer": 3,
+      "fact": "Xisco Muñoz took over in December 2020 and guided Watford to second place in the Championship, earning an immediate return to the Premier League."
+    },
+    {
+      "theme": "Cup Glory",
+      "level": 2,
+      "q": "Which club beat Watford 6-0 in the 2019 FA Cup final?",
+      "options": [
+        "Liverpool",
+        "Chelsea",
+        "Manchester City",
+        "Arsenal"
+      ],
+      "answer": 2,
+      "fact": "Manchester City won the 2019 final 6-0 at Wembley, with Gabriel Jesus, Kevin De Bruyne, David Silva, Sergio Agüero and Raheem Sterling on target."
+    },
+    {
+      "theme": "Modern Era",
+      "level": 2,
+      "q": "Which Watford captain scored a 97th-minute goal against Leicester City in the 2013 Championship play-off semi-final?",
+      "options": [
+        "Almen Abdi",
+        "Matej Vydra",
+        "John Eustace",
+        "Troy Deeney"
+      ],
+      "answer": 3,
+      "fact": "Troy Deeney's dramatic late goal sent Watford through to the 2013 Championship play-off final, where they lost 1-0 to Crystal Palace."
+    },
+    {
+      "theme": "Legends",
+      "level": 2,
+      "q": "Which Watford winger broke into the first team under Graham Taylor in the early 1980s and later joined Liverpool?",
+      "options": [
+        "Ashley Young",
+        "John Barnes",
+        "Nigel Callaghan",
+        "Richard Johnson"
+      ],
+      "answer": 1,
+      "fact": "John Barnes came through at Watford under Graham Taylor before joining Liverpool in 1987 and becoming an England international."
+    },
+    {
+      "theme": "Modern Era",
+      "level": 2,
+      "q": "Which club did Watford beat 3-0 in the 2006 Championship play-off final?",
+      "options": [
+        "Sheffield United",
+        "Crystal Palace",
+        "Leeds United",
+        "Preston North End"
+      ],
+      "answer": 2,
+      "fact": "Aidy Boothroyd's Watford beat Leeds United 3-0 at the Millennium Stadium to win promotion to the Premier League."
+    },
+    {
+      "theme": "Cup Glory",
+      "level": 3,
+      "q": "Watford reached their first FA Cup final in 1984 by beating which club 1-0 in the semi-final at Villa Park?",
+      "options": [
+        "Plymouth Argyle",
+        "Southampton",
+        "Birmingham City",
+        "Nottingham Forest"
+      ],
+      "answer": 0,
+      "fact": "Watford beat Plymouth Argyle 1-0 at Villa Park in the 1984 semi-final before losing 2-0 to Everton at Wembley."
+    },
+    {
+      "theme": "Cup Glory & Europe",
+      "level": 3,
+      "q": "In the 1983-84 UEFA Cup, Watford reached the third round after beating Kaiserslautern and which Bulgarian club away from home?",
+      "options": [
+        "CSKA Sofia",
+        "Slavia Sofia",
+        "Levski Sofia",
+        "Ludogorets Razgrad"
+      ],
+      "answer": 2,
+      "fact": "Watford beat Kaiserslautern and won away at Levski Spartak Sofia to reach the third round of the UEFA Cup in 1983-84, their only major European campaign."
+    },
+    {
+      "theme": "Modern Era",
+      "level": 3,
+      "q": "Which club did Watford beat 2-0 in the 1999 First Division play-off final at Wembley?",
+      "options": [
+        "Birmingham City",
+        "Ipswich Town",
+        "Crystal Palace",
+        "Bolton Wanderers"
+      ],
+      "answer": 3,
+      "fact": "Graham Taylor's Watford beat Bolton Wanderers 2-0 at Wembley in 1999 to reach the Premier League for the first time."
+    },
+    {
+      "theme": "Cup Glory",
+      "level": 3,
+      "q": "Which manager led Watford to the 2019 FA Cup final?",
+      "options": [
+        "Quique Sánchez Flores",
+        "Walter Mazzarri",
+        "Javi Gracia",
+        "Marco Silva"
+      ],
+      "answer": 2,
+      "fact": "Javi Gracia took charge in January 2018 and guided Watford to the 2019 FA Cup final, where they lost 6-0 to Manchester City."
+    },
+    {
+      "theme": "Records & Origins",
+      "level": 3,
+      "q": "In which season did Watford finish runners-up in the First Division, their highest ever league finish?",
+      "options": [
+        "1982-83",
+        "1980-81",
+        "1981-82",
+        "1983-84"
+      ],
+      "answer": 0,
+      "fact": "Watford finished second behind Liverpool in 1982-83, and it remains the club's highest ever league finish."
+    },
+    {
+      "theme": "Modern Era",
+      "level": 3,
+      "q": "Which club did Watford sign Troy Deeney from in 2010?",
+      "options": [
+        "Cheltenham Town",
+        "Walsall",
+        "Northampton Town",
+        "Swindon Town"
+      ],
+      "answer": 1,
+      "fact": "Troy Deeney joined Watford from Walsall in 2010 and went on to become club captain and one of the Hornets' leading modern goalscorers."
+    },
+    {
+      "theme": "Records & Origins",
+      "level": 3,
+      "q": "Which Watford player scored six goals in a single match against Wycombe Wanderers in September 1903?",
+      "options": [
+        "Harry Barton",
+        "Cliff Holton",
+        "Tommy Mooney",
+        "Heiðar Helguson"
+      ],
+      "answer": 0,
+      "fact": "Harry Barton scored six goals against Wycombe Wanderers in September 1903, a club record for a single game at professional level."
+    },
+    {
+      "theme": "Modern Era",
+      "level": 3,
+      "q": "Which head coach led Watford to promotion from the Championship in 2014-15?",
+      "options": [
+        "Quique Sánchez Flores",
+        "Beppe Sannino",
+        "Oscar García",
+        "Slaviša Jokanović"
+      ],
+      "answer": 3,
+      "fact": "Slaviša Jokanović took over in October 2014 and guided Watford to second place in the Championship and promotion to the Premier League."
+    },
+    {
+      "theme": "Rivalries",
+      "level": 1,
+      "q": "Which club are Watford's main local rivals?",
+      "options": [
+        "Wycombe Wanderers",
+        "Luton Town",
+        "Stevenage",
+        "Barnet"
+      ],
+      "answer": 1,
+      "fact": "Watford and Luton Town share one of English football's longest-running local rivalries."
+    },
+    {
+      "theme": "Legends",
+      "level": 1,
+      "q": "Which Watford striker holds the club record for most goals, with 186?",
+      "options": [
+        "John Barnes",
+        "Cliff Holton",
+        "Luther Blissett",
+        "Troy Deeney"
+      ],
+      "answer": 2,
+      "fact": "Luther Blissett scored 186 goals for Watford between 1976 and 1992, including 148 in the league."
+    },
+    {
+      "theme": "Stadium & Fans",
+      "level": 1,
+      "q": "Which stand at Vicarage Road is named after the club's most famous chairman?",
+      "options": [
+        "Graham Taylor Stand",
+        "Luther Blissett Stand",
+        "Hornets End",
+        "Sir Elton John Stand"
+      ],
+      "answer": 3,
+      "fact": "The Sir Elton John Stand at Vicarage Road was named in 2014 in honour of the club's former chairman."
+    },
+    {
+      "theme": "Cup Glory",
+      "level": 1,
+      "q": "In which year did Watford first reach the FA Cup semi-final?",
+      "options": [
+        "1970",
+        "1954",
+        "1984",
+        "2003"
+      ],
+      "answer": 0,
+      "fact": "Ken Furphy's Watford reached the FA Cup semi-final for the first time in 1970."
+    },
+    {
+      "theme": "Modern Era",
+      "level": 1,
+      "q": "Which Italian manager took charge of Watford in 2001 after Graham Taylor retired?",
+      "options": [
+        "Fabio Capello",
+        "Gianluca Vialli",
+        "Claudio Ranieri",
+        "Gianfranco Zola"
+      ],
+      "answer": 1,
+      "fact": "Gianluca Vialli managed Watford from 2001 to 2002 after Graham Taylor's retirement."
+    },
+    {
+      "theme": "Modern Era",
+      "level": 1,
+      "q": "Which former England manager took charge of Watford in February 2022?",
+      "options": [
+        "Sam Allardyce",
+        "Steve McClaren",
+        "Roy Hodgson",
+        "Claudio Ranieri"
+      ],
+      "answer": 2,
+      "fact": "Roy Hodgson managed Watford from February 2022 until the end of the season, when they were relegated."
+    },
+    {
+      "theme": "Club Identity",
+      "level": 1,
+      "q": "Watford were originally formed in 1881 under which name?",
+      "options": [
+        "Watford Athletic",
+        "West Herts",
+        "Watford United",
+        "Watford Rovers"
+      ],
+      "answer": 3,
+      "fact": "Watford were formed as Watford Rovers in 1881."
+    },
+    {
+      "theme": "Origins",
+      "level": 2,
+      "q": "In which year did Watford join the Football League?",
+      "options": [
+        "1920",
+        "1888",
+        "1900",
+        "1950"
+      ],
+      "answer": 0,
+      "fact": "Watford joined the Football League in 1920 as members of the new Third Division."
+    },
+    {
+      "theme": "Origins",
+      "level": 2,
+      "q": "Which former England international was Watford's first manager, appointed in 1903?",
+      "options": [
+        "Bill McGarry",
+        "John Goodall",
+        "Harry Kent",
+        "Ron Burgess"
+      ],
+      "answer": 1,
+      "fact": "John Goodall became Watford's first manager in 1903 and led them to promotion from the Southern League Second Division."
+    },
+    {
+      "theme": "Records & Origins",
+      "level": 2,
+      "q": "Watford won the Southern League title in which season?",
+      "options": [
+        "1905-06",
+        "1919-20",
+        "1914-15",
+        "1899-1900"
+      ],
+      "answer": 2,
+      "fact": "Watford won the Southern League in 1914-15 under Harry Kent."
+    },
+    {
+      "theme": "Modern Era",
+      "level": 2,
+      "q": "Which former Tottenham player managed Watford to promotion from the Fourth Division in 1959-60?",
+      "options": [
+        "Bill McGarry",
+        "Ken Furphy",
+        "Graham Taylor",
+        "Ron Burgess"
+      ],
+      "answer": 3,
+      "fact": "Ron Burgess, a former Tottenham player, managed Watford to promotion from the Fourth Division in 1959-60."
+    },
+    {
+      "theme": "Modern Era",
+      "level": 2,
+      "q": "Which manager led Watford to the Third Division title in 1969 and their first FA Cup semi-final in 1970?",
+      "options": [
+        "Ken Furphy",
+        "Bill McGarry",
+        "Ron Burgess",
+        "George Kirby"
+      ],
+      "answer": 0,
+      "fact": "Ken Furphy's Watford won the Third Division in 1969 and reached the FA Cup semi-final in 1970."
+    },
+    {
+      "theme": "Modern Era",
+      "level": 2,
+      "q": "In which season did Graham Taylor first win the Fourth Division title at Watford?",
+      "options": [
+        "1982-83",
+        "1977-78",
+        "1978-79",
+        "1981-82"
+      ],
+      "answer": 1,
+      "fact": "Graham Taylor's first season at Watford, 1977-78, ended with the Fourth Division title."
+    },
+    {
+      "theme": "Modern Era",
+      "level": 2,
+      "q": "In which season did Graham Taylor lead Watford to the Second Division title?",
+      "options": [
+        "1998-99",
+        "2000-01",
+        "1997-98",
+        "1995-96"
+      ],
+      "answer": 2,
+      "fact": "Taylor returned in 1997 and won the Second Division title in 1997-98, then promotion via the play-offs in 1999."
+    },
+    {
+      "theme": "Modern Era",
+      "level": 2,
+      "q": "Which manager was sacked in July 2012 and replaced by Gianfranco Zola?",
+      "options": [
+        "Malky Mackay",
+        "Brendan Rodgers",
+        "Aidy Boothroyd",
+        "Sean Dyche"
+      ],
+      "answer": 3,
+      "fact": "Sean Dyche was dismissed in July 2012 and replaced by Gianfranco Zola after the Pozzo family took over Watford."
+    },
+    {
+      "theme": "Cup Glory",
+      "level": 2,
+      "q": "Which Premier League side did Watford beat in the 2016 FA Cup quarter-final before losing to Crystal Palace in the semi-final?",
+      "options": [
+        "Arsenal",
+        "West Ham United",
+        "Everton",
+        "Liverpool"
+      ],
+      "answer": 0,
+      "fact": "Watford beat Arsenal 2-1 at the Emirates in the 2016 quarter-final, then lost 2-1 to Crystal Palace at Wembley."
+    },
+    {
+      "theme": "Modern Era",
+      "level": 2,
+      "q": "Which club beat Watford 6-1 on aggregate in the 2008 Championship play-off semi-final?",
+      "options": [
+        "Ipswich Town",
+        "Hull City",
+        "Bristol City",
+        "Crystal Palace"
+      ],
+      "answer": 1,
+      "fact": "Hull City beat Watford 6-1 over two legs in the 2008 Championship play-off semi-finals."
+    },
+    {
+      "theme": "Records & Origins",
+      "level": 2,
+      "q": "Which club did Watford sell Ashley Young to for a club-record £9.65 million in January 2007?",
+      "options": [
+        "Tottenham Hotspur",
+        "Everton",
+        "Aston Villa",
+        "Manchester United"
+      ],
+      "answer": 2,
+      "fact": "Ashley Young joined Aston Villa from Watford in January 2007 for a club-record £9.65 million."
+    },
+    {
+      "theme": "Modern Era",
+      "level": 2,
+      "q": "Which former Watford midfielder became the club's head coach in 2024?",
+      "options": [
+        "Troy Deeney",
+        "Ben Foster",
+        "Heurelho Gomes",
+        "Tom Cleverley"
+      ],
+      "answer": 3,
+      "fact": "Tom Cleverley, who played for Watford from 2015 to 2017, returned as head coach in 2024."
+    },
+    {
+      "theme": "Records & Origins",
+      "level": 3,
+      "q": "Watford's biggest league winning margin is 8-0, first achieved against which club in the Third Division South?",
+      "options": [
+        "Newport County",
+        "Torquay United",
+        "Swindon Town",
+        "Burnley"
+      ],
+      "answer": 0,
+      "fact": "Watford beat Newport County 8-0 in the Third Division South, the first of three 8-0 league wins."
+    },
+    {
+      "theme": "Records & Origins",
+      "level": 3,
+      "q": "Watford won a record 7-4 league match against Burnley in which year?",
+      "options": [
+        "2013",
+        "2003",
+        "1998",
+        "2006"
+      ],
+      "answer": 1,
+      "fact": "Watford beat Burnley 7-4 in a Division One match in 2003, one of three 7-4 league wins in the club's history."
+    },
+    {
+      "theme": "Cup Glory",
+      "level": 3,
+      "q": "Which club beat Watford 2-1 in the 2003 FA Cup semi-final?",
+      "options": [
+        "Aston Villa",
+        "Chelsea",
+        "Southampton",
+        "Arsenal"
+      ],
+      "answer": 2,
+      "fact": "Ray Lewington's Watford lost 2-1 to Southampton in the 2003 FA Cup semi-final."
+    },
+    {
+      "theme": "Cup Glory",
+      "level": 3,
+      "q": "Which club beat Watford 4-1 in the 2007 FA Cup semi-final?",
+      "options": [
+        "Chelsea",
+        "Liverpool",
+        "Blackburn Rovers",
+        "Manchester United"
+      ],
+      "answer": 3,
+      "fact": "Manchester United beat Watford 4-1 in the 2007 FA Cup semi-final."
+    },
+    {
+      "theme": "Modern Era",
+      "level": 3,
+      "q": "Which Watford winger scored twice in their 3-0 win over Liverpool in February 2020?",
+      "options": [
+        "Ismaïla Sarr",
+        "Gerard Deulofeu",
+        "Roberto Pereyra",
+        "Troy Deeney"
+      ],
+      "answer": 0,
+      "fact": "Ismaïla Sarr scored twice and Troy Deeney once as Watford beat Liverpool 3-0 in February 2020, ending the Reds' 44-game unbeaten league run."
+    },
+    {
+      "theme": "Modern Era",
+      "level": 3,
+      "q": "Which head coach was sacked by Watford in September 2022 after 11 league games in charge?",
+      "options": [
+        "Vladimir Ivić",
+        "Rob Edwards",
+        "Slaven Bilić",
+        "Valérien Ismaël"
+      ],
+      "answer": 1,
+      "fact": "Rob Edwards was sacked in September 2022 after 11 games, and Slaven Bilić took over."
+    },
+    {
+      "theme": "Records & Origins",
+      "level": 3,
+      "q": "Which club did Watford sign Nathan Ellington from for a then club-record £3.25 million in 2007?",
+      "options": [
+        "Preston North End",
+        "Reading",
+        "West Bromwich Albion",
+        "Wigan Athletic"
+      ],
+      "answer": 2,
+      "fact": "Watford signed striker Nathan Ellington from West Bromwich Albion in 2007 for a then club-record £3.25 million."
+    },
+    {
+      "theme": "Records & Origins",
+      "level": 3,
+      "q": "Watford's record home league attendance of 27,968 came against which club in August 1969?",
+      "options": [
+        "Luton Town",
+        "Manchester United",
+        "Arsenal",
+        "Queens Park Rangers"
+      ],
+      "answer": 3,
+      "fact": "Watford's record home league attendance is 27,968, against Queens Park Rangers in August 1969."
+    },
+    {
+      "theme": "Modern Era",
+      "level": 3,
+      "q": "Which head coach started the 2020-21 season at Watford before Xisco Muñoz replaced him?",
+      "options": [
+        "Vladimir Ivić",
+        "Slaven Bilić",
+        "Xisco Muñoz",
+        "Quique Sánchez Flores"
+      ],
+      "answer": 0,
+      "fact": "Vladimir Ivić was sacked in December 2020 and replaced by Xisco Muñoz, who led Watford to promotion."
+    },
+    {
+      "theme": "Records & Origins",
+      "level": 3,
+      "q": "Which club did Watford beat 11-0 in the Southern League Second Division in 1900 for their biggest ever win?",
+      "options": [
+        "Swindon Town",
+        "Maidenhead",
+        "Wycombe Wanderers",
+        "Newport County"
+      ],
+      "answer": 1,
+      "fact": "Watford beat Maidenhead 11-0 in 1900, still the club's biggest competitive victory."
+    }
+  ]
+}

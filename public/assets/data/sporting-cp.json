@@ -1,0 +1,694 @@
+{
+  "id": "sporting-cp",
+  "questions": [
+    {
+      "theme": "Club Identity",
+      "level": 1,
+      "q": "In which city is Sporting CP based?",
+      "options": [
+        "Lisbon",
+        "Porto",
+        "Braga",
+        "Coimbra"
+      ],
+      "answer": 0,
+      "fact": "Sporting Clube de Portugal is based in Lisbon, where they share the city with rivals Benfica."
+    },
+    {
+      "theme": "Club Identity",
+      "level": 1,
+      "q": "What is Sporting CP's nickname?",
+      "options": [
+        "As Águias",
+        "Os Dragões",
+        "Os Canarinhos",
+        "Os Leões"
+      ],
+      "answer": 3,
+      "fact": "Sporting are nicknamed Os Leões (The Lions) after the lion in the middle of their crest. Their mascot is called Jubas."
+    },
+    {
+      "theme": "Club Identity",
+      "level": 1,
+      "q": "On what date was Sporting CP founded?",
+      "options": [
+        "28 February 1904",
+        "1 July 1893",
+        "8 May 1899",
+        "1 July 1906"
+      ],
+      "answer": 3,
+      "fact": "Sporting were founded on 1 July 1906. The club originally marked 8 May 1906, but in 1920 changed the official date to the day it took the name Sporting Clube de Portugal."
+    },
+    {
+      "theme": "Club Identity",
+      "level": 1,
+      "q": "What are Sporting CP's main shirt colours?",
+      "options": [
+        "Green and white",
+        "Red and white",
+        "Blue and white",
+        "Black and white"
+      ],
+      "answer": 0,
+      "fact": "Sporting wear green and white, usually in horizontal hoops. Supporters call the team the Verde e Brancos (Green and Whites)."
+    },
+    {
+      "theme": "Club Identity",
+      "level": 2,
+      "q": "What is Sporting CP's motto?",
+      "options": [
+        "Més que un club",
+        "E pluribus unum",
+        "Plus ultra",
+        "Esforço, Dedicação, Devoção e Glória"
+      ],
+      "answer": 3,
+      "fact": "The motto means Effort, Dedication, Devotion and Glory. It is a famous part of Sporting's identity."
+    },
+    {
+      "theme": "Club Identity",
+      "level": 2,
+      "q": "What is the name of Sporting CP's lion mascot?",
+      "options": [
+        "Jubas",
+        "Vitória",
+        "Faro",
+        "Rabito"
+      ],
+      "answer": 0,
+      "fact": "Jubas is Sporting's lion mascot. Vitória is the name of Benfica's eagle."
+    },
+    {
+      "theme": "Club Identity",
+      "level": 2,
+      "q": "What is the title of Sporting CP's official anthem, written in 1955?",
+      "options": [
+        "Hino de Alvalade",
+        "Canto do Leão",
+        "Ser Sportinguista",
+        "A Marcha do Sporting"
+      ],
+      "answer": 3,
+      "fact": "A Marcha do Sporting was written in 1955 by Eduardo Damas and Manuel Paião and was originally sung by Maria José Valério."
+    },
+    {
+      "theme": "The Ground",
+      "level": 1,
+      "q": "What is the name of Sporting CP's home stadium?",
+      "options": [
+        "Estádio José Alvalade",
+        "Estádio da Luz",
+        "Estádio do Dragão",
+        "Estádio do Restelo"
+      ],
+      "answer": 0,
+      "fact": "Sporting play at the Estádio José Alvalade in Lisbon. Estádio da Luz belongs to Benfica and Estádio do Dragão to Porto."
+    },
+    {
+      "theme": "The Ground",
+      "level": 1,
+      "q": "Who is Sporting CP's stadium named after?",
+      "options": [
+        "A Sporting top scorer from the 1940s",
+        "A Portuguese prime minister",
+        "A former club coach",
+        "One of the club's founders"
+      ],
+      "answer": 3,
+      "fact": "José Alvalade was one of the founders of Sporting in 1906 and a driving force behind the club's creation. His family's money and land helped get Sporting started."
+    },
+    {
+      "theme": "The Ground",
+      "level": 1,
+      "q": "In which year did Sporting CP open the current Estádio José Alvalade?",
+      "options": [
+        "1956",
+        "1998",
+        "2010",
+        "2003"
+      ],
+      "answer": 3,
+      "fact": "The current Estádio José Alvalade opened in 2003. The club's earlier stadium with the same name had opened in 1956."
+    },
+    {
+      "theme": "The Ground",
+      "level": 3,
+      "q": "Which English club did Sporting beat 3-1 in a friendly to open the new Estádio José Alvalade in 2003?",
+      "options": [
+        "Arsenal",
+        "Liverpool",
+        "Chelsea",
+        "Manchester United"
+      ],
+      "answer": 3,
+      "fact": "Sporting beat Manchester United 3-1 in the opening match in August 2003. The game also marked Cristiano Ronaldo's farewell before he joined United."
+    },
+    {
+      "theme": "The Ground",
+      "level": 3,
+      "q": "What is the capacity of Sporting CP's Estádio José Alvalade?",
+      "options": [
+        "38,500",
+        "48,200",
+        "65,000",
+        "52,707"
+      ],
+      "answer": 3,
+      "fact": "The Estádio José Alvalade holds 52,707 spectators."
+    },
+    {
+      "theme": "The Ground",
+      "level": 2,
+      "q": "Which Lisbon rival contests the Derby de Lisboa with Sporting CP?",
+      "options": [
+        "Benfica",
+        "Porto",
+        "Braga",
+        "Estoril"
+      ],
+      "answer": 0,
+      "fact": "Sporting against Benfica is the Derby de Lisboa. Sporting against Porto is one of Portugal's other big rivalries."
+    },
+    {
+      "theme": "Honours",
+      "level": 1,
+      "q": "How many Primeira Liga titles had Sporting CP won by the end of the 2024-25 season?",
+      "options": [
+        "18",
+        "38",
+        "30",
+        "21"
+      ],
+      "answer": 3,
+      "fact": "Sporting's 2024-25 title was their 21st Portuguese league championship."
+    },
+    {
+      "theme": "Honours",
+      "level": 1,
+      "q": "Which cup did Sporting CP win in 2024-25 to complete a domestic double?",
+      "options": [
+        "Taça da Liga",
+        "Supertaça",
+        "Taça de Portugal",
+        "Taça do Império"
+      ],
+      "answer": 2,
+      "fact": "Sporting beat Benfica 3-1 after extra time in the 2025 Taça de Portugal final. It gave the Lions their first league-and-cup double since 2001-02."
+    },
+    {
+      "theme": "Honours",
+      "level": 2,
+      "q": "Which second-tier club beat Sporting CP 2-1 after extra time in the 2026 Taça de Portugal final?",
+      "options": [
+        "Farense",
+        "Leixões",
+        "Torreense",
+        "Académica"
+      ],
+      "answer": 2,
+      "fact": "Torreense won the 2025-26 Taça de Portugal final 2-1 after extra time on 24 May 2026, beating Sporting in the final."
+    },
+    {
+      "theme": "Honours",
+      "level": 2,
+      "q": "How many Taça de Portugal titles had Sporting CP won by 2026?",
+      "options": [
+        "12",
+        "18",
+        "24",
+        "26"
+      ],
+      "answer": 1,
+      "fact": "Sporting have won 18 Taça de Portugal titles. Benfica hold the record with 26."
+    },
+    {
+      "theme": "Honours",
+      "level": 2,
+      "q": "Which coach led Sporting CP to the league and cup double in 2001-02?",
+      "options": [
+        "Augusto Inácio",
+        "Paulo Bento",
+        "László Bölöni",
+        "Leonardo Jardim"
+      ],
+      "answer": 2,
+      "fact": "Romanian coach László Bölöni led Sporting to the 2001-02 Primeira Liga and Taça de Portugal double, with Mário Jardel scoring 42 league goals."
+    },
+    {
+      "theme": "Honours",
+      "level": 3,
+      "q": "Which English manager won the league and cup double with Sporting CP in 1982?",
+      "options": [
+        "Malcolm Allison",
+        "Bobby Robson",
+        "Keith Burkinshaw",
+        "Terry Venables"
+      ],
+      "answer": 0,
+      "fact": "Malcolm Allison, the former Manchester City manager, guided Sporting to the 1981-82 league title and Taça de Portugal."
+    },
+    {
+      "theme": "Honours",
+      "level": 3,
+      "q": "How many Primeira Liga titles did Sporting CP win under Rúben Amorim?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "answer": 1,
+      "fact": "Amorim won the league in 2020-21, ending a 19-year wait, and again in 2023-24. He left for Manchester United in November 2024."
+    },
+    {
+      "theme": "Golden Era",
+      "level": 2,
+      "q": "What was the nickname of Sporting CP's famous forward line of the 1940s?",
+      "options": [
+        "The Five Lions",
+        "The Lisbon Five",
+        "The Golden Five",
+        "The Five Violins"
+      ],
+      "answer": 3,
+      "fact": "The Five Violins were Fernando Peyroteo, José Travassos, Albano Pereira, Manuel Vasques and Jesus Correia."
+    },
+    {
+      "theme": "Golden Era",
+      "level": 1,
+      "q": "Which Sporting CP striker is the all-time top scorer in the Portuguese top flight?",
+      "options": [
+        "Eusébio",
+        "Fernando Peyroteo",
+        "Mário Jardel",
+        "Cristiano Ronaldo"
+      ],
+      "answer": 1,
+      "fact": "Fernando Peyroteo scored 331 goals in 187 Primeira Liga games for Sporting. His 43 league goals in 1946-47 remain a single-season record."
+    },
+    {
+      "theme": "Golden Era",
+      "level": 3,
+      "q": "Which Hungarian coach led Sporting CP to their first Primeira Liga title in 1941?",
+      "options": [
+        "Béla Guttmann",
+        "Sándor Popovics",
+        "József Szabó",
+        "Lipót Hertzka"
+      ],
+      "answer": 2,
+      "fact": "József Szabó was Sporting's coach when they won their first league title in 1940-41. Béla Guttmann later won two European Cups with Benfica."
+    },
+    {
+      "theme": "Golden Era",
+      "level": 2,
+      "q": "Which of these Sporting CP greats was NOT one of the Five Violins?",
+      "options": [
+        "Eusébio",
+        "Fernando Peyroteo",
+        "Manuel Vasques",
+        "Jesus Correia"
+      ],
+      "answer": 0,
+      "fact": "Eusébio was a Benfica legend. The Five Violins were Peyroteo, Travassos, Albano, Vasques and Jesus Correia."
+    },
+    {
+      "theme": "Golden Era",
+      "level": 2,
+      "q": "In which year did Sporting CP's old Estádio José Alvalade open?",
+      "options": [
+        "1946",
+        "1956",
+        "1966",
+        "1982"
+      ],
+      "answer": 1,
+      "fact": "The first Estádio José Alvalade opened on 10 June 1956 and was Sporting's home until 2003."
+    },
+    {
+      "theme": "Golden Era",
+      "level": 3,
+      "q": "How many Primeira Liga goals did Fernando Peyroteo score for Sporting CP?",
+      "options": [
+        "240",
+        "331",
+        "187",
+        "473"
+      ],
+      "answer": 1,
+      "fact": "Peyroteo scored 331 league goals in 187 matches. The 473 is Eusébio's all-time Benfica tally in all competitions."
+    },
+    {
+      "theme": "European Nights",
+      "level": 1,
+      "q": "Which European trophy did Sporting CP win in 1964?",
+      "options": [
+        "European Cup",
+        "UEFA Cup",
+        "Cup Winners' Cup",
+        "Intertoto Cup"
+      ],
+      "answer": 2,
+      "fact": "Sporting won the 1963-64 European Cup Winners' Cup, still the club's only major UEFA trophy."
+    },
+    {
+      "theme": "European Nights",
+      "level": 3,
+      "q": "After drawing 3-3 with MTK Budapest in the 1964 Cup Winners' Cup final, Sporting won the replay 1-0 in which city?",
+      "options": [
+        "Brussels",
+        "Antwerp",
+        "Vienna",
+        "Ghent"
+      ],
+      "answer": 1,
+      "fact": "The first final was played at Heysel in Brussels and finished 3-3. Sporting won the replay 1-0 at the Bosuilstadion in Antwerp."
+    },
+    {
+      "theme": "European Nights",
+      "level": 2,
+      "q": "In which season did Sporting CP lose the UEFA Cup final at their own Estádio José Alvalade?",
+      "options": [
+        "2002-03",
+        "2004-05",
+        "2010-11",
+        "2014-15"
+      ],
+      "answer": 1,
+      "fact": "In May 2005 Sporting lost the UEFA Cup final 3-1 to CSKA Moscow at the Estádio José Alvalade."
+    },
+    {
+      "theme": "European Nights",
+      "level": 3,
+      "q": "Which club beat Sporting CP 3-1 in the 2005 UEFA Cup final in Lisbon?",
+      "options": [
+        "Zenit St Petersburg",
+        "Sevilla",
+        "CSKA Moscow",
+        "Milan"
+      ],
+      "answer": 2,
+      "fact": "CSKA Moscow won 3-1 in Lisbon to become the first Russian club to win a UEFA competition."
+    },
+    {
+      "theme": "European Nights",
+      "level": 3,
+      "q": "Which Cypriot club did Sporting CP beat 16-1 in 1963, still the biggest win in a single UEFA club competition match?",
+      "options": [
+        "Omonia",
+        "APOEL",
+        "Anorthosis",
+        "AEK Larnaca"
+      ],
+      "answer": 1,
+      "fact": "Sporting beat APOEL 16-1 in the 1963-64 Cup Winners' Cup, a record margin for a single match in UEFA club competition."
+    },
+    {
+      "theme": "European Nights",
+      "level": 3,
+      "q": "Which Italian club did Sporting CP beat in the qualifying round on the way to winning the 1964 Cup Winners' Cup?",
+      "options": [
+        "Atalanta",
+        "Napoli",
+        "Fiorentina",
+        "Lazio"
+      ],
+      "answer": 0,
+      "fact": "Sporting beat Atalanta in the qualifying round, then APOEL 16-1, before going on to lift the 1963-64 Cup Winners' Cup."
+    },
+    {
+      "theme": "European Nights",
+      "level": 2,
+      "q": "Which English champions did Sporting CP beat 4-1 in the 2024-25 Champions League, with Viktor Gyökeres scoring a hat-trick?",
+      "options": [
+        "Liverpool",
+        "Arsenal",
+        "Manchester City",
+        "Aston Villa"
+      ],
+      "answer": 2,
+      "fact": "Sporting beat Manchester City 4-1 at the Estádio José Alvalade in November 2024. Viktor Gyökeres scored a hat-trick and Francisco Trincão got the other goal."
+    },
+    {
+      "theme": "Modern Lions",
+      "level": 1,
+      "q": "Which Portuguese forward made his Sporting CP first-team debut in 2002 before joining Manchester United?",
+      "options": [
+        "Luís Figo",
+        "Nani",
+        "Cristiano Ronaldo",
+        "Ricardo Quaresma"
+      ],
+      "answer": 2,
+      "fact": "Cristiano Ronaldo came through Sporting's academy and made his first-team debut in 2002. He joined Manchester United in 2003."
+    },
+    {
+      "theme": "Modern Lions",
+      "level": 3,
+      "q": "Which Swedish striker won the Bola de Prata as the Primeira Liga's top scorer in both 2023-24 and 2024-25?",
+      "options": [
+        "Bas Dost",
+        "Viktor Gyökeres",
+        "Luis Suárez",
+        "Pedro Gonçalves"
+      ],
+      "answer": 1,
+      "fact": "Viktor Gyökeres scored 29 league goals in 2023-24 and 39 in 2024-25. Bas Dost won the award in 2016-17 with 34."
+    },
+    {
+      "theme": "Modern Lions",
+      "level": 2,
+      "q": "Which coach ended Sporting CP's 19-year wait for the league title in 2020-21?",
+      "options": [
+        "Jorge Jesus",
+        "Rui Borges",
+        "Leonardo Jardim",
+        "Rúben Amorim"
+      ],
+      "answer": 3,
+      "fact": "Rúben Amorim was appointed in March 2020 and won the 2020-21 Primeira Liga, Sporting's first since 2001-02."
+    },
+    {
+      "theme": "Modern Lions",
+      "level": 2,
+      "q": "Which coach led Sporting CP to the 2024-25 double before leaving the club in November 2026?",
+      "options": [
+        "Rúben Amorim",
+        "Rui Borges",
+        "Paulo Fonseca",
+        "João Pereira"
+      ],
+      "answer": 1,
+      "fact": "Rui Borges took over in December 2024 and won the 2024-25 league and Taça de Portugal. He left in November 2026 and was replaced by Paulo Fonseca."
+    },
+    {
+      "theme": "Modern Lions",
+      "level": 2,
+      "q": "Which Brazilian striker scored 42 Primeira Liga goals for Sporting CP in 2001-02?",
+      "options": [
+        "Mário Jardel",
+        "Liédson",
+        "Bas Dost",
+        "Pedro Gonçalves"
+      ],
+      "answer": 0,
+      "fact": "Mário Jardel scored 42 league goals in 2001-02, winning the Bola de Prata in Sporting's double season."
+    },
+    {
+      "theme": "Modern Lions",
+      "level": 3,
+      "q": "Who was appointed Sporting CP head coach on 4 November 2026?",
+      "options": [
+        "Sérgio Conceição",
+        "Leonardo Jardim",
+        "Paulo Fonseca",
+        "Marco Silva"
+      ],
+      "answer": 2,
+      "fact": "Paulo Fonseca joined Sporting from Lyon in November 2026, replacing Rui Borges. Marco Silva took over at Benfica in June 2026."
+    },
+    {
+      "theme": "Modern Lions",
+      "level": 3,
+      "q": "In May 2018, Sporting CP players were attacked by a group of fans at the club's training centre in which town?",
+      "options": [
+        "Seixal",
+        "Alcochete",
+        "Oeiras",
+        "Sintra"
+      ],
+      "answer": 1,
+      "fact": "The attack happened at Sporting's academy in Alcochete. Frederico Varandas was elected club president later in 2018."
+    },
+    {
+      "theme": "Legends & Academy",
+      "level": 1,
+      "q": "Which Sporting CP academy graduate won the Ballon d'Or in 2000?",
+      "options": [
+        "Cristiano Ronaldo",
+        "Luís Figo",
+        "Rui Costa",
+        "Nani"
+      ],
+      "answer": 1,
+      "fact": "Luís Figo came through Sporting's youth system and played for the first team from 1989 to 1995. He won the Ballon d'Or in 2000 while at Real Madrid."
+    },
+    {
+      "theme": "Legends & Academy",
+      "level": 1,
+      "q": "Which Portugal midfielder came through Sporting CP's academy before joining Manchester United in 2020?",
+      "options": [
+        "João Moutinho",
+        "Rúben Neves",
+        "Bruno Fernandes",
+        "Renato Sanches"
+      ],
+      "answer": 2,
+      "fact": "Bruno Fernandes joined Sporting from Sampdoria in 2017 and moved to Manchester United in January 2020."
+    },
+    {
+      "theme": "Legends & Academy",
+      "level": 2,
+      "q": "Which Sporting CP goalkeeper kept goal for Portugal when they won Euro 2016?",
+      "options": [
+        "Quim",
+        "Beto",
+        "Vítor Baía",
+        "Rui Patrício"
+      ],
+      "answer": 3,
+      "fact": "Rui Patrício came through Sporting's academy and was the club's first-choice goalkeeper from 2006 to 2018. He started every match for Portugal at Euro 2016."
+    },
+    {
+      "theme": "Legends & Academy",
+      "level": 2,
+      "q": "Which Sporting CP academy winger won four Premier League titles with Manchester United after leaving Lisbon in 2007?",
+      "options": [
+        "Nani",
+        "Ricardo Quaresma",
+        "Luís Figo",
+        "Simão Sabrosa"
+      ],
+      "answer": 0,
+      "fact": "Nani joined Manchester United in 2007 and won four Premier League titles there: 2008, 2009, 2011 and 2013."
+    },
+    {
+      "theme": "Legends & Academy",
+      "level": 2,
+      "q": "Which Sporting CP academy midfielder joined Fulham in 2022 and later Bayern Munich?",
+      "options": [
+        "João Palhinha",
+        "João Moutinho",
+        "Matheus Nunes",
+        "William Carvalho"
+      ],
+      "answer": 0,
+      "fact": "João Palhinha moved from Sporting to Fulham in 2022 and joined Bayern Munich in 2024."
+    },
+    {
+      "theme": "Legends & Academy",
+      "level": 3,
+      "q": "Who was elected Sporting CP president in September 2018?",
+      "options": [
+        "Bruno de Carvalho",
+        "Frederico Varandas",
+        "Luís Filipe Vieira",
+        "Pinto da Costa"
+      ],
+      "answer": 1,
+      "fact": "Frederico Varandas was elected Sporting president in September 2018 after Bruno de Carvalho was removed from office."
+    },
+    {
+      "theme": "Legends & Academy",
+      "level": 3,
+      "q": "Which Sporting CP academy left-back joined Paris Saint-Germain in 2021?",
+      "options": [
+        "Nuno Mendes",
+        "Tiago Djaló",
+        "Gonçalo Inácio",
+        "Diogo Dalot"
+      ],
+      "answer": 0,
+      "fact": "Nuno Mendes came through Sporting's academy and moved to Paris Saint-Germain in 2021, first on loan and then permanently."
+    },
+    {
+      "theme": "Records & Culture",
+      "level": 1,
+      "q": "Which Portuguese singer originally performed 'A Marcha do Sporting' in 1955?",
+      "options": [
+        "Amália Rodrigues",
+        "Maria José Valério",
+        "Mariza",
+        "Madalena Iglésias"
+      ],
+      "answer": 1,
+      "fact": "Maria José Valério was the original singer of A Marcha do Sporting, written by Eduardo Damas and Manuel Paião."
+    },
+    {
+      "theme": "Records & Culture",
+      "level": 2,
+      "q": "What is the name of Sporting CP's 3,000-seat indoor arena next to the Estádio José Alvalade?",
+      "options": [
+        "Pavilhão Atlântico",
+        "Pavilhão da Luz",
+        "Pavilhão João Rocha",
+        "Pavilhão Multiusos de Lisboa"
+      ],
+      "answer": 2,
+      "fact": "The Pavilhão João Rocha is named after former Sporting president João Rocha. It is the largest indoor arena in Portugal owned by a sports club."
+    },
+    {
+      "theme": "Records & Culture",
+      "level": 2,
+      "q": "Which Sporting CP striker was the top scorer in the 2025-26 Primeira Liga with 28 goals?",
+      "options": [
+        "Viktor Gyökeres",
+        "Trincão",
+        "Pedro Gonçalves",
+        "Luis Suárez"
+      ],
+      "answer": 3,
+      "fact": "Colombian striker Luis Javier Suárez won the 2025-26 Bola de Prata with 28 league goals. Sporting finished second behind Porto."
+    },
+    {
+      "theme": "Records & Culture",
+      "level": 3,
+      "q": "Which club did Sporting CP beat 3-1 after extra time in the 2025 Taça de Portugal final?",
+      "options": [
+        "Porto",
+        "Braga",
+        "Benfica",
+        "Vitória de Guimarães"
+      ],
+      "answer": 2,
+      "fact": "Sporting came from behind to beat Benfica 3-1 after extra time in the 2025 Taça de Portugal final, completing the 2024-25 double."
+    },
+    {
+      "theme": "Records & Culture",
+      "level": 3,
+      "q": "How many Primeira Liga goals did Viktor Gyökeres score for Sporting CP in 2024-25?",
+      "options": [
+        "29",
+        "34",
+        "39",
+        "43"
+      ],
+      "answer": 2,
+      "fact": "Gyökeres scored 39 league goals in 2024-25 to win the Bola de Prata. He had scored 29 the season before."
+    },
+    {
+      "theme": "Records & Culture",
+      "level": 3,
+      "q": "What temporary name did the founders use for Sporting CP in May 1906 before adopting the current name?",
+      "options": [
+        "Campo Grande Sporting Club",
+        "Sport Lisboa e Benfica",
+        "Sporting de Lisboa",
+        "Clube de Futebol de Alvalade"
+      ],
+      "answer": 0,
+      "fact": "The new club was first called Campo Grande Sporting Club, after the Lisbon area. On 1 July 1906 it became Sporting Clube de Portugal."
+    }
+  ]
+}

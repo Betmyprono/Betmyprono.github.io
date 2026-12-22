@@ -1,0 +1,429 @@
+{
+  "id": "sporting-cp",
+  "questions": [
+    {
+      "theme": "Identidad del club",
+      "level": 1,
+      "q": "¿En qué ciudad está el Sporting CP?",
+      "options": ["Lisboa", "Oporto", "Braga", "Coímbra"],
+      "answer": 0,
+      "fact": "El Sporting Clube de Portugal está en Lisboa, donde comparte ciudad con su rival, el Benfica."
+    },
+    {
+      "theme": "Identidad del club",
+      "level": 1,
+      "q": "¿Cuál es el apodo del Sporting CP?",
+      "options": ["As Águias", "Os Dragões", "Os Canarinhos", "Os Leões"],
+      "answer": 3,
+      "fact": "Al Sporting se le conoce como Os Leões (los Leones) por el león del centro de su escudo. Su mascota se llama Jubas."
+    },
+    {
+      "theme": "Identidad del club",
+      "level": 1,
+      "q": "¿En qué fecha se fundó el Sporting CP?",
+      "options": ["28 de febrero de 1904", "1 de julio de 1893", "8 de mayo de 1899", "1 de julio de 1906"],
+      "answer": 3,
+      "fact": "El Sporting se fundó el 1 de julio de 1906. Al principio el club celebraba el 8 de mayo de 1906, pero en 1920 cambió la fecha oficial al día en que adoptó el nombre de Sporting Clube de Portugal."
+    },
+    {
+      "theme": "Identidad del club",
+      "level": 1,
+      "q": "¿Cuáles son los colores principales de la camiseta del Sporting CP?",
+      "options": ["Verde y blanco", "Rojo y blanco", "Azul y blanco", "Negro y blanco"],
+      "answer": 0,
+      "fact": "El Sporting viste verde y blanco, normalmente a rayas horizontales. Los aficionados llaman al equipo los Verde e Brancos (verdes y blancos)."
+    },
+    {
+      "theme": "Identidad del club",
+      "level": 2,
+      "q": "¿Cuál es el lema del Sporting CP?",
+      "options": ["Més que un club", "E pluribus unum", "Plus ultra", "Esforço, Dedicação, Devoção e Glória"],
+      "answer": 3,
+      "fact": "El lema significa Esfuerzo, Dedicación, Devoción y Gloria. Es una parte famosa de la identidad del Sporting."
+    },
+    {
+      "theme": "Identidad del club",
+      "level": 2,
+      "q": "¿Cómo se llama la mascota león del Sporting CP?",
+      "options": ["Jubas", "Vitória", "Faro", "Rabito"],
+      "answer": 0,
+      "fact": "Jubas es la mascota león del Sporting. Vitória es el nombre del águila del Benfica."
+    },
+    {
+      "theme": "Identidad del club",
+      "level": 2,
+      "q": "¿Cómo se titula el himno oficial del Sporting CP, escrito en 1955?",
+      "options": ["Hino de Alvalade", "Canto do Leão", "Ser Sportinguista", "A Marcha do Sporting"],
+      "answer": 3,
+      "fact": "A Marcha do Sporting fue escrita en 1955 por Eduardo Damas y Manuel Paião y la interpretó originalmente Maria José Valério."
+    },
+    {
+      "theme": "El estadio",
+      "level": 1,
+      "q": "¿Cómo se llama el estadio del Sporting CP?",
+      "options": ["Estádio José Alvalade", "Estádio da Luz", "Estádio do Dragão", "Estádio do Restelo"],
+      "answer": 0,
+      "fact": "El Sporting juega en el Estádio José Alvalade, en Lisboa. El Estádio da Luz es del Benfica y el Estádio do Dragão, del Porto."
+    },
+    {
+      "theme": "El estadio",
+      "level": 1,
+      "q": "¿A quién debe su nombre el estadio del Sporting CP?",
+      "options": ["A un máximo goleador del Sporting de los años cuarenta", "A un primer ministro portugués", "A un antiguo entrenador del club", "A uno de los fundadores del club"],
+      "answer": 3,
+      "fact": "José Alvalade fue uno de los fundadores del Sporting en 1906 e impulsor de la creación del club. El dinero y las tierras de su familia ayudaron a poner en marcha el Sporting."
+    },
+    {
+      "theme": "El estadio",
+      "level": 1,
+      "q": "¿En qué año inauguró el Sporting CP el actual Estádio José Alvalade?",
+      "options": ["1956", "1998", "2010", "2003"],
+      "answer": 3,
+      "fact": "El actual Estádio José Alvalade se inauguró en 2003. El anterior estadio del club con el mismo nombre se había inaugurado en 1956."
+    },
+    {
+      "theme": "El estadio",
+      "level": 3,
+      "q": "¿A qué club inglés venció el Sporting 3-1 en un amistoso para inaugurar el nuevo Estádio José Alvalade en 2003?",
+      "options": ["Arsenal", "Liverpool", "Chelsea", "Manchester United"],
+      "answer": 3,
+      "fact": "El Sporting venció 3-1 al Manchester United en el partido inaugural en agosto de 2003. El encuentro también marcó la despedida de Cristiano Ronaldo antes de fichar por el United."
+    },
+    {
+      "theme": "El estadio",
+      "level": 3,
+      "q": "¿Cuál es el aforo del Estádio José Alvalade del Sporting CP?",
+      "options": ["38.500", "48.200", "65.000", "52.707"],
+      "answer": 3,
+      "fact": "El Estádio José Alvalade tiene capacidad para 52.707 espectadores."
+    },
+    {
+      "theme": "El estadio",
+      "level": 2,
+      "q": "¿Qué rival de Lisboa disputa el Derby de Lisboa con el Sporting CP?",
+      "options": ["Benfica", "Porto", "Braga", "Estoril"],
+      "answer": 0,
+      "fact": "Sporting contra Benfica es el Derby de Lisboa. Sporting contra Porto es otra de las grandes rivalidades de Portugal."
+    },
+    {
+      "theme": "Palmarés",
+      "level": 1,
+      "q": "¿Cuántos títulos de la Primeira Liga había ganado el Sporting CP a finales de la temporada 2024-25?",
+      "options": ["18", "38", "30", "21"],
+      "answer": 3,
+      "fact": "El título de 2024-25 fue el 21.º campeonato de liga portugués del Sporting."
+    },
+    {
+      "theme": "Palmarés",
+      "level": 1,
+      "q": "¿Qué copa ganó el Sporting CP en 2024-25 para completar un doblete nacional?",
+      "options": ["Taça da Liga", "Supertaça", "Taça de Portugal", "Taça do Império"],
+      "answer": 2,
+      "fact": "El Sporting venció 3-1 al Benfica tras la prórroga en la final de la Taça de Portugal de 2025. Fue el primer doblete de liga y copa de los Leones desde 2001-02."
+    },
+    {
+      "theme": "Palmarés",
+      "level": 2,
+      "q": "¿Qué club de segunda división venció 2-1 al Sporting CP tras la prórroga en la final de la Taça de Portugal de 2026?",
+      "options": ["Farense", "Leixões", "Torreense", "Académica"],
+      "answer": 2,
+      "fact": "El Torreense ganó la final de la Taça de Portugal de 2025-26 por 2-1 tras la prórroga el 24 de mayo de 2026, venciendo al Sporting en la final."
+    },
+    {
+      "theme": "Palmarés",
+      "level": 2,
+      "q": "¿Cuántas Taça de Portugal había ganado el Sporting CP hasta 2026?",
+      "options": ["12", "18", "24", "26"],
+      "answer": 1,
+      "fact": "El Sporting ha ganado 18 Taça de Portugal. El Benfica tiene el récord, con 26."
+    },
+    {
+      "theme": "Palmarés",
+      "level": 2,
+      "q": "¿Qué entrenador llevó al Sporting CP al doblete de liga y copa en 2001-02?",
+      "options": ["Augusto Inácio", "Paulo Bento", "László Bölöni", "Leonardo Jardim"],
+      "answer": 2,
+      "fact": "El entrenador rumano László Bölöni llevó al Sporting al doblete de Primeira Liga y Taça de Portugal en 2001-02, con Mário Jardel marcando 42 goles en liga."
+    },
+    {
+      "theme": "Palmarés",
+      "level": 3,
+      "q": "¿Qué entrenador inglés ganó el doblete de liga y copa con el Sporting CP en 1982?",
+      "options": ["Malcolm Allison", "Bobby Robson", "Keith Burkinshaw", "Terry Venables"],
+      "answer": 0,
+      "fact": "Malcolm Allison, exentrenador del Manchester City, llevó al Sporting al título de liga y a la Taça de Portugal en 1981-82."
+    },
+    {
+      "theme": "Palmarés",
+      "level": 3,
+      "q": "¿Cuántos títulos de la Primeira Liga ganó el Sporting CP con Rúben Amorim?",
+      "options": ["1", "2", "3", "4"],
+      "answer": 1,
+      "fact": "Amorim ganó la liga en 2020-21, acabando con 19 años de espera, y de nuevo en 2023-24. Se marchó al Manchester United en noviembre de 2024."
+    },
+    {
+      "theme": "Época dorada",
+      "level": 2,
+      "q": "¿Cuál era el apodo de la famosa delantera del Sporting CP de los años cuarenta?",
+      "options": ["Los Cinco Leones", "Los Cinco de Lisboa", "Los Cinco de Oro", "Los Cinco Violines"],
+      "answer": 3,
+      "fact": "Los Cinco Violines eran Fernando Peyroteo, José Travassos, Albano Pereira, Manuel Vasques y Jesus Correia."
+    },
+    {
+      "theme": "Época dorada",
+      "level": 1,
+      "q": "¿Qué delantero del Sporting CP es el máximo goleador histórico de la primera división portuguesa?",
+      "options": ["Eusébio", "Fernando Peyroteo", "Mário Jardel", "Cristiano Ronaldo"],
+      "answer": 1,
+      "fact": "Fernando Peyroteo marcó 331 goles en 187 partidos de Primeira Liga con el Sporting. Sus 43 goles de liga en 1946-47 siguen siendo un récord de una sola temporada."
+    },
+    {
+      "theme": "Época dorada",
+      "level": 3,
+      "q": "¿Qué entrenador húngaro llevó al Sporting CP a su primer título de la Primeira Liga en 1941?",
+      "options": ["Béla Guttmann", "Sándor Popovics", "József Szabó", "Lipót Hertzka"],
+      "answer": 2,
+      "fact": "József Szabó era el entrenador del Sporting cuando ganaron su primer título de liga en 1940-41. Béla Guttmann ganó después dos Copas de Europa con el Benfica."
+    },
+    {
+      "theme": "Época dorada",
+      "level": 2,
+      "q": "¿Cuál de estas figuras del Sporting CP NO formó parte de los Cinco Violines?",
+      "options": ["Eusébio", "Fernando Peyroteo", "Manuel Vasques", "Jesus Correia"],
+      "answer": 0,
+      "fact": "Eusébio fue una leyenda del Benfica. Los Cinco Violines eran Peyroteo, Travassos, Albano, Vasques y Jesus Correia."
+    },
+    {
+      "theme": "Época dorada",
+      "level": 2,
+      "q": "¿En qué año se inauguró el antiguo Estádio José Alvalade del Sporting CP?",
+      "options": ["1946", "1956", "1966", "1982"],
+      "answer": 1,
+      "fact": "El primer Estádio José Alvalade se inauguró el 10 de junio de 1956 y fue el campo del Sporting hasta 2003."
+    },
+    {
+      "theme": "Época dorada",
+      "level": 3,
+      "q": "¿Cuántos goles marcó Fernando Peyroteo en la Primeira Liga con el Sporting CP?",
+      "options": ["240", "331", "187", "473"],
+      "answer": 1,
+      "fact": "Peyroteo marcó 331 goles de liga en 187 partidos. Los 473 son la cifra histórica de Eusébio con el Benfica en todas las competiciones."
+    },
+    {
+      "theme": "Noches europeas",
+      "level": 1,
+      "q": "¿Qué trofeo europeo ganó el Sporting CP en 1964?",
+      "options": ["Copa de Europa", "Copa de la UEFA", "Recopa de Europa", "Copa Intertoto"],
+      "answer": 2,
+      "fact": "El Sporting ganó la Recopa de Europa de 1963-64, que sigue siendo el único gran trofeo de la UEFA del club."
+    },
+    {
+      "theme": "Noches europeas",
+      "level": 3,
+      "q": "Tras empatar 3-3 con el MTK Budapest en la final de la Recopa de 1964, ¿en qué ciudad ganó el Sporting 1-0 el desempate?",
+      "options": ["Bruselas", "Amberes", "Viena", "Gante"],
+      "answer": 1,
+      "fact": "La primera final se jugó en Heysel, Bruselas, y terminó 3-3. El Sporting ganó 1-0 el desempate en el Bosuilstadion de Amberes."
+    },
+    {
+      "theme": "Noches europeas",
+      "level": 2,
+      "q": "¿En qué temporada perdió el Sporting CP la final de la Copa de la UEFA en su propio Estádio José Alvalade?",
+      "options": ["2002-03", "2004-05", "2010-11", "2014-15"],
+      "answer": 1,
+      "fact": "En mayo de 2005 el Sporting perdió 3-1 la final de la Copa de la UEFA contra el CSKA de Moscú en el Estádio José Alvalade."
+    },
+    {
+      "theme": "Noches europeas",
+      "level": 3,
+      "q": "¿Qué club venció 3-1 al Sporting CP en la final de la Copa de la UEFA de 2005 en Lisboa?",
+      "options": ["Zenit de San Petersburgo", "Sevilla", "CSKA de Moscú", "Milan"],
+      "answer": 2,
+      "fact": "El CSKA de Moscú ganó 3-1 en Lisboa y se convirtió en el primer club ruso en ganar una competición de la UEFA."
+    },
+    {
+      "theme": "Noches europeas",
+      "level": 3,
+      "q": "¿A qué club chipriota venció el Sporting CP 16-1 en 1963, todavía la mayor goleada en un partido de competición europea de clubes de la UEFA?",
+      "options": ["Omonia", "APOEL", "Anorthosis", "AEK Larnaca"],
+      "answer": 1,
+      "fact": "El Sporting venció 16-1 al APOEL en la Recopa de 1963-64, un margen récord en un solo partido de competición europea de clubes de la UEFA."
+    },
+    {
+      "theme": "Noches europeas",
+      "level": 3,
+      "q": "¿A qué club italiano venció el Sporting CP en la ronda de clasificación camino del título de la Recopa de 1964?",
+      "options": ["Atalanta", "Nápoles", "Fiorentina", "Lazio"],
+      "answer": 0,
+      "fact": "El Sporting venció al Atalanta en la ronda de clasificación, luego 16-1 al APOEL, y después levantó la Recopa de 1963-64."
+    },
+    {
+      "theme": "Noches europeas",
+      "level": 2,
+      "q": "¿A qué campeón inglés venció el Sporting CP 4-1 en la Champions League de 2024-25, con un triplete de Viktor Gyökeres?",
+      "options": ["Liverpool", "Arsenal", "Manchester City", "Aston Villa"],
+      "answer": 2,
+      "fact": "El Sporting venció 4-1 al Manchester City en el Estádio José Alvalade en noviembre de 2024. Viktor Gyökeres marcó un triplete y Francisco Trincão hizo el otro gol."
+    },
+    {
+      "theme": "Leones modernos",
+      "level": 1,
+      "q": "¿Qué delantero portugués debutó con el primer equipo del Sporting CP en 2002 antes de fichar por el Manchester United?",
+      "options": ["Luís Figo", "Nani", "Cristiano Ronaldo", "Ricardo Quaresma"],
+      "answer": 2,
+      "fact": "Cristiano Ronaldo salió de la cantera del Sporting y debutó con el primer equipo en 2002. Fichó por el Manchester United en 2003."
+    },
+    {
+      "theme": "Leones modernos",
+      "level": 3,
+      "q": "¿Qué delantero sueco ganó la Bola de Prata como máximo goleador de la Primeira Liga tanto en 2023-24 como en 2024-25?",
+      "options": ["Bas Dost", "Viktor Gyökeres", "Luis Suárez", "Pedro Gonçalves"],
+      "answer": 1,
+      "fact": "Viktor Gyökeres marcó 29 goles de liga en 2023-24 y 39 en 2024-25. Bas Dost ganó el premio en 2016-17 con 34."
+    },
+    {
+      "theme": "Leones modernos",
+      "level": 2,
+      "q": "¿Qué entrenador acabó con los 19 años de espera del Sporting CP por el título de liga en 2020-21?",
+      "options": ["Jorge Jesus", "Rui Borges", "Leonardo Jardim", "Rúben Amorim"],
+      "answer": 3,
+      "fact": "Rúben Amorim fue nombrado en marzo de 2020 y ganó la Primeira Liga de 2020-21, la primera del Sporting desde 2001-02."
+    },
+    {
+      "theme": "Leones modernos",
+      "level": 2,
+      "q": "¿Qué entrenador llevó al Sporting CP al doblete de 2024-25 antes de dejar el club en noviembre de 2026?",
+      "options": ["Rúben Amorim", "Rui Borges", "Paulo Fonseca", "João Pereira"],
+      "answer": 1,
+      "fact": "Rui Borges se hizo cargo del equipo en diciembre de 2024 y ganó la liga y la Taça de Portugal de 2024-25. Se marchó en noviembre de 2026 y fue sustituido por Paulo Fonseca."
+    },
+    {
+      "theme": "Leones modernos",
+      "level": 2,
+      "q": "¿Qué delantero brasileño marcó 42 goles en la Primeira Liga con el Sporting CP en 2001-02?",
+      "options": ["Mário Jardel", "Liédson", "Bas Dost", "Pedro Gonçalves"],
+      "answer": 0,
+      "fact": "Mário Jardel marcó 42 goles de liga en 2001-02 y ganó la Bola de Prata en la temporada del doblete del Sporting."
+    },
+    {
+      "theme": "Leones modernos",
+      "level": 3,
+      "q": "¿Quién fue nombrado entrenador del Sporting CP el 4 de noviembre de 2026?",
+      "options": ["Sérgio Conceição", "Leonardo Jardim", "Paulo Fonseca", "Marco Silva"],
+      "answer": 2,
+      "fact": "Paulo Fonseca llegó al Sporting desde el Lyon en noviembre de 2026 para sustituir a Rui Borges. Marco Silva se hizo cargo del Benfica en junio de 2026."
+    },
+    {
+      "theme": "Leones modernos",
+      "level": 3,
+      "q": "En mayo de 2018, un grupo de aficionados atacó a jugadores del Sporting CP en la ciudad deportiva del club, ¿en qué localidad?",
+      "options": ["Seixal", "Alcochete", "Oeiras", "Sintra"],
+      "answer": 1,
+      "fact": "El ataque ocurrió en la academia del Sporting en Alcochete. Frederico Varandas fue elegido presidente del club más tarde, en 2018."
+    },
+    {
+      "theme": "Leyendas y cantera",
+      "level": 1,
+      "q": "¿Qué canterano del Sporting CP ganó el Balón de Oro en 2000?",
+      "options": ["Cristiano Ronaldo", "Luís Figo", "Rui Costa", "Nani"],
+      "answer": 1,
+      "fact": "Luís Figo salió de la cantera del Sporting y jugó en el primer equipo de 1989 a 1995. Ganó el Balón de Oro en 2000, cuando estaba en el Real Madrid."
+    },
+    {
+      "theme": "Leyendas y cantera",
+      "level": 1,
+      "q": "¿Qué centrocampista portugués salió de la cantera del Sporting CP antes de fichar por el Manchester United en 2020?",
+      "options": ["João Moutinho", "Rúben Neves", "Bruno Fernandes", "Renato Sanches"],
+      "answer": 2,
+      "fact": "Bruno Fernandes llegó al Sporting desde la Sampdoria en 2017 y se marchó al Manchester United en enero de 2020."
+    },
+    {
+      "theme": "Leyendas y cantera",
+      "level": 2,
+      "q": "¿Qué portero del Sporting CP defendió la portería de Portugal cuando ganó la Eurocopa de 2016?",
+      "options": ["Quim", "Beto", "Vítor Baía", "Rui Patrício"],
+      "answer": 3,
+      "fact": "Rui Patrício salió de la cantera del Sporting y fue el portero titular del club de 2006 a 2018. Jugó todos los partidos de Portugal en la Eurocopa de 2016."
+    },
+    {
+      "theme": "Leyendas y cantera",
+      "level": 2,
+      "q": "¿Qué extremo de la cantera del Sporting CP ganó cuatro títulos de la Premier League con el Manchester United tras dejar Lisboa en 2007?",
+      "options": ["Nani", "Ricardo Quaresma", "Luís Figo", "Simão Sabrosa"],
+      "answer": 0,
+      "fact": "Nani fichó por el Manchester United en 2007 y ganó allí cuatro títulos de la Premier League: 2008, 2009, 2011 y 2013."
+    },
+    {
+      "theme": "Leyendas y cantera",
+      "level": 2,
+      "q": "¿Qué centrocampista de la cantera del Sporting CP fichó por el Fulham en 2022 y después por el Bayern de Múnich?",
+      "options": ["João Palhinha", "João Moutinho", "Matheus Nunes", "William Carvalho"],
+      "answer": 0,
+      "fact": "João Palhinha pasó del Sporting al Fulham en 2022 y se unió al Bayern de Múnich en 2024."
+    },
+    {
+      "theme": "Leyendas y cantera",
+      "level": 3,
+      "q": "¿Quién fue elegido presidente del Sporting CP en septiembre de 2018?",
+      "options": ["Bruno de Carvalho", "Frederico Varandas", "Luís Filipe Vieira", "Pinto da Costa"],
+      "answer": 1,
+      "fact": "Frederico Varandas fue elegido presidente del Sporting en septiembre de 2018, después de que Bruno de Carvalho fuera destituido."
+    },
+    {
+      "theme": "Leyendas y cantera",
+      "level": 3,
+      "q": "¿Qué lateral izquierdo de la cantera del Sporting CP fichó por el Paris Saint-Germain en 2021?",
+      "options": ["Nuno Mendes", "Tiago Djaló", "Gonçalo Inácio", "Diogo Dalot"],
+      "answer": 0,
+      "fact": "Nuno Mendes salió de la cantera del Sporting y se incorporó al Paris Saint-Germain en 2021, primero cedido y luego en propiedad."
+    },
+    {
+      "theme": "Récords y cultura",
+      "level": 1,
+      "q": "¿Qué cantante portuguesa interpretó originalmente 'A Marcha do Sporting' en 1955?",
+      "options": ["Amália Rodrigues", "Maria José Valério", "Mariza", "Madalena Iglésias"],
+      "answer": 1,
+      "fact": "Maria José Valério fue la intérprete original de A Marcha do Sporting, escrita por Eduardo Damas y Manuel Paião."
+    },
+    {
+      "theme": "Récords y cultura",
+      "level": 2,
+      "q": "¿Cómo se llama el pabellón cubierto de 3.000 plazas del Sporting CP junto al Estádio José Alvalade?",
+      "options": ["Pavilhão Atlântico", "Pavilhão da Luz", "Pavilhão João Rocha", "Pavilhão Multiusos de Lisboa"],
+      "answer": 2,
+      "fact": "El Pavilhão João Rocha lleva el nombre del expresidente del Sporting João Rocha. Es el mayor pabellón cubierto de Portugal propiedad de un club deportivo."
+    },
+    {
+      "theme": "Récords y cultura",
+      "level": 2,
+      "q": "¿Qué delantero del Sporting CP fue el máximo goleador de la Primeira Liga de 2025-26 con 28 goles?",
+      "options": ["Viktor Gyökeres", "Trincão", "Pedro Gonçalves", "Luis Suárez"],
+      "answer": 3,
+      "fact": "El delantero colombiano Luis Javier Suárez ganó la Bola de Prata de 2025-26 con 28 goles de liga. El Sporting acabó segundo, por detrás del Porto."
+    },
+    {
+      "theme": "Récords y cultura",
+      "level": 3,
+      "q": "¿A qué club venció el Sporting CP 3-1 tras la prórroga en la final de la Taça de Portugal de 2025?",
+      "options": ["Porto", "Braga", "Benfica", "Vitória de Guimarães"],
+      "answer": 2,
+      "fact": "El Sporting remontó y venció 3-1 al Benfica tras la prórroga en la final de la Taça de Portugal de 2025, completando el doblete de 2024-25."
+    },
+    {
+      "theme": "Récords y cultura",
+      "level": 3,
+      "q": "¿Cuántos goles marcó Viktor Gyökeres en la Primeira Liga con el Sporting CP en 2024-25?",
+      "options": ["29", "34", "39", "43"],
+      "answer": 2,
+      "fact": "Gyökeres marcó 39 goles de liga en 2024-25 y ganó la Bola de Prata. La temporada anterior había marcado 29."
+    },
+    {
+      "theme": "Récords y cultura",
+      "level": 3,
+      "q": "¿Qué nombre provisional usaron los fundadores del Sporting CP en mayo de 1906 antes de adoptar el nombre actual?",
+      "options": ["Campo Grande Sporting Club", "Sport Lisboa e Benfica", "Sporting de Lisboa", "Clube de Futebol de Alvalade"],
+      "answer": 0,
+      "fact": "El nuevo club se llamó primero Campo Grande Sporting Club, por la zona de Lisboa. El 1 de julio de 1906 pasó a ser Sporting Clube de Portugal."
+    }
+  ]
+}

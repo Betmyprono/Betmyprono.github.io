@@ -1,0 +1,694 @@
+{
+  "id": "stoke-city",
+  "questions": [
+    {
+      "theme": "Club Identity",
+      "level": 1,
+      "q": "Which stadium is Stoke City's home ground?",
+      "options": [
+        "bet365 Stadium",
+        "The Hawthorns",
+        "Portman Road",
+        "Deepdale"
+      ],
+      "answer": 0,
+      "fact": "Stoke City moved into the bet365 Stadium, originally known as the Britannia Stadium, in 1997 after leaving the Victoria Ground."
+    },
+    {
+      "theme": "Club Identity",
+      "level": 1,
+      "q": "What is Stoke City's nickname?",
+      "options": [
+        "The Blades",
+        "The Baggies",
+        "The Potters",
+        "The Robins"
+      ],
+      "answer": 2,
+      "fact": "The Potters nickname comes from the pottery industry that made Stoke-on-Trent famous around the world."
+    },
+    {
+      "theme": "Club Identity",
+      "level": 1,
+      "q": "What colours do Stoke City traditionally wear at home?",
+      "options": [
+        "Claret and blue",
+        "Red and white stripes",
+        "Yellow and green",
+        "Black and white stripes"
+      ],
+      "answer": 1,
+      "fact": "Stoke City's traditional home kit is a red-and-white striped shirt with white shorts and red socks."
+    },
+    {
+      "theme": "Club Identity",
+      "level": 1,
+      "q": "In which city does Stoke City play?",
+      "options": [
+        "Stoke-on-Trent",
+        "Derby",
+        "Nottingham",
+        "Leicester"
+      ],
+      "answer": 0,
+      "fact": "Stoke-on-Trent is the largest city in Staffordshire and is known as the Potteries."
+    },
+    {
+      "theme": "Cup Glory",
+      "level": 1,
+      "q": "Which major trophy did Stoke City win in 1972?",
+      "options": [
+        "FA Cup",
+        "UEFA Cup",
+        "League Cup",
+        "European Cup"
+      ],
+      "answer": 2,
+      "fact": "Stoke beat Chelsea 2-1 at Wembley on 4 March 1972 to win the League Cup, with Terry Conroy and George Eastham scoring."
+    },
+    {
+      "theme": "Legends",
+      "level": 1,
+      "q": "Which England World Cup-winning goalkeeper played for Stoke City in the late 1960s and early 1970s?",
+      "options": [
+        "Gordon Banks",
+        "Peter Shilton",
+        "Pat Jennings",
+        "Ray Clemence"
+      ],
+      "answer": 0,
+      "fact": "Gordon Banks won the 1966 World Cup with England and joined Stoke City from Leicester City in 1967, staying until 1972."
+    },
+    {
+      "theme": "Club Identity",
+      "level": 1,
+      "q": "What is the name of the local derby between Stoke City and Port Vale?",
+      "options": [
+        "Second City derby",
+        "Steel City derby",
+        "East Lancashire derby",
+        "Potteries derby"
+      ],
+      "answer": 3,
+      "fact": "Stoke City and Port Vale are both based in Staffordshire, and their meetings are known as the Potteries derby."
+    },
+    {
+      "theme": "Club Identity",
+      "level": 1,
+      "q": "Which Tom Jones song do Stoke City fans sing before matches?",
+      "options": [
+        "Delilah",
+        "It's Not Unusual",
+        "Green, Green Grass of Home",
+        "Sex Bomb"
+      ],
+      "answer": 0,
+      "fact": "Fans at the bet365 Stadium sing 'Delilah', the 1968 Tom Jones hit, as the teams come out and after victories."
+    },
+    {
+      "theme": "Records & Origins",
+      "level": 2,
+      "q": "In which year was Stoke City founded as Stoke Ramblers?",
+      "options": [
+        "1878",
+        "1888",
+        "1898",
+        "1863"
+      ],
+      "answer": 3,
+      "fact": "Stoke Ramblers was formed in 1863 by former pupils of Charterhouse School in London. The club was renamed Stoke in 1870 and Stoke City in 1925."
+    },
+    {
+      "theme": "Stadium & Fans",
+      "level": 2,
+      "q": "What was Stoke City's home ground before the bet365 Stadium opened in 1997?",
+      "options": [
+        "Vale Park",
+        "Gresty Road",
+        "The Hawthorns",
+        "Victoria Ground"
+      ],
+      "answer": 3,
+      "fact": "Stoke played at the Victoria Ground from 1878 until 1997, when the club moved to the new Britannia Stadium, now called the bet365 Stadium."
+    },
+    {
+      "theme": "Cup Glory",
+      "level": 2,
+      "q": "Who was Stoke City's manager when they won the 1972 League Cup?",
+      "options": [
+        "Tony Pulis",
+        "Dave Sexton",
+        "Ron Greenwood",
+        "Tony Waddington"
+      ],
+      "answer": 3,
+      "fact": "Tony Waddington managed Stoke City from 1960 to 1977, the longest spell in the club's history, and led them to the 1972 League Cup."
+    },
+    {
+      "theme": "Cup Glory & Europe",
+      "level": 2,
+      "q": "Which club beat Stoke City in the 2011 FA Cup final?",
+      "options": [
+        "Manchester United",
+        "Chelsea",
+        "Manchester City",
+        "Liverpool"
+      ],
+      "answer": 2,
+      "fact": "Manchester City beat Stoke City 1-0 at Wembley on 14 May 2011, with Yaya Touré scoring in the 74th minute. Stoke qualified for the Europa League as runners-up."
+    },
+    {
+      "theme": "Legends",
+      "level": 2,
+      "q": "Which West Ham United striker joined Stoke City in 1972, three years after scoring a hat-trick in the World Cup final?",
+      "options": [
+        "Martin Peters",
+        "Alan Ball",
+        "Geoff Hurst",
+        "Bobby Moore"
+      ],
+      "answer": 2,
+      "fact": "Geoff Hurst joined Stoke City from West Ham United in August 1972 for £80,000. He scored 30 goals in 108 appearances alongside his England teammate Gordon Banks."
+    },
+    {
+      "theme": "Records & Origins",
+      "level": 2,
+      "q": "Who is Stoke City's all-time record appearance maker?",
+      "options": [
+        "John McCue",
+        "Bob McGrory",
+        "Eric Skeels",
+        "Denis Smith"
+      ],
+      "answer": 2,
+      "fact": "Eric Skeels made 597 appearances for Stoke City between 1959 and 1976, more than any other player in the club's history."
+    },
+    {
+      "theme": "Records & Origins",
+      "level": 2,
+      "q": "Who is Stoke City's all-time leading goalscorer?",
+      "options": [
+        "Freddie Steele",
+        "John Ritchie",
+        "Frank Bowyer",
+        "Jimmy Greenhoff"
+      ],
+      "answer": 1,
+      "fact": "John Ritchie scored 176 goals in 351 appearances for Stoke City across two spells between 1962 and 1975."
+    },
+    {
+      "theme": "Modern Era",
+      "level": 2,
+      "q": "Who managed Stoke City to promotion to the Premier League in 2007-08?",
+      "options": [
+        "Steve Bruce",
+        "Tony Pulis",
+        "Mark Hughes",
+        "Johan Boskamp"
+      ],
+      "answer": 1,
+      "fact": "Tony Pulis guided Stoke to second place in the Championship in 2007-08, returning the club to the top flight for the first time since 1985."
+    },
+    {
+      "theme": "Cup Glory",
+      "level": 3,
+      "q": "Who scored Stoke City's winning goal in the 1972 League Cup final against Chelsea?",
+      "options": [
+        "Terry Conroy",
+        "George Eastham",
+        "John Ritchie",
+        "Mike Pejic"
+      ],
+      "answer": 1,
+      "fact": "George Eastham scored Stoke's 73rd-minute winner at Wembley after Terry Conroy had opened the scoring. Chelsea's Peter Osgood had equalised before half-time."
+    },
+    {
+      "theme": "Cup Glory",
+      "level": 3,
+      "q": "Which club did Stoke City beat in a second replay to reach the 1972 League Cup final?",
+      "options": [
+        "West Ham United",
+        "Manchester United",
+        "Arsenal",
+        "Liverpool"
+      ],
+      "answer": 0,
+      "fact": "Stoke City beat West Ham United 3-2 in a second replay on 26 January 1972 to reach Wembley, after a marathon semi-final."
+    },
+    {
+      "theme": "Legends",
+      "level": 3,
+      "q": "In which year was Stoke City legend Stanley Matthews knighted?",
+      "options": [
+        "1956",
+        "1965",
+        "1948",
+        "1972"
+      ],
+      "answer": 1,
+      "fact": "Stanley Matthews was knighted in 1965 while still playing for Stoke City, and he had won the first Ballon d'Or in 1956."
+    },
+    {
+      "theme": "Legends",
+      "level": 3,
+      "q": "Which Stoke City goalkeeper made a famous save from Pelé at the 1970 World Cup?",
+      "options": [
+        "Peter Bonetti",
+        "Pat Jennings",
+        "Alex Stepney",
+        "Gordon Banks"
+      ],
+      "answer": 3,
+      "fact": "Gordon Banks made his celebrated save from Pelé during England's 1-0 win over Brazil at the 1970 World Cup in Mexico."
+    },
+    {
+      "theme": "Records & Origins",
+      "level": 3,
+      "q": "In which year did Stoke change their name from Stoke Football Club to Stoke City?",
+      "options": [
+        "1888",
+        "1908",
+        "1925",
+        "1945"
+      ],
+      "answer": 2,
+      "fact": "Stoke-on-Trent was granted city status in 1925, and the football club changed its name from Stoke to Stoke City that same year."
+    },
+    {
+      "theme": "Records & Origins",
+      "level": 3,
+      "q": "Which Stoke City striker scored a club-record 140 league goals between 1934 and 1949?",
+      "options": [
+        "Freddie Steele",
+        "John Ritchie",
+        "Frank Bowyer",
+        "Tommy Sale"
+      ],
+      "answer": 0,
+      "fact": "Freddie Steele scored 140 league goals and 159 goals in all competitions for Stoke City between 1934 and 1949."
+    },
+    {
+      "theme": "Modern Era",
+      "level": 3,
+      "q": "In which season did Stoke City record their highest Premier League finish, ninth place?",
+      "options": [
+        "2011-12",
+        "2015-16",
+        "2014-15",
+        "2016-17"
+      ],
+      "answer": 1,
+      "fact": "Stoke finished ninth in the Premier League in 2015-16 under Mark Hughes with 51 points, and also reached the League Cup semi-final."
+    },
+    {
+      "theme": "Cup Glory & Europe",
+      "level": 3,
+      "q": "Which Spanish club knocked Stoke City out of the Europa League in the 2011-12 round of 32?",
+      "options": [
+        "Sevilla",
+        "Villarreal",
+        "Atlético Madrid",
+        "Valencia"
+      ],
+      "answer": 3,
+      "fact": "Valencia beat Stoke City in the round of 32 of the 2011-12 Europa League, ending the Potters' first European campaign."
+    },
+    {
+      "theme": "Club Identity",
+      "level": 1,
+      "q": "What was the bet365 Stadium called when it opened in 1997?",
+      "options": [
+        "Victoria Stadium",
+        "Britannia Stadium",
+        "Potteries Park",
+        "Trentside Arena"
+      ],
+      "answer": 1,
+      "fact": "Stoke City moved into the new Britannia Stadium in 1997 after leaving the Victoria Ground. It was renamed the bet365 Stadium in 2016."
+    },
+    {
+      "theme": "Stadium & Fans",
+      "level": 1,
+      "q": "In which year did Stoke City move into the Britannia Stadium?",
+      "options": [
+        "1993",
+        "1995",
+        "1997",
+        "2001"
+      ],
+      "answer": 2,
+      "fact": "Stoke City left the Victoria Ground, their home since 1878, and played their first game at the new stadium in 1997."
+    },
+    {
+      "theme": "Legends",
+      "level": 1,
+      "q": "What nickname was given to Stoke City winger Stanley Matthews?",
+      "options": [
+        "The Flying Scotsman",
+        "The King of the Kop",
+        "The Prince of Wingers",
+        "The Wizard of the Wing"
+      ],
+      "answer": 3,
+      "fact": "Stanley Matthews was known as the Wizard of the Wing for his dribbling. He won the first Ballon d'Or in 1956."
+    },
+    {
+      "theme": "Cup Glory",
+      "level": 1,
+      "q": "Which of these major honours has Stoke City never won?",
+      "options": [
+        "The FA Cup",
+        "The League Cup",
+        "The Football League Trophy",
+        "The Second Division title"
+      ],
+      "answer": 0,
+      "fact": "Stoke City won the League Cup in 1972, the Football League Trophy in 1992 and 2000, and were FA Cup runners-up in 2011."
+    },
+    {
+      "theme": "Cup Glory",
+      "level": 1,
+      "q": "Which manager led Stoke City to the 2011 FA Cup final?",
+      "options": [
+        "Mark Hughes",
+        "Chris Hughton",
+        "Tony Pulis",
+        "Steve Bruce"
+      ],
+      "answer": 2,
+      "fact": "Tony Pulis managed Stoke from 2006 to 2013 and took the club to the 2011 FA Cup final, where they lost 1-0 to Manchester City."
+    },
+    {
+      "theme": "Cup Glory",
+      "level": 1,
+      "q": "Which club did Stoke City beat 2-1 in the 2000 Football League Trophy final?",
+      "options": [
+        "Stockport County",
+        "Bristol City",
+        "Chesterfield",
+        "Reading"
+      ],
+      "answer": 1,
+      "fact": "A goal from Graham Kavanagh and a late Peter Thorne winner gave Stoke a 2-1 win over Bristol City at Wembley in April 2000."
+    },
+    {
+      "theme": "Legends",
+      "level": 1,
+      "q": "Which Stoke City midfielder became famous for his long throws after the club reached the Premier League in 2008?",
+      "options": [
+        "Glenn Whelan",
+        "Salif Diao",
+        "Dean Whitehead",
+        "Rory Delap"
+      ],
+      "answer": 3,
+      "fact": "Rory Delap's powerful long throws became a key weapon for Tony Pulis's Stoke side in the Premier League."
+    },
+    {
+      "theme": "Modern Era",
+      "level": 2,
+      "q": "Which club did Stoke City sign Peter Crouch from in 2011?",
+      "options": [
+        "Tottenham Hotspur",
+        "Portsmouth",
+        "Liverpool",
+        "Aston Villa"
+      ],
+      "answer": 0,
+      "fact": "Peter Crouch joined Stoke from Tottenham Hotspur in August 2011 for £10 million and spent nearly eight years at the club."
+    },
+    {
+      "theme": "Modern Era",
+      "level": 2,
+      "q": "Which club did Stoke City sign Xherdan Shaqiri from in 2015?",
+      "options": [
+        "Bayern Munich",
+        "Inter Milan",
+        "Juventus",
+        "Basel"
+      ],
+      "answer": 1,
+      "fact": "Stoke signed Switzerland winger Xherdan Shaqiri from Inter Milan in August 2015 for a then club-record £12 million."
+    },
+    {
+      "theme": "Modern Era",
+      "level": 2,
+      "q": "What was the score when Stoke City beat Liverpool on the final day of the 2014-15 season?",
+      "options": [
+        "3-0",
+        "4-1",
+        "6-1",
+        "5-0"
+      ],
+      "answer": 2,
+      "fact": "Stoke City beat Liverpool 6-1 at the Britannia Stadium on 24 May 2015, with Steven Gerrard scoring Liverpool's only goal."
+    },
+    {
+      "theme": "Modern Era",
+      "level": 2,
+      "q": "Which club did Stoke City sign Marko Arnautović from in 2013?",
+      "options": [
+        "Werder Bremen",
+        "VfL Wolfsburg",
+        "Sturm Graz",
+        "Hamburger SV"
+      ],
+      "answer": 0,
+      "fact": "Austria forward Marko Arnautović joined Stoke City from Werder Bremen in September 2013."
+    },
+    {
+      "theme": "Cup Glory",
+      "level": 2,
+      "q": "Which club knocked Stoke City out in the semi-final of the 2015-16 League Cup?",
+      "options": [
+        "Manchester City",
+        "Liverpool",
+        "Everton",
+        "Leicester City"
+      ],
+      "answer": 1,
+      "fact": "Liverpool beat Stoke on penalties after the two-legged semi-final finished 1-1 on aggregate in January 2016."
+    },
+    {
+      "theme": "Modern Era",
+      "level": 2,
+      "q": "Which club did Stoke City sign Joe Allen from in 2016?",
+      "options": [
+        "Swansea City",
+        "Liverpool",
+        "Cardiff City",
+        "Everton"
+      ],
+      "answer": 1,
+      "fact": "Wales midfielder Joe Allen joined Stoke City from Liverpool in August 2016 for a reported £13 million."
+    },
+    {
+      "theme": "Cup Glory",
+      "level": 2,
+      "q": "At which stadium did Stoke City beat Bolton Wanderers 5-0 in the 2011 FA Cup semi-final?",
+      "options": [
+        "Villa Park",
+        "Old Trafford",
+        "Wembley Stadium",
+        "Millennium Stadium"
+      ],
+      "answer": 2,
+      "fact": "Stoke City reached their first FA Cup final since 1972 with a 5-0 win over Bolton Wanderers at Wembley in April 2011."
+    },
+    {
+      "theme": "Modern Era",
+      "level": 2,
+      "q": "Which former Barcelona forward joined Stoke City in 2014?",
+      "options": [
+        "Bojan",
+        "Pedro",
+        "Cristian Tello",
+        "Isaac Cuenca"
+      ],
+      "answer": 0,
+      "fact": "Bojan Krkić joined Stoke City from Barcelona in July 2014 and spent four seasons with the Potters."
+    },
+    {
+      "theme": "Modern Era",
+      "level": 2,
+      "q": "How many consecutive seasons did Stoke City play in the Premier League before relegation in 2018?",
+      "options": [
+        "Eight",
+        "Nine",
+        "Ten",
+        "Eleven"
+      ],
+      "answer": 2,
+      "fact": "Stoke City were promoted in 2008 and played ten seasons in the Premier League until they were relegated in 2017-18."
+    },
+    {
+      "theme": "Records & Origins",
+      "level": 2,
+      "q": "How many founder members formed the Football League in 1888, with Stoke City among them?",
+      "options": [
+        "Ten",
+        "Twelve",
+        "Fourteen",
+        "Sixteen"
+      ],
+      "answer": 1,
+      "fact": "Stoke City were one of the twelve founder members of the Football League when it was formed in 1888."
+    },
+    {
+      "theme": "Modern Era",
+      "level": 2,
+      "q": "Which club did Stoke City sign Saido Berahino from in January 2017?",
+      "options": [
+        "West Bromwich Albion",
+        "Aston Villa",
+        "Birmingham City",
+        "Wolverhampton Wanderers"
+      ],
+      "answer": 0,
+      "fact": "Striker Saido Berahino joined Stoke City from West Bromwich Albion in January 2017 for a reported £12 million."
+    },
+    {
+      "theme": "Cup Glory",
+      "level": 2,
+      "q": "Which club beat Stoke City in the 1964 League Cup final?",
+      "options": [
+        "Chelsea",
+        "Leicester City",
+        "West Ham United",
+        "Liverpool"
+      ],
+      "answer": 1,
+      "fact": "Leicester City beat Stoke City 4-3 on aggregate in the 1964 League Cup final. Stoke won the competition eight years later."
+    },
+    {
+      "theme": "Legends",
+      "level": 3,
+      "q": "Which club did Stanley Matthews rejoin Stoke City from in 1961 at the age of 46?",
+      "options": [
+        "Blackpool",
+        "Leicester City",
+        "Bolton Wanderers",
+        "Port Vale"
+      ],
+      "answer": 0,
+      "fact": "Stanley Matthews returned to Stoke City from Blackpool in 1961 and helped the club win promotion in 1963 at the age of 48."
+    },
+    {
+      "theme": "Records & Origins",
+      "level": 3,
+      "q": "In which season did Stoke City win the Second Division title under Tony Waddington?",
+      "options": [
+        "1952-53",
+        "1959-60",
+        "1962-63",
+        "1978-79"
+      ],
+      "answer": 2,
+      "fact": "Stoke City won the 1962-63 Second Division title under Tony Waddington, finishing ahead of Chelsea and Sunderland."
+    },
+    {
+      "theme": "Cup Glory",
+      "level": 3,
+      "q": "Who was Stoke City's manager when they won the 1992 Football League Trophy at Wembley?",
+      "options": [
+        "Alan Ball",
+        "Lou Macari",
+        "Joe Jordan",
+        "Gudjón Þórðarson"
+      ],
+      "answer": 1,
+      "fact": "Lou Macari managed Stoke City from 1991 to 1993, winning the 1992 Football League Trophy with a 1-0 win over Stockport County."
+    },
+    {
+      "theme": "Modern Era",
+      "level": 3,
+      "q": "Who became Stoke City's record signing when he joined from Porto in February 2016?",
+      "options": [
+        "Xherdan Shaqiri",
+        "Giannelli Imbula",
+        "Bojan",
+        "Ibrahim Afellay"
+      ],
+      "answer": 1,
+      "fact": "Stoke City signed midfielder Giannelli Imbula from Porto for £18.3 million, the club's record transfer fee."
+    },
+    {
+      "theme": "Legends",
+      "level": 3,
+      "q": "Which Stoke City goalkeeper joined from Leicester City in 1974 and later won the European Cup with Nottingham Forest?",
+      "options": [
+        "Gordon Banks",
+        "Peter Shilton",
+        "John Farmer",
+        "Paul Barron"
+      ],
+      "answer": 1,
+      "fact": "Peter Shilton joined Stoke City from Leicester City in 1974 and moved to Nottingham Forest in 1977, where he won two European Cups."
+    },
+    {
+      "theme": "Stadium & Fans",
+      "level": 3,
+      "q": "What is the capacity of Stoke City's bet365 Stadium?",
+      "options": [
+        "26,500",
+        "28,000",
+        "30,089",
+        "35,000"
+      ],
+      "answer": 2,
+      "fact": "The bet365 Stadium holds 30,089 fans after the 2017 expansion, making it one of the larger grounds in the Championship."
+    },
+    {
+      "theme": "Cup Glory",
+      "level": 3,
+      "q": "Who scored the only goal in Stoke City's 1-0 win over Stockport County in the 1992 Football League Trophy final?",
+      "options": [
+        "Paul Ware",
+        "Mark Stein",
+        "Terry Conroy",
+        "Peter Thorne"
+      ],
+      "answer": 1,
+      "fact": "Mark Stein volleyed the only goal at Wembley as Stoke City beat Stockport County in May 1992."
+    },
+    {
+      "theme": "Modern Era",
+      "level": 3,
+      "q": "Which club did Stoke City beat in the 2002 Division Two play-off final?",
+      "options": [
+        "Cardiff City",
+        "Brentford",
+        "Huddersfield Town",
+        "Hartlepool United"
+      ],
+      "answer": 1,
+      "fact": "Stoke City beat Brentford 2-0 at the Millennium Stadium in May 2002 to win promotion to Division One."
+    },
+    {
+      "theme": "Modern Era",
+      "level": 3,
+      "q": "Which club did Stoke City sell Marko Arnautović to in July 2017 for £20 million?",
+      "options": [
+        "Everton",
+        "West Ham United",
+        "Leicester City",
+        "Crystal Palace"
+      ],
+      "answer": 1,
+      "fact": "Marko Arnautović joined West Ham United in July 2017 for a fee that could rise to £25 million, a record sale for Stoke City."
+    },
+    {
+      "theme": "Cup Glory",
+      "level": 3,
+      "q": "Which Icelandic manager led Stoke City to the 2000 Football League Trophy win?",
+      "options": [
+        "Lou Macari",
+        "Gudjón Þórðarson",
+        "Brian Little",
+        "Steve Cotterill"
+      ],
+      "answer": 1,
+      "fact": "Gudjón Þórðarson took over as Stoke manager in late 1999 and led the club to a 2-1 win over Bristol City in the 2000 final."
+    }
+  ]
+}

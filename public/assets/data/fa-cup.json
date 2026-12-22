@@ -1,0 +1,197 @@
+{
+  "id": "fa-cup",
+  "questions": [
+    {
+      "theme": "Trophy & Wembley",
+      "level": 1,
+      "q": "Which competition is the oldest national football competition in the world?",
+      "options": ["EFL Cup", "FA Cup", "Premier League", "Community Shield"],
+      "answer": 1,
+      "fact": "The FA Cup was first held in 1871–72, making it the oldest national football competition in the world."
+    },
+    {
+      "theme": "Trophy & Wembley",
+      "level": 1,
+      "q": "Which stadium hosts the FA Cup final?",
+      "options": ["Old Trafford", "Villa Park", "Wembley Stadium", "Anfield"],
+      "answer": 2,
+      "fact": "The FA Cup final has been played at Wembley since the rebuilt stadium opened in 2007."
+    },
+    {
+      "theme": "Records",
+      "level": 1,
+      "q": "Which club has won the FA Cup a record 14 times?",
+      "options": ["Manchester United", "Chelsea", "Liverpool", "Arsenal"],
+      "answer": 3,
+      "fact": "Arsenal's 14th FA Cup win came in 2020. Manchester United are next on the list with 13."
+    },
+    {
+      "theme": "Finals",
+      "level": 1,
+      "q": "Which team won the 2024 FA Cup final against Manchester City?",
+      "options": ["Chelsea", "Liverpool", "Manchester United", "Arsenal"],
+      "answer": 2,
+      "fact": "Manchester United won 2–1 at Wembley, with first-half goals from Alejandro Garnacho and Kobbie Mainoo."
+    },
+    {
+      "theme": "Finals",
+      "level": 1,
+      "q": "Which team won the 2023 FA Cup final against Manchester United?",
+      "options": ["Manchester City", "Chelsea", "Liverpool", "Arsenal"],
+      "answer": 0,
+      "fact": "Manchester City won 2–1, with İlkay Gündoğan scoring twice, including a goal after 12 seconds."
+    },
+    {
+      "theme": "Upsets",
+      "level": 1,
+      "q": "Which club won the 2013 FA Cup final against Manchester City?",
+      "options": ["Wigan Athletic", "Sunderland", "Everton", "Aston Villa"],
+      "answer": 0,
+      "fact": "Wigan Athletic won 1–0 at Wembley, moments after being relegated from the Premier League."
+    },
+    {
+      "theme": "Records",
+      "level": 1,
+      "q": "In which year was the first FA Cup final played?",
+      "options": ["1872", "1888", "1901", "1923"],
+      "answer": 0,
+      "fact": "Wanderers beat Royal Engineers 1–0 in the first final in 1872 at Kennington Oval."
+    },
+    {
+      "theme": "Trophy & Wembley",
+      "level": 1,
+      "q": "Which hymn is traditionally sung before the FA Cup final?",
+      "options": ["Jerusalem", "God Save the King", "Swing Low, Sweet Chariot", "Abide With Me"],
+      "answer": 3,
+      "fact": "Abide With Me has been sung before the FA Cup final since 1927."
+    },
+    {
+      "theme": "Finals",
+      "level": 2,
+      "q": "Which Welsh club won the FA Cup in 1927?",
+      "options": ["Swansea City", "Wrexham", "Cardiff City", "Newport County"],
+      "answer": 2,
+      "fact": "Cardiff City beat Arsenal 1–0 at Wembley and remain the only non-English club to win the FA Cup."
+    },
+    {
+      "theme": "Finals",
+      "level": 2,
+      "q": "Which club did Liverpool beat on penalties in the 2006 FA Cup final?",
+      "options": ["Chelsea", "West Ham United", "Manchester United", "Everton"],
+      "answer": 1,
+      "fact": "The final finished 3–3, with Steven Gerrard scoring twice for Liverpool, and the Reds won the shootout 3–1."
+    },
+    {
+      "theme": "Finals",
+      "level": 2,
+      "q": "Who scored Arsenal's winning goal in the 2014 FA Cup final against Hull City?",
+      "options": ["Santi Cazorla", "Olivier Giroud", "Aaron Ramsey", "Theo Walcott"],
+      "answer": 2,
+      "fact": "Aaron Ramsey scored in extra time to complete a 3–2 comeback win for Arsenal."
+    },
+    {
+      "theme": "Finals",
+      "level": 2,
+      "q": "Which club did Chelsea beat in the 2012 FA Cup final?",
+      "options": ["Liverpool", "Arsenal", "Tottenham Hotspur", "Newcastle United"],
+      "answer": 0,
+      "fact": "Chelsea won 2–1 at Wembley, with goals from Ramires and Didier Drogba."
+    },
+    {
+      "theme": "Finals",
+      "level": 2,
+      "q": "Which club won the 2016 FA Cup final, beating Crystal Palace after extra time?",
+      "options": ["Crystal Palace", "Chelsea", "Manchester United", "Arsenal"],
+      "answer": 2,
+      "fact": "Jesse Lingard scored the winner in extra time to give Manchester United a 2–1 victory."
+    },
+    {
+      "theme": "Upsets",
+      "level": 2,
+      "q": "Who scored Wigan Athletic's winning goal in the 2013 FA Cup final?",
+      "options": ["Callum McManaman", "Arouna Koné", "Shaun Maloney", "Ben Watson"],
+      "answer": 3,
+      "fact": "Ben Watson scored with a header in stoppage time to give Wigan a 1–0 win over Manchester City."
+    },
+    {
+      "theme": "Upsets",
+      "level": 2,
+      "q": "Which club won the 2008 FA Cup, their first major trophy since 1950?",
+      "options": ["Cardiff City", "Portsmouth", "West Bromwich Albion", "Barnsley"],
+      "answer": 1,
+      "fact": "Portsmouth beat Cardiff City 1–0 at Wembley, with Nwankwo Kanu scoring the only goal."
+    },
+    {
+      "theme": "Upsets",
+      "level": 2,
+      "q": "Who was Portsmouth's manager for their 2008 FA Cup win?",
+      "options": ["Harry Redknapp", "Sam Allardyce", "Alan Curbishley", "Steve Bruce"],
+      "answer": 0,
+      "fact": "Harry Redknapp led Portsmouth to the FA Cup in 2008, a year after narrowly avoiding relegation."
+    },
+    {
+      "theme": "Records",
+      "level": 3,
+      "q": "Who scored 44 FA Cup goals, the most of any player since the Football League was formed in 1888?",
+      "options": ["Ian Rush", "Denis Law", "Frank Lampard", "Alan Shearer"],
+      "answer": 0,
+      "fact": "Ian Rush scored 44 FA Cup goals for Liverpool, Leeds United and Newcastle United. Harry Cursham's 49 goals all came before 1888."
+    },
+    {
+      "theme": "Trophy & Wembley",
+      "level": 3,
+      "q": "Which club won the first FA Cup final at the original Wembley Stadium in 1923?",
+      "options": ["West Ham United", "Bolton Wanderers", "Arsenal", "Chelsea"],
+      "answer": 1,
+      "fact": "Bolton Wanderers beat West Ham United 2–0 in the first final at Wembley, a match made famous by the white police horse on the pitch."
+    },
+    {
+      "theme": "Upsets",
+      "level": 3,
+      "q": "Which non-league club reached the FA Cup quarter-finals in 2017, the first to do so since 1911?",
+      "options": ["Sutton United", "Lincoln City", "Tranmere Rovers", "Macclesfield Town"],
+      "answer": 1,
+      "fact": "Lincoln City beat Brighton, Ipswich Town and Burnley before losing 5–0 to Arsenal in the quarter-final."
+    },
+    {
+      "theme": "Finals",
+      "level": 3,
+      "q": "Which club won the 1972 FA Cup final against Leeds United?",
+      "options": ["Tottenham Hotspur", "Liverpool", "Arsenal", "Chelsea"],
+      "answer": 2,
+      "fact": "Arsenal won 1–0 at Wembley, with Alan Ball scoring the only goal."
+    },
+    {
+      "theme": "Finals",
+      "level": 3,
+      "q": "Which Second Division club beat Leeds United in the 1973 FA Cup final?",
+      "options": ["Arsenal", "Sunderland", "Wolverhampton Wanderers", "Liverpool"],
+      "answer": 1,
+      "fact": "Sunderland won 1–0 at Wembley, with Ian Porterfield scoring the only goal of the match."
+    },
+    {
+      "theme": "Upsets",
+      "level": 3,
+      "q": "Which club won the 1988 FA Cup final, beating Liverpool 1–0?",
+      "options": ["Arsenal", "Everton", "Coventry City", "Wimbledon"],
+      "answer": 3,
+      "fact": "Wimbledon, nicknamed the Crazy Gang, won through a first-half header from Lawrie Sanchez."
+    },
+    {
+      "theme": "Finals",
+      "level": 3,
+      "q": "Which club won the 1987 FA Cup final, beating Tottenham Hotspur 3–2 after extra time?",
+      "options": ["Everton", "Arsenal", "Liverpool", "Coventry City"],
+      "answer": 3,
+      "fact": "Coventry City won 3–2, with Keith Houchen scoring a famous diving header."
+    },
+    {
+      "theme": "Records",
+      "level": 3,
+      "q": "Which Manchester United player scored six goals in an FA Cup tie against Northampton Town in 1970?",
+      "options": ["Bobby Charlton", "Denis Law", "Brian Kidd", "George Best"],
+      "answer": 3,
+      "fact": "George Best scored six in United's 8–2 fifth-round win at Northampton, while Brian Kidd scored the other two."
+    }
+  ]
+}

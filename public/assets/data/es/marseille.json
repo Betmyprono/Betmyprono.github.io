@@ -1,0 +1,429 @@
+{
+  "id": "marseille",
+  "questions": [
+    {
+      "theme": "Identidad del club",
+      "level": 1,
+      "q": "¿En qué ciudad juega el Olympique de Marsella?",
+      "options": ["Marsella", "Lyon", "Niza", "Burdeos"],
+      "answer": 0,
+      "fact": "El Olympique de Marsella se fundó en Marsella en 1899 y juega en el Stade Vélodrome desde su inauguración en 1937."
+    },
+    {
+      "theme": "Identidad del club",
+      "level": 1,
+      "q": "¿Cuáles son los colores tradicionales del Olympique de Marsella como local?",
+      "options": ["Rojo y negro", "Blanco y azul celeste", "Azul y blanco", "Amarillo y verde"],
+      "answer": 1,
+      "fact": "El OM juega de blanco con detalles azul celeste, por eso al equipo se le llama a menudo les Blancs et Bleus."
+    },
+    {
+      "theme": "Identidad del club",
+      "level": 1,
+      "q": "¿Qué apodo francés se usa para el Olympique de Marsella?",
+      "options": ["Les Canaris", "Les Dogues", "Les Phocéens", "Les Sang et Or"],
+      "answer": 2,
+      "fact": "Les Phocéens hace referencia a Focea, en Asia Menor, la ciudad griega cuyos marineros fundaron Marsella hacia el año 600 a. C."
+    },
+    {
+      "theme": "Identidad del club",
+      "level": 1,
+      "q": "¿En qué año se fundó el Olympique de Marsella?",
+      "options": ["1889", "1905", "1901", "1899"],
+      "answer": 3,
+      "fact": "El club se fundó en 1899 bajo la dirección de René Dufaure de Montmirail."
+    },
+    {
+      "theme": "Identidad del club",
+      "level": 2,
+      "q": "¿Qué significa en español el lema del OM 'Droit au but'?",
+      "options": ["Directo a la portería", "Siempre adelante", "Victoria a toda costa", "Juntos ganamos"],
+      "answer": 0,
+      "fact": "'Droit au but' significa 'directo a la portería' y aparece en el escudo del OM desde hace décadas."
+    },
+    {
+      "theme": "Identidad del club",
+      "level": 3,
+      "q": "¿Qué grupo de seguidores del Marsella se fundó en 1984 y tiene su base en la grada sur, el Virage Sud?",
+      "options": ["Boulogne Boys", "Commando Ultra 84", "Supras Auteuil", "North Side"],
+      "answer": 1,
+      "fact": "Commando Ultra 84 (CU84) se fundó en 1984 y es uno de los grupos ultras más antiguos del OM, con base en el Virage Sud del Stade Vélodrome."
+    },
+    {
+      "theme": "El Vélodrome",
+      "level": 1,
+      "q": "¿Cómo se llama el estadio del Marsella?",
+      "options": ["Stade de France", "Stade Geoffroy-Guichard", "Stade Vélodrome", "Parc Olympique Lyonnais"],
+      "answer": 2,
+      "fact": "El Stade Vélodrome se inauguró en 1937 y desde entonces es la casa del OM."
+    },
+    {
+      "theme": "El Vélodrome",
+      "level": 1,
+      "q": "¿Qué deporte dio su nombre al Stade Vélodrome?",
+      "options": ["Rugby", "Atletismo", "Tenis", "Ciclismo"],
+      "answer": 3,
+      "fact": "Un velódromo es una pista de ciclismo, y una pista ciclista formaba parte del proyecto original del estadio de 1937."
+    },
+    {
+      "theme": "El Vélodrome",
+      "level": 2,
+      "q": "¿En qué año se inauguró el Stade Vélodrome?",
+      "options": ["1937", "1933", "1940", "1929"],
+      "answer": 0,
+      "fact": "El Stade Vélodrome se inauguró en 1937 y el OM empezó a jugar allí ese mismo año."
+    },
+    {
+      "theme": "El Vélodrome",
+      "level": 3,
+      "q": "¿Cuál es la capacidad aproximada del Stade Vélodrome tras su remodelación de 2014?",
+      "options": ["55.000", "67.000", "80.000", "45.000"],
+      "answer": 1,
+      "fact": "La remodelación terminada en 2014 elevó la capacidad a unos 67.000 espectadores, lo que lo convierte en uno de los mayores estadios de Francia."
+    },
+    {
+      "theme": "El Vélodrome",
+      "level": 2,
+      "q": "¿Qué torneo acogió el Stade Vélodrome en 2016, incluida una semifinal?",
+      "options": ["Mundial de 2018", "Juegos Olímpicos de 2012", "Eurocopa 2016 de la UEFA", "Mundial de Rugby de 2023"],
+      "answer": 2,
+      "fact": "El Vélodrome acogió seis partidos de la Eurocopa 2016, incluida la semifinal en la que Francia venció 2-0 a Alemania."
+    },
+    {
+      "theme": "El Vélodrome",
+      "level": 3,
+      "q": "¿Cuál era la capacidad aproximada del Stade Vélodrome antes de su remodelación de 2014?",
+      "options": ["42.000", "48.000", "75.000", "60.000"],
+      "answer": 3,
+      "fact": "Antes de la remodelación, el Vélodrome tenía capacidad para unos 60.000 aficionados; la reforma la elevó a unos 67.000."
+    },
+    {
+      "theme": "Trofeos y títulos",
+      "level": 1,
+      "q": "¿Cuántos títulos de la liga francesa ha ganado el Olympique de Marsella?",
+      "options": ["9", "10", "8", "11"],
+      "answer": 0,
+      "fact": "El OM ha ganado nueve títulos de Ligue 1: 1937, 1948, 1971, 1972, 1989, 1990, 1991, 1992 y 2010."
+    },
+    {
+      "theme": "Trofeos y títulos",
+      "level": 1,
+      "q": "¿En qué año ganó el Marsella por última vez la liga francesa?",
+      "options": ["1993", "2010", "2004", "2013"],
+      "answer": 1,
+      "fact": "El OM ganó la Ligue 1 de 2009-10 con Didier Deschamps, su primer título desde 1992."
+    },
+    {
+      "theme": "Trofeos y títulos",
+      "level": 2,
+      "q": "¿Qué competición ha ganado diez veces el Olympique de Marsella?",
+      "options": ["Copa de la Liga", "Trophée des Champions", "Copa de Francia", "UEFA Europa League"],
+      "answer": 2,
+      "fact": "El OM ha ganado diez veces la Copa de Francia: 1924, 1926, 1927, 1935, 1938, 1943, 1969, 1972, 1976 y 1989."
+    },
+    {
+      "theme": "Trofeos y títulos",
+      "level": 2,
+      "q": "¿Cuántas Copas de la Liga ganó el Marsella entre 2010 y 2012?",
+      "options": ["1", "2", "5", "3"],
+      "answer": 3,
+      "fact": "El OM ganó tres Copas de la Liga consecutivas, en 2010, 2011 y 2012."
+    },
+    {
+      "theme": "Trofeos y títulos",
+      "level": 2,
+      "q": "¿En qué año ganó el Marsella su primera Copa de Francia?",
+      "options": ["1924", "1926", "1918", "1932"],
+      "answer": 0,
+      "fact": "La Copa de Francia de 1924 fue el primer gran título del OM."
+    },
+    {
+      "theme": "Trofeos y títulos",
+      "level": 3,
+      "q": "¿Qué título de liga francesa no se adjudicó tras el caso de soborno VA-OM?",
+      "options": ["1991", "1993", "1992", "2010"],
+      "answer": 1,
+      "fact": "Tras el caso VA-OM, el campeonato francés de 1992-93 no se adjudicó y el OM fue descendido a la División 2 para 1994-95."
+    },
+    {
+      "theme": "Noches europeas",
+      "level": 1,
+      "q": "¿En qué año ganó el Marsella la Champions League?",
+      "options": ["1991", "1996", "1993", "2004"],
+      "answer": 2,
+      "fact": "El OM venció 1-0 al AC Milan en Múnich el 26 de mayo de 1993 para ganar su única Copa de Europa."
+    },
+    {
+      "theme": "Noches europeas",
+      "level": 1,
+      "q": "¿A qué club venció el Marsella en la final de la Champions League de 1993?",
+      "options": ["Juventus", "Bayern Múnich", "Ajax", "AC Milan"],
+      "answer": 3,
+      "fact": "El Marsella venció 1-0 al vigente campeón, el AC Milan, en el Olympiastadion de Múnich y se convirtió en el primer club francés en ganar la Copa de Europa."
+    },
+    {
+      "theme": "Noches europeas",
+      "level": 3,
+      "q": "¿Dónde se disputó la final de la Champions League de 1993?",
+      "options": ["Múnich", "Wembley", "Roma", "Viena"],
+      "answer": 0,
+      "fact": "La final de 1993 se celebró en el Olympiastadion de Múnich."
+    },
+    {
+      "theme": "Noches europeas",
+      "level": 2,
+      "q": "¿Quién marcó el gol de la victoria del Marsella en la final de la Champions League de 1993?",
+      "options": ["Jean-Pierre Papin", "Basile Boli", "Abedi Pelé", "Rudi Völler"],
+      "answer": 1,
+      "fact": "Basile Boli marcó de cabeza tras un córner en el minuto 43 contra el AC Milan."
+    },
+    {
+      "theme": "Noches europeas",
+      "level": 3,
+      "q": "¿A qué club se enfrentó el Marsella en la final de la Copa de Europa de 1991?",
+      "options": ["Partizan de Belgrado", "Benfica", "Estrella Roja de Belgrado", "Sampdoria"],
+      "answer": 2,
+      "fact": "La final de 1991 en Bari terminó 0-0 tras la prórroga y el Estrella Roja de Belgrado ganó 5-3 en los penaltis."
+    },
+    {
+      "theme": "Noches europeas",
+      "level": 3,
+      "q": "¿Qué entrenador llevó al Marsella al título de la Champions League de 1993?",
+      "options": ["Michel Hidalgo", "Franz Beckenbauer", "Didier Deschamps", "Raymond Goethals"],
+      "answer": 3,
+      "fact": "El belga Raymond Goethals, que tenía 71 años, era el entrenador del Marsella en la final de 1993."
+    },
+    {
+      "theme": "Noches europeas",
+      "level": 3,
+      "q": "¿Qué club venció 3-0 al Marsella en la final de la Europa League de 2018?",
+      "options": ["Atlético de Madrid", "Sevilla", "Valencia", "Lyon"],
+      "answer": 0,
+      "fact": "El Atlético de Madrid ganó 3-0 la final de 2018 en Lyon, con dos goles de Antoine Griezmann."
+    },
+    {
+      "theme": "Leyendas",
+      "level": 1,
+      "q": "¿Qué delantero del Marsella ganó el Balón de Oro en 1991?",
+      "options": ["Rudi Völler", "Jean-Pierre Papin", "Didier Deschamps", "Éric Cantona"],
+      "answer": 1,
+      "fact": "Jean-Pierre Papin ganó el Balón de Oro de 1991 tras una etapa muy prolífica con la camiseta del Marsella."
+    },
+    {
+      "theme": "Leyendas",
+      "level": 1,
+      "q": "¿Qué extremo ghanés, nombrado Futbolista Africano del Año en 1991, 1992 y 1993, brilló en el Marsella?",
+      "options": ["Tony Yeboah", "Nii Lamptey", "Abedi Pelé", "Anthony Annan"],
+      "answer": 2,
+      "fact": "Abedi Pelé (Abedi Ayew) brilló en el OM a principios de los años 1990 y ganó el premio al Futbolista Africano del Año tres años seguidos."
+    },
+    {
+      "theme": "Leyendas",
+      "level": 1,
+      "q": "¿Qué futuro capitán campeón del mundo con Francia jugó la final de 1993 con el Marsella?",
+      "options": ["Laurent Blanc", "Marcel Desailly", "Youri Djorkaeff", "Didier Deschamps"],
+      "answer": 3,
+      "fact": "Didier Deschamps, nacido en Bayona, fue capitán del OM en 1993 y después levantó el Mundial de 1998 como capitán de Francia."
+    },
+    {
+      "theme": "Leyendas",
+      "level": 2,
+      "q": "¿Qué delantero marfileño llevó al Marsella a la final de la Copa de la UEFA de 2004 antes de fichar por el Chelsea?",
+      "options": ["Didier Drogba", "Salomon Kalou", "Samuel Eto'o", "Nicolas Anelka"],
+      "answer": 0,
+      "fact": "Los goles de Didier Drogba en 2003-04 ayudaron al OM a llegar a la final de la Copa de la UEFA, y ese verano se marchó al Chelsea."
+    },
+    {
+      "theme": "Leyendas",
+      "level": 2,
+      "q": "¿Qué centrocampista ofensivo francés regresó al Marsella en 2013 y después fue capitán del club?",
+      "options": ["Mathieu Valbuena", "Dimitri Payet", "Samir Nasri", "Florian Thauvin"],
+      "answer": 1,
+      "fact": "Dimitri Payet llegó al OM desde el Lille en 2013, tuvo una etapa en el West Ham y regresó en 2017, cuando se convirtió en capitán."
+    },
+    {
+      "theme": "Leyendas",
+      "level": 3,
+      "q": "¿Qué extremo inglés, fichado del Tottenham en 1989, jugó la final de la Copa de Europa de 1991 con el Marsella?",
+      "options": ["Steve McManaman", "David Beckham", "Chris Waddle", "John Barnes"],
+      "answer": 2,
+      "fact": "Chris Waddle llegó al OM desde el Tottenham Hotspur en 1989 y fue titular en la final de la Copa de Europa de 1991 contra el Estrella Roja de Belgrado."
+    },
+    {
+      "theme": "Entrenadores",
+      "level": 1,
+      "q": "¿Qué entrenador llevó al Marsella al título de liga francesa de 2009-10?",
+      "options": ["Éric Gerets", "Marcelino", "Rudi Garcia", "Didier Deschamps"],
+      "answer": 3,
+      "fact": "Didier Deschamps entrenó al OM de 2009 a 2012 y ganó la Ligue 1 en 2010."
+    },
+    {
+      "theme": "Entrenadores",
+      "level": 2,
+      "q": "¿Qué entrenador llevó al Marsella a la final de la Europa League de 2018?",
+      "options": ["Rudi Garcia", "Jorge Sampaoli", "Michel", "André Villas-Boas"],
+      "answer": 0,
+      "fact": "Rudi Garcia fue el entrenador del OM de 2016 a 2019 y llevó al club a la final de la Europa League de 2018."
+    },
+    {
+      "theme": "Entrenadores",
+      "level": 2,
+      "q": "¿Qué entrenador dirigía al Marsella cuando alcanzó la final de la Copa de la UEFA de 2004?",
+      "options": ["Didier Deschamps", "José Anigo", "Jean Fernandez", "Éric Gerets"],
+      "answer": 1,
+      "fact": "José Anigo se hizo cargo del equipo durante la temporada 2003-04 y guió al OM a la final de la Copa de la UEFA contra el Valencia."
+    },
+    {
+      "theme": "Entrenadores",
+      "level": 3,
+      "q": "¿Qué entrenador llevó al Marsella a la final de la Copa de la UEFA de 1999?",
+      "options": ["Gérard Houllier", "Bernard Tapie", "Rolland Courbis", "Jean Tigana"],
+      "answer": 2,
+      "fact": "Rolland Courbis entrenó al OM de 1997 a 1999, cuando perdió la final de la Copa de la UEFA por 3-0 ante el Parma."
+    },
+    {
+      "theme": "Entrenadores",
+      "level": 2,
+      "q": "¿Qué entrenador portugués, exentrenador del Oporto y del Chelsea, se hizo cargo del Marsella en 2019?",
+      "options": ["Leonardo Jardim", "Marco Silva", "Paulo Fonseca", "André Villas-Boas"],
+      "answer": 3,
+      "fact": "André Villas-Boas entrenó al OM desde mayo de 2019 hasta febrero de 2021."
+    },
+    {
+      "theme": "Entrenadores",
+      "level": 2,
+      "q": "¿Qué entrenador argentino, campeón de la Copa América con Chile, se hizo cargo del Marsella en 2021?",
+      "options": ["Jorge Sampaoli", "Marcelo Bielsa", "Mauricio Pochettino", "Diego Simeone"],
+      "answer": 0,
+      "fact": "Jorge Sampaoli llegó en marzo de 2021 y llevó al OM al segundo puesto de la Ligue 1 en 2021-22."
+    },
+    {
+      "theme": "Entrenadores",
+      "level": 3,
+      "q": "¿Quién fue nombrado entrenador del Marsella en febrero de 2026?",
+      "options": ["Jacques Abardonado", "Habib Beye", "Marcelo Bielsa", "Jean-Pierre Papin"],
+      "answer": 1,
+      "fact": "Después de la salida de Roberto De Zerbi en febrero de 2026, Habib Beye fue nombrado nuevo entrenador del OM."
+    },
+    {
+      "theme": "Cultura del club",
+      "level": 1,
+      "q": "¿Cuál es el mayor rival del Olympique de Marsella?",
+      "options": ["Paris FC", "Red Star", "Paris Saint-Germain", "Créteil"],
+      "answer": 2,
+      "fact": "Los partidos entre el OM y el Paris Saint-Germain se conocen como Le Classique, la mayor rivalidad del fútbol francés."
+    },
+    {
+      "theme": "Cultura del club",
+      "level": 2,
+      "q": "¿Qué club de la Costa Azul es el rival mediterráneo histórico del Marsella?",
+      "options": ["Montpellier", "Nîmes", "Toulon", "OGC Niza"],
+      "answer": 3,
+      "fact": "El Niza y el Marsella disputan desde hace décadas el derbi del Mediterráneo."
+    },
+    {
+      "theme": "Cultura del club",
+      "level": 2,
+      "q": "¿Qué delantero dejó el Marsella para fichar por el AC Milan en 1992?",
+      "options": ["Jean-Pierre Papin", "Abedi Pelé", "Basile Boli", "Chris Waddle"],
+      "answer": 0,
+      "fact": "Jean-Pierre Papin fichó por el AC Milan en 1992 después de seis temporadas como gran delantero del OM."
+    },
+    {
+      "theme": "Cultura del club",
+      "level": 2,
+      "q": "¿Qué campeón del mundo de 1998 nació en Marsella, aunque nunca jugó en el OM?",
+      "options": ["Thierry Henry", "Zinedine Zidane", "Patrick Vieira", "Laurent Blanc"],
+      "answer": 1,
+      "fact": "Zinedine Zidane nació en el barrio marsellés de La Castellane en junio de 1972."
+    },
+    {
+      "theme": "Cultura del club",
+      "level": 3,
+      "q": "¿Cómo se llama la ciudad deportiva del Marsella?",
+      "options": ["Le Château", "La Turbie", "La Commanderie", "Camp des Loges"],
+      "answer": 2,
+      "fact": "El OM entrena en La Commanderie, en el distrito 12 de Marsella; La Turbie es la ciudad deportiva del Mónaco."
+    },
+    {
+      "theme": "Cultura del club",
+      "level": 3,
+      "q": "¿A qué club venció el Marsella por 1-0 en la final de la Copa de la Liga de 2012?",
+      "options": ["Montpellier", "Lorient", "Burdeos", "Lyon"],
+      "answer": 3,
+      "fact": "El OM venció 1-0 al Lyon en el Stade de France en abril de 2012 y ganó su tercera Copa de la Liga consecutiva."
+    },
+    {
+      "theme": "Cultura del club",
+      "level": 2,
+      "q": "¿Qué empresario estadounidense compró el Olympique de Marsella en 2016?",
+      "options": ["Frank McCourt", "Todd Boehly", "John W. Henry", "Stan Kroenke"],
+      "answer": 0,
+      "fact": "Frank McCourt completó la compra del OM en octubre de 2016; Pablo Longoria se convirtió después en presidente del club."
+    },
+    {
+      "theme": "Historia",
+      "level": 2,
+      "q": "¿En qué año se trasladó el Marsella al Stade Vélodrome?",
+      "options": ["1929", "1937", "1948", "1955"],
+      "answer": 1,
+      "fact": "El OM dejó el Stade de l'Huveaune y se mudó al nuevo Stade Vélodrome en 1937."
+    },
+    {
+      "theme": "Historia",
+      "level": 3,
+      "q": "¿Cuál era el estadio del Marsella antes del Stade Vélodrome?",
+      "options": ["Stade Gaston-Gérard", "Stade Pierre-Dubois", "Stade de l'Huveaune", "Stade de la Beaujoire"],
+      "answer": 2,
+      "fact": "El OM jugaba en el Stade de l'Huveaune en los años 1920 y principios de los 1930, antes de que el Vélodrome abriera en 1937."
+    },
+    {
+      "theme": "Historia",
+      "level": 2,
+      "q": "El Marsella descendió a la División 2 en 1994 como castigo por ¿qué caso?",
+      "options": ["Calciopoli", "El caso Heysel", "El caso de la Copa de Ferias", "El caso de soborno VA-OM"],
+      "answer": 3,
+      "fact": "El OM descendió a la División 2 para 1994-95 tras el escándalo de soborno VA-OM."
+    },
+    {
+      "theme": "Historia",
+      "level": 2,
+      "q": "¿En qué año ganó el Marsella el título de la División 2 después de ese descenso?",
+      "options": ["1995", "1994", "1996", "1997"],
+      "answer": 0,
+      "fact": "El OM ganó la División 2 en 1995 y regresó a la máxima categoría."
+    },
+    {
+      "theme": "Historia",
+      "level": 3,
+      "q": "¿Qué club italiano venció 3-0 al Marsella en la final de la Copa de la UEFA de 1999?",
+      "options": ["Juventus", "Parma", "Lazio", "Roma"],
+      "answer": 1,
+      "fact": "El Parma venció 3-0 al OM en la final de la Copa de la UEFA de 1999 en Moscú."
+    },
+    {
+      "theme": "Historia",
+      "level": 3,
+      "q": "¿Qué club español venció 2-0 al Marsella en la final de la Copa de la UEFA de 2004?",
+      "options": ["Sevilla", "Newcastle United", "Valencia", "Liverpool"],
+      "answer": 2,
+      "fact": "El Valencia venció 2-0 al OM en Gotemburgo para ganar la final de la Copa de la UEFA de 2004."
+    },
+    {
+      "theme": "Trofeos y títulos",
+      "level": 3,
+      "q": "¿Qué trofeo europeo ganó el Marsella en 2005 para conseguir una plaza en la Copa de la UEFA?",
+      "options": ["Supercopa de Europa", "Copa de la Liga", "Trophée des Champions", "Copa Intertoto de la UEFA"],
+      "answer": 3,
+      "fact": "El OM ganó la Copa Intertoto de la UEFA de 2005, que le dio una plaza en la Copa de la UEFA 2005-06."
+    },
+    {
+      "theme": "Noches europeas",
+      "level": 3,
+      "q": "¿En qué temporada alcanzó el Marsella su primera final de la Copa de Europa?",
+      "options": ["1989-90", "1990-91", "1991-92", "1992-93"],
+      "answer": 1,
+      "fact": "El OM llegó a la final de la Copa de Europa de 1991 en la temporada 1990-91 y perdió en los penaltis ante el Estrella Roja de Belgrado."
+    }
+  ]
+}

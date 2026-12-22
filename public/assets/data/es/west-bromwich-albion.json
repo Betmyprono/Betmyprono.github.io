@@ -1,0 +1,429 @@
+{
+  "id": "west-bromwich-albion",
+  "questions": [
+    {
+      "theme": "Identidad del club",
+      "level": 1,
+      "q": "¿Cuál es el estadio del West Bromwich Albion?",
+      "options": ["The Hawthorns", "Villa Park", "Molineux", "St Andrew's"],
+      "answer": 0,
+      "fact": "The Hawthorns es la casa del Albion desde 1900 y está a unos 170 metros sobre el nivel del mar, uno de los campos más altos del fútbol inglés de liga."
+    },
+    {
+      "theme": "Identidad del club",
+      "level": 1,
+      "q": "¿Cuál es el apodo más habitual del West Bromwich Albion?",
+      "options": ["The Blades", "The Potters", "The Baggies", "The Hornets"],
+      "answer": 2,
+      "fact": "Al Albion se le conoce como los Baggies, y también como los Throstles por el zorzal que aparece en el escudo del club."
+    },
+    {
+      "theme": "Identidad del club",
+      "level": 1,
+      "q": "¿Cuáles son los colores tradicionales de la camiseta del West Bromwich Albion como local?",
+      "options": ["Rayas rojas y blancas", "Rayas azul marino y blancas", "Granate y azul claro", "Amarillo y verde"],
+      "answer": 1,
+      "fact": "La equipación tradicional del West Brom como local es camiseta de rayas azul marino y blancas con pantalón blanco. La camiseta a rayas es uno de los símbolos más reconocibles del club."
+    },
+    {
+      "theme": "Identidad del club",
+      "level": 1,
+      "q": "¿En qué localidad tiene su sede el West Bromwich Albion?",
+      "options": ["Wolverhampton", "Birmingham", "West Bromwich", "Coventry"],
+      "answer": 2,
+      "fact": "West Bromwich es una localidad de las West Midlands que forma parte del municipio de Sandwell. Al club se le llama a menudo simplemente West Brom o Albion."
+    },
+    {
+      "theme": "Récords y orígenes",
+      "level": 1,
+      "q": "¿En qué año se fundó el West Bromwich Albion?",
+      "options": ["1875", "1878", "1883", "1888"],
+      "answer": 1,
+      "fact": "El club se fundó en 1878 como West Bromwich Strollers por trabajadores de George Salter's Spring Works y pasó a llamarse West Bromwich Albion en 1880-81."
+    },
+    {
+      "theme": "Estadio y afición",
+      "level": 1,
+      "q": "¿Contra qué club jugó el Albion el primer partido en The Hawthorns en septiembre de 1900?",
+      "options": ["Aston Villa", "Wolverhampton Wanderers", "Birmingham City", "Derby County"],
+      "answer": 3,
+      "fact": "The Hawthorns se inauguró en 1900 y su primer partido fue un empate 1-1 con el Derby County en septiembre de ese año."
+    },
+    {
+      "theme": "Gloria en las copas",
+      "level": 1,
+      "q": "¿Cuántas veces ha ganado el West Bromwich Albion la FA Cup?",
+      "options": ["Tres", "Cuatro", "Cinco", "Seis"],
+      "answer": 2,
+      "fact": "El Albion ha ganado la FA Cup cinco veces: en 1888, 1892, 1931, 1954 y 1968."
+    },
+    {
+      "theme": "Estadio y afición",
+      "level": 1,
+      "q": "¿Qué himno está asociado a los aficionados del West Bromwich Albion?",
+      "options": ["The Lord's My Shepherd", "Abide With Me", "Jerusalem", "Guide Me, O Thou Great Redeemer"],
+      "answer": 0,
+      "fact": "The Lord's My Shepherd la cantan los seguidores de los Baggies y forma parte desde hace mucho de la tradición de los días de partido en The Hawthorns."
+    },
+    {
+      "theme": "Récords y orígenes",
+      "level": 2,
+      "q": "¿En qué año fueron el West Bromwich Albion miembros fundadores de la Football League?",
+      "options": ["1885", "1892", "1900", "1888"],
+      "answer": 3,
+      "fact": "El West Brom fue uno de los doce miembros fundadores de la Football League cuando se creó en 1888."
+    },
+    {
+      "theme": "Gloria en las copas",
+      "level": 2,
+      "q": "La primera FA Cup del Albion, en 1888, fue una victoria por 2-1 contra ¿qué club?",
+      "options": ["Blackburn Rovers", "Aston Villa", "Notts County", "Preston North End"],
+      "answer": 3,
+      "fact": "El West Brom venció 2-1 al Preston North End en Kennington Oval en 1888 y ganó su primera FA Cup."
+    },
+    {
+      "theme": "Gloria en las copas",
+      "level": 2,
+      "q": "¿A qué club venció el West Brom por 3-0 en la final de la FA Cup de 1892?",
+      "options": ["Preston North End", "Wolverhampton Wanderers", "Blackburn Rovers", "Aston Villa"],
+      "answer": 3,
+      "fact": "El Albion venció 3-0 al Aston Villa en Fallowfield (Mánchester) en la final de la FA Cup de 1892 y levantó el trofeo por segunda vez."
+    },
+    {
+      "theme": "Récords y orígenes",
+      "level": 2,
+      "q": "¿En qué temporada ganó el West Bromwich Albion su único título de la First Division?",
+      "options": ["1919-20", "1924-25", "1953-54", "1978-79"],
+      "answer": 0,
+      "fact": "El Albion ganó su único título de la First Division en 1919-20, la primera temporada de liga después de la Primera Guerra Mundial."
+    },
+    {
+      "theme": "Récords y orígenes",
+      "level": 2,
+      "q": "¿Qué club fue el rival del Albion en su récord de asistencia en casa, 64.815 espectadores en The Hawthorns en 1937?",
+      "options": ["Wolverhampton Wanderers", "Arsenal", "Aston Villa", "Tottenham Hotspur"],
+      "answer": 1,
+      "fact": "64.815 espectadores vieron al Albion jugar contra el Arsenal en un partido de la FA Cup en The Hawthorns el 6 de marzo de 1937, todavía el récord de asistencia del club."
+    },
+    {
+      "theme": "Leyendas",
+      "level": 2,
+      "q": "¿Qué centrocampista del Albion, apodado 'Bomber', tiene los récords de partidos y goles del club?",
+      "options": ["Tony Brown", "Bryan Robson", "Ronnie Allen", "Jeff Astle"],
+      "answer": 0,
+      "fact": "Tony 'Bomber' Brown jugó 720 partidos y marcó 279 goles con el Albion, ambos récords del club, y ganó la Copa de la Liga y la FA Cup con el equipo."
+    },
+    {
+      "theme": "Gloria en las copas",
+      "level": 2,
+      "q": "¿Quién marcó el gol de la victoria del Albion en la final de la FA Cup de 1968 contra el Everton?",
+      "options": ["Cyrille Regis", "Jeff Astle", "Tony Brown", "Ronnie Allen"],
+      "answer": 1,
+      "fact": "Jeff Astle marcó el único gol en la prórroga y el Albion venció 1-0 al Everton en Wembley en la final de la FA Cup de 1968."
+    },
+    {
+      "theme": "Gloria en las copas",
+      "level": 2,
+      "q": "¿Contra qué club ganó el Albion la Copa de la Liga de 1966 en una eliminatoria a doble partido?",
+      "options": ["Chelsea", "Leicester City", "Arsenal", "West Ham United"],
+      "answer": 3,
+      "fact": "El Albion perdió 2-1 la ida en Upton Park, pero ganó 4-1 la vuelta en The Hawthorns y se llevó la Copa de la Liga de 1966 por 5-3 en el global."
+    },
+    {
+      "theme": "Gloria en las copas",
+      "level": 3,
+      "q": "En la final de la FA Cup de 1954, el Albion venció 3-2 al Preston North End. ¿Quién marcó dos goles para el Albion?",
+      "options": ["Ronnie Allen", "Jeff Astle", "W.G. Richardson", "Derek Kevan"],
+      "answer": 0,
+      "fact": "Ronnie Allen marcó dos goles, uno de penalti, y Frank Griffin hizo el gol de la victoria en los últimos minutos en el 3-2 del Albion sobre el Preston North End en la final de la FA Cup de 1954."
+    },
+    {
+      "theme": "Gloria en las copas",
+      "level": 3,
+      "q": "¿Quién marcó los dos goles del Albion en la victoria por 2-1 sobre el Birmingham City en la final de la FA Cup de 1931?",
+      "options": ["Joe Carter", "W.G. Richardson", "Tommy Glidden", "Ronnie Allen"],
+      "answer": 1,
+      "fact": "W.G. Richardson marcó los dos goles del Albion en la victoria por 2-1 sobre el Birmingham City en la final de la FA Cup de 1931 en Wembley."
+    },
+    {
+      "theme": "Copas y Europa",
+      "level": 3,
+      "q": "¿Qué club puso fin a la andadura del West Brom en los cuartos de final de la Copa de la UEFA 1978-79?",
+      "options": ["Valencia", "Sporting de Braga", "Estrella Roja de Belgrado", "Borussia Mönchengladbach"],
+      "answer": 2,
+      "fact": "El Albion eliminó al Galatasaray, al Sporting de Braga y al Valencia para llegar a los cuartos de final de la Copa de la UEFA 1978-79, donde el Estrella Roja de Belgrado ganó 2-1 en el global."
+    },
+    {
+      "theme": "Leyendas",
+      "level": 3,
+      "q": "¿Qué tres jugadores del West Brom eran conocidos como las 'Tres Grados' con Ron Atkinson?",
+      "options": ["Laurie Cunningham, Cyrille Regis y Tony Brown", "Brendon Batson, Cyrille Regis y Bryan Robson", "Laurie Cunningham, Brendon Batson y Jeff Astle", "Laurie Cunningham, Cyrille Regis y Brendon Batson"],
+      "answer": 3,
+      "fact": "Laurie Cunningham, Cyrille Regis y Brendon Batson fueron apodados las Tres Grados con Ron Atkinson y se convirtieron en jugadores negros pioneros del fútbol inglés."
+    },
+    {
+      "theme": "Leyendas",
+      "level": 3,
+      "q": "¿A qué club se fue Bryan Robson desde el West Brom en 1981 por un traspaso récord en el fútbol británico?",
+      "options": ["Liverpool", "Manchester United", "Arsenal", "Everton"],
+      "answer": 1,
+      "fact": "Bryan Robson dejó el Albion para fichar por el Manchester United en 1981 por un traspaso récord en el fútbol británico, y llegó a ser capitán de ambos clubes."
+    },
+    {
+      "theme": "Era moderna",
+      "level": 3,
+      "q": "¿Qué entrenador protagonizó con el West Brom la 'Gran Evasión' de la Premier League 2004-05?",
+      "options": ["Gary Megson", "Tony Mowbray", "Bryan Robson", "Roy Hodgson"],
+      "answer": 2,
+      "fact": "Bryan Robson entrenaba al Albion en 2004-05 cuando el equipo se salvó en la última jornada al vencer 2-0 al Portsmouth en The Hawthorns, una remontada conocida como la Gran Evasión."
+    },
+    {
+      "theme": "Récords y orígenes",
+      "level": 3,
+      "q": "¿A qué club venció el Albion por 12-0 el 4 de abril de 1892, récord de victoria en la primera división inglesa?",
+      "options": ["Darwen", "Blackburn Rovers", "Burnley", "Notts County"],
+      "answer": 0,
+      "fact": "El Albion venció 12-0 al Darwen en un partido de la First Division el 4 de abril de 1892, todavía récord compartido de mayor victoria en la historia de la primera división inglesa."
+    },
+    {
+      "theme": "Era moderna",
+      "level": 3,
+      "q": "¿Cuál es el mejor puesto del West Bromwich Albion en la Premier League?",
+      "options": ["6.º", "7.º", "8.º", "9.º"],
+      "answer": 2,
+      "fact": "El mejor puesto del Albion en la Premier League es el octavo, conseguido con Steve Clarke en 2012-13."
+    },
+    {
+      "theme": "Identidad del club",
+      "level": 1,
+      "q": "¿Qué ave aparece en el escudo del West Bromwich Albion?",
+      "options": ["Un zorzal", "Un águila", "Un petirrojo", "Una gaviota"],
+      "answer": 0,
+      "fact": "El ave del escudo del Albion es un zorzal (throstle en inglés). Por eso al club también se le llama los Throstles."
+    },
+    {
+      "theme": "Afición y rivalidad",
+      "level": 1,
+      "q": "¿Contra qué rival local juega el West Bromwich Albion el derbi del Black Country?",
+      "options": ["Wolverhampton Wanderers", "Aston Villa", "Birmingham City", "Coventry City"],
+      "answer": 0,
+      "fact": "El West Brom y los Wolves son los dos grandes clubes del Black Country, así que sus enfrentamientos se llaman el derbi del Black Country."
+    },
+    {
+      "theme": "Era moderna",
+      "level": 1,
+      "q": "¿Qué exentrenador del West Brom dirigió después a Inglaterra?",
+      "options": ["Tony Mowbray", "Gary Megson", "Roy Hodgson", "Bryan Robson"],
+      "answer": 2,
+      "fact": "Roy Hodgson entrenó al West Brom desde febrero de 2011 hasta mayo de 2012. Fue nombrado seleccionador de Inglaterra en mayo de 2012."
+    },
+    {
+      "theme": "Gloria en las copas",
+      "level": 1,
+      "q": "¿Cuántas Copas de la Liga ha ganado el West Bromwich Albion?",
+      "options": ["Ninguna", "Una", "Dos", "Tres"],
+      "answer": 1,
+      "fact": "El West Brom ganó la Copa de la Liga en 1966 al vencer al West Ham United por 5-3 en el global en una eliminatoria a doble partido. Es su única Copa de la Liga."
+    },
+    {
+      "theme": "Leyendas",
+      "level": 1,
+      "q": "¿Qué delantero del West Bromwich Albion era apodado 'El Rey'?",
+      "options": ["Jeff Astle", "Ronnie Allen", "Tony Brown", "Cyrille Regis"],
+      "answer": 0,
+      "fact": "Jeff Astle era conocido como 'El Rey' entre los aficionados del Albion. Marcó el gol de la victoria en la final de la FA Cup de 1968 y 174 goles con el club."
+    },
+    {
+      "theme": "Leyendas",
+      "level": 1,
+      "q": "¿De qué club fichó el West Bromwich Albion a Jeff Astle en 1964?",
+      "options": ["Port Vale", "Walsall", "Shrewsbury Town", "Notts County"],
+      "answer": 3,
+      "fact": "Jeff Astle llegó al West Brom desde el Notts County en 1964 por 25.000 libras. Marcó en su debut contra el Liverpool."
+    },
+    {
+      "theme": "Gloria en las copas",
+      "level": 1,
+      "q": "¿En qué año ganó el West Bromwich Albion la FA Cup por última vez?",
+      "options": ["1954", "1966", "1968", "1978"],
+      "answer": 2,
+      "fact": "El Albion ganó la FA Cup por quinta vez en 1968, al vencer 1-0 al Everton en Wembley con un gol de Jeff Astle en la prórroga."
+    },
+    {
+      "theme": "Era moderna",
+      "level": 2,
+      "q": "¿Qué entrenador llevó al West Bromwich Albion a ascender a la Premier League en 2002?",
+      "options": ["Brian Little", "Denis Smith", "Gary Megson", "Alan Buckley"],
+      "answer": 2,
+      "fact": "Gary Megson se hizo cargo del equipo en 2000 y llevó al Albion al segundo puesto de la First Division en 2001-02. Eso metió al club en la Premier League por primera vez."
+    },
+    {
+      "theme": "Era moderna",
+      "level": 2,
+      "q": "¿De qué club fichó el West Bromwich Albion a Peter Odemwingie en 2010?",
+      "options": ["Lokomotiv de Moscú", "Dinamo de Moscú", "CSKA de Moscú", "Zenit de San Petersburgo"],
+      "answer": 0,
+      "fact": "Peter Odemwingie llegó al Albion desde el Lokomotiv de Moscú en agosto de 2010. Marcó 15 goles en la Premier League en su primera temporada."
+    },
+    {
+      "theme": "Era moderna",
+      "level": 2,
+      "q": "¿A qué club vendió el West Bromwich Albion a Saido Berahino en 2017?",
+      "options": ["Crystal Palace", "Stoke City", "Watford", "West Ham United"],
+      "answer": 1,
+      "fact": "Saido Berahino fichó por el Stoke City procedente del West Brom en enero de 2017. Había salido de la cantera del Albion y había marcado goles decisivos contra los rivales locales."
+    },
+    {
+      "theme": "Leyendas",
+      "level": 2,
+      "q": "¿De qué club fichó el West Bromwich Albion al portero Ben Foster en 2011?",
+      "options": ["Manchester United", "Walsall", "Wolverhampton Wanderers", "Birmingham City"],
+      "answer": 3,
+      "fact": "Ben Foster llegó al West Brom desde el Birmingham City en 2011, primero cedido y después en propiedad. Antes había estado en el Manchester United."
+    },
+    {
+      "theme": "Era moderna",
+      "level": 2,
+      "q": "¿De qué club recibió el West Bromwich Albion a Romelu Lukaku cedido en 2012?",
+      "options": ["Chelsea", "Anderlecht", "Liverpool", "Arsenal"],
+      "answer": 0,
+      "fact": "Romelu Lukaku pasó la temporada 2012-13 cedido en el West Brom por el Chelsea. Marcó 17 goles en la Premier League, récord para un adolescente en la categoría."
+    },
+    {
+      "theme": "Era moderna",
+      "level": 2,
+      "q": "¿Qué entrenador llevó al West Bromwich Albion al título del Championship en 2007-08?",
+      "options": ["Gary Megson", "Roberto Di Matteo", "Tony Mowbray", "Bryan Robson"],
+      "answer": 2,
+      "fact": "Tony Mowbray llevó al Albion al título del Championship en 2007-08. Esa temporada también alcanzaron la semifinal de la FA Cup, donde perdieron contra el Portsmouth."
+    },
+    {
+      "theme": "Era moderna",
+      "level": 2,
+      "q": "¿Qué club venció al West Bromwich Albion en la final del play-off del Championship de 2007?",
+      "options": ["Leeds United", "Derby County", "Southampton", "Wolverhampton Wanderers"],
+      "answer": 1,
+      "fact": "El Derby County venció 1-0 al West Brom en Wembley en la final del play-off del Championship de 2007. El Albion ganó el título la temporada siguiente."
+    },
+    {
+      "theme": "Era moderna",
+      "level": 2,
+      "q": "¿A qué club venció el West Bromwich Albion por 3-0 en la final del play-off de la Segunda División de 1993?",
+      "options": ["Port Vale", "Stockport County", "Bolton Wanderers", "Brentford"],
+      "answer": 0,
+      "fact": "El West Brom venció 3-0 al Port Vale en Wembley en la final del play-off de la Segunda División de 1993 y volvió a la segunda categoría. Ossie Ardiles era el entrenador."
+    },
+    {
+      "theme": "Era moderna",
+      "level": 2,
+      "q": "¿Qué entrenador llevó al West Bromwich Albion a ascender por los play-offs en 1993?",
+      "options": ["Ron Atkinson", "Bobby Gould", "Brian Talbot", "Ossie Ardiles"],
+      "answer": 3,
+      "fact": "Ossie Ardiles entrenó al Albion en 1992-93 y lo llevó a ganar la final del play-off de la Segunda División contra el Port Vale. Ese verano se fue al Tottenham Hotspur."
+    },
+    {
+      "theme": "Leyendas",
+      "level": 2,
+      "q": "¿De qué club fichó el West Bromwich Albion a Laurie Cunningham en 1977?",
+      "options": ["Leyton Orient", "Cambridge United", "Queens Park Rangers", "Aston Villa"],
+      "answer": 0,
+      "fact": "Laurie Cunningham llegó al West Brom desde el Leyton Orient en 1977. Se convirtió en uno de los extremos más emocionantes del club y después fichó por el Real Madrid."
+    },
+    {
+      "theme": "Leyendas",
+      "level": 2,
+      "q": "¿De qué club no profesional fichó el West Bromwich Albion a Cyrille Regis en 1977?",
+      "options": ["Woking", "Enfield", "Hayes", "Altrincham"],
+      "answer": 2,
+      "fact": "Cyrille Regis llegó al West Brom desde el Hayes en 1977 por 5.000 libras. Marcó 112 goles con el Albion y jugó cinco partidos con Inglaterra."
+    },
+    {
+      "theme": "Leyendas",
+      "level": 2,
+      "q": "¿A qué club vendió el West Bromwich Albion a Laurie Cunningham en 1979?",
+      "options": ["Barcelona", "Tottenham Hotspur", "Atlético de Madrid", "Real Madrid"],
+      "answer": 3,
+      "fact": "Laurie Cunningham fichó por el Real Madrid procedente del West Brom en 1979. Fue uno de los primeros jugadores británicos en firmar por el gigante español."
+    },
+    {
+      "theme": "Leyendas",
+      "level": 3,
+      "q": "¿De qué club fichó el West Bromwich Albion a Brendon Batson en 1978?",
+      "options": ["Leyton Orient", "Cambridge United", "Coventry City", "Northampton Town"],
+      "answer": 1,
+      "fact": "Brendon Batson llegó al Albion desde el Cambridge United en 1978. Junto a Laurie Cunningham y Cyrille Regis formó las famosas 'Tres Grados'."
+    },
+    {
+      "theme": "Era moderna",
+      "level": 3,
+      "q": "¿De qué club fichó el West Bromwich Albion a Darren Fletcher en 2015?",
+      "options": ["Manchester United", "West Ham United", "Stoke City", "Sunderland"],
+      "answer": 0,
+      "fact": "Darren Fletcher llegó al West Brom desde el Manchester United en febrero de 2015. Más tarde fue capitán del club en The Hawthorns."
+    },
+    {
+      "theme": "Copas y Europa",
+      "level": 3,
+      "q": "¿Quién era el entrenador del West Bromwich Albion durante su camino a los cuartos de final de la Copa de la UEFA 1978-79?",
+      "options": ["Johnny Giles", "Ronnie Allen", "Ron Atkinson", "Don Howe"],
+      "answer": 2,
+      "fact": "Ron Atkinson entrenó al Albion entre 1978 y 1981. Su equipo llegó a los cuartos de final de la Copa de la UEFA en 1978-79, eliminando por el camino a Galatasaray, Sporting de Braga y Valencia."
+    },
+    {
+      "theme": "Era moderna",
+      "level": 3,
+      "q": "¿De qué club fichó el West Bromwich Albion a Nacer Chadli en 2016?",
+      "options": ["Mónaco", "Anderlecht", "Ajax", "Tottenham Hotspur"],
+      "answer": 3,
+      "fact": "Nacer Chadli llegó al West Brom desde el Tottenham Hotspur en agosto de 2016 por un récord del club de 13 millones de libras. Marcó cinco goles en su primera temporada."
+    },
+    {
+      "theme": "Era moderna",
+      "level": 3,
+      "q": "¿De qué club fichó el West Bromwich Albion a Salomón Rondón en 2015?",
+      "options": ["Rubin Kazan", "West Ham United", "Zenit de San Petersburgo", "Málaga"],
+      "answer": 2,
+      "fact": "Salomón Rondón llegó al West Brom desde el Zenit de San Petersburgo en agosto de 2015 por un récord del club de 12 millones de libras. Marcó 30 goles en tres temporadas."
+    },
+    {
+      "theme": "Era moderna",
+      "level": 3,
+      "q": "¿De qué club recibió el West Bromwich Albion a Grzegorz Krychowiak cedido en 2017?",
+      "options": ["Paris Saint-Germain", "Sevilla", "Lokomotiv de Moscú", "Leicester City"],
+      "answer": 0,
+      "fact": "Grzegorz Krychowiak pasó la temporada 2017-18 cedido en el West Brom por el Paris Saint-Germain. El Albion descendió esa temporada."
+    },
+    {
+      "theme": "Era moderna",
+      "level": 3,
+      "q": "¿De qué club fichó el West Bromwich Albion a Jay Rodriguez en 2017?",
+      "options": ["Burnley", "Southampton", "Queens Park Rangers", "Blackburn Rovers"],
+      "answer": 1,
+      "fact": "Jay Rodriguez llegó al West Brom desde el Southampton en julio de 2017. Marcó el gol que dio al Albion una famosa victoria en Old Trafford en 2018."
+    },
+    {
+      "theme": "Era moderna",
+      "level": 3,
+      "q": "¿De qué club recibió el West Bromwich Albion a Matheus Pereira cedido en 2019?",
+      "options": ["Benfica", "Oporto", "Braga", "Sporting CP"],
+      "answer": 3,
+      "fact": "Matheus Pereira llegó cedido al Albion desde el Sporting CP en 2019 y firmó en propiedad en 2020. Fue un jugador clave en la temporada del ascenso de 2019-20."
+    },
+    {
+      "theme": "Era moderna",
+      "level": 3,
+      "q": "¿Qué entrenador llevó al West Bromwich Albion a ascender a la Premier League en 2020?",
+      "options": ["Darren Moore", "Valérien Ismaël", "Slaven Bilić", "Sam Allardyce"],
+      "answer": 2,
+      "fact": "Slaven Bilić se hizo cargo del equipo en junio de 2019 y llevó al Albion al segundo puesto del Championship en 2019-20. Fue despedido en diciembre de 2020."
+    },
+    {
+      "theme": "Récords y orígenes",
+      "level": 3,
+      "q": "¿Cuántos goles marcó Romelu Lukaku en la Premier League cedido en el West Bromwich Albion en 2012-13?",
+      "options": ["13", "17", "15", "19"],
+      "answer": 1,
+      "fact": "Romelu Lukaku marcó 17 goles en la Premier League con el Albion en 2012-13. Igualó el récord de más goles de un adolescente en una temporada de la Premier League."
+    }
+  ]
+}

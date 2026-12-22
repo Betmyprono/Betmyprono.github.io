@@ -1,0 +1,429 @@
+{
+  "id": "moorside-rangers",
+  "questions": [
+    {
+      "theme": "Identidad del club",
+      "level": 1,
+      "q": "¿En qué localidad tiene su sede el Moorside Rangers FC?",
+      "options": ["Swinton, Salford", "Bolton", "Wigan", "Stockport"],
+      "answer": 0,
+      "fact": "El Moorside Rangers tiene su sede en Swinton, en Salford, Gran Mánchester. La sede principal y el club social están en Victoria Lane, en Swinton."
+    },
+    {
+      "theme": "Identidad del club",
+      "level": 1,
+      "q": "¿En qué año se fundó el Moorside Rangers FC?",
+      "options": ["1966", "1976", "1986", "1996"],
+      "answer": 1,
+      "fact": "El Moorside Rangers se fundó en 1976 y el club todavía usa 'Established 1976' en su web."
+    },
+    {
+      "theme": "Identidad del club",
+      "level": 1,
+      "q": "¿Qué colores visten los equipos del Moorside Rangers?",
+      "options": ["Azul y blanco", "Rojo y blanco", "Granate y azul claro", "Amarillo y verde"],
+      "answer": 0,
+      "fact": "Los equipos del Moorside Rangers aparecen en las fotos con camisetas a rayas azules y blancas, y todos los equipos juveniles usan equipaciones azules y blancas."
+    },
+    {
+      "theme": "Identidad del club",
+      "level": 2,
+      "q": "¿Dónde están la sede principal y el club social?",
+      "options": ["Beechfarm Playing Fields, Victoria Lane", "Agecroft Road, Pendlebury", "Moorside High School", "Ambrose High School"],
+      "answer": 0,
+      "fact": "Beechfarm Playing Fields, en Victoria Lane, Swinton (M27 9LS), es la sede principal del club. Tiene el club social, campos de hierba y el Moorside Rangers Astro."
+    },
+    {
+      "theme": "Identidad del club",
+      "level": 2,
+      "q": "¿Cuál de estos es uno de los valores fundamentales del club?",
+      "options": ["Respeto", "Descenso", "Precio de los traspasos", "VAR"],
+      "answer": 0,
+      "fact": "El club enumera seis valores fundamentales: Respeto, Esfuerzo y Trabajo duro, Mentalidad de Crecimiento, Inclusión, Orgullo y Diversión."
+    },
+    {
+      "theme": "Identidad del club",
+      "level": 3,
+      "q": "¿Cuál es la visión a largo plazo declarada del Moorside Rangers?",
+      "options": ["Inspirar orgullo, pasión y participación en el fútbol en todos los niveles", "Ganar la Premier League en cinco años", "Convertirse en un club profesional con academia", "Mudarse a un nuevo estadio de 20.000 asientos"],
+      "answer": 0,
+      "fact": "La visión del club es inspirar orgullo, pasión y participación en el fútbol en todos los niveles y desarrollar a los jugadores dentro y fuera del campo."
+    },
+    {
+      "theme": "Fundación",
+      "level": 1,
+      "q": "¿Quién fundó el Moorside Rangers en 1976?",
+      "options": ["Brian Elsey", "Bill Shankly", "Darren Kay", "John Borg"],
+      "answer": 0,
+      "fact": "Brian Elsey fundó el Moorside Rangers en 1976. El Manchester Evening News informó después de que también recibió un premio Unsung Hero in Sport."
+    },
+    {
+      "theme": "Fundación",
+      "level": 3,
+      "q": "¿Cuántos jugadores y equipos tenía el nuevo club en 1976?",
+      "options": ["36 jugadores y dos equipos, sub-11 y sub-12", "100 jugadores y cinco equipos", "11 jugadores y un equipo", "60 jugadores y cuatro equipos"],
+      "answer": 0,
+      "fact": "En 1976 el club contaba con 36 jugadores y formó dos equipos, sub-11 y sub-12. Desde ese pequeño inicio creció hasta ser uno de los clubes de fútbol base más grandes de Mánchester."
+    },
+    {
+      "theme": "Fundación",
+      "level": 2,
+      "q": "¿Qué premio recibió el fundador Brian Elsey por su trabajo en el fútbol base?",
+      "options": ["Unsung Hero in Sport", "BBC Sports Personality of the Year", "Medalla de campeón de la FA Cup", "Bota de Oro de la Premier League"],
+      "answer": 0,
+      "fact": "El premio Unsung Hero in Sport fue para Brian Elsey, que fundó el Moorside Rangers en 1976 y también ayudó a gestionar la City of Salford Soccer League."
+    },
+    {
+      "theme": "Fundación",
+      "level": 2,
+      "q": "En 2012, ¿qué doble premio ganó el Moorside Rangers en los Greater Manchester Sports Awards?",
+      "options": ["Club del Año y Voluntario del Año para el entrenador Ian Clarke", "Equipo del Año y Entrenador del Año", "Club del Año y Árbitro del Año", "Voluntario del Año y Jugador del Año"],
+      "answer": 0,
+      "fact": "En noviembre de 2012 el club fue nombrado Club del Año en los Greater Manchester Sports Awards, y el entrenador Ian Clarke fue elegido Voluntario del Año."
+    },
+    {
+      "theme": "Fundación",
+      "level": 3,
+      "q": "En 2009, ¿qué estatus renovó la FA para el Moorside Rangers?",
+      "options": ["FA Charter Standard Community Club", "FA Charter Standard Professional Club", "EFL Family Club", "Academia Categoría Uno"],
+      "answer": 0,
+      "fact": "En 2009 la FA renovó el estatus de FA Charter Standard Community Club del Moorside. En aquel momento solo 339 clubes del país de unos 4.000 lo habían conseguido."
+    },
+    {
+      "theme": "Fundación",
+      "level": 2,
+      "q": "¿Qué acreditación de la FA dice el club que ha logrado, el mayor reconocimiento de la Football Association?",
+      "options": ["Acreditación de 3 estrellas", "Acreditación de 1 estrella", "Acreditación de 5 estrellas", "Estatus de Academia Oro"],
+      "answer": 0,
+      "fact": "El Moorside Rangers afirma ser uno de los pocos clubes que han logrado la acreditación de 3 estrellas, el mayor reconocimiento de la Football Association."
+    },
+    {
+      "theme": "Fútbol base y equipos",
+      "level": 1,
+      "q": "¿Cuántos equipos dice el club que tiene?",
+      "options": ["Más de 35", "Exactamente 5", "Exactamente 10", "Exactamente 15"],
+      "answer": 0,
+      "fact": "El club dice tener más de 35 equipos, desde su Foundation Group para los más pequeños hasta el fútbol de categoría abierta."
+    },
+    {
+      "theme": "Fútbol base y equipos",
+      "level": 1,
+      "q": "¿Cómo se llama el grupo del club para sus jugadores más pequeños, de 4 a 6 años?",
+      "options": ["Foundation Group", "Academia", "Development Squad", "Rangers Juniors"],
+      "answer": 0,
+      "fact": "El Foundation Group es donde los niños de 4 a 6 años dan sus primeros pasos en el fútbol en el Moorside Rangers."
+    },
+    {
+      "theme": "Fútbol base y equipos",
+      "level": 1,
+      "q": "¿Qué día funciona el Foundation Group?",
+      "options": ["Los sábados por la mañana", "Los domingos por la tarde", "Los miércoles por la tarde", "Los viernes por la noche"],
+      "answer": 0,
+      "fact": "El Foundation Group funciona todos los sábados de 10:00 a 11:00. No hace falta inscribirse antes; las familias pueden presentarse directamente."
+    },
+    {
+      "theme": "Fútbol base y equipos",
+      "level": 3,
+      "q": "¿A dónde se traslada el Foundation Group en invierno?",
+      "options": ["Al pabellón deportivo del Moorside High School", "Al club social de Beechfarm", "A los vestuarios de Agecroft", "Al gimnasio del Ambrose High School"],
+      "answer": 0,
+      "fact": "De marzo a noviembre el Foundation Group juega al aire libre en el Moorside Rangers Astro de Beechfarm. En invierno se traslada al pabellón deportivo del Moorside High School."
+    },
+    {
+      "theme": "Fútbol base y equipos",
+      "level": 2,
+      "q": "¿Cuánto cuesta una sesión del Foundation Group?",
+      "options": ["3 libras por sesión", "10 libras por sesión", "25 libras al mes", "Es gratis"],
+      "answer": 0,
+      "fact": "El Foundation Group cuesta 3 libras por sesión y se paga sesión a sesión. No hay cuotas iniciales ni suscripción mensual."
+    },
+    {
+      "theme": "Fútbol base y equipos",
+      "level": 1,
+      "q": "¿En qué liga disputan sus primeros partidos de liga los equipos sub-7 del club?",
+      "options": ["Salford and District League", "Premier League", "National League", "Champions League"],
+      "answer": 0,
+      "fact": "Los equipos sub-7 juegan sus primeros partidos de liga en formato 3 contra 3 en la Salford and District League, con el foco puesto en disfrutar y trabajar en equipo."
+    },
+    {
+      "theme": "Fútbol base y equipos",
+      "level": 2,
+      "q": "¿En qué liga juegan los equipos femeninos del Moorside Rangers?",
+      "options": ["Bolton & Bury Girls Football League", "Women's Super League", "Manchester League", "Salford and District League"],
+      "answer": 0,
+      "fact": "Los equipos femeninos del club juegan los domingos en la Bolton & Bury Girls Football League."
+    },
+    {
+      "theme": "Fútbol base y equipos",
+      "level": 3,
+      "q": "¿Qué equipos forman la categoría abierta del club?",
+      "options": ["Sub-21, sub-23 y primer equipo", "Solo sub-17 y sub-18", "Solo filial y veteranos", "Sub-16, sub-18 y sub-23"],
+      "answer": 0,
+      "fact": "La categoría abierta del Moorside Rangers tiene equipos sub-21, sub-23 y primer equipo, y ofrece a los jóvenes una vía hacia el fútbol masculino."
+    },
+    {
+      "theme": "Fútbol base y equipos",
+      "level": 3,
+      "q": "¿Con qué frecuencia funciona el programa de fútbol para personas con síndrome de Down del club?",
+      "options": ["Un domingo sí y otro no", "Todos los días", "Una vez al mes", "Todos los lunes por la noche"],
+      "answer": 0,
+      "fact": "Las sesiones se celebran un domingo sí y otro no en el campo de césped artificial de Beechfarm Playing Fields, con dos grupos: de 10 a 11 para jugadores mayores y de 11 a 12 para los más jóvenes."
+    },
+    {
+      "theme": "Fútbol base y equipos",
+      "level": 3,
+      "q": "¿Cuál es la cuota mensual para un primer hijo en los equipos juveniles del club?",
+      "options": ["25 libras", "10 libras", "5 libras", "50 libras"],
+      "answer": 0,
+      "fact": "Las cuotas juveniles son de 25 libras al mes para un primer hijo, 10 libras para un segundo hijo y 5 libras para cada hijo adicional."
+    },
+    {
+      "theme": "Campos y días de partido",
+      "level": 1,
+      "q": "¿Cuál es el código postal de Beechfarm Playing Fields, la sede principal del club?",
+      "options": ["M27 9LS", "M27 0AP", "M27 8SW", "M27 9QP"],
+      "answer": 0,
+      "fact": "Beechfarm Playing Fields está en Victoria Lane, Swinton, con código postal M27 9LS. Hay aparcamiento cerca del club social por Victoria Lane."
+    },
+    {
+      "theme": "Campos y días de partido",
+      "level": 1,
+      "q": "¿Dónde juegan los equipos de categoría abierta del Moorside Rangers?",
+      "options": ["Agecroft Road, Pendlebury", "Beechfarm Playing Fields", "Moorside High School", "Ambrose High School"],
+      "answer": 0,
+      "fact": "El sub-23 y el primer equipo juegan en Agecroft Road, Pendlebury, código postal M27 8SW."
+    },
+    {
+      "theme": "Campos y días de partido",
+      "level": 2,
+      "q": "¿Qué dos colegios utilizan los equipos del Moorside Rangers?",
+      "options": ["Moorside High School y Ambrose High School", "Walkden High School y Moorside High School", "Ambrose High School y Salford City Academy", "Moorside High School y Buile Hill Academy"],
+      "answer": 0,
+      "fact": "El Moorside High School acoge a los equipos sub-9 y sub-10, y el Ambrose High School a los sub-14 y sub-21."
+    },
+    {
+      "theme": "Campos y días de partido",
+      "level": 1,
+      "q": "¿En qué campos de partido pueden comprar comida y bebida los visitantes?",
+      "options": ["Beechfarm y Agecroft", "Moorside High School y Ambrose High School", "En todos los campos", "En ninguno"],
+      "answer": 0,
+      "fact": "Los clubes sociales de Beechfarm y Agecroft abren los sábados y sirven bebidas frías y calientes y aperitivos. En los colegios no hay refrescos, así que los visitantes llevan los suyos."
+    },
+    {
+      "theme": "Campos y días de partido",
+      "level": 3,
+      "q": "¿Qué calles sugiere el club para aparcar de rebote cerca de Beechfarm?",
+      "options": ["Shelley Road o Browning Road", "Penny Lane o Abbey Road", "Deans Road o Ash Drive", "Victoria Lane o Agecroft Road"],
+      "answer": 0,
+      "fact": "Si los aparcamientos del club social y del club de bolos están llenos, el club indica a los visitantes Shelley Road o Browning Road y les pide que no bloqueen accesos ni entradas de coches."
+    },
+    {
+      "theme": "Campos y días de partido",
+      "level": 1,
+      "q": "¿Cuál de estos NO es un campo de partido del Moorside Rangers?",
+      "options": ["Old Trafford", "Beechfarm Playing Fields", "Agecroft Road", "Ambrose High School"],
+      "answer": 0,
+      "fact": "La página de días de partido del club enumera Beechfarm Playing Fields, Moorside High School, Ambrose High School y Agecroft Road como sus campos."
+    },
+    {
+      "theme": "Lancashire & Cheshire AFL",
+      "level": 2,
+      "q": "¿En qué liga de los sábados jugaba el Moorside Rangers antes de unirse a la Manchester League en 2018?",
+      "options": ["Lancashire & Cheshire AFL", "North West Counties League", "Northern Premier League", "The Football League"],
+      "answer": 0,
+      "fact": "El Moorside Rangers jugaba en la Lancashire & Cheshire AFL antes de marcharse a la Manchester League para la temporada 2018-19."
+    },
+    {
+      "theme": "Lancashire & Cheshire AFL",
+      "level": 2,
+      "q": "En 2012-13, ¿qué premio dio la Manchester FA al Moorside Rangers?",
+      "options": ["Charter Standard Community Club of the Year", "Campeón de la Copa del Condado", "Árbitro del Año", "Club de la Década"],
+      "answer": 0,
+      "fact": "En 2012-13 la Manchester FA distinguió al Moorside Rangers como el Charter Standard Community Club of the Year más destacado."
+    },
+    {
+      "theme": "Lancashire & Cheshire AFL",
+      "level": 2,
+      "q": "En 2013-14, ¿qué división de la Lancashire & Cheshire AFL ganó el Moorside Rangers?",
+      "options": ["Division D", "Premier Division", "Division A", "Division C"],
+      "answer": 0,
+      "fact": "El Moorside Rangers ganó la Division D en 2013-14, con el Bury Amateur como subcampeón."
+    },
+    {
+      "theme": "Lancashire & Cheshire AFL",
+      "level": 2,
+      "q": "En 2014-15, ¿qué dirigente del Moorside Rangers fue nombrado Secretario del Club del Año en la Lancashire & Cheshire AFL?",
+      "options": ["Darren Kay", "Brian Elsey", "Ian Clarke", "Ged Morley"],
+      "answer": 0,
+      "fact": "El premio al Secretario del Club del Año fue para Darren Kay, del Moorside Rangers, en 2014-15. Darren Kay es ahora el presidente del club."
+    },
+    {
+      "theme": "Lancashire & Cheshire AFL",
+      "level": 3,
+      "q": "En 2016-17, ¿qué ganó el primer equipo del Moorside Rangers?",
+      "options": ["El título de la First Division", "El título de la Premier Division", "La Rhodes Cup", "La Division D"],
+      "answer": 0,
+      "fact": "En 2016-17 el primer equipo del Moorside Rangers ganó la First Division. El filial logró el doblete de Division C y Hellawell Shield, y el club ganó el Fair Play Trophy."
+    },
+    {
+      "theme": "Lancashire & Cheshire AFL",
+      "level": 3,
+      "q": "En 2017-18, ¿de qué división se proclamó campeón el Moorside Rangers?",
+      "options": ["Premier Division", "First Division", "Second Division", "Third Division"],
+      "answer": 0,
+      "fact": "El Moorside Rangers se proclamó campeón de la Premier Division en 2017-18, pero se quedó sin doblete al perder la final de la Rhodes Cup contra el High Lane en el campo del Salford City."
+    },
+    {
+      "theme": "Lancashire & Cheshire AFL",
+      "level": 3,
+      "q": "¿Qué club venció al Moorside Rangers en la final de la Rhodes Cup de 2017-18?",
+      "options": ["High Lane", "Mellor", "Whalley Range", "Rochdalians"],
+      "answer": 0,
+      "fact": "El High Lane venció al Moorside Rangers en la final de la Rhodes Cup de 2017-18, jugada en el campo del Salford City, después de que el Moorside hubiera ganado el título de la Premier Division."
+    },
+    {
+      "theme": "Manchester League",
+      "level": 1,
+      "q": "¿En qué liga juega ahora el primer equipo del Moorside Rangers?",
+      "options": ["Premier Division de la Manchester Football League", "La Premier League", "North West Counties League", "Salford and District League"],
+      "answer": 0,
+      "fact": "El primer equipo compite en la Premier Division de la Manchester Football League, con el club aspira a llegar al fútbol semiprofesional."
+    },
+    {
+      "theme": "Manchester League",
+      "level": 1,
+      "q": "¿En qué año se unió el Moorside Rangers a la Manchester League?",
+      "options": ["2018", "2008", "1998", "2024"],
+      "answer": 0,
+      "fact": "El Moorside Rangers se unió a la Manchester League para la temporada 2018-19 tras dejar la Lancashire & Cheshire AFL."
+    },
+    {
+      "theme": "Manchester League",
+      "level": 1,
+      "q": "¿Qué le pasó al Moorside Rangers en su primera temporada en la Manchester League, 2018-19?",
+      "options": ["Ascendió a Division One", "Descendió", "Ganó la FA Cup", "Se retiró de la liga"],
+      "answer": 0,
+      "fact": "El Moorside Rangers se unió a la Manchester League en 2018-19 y logró el ascenso a Division One en su primera temporada."
+    },
+    {
+      "theme": "Manchester League",
+      "level": 2,
+      "q": "En 2021-22, el Moorside Rangers ganó la Division One de la Manchester League. ¿Cómo se llevó el título?",
+      "options": ["Por diferencia de goles", "Por penaltis", "Tras un play-off", "Le dieron el título sin jugar"],
+      "answer": 0,
+      "fact": "El Moorside Rangers ganó la Division One en 2021-22 por diferencia de goles, con 11 victorias, 6 empates y 3 derrotas en 20 partidos, 54 goles a favor y 39 puntos."
+    },
+    {
+      "theme": "Manchester League",
+      "level": 3,
+      "q": "¿Qué pasó con las temporadas 2019-20 y 2020-21 de la Manchester League?",
+      "options": ["Ambas se abandonaron", "El Moorside Rangers ganó las dos", "El Moorside Rangers no se inscribió", "Se sustituyeron solo por competiciones de copa"],
+      "answer": 0,
+      "fact": "Las temporadas 2019-20 y 2020-21 se abandonaron. El Moorside Rangers había jugado 18 partidos de liga en 2019-20 y 6 en 2020-21 antes de que se detuvieran."
+    },
+    {
+      "theme": "Manchester League",
+      "level": 2,
+      "q": "¿En qué posición terminó el Moorside Rangers en su primera temporada en la Premier Division de la Manchester League, 2022-23?",
+      "options": ["10.º de 16", "1.º de 16", "16.º de 16", "2.º de 16"],
+      "answer": 0,
+      "fact": "En 2022-23, su primera temporada en la Premier Division, el Moorside Rangers terminó 10.º de 16 con 10 victorias, 6 empates y 14 derrotas."
+    },
+    {
+      "theme": "Manchester League",
+      "level": 3,
+      "q": "En 2023-24, el Moorside Rangers fue subcampeón de la Premier Division de la Manchester League. ¿Cuántos goles marcó en 28 partidos?",
+      "options": ["67", "45", "50", "34"],
+      "answer": 0,
+      "fact": "El Moorside Rangers marcó 67 goles y encajó 50 en 28 partidos de liga en 2023-24, con 15 victorias, 6 empates y 7 derrotas para 51 puntos."
+    },
+    {
+      "theme": "Manchester League",
+      "level": 3,
+      "q": "En 2023-24, ¿cómo se le escapó al Moorside Rangers el título de la Premier Division?",
+      "options": ["Por diferencia de goles", "Por tres puntos", "En un play-off", "No fue subcampeón"],
+      "answer": 0,
+      "fact": "El Moorside Rangers terminó subcampeón de la Premier Division de la Manchester League 2023-24 por diferencia de goles, tras ganar 15 de sus 28 partidos de liga."
+    },
+    {
+      "theme": "Manchester League",
+      "level": 3,
+      "q": "¿En qué posición terminó el Moorside Rangers en la Premier Division de la Manchester League en 2024-25 y 2025-26?",
+      "options": ["7.º las dos veces", "1.º las dos veces", "10.º las dos veces", "16.º las dos veces"],
+      "answer": 0,
+      "fact": "El Moorside Rangers terminó 7.º de 16 en 2024-25 con 40 puntos, y 7.º de 16 otra vez en 2025-26 con 44 puntos tras una bonificación de dos puntos."
+    },
+    {
+      "theme": "Personas y funciones",
+      "level": 2,
+      "q": "¿Quién es el entrenador del primer equipo del Moorside Rangers en el momento de escribir esto?",
+      "options": ["John Borg", "Zeke Mellor", "Steve Holland", "Darren Kay"],
+      "answer": 0,
+      "fact": "John Borg es el entrenador del primer equipo en la página de categoría abierta del club, con Zeke Mellor y Joe Perry también en el cuerpo técnico del primer equipo."
+    },
+    {
+      "theme": "Personas y funciones",
+      "level": 2,
+      "q": "¿Qué cargo ocupa Darren Kay en el Moorside Rangers?",
+      "options": ["Presidente del club", "Secretario del club", "Tesorero del club", "Coordinador de fútbol femenino"],
+      "answer": 0,
+      "fact": "Darren Kay es el presidente del club. También fue nombrado Secretario del Club del Año de la Lancashire & Cheshire AFL en 2014-15."
+    },
+    {
+      "theme": "Personas y funciones",
+      "level": 2,
+      "q": "¿Qué cargo ocupa Dan Flynn en el Moorside Rangers?",
+      "options": ["Secretario del club", "Presidente del club", "Tesorero del club", "Jefe de mantenimiento"],
+      "answer": 0,
+      "fact": "Dan Flynn es el secretario del club y también entrena al equipo sub-21, con Munetsi Mbano como ayudante."
+    },
+    {
+      "theme": "Personas y funciones",
+      "level": 2,
+      "q": "¿Quién es el tesorero del Moorside Rangers?",
+      "options": ["Ged Morley", "Ged Murphy", "Dan Flynn", "Craig Parry"],
+      "answer": 0,
+      "fact": "Ged Morley es el tesorero del club. Las cuotas mensuales que entregan los entrenadores se envían a Ged con el desglose jugador por jugador."
+    },
+    {
+      "theme": "Personas y funciones",
+      "level": 3,
+      "q": "¿Quién es el coordinador de fútbol femenino del club?",
+      "options": ["Louis Briggs", "Craig Parry", "Richard Brown", "Emma Mulroy"],
+      "answer": 0,
+      "fact": "Louis Briggs es el coordinador de fútbol femenino y también entrena al equipo sub-12 Green."
+    },
+    {
+      "theme": "Personas y funciones",
+      "level": 3,
+      "q": "¿Quién es el responsable de desarrollo juvenil del club?",
+      "options": ["Craig Parry", "Darren Kay", "Ged Morley", "Louis Briggs"],
+      "answer": 0,
+      "fact": "Craig Parry es el responsable de desarrollo juvenil y también ejerce de entrenador asistente del equipo sub-16 Yellow."
+    },
+    {
+      "theme": "Personas y funciones",
+      "level": 3,
+      "q": "¿Quién entrena al equipo sub-23 del Moorside Rangers en el momento de escribir esto?",
+      "options": ["Steve Holland", "John Borg", "Dan Flynn", "Munetsi Mbano"],
+      "answer": 0,
+      "fact": "Steve Holland entrena al equipo sub-23. John Borg dirige al primer equipo, Dan Flynn al sub-21 y Munetsi Mbano ayuda con el sub-21."
+    },
+    {
+      "theme": "Vida del club",
+      "level": 2,
+      "q": "¿Qué empresa suministra las equipaciones del Moorside Rangers?",
+      "options": ["Fused Sport", "Nike", "Adidas", "Umbro"],
+      "answer": 0,
+      "fact": "El club tiene un contrato con Fused Sport, así que todas las equipaciones deben pedirse a través de ellos. Los entrenadores envían las solicitudes al club, que hace el pedido."
+    },
+    {
+      "theme": "Vida del club",
+      "level": 2,
+      "q": "¿Cada cuánto tiempo entrega el club una equipación nueva a un equipo juvenil?",
+      "options": ["Cada dos años", "Cada temporada", "Cada cinco años", "Una sola vez, cuando el equipo empieza"],
+      "answer": 0,
+      "fact": "El club entrega una equipación nueva cada dos años, y hace el pedido cuando los equipos llegan a categorías impares como sub-7, sub-9 y sub-11."
+    }
+  ]
+}

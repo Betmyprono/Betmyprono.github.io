@@ -1,0 +1,1294 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Three Lions Quiz — Pack Instagram (téléchargements et descriptions)</title>
+<style>
+  :root { --bg:#101019; --panel:#191927; --card:#1e1e2f; --ink:#f6f1e7; --muted:#b9b3c6; --gold:#f2c14e; --red:#e32636; --line:rgba(255,255,255,.12); }
+  * { box-sizing:border-box; }
+  html { scroll-behavior:smooth; }
+  body { margin:0; font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; background:var(--bg); color:var(--ink); line-height:1.45; }
+  a { color:var(--gold); }
+  .wrap { max-width:1280px; margin:0 auto; padding:28px 20px 80px; }
+  header.hero { background:radial-gradient(900px 380px at 15% 0%, rgba(227,38,54,.32), transparent 60%), linear-gradient(180deg,#171728,#101019); border-bottom:1px solid var(--line); padding:34px 20px 26px; }
+  header.hero .wrap { padding:0 20px; }
+  .kicker { color:var(--gold); font-weight:800; letter-spacing:.14em; font-size:12px; text-transform:uppercase; margin:0 0 8px; }
+  h1 { margin:0 0 8px; font-size:clamp(26px,4vw,44px); line-height:1.08; font-weight:900; }
+  h1 span { color:var(--gold); }
+  .lead { color:var(--muted); margin:0 0 18px; max-width:820px; }
+  .actions { display:flex; flex-wrap:wrap; gap:10px; margin:16px 0 8px; }
+  .btn { display:inline-flex; align-items:center; justify-content:center; gap:6px; border:1px solid var(--line); background:rgba(255,255,255,.06); color:var(--ink); text-decoration:none; padding:10px 14px; border-radius:999px; font-weight:700; font-size:14px; cursor:pointer; transition:.15s; }
+  .btn:hover { background:rgba(255,255,255,.13); }
+  .btn--primary { background:var(--gold); color:#17130e; border-color:var(--gold); }
+  .btn--primary:hover { background:#ffd76a; }
+  .btn--sm { padding:7px 12px; font-size:13px; }
+  .btn.is-done { background:#1b8a4a; border-color:#1b8a4a; color:#fff; }
+  .note { background:rgba(242,193,78,.1); border:1px solid rgba(242,193,78,.35); border-radius:14px; padding:12px 16px; margin:16px 0 0; font-size:14px; color:#f3e7c8; }
+  .note strong { color:var(--gold); }
+  .stats { display:flex; flex-wrap:wrap; gap:10px; margin-top:14px; }
+  .stat { background:rgba(255,255,255,.06); border:1px solid var(--line); border-radius:999px; padding:6px 12px; font-size:13px; color:var(--muted); }
+  .stat b { color:var(--ink); }
+  section { margin-top:34px; }
+  h2.section { font-size:22px; margin:0 0 12px; }
+  .quicklinks { display:flex; flex-wrap:wrap; gap:10px; margin-bottom:10px; }
+  .tablewrap { overflow:auto; border:1px solid var(--line); border-radius:14px; background:var(--panel); }
+  table { width:100%; border-collapse:collapse; font-size:14px; min-width:620px; }
+  th, td { text-align:left; padding:9px 12px; border-bottom:1px solid var(--line); white-space:nowrap; }
+  th { color:var(--gold); font-size:12px; letter-spacing:.06em; text-transform:uppercase; }
+  tr:last-child td { border-bottom:0; }
+  .cards { display:grid; gap:18px; }
+  .card { background:var(--panel); border:1px solid var(--line); border-radius:18px; overflow:hidden; }
+  .card__head { display:flex; justify-content:space-between; align-items:flex-start; gap:12px; padding:16px 18px 12px; border-bottom:1px solid var(--line); }
+  .card__head h2 { margin:4px 0 2px; font-size:23px; line-height:1.1; }
+  .card__head h2 small { color:var(--muted); font-weight:600; font-size:15px; }
+  .postnum { color:var(--gold); font-size:12px; font-weight:800; letter-spacing:.08em; text-transform:uppercase; }
+  .meta { margin:0; color:var(--muted); font-size:13px; }
+  .badge { flex:0 0 auto; font-size:12px; color:#17130e; background:var(--gold); border-radius:999px; padding:5px 10px; font-weight:800; white-space:nowrap; }
+  .card__body { display:grid; grid-template-columns:minmax(250px, 340px) 1fr; gap:18px; padding:16px 18px 18px; }
+  .media video { width:100%; aspect-ratio:9/16; display:block; border-radius:12px; background:#000; border:1px solid var(--line); }
+  .downloads { display:flex; flex-direction:column; gap:8px; margin-top:10px; }
+  .downloads .btn { width:100%; }
+  .copy__bar { display:flex; align-items:center; justify-content:space-between; gap:10px; margin:10px 0 6px; }
+  .copy__bar:first-child { margin-top:0; }
+  .copy__bar strong { font-size:13px; color:var(--gold); letter-spacing:.03em; text-transform:uppercase; }
+  pre { margin:0; white-space:pre-wrap; overflow-wrap:anywhere; background:#12121e; border:1px solid var(--line); border-radius:12px; padding:12px 14px; font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace; font-size:13px; line-height:1.5; color:#f1ecdf; }
+  details { margin-top:12px; border:1px solid var(--line); border-radius:12px; padding:10px 14px; background:rgba(255,255,255,.025); }
+  summary { cursor:pointer; font-weight:700; color:var(--ink); }
+  details p { margin:10px 0 0; font-size:14px; color:var(--muted); }
+  details p strong { color:var(--gold); }
+  footer { margin-top:40px; color:var(--muted); font-size:13px; border-top:1px solid var(--line); padding-top:16px; }
+  @media (max-width:800px) { .card__body { grid-template-columns:1fr; } .card__head { flex-direction:column; } }
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="wrap">
+    <p class="kicker">Three Lions Quiz · Pack Instagram</p>
+    <h1>1 réel de lancement + 20 réels Premier League <span>à télécharger et à publier</span></h1>
+    <p class="lead">Tout est ici : commence par le <strong>Reel de lancement du site</strong> (premier post), puis publie les 20 réels clubs. Regarde le réel, clique sur <strong>Télécharger le réel (MP4)</strong>, puis sur <strong>Copier la description</strong> pour la coller dans Instagram. Les textes des descriptions sont en anglais, comme le site.</p>
+    <div class="actions">
+      <a class="btn btn--primary" href="reels/site-intro.mp4" download>⬇ Télécharger le réel de lancement (MP4)</a>
+      <a class="btn" href="first-post.md" target="_blank" rel="noopener">Fiche du premier post</a>
+      <a class="btn" href="instagram-pack.zip" download>⬇ Télécharger tout le pack (.zip · environ 41 Mo)</a>
+      <a class="btn" href="descriptions-a-copier.txt" download>⬇ Toutes les descriptions (.txt)</a>
+      <a class="btn" href="captions.md" target="_blank" rel="noopener">Guide des descriptions (.md)</a>
+      <a class="btn" href="README.md" target="_blank" rel="noopener">Guide de publication (README)</a>
+      <a class="btn" href="contact-sheet.jpg" target="_blank" rel="noopener">Voir les 20 couvertures</a>
+      <a class="btn" href="profile/logo-instagram.jpg" download>⬇ Logo Instagram</a>
+      <a class="btn" href="profile/bio.txt" target="_blank" rel="noopener">Nom et bio Instagram</a>
+    </div>
+    <div class="stats">
+      <span class="stat"><b>1</b> réel de lancement 1080×1920 · 18 s</span>
+      <span class="stat"><b>20</b> réels clubs 1080×1920 · 14 s</span>
+      <span class="stat"><b>21</b> couvertures</span>
+      <span class="stat"><b>21</b> visuels feed 4:5</span>
+      <span class="stat"><b>21</b> descriptions + hashtags</span>
+      <span class="stat">Calendrier : <b>4–29 janvier 2027</b></span>
+    </div>
+    <p class="note"><strong>Important :</strong> les MP4 sont muets. Après avoir importé le réel dans Instagram, ajoute la musique depuis la bibliothèque audio de l'application (voir l'idée audio dans chaque fiche). La description dit « link in bio » : mets le lien du quiz dans ta bio (ou dans une page de liens) et ajoute le sticker Lien dans tes stories.</p>
+    <p class="note"><strong>Téléchargement individuel :</strong> chaque fiche ci-dessous a un bouton pour le réel, la couverture et le visuel feed, plus les boutons « Copier » pour la description, les hashtags et le commentaire à épingler. Le ZIP contient les mêmes fichiers + les guides.</p>
+  </div>
+</header>
+
+<div class="wrap">
+  <section id="first-post">
+    <h2 class="section">🚀 Premier post — Réel de lancement du site</h2>
+    <article class="card">
+      <div class="card__head">
+        <div>
+          <span class="postnum">Post 00 · À publier en premier</span>
+          <h2>Lancement du site <small>· 45 quizzes</small></h2>
+          <p class="meta">Reel de présentation du site · 18 s · 1080×1920 · 24 fps</p>
+        </div>
+        <span class="badge">Reel 18 s · 9:16</span>
+      </div>
+      <div class="card__body">
+        <div class="media">
+          <video controls muted loop playsinline poster="covers/site-intro.jpg" src="reels/site-intro.mp4"></video>
+          <div class="downloads">
+            <a class="btn btn--primary" href="reels/site-intro.mp4" download>Télécharger le réel de lancement (MP4)</a>
+            <a class="btn" href="covers/site-intro.jpg" download>Télécharger la couverture</a>
+            <a class="btn" href="feed/site-intro-feed.jpg" download>Visuel feed 4:5</a>
+            <a class="btn" href="captions.csv" download>Calendrier des 20 posts (CSV)</a>
+          </div>
+        </div>
+        <div class="copy">
+          <div class="copy__bar">
+            <strong>Description Instagram</strong>
+            <button class="btn btn--primary btn--sm" type="button" onclick="copyEl(this, 'cap-intro', 'Description copiée ✓')">Copier la description</button>
+          </div>
+          <pre id="cap-intro">The wait is over — Three Lions Quiz is live. ⚽
+
+45 free, fan-made quizzes on English football:
+🦁 20 Premier League clubs
+🏆 24 Championship clubs
+🏴 1 England quiz
+1167 questions in total, from Arsenal to Wrexham and from Wembley to the Championship.
+
+Pick your pace: Warm-up, Starter, Legend or the 30-question Marathon.
+Play Solo, go head-to-head in a Duel, pass the phone in Multi, or open an Online room with your mates.
+
+No sign-up. No download. Just pick your club and play free in your browser.
+
+🔗 Play free — link in bio: threelions-quiz.freebuff.site
+
+💬 Which club quiz should you try first? Drop it below 👇</pre>
+          <div class="copy__bar">
+            <strong>Hashtags</strong>
+            <button class="btn btn--sm" type="button" onclick="copyEl(this, 'hash-intro', 'Hashtags copiés ✓')">Copier les hashtags</button>
+          </div>
+          <pre id="hash-intro">#ThreeLionsQuiz #EnglishFootball #PremierLeague #Championship #ThreeLions #FootballQuiz #QuizTime #FootballTrivia #ReelsFootball</pre>
+          <div class="copy__bar">
+            <strong>Commentaire à épingler</strong>
+            <button class="btn btn--sm" type="button" onclick="copyEl(this, 'com-intro', 'Commentaire copié ✓')">Copier le commentaire</button>
+          </div>
+          <pre id="com-intro">Tag a mate who thinks they know their club. 😏👇
+Then tell us: what do you score out of 8 in the Warm-up?</pre>
+          <details open>
+            <summary>Alt text, idée de story et idée audio</summary>
+            <p><strong>Alt text :</strong> <span id="alt-intro">Reel cover: the Three Lions Quiz crest on a dark navy background with red and gold glow, above the headline &quot;The beautiful game, club by club.&quot; Three retro quiz posters sit at the bottom, with a gold &quot;Free · no sign-up&quot; tag.</span>
+              <button class="btn btn--sm" type="button" onclick="copyEl(this, 'alt-intro', 'Alt text copié ✓')">Copier</button></p>
+            <p><strong>Idée de story :</strong> Share the launch Reel to Stories with a poll: &quot;Can you score 8/8 in the Warm-up?&quot; (Yes / Let&#x27;s find out), then add a Link sticker to https://threelions-quiz.freebuff.site/. Pin the Reel to your profile grid.</p>
+            <p><strong>Idée audio :</strong> Big anthemic indie rock or a stadium-style chant from Instagram&#x27;s licensed audio library. Keep it low if you add a voiceover.</p>
+            <p><a href="first-post.md" target="_blank" rel="noopener">Ouvrir la fiche complète (first-post.md)</a></p>
+          </details>
+        </div>
+      </div>
+    </article>
+  </section>
+  <section>
+    <h2 class="section">Calendrier conseillé (20 réels clubs)</h2>
+    <div class="tablewrap">
+      <table>
+        <thead><tr><th>#</th><th>Date</th><th>Jour</th><th>Club</th><th>Questions</th><th>Fiche</th></tr></thead>
+        <tbody>
+<tr><td>01</td><td>2027-01-04</td><td>Mon</td><td>Arsenal</td><td>53</td><td><a href="#post-arsenal">Voir le post</a></td></tr>
+<tr><td>02</td><td>2027-01-05</td><td>Tue</td><td>Liverpool</td><td>53</td><td><a href="#post-liverpool">Voir le post</a></td></tr>
+<tr><td>03</td><td>2027-01-06</td><td>Wed</td><td>Manchester United</td><td>24</td><td><a href="#post-manchester-united">Voir le post</a></td></tr>
+<tr><td>04</td><td>2027-01-07</td><td>Thu</td><td>Manchester City</td><td>53</td><td><a href="#post-manchester-city">Voir le post</a></td></tr>
+<tr><td>05</td><td>2027-01-08</td><td>Fri</td><td>Chelsea</td><td>24</td><td><a href="#post-chelsea">Voir le post</a></td></tr>
+<tr><td>06</td><td>2027-01-11</td><td>Mon</td><td>Tottenham Hotspur</td><td>24</td><td><a href="#post-tottenham">Voir le post</a></td></tr>
+<tr><td>07</td><td>2027-01-12</td><td>Tue</td><td>Newcastle United</td><td>24</td><td><a href="#post-newcastle-united">Voir le post</a></td></tr>
+<tr><td>08</td><td>2027-01-13</td><td>Wed</td><td>Aston Villa</td><td>24</td><td><a href="#post-aston-villa">Voir le post</a></td></tr>
+<tr><td>09</td><td>2027-01-14</td><td>Thu</td><td>Everton</td><td>24</td><td><a href="#post-everton">Voir le post</a></td></tr>
+<tr><td>10</td><td>2027-01-15</td><td>Fri</td><td>Leeds United</td><td>24</td><td><a href="#post-leeds-united">Voir le post</a></td></tr>
+<tr><td>11</td><td>2027-01-18</td><td>Mon</td><td>Sunderland</td><td>24</td><td><a href="#post-sunderland">Voir le post</a></td></tr>
+<tr><td>12</td><td>2027-01-19</td><td>Tue</td><td>Brighton &amp; Hove Albion</td><td>24</td><td><a href="#post-brighton">Voir le post</a></td></tr>
+<tr><td>13</td><td>2027-01-20</td><td>Wed</td><td>Nottingham Forest</td><td>24</td><td><a href="#post-nottingham-forest">Voir le post</a></td></tr>
+<tr><td>14</td><td>2027-01-21</td><td>Thu</td><td>Fulham</td><td>24</td><td><a href="#post-fulham">Voir le post</a></td></tr>
+<tr><td>15</td><td>2027-01-22</td><td>Fri</td><td>Crystal Palace</td><td>24</td><td><a href="#post-crystal-palace">Voir le post</a></td></tr>
+<tr><td>16</td><td>2027-01-25</td><td>Mon</td><td>Brentford</td><td>24</td><td><a href="#post-brentford">Voir le post</a></td></tr>
+<tr><td>17</td><td>2027-01-26</td><td>Tue</td><td>AFC Bournemouth</td><td>24</td><td><a href="#post-bournemouth">Voir le post</a></td></tr>
+<tr><td>18</td><td>2027-01-27</td><td>Wed</td><td>Ipswich Town</td><td>24</td><td><a href="#post-ipswich-town">Voir le post</a></td></tr>
+<tr><td>19</td><td>2027-01-28</td><td>Thu</td><td>Coventry City</td><td>24</td><td><a href="#post-coventry-city">Voir le post</a></td></tr>
+<tr><td>20</td><td>2027-01-29</td><td>Fri</td><td>Hull City</td><td>24</td><td><a href="#post-hull-city">Voir le post</a></td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section>
+    <h2 class="section">Les 20 posts</h2>
+    <div class="cards">
+
+    <article class="card" id="post-arsenal">
+      <div class="card__head">
+        <div>
+          <span class="postnum">Post 01 · Semaine 1</span>
+          <h2>Arsenal <small>· 53 questions</small></h2>
+          <p class="meta">2027-01-04 · Mon · 18:30 UK / 19:30 Paris</p>
+        </div>
+        <span class="badge">Reel 14 s · 9:16</span>
+      </div>
+      <div class="card__body">
+        <div class="media">
+          <video controls muted loop playsinline preload="metadata" poster="covers/arsenal.jpg" src="reels/arsenal.mp4"></video>
+          <div class="downloads">
+            <a class="btn btn--primary" href="reels/arsenal.mp4" download>Télécharger le réel (MP4)</a>
+            <a class="btn" href="covers/arsenal.jpg" download>Télécharger la couverture</a>
+            <a class="btn" href="feed/arsenal-feed.jpg" download>Visuel feed 4:5</a>
+          </div>
+        </div>
+        <div class="copy">
+          <div class="copy__bar">
+            <strong>Description Instagram</strong>
+            <button class="btn btn--primary btn--sm" type="button" onclick="copyEl(this, 'cap-arsenal', 'Description copiée ✓')">Copier la description</button>
+          </div>
+          <pre id="cap-arsenal">14 league titles. 14 FA Cups. Zero excuses. 🔴⚪️
+
+From Dial Square in 1886 to the Invincibles and the Emirates era, Arsenal&#x27;s story is packed with iconic names, big finals and moments every Gunner remembers.
+
+🎯 53 questions · 3 difficulty levels · Solo, Duel, Multi or Online.
+🔗 Play free — link in bio: threelions-quiz.freebuff.site/quiz/arsenal/
+
+💬 Can you score 8/8 in the Warm-up? Drop your score below 👇
+
+#Arsenal #Gunners #COYG #ArsenalFans #PremierLeague #FootballQuiz #QuizTime #ThreeLionsQuiz</pre>
+          <div class="copy__bar">
+            <strong>Hashtags</strong>
+            <button class="btn btn--sm" type="button" onclick="copyEl(this, 'hash-arsenal', 'Hashtags copiés ✓')">Copier les hashtags</button>
+          </div>
+          <pre id="hash-arsenal">#Arsenal #Gunners #COYG #ArsenalFans #PremierLeague #FootballQuiz #QuizTime #ThreeLionsQuiz</pre>
+          <div class="copy__bar">
+            <strong>Commentaire à épingler</strong>
+            <button class="btn btn--sm" type="button" onclick="copyEl(this, 'com-arsenal', 'Commentaire copié ✓')">Copier le commentaire</button>
+          </div>
+          <pre id="com-arsenal">Tag the Arsenal fan who still thinks they know the club&#x27;s top scorer. 😏👇</pre>
+          <details>
+            <summary>Alt text, idée de story et idée audio</summary>
+            <p><strong>Alt text :</strong> <span id="alt-arsenal">Reel cover: the headline &quot;Think you know Arsenal?&quot; in cream and gold above the retro Arsenal quiz poster, with a &quot;53 questions&quot; sticker. Background is red &amp; white with diagonal stripes; a yellow button at the bottom reads &quot;Play free · link in bio&quot;.</span>
+              <button class="btn btn--sm" type="button" onclick="copyEl(this, 'alt-arsenal', 'Alt text copié ✓')">Copier</button></p>
+            <p><strong>Idée de story :</strong> Poll: &quot;Can you score 8/8 in the Arsenal Warm-up?&quot; (Yes / Let&#x27;s find out), then add the link sticker to the quiz.</p>
+            <p><strong>Idée audio :</strong> High-energy UK rap or classic stadium rock from Instagram&#x27;s licensed audio library.</p>
+          </details>
+        </div>
+      </div>
+    </article>
+    <article class="card" id="post-liverpool">
+      <div class="card__head">
+        <div>
+          <span class="postnum">Post 02 · Semaine 1</span>
+          <h2>Liverpool <small>· 53 questions</small></h2>
+          <p class="meta">2027-01-05 · Tue · 18:30 UK / 19:30 Paris</p>
+        </div>
+        <span class="badge">Reel 14 s · 9:16</span>
+      </div>
+      <div class="card__body">
+        <div class="media">
+          <video controls muted loop playsinline preload="metadata" poster="covers/liverpool.jpg" src="reels/liverpool.mp4"></video>
+          <div class="downloads">
+            <a class="btn btn--primary" href="reels/liverpool.mp4" download>Télécharger le réel (MP4)</a>
+            <a class="btn" href="covers/liverpool.jpg" download>Télécharger la couverture</a>
+            <a class="btn" href="feed/liverpool-feed.jpg" download>Visuel feed 4:5</a>
+          </div>
+        </div>
+        <div class="copy">
+          <div class="copy__bar">
+            <strong>Description Instagram</strong>
+            <button class="btn btn--primary btn--sm" type="button" onclick="copyEl(this, 'cap-liverpool', 'Description copiée ✓')">Copier la description</button>
+          </div>
+          <pre id="cap-liverpool">20 league titles. 6 European Cups. One anthem. 🔴
+
+From Shankly&#x27;s arrival in 1959 to Anfield&#x27;s European nights and the 2024-25 title, Liverpool&#x27;s history is built on comebacks, legends and You&#x27;ll Never Walk Alone.
+
+🎯 53 questions · 3 difficulty levels · Solo, Duel, Multi or Online.
+🔗 Play free — link in bio: threelions-quiz.freebuff.site/quiz/liverpool/
+
+💬 Can you score 8/8 in the Warm-up? Drop your score below 👇
+
+#Liverpool #LFC #YNWA #LiverpoolFC #PremierLeague #FootballQuiz #QuizTime #ThreeLionsQuiz</pre>
+          <div class="copy__bar">
+            <strong>Hashtags</strong>
+            <button class="btn btn--sm" type="button" onclick="copyEl(this, 'hash-liverpool', 'Hashtags copiés ✓')">Copier les hashtags</button>
+          </div>
+          <pre id="hash-liverpool">#Liverpool #LFC #YNWA #LiverpoolFC #PremierLeague #FootballQuiz #QuizTime #ThreeLionsQuiz</pre>
+          <div class="copy__bar">
+            <strong>Commentaire à épingler</strong>
+            <button class="btn btn--sm" type="button" onclick="copyEl(this, 'com-liverpool', 'Commentaire copié ✓')">Copier le commentaire</button>
+          </div>
+          <pre id="com-liverpool">Tag the Liverpool fan who claims they never missed a European night at Anfield. 👇</pre>
+          <details>
+            <summary>Alt text, idée de story et idée audio</summary>
+            <p><strong>Alt text :</strong> <span id="alt-liverpool">Reel cover: the headline &quot;Think you know Liverpool?&quot; in cream and gold above the retro Liverpool quiz poster, with a &quot;53 questions&quot; sticker. Background is red with diagonal stripes; a yellow button at the bottom reads &quot;Play free · link in bio&quot;.</span>
+              <button class="btn btn--sm" type="button" onclick="copyEl(this, 'alt-liverpool', 'Alt text copié ✓')">Copier</button></p>
+            <p><strong>Idée de story :</strong> Poll: &quot;Can you score 8/8 in the Liverpool Warm-up?&quot; plus a countdown sticker to the next matchday.</p>
+            <p><strong>Idée audio :</strong> Anthemic rock or a big terrace-style chant from the in-app audio library; keep it warm and proud.</p>
+          </details>
+        </div>
+      </div>
+    </article>
+    <article class="card" id="post-manchester-united">
+      <div class="card__head">
+        <div>
+          <span class="postnum">Post 03 · Semaine 1</span>
+          <h2>Manchester United <small>· 24 questions</small></h2>
+          <p class="meta">2027-01-06 · Wed · 18:30 UK / 19:30 Paris</p>
+        </div>
+        <span class="badge">Reel 14 s · 9:16</span>
+      </div>
+      <div class="card__body">
+        <div class="media">
+          <video controls muted loop playsinline preload="metadata" poster="covers/manchester-united.jpg" src="reels/manchester-united.mp4"></video>
+          <div class="downloads">
+            <a class="btn btn--primary" href="reels/manchester-united.mp4" download>Télécharger le réel (MP4)</a>
+            <a class="btn" href="covers/manchester-united.jpg" download>Télécharger la couverture</a>
+            <a class="btn" href="feed/manchester-united-feed.jpg" download>Visuel feed 4:5</a>
+          </div>
+        </div>
+        <div class="copy">
+          <div class="copy__bar">
+            <strong>Description Instagram</strong>
+            <button class="btn btn--primary btn--sm" type="button" onclick="copyEl(this, 'cap-manchesterunited', 'Description copiée ✓')">Copier la description</button>
+          </div>
+          <pre id="cap-manchesterunited">20 league titles. 3 European Cups. The Treble. 🔴😈
+
+From Newton Heath to Old Trafford and from Sir Alex Ferguson&#x27;s reign to the modern rebuild, find out if your United knowledge is title-winning or mid-table.
+
+🎯 24 questions · 3 difficulty levels · Solo, Duel, Multi or Online.
+🔗 Play free — link in bio: threelions-quiz.freebuff.site/quiz/manchester-united/
+
+💬 Can you score 8/8 in the Warm-up? Drop your score below 👇
+
+#ManchesterUnited #MUFC #ManUtd #RedDevils #PremierLeague #FootballQuiz #QuizTime #ThreeLionsQuiz</pre>
+          <div class="copy__bar">
+            <strong>Hashtags</strong>
+            <button class="btn btn--sm" type="button" onclick="copyEl(this, 'hash-manchesterunited', 'Hashtags copiés ✓')">Copier les hashtags</button>
+          </div>
+          <pre id="hash-manchesterunited">#ManchesterUnited #MUFC #ManUtd #RedDevils #PremierLeague #FootballQuiz #QuizTime #ThreeLionsQuiz</pre>
+          <div class="copy__bar">
+            <strong>Commentaire à épingler</strong>
+            <button class="btn btn--sm" type="button" onclick="copyEl(this, 'com-manchesterunited', 'Commentaire copié ✓')">Copier le commentaire</button>
+          </div>
+          <pre id="com-manchesterunited">Tag the United fan who says &quot;I was there&quot; for every trophy since 1999. 👇</pre>
+          <details>
+            <summary>Alt text, idée de story et idée audio</summary>
+            <p><strong>Alt text :</strong> <span id="alt-manchesterunited">Reel cover: the headline &quot;Think you know Manchester United?&quot; in cream and gold above the retro Manchester United quiz poster, with a &quot;24 questions&quot; sticker. Background is red devils with diagonal stripes; a yellow button at the bottom reads &quot;Play free · link in bio&quot;.</span>
+              <button class="btn btn--sm" type="button" onclick="copyEl(this, 'alt-manchesterunited', 'Alt text copié ✓')">Copier</button></p>
+            <p><strong>Idée de story :</strong> Poll: &quot;Who is United&#x27;s greatest ever manager?&quot; (Sir Alex Ferguson / Sir Matt Busby), then link sticker to the quiz.</p>
+            <p><strong>Idée audio :</strong> Driving rock or a classic football chant from the in-app library.</p>
+          </details>
+        </div>
+      </div>
+    </article>
+    <article class="card" id="post-manchester-city">
+      <div class="card__head">
+        <div>
+          <span class="postnum">Post 04 · Semaine 1</span>
+          <h2>Manchester City <small>· 53 questions</small></h2>
+          <p class="meta">2027-01-07 · Thu · 18:30 UK / 19:30 Paris</p>
+        </div>
+        <span class="badge">Reel 14 s · 9:16</span>
+      </div>
+      <div class="card__body">
+        <div class="media">
+          <video controls muted loop playsinline preload="metadata" poster="covers/manchester-city.jpg" src="reels/manchester-city.mp4"></video>
+          <div class="downloads">
+            <a class="btn btn--primary" href="reels/manchester-city.mp4" download>Télécharger le réel (MP4)</a>
+            <a class="btn" href="covers/manchester-city.jpg" download>Télécharger la couverture</a>
+            <a class="btn" href="feed/manchester-city-feed.jpg" download>Visuel feed 4:5</a>
+          </div>
+        </div>
+        <div class="copy">
+          <div class="copy__bar">
+            <strong>Description Instagram</strong>
+            <button class="btn btn--primary btn--sm" type="button" onclick="copyEl(this, 'cap-manchestercity', 'Description copiée ✓')">Copier la description</button>
+          </div>
+          <pre id="cap-manchestercity">10 league titles. One historic treble. Sky blue through and through. 🩵
+
+From St. Mark&#x27;s (West Gorton) in 1880 to Maine Road memories, Agüerooo and the Etihad era, test your City knowledge from easy to expert.
+
+🎯 53 questions · 3 difficulty levels · Solo, Duel, Multi or Online.
+🔗 Play free — link in bio: threelions-quiz.freebuff.site/quiz/manchester-city/
+
+💬 Can you score 8/8 in the Warm-up? Drop your score below 👇
+
+#ManchesterCity #MCFC #ManCity #BlueMoon #PremierLeague #FootballQuiz #QuizTime #ThreeLionsQuiz</pre>
+          <div class="copy__bar">
+            <strong>Hashtags</strong>
+            <button class="btn btn--sm" type="button" onclick="copyEl(this, 'hash-manchestercity', 'Hashtags copiés ✓')">Copier les hashtags</button>
+          </div>
+          <pre id="hash-manchestercity">#ManchesterCity #MCFC #ManCity #BlueMoon #PremierLeague #FootballQuiz #QuizTime #ThreeLionsQuiz</pre>
+          <div class="copy__bar">
+            <strong>Commentaire à épingler</strong>
+            <button class="btn btn--sm" type="button" onclick="copyEl(this, 'com-manchestercity', 'Commentaire copié ✓')">Copier le commentaire</button>
+          </div>
+          <pre id="com-manchestercity">Tag a City fan who still gets goosebumps thinking about 93:20. 👇</pre>
+          <details>
+            <summary>Alt text, idée de story et idée audio</summary>
+            <p><strong>Alt text :</strong> <span id="alt-manchestercity">Reel cover: the headline &quot;Think you know Manchester City?&quot; in cream and gold above the retro Manchester City quiz poster, with a &quot;53 questions&quot; sticker. Background is sky blue with diagonal stripes; a yellow button at the bottom reads &quot;Play free · link in bio&quot;.</span>
+              <button class="btn btn--sm" type="button" onclick="copyEl(this, 'alt-manchestercity', 'Alt text copié ✓')">Copier</button></p>
+            <p><strong>Idée de story :</strong> Poll: &quot;Who scored the most iconic City goal?&quot; (Sergio Agüero / Vincent Kompany / Ilkay Gündogan), then link sticker.</p>
+            <p><strong>Idée audio :</strong> Upbeat electronic or Britpop from the in-app library; &quot;Blue Moon&quot; vibe if available.</p>
+          </details>
+        </div>
+      </div>
+    </article>
+    <article class="card" id="post-chelsea">
+      <div class="card__head">
+        <div>
+          <span class="postnum">Post 05 · Semaine 1</span>
+          <h2>Chelsea <small>· 24 questions</small></h2>
+          <p class="meta">2027-01-08 · Fri · 18:30 UK / 19:30 Paris</p>
+        </div>
+        <span class="badge">Reel 14 s · 9:16</span>
+      </div>
+      <div class="card__body">
+        <div class="media">
+          <video controls muted loop playsinline preload="metadata" poster="covers/chelsea.jpg" src="reels/chelsea.mp4"></video>
+          <div class="downloads">
+            <a class="btn btn--primary" href="reels/chelsea.mp4" download>Télécharger le réel (MP4)</a>
+            <a class="btn" href="covers/chelsea.jpg" download>Télécharger la couverture</a>
+            <a class="btn" href="feed/chelsea-feed.jpg" download>Visuel feed 4:5</a>
+          </div>
+        </div>
+        <div class="copy">
+          <div class="copy__bar">
+            <strong>Description Instagram</strong>
+            <button class="btn btn--primary btn--sm" type="button" onclick="copyEl(this, 'cap-chelsea', 'Description copiée ✓')">Copier la description</button>
+          </div>
+          <pre id="cap-chelsea">2 Champions Leagues. 6 league titles. Blue is the colour. 🔵
+
+From Stamford Bridge in 1905 to Munich 2012, Lampard&#x27;s goals and the modern Chelsea era, 24 questions separate the Shed End faithful from the casuals.
+
+🎯 24 questions · 3 difficulty levels · Solo, Duel, Multi or Online.
+🔗 Play free — link in bio: threelions-quiz.freebuff.site/quiz/chelsea/
+
+💬 Can you score 8/8 in the Warm-up? Drop your score below 👇
+
+#Chelsea #CFC #ChelseaFC #KTBFFH #PremierLeague #FootballQuiz #QuizTime #ThreeLionsQuiz</pre>
+          <div class="copy__bar">
+            <strong>Hashtags</strong>
+            <button class="btn btn--sm" type="button" onclick="copyEl(this, 'hash-chelsea', 'Hashtags copiés ✓')">Copier les hashtags</button>
+          </div>
+          <pre id="hash-chelsea">#Chelsea #CFC #ChelseaFC #KTBFFH #PremierLeague #FootballQuiz #QuizTime #ThreeLionsQuiz</pre>
+          <div class="copy__bar">
+            <strong>Commentaire à épingler</strong>
+            <button class="btn btn--sm" type="button" onclick="copyEl(this, 'com-chelsea', 'Commentaire copié ✓')">Copier le commentaire</button>
+          </div>
+          <pre id="com-chelsea">Tag a Chelsea fan who still knows the 2012 final XI by heart. 👇</pre>
+          <details>
+            <summary>Alt text, idée de story et idée audio</summary>
+            <p><strong>Alt text :</strong> <span id="alt-chelsea">Reel cover: the headline &quot;Think you know Chelsea?&quot; in cream and gold above the retro Chelsea quiz poster, with a &quot;24 questions&quot; sticker. Background is royal blue with diagonal stripes; a yellow button at the bottom reads &quot;Play free · link in bio&quot;.</span>
+              <button class="btn btn--sm" type="button" onclick="copyEl(this, 'alt-chelsea', 'Alt text copié ✓')">Copier</button></p>
+            <p><strong>Idée de story :</strong> Poll: &quot;Can you score 8/8 in the Chelsea Warm-up?&quot; plus the quiz link sticker.</p>
+            <p><strong>Idée audio :</strong> Swaggering indie rock or London rap from the in-app library.</p>
+          </details>
+        </div>
+      </div>
+    </article>
+    <article class="card" id="post-tottenham">
+      <div class="card__head">
+        <div>
+          <span class="postnum">Post 06 · Semaine 2</span>
+          <h2>Tottenham Hotspur <small>· 24 questions</small></h2>
+          <p class="meta">2027-01-11 · Mon · 18:30 UK / 19:30 Paris</p>
+        </div>
+        <span class="badge">Reel 14 s · 9:16</span>
+      </div>
+      <div class="card__body">
+        <div class="media">
+          <video controls muted loop playsinline preload="metadata" poster="covers/tottenham.jpg" src="reels/tottenham.mp4"></video>
+          <div class="downloads">
+            <a class="btn btn--primary" href="reels/tottenham.mp4" download>Télécharger le réel (MP4)</a>
+            <a class="btn" href="covers/tottenham.jpg" download>Télécharger la couverture</a>
+            <a class="btn" href="feed/tottenham-feed.jpg" download>Visuel feed 4:5</a>
+          </div>
+        </div>
+        <div class="copy">
+          <div class="copy__bar">
+            <strong>Description Instagram</strong>
+            <button class="btn btn--primary btn--sm" type="button" onclick="copyEl(this, 'cap-tottenham', 'Description copiée ✓')">Copier la description</button>
+          </div>
+          <pre id="cap-tottenham">8 FA Cups. 2 UEFA Cups. One big question: how much do you really know Spurs? ⚪⚫
+
+From White Hart Lane greats like Jimmy Greaves and Harry Kane to the new stadium and North London derby days, this quiz is for proper Spurs fans.
+
+🎯 24 questions · 3 difficulty levels · Solo, Duel, Multi or Online.
+🔗 Play free — link in bio: threelions-quiz.freebuff.site/quiz/tottenham/
+
+💬 Can you score 8/8 in the Warm-up? Drop your score below 👇
+
+#Tottenham #Spurs #THFC #COYS #PremierLeague #FootballQuiz #QuizTime #ThreeLionsQuiz</pre>
+          <div class="copy__bar">
+            <strong>Hashtags</strong>
+            <button class="btn btn--sm" type="button" onclick="copyEl(this, 'hash-tottenham', 'Hashtags copiés ✓')">Copier les hashtags</button>
+          </div>
+          <pre id="hash-tottenham">#Tottenham #Spurs #THFC #COYS #PremierLeague #FootballQuiz #QuizTime #ThreeLionsQuiz</pre>
+          <div class="copy__bar">
+            <strong>Commentaire à épingler</strong>
+            <button class="btn btn--sm" type="button" onclick="copyEl(this, 'com-tottenham', 'Commentaire copié ✓')">Copier le commentaire</button>
+          </div>
+          <pre id="com-tottenham">Tag the Spurs fan who thinks no striker will ever beat their favourite. 👇</pre>
+          <details>
+            <summary>Alt text, idée de story et idée audio</summary>
+            <p><strong>Alt text :</strong> <span id="alt-tottenham">Reel cover: the headline &quot;Think you know Tottenham Hotspur?&quot; in cream and gold above the retro Tottenham Hotspur quiz poster, with a &quot;24 questions&quot; sticker. Background is navy &amp; white with diagonal stripes; a yellow button at the bottom reads &quot;Play free · link in bio&quot;.</span>
+              <button class="btn btn--sm" type="button" onclick="copyEl(this, 'alt-tottenham', 'Alt text copié ✓')">Copier</button></p>
+            <p><strong>Idée de story :</strong> Poll: &quot;Kane, Greaves or Son: who is the greatest Spurs striker?&quot; then link sticker to the quiz.</p>
+            <p><strong>Idée audio :</strong> Bright indie-pop or a classic North London chant from the in-app library.</p>
+          </details>
+        </div>
+      </div>
+    </article>
+    <article class="card" id="post-newcastle-united">
+      <div class="card__head">
+        <div>
+          <span class="postnum">Post 07 · Semaine 2</span>
+          <h2>Newcastle United <small>· 24 questions</small></h2>
+          <p class="meta">2027-01-12 · Tue · 18:30 UK / 19:30 Paris</p>
+        </div>
+        <span class="badge">Reel 14 s · 9:16</span>
+      </div>
+      <div class="card__body">
+        <div class="media">
+          <video controls muted loop playsinline preload="metadata" poster="covers/newcastle-united.jpg" src="reels/newcastle-united.mp4"></video>
+          <div class="downloads">
+            <a class="btn btn--primary" href="reels/newcastle-united.mp4" download>Télécharger le réel (MP4)</a>
+            <a class="btn" href="covers/newcastle-united.jpg" download>Télécharger la couverture</a>
+            <a class="btn" href="feed/newcastle-united-feed.jpg" download>Visuel feed 4:5</a>
+          </div>
+        </div>
+        <div class="copy">
+          <div class="copy__bar">
+            <strong>Description Instagram</strong>
+            <button class="btn btn--primary btn--sm" type="button" onclick="copyEl(this, 'cap-newcastleunited', 'Description copiée ✓')">Copier la description</button>
+          </div>
+          <pre id="cap-newcastleunited">Howay the lads! Do you really know Newcastle United? ⚫⚪
+
+From Wor Jackie and the Entertainers to St James&#x27; Park roaring on the Toon Army, 24 questions on the Magpies&#x27; titles, cup wins and legends.
+
+🎯 24 questions · 3 difficulty levels · Solo, Duel, Multi or Online.
+🔗 Play free — link in bio: threelions-quiz.freebuff.site/quiz/newcastle-united/
+
+💬 Can you score 8/8 in the Warm-up? Drop your score below 👇
+
+#NewcastleUnited #NUFC #HowayTheLads #ToonArmy #PremierLeague #FootballQuiz #QuizTime #ThreeLionsQuiz</pre>
+          <div class="copy__bar">
+            <strong>Hashtags</strong>
+            <button class="btn btn--sm" type="button" onclick="copyEl(this, 'hash-newcastleunited', 'Hashtags copiés ✓')">Copier les hashtags</button>
+          </div>
+          <pre id="hash-newcastleunited">#NewcastleUnited #NUFC #HowayTheLads #ToonArmy #PremierLeague #FootballQuiz #QuizTime #ThreeLionsQuiz</pre>
+          <div class="copy__bar">
+            <strong>Commentaire à épingler</strong>
+            <button class="btn btn--sm" type="button" onclick="copyEl(this, 'com-newcastleunited', 'Commentaire copié ✓')">Copier le commentaire</button>
+          </div>
+          <pre id="com-newcastleunited">Tag the Newcastle fan who starts every season believing it is their year. 👇</pre>
+          <details>
+            <summary>Alt text, idée de story et idée audio</summary>
+            <p><strong>Alt text :</strong> <span id="alt-newcastleunited">Reel cover: the headline &quot;Think you know Newcastle United?&quot; in cream and gold above the retro Newcastle United quiz poster, with a &quot;24 questions&quot; sticker. Background is black &amp; white with diagonal stripes; a yellow button at the bottom reads &quot;Play free · link in bio&quot;.</span>
+              <button class="btn btn--sm" type="button" onclick="copyEl(this, 'alt-newcastleunited', 'Alt text copié ✓')">Copier</button></p>
+            <p><strong>Idée de story :</strong> Poll: &quot;Who is the greatest Magpie of all time?&quot; (Alan Shearer / Jackie Milburn / Kevin Keegan), then link sticker.</p>
+            <p><strong>Idée audio :</strong> Big, stomping rock or a North East brass/folk feel from the in-app library.</p>
+          </details>
+        </div>
+      </div>
+    </article>
+    <article class="card" id="post-aston-villa">
+      <div class="card__head">
+        <div>
+          <span class="postnum">Post 08 · Semaine 2</span>
+          <h2>Aston Villa <small>· 24 questions</small></h2>
+          <p class="meta">2027-01-13 · Wed · 18:30 UK / 19:30 Paris</p>
+        </div>
+        <span class="badge">Reel 14 s · 9:16</span>
+      </div>
+      <div class="card__body">
+        <div class="media">
+          <video controls muted loop playsinline preload="metadata" poster="covers/aston-villa.jpg" src="reels/aston-villa.mp4"></video>
+          <div class="downloads">
+            <a class="btn btn--primary" href="reels/aston-villa.mp4" download>Télécharger le réel (MP4)</a>
+            <a class="btn" href="covers/aston-villa.jpg" download>Télécharger la couverture</a>
+            <a class="btn" href="feed/aston-villa-feed.jpg" download>Visuel feed 4:5</a>
+          </div>
+        </div>
+        <div class="copy">
+          <div class="copy__bar">
+            <strong>Description Instagram</strong>
+            <button class="btn btn--primary btn--sm" type="button" onclick="copyEl(this, 'cap-astonvilla', 'Description copiée ✓')">Copier la description</button>
+          </div>
+          <pre id="cap-astonvilla">7 league titles. 7 FA Cups. Up the Villa! 🦁
+
+From Villa Park&#x27;s famous European nights in 1982 to the modern era, 24 questions for the Holte End regulars and anyone who knows their claret from their blue.
+
+🎯 24 questions · 3 difficulty levels · Solo, Duel, Multi or Online.
+🔗 Play free — link in bio: threelions-quiz.freebuff.site/quiz/aston-villa/
+
+💬 Can you score 8/8 in the Warm-up? Drop your score below 👇
+
+#AstonVilla #AVFC #UTV #VillaPark #PremierLeague #FootballQuiz #QuizTime #ThreeLionsQuiz</pre>
+          <div class="copy__bar">
+            <strong>Hashtags</strong>
+            <button class="btn btn--sm" type="button" onclick="copyEl(this, 'hash-astonvilla', 'Hashtags copiés ✓')">Copier les hashtags</button>
+          </div>
+          <pre id="hash-astonvilla">#AstonVilla #AVFC #UTV #VillaPark #PremierLeague #FootballQuiz #QuizTime #ThreeLionsQuiz</pre>
+          <div class="copy__bar">
+            <strong>Commentaire à épingler</strong>
+            <button class="btn btn--sm" type="button" onclick="copyEl(this, 'com-astonvilla', 'Commentaire copié ✓')">Copier le commentaire</button>
+          </div>
+          <pre id="com-astonvilla">Tag a Villa fan who still sings about Rotterdam. 👇</pre>
+          <details>
+            <summary>Alt text, idée de story et idée audio</summary>
+            <p><strong>Alt text :</strong> <span id="alt-astonvilla">Reel cover: the headline &quot;Think you know Aston Villa?&quot; in cream and gold above the retro Aston Villa quiz poster, with a &quot;24 questions&quot; sticker. Background is claret &amp; blue with diagonal stripes; a yellow button at the bottom reads &quot;Play free · link in bio&quot;.</span>
+              <button class="btn btn--sm" type="button" onclick="copyEl(this, 'alt-astonvilla', 'Alt text copié ✓')">Copier</button></p>
+            <p><strong>Idée de story :</strong> Poll: &quot;Can you score 8/8 in the Aston Villa Warm-up?&quot; plus the quiz link sticker.</p>
+            <p><strong>Idée audio :</strong> Brassy Midlands indie or a terrace anthem from the in-app library.</p>
+          </details>
+        </div>
+      </div>
+    </article>
+    <article class="card" id="post-everton">
+      <div class="card__head">
+        <div>
+          <span class="postnum">Post 09 · Semaine 2</span>
+          <h2>Everton <small>· 24 questions</small></h2>
+          <p class="meta">2027-01-14 · Thu · 18:30 UK / 19:30 Paris</p>
+        </div>
+        <span class="badge">Reel 14 s · 9:16</span>
+      </div>
+      <div class="card__body">
+        <div class="media">
+          <video controls muted loop playsinline preload="metadata" poster="covers/everton.jpg" src="reels/everton.mp4"></video>
+          <div class="downloads">
+            <a class="btn btn--primary" href="reels/everton.mp4" download>Télécharger le réel (MP4)</a>
+            <a class="btn" href="covers/everton.jpg" download>Télécharger la couverture</a>
+            <a class="btn" href="feed/everton-feed.jpg" download>Visuel feed 4:5</a>
+          </div>
+        </div>
+        <div class="copy">
+          <div class="copy__bar">
+            <strong>Description Instagram</strong>
+            <button class="btn btn--primary btn--sm" type="button" onclick="copyEl(this, 'cap-everton', 'Description copiée ✓')">Copier la description</button>
+          </div>
+          <pre id="cap-everton">9 league titles. 5 FA Cups. One very patient fanbase. 🔵
+
+From Dixie Dean&#x27;s goal record to Goodison Park&#x27;s final years and the move to the new stadium, 24 questions for every Evertonian who has had their patience tested.
+
+🎯 24 questions · 3 difficulty levels · Solo, Duel, Multi or Online.
+🔗 Play free — link in bio: threelions-quiz.freebuff.site/quiz/everton/
+
+💬 Can you score 8/8 in the Warm-up? Drop your score below 👇
+
+#Everton #EFC #Toffees #COYB #GoodisonPark #PremierLeague #FootballQuiz #QuizTime #ThreeLionsQuiz</pre>
+          <div class="copy__bar">
+            <strong>Hashtags</strong>
+            <button class="btn btn--sm" type="button" onclick="copyEl(this, 'hash-everton', 'Hashtags copiés ✓')">Copier les hashtags</button>
+          </div>
+          <pre id="hash-everton">#Everton #EFC #Toffees #COYB #GoodisonPark #PremierLeague #FootballQuiz #QuizTime #ThreeLionsQuiz</pre>
+          <div class="copy__bar">
+            <strong>Commentaire à épingler</strong>
+            <button class="btn btn--sm" type="button" onclick="copyEl(this, 'com-everton', 'Commentaire copié ✓')">Copier le commentaire</button>
+          </div>
+          <pre id="com-everton">Tag the Everton fan who has already forgotten the bad seasons. We know there were a few. 😅👇</pre>
+          <details>
+            <summary>Alt text, idée de story et idée audio</summary>
+            <p><strong>Alt text :</strong> <span id="alt-everton">Reel cover: the headline &quot;Think you know Everton?&quot; in cream and gold above the retro Everton quiz poster, with a &quot;24 questions&quot; sticker. Background is royal blue with diagonal stripes; a yellow button at the bottom reads &quot;Play free · link in bio&quot;.</span>
+              <button class="btn btn--sm" type="button" onclick="copyEl(this, 'alt-everton', 'Alt text copié ✓')">Copier</button></p>
+            <p><strong>Idée de story :</strong> Poll: &quot;Can you score 8/8 in the Everton Warm-up?&quot; plus the quiz link sticker.</p>
+            <p><strong>Idée audio :</strong> Warm, classic rock or a Merseyside indie track from the in-app library.</p>
+          </details>
+        </div>
+      </div>
+    </article>
+    <article class="card" id="post-leeds-united">
+      <div class="card__head">
+        <div>
+          <span class="postnum">Post 10 · Semaine 2</span>
+          <h2>Leeds United <small>· 24 questions</small></h2>
+          <p class="meta">2027-01-15 · Fri · 18:30 UK / 19:30 Paris</p>
+        </div>
+        <span class="badge">Reel 14 s · 9:16</span>
+      </div>
+      <div class="card__body">
+        <div class="media">
+          <video controls muted loop playsinline preload="metadata" poster="covers/leeds-united.jpg" src="reels/leeds-united.mp4"></video>
+          <div class="downloads">
+            <a class="btn btn--primary" href="reels/leeds-united.mp4" download>Télécharger le réel (MP4)</a>
+            <a class="btn" href="covers/leeds-united.jpg" download>Télécharger la couverture</a>
+            <a class="btn" href="feed/leeds-united-feed.jpg" download>Visuel feed 4:5</a>
+          </div>
+        </div>
+        <div class="copy">
+          <div class="copy__bar">
+            <strong>Description Instagram</strong>
+            <button class="btn btn--primary btn--sm" type="button" onclick="copyEl(this, 'cap-leedsunited', 'Description copiée ✓')">Copier la description</button>
+          </div>
+          <pre id="cap-leedsunited">Marching on together: how well do you know Leeds United? ⚪💛💙
+
+From Don Revie&#x27;s great sides to Elland Road&#x27;s loudest nights and the return to the Premier League, 24 questions on Leeds&#x27; icons, titles and rivalries.
+
+🎯 24 questions · 3 difficulty levels · Solo, Duel, Multi or Online.
+🔗 Play free — link in bio: threelions-quiz.freebuff.site/quiz/leeds-united/
+
+💬 Can you score 8/8 in the Warm-up? Drop your score below 👇
+
+#LeedsUnited #LUFC #Leeds #MOT #EllandRoad #PremierLeague #FootballQuiz #QuizTime #ThreeLionsQuiz</pre>
+          <div class="copy__bar">
+            <strong>Hashtags</strong>
+            <button class="btn btn--sm" type="button" onclick="copyEl(this, 'hash-leedsunited', 'Hashtags copiés ✓')">Copier les hashtags</button>
+          </div>
+          <pre id="hash-leedsunited">#LeedsUnited #LUFC #Leeds #MOT #EllandRoad #PremierLeague #FootballQuiz #QuizTime #ThreeLionsQuiz</pre>
+          <div class="copy__bar">
+            <strong>Commentaire à épingler</strong>
+            <button class="btn btn--sm" type="button" onclick="copyEl(this, 'com-leedsunited', 'Commentaire copié ✓')">Copier le commentaire</button>
+          </div>
+          <pre id="com-leedsunited">Tag a Leeds fan who insists Elland Road is the loudest ground in England. 👇</pre>
+          <details>
+            <summary>Alt text, idée de story et idée audio</summary>
+            <p><strong>Alt text :</strong> <span id="alt-leedsunited">Reel cover: the headline &quot;Think you know Leeds United?&quot; in cream and gold above the retro Leeds United quiz poster, with a &quot;24 questions&quot; sticker. Background is white with diagonal stripes; a yellow button at the bottom reads &quot;Play free · link in bio&quot;.</span>
+              <button class="btn btn--sm" type="button" onclick="copyEl(this, 'alt-leedsunited', 'Alt text copié ✓')">Copier</button></p>
+            <p><strong>Idée de story :</strong> Poll: &quot;Can you score 8/8 in the Leeds Warm-up?&quot; plus the quiz link sticker.</p>
+            <p><strong>Idée audio :</strong> Yorkshire indie or a rousing &quot;Marching On Together&quot; style chant from the in-app library.</p>
+          </details>
+        </div>
+      </div>
+    </article>
+    <article class="card" id="post-sunderland">
+      <div class="card__head">
+        <div>
+          <span class="postnum">Post 11 · Semaine 3</span>
+          <h2>Sunderland <small>· 24 questions</small></h2>
+          <p class="meta">2027-01-18 · Mon · 18:30 UK / 19:30 Paris</p>
+        </div>
+        <span class="badge">Reel 14 s · 9:16</span>
+      </div>
+      <div class="card__body">
+        <div class="media">
+          <video controls muted loop playsinline preload="metadata" poster="covers/sunderland.jpg" src="reels/sunderland.mp4"></video>
+          <div class="downloads">
+            <a class="btn btn--primary" href="reels/sunderland.mp4" download>Télécharger le réel (MP4)</a>
+            <a class="btn" href="covers/sunderland.jpg" download>Télécharger la couverture</a>
+            <a class="btn" href="feed/sunderland-feed.jpg" download>Visuel feed 4:5</a>
+          </div>
+        </div>
+        <div class="copy">
+          <div class="copy__bar">
+            <strong>Description Instagram</strong>
+            <button class="btn btn--primary btn--sm" type="button" onclick="copyEl(this, 'cap-sunderland', 'Description copiée ✓')">Copier la description</button>
+          </div>
+          <pre id="cap-sunderland">Black Cats, Stadium of Light and 6 league titles: are you a real Mackem? 🔴⚪
+
+From Roker Park to the Stadium of Light and the club&#x27;s six league titles, 24 questions on Sunderland&#x27;s history, cup shocks, derbies and loyal fans.
+
+🎯 24 questions · 3 difficulty levels · Solo, Duel, Multi or Online.
+🔗 Play free — link in bio: threelions-quiz.freebuff.site/quiz/sunderland/
+
+💬 Can you score 8/8 in the Warm-up? Drop your score below 👇
+
+#Sunderland #SAFC #BlackCats #HawayTheLads #PremierLeague #FootballQuiz #QuizTime #ThreeLionsQuiz</pre>
+          <div class="copy__bar">
+            <strong>Hashtags</strong>
+            <button class="btn btn--sm" type="button" onclick="copyEl(this, 'hash-sunderland', 'Hashtags copiés ✓')">Copier les hashtags</button>
+          </div>
+          <pre id="hash-sunderland">#Sunderland #SAFC #BlackCats #HawayTheLads #PremierLeague #FootballQuiz #QuizTime #ThreeLionsQuiz</pre>
+          <div class="copy__bar">
+            <strong>Commentaire à épingler</strong>
+            <button class="btn btn--sm" type="button" onclick="copyEl(this, 'com-sunderland', 'Commentaire copié ✓')">Copier le commentaire</button>
+          </div>
+          <pre id="com-sunderland">Tag a Sunderland fan who still believes next season is THE season. 👇</pre>
+          <details>
+            <summary>Alt text, idée de story et idée audio</summary>
+            <p><strong>Alt text :</strong> <span id="alt-sunderland">Reel cover: the headline &quot;Think you know Sunderland?&quot; in cream and gold above the retro Sunderland quiz poster, with a &quot;24 questions&quot; sticker. Background is red &amp; white with diagonal stripes; a yellow button at the bottom reads &quot;Play free · link in bio&quot;.</span>
+              <button class="btn btn--sm" type="button" onclick="copyEl(this, 'alt-sunderland', 'Alt text copié ✓')">Copier</button></p>
+            <p><strong>Idée de story :</strong> Poll: &quot;Can you score 8/8 in the Sunderland Warm-up?&quot; plus the quiz link sticker.</p>
+            <p><strong>Idée audio :</strong> Anthemic indie rock or a passionate North East chant from the in-app library.</p>
+          </details>
+        </div>
+      </div>
+    </article>
+    <article class="card" id="post-brighton">
+      <div class="card__head">
+        <div>
+          <span class="postnum">Post 12 · Semaine 3</span>
+          <h2>Brighton &amp; Hove Albion <small>· 24 questions</small></h2>
+          <p class="meta">2027-01-19 · Tue · 18:30 UK / 19:30 Paris</p>
+        </div>
+        <span class="badge">Reel 14 s · 9:16</span>
+      </div>
+      <div class="card__body">
+        <div class="media">
+          <video controls muted loop playsinline preload="metadata" poster="covers/brighton.jpg" src="reels/brighton.mp4"></video>
+          <div class="downloads">
+            <a class="btn btn--primary" href="reels/brighton.mp4" download>Télécharger le réel (MP4)</a>
+            <a class="btn" href="covers/brighton.jpg" download>Télécharger la couverture</a>
+            <a class="btn" href="feed/brighton-feed.jpg" download>Visuel feed 4:5</a>
+          </div>
+        </div>
+        <div class="copy">
+          <div class="copy__bar">
+            <strong>Description Instagram</strong>
+            <button class="btn btn--primary btn--sm" type="button" onclick="copyEl(this, 'cap-brighton', 'Description copiée ✓')">Copier la description</button>
+          </div>
+          <pre id="cap-brighton">Seagulls at the Amex: how well do you know Brighton? 🕊️🔵⚪
+
+From the Goldstone Ground to European nights at the Amex, 24 questions cover the Seagulls&#x27; rise, great escapes and modern-day heroes.
+
+🎯 24 questions · 3 difficulty levels · Solo, Duel, Multi or Online.
+🔗 Play free — link in bio: threelions-quiz.freebuff.site/quiz/brighton/
+
+💬 Can you score 8/8 in the Warm-up? Drop your score below 👇
+
+#Brighton #BHAFC #Seagulls #Albion #PremierLeague #FootballQuiz #QuizTime #ThreeLionsQuiz</pre>
+          <div class="copy__bar">
+            <strong>Hashtags</strong>
+            <button class="btn btn--sm" type="button" onclick="copyEl(this, 'hash-brighton', 'Hashtags copiés ✓')">Copier les hashtags</button>
+          </div>
+          <pre id="hash-brighton">#Brighton #BHAFC #Seagulls #Albion #PremierLeague #FootballQuiz #QuizTime #ThreeLionsQuiz</pre>
+          <div class="copy__bar">
+            <strong>Commentaire à épingler</strong>
+            <button class="btn btn--sm" type="button" onclick="copyEl(this, 'com-brighton', 'Commentaire copié ✓')">Copier le commentaire</button>
+          </div>
+          <pre id="com-brighton">Tag a Brighton fan who says the Amex atmosphere is the best in the league. 👇</pre>
+          <details>
+            <summary>Alt text, idée de story et idée audio</summary>
+            <p><strong>Alt text :</strong> <span id="alt-brighton">Reel cover: the headline &quot;Think you know Brighton &amp; Hove Albion?&quot; in cream and gold above the retro Brighton &amp; Hove Albion quiz poster, with a &quot;24 questions&quot; sticker. Background is blue &amp; white with diagonal stripes; a yellow button at the bottom reads &quot;Play free · link in bio&quot;.</span>
+              <button class="btn btn--sm" type="button" onclick="copyEl(this, 'alt-brighton', 'Alt text copié ✓')">Copier</button></p>
+            <p><strong>Idée de story :</strong> Poll: &quot;Can you score 8/8 in the Brighton Warm-up?&quot; plus the quiz link sticker.</p>
+            <p><strong>Idée audio :</strong> Sunny indie pop or a fun seaside-rock track from the in-app library.</p>
+          </details>
+        </div>
+      </div>
+    </article>
+    <article class="card" id="post-nottingham-forest">
+      <div class="card__head">
+        <div>
+          <span class="postnum">Post 13 · Semaine 3</span>
+          <h2>Nottingham Forest <small>· 24 questions</small></h2>
+          <p class="meta">2027-01-20 · Wed · 18:30 UK / 19:30 Paris</p>
+        </div>
+        <span class="badge">Reel 14 s · 9:16</span>
+      </div>
+      <div class="card__body">
+        <div class="media">
+          <video controls muted loop playsinline preload="metadata" poster="covers/nottingham-forest.jpg" src="reels/nottingham-forest.mp4"></video>
+          <div class="downloads">
+            <a class="btn btn--primary" href="reels/nottingham-forest.mp4" download>Télécharger le réel (MP4)</a>
+            <a class="btn" href="covers/nottingham-forest.jpg" download>Télécharger la couverture</a>
+            <a class="btn" href="feed/nottingham-forest-feed.jpg" download>Visuel feed 4:5</a>
+          </div>
+        </div>
+        <div class="copy">
+          <div class="copy__bar">
+            <strong>Description Instagram</strong>
+            <button class="btn btn--primary btn--sm" type="button" onclick="copyEl(this, 'cap-nottinghamforest', 'Description copiée ✓')">Copier la description</button>
+          </div>
+          <pre id="cap-nottinghamforest">2 European Cups. 1 league title. A City Ground that shakes. 🌳🔴
+
+From Brian Clough&#x27;s miracle men to the modern City Ground return, 24 questions on Forest&#x27;s European glory, legends and rise.
+
+🎯 24 questions · 3 difficulty levels · Solo, Duel, Multi or Online.
+🔗 Play free — link in bio: threelions-quiz.freebuff.site/quiz/nottingham-forest/
+
+💬 Can you score 8/8 in the Warm-up? Drop your score below 👇
+
+#NottinghamForest #NFFC #Forest #YouReds #CityGround #PremierLeague #FootballQuiz #QuizTime #ThreeLionsQuiz</pre>
+          <div class="copy__bar">
+            <strong>Hashtags</strong>
+            <button class="btn btn--sm" type="button" onclick="copyEl(this, 'hash-nottinghamforest', 'Hashtags copiés ✓')">Copier les hashtags</button>
+          </div>
+          <pre id="hash-nottinghamforest">#NottinghamForest #NFFC #Forest #YouReds #CityGround #PremierLeague #FootballQuiz #QuizTime #ThreeLionsQuiz</pre>
+          <div class="copy__bar">
+            <strong>Commentaire à épingler</strong>
+            <button class="btn btn--sm" type="button" onclick="copyEl(this, 'com-nottinghamforest', 'Commentaire copié ✓')">Copier le commentaire</button>
+          </div>
+          <pre id="com-nottinghamforest">Tag a Forest fan who can still name the 1980 European Cup final XI. 👇</pre>
+          <details>
+            <summary>Alt text, idée de story et idée audio</summary>
+            <p><strong>Alt text :</strong> <span id="alt-nottinghamforest">Reel cover: the headline &quot;Think you know Nottingham Forest?&quot; in cream and gold above the retro Nottingham Forest quiz poster, with a &quot;24 questions&quot; sticker. Background is red &amp; white with diagonal stripes; a yellow button at the bottom reads &quot;Play free · link in bio&quot;.</span>
+              <button class="btn btn--sm" type="button" onclick="copyEl(this, 'alt-nottinghamforest', 'Alt text copié ✓')">Copier</button></p>
+            <p><strong>Idée de story :</strong> Poll: &quot;Can you score 8/8 in the Nottingham Forest Warm-up?&quot; plus the quiz link sticker.</p>
+            <p><strong>Idée audio :</strong> Psychedelic rock or a punchy Midlands indie track from the in-app library.</p>
+          </details>
+        </div>
+      </div>
+    </article>
+    <article class="card" id="post-fulham">
+      <div class="card__head">
+        <div>
+          <span class="postnum">Post 14 · Semaine 3</span>
+          <h2>Fulham <small>· 24 questions</small></h2>
+          <p class="meta">2027-01-21 · Thu · 18:30 UK / 19:30 Paris</p>
+        </div>
+        <span class="badge">Reel 14 s · 9:16</span>
+      </div>
+      <div class="card__body">
+        <div class="media">
+          <video controls muted loop playsinline preload="metadata" poster="covers/fulham.jpg" src="reels/fulham.mp4"></video>
+          <div class="downloads">
+            <a class="btn btn--primary" href="reels/fulham.mp4" download>Télécharger le réel (MP4)</a>
+            <a class="btn" href="covers/fulham.jpg" download>Télécharger la couverture</a>
+            <a class="btn" href="feed/fulham-feed.jpg" download>Visuel feed 4:5</a>
+          </div>
+        </div>
+        <div class="copy">
+          <div class="copy__bar">
+            <strong>Description Instagram</strong>
+            <button class="btn btn--primary btn--sm" type="button" onclick="copyEl(this, 'cap-fulham', 'Description copiée ✓')">Copier la description</button>
+          </div>
+          <pre id="cap-fulham">Craven Cottage charm, white-and-black stripes: how much do you really know? ⚪⚫
+
+From the old cottage and Johnny Haynes to the Europa League final run under Roy Hodgson, 24 questions on Fulham&#x27;s history, legends and famous upsets.
+
+🎯 24 questions · 3 difficulty levels · Solo, Duel, Multi or Online.
+🔗 Play free — link in bio: threelions-quiz.freebuff.site/quiz/fulham/
+
+💬 Can you score 8/8 in the Warm-up? Drop your score below 👇
+
+#Fulham #FFC #Cottage #COYW #PremierLeague #FootballQuiz #QuizTime #ThreeLionsQuiz</pre>
+          <div class="copy__bar">
+            <strong>Hashtags</strong>
+            <button class="btn btn--sm" type="button" onclick="copyEl(this, 'hash-fulham', 'Hashtags copiés ✓')">Copier les hashtags</button>
+          </div>
+          <pre id="hash-fulham">#Fulham #FFC #Cottage #COYW #PremierLeague #FootballQuiz #QuizTime #ThreeLionsQuiz</pre>
+          <div class="copy__bar">
+            <strong>Commentaire à épingler</strong>
+            <button class="btn btn--sm" type="button" onclick="copyEl(this, 'com-fulham', 'Commentaire copié ✓')">Copier le commentaire</button>
+          </div>
+          <pre id="com-fulham">Tag a Fulham fan who still talks about that Europa League run. 👇</pre>
+          <details>
+            <summary>Alt text, idée de story et idée audio</summary>
+            <p><strong>Alt text :</strong> <span id="alt-fulham">Reel cover: the headline &quot;Think you know Fulham?&quot; in cream and gold above the retro Fulham quiz poster, with a &quot;24 questions&quot; sticker. Background is white &amp; black with diagonal stripes; a yellow button at the bottom reads &quot;Play free · link in bio&quot;.</span>
+              <button class="btn btn--sm" type="button" onclick="copyEl(this, 'alt-fulham', 'Alt text copié ✓')">Copier</button></p>
+            <p><strong>Idée de story :</strong> Poll: &quot;Can you score 8/8 in the Fulham Warm-up?&quot; plus the quiz link sticker.</p>
+            <p><strong>Idée audio :</strong> Laid-back West London indie or funk from the in-app library.</p>
+          </details>
+        </div>
+      </div>
+    </article>
+    <article class="card" id="post-crystal-palace">
+      <div class="card__head">
+        <div>
+          <span class="postnum">Post 15 · Semaine 3</span>
+          <h2>Crystal Palace <small>· 24 questions</small></h2>
+          <p class="meta">2027-01-22 · Fri · 18:30 UK / 19:30 Paris</p>
+        </div>
+        <span class="badge">Reel 14 s · 9:16</span>
+      </div>
+      <div class="card__body">
+        <div class="media">
+          <video controls muted loop playsinline preload="metadata" poster="covers/crystal-palace.jpg" src="reels/crystal-palace.mp4"></video>
+          <div class="downloads">
+            <a class="btn btn--primary" href="reels/crystal-palace.mp4" download>Télécharger le réel (MP4)</a>
+            <a class="btn" href="covers/crystal-palace.jpg" download>Télécharger la couverture</a>
+            <a class="btn" href="feed/crystal-palace-feed.jpg" download>Visuel feed 4:5</a>
+          </div>
+        </div>
+        <div class="copy">
+          <div class="copy__bar">
+            <strong>Description Instagram</strong>
+            <button class="btn btn--primary btn--sm" type="button" onclick="copyEl(this, 'cap-crystalpalace', 'Description copiée ✓')">Copier la description</button>
+          </div>
+          <pre id="cap-crystalpalace">Glad all over! Are you an Eagles expert? 🦅🔴🔵
+
+From Selhurst Park noise and the Holmesdale End to Wembley trips and famous upsets, 24 questions on Crystal Palace&#x27;s past and present.
+
+🎯 24 questions · 3 difficulty levels · Solo, Duel, Multi or Online.
+🔗 Play free — link in bio: threelions-quiz.freebuff.site/quiz/crystal-palace/
+
+💬 Can you score 8/8 in the Warm-up? Drop your score below 👇
+
+#CrystalPalace #CPFC #Eagles #GladAllOver #PremierLeague #FootballQuiz #QuizTime #ThreeLionsQuiz</pre>
+          <div class="copy__bar">
+            <strong>Hashtags</strong>
+            <button class="btn btn--sm" type="button" onclick="copyEl(this, 'hash-crystalpalace', 'Hashtags copiés ✓')">Copier les hashtags</button>
+          </div>
+          <pre id="hash-crystalpalace">#CrystalPalace #CPFC #Eagles #GladAllOver #PremierLeague #FootballQuiz #QuizTime #ThreeLionsQuiz</pre>
+          <div class="copy__bar">
+            <strong>Commentaire à épingler</strong>
+            <button class="btn btn--sm" type="button" onclick="copyEl(this, 'com-crystalpalace', 'Commentaire copié ✓')">Copier le commentaire</button>
+          </div>
+          <pre id="com-crystalpalace">Tag a Palace fan who brings the loudest voice to the Holmesdale. 👇</pre>
+          <details>
+            <summary>Alt text, idée de story et idée audio</summary>
+            <p><strong>Alt text :</strong> <span id="alt-crystalpalace">Reel cover: the headline &quot;Think you know Crystal Palace?&quot; in cream and gold above the retro Crystal Palace quiz poster, with a &quot;24 questions&quot; sticker. Background is red &amp; blue with diagonal stripes; a yellow button at the bottom reads &quot;Play free · link in bio&quot;.</span>
+              <button class="btn btn--sm" type="button" onclick="copyEl(this, 'alt-crystalpalace', 'Alt text copié ✓')">Copier</button></p>
+            <p><strong>Idée de story :</strong> Poll: &quot;Can you score 8/8 in the Crystal Palace Warm-up?&quot; plus the quiz link sticker.</p>
+            <p><strong>Idée audio :</strong> Bouncy glam-rock energy or a classic South London chant from the in-app library.</p>
+          </details>
+        </div>
+      </div>
+    </article>
+    <article class="card" id="post-brentford">
+      <div class="card__head">
+        <div>
+          <span class="postnum">Post 16 · Semaine 4</span>
+          <h2>Brentford <small>· 24 questions</small></h2>
+          <p class="meta">2027-01-25 · Mon · 18:30 UK / 19:30 Paris</p>
+        </div>
+        <span class="badge">Reel 14 s · 9:16</span>
+      </div>
+      <div class="card__body">
+        <div class="media">
+          <video controls muted loop playsinline preload="metadata" poster="covers/brentford.jpg" src="reels/brentford.mp4"></video>
+          <div class="downloads">
+            <a class="btn btn--primary" href="reels/brentford.mp4" download>Télécharger le réel (MP4)</a>
+            <a class="btn" href="covers/brentford.jpg" download>Télécharger la couverture</a>
+            <a class="btn" href="feed/brentford-feed.jpg" download>Visuel feed 4:5</a>
+          </div>
+        </div>
+        <div class="copy">
+          <div class="copy__bar">
+            <strong>Description Instagram</strong>
+            <button class="btn btn--primary btn--sm" type="button" onclick="copyEl(this, 'cap-brentford', 'Description copiée ✓')">Copier la description</button>
+          </div>
+          <pre id="cap-brentford">From League Two to the Premier League: the Bees have earned their buzz. 🐝
+
+24 questions on Brentford&#x27;s remarkable climb, Griffin Park memories, Wembley play-off glory and the promotion heroes who made it happen.
+
+🎯 24 questions · 3 difficulty levels · Solo, Duel, Multi or Online.
+🔗 Play free — link in bio: threelions-quiz.freebuff.site/quiz/brentford/
+
+💬 Can you score 8/8 in the Warm-up? Drop your score below 👇
+
+#Brentford #BrentfordFC #Bees #COYB #PremierLeague #FootballQuiz #QuizTime #ThreeLionsQuiz</pre>
+          <div class="copy__bar">
+            <strong>Hashtags</strong>
+            <button class="btn btn--sm" type="button" onclick="copyEl(this, 'hash-brentford', 'Hashtags copiés ✓')">Copier les hashtags</button>
+          </div>
+          <pre id="hash-brentford">#Brentford #BrentfordFC #Bees #COYB #PremierLeague #FootballQuiz #QuizTime #ThreeLionsQuiz</pre>
+          <div class="copy__bar">
+            <strong>Commentaire à épingler</strong>
+            <button class="btn btn--sm" type="button" onclick="copyEl(this, 'com-brentford', 'Commentaire copié ✓')">Copier le commentaire</button>
+          </div>
+          <pre id="com-brentford">Tag a Brentford fan who still misses a pint in one of the four pubs around Griffin Park. 🍻👇</pre>
+          <details>
+            <summary>Alt text, idée de story et idée audio</summary>
+            <p><strong>Alt text :</strong> <span id="alt-brentford">Reel cover: the headline &quot;Think you know Brentford?&quot; in cream and gold above the retro Brentford quiz poster, with a &quot;24 questions&quot; sticker. Background is red &amp; white with diagonal stripes; a yellow button at the bottom reads &quot;Play free · link in bio&quot;.</span>
+              <button class="btn btn--sm" type="button" onclick="copyEl(this, 'alt-brentford', 'Alt text copié ✓')">Copier</button></p>
+            <p><strong>Idée de story :</strong> Poll: &quot;Who is Brentford&#x27;s best signing of the Premier League era?&quot; plus the quiz link sticker.</p>
+            <p><strong>Idée audio :</strong> Quirky indie or upbeat funk from the in-app library.</p>
+          </details>
+        </div>
+      </div>
+    </article>
+    <article class="card" id="post-bournemouth">
+      <div class="card__head">
+        <div>
+          <span class="postnum">Post 17 · Semaine 4</span>
+          <h2>AFC Bournemouth <small>· 24 questions</small></h2>
+          <p class="meta">2027-01-26 · Tue · 18:30 UK / 19:30 Paris</p>
+        </div>
+        <span class="badge">Reel 14 s · 9:16</span>
+      </div>
+      <div class="card__body">
+        <div class="media">
+          <video controls muted loop playsinline preload="metadata" poster="covers/bournemouth.jpg" src="reels/bournemouth.mp4"></video>
+          <div class="downloads">
+            <a class="btn btn--primary" href="reels/bournemouth.mp4" download>Télécharger le réel (MP4)</a>
+            <a class="btn" href="covers/bournemouth.jpg" download>Télécharger la couverture</a>
+            <a class="btn" href="feed/bournemouth-feed.jpg" download>Visuel feed 4:5</a>
+          </div>
+        </div>
+        <div class="copy">
+          <div class="copy__bar">
+            <strong>Description Instagram</strong>
+            <button class="btn btn--primary btn--sm" type="button" onclick="copyEl(this, 'cap-bournemouth', 'Description copiée ✓')">Copier la description</button>
+          </div>
+          <pre id="cap-bournemouth">Cherries, red and black: let&#x27;s see what you have got. 🍒
+
+From the old Dean Court days to Premier League survival and the rise under Eddie Howe, 24 questions on AFC Bournemouth&#x27;s journey, players and big wins.
+
+🎯 24 questions · 3 difficulty levels · Solo, Duel, Multi or Online.
+🔗 Play free — link in bio: threelions-quiz.freebuff.site/quiz/bournemouth/
+
+💬 Can you score 8/8 in the Warm-up? Drop your score below 👇
+
+#AFCBournemouth #AFCB #Cherries #UpTheCherries #PremierLeague #FootballQuiz #QuizTime #ThreeLionsQuiz</pre>
+          <div class="copy__bar">
+            <strong>Hashtags</strong>
+            <button class="btn btn--sm" type="button" onclick="copyEl(this, 'hash-bournemouth', 'Hashtags copiés ✓')">Copier les hashtags</button>
+          </div>
+          <pre id="hash-bournemouth">#AFCBournemouth #AFCB #Cherries #UpTheCherries #PremierLeague #FootballQuiz #QuizTime #ThreeLionsQuiz</pre>
+          <div class="copy__bar">
+            <strong>Commentaire à épingler</strong>
+            <button class="btn btn--sm" type="button" onclick="copyEl(this, 'com-bournemouth', 'Commentaire copié ✓')">Copier le commentaire</button>
+          </div>
+          <pre id="com-bournemouth">Tag a Cherries fan who has been there since League Two. 👇</pre>
+          <details>
+            <summary>Alt text, idée de story et idée audio</summary>
+            <p><strong>Alt text :</strong> <span id="alt-bournemouth">Reel cover: the headline &quot;Think you know AFC Bournemouth?&quot; in cream and gold above the retro AFC Bournemouth quiz poster, with a &quot;24 questions&quot; sticker. Background is red &amp; black with diagonal stripes; a yellow button at the bottom reads &quot;Play free · link in bio&quot;.</span>
+              <button class="btn btn--sm" type="button" onclick="copyEl(this, 'alt-bournemouth', 'Alt text copié ✓')">Copier</button></p>
+            <p><strong>Idée de story :</strong> Poll: &quot;Can you score 8/8 in the Bournemouth Warm-up?&quot; plus the quiz link sticker.</p>
+            <p><strong>Idée audio :</strong> Sunny indie rock or a breezy south-coast track from the in-app library.</p>
+          </details>
+        </div>
+      </div>
+    </article>
+    <article class="card" id="post-ipswich-town">
+      <div class="card__head">
+        <div>
+          <span class="postnum">Post 18 · Semaine 4</span>
+          <h2>Ipswich Town <small>· 24 questions</small></h2>
+          <p class="meta">2027-01-27 · Wed · 18:30 UK / 19:30 Paris</p>
+        </div>
+        <span class="badge">Reel 14 s · 9:16</span>
+      </div>
+      <div class="card__body">
+        <div class="media">
+          <video controls muted loop playsinline preload="metadata" poster="covers/ipswich-town.jpg" src="reels/ipswich-town.mp4"></video>
+          <div class="downloads">
+            <a class="btn btn--primary" href="reels/ipswich-town.mp4" download>Télécharger le réel (MP4)</a>
+            <a class="btn" href="covers/ipswich-town.jpg" download>Télécharger la couverture</a>
+            <a class="btn" href="feed/ipswich-town-feed.jpg" download>Visuel feed 4:5</a>
+          </div>
+        </div>
+        <div class="copy">
+          <div class="copy__bar">
+            <strong>Description Instagram</strong>
+            <button class="btn btn--primary btn--sm" type="button" onclick="copyEl(this, 'cap-ipswichtown', 'Description copiée ✓')">Copier la description</button>
+          </div>
+          <pre id="cap-ipswichtown">Tractor Boys, Portman Road and the Robson era: how well do you know Ipswich? 🔵⚪
+
+From Sir Alf Ramsey&#x27;s champions to Bobby Robson&#x27;s FA Cup and UEFA Cup winners, 24 questions on Ipswich Town&#x27;s golden years, great players and famous days.
+
+🎯 24 questions · 3 difficulty levels · Solo, Duel, Multi or Online.
+🔗 Play free — link in bio: threelions-quiz.freebuff.site/quiz/ipswich-town/
+
+💬 Can you score 8/8 in the Warm-up? Drop your score below 👇
+
+#IpswichTown #ITFC #Blues #COYB #PortmanRoad #PremierLeague #FootballQuiz #QuizTime #ThreeLionsQuiz</pre>
+          <div class="copy__bar">
+            <strong>Hashtags</strong>
+            <button class="btn btn--sm" type="button" onclick="copyEl(this, 'hash-ipswichtown', 'Hashtags copiés ✓')">Copier les hashtags</button>
+          </div>
+          <pre id="hash-ipswichtown">#IpswichTown #ITFC #Blues #COYB #PortmanRoad #PremierLeague #FootballQuiz #QuizTime #ThreeLionsQuiz</pre>
+          <div class="copy__bar">
+            <strong>Commentaire à épingler</strong>
+            <button class="btn btn--sm" type="button" onclick="copyEl(this, 'com-ipswichtown', 'Commentaire copié ✓')">Copier le commentaire</button>
+          </div>
+          <pre id="com-ipswichtown">Tag an Ipswich fan who still talks about the UEFA Cup nights at Portman Road. 👇</pre>
+          <details>
+            <summary>Alt text, idée de story et idée audio</summary>
+            <p><strong>Alt text :</strong> <span id="alt-ipswichtown">Reel cover: the headline &quot;Think you know Ipswich Town?&quot; in cream and gold above the retro Ipswich Town quiz poster, with a &quot;24 questions&quot; sticker. Background is blue &amp; white with diagonal stripes; a yellow button at the bottom reads &quot;Play free · link in bio&quot;.</span>
+              <button class="btn btn--sm" type="button" onclick="copyEl(this, 'alt-ipswichtown', 'Alt text copié ✓')">Copier</button></p>
+            <p><strong>Idée de story :</strong> Poll: &quot;Can you score 8/8 in the Ipswich Warm-up?&quot; plus the quiz link sticker.</p>
+            <p><strong>Idée audio :</strong> Classic rock or a warm Suffolk folk-rock track from the in-app library.</p>
+          </details>
+        </div>
+      </div>
+    </article>
+    <article class="card" id="post-coventry-city">
+      <div class="card__head">
+        <div>
+          <span class="postnum">Post 19 · Semaine 4</span>
+          <h2>Coventry City <small>· 24 questions</small></h2>
+          <p class="meta">2027-01-28 · Thu · 18:30 UK / 19:30 Paris</p>
+        </div>
+        <span class="badge">Reel 14 s · 9:16</span>
+      </div>
+      <div class="card__body">
+        <div class="media">
+          <video controls muted loop playsinline preload="metadata" poster="covers/coventry-city.jpg" src="reels/coventry-city.mp4"></video>
+          <div class="downloads">
+            <a class="btn btn--primary" href="reels/coventry-city.mp4" download>Télécharger le réel (MP4)</a>
+            <a class="btn" href="covers/coventry-city.jpg" download>Télécharger la couverture</a>
+            <a class="btn" href="feed/coventry-city-feed.jpg" download>Visuel feed 4:5</a>
+          </div>
+        </div>
+        <div class="copy">
+          <div class="copy__bar">
+            <strong>Description Instagram</strong>
+            <button class="btn btn--primary btn--sm" type="button" onclick="copyEl(this, 'cap-coventrycity', 'Description copiée ✓')">Copier la description</button>
+          </div>
+          <pre id="cap-coventrycity">Sky Blues, 1987 FA Cup magic: time to test your Coventry knowledge. 🩵
+
+From Highfield Road to the Coventry Building Society Arena and the 1987 Wembley upset, 24 questions on the Sky Blues&#x27; history, legends and return to the top flight.
+
+🎯 24 questions · 3 difficulty levels · Solo, Duel, Multi or Online.
+🔗 Play free — link in bio: threelions-quiz.freebuff.site/quiz/coventry-city/
+
+💬 Can you score 8/8 in the Warm-up? Drop your score below 👇
+
+#CoventryCity #CCFC #SkyBlues #PUSB #PremierLeague #FootballQuiz #QuizTime #ThreeLionsQuiz</pre>
+          <div class="copy__bar">
+            <strong>Hashtags</strong>
+            <button class="btn btn--sm" type="button" onclick="copyEl(this, 'hash-coventrycity', 'Hashtags copiés ✓')">Copier les hashtags</button>
+          </div>
+          <pre id="hash-coventrycity">#CoventryCity #CCFC #SkyBlues #PUSB #PremierLeague #FootballQuiz #QuizTime #ThreeLionsQuiz</pre>
+          <div class="copy__bar">
+            <strong>Commentaire à épingler</strong>
+            <button class="btn btn--sm" type="button" onclick="copyEl(this, 'com-coventrycity', 'Commentaire copié ✓')">Copier le commentaire</button>
+          </div>
+          <pre id="com-coventrycity">Tag a Coventry fan who has watched Keith Houchen&#x27;s diving header more than 100 times. 👇</pre>
+          <details>
+            <summary>Alt text, idée de story et idée audio</summary>
+            <p><strong>Alt text :</strong> <span id="alt-coventrycity">Reel cover: the headline &quot;Think you know Coventry City?&quot; in cream and gold above the retro Coventry City quiz poster, with a &quot;24 questions&quot; sticker. Background is sky blue with diagonal stripes; a yellow button at the bottom reads &quot;Play free · link in bio&quot;.</span>
+              <button class="btn btn--sm" type="button" onclick="copyEl(this, 'alt-coventrycity', 'Alt text copié ✓')">Copier</button></p>
+            <p><strong>Idée de story :</strong> Poll: &quot;Can you score 8/8 in the Coventry Warm-up?&quot; plus the quiz link sticker.</p>
+            <p><strong>Idée audio :</strong> Two-tone or ska energy from the in-app library: perfect for a Midlands club with history.</p>
+          </details>
+        </div>
+      </div>
+    </article>
+    <article class="card" id="post-hull-city">
+      <div class="card__head">
+        <div>
+          <span class="postnum">Post 20 · Semaine 4</span>
+          <h2>Hull City <small>· 24 questions</small></h2>
+          <p class="meta">2027-01-29 · Fri · 18:30 UK / 19:30 Paris</p>
+        </div>
+        <span class="badge">Reel 14 s · 9:16</span>
+      </div>
+      <div class="card__body">
+        <div class="media">
+          <video controls muted loop playsinline preload="metadata" poster="covers/hull-city.jpg" src="reels/hull-city.mp4"></video>
+          <div class="downloads">
+            <a class="btn btn--primary" href="reels/hull-city.mp4" download>Télécharger le réel (MP4)</a>
+            <a class="btn" href="covers/hull-city.jpg" download>Télécharger la couverture</a>
+            <a class="btn" href="feed/hull-city-feed.jpg" download>Visuel feed 4:5</a>
+          </div>
+        </div>
+        <div class="copy">
+          <div class="copy__bar">
+            <strong>Description Instagram</strong>
+            <button class="btn btn--primary btn--sm" type="button" onclick="copyEl(this, 'cap-hullcity', 'Description copiée ✓')">Copier la description</button>
+          </div>
+          <pre id="cap-hullcity">Tigers, amber and black: let&#x27;s see your Hull City knowledge. 🐯
+
+From Boothferry Park to the MKM Stadium and the club&#x27;s Premier League days, 24 questions on the Tigers&#x27; history, cup runs and cult heroes.
+
+🎯 24 questions · 3 difficulty levels · Solo, Duel, Multi or Online.
+🔗 Play free — link in bio: threelions-quiz.freebuff.site/quiz/hull-city/
+
+💬 Can you score 8/8 in the Warm-up? Drop your score below 👇
+
+#HullCity #HCAFC #Tigers #UpTheTigers #PremierLeague #FootballQuiz #QuizTime #ThreeLionsQuiz</pre>
+          <div class="copy__bar">
+            <strong>Hashtags</strong>
+            <button class="btn btn--sm" type="button" onclick="copyEl(this, 'hash-hullcity', 'Hashtags copiés ✓')">Copier les hashtags</button>
+          </div>
+          <pre id="hash-hullcity">#HullCity #HCAFC #Tigers #UpTheTigers #PremierLeague #FootballQuiz #QuizTime #ThreeLionsQuiz</pre>
+          <div class="copy__bar">
+            <strong>Commentaire à épingler</strong>
+            <button class="btn btn--sm" type="button" onclick="copyEl(this, 'com-hullcity', 'Commentaire copié ✓')">Copier le commentaire</button>
+          </div>
+          <pre id="com-hullcity">Tag a Hull fan who still talks about the 2014 FA Cup final run. 👇</pre>
+          <details>
+            <summary>Alt text, idée de story et idée audio</summary>
+            <p><strong>Alt text :</strong> <span id="alt-hullcity">Reel cover: the headline &quot;Think you know Hull City?&quot; in cream and gold above the retro Hull City quiz poster, with a &quot;24 questions&quot; sticker. Background is amber &amp; black with diagonal stripes; a yellow button at the bottom reads &quot;Play free · link in bio&quot;.</span>
+              <button class="btn btn--sm" type="button" onclick="copyEl(this, 'alt-hullcity', 'Alt text copié ✓')">Copier</button></p>
+            <p><strong>Idée de story :</strong> Poll: &quot;Can you score 8/8 in the Hull City Warm-up?&quot; plus the quiz link sticker.</p>
+            <p><strong>Idée audio :</strong> Pacy indie rock or a northern soul track from the in-app library.</p>
+          </details>
+        </div>
+      </div>
+    </article>
+    </div>
+  </section>
+
+  <footer>
+    Three Lions Quiz · Pack Instagram généré depuis les quiz du site · Quiz non officiels, faits par des fans. Utilise uniquement la musique de la bibliothèque audio d'Instagram.
+  </footer>
+</div>
+
+<script>
+function fallbackCopy(text) {
+  const ta = document.createElement('textarea');
+  ta.value = text;
+  ta.setAttribute('readonly', '');
+  ta.style.position = 'fixed';
+  ta.style.left = '-9999px';
+  document.body.appendChild(ta);
+  ta.select();
+  let ok = false;
+  try { ok = document.execCommand('copy'); } catch (e) { ok = false; }
+  document.body.removeChild(ta);
+  return ok;
+}
+async function copyEl(btn, id, okText) {
+  const el = document.getElementById(id);
+  if (!el) return;
+  const text = el.innerText;
+  let ok = false;
+  if (navigator.clipboard && window.isSecureContext) {
+    try { await navigator.clipboard.writeText(text); ok = true; } catch (e) { ok = fallbackCopy(text); }
+  } else {
+    ok = fallbackCopy(text);
+  }
+  const prev = btn.textContent;
+  btn.textContent = ok ? okText : 'Copie impossible — sélectionne le texte';
+  btn.classList.toggle('is-done', ok);
+  setTimeout(() => { btn.textContent = prev; btn.classList.remove('is-done'); }, 2200);
+}
+</script>
+</body>
+</html>

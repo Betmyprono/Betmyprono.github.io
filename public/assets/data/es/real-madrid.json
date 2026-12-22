@@ -1,0 +1,429 @@
+{
+  "id": "real-madrid",
+  "questions": [
+    {
+      "theme": "Identidad del club",
+      "level": 1,
+      "q": "¿En qué año se fundó el Real Madrid?",
+      "options": ["1899", "1902", "1897", "1908"],
+      "answer": 1,
+      "fact": "El Real Madrid se fundó el 6 de marzo de 1902 como Madrid Football Club. El rey Alfonso XIII le concedió el título de 'Real' en 1920."
+    },
+    {
+      "theme": "Identidad del club",
+      "level": 1,
+      "q": "¿Qué colores viste el Real Madrid en casa?",
+      "options": ["Amarillo y negro", "Verde y blanco", "Rojo y azul", "Blanco"],
+      "answer": 3,
+      "fact": "El uniforme completamente blanco del Real Madrid da al equipo su apodo, Los Blancos."
+    },
+    {
+      "theme": "Identidad del club",
+      "level": 1,
+      "q": "¿Qué significa 'Real' en español?",
+      "options": ["Grandioso", "Unión", "Real (de la realeza)", "Ciudad"],
+      "answer": 2,
+      "fact": "'Real' significa perteneciente al rey. El rey Alfonso XIII concedió el título al club en 1920 y se añadió una corona al escudo."
+    },
+    {
+      "theme": "Identidad del club",
+      "level": 1,
+      "q": "¿Cómo se llama el estadio del Real Madrid?",
+      "options": ["Camp Nou", "Santiago Bernabéu", "Cívitas Metropolitano", "Benito Villamarín"],
+      "answer": 1,
+      "fact": "El Santiago Bernabéu está en el distrito de Chamartín, en Madrid, y es el campo del Real Madrid desde 1947."
+    },
+    {
+      "theme": "Identidad del club",
+      "level": 2,
+      "q": "¿Cómo se llamaba el club antes de recibir el título de 'Real' en 1920?",
+      "options": ["Atlético de Madrid", "Club Deportivo Madrid", "Madrid Football Club", "Madrid Español"],
+      "answer": 2,
+      "fact": "El club se fundó como Madrid Football Club en 1902 y se convirtió en Real Madrid en 1920."
+    },
+    {
+      "theme": "Identidad del club",
+      "level": 2,
+      "q": "¿Cuál es el apodo del equipo y de los aficionados del Real Madrid?",
+      "options": ["Culés", "Colchoneros", "Merengues", "Verdiblancos"],
+      "answer": 2,
+      "fact": "Al Real Madrid se le llama Merengues y también Los Blancos. Los Culés son aficionados del Barcelona y los Colchoneros, del Atlético de Madrid."
+    },
+    {
+      "theme": "El Bernabéu",
+      "level": 1,
+      "q": "¿En qué ciudad está el Real Madrid?",
+      "options": ["Sevilla", "Madrid", "Barcelona", "Valencia"],
+      "answer": 1,
+      "fact": "El Real Madrid está en la capital de España, Madrid. La ciudad también acoge al Atlético de Madrid y al Rayo Vallecano."
+    },
+    {
+      "theme": "El Bernabéu",
+      "level": 1,
+      "q": "Tras su remodelación, ¿cuántos espectadores caben aproximadamente en el Santiago Bernabéu?",
+      "options": ["60.000", "85.000", "99.000", "72.000"],
+      "answer": 1,
+      "fact": "El remodelado Santiago Bernabéu tiene capacidad para unos 85.000 espectadores y cuenta con un tejado retráctil."
+    },
+    {
+      "theme": "El Bernabéu",
+      "level": 2,
+      "q": "¿En qué año se inauguró el Santiago Bernabéu?",
+      "options": ["1943", "1950", "1955", "1947"],
+      "answer": 3,
+      "fact": "El Santiago Bernabéu se inauguró en diciembre de 1947 y desde entonces es el campo del Real Madrid."
+    },
+    {
+      "theme": "El Bernabéu",
+      "level": 2,
+      "q": "¿A quién debe su nombre el Santiago Bernabéu?",
+      "options": ["Florentino Pérez", "Alfredo Di Stéfano", "Santiago Solari", "Santiago Bernabéu"],
+      "answer": 3,
+      "fact": "Santiago Bernabéu fue jugador y presidente del club de 1943 a 1978. El estadio fue rebautizado en su honor en 1955."
+    },
+    {
+      "theme": "El Bernabéu",
+      "level": 3,
+      "q": "¿Cómo se llamaba el estadio del Real Madrid antes de ser rebautizado en honor a Santiago Bernabéu en 1955?",
+      "options": ["Estadio Villaverde", "Estadio de Vallecas", "Estadio Metropolitano", "Estadio Chamartín"],
+      "answer": 3,
+      "fact": "El nuevo estadio se inauguró en 1947 como Estadio Chamartín, por el nombre del distrito. Pasó a ser el Estadio Santiago Bernabéu en 1955."
+    },
+    {
+      "theme": "El Bernabéu",
+      "level": 2,
+      "q": "¿En qué estadio jugó el Real Madrid sus partidos de liga en casa en 2020-21 mientras se reformaba el Bernabéu?",
+      "options": ["Estadio de Vallecas", "Estadio Municipal de Butarque", "Estadio Alfredo Di Stéfano", "Estadio Vicente Calderón"],
+      "answer": 2,
+      "fact": "El Real Madrid jugó sus partidos de liga en casa de 2020-21 en el estadio Alfredo Di Stéfano, en su ciudad deportiva de Valdebebas."
+    },
+    {
+      "theme": "Reyes de la Copa de Europa",
+      "level": 1,
+      "q": "¿Cuántas Copas de Europa o Champions League había ganado el Real Madrid a finales de 2024?",
+      "options": ["10", "20", "15", "12"],
+      "answer": 2,
+      "fact": "El Real Madrid ganó su 15.ª Copa de Europa en 2024, más que ningún otro club."
+    },
+    {
+      "theme": "Reyes de la Copa de Europa",
+      "level": 2,
+      "q": "¿En qué año ganó el Real Madrid su primera Copa de Europa?",
+      "options": ["1956", "1960", "1955", "1958"],
+      "answer": 0,
+      "fact": "El Real Madrid ganó la primera Copa de Europa en 1956 y luego conquistó las cinco primeras ediciones."
+    },
+    {
+      "theme": "Reyes de la Copa de Europa",
+      "level": 2,
+      "q": "¿A qué club venció el Real Madrid en la primera final de la Copa de Europa en 1956?",
+      "options": ["Stade de Reims", "Fiorentina", "AC Milan", "Eintracht Fráncfort"],
+      "answer": 0,
+      "fact": "El Real Madrid venció 4-3 al Stade de Reims en París en la primera final de la Copa de Europa en 1956."
+    },
+    {
+      "theme": "Reyes de la Copa de Europa",
+      "level": 2,
+      "q": "¿Quién marcó cuatro goles en la victoria del Real Madrid por 7-3 sobre el Eintracht Fráncfort en la final de la Copa de Europa de 1960?",
+      "options": ["Raymond Kopa", "Francisco Gento", "Ferenc Puskás", "Alfredo Di Stéfano"],
+      "answer": 2,
+      "fact": "Puskás marcó cuatro goles y Di Stéfano tres en la final de 1960 en Hampden Park, que el Real Madrid ganó 7-3."
+    },
+    {
+      "theme": "Reyes de la Copa de Europa",
+      "level": 2,
+      "q": "¿Qué jugador del Real Madrid ganó un récord de seis Copas de Europa entre 1956 y 1966?",
+      "options": ["José Santamaría", "Francisco Gento", "Ferenc Puskás", "Alfredo Di Stéfano"],
+      "answer": 1,
+      "fact": "Francisco Gento ganó seis veces la Copa de Europa con el Real Madrid, un récord para un jugador."
+    },
+    {
+      "theme": "Reyes de la Copa de Europa",
+      "level": 3,
+      "q": "¿Qué club eliminó al Real Madrid en la primera ronda de la Copa de Europa de 1960-61, poniendo fin a su racha de cinco títulos seguidos?",
+      "options": ["Benfica", "Barcelona", "Juventus", "AC Milan"],
+      "answer": 1,
+      "fact": "El Barcelona eliminó al Real Madrid en la primera ronda de la Copa de Europa de 1960-61 y cortó la racha de cinco títulos consecutivos del Real."
+    },
+    {
+      "theme": "Reyes de la Copa de Europa",
+      "level": 3,
+      "q": "¿Quién marcó el gol del Real Madrid en la final de la Champions League de 1998 contra la Juventus?",
+      "options": ["Raúl", "Fernando Morientes", "Predrag Mijatović", "Roberto Carlos"],
+      "answer": 2,
+      "fact": "Mijatović marcó el único gol contra la Juventus en Ámsterdam en 1998, la primera Copa de Europa del Real Madrid desde 1966."
+    },
+    {
+      "theme": "Reyes de la Copa de Europa",
+      "level": 3,
+      "q": "¿Quién marcó el gol de la victoria del Real Madrid en la final de la Champions League de 2002 contra el Bayer Leverkusen?",
+      "options": ["Roberto Carlos", "Raúl", "Luís Figo", "Zinedine Zidane"],
+      "answer": 3,
+      "fact": "Una volea de zurda de Zidane dio al Real Madrid la victoria por 2-1 sobre el Bayer Leverkusen en Glasgow en 2002."
+    },
+    {
+      "theme": "Reyes de la Copa de Europa",
+      "level": 3,
+      "q": "¿A qué club venció el Real Madrid en la final de la Champions League de 2024 en Wembley?",
+      "options": ["Manchester City", "Bayern de Múnich", "Borussia Dortmund", "Paris Saint-Germain"],
+      "answer": 2,
+      "fact": "El Real Madrid venció 2-0 al Borussia Dortmund en Wembley en 2024, con goles de Dani Carvajal y Vinícius Júnior, y ganó su 15.ª Copa de Europa."
+    },
+    {
+      "theme": "Trofeos y finales",
+      "level": 1,
+      "q": "¿Qué competición nacional ha ganado el Real Madrid más veces que ninguna otra?",
+      "options": ["Copa de la Liga", "Copa del Rey", "La Liga", "Supercopa de España"],
+      "answer": 2,
+      "fact": "La Liga es el trofeo que el Real Madrid ha levantado más veces, con 36 títulos hasta 2024."
+    },
+    {
+      "theme": "Trofeos y finales",
+      "level": 1,
+      "q": "¿Cuántos títulos de La Liga había ganado el Real Madrid a finales de 2024?",
+      "options": ["33", "40", "30", "36"],
+      "answer": 3,
+      "fact": "El Real Madrid ganó su 36.º título de La Liga en 2024."
+    },
+    {
+      "theme": "Trofeos y finales",
+      "level": 2,
+      "q": "¿Cuántas Copas del Rey había ganado el Real Madrid a finales de 2023?",
+      "options": ["17", "25", "20", "18"],
+      "answer": 2,
+      "fact": "El Real Madrid ganó su 20.ª Copa del Rey en 2023 al vencer 2-1 al Osasuna en Sevilla."
+    },
+    {
+      "theme": "Trofeos y finales",
+      "level": 2,
+      "q": "¿A qué club venció el Real Madrid en la final de la Copa del Rey de 2023?",
+      "options": ["Osasuna", "Barcelona", "Real Sociedad", "Athletic Club"],
+      "answer": 0,
+      "fact": "Rodrygo marcó los dos goles en la victoria del Real Madrid por 2-1 sobre el Osasuna en la final de la Copa del Rey de 2023."
+    },
+    {
+      "theme": "Trofeos y finales",
+      "level": 3,
+      "q": "¿En qué temporada ganó el Real Madrid su primer título de La Liga?",
+      "options": ["1931-32", "1932-33", "1928-29", "1933-34"],
+      "answer": 0,
+      "fact": "El Real Madrid ganó su primer título de La Liga en 1931-32 y lo revalidó en 1932-33."
+    },
+    {
+      "theme": "Trofeos y finales",
+      "level": 3,
+      "q": "¿Quién marcó el gol de la victoria del Real Madrid en la final de la Copa del Rey de 2011 contra el Barcelona?",
+      "options": ["Cristiano Ronaldo", "Mesut Özil", "Gonzalo Higuaín", "Kaká"],
+      "answer": 0,
+      "fact": "Ronaldo marcó el único gol en la prórroga y el Real Madrid venció 1-0 al Barcelona en Valencia en la final de la Copa del Rey de 2011."
+    },
+    {
+      "theme": "Trofeos y finales",
+      "level": 3,
+      "q": "¿A qué club venció el Real Madrid 4-1 en la final de la Supercopa de España de 2024?",
+      "options": ["Osasuna", "Barcelona", "Atlético de Madrid", "Athletic Club"],
+      "answer": 1,
+      "fact": "El Real Madrid venció 4-1 al Barcelona en Riad en enero de 2024 y ganó la Supercopa de España, con un triplete de Vinícius Júnior en la primera parte."
+    },
+    {
+      "theme": "Leyendas",
+      "level": 1,
+      "q": "¿Quién es el máximo goleador histórico del Real Madrid?",
+      "options": ["Raúl", "Cristiano Ronaldo", "Alfredo Di Stéfano", "Karim Benzema"],
+      "answer": 1,
+      "fact": "Cristiano Ronaldo marcó 450 goles en 438 partidos con el Real Madrid entre 2009 y 2018."
+    },
+    {
+      "theme": "Leyendas",
+      "level": 1,
+      "q": "¿Qué delantero francés marcó 354 goles con el Real Madrid, solo por detrás de Cristiano Ronaldo?",
+      "options": ["Karim Benzema", "Raúl", "Gonzalo Higuaín", "Álvaro Morata"],
+      "answer": 0,
+      "fact": "Karim Benzema marcó 354 goles con el Real Madrid y ganó el Balón de Oro de 2022."
+    },
+    {
+      "theme": "Leyendas",
+      "level": 1,
+      "q": "¿Qué jugador fichó el Real Madrid del Manchester United en 2009 por un precio que entonces era récord mundial?",
+      "options": ["Cristiano Ronaldo", "Xabi Alonso", "Kaká", "Karim Benzema"],
+      "answer": 0,
+      "fact": "El Real Madrid fichó a Cristiano Ronaldo del Manchester United en 2009 por unos 80 millones de libras, un récord mundial en aquel momento."
+    },
+    {
+      "theme": "Leyendas",
+      "level": 2,
+      "q": "¿De qué club llegó Luka Modrić al Real Madrid en 2012?",
+      "options": ["Tottenham Hotspur", "Liverpool", "Arsenal", "Chelsea"],
+      "answer": 0,
+      "fact": "Luka Modrić llegó al Real Madrid desde el Tottenham Hotspur en 2012 y después ganó seis Champions League con el club."
+    },
+    {
+      "theme": "Leyendas",
+      "level": 2,
+      "q": "¿Qué delantero de origen argentino, apodado 'La Saeta Rubia', brilló en el Real Madrid en los años cincuenta?",
+      "options": ["Héctor Rial", "Ferenc Puskás", "Alfredo Di Stéfano", "Francisco Gento"],
+      "answer": 2,
+      "fact": "Alfredo Di Stéfano marcó 308 goles con el Real Madrid y ganó el Balón de Oro en 1957 y 1959."
+    },
+    {
+      "theme": "Leyendas",
+      "level": 2,
+      "q": "¿Qué delantero español es el segundo máximo goleador del Real Madrid con 323 goles?",
+      "options": ["Hugo Sánchez", "Carlos Santillana", "Emilio Butragueño", "Raúl"],
+      "answer": 3,
+      "fact": "Raúl marcó 323 goles en 741 partidos con el Real Madrid, récord de partidos del club."
+    },
+    {
+      "theme": "Leyendas",
+      "level": 2,
+      "q": "¿Qué centrocampista del Real Madrid ganó el Balón de Oro de 2018?",
+      "options": ["Marcelo Brozović", "Ivan Rakitić", "Mateo Kovačić", "Luka Modrić"],
+      "answer": 3,
+      "fact": "Luka Modrić ganó el Balón de Oro de 2018 tras ayudar al Real Madrid a ganar su tercera Champions League consecutiva y a Croacia a llegar a la final del Mundial."
+    },
+    {
+      "theme": "Leyendas",
+      "level": 3,
+      "q": "¿Qué delantero español, apodado 'El Buitre', lideró la famosa generación del Real Madrid de los años ochenta?",
+      "options": ["Manolo Sanchís", "Hugo Sánchez", "Emilio Butragueño", "Míchel"],
+      "answer": 2,
+      "fact": "Emilio Butragueño fue la estrella de la generación de la 'Quinta del Buitre', que salió de la cantera del Real Madrid en los años ochenta."
+    },
+    {
+      "theme": "Leyendas",
+      "level": 3,
+      "q": "¿Qué delantero mexicano marcó 208 goles con el Real Madrid en los años ochenta y principios de los noventa?",
+      "options": ["Emilio Butragueño", "Hugo Sánchez", "Carlos Santillana", "Iván Zamorano"],
+      "answer": 1,
+      "fact": "El delantero mexicano Hugo Sánchez marcó 208 goles con el Real Madrid tras llegar del Atlético de Madrid en 1985."
+    },
+    {
+      "theme": "Leyendas",
+      "level": 3,
+      "q": "¿Qué portero disputó 725 partidos con el Real Madrid y fue capitán del club en la final de la Champions League de 2014?",
+      "options": ["Thibaut Courtois", "Bodo Illgner", "Francisco Buyo", "Iker Casillas"],
+      "answer": 3,
+      "fact": "Iker Casillas disputó 725 partidos con el Real Madrid y ganó tres Champions League, incluida la final de 2014 como capitán."
+    },
+    {
+      "theme": "Entrenadores",
+      "level": 1,
+      "q": "¿Qué entrenador llevó al Real Madrid a ganar la Champions League tres veces seguidas de 2016 a 2018?",
+      "options": ["Rafael Benítez", "Carlo Ancelotti", "José Mourinho", "Zinedine Zidane"],
+      "answer": 3,
+      "fact": "Zinedine Zidane llevó al Real Madrid a tres títulos consecutivos de la Champions League en 2016, 2017 y 2018."
+    },
+    {
+      "theme": "Entrenadores",
+      "level": 2,
+      "q": "¿Qué entrenador italiano ganó la Champions League con el Real Madrid en 2022 y 2024?",
+      "options": ["Zinedine Zidane", "Carlo Ancelotti", "Fabio Capello", "Marcello Lippi"],
+      "answer": 1,
+      "fact": "Carlo Ancelotti ganó la Champions League con el Real Madrid en 2014, 2022 y 2024. Es el único entrenador que ha ganado la competición cinco veces."
+    },
+    {
+      "theme": "Entrenadores",
+      "level": 2,
+      "q": "¿Qué entrenador llevó al Real Madrid a la Copa del Rey de 2011 y al título de La Liga de 2012?",
+      "options": ["José Mourinho", "Rafael Benítez", "Carlo Ancelotti", "Manuel Pellegrini"],
+      "answer": 0,
+      "fact": "José Mourinho dirigió al Real Madrid de 2010 a 2013 y ganó la Copa del Rey en 2011 y La Liga con un récord de 100 puntos en 2012."
+    },
+    {
+      "theme": "Entrenadores",
+      "level": 2,
+      "q": "¿Qué entrenador español llevó al Real Madrid a ganar la Champions League en 2000 y 2002?",
+      "options": ["Jupp Heynckes", "Vicente del Bosque", "John Toshack", "Fabio Capello"],
+      "answer": 1,
+      "fact": "Vicente del Bosque ganó dos Champions League y dos Ligas como entrenador del Real Madrid entre 1999 y 2003."
+    },
+    {
+      "theme": "Entrenadores",
+      "level": 2,
+      "q": "¿Qué entrenador italiano ganó La Liga en 2007 en su segunda etapa en el Real Madrid?",
+      "options": ["Fabio Capello", "Carlos Queiroz", "Bernd Schuster", "Vanderlei Luxemburgo"],
+      "answer": 0,
+      "fact": "Fabio Capello ganó La Liga en 1997 y de nuevo en 2007 en su segunda etapa. Fue destituido pocos días después del título de 2007."
+    },
+    {
+      "theme": "Entrenadores",
+      "level": 3,
+      "q": "¿Qué entrenador alemán llevó al Real Madrid a la Champions League de 1998 y puso fin a 32 años de espera?",
+      "options": ["Jupp Heynckes", "Vicente del Bosque", "Fabio Capello", "Guus Hiddink"],
+      "answer": 0,
+      "fact": "Jupp Heynckes llevó al Real Madrid a la Champions League de 1998 y puso fin a una espera de 32 años por el trofeo."
+    },
+    {
+      "theme": "Entrenadores",
+      "level": 3,
+      "q": "¿Qué entrenador del Real Madrid ganó nueve Ligas y dos Copas de Europa entre 1960 y 1974?",
+      "options": ["Miguel Muñoz", "Alfredo Di Stéfano", "Milan Miljanić", "Santiago Bernabéu"],
+      "answer": 0,
+      "fact": "Miguel Muñoz dirigió al Real Madrid de 1960 a 1974 y ganó dos Copas de Europa y nueve Ligas."
+    },
+    {
+      "theme": "Rivalidades y cultura",
+      "level": 1,
+      "q": "¿Cómo se llama en español el partido entre el Real Madrid y el Barcelona?",
+      "options": ["La Copa", "El Derbi Madrileño", "El Clásico", "El Gran Derbi"],
+      "answer": 2,
+      "fact": "El Clásico es uno de los partidos de clubes más vistos del mundo. El Real Madrid y el Barcelona son los dos clubes más laureados del fútbol español."
+    },
+    {
+      "theme": "Rivalidades y cultura",
+      "level": 2,
+      "q": "¿Cómo se llama el himno del Real Madrid publicado en 2014?",
+      "options": ["Glory Glory Man United", "Hala Madrid y nada más", "Cant del Barça", "You'll Never Walk Alone"],
+      "answer": 1,
+      "fact": "Hala Madrid y nada más se publicó en 2014, con música y letra de RedOne, y se convirtió en el himno oficial del Real Madrid."
+    },
+    {
+      "theme": "Rivalidades y cultura",
+      "level": 1,
+      "q": "¿Qué club es el rival de ciudad del Real Madrid en El Derbi Madrileño?",
+      "options": ["Atlético de Madrid", "Getafe", "Rayo Vallecano", "CD Leganés"],
+      "answer": 0,
+      "fact": "El Atlético de Madrid es el rival de ciudad del Real Madrid. Ambos clubes se enfrentaron en las finales de la Champions League de 2014 y 2016, que ganó el Real Madrid."
+    },
+    {
+      "theme": "Rivalidades y cultura",
+      "level": 3,
+      "q": "¿Qué letras aparecen dentro del escudo del Real Madrid?",
+      "options": ["RMF", "RM", "CFM", "MCF"],
+      "answer": 3,
+      "fact": "El escudo del Real Madrid tiene las letras entrelazadas MCF (Madrid Club de Fútbol) bajo una corona, añadida después de que el rey Alfonso XIII concediera el título de 'Real' en 1920."
+    },
+    {
+      "theme": "Rivalidades y cultura",
+      "level": 3,
+      "q": "¿Qué jugador del Real Madrid fue expulsado en la final del Mundial de 2006 mientras jugaba con Francia?",
+      "options": ["Claude Makélélé", "Zinedine Zidane", "Lilian Thuram", "Thierry Henry"],
+      "answer": 1,
+      "fact": "Zinedine Zidane, entonces en el Real Madrid, fue expulsado en la prórroga de la final del Mundial de 2006 por dar un cabezazo a Marco Materazzi. Francia perdió en los penaltis."
+    },
+    {
+      "theme": "Récords y cifras",
+      "level": 3,
+      "q": "¿En qué temporada ganó el Real Madrid La Liga con un récord de 100 puntos?",
+      "options": ["2019-20", "2007-08", "2016-17", "2011-12"],
+      "answer": 3,
+      "fact": "El Real Madrid ganó La Liga con un récord de 100 puntos en 2011-12 bajo José Mourinho, con 121 goles a favor."
+    },
+    {
+      "theme": "Récords y cifras",
+      "level": 3,
+      "q": "¿Quién tiene el récord del Real Madrid de más goles en una sola temporada de La Liga (48, en 2014-15)?",
+      "options": ["Gonzalo Higuaín", "Hugo Sánchez", "Karim Benzema", "Cristiano Ronaldo"],
+      "answer": 3,
+      "fact": "Cristiano Ronaldo marcó 48 goles en La Liga en 2014-15, récord de un jugador del Real Madrid en una sola temporada de liga."
+    },
+    {
+      "theme": "Récords y cifras",
+      "level": 3,
+      "q": "¿Quién fue el primer jugador del Real Madrid en ganar el Balón de Oro, en 1957?",
+      "options": ["Ferenc Puskás", "Raymond Kopa", "Francisco Gento", "Alfredo Di Stéfano"],
+      "answer": 3,
+      "fact": "Alfredo Di Stéfano ganó el Balón de Oro en 1957, el primer jugador del Real Madrid en lograrlo. Lo volvió a ganar en 1959."
+    }
+  ]
+}

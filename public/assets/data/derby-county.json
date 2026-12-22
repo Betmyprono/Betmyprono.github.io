@@ -1,0 +1,694 @@
+{
+  "id": "derby-county",
+  "questions": [
+    {
+      "theme": "Club Identity",
+      "level": 1,
+      "q": "What is Derby County's nickname?",
+      "options": [
+        "The Owls",
+        "The Magpies",
+        "The Rams",
+        "The Foxes"
+      ],
+      "answer": 2,
+      "fact": "Derby County are known as the Rams, a nickname taken from the Derby Ram, the traditional symbol of the town. The club's crest also features a ram."
+    },
+    {
+      "theme": "Club Identity",
+      "level": 1,
+      "q": "What are Derby County's traditional home colours?",
+      "options": [
+        "Red and white stripes",
+        "White shirts and black shorts",
+        "Claret and blue",
+        "Yellow shirts and green shorts"
+      ],
+      "answer": 1,
+      "fact": "Derby County's classic home kit is a white shirt with black shorts and white socks, a combination the club has worn for most of its history."
+    },
+    {
+      "theme": "Stadium & Fans",
+      "level": 1,
+      "q": "Which stadium has been Derby County's home since 1997?",
+      "options": [
+        "Pride Park Stadium",
+        "The Baseball Ground",
+        "Meadow Lane",
+        "Filbert Street"
+      ],
+      "answer": 0,
+      "fact": "Pride Park Stadium opened in 1997, replacing the Baseball Ground, which had been Derby's home since 1895."
+    },
+    {
+      "theme": "Stadium & Fans",
+      "level": 1,
+      "q": "Which ground did Derby County leave in 1997?",
+      "options": [
+        "Vicarage Road",
+        "The Hawthorns",
+        "Burnden Park",
+        "The Baseball Ground"
+      ],
+      "answer": 3,
+      "fact": "The Baseball Ground was Derby County's home from 1895 until 1997, when the club moved into the new Pride Park Stadium."
+    },
+    {
+      "theme": "Records & Origins",
+      "level": 1,
+      "q": "In which year was Derby County founded?",
+      "options": [
+        "1874",
+        "1884",
+        "1888",
+        "1895"
+      ],
+      "answer": 1,
+      "fact": "Derby County were formed in 1884 and went on to become founder members of the Football League in 1888."
+    },
+    {
+      "theme": "Rivalries",
+      "level": 1,
+      "q": "Which club is Derby County's main East Midlands rival?",
+      "options": [
+        "Nottingham Forest",
+        "Leicester City",
+        "Mansfield Town",
+        "Chesterfield"
+      ],
+      "answer": 0,
+      "fact": "Derby County and Nottingham Forest contest the East Midlands derby, one of the fiercest rivalries in English football."
+    },
+    {
+      "theme": "Culture & Fans",
+      "level": 1,
+      "q": "Which traditional song is closely associated with Derby County fans?",
+      "options": [
+        "Keep Right On",
+        "On the Ball, City",
+        "The Derby Ram",
+        "Delilah"
+      ],
+      "answer": 2,
+      "fact": "'The Derby Ram' is a traditional folk song about a giant ram, and Derby County supporters have long adopted it as a club anthem."
+    },
+    {
+      "theme": "Club Identity",
+      "level": 1,
+      "q": "Which animal appears on Derby County's badge and gives the club its nickname?",
+      "options": [
+        "A lion",
+        "A canary",
+        "A robin",
+        "A ram"
+      ],
+      "answer": 3,
+      "fact": "Derby County's badge features a ram, the symbol of the town and the source of the club's nickname, the Rams."
+    },
+    {
+      "theme": "Legends",
+      "level": 2,
+      "q": "Who is Derby County's all-time record goalscorer, with 332 goals?",
+      "options": [
+        "Kevin Hector",
+        "Jack Stamps",
+        "Steve Bloomer",
+        "Peter Doherty"
+      ],
+      "answer": 2,
+      "fact": "Steve Bloomer scored 332 goals in 525 games across two spells with Derby County between 1892 and 1913, a club record that still stands."
+    },
+    {
+      "theme": "Records & Origins",
+      "level": 2,
+      "q": "Who holds Derby County's record for most appearances in all competitions, with 589?",
+      "options": [
+        "Kevin Hector",
+        "Roy McFarland",
+        "Steve Bloomer",
+        "Ron Webster"
+      ],
+      "answer": 0,
+      "fact": "Kevin Hector made 589 appearances for Derby County in two spells between 1966 and 1981, more than any other player in the club's history."
+    },
+    {
+      "theme": "Honours",
+      "level": 2,
+      "q": "How many league titles has Derby County won?",
+      "options": [
+        "4",
+        "3",
+        "1",
+        "2"
+      ],
+      "answer": 3,
+      "fact": "Derby County have won the English league title twice: in 1971-72 under Brian Clough and in 1974-75 under Dave Mackay."
+    },
+    {
+      "theme": "Cup Glory",
+      "level": 2,
+      "q": "In which year did Derby County win the FA Cup for the only time?",
+      "options": [
+        "1937",
+        "1946",
+        "1953",
+        "1967"
+      ],
+      "answer": 1,
+      "fact": "Derby County beat Charlton Athletic 4-1 after extra time in the 1946 FA Cup final at Wembley, with Jack Stamps scoring twice."
+    },
+    {
+      "theme": "Records & Origins",
+      "level": 2,
+      "q": "In which year were Derby County founder members of the Football League?",
+      "options": [
+        "1884",
+        "1892",
+        "1888",
+        "1901"
+      ],
+      "answer": 2,
+      "fact": "Derby County were among the twelve founder members of the Football League when the competition began in 1888."
+    },
+    {
+      "theme": "Legends",
+      "level": 2,
+      "q": "Which manager led Derby County to the First Division title in 1971-72?",
+      "options": [
+        "Brian Clough",
+        "Dave Mackay",
+        "Arthur Cox",
+        "Jim Smith"
+      ],
+      "answer": 0,
+      "fact": "Brian Clough, assisted by Peter Taylor, managed Derby County from 1967 to 1973 and won the First Division title in 1971-72 after the Second Division title in 1968-69."
+    },
+    {
+      "theme": "Legends",
+      "level": 2,
+      "q": "Which manager led Derby County to the 1974-75 league title?",
+      "options": [
+        "Brian Clough",
+        "Tommy Docherty",
+        "Billy Davies",
+        "Dave Mackay"
+      ],
+      "answer": 3,
+      "fact": "Dave Mackay succeeded Brian Clough in 1973 and guided Derby County to the First Division championship in 1974-75."
+    },
+    {
+      "theme": "Modern Era",
+      "level": 2,
+      "q": "Which club did Derby County beat 1-0 in the 2007 Championship play-off final to reach the Premier League?",
+      "options": [
+        "Leeds United",
+        "West Bromwich Albion",
+        "Wolverhampton Wanderers",
+        "Aston Villa"
+      ],
+      "answer": 1,
+      "fact": "Stephen Pearson scored the only goal at Wembley as Billy Davies's Derby County beat West Bromwich Albion 1-0 in the 2007 Championship play-off final."
+    },
+    {
+      "theme": "Cup Glory",
+      "level": 3,
+      "q": "Who scored twice for Derby County in the 1946 FA Cup final against Charlton Athletic?",
+      "options": [
+        "Peter Doherty",
+        "Jack Stamps",
+        "Reg Harrison",
+        "Kevin Hector"
+      ],
+      "answer": 1,
+      "fact": "Derby won 4-1 after extra time at Wembley. Jack Stamps scored twice, Peter Doherty scored once and Herbert Turner put through his own goal; Turner also scored a penalty for Charlton, becoming the first player to score for both sides in an FA Cup final."
+    },
+    {
+      "theme": "Cup Glory",
+      "level": 3,
+      "q": "Which club beat Derby County 6-0 in the 1903 FA Cup final, a record margin for the competition?",
+      "options": [
+        "Sheffield United",
+        "Aston Villa",
+        "Newcastle United",
+        "Bury"
+      ],
+      "answer": 3,
+      "fact": "Bury beat Derby County 6-0 at Crystal Palace in 1903, still the biggest winning margin in an FA Cup final. Derby were also runners-up in 1898 and 1899."
+    },
+    {
+      "theme": "European Nights",
+      "level": 3,
+      "q": "Which Italian club knocked Derby County out in the semi-finals of the 1972-73 European Cup?",
+      "options": [
+        "Juventus",
+        "AC Milan",
+        "Inter Milan",
+        "Roma"
+      ],
+      "answer": 0,
+      "fact": "Juventus beat Derby County 3-1 in Turin and drew 0-0 at the Baseball Ground to win the semi-final 3-1 on aggregate. Kevin Hector scored Derby's goal in Italy."
+    },
+    {
+      "theme": "Modern Era",
+      "level": 3,
+      "q": "How many points did Derby County collect in the 2007-08 Premier League season?",
+      "options": [
+        "19",
+        "15",
+        "11",
+        "23"
+      ],
+      "answer": 2,
+      "fact": "Derby County won just once in 38 league games in 2007-08, drawing eight and losing 29, to finish on 11 points, a record low for the Premier League era."
+    },
+    {
+      "theme": "Modern Era",
+      "level": 3,
+      "q": "Which club beat Derby County in the 2014 Championship play-off final at Wembley?",
+      "options": [
+        "Hull City",
+        "Queens Park Rangers",
+        "Aston Villa",
+        "West Ham United"
+      ],
+      "answer": 1,
+      "fact": "Bobby Zamora scored in the 90th minute to give Queens Park Rangers a 1-0 win over Derby County in the 2014 Championship play-off final."
+    },
+    {
+      "theme": "Modern Era",
+      "level": 3,
+      "q": "Who was Derby County's manager when they lost the 2019 Championship play-off final to Aston Villa?",
+      "options": [
+        "Phillip Cocu",
+        "Gary Rowett",
+        "Steve McClaren",
+        "Frank Lampard"
+      ],
+      "answer": 3,
+      "fact": "Frank Lampard led Derby County to the 2019 play-off final in his first season in charge. Derby beat Leeds United 4-3 on aggregate in the semi-final before losing 2-1 to Aston Villa at Wembley."
+    },
+    {
+      "theme": "Modern Era",
+      "level": 3,
+      "q": "How many points did Derby County earn in their 2023-24 League One promotion season?",
+      "options": [
+        "92",
+        "85",
+        "96",
+        "101"
+      ],
+      "answer": 0,
+      "fact": "Paul Warne's Derby County finished runners-up to Portsmouth with a club-record 92 points, sealing automatic promotion with a 2-0 win over Carlisle United at Pride Park in April 2024."
+    },
+    {
+      "theme": "Modern Era",
+      "level": 3,
+      "q": "Where did Derby County finish in the 2025-26 Championship season?",
+      "options": [
+        "6th",
+        "10th",
+        "8th",
+        "14th"
+      ],
+      "answer": 2,
+      "fact": "Derby County finished eighth in the 2025-26 Championship with 69 points under head coach John Eustace, just outside the play-off places."
+    },
+    {
+      "theme": "Club Identity",
+      "level": 1,
+      "q": "In which city is Derby County based?",
+      "options": [
+        "Nottingham",
+        "Leicester",
+        "Derby",
+        "Sheffield"
+      ],
+      "answer": 2,
+      "fact": "Derby County play in the city of Derby in the East Midlands."
+    },
+    {
+      "theme": "Stadium & Fans",
+      "level": 1,
+      "q": "About how many fans can Pride Park Stadium hold?",
+      "options": [
+        "23,000",
+        "33,000",
+        "43,000",
+        "53,000"
+      ],
+      "answer": 1,
+      "fact": "Pride Park Stadium opened in 1997 and holds around 33,000 spectators."
+    },
+    {
+      "theme": "Cup Glory",
+      "level": 1,
+      "q": "How many FA Cups have Derby County won?",
+      "options": [
+        "One",
+        "Two",
+        "Three",
+        "Four"
+      ],
+      "answer": 0,
+      "fact": "Derby won the FA Cup once, in 1946, when they beat Charlton Athletic 4-1 at Wembley."
+    },
+    {
+      "theme": "Cup Glory",
+      "level": 1,
+      "q": "Which cup did Derby County win in 1946?",
+      "options": [
+        "League Cup",
+        "FA Cup",
+        "Football League Trophy",
+        "FA Charity Shield"
+      ],
+      "answer": 1,
+      "fact": "Derby beat Charlton Athletic 4-1 in the 1946 FA Cup final at Wembley."
+    },
+    {
+      "theme": "Modern Era",
+      "level": 1,
+      "q": "Which former Manchester United and England captain played for Derby County from 2020 to 2022?",
+      "options": [
+        "Michael Carrick",
+        "Wayne Rooney",
+        "Gary Neville",
+        "Rio Ferdinand"
+      ],
+      "answer": 1,
+      "fact": "Wayne Rooney joined Derby County in 2020 and became manager in November 2020 before leaving in June 2022."
+    },
+    {
+      "theme": "Modern Era",
+      "level": 1,
+      "q": "Which league did Derby County play in during the 2024-25 season?",
+      "options": [
+        "Championship",
+        "League One",
+        "League Two",
+        "Premier League"
+      ],
+      "answer": 0,
+      "fact": "Derby County won promotion from League One in 2024 and played in the Championship in 2024-25."
+    },
+    {
+      "theme": "Modern Era",
+      "level": 1,
+      "q": "Which manager led Derby County to promotion from League One in 2024?",
+      "options": [
+        "Liam Rosenior",
+        "Wayne Rooney",
+        "Paul Warne",
+        "Frank Lampard"
+      ],
+      "answer": 2,
+      "fact": "Paul Warne managed Derby County from 2022 to 2025 and led them back to the Championship in 2024."
+    },
+    {
+      "theme": "Honours",
+      "level": 2,
+      "q": "In which year did Derby County win their first league title?",
+      "options": [
+        "1969",
+        "1972",
+        "1975",
+        "1979"
+      ],
+      "answer": 1,
+      "fact": "Derby won the First Division title in 1971-72 under Brian Clough. They won it again in 1974-75."
+    },
+    {
+      "theme": "Cup Glory",
+      "level": 2,
+      "q": "How many FA Cup finals have Derby County reached?",
+      "options": [
+        "Two",
+        "Three",
+        "Four",
+        "Five"
+      ],
+      "answer": 2,
+      "fact": "Derby reached the FA Cup final in 1898, 1899, 1903 and 1946. They won only in 1946."
+    },
+    {
+      "theme": "Legends",
+      "level": 2,
+      "q": "Who managed Derby County to the Second Division title in 1968-69?",
+      "options": [
+        "Dave Mackay",
+        "Brian Clough",
+        "Harry Storer",
+        "Tim Ward"
+      ],
+      "answer": 1,
+      "fact": "Brian Clough managed Derby from 1967 to 1973. He won the Second Division title in 1968-69 and the First Division title in 1971-72."
+    },
+    {
+      "theme": "Modern Era",
+      "level": 2,
+      "q": "Which manager led Derby County to the 2007 Championship play-off final win?",
+      "options": [
+        "Paul Jewell",
+        "Billy Davies",
+        "Jim Smith",
+        "Steve McClaren"
+      ],
+      "answer": 1,
+      "fact": "Billy Davies guided Derby to a 1-0 win over West Bromwich Albion at Wembley in May 2007."
+    },
+    {
+      "theme": "Modern Era",
+      "level": 2,
+      "q": "Who scored Derby County's winner in the 2007 Championship play-off final?",
+      "options": [
+        "Steve Howard",
+        "Giles Barnes",
+        "Stephen Pearson",
+        "Paul Peschisolido"
+      ],
+      "answer": 2,
+      "fact": "Stephen Pearson scored on 61 minutes as Derby beat West Bromwich Albion 1-0 at Wembley."
+    },
+    {
+      "theme": "Legends",
+      "level": 2,
+      "q": "Which defender captained Derby County to the league titles in 1972 and 1975?",
+      "options": [
+        "Colin Todd",
+        "Roy McFarland",
+        "Dave Mackay",
+        "Alan Hinton"
+      ],
+      "answer": 1,
+      "fact": "Roy McFarland captained Derby County to the First Division title in 1971-72 and 1974-75."
+    },
+    {
+      "theme": "Modern Era",
+      "level": 2,
+      "q": "Which manager led Derby County to promotion to the Premier League in 1996?",
+      "options": [
+        "Arthur Cox",
+        "Jim Smith",
+        "Billy Davies",
+        "Paul Jewell"
+      ],
+      "answer": 1,
+      "fact": "Jim Smith managed Derby from 1995 to 2001. His side finished second in Division One in 1995-96 to reach the Premier League."
+    },
+    {
+      "theme": "Modern Era",
+      "level": 2,
+      "q": "Which former England manager was in charge of Derby County for the 2014 Championship play-off final?",
+      "options": [
+        "Frank Lampard",
+        "Steve McClaren",
+        "Nigel Clough",
+        "Paul Clement"
+      ],
+      "answer": 1,
+      "fact": "Steve McClaren managed Derby from 2013 to 2015, leading them to the 2014 play-off final, which they lost to QPR."
+    },
+    {
+      "theme": "Modern Era",
+      "level": 2,
+      "q": "Who bought Derby County out of administration in 2022?",
+      "options": [
+        "Mel Morris",
+        "David Clowes",
+        "Mike Ashley",
+        "Peter Gadsby"
+      ],
+      "answer": 1,
+      "fact": "Local businessman David Clowes completed his takeover of Derby County in July 2022 after the club had been in administration."
+    },
+    {
+      "theme": "Stadium & Fans",
+      "level": 2,
+      "q": "In which year did Derby County move to the Baseball Ground?",
+      "options": [
+        "1884",
+        "1895",
+        "1905",
+        "1921"
+      ],
+      "answer": 1,
+      "fact": "Derby County moved to the Baseball Ground in 1895 and played there until 1997."
+    },
+    {
+      "theme": "Legends",
+      "level": 2,
+      "q": "How many caps did Steve Bloomer win for England?",
+      "options": [
+        "18",
+        "23",
+        "28",
+        "33"
+      ],
+      "answer": 1,
+      "fact": "Steve Bloomer won 23 England caps and scored 28 goals. He is Derby County's all-time record scorer with 332 goals."
+    },
+    {
+      "theme": "Legends",
+      "level": 2,
+      "q": "Which former Tottenham Hotspur captain joined Derby County as a player in 1968?",
+      "options": [
+        "Danny Blanchflower",
+        "Dave Mackay",
+        "Jimmy Greaves",
+        "Ron Henry"
+      ],
+      "answer": 1,
+      "fact": "Dave Mackay joined Derby County from Tottenham Hotspur in 1968. He later managed the club to the 1974-75 league title."
+    },
+    {
+      "theme": "Cup Glory",
+      "level": 3,
+      "q": "Which club beat Derby County 3-1 in the 1898 FA Cup final?",
+      "options": [
+        "Sheffield United",
+        "Nottingham Forest",
+        "Bury",
+        "Blackburn Rovers"
+      ],
+      "answer": 1,
+      "fact": "Nottingham Forest beat Derby County 3-1 at Crystal Palace in the 1898 FA Cup final. Steve Bloomer scored Derby's goal."
+    },
+    {
+      "theme": "Cup Glory",
+      "level": 3,
+      "q": "Which club beat Derby County 4-1 in the 1899 FA Cup final?",
+      "options": [
+        "Nottingham Forest",
+        "Bury",
+        "Sheffield United",
+        "Aston Villa"
+      ],
+      "answer": 2,
+      "fact": "Sheffield United came from behind to beat Derby 4-1 in the 1899 FA Cup final at Crystal Palace."
+    },
+    {
+      "theme": "Modern Era",
+      "level": 3,
+      "q": "Which club did Derby County beat for their only Premier League win of the 2007-08 season?",
+      "options": [
+        "Sunderland",
+        "Middlesbrough",
+        "Newcastle United",
+        "Wigan Athletic"
+      ],
+      "answer": 2,
+      "fact": "Derby beat Newcastle United 1-0 at Pride Park in September 2007. They finished the season with a record low 11 points."
+    },
+    {
+      "theme": "Modern Era",
+      "level": 3,
+      "q": "How many points were deducted from Derby County in the 2021-22 Championship season?",
+      "options": [
+        "9",
+        "12",
+        "15",
+        "21"
+      ],
+      "answer": 3,
+      "fact": "Derby were deducted 12 points for entering administration and a further 9 points, a total of 21, and were relegated to League One."
+    },
+    {
+      "theme": "Modern Era",
+      "level": 3,
+      "q": "Who was Derby County's manager when they were relegated from the Premier League in 2008?",
+      "options": [
+        "Billy Davies",
+        "Paul Jewell",
+        "Nigel Clough",
+        "Steve McClaren"
+      ],
+      "answer": 1,
+      "fact": "Paul Jewell took over in November 2007 and could not prevent relegation at the end of the 2007-08 season."
+    },
+    {
+      "theme": "Legends",
+      "level": 3,
+      "q": "Which club did Derby County sell Steve Bloomer to in 1906?",
+      "options": [
+        "Sunderland",
+        "Middlesbrough",
+        "Liverpool",
+        "Notts County"
+      ],
+      "answer": 1,
+      "fact": "Derby sold Steve Bloomer to Middlesbrough in 1906. He returned to the Baseball Ground in 1910."
+    },
+    {
+      "theme": "Legends",
+      "level": 3,
+      "q": "How many goals did Steve Bloomer score for England in 23 caps?",
+      "options": [
+        "18",
+        "23",
+        "28",
+        "32"
+      ],
+      "answer": 2,
+      "fact": "Steve Bloomer scored 28 goals in 23 England appearances, a national record at the time."
+    },
+    {
+      "theme": "Modern Era",
+      "level": 3,
+      "q": "Which club did Derby County sell Paulo Wanchope to in 1999?",
+      "options": [
+        "Manchester City",
+        "West Ham United",
+        "Leeds United",
+        "Bolton Wanderers"
+      ],
+      "answer": 1,
+      "fact": "Paulo Wanchope joined West Ham United from Derby County in 1999."
+    },
+    {
+      "theme": "Rivalries",
+      "level": 3,
+      "q": "What is the name of the trophy contested between Derby County and Nottingham Forest since 2007?",
+      "options": [
+        "East Midlands Cup",
+        "Brian Clough Trophy",
+        "Derby Ram Trophy",
+        "Clough-Mackay Trophy"
+      ],
+      "answer": 1,
+      "fact": "The Brian Clough Trophy has been awarded in matches between Derby County and Nottingham Forest since the 2007-08 season."
+    },
+    {
+      "theme": "Modern Era",
+      "level": 3,
+      "q": "Which club did Derby County sell Jeff Hendrick to in 2016?",
+      "options": [
+        "Crystal Palace",
+        "Hull City",
+        "Burnley",
+        "Sheffield Wednesday"
+      ],
+      "answer": 2,
+      "fact": "Jeff Hendrick joined Burnley from Derby County in August 2016 after impressing for the Republic of Ireland at Euro 2016."
+    }
+  ]
+}

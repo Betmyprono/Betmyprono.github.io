@@ -1,0 +1,197 @@
+{
+  "id": "england",
+  "questions": [
+    {
+      "theme": "World Cup 1966",
+      "level": 1,
+      "q": "Which country did England beat in the 1966 World Cup final?",
+      "options": ["West Germany", "Brazil", "Portugal", "Soviet Union"],
+      "answer": 0,
+      "fact": "England beat West Germany 4–2 after extra time at Wembley on 30 July 1966."
+    },
+    {
+      "theme": "World Cup 1966",
+      "level": 1,
+      "q": "Who scored a hat-trick for England in the 1966 World Cup final?",
+      "options": ["Bobby Charlton", "Geoff Hurst", "Martin Peters", "Roger Hunt"],
+      "answer": 1,
+      "fact": "Geoff Hurst scored three times in the final, including two goals in extra time."
+    },
+    {
+      "theme": "Legends",
+      "level": 1,
+      "q": "Which nickname is commonly used for the England national team?",
+      "options": ["The Tartan Army", "The Dragons", "The Three Lions", "The Boys in Green"],
+      "answer": 2,
+      "fact": "The Three Lions comes from the three lions on the royal coat of arms worn on England shirts."
+    },
+    {
+      "theme": "Wembley & Records",
+      "level": 1,
+      "q": "What is the name of England's main national stadium?",
+      "options": ["Old Trafford", "Villa Park", "St James' Park", "Wembley Stadium"],
+      "answer": 3,
+      "fact": "The rebuilt Wembley Stadium opened in 2007 on the site of the original 1923 stadium."
+    },
+    {
+      "theme": "Tournaments",
+      "level": 1,
+      "q": "Who was England's manager at the 2018 World Cup?",
+      "options": ["Gareth Southgate", "Roy Hodgson", "Fabio Capello", "Sam Allardyce"],
+      "answer": 0,
+      "fact": "Gareth Southgate led England to the semi-finals in Russia, where they lost 2–1 to Croatia after extra time."
+    },
+    {
+      "theme": "Tournaments",
+      "level": 1,
+      "q": "Which country beat England in the final of Euro 2020?",
+      "options": ["France", "Italy", "Spain", "Germany"],
+      "answer": 1,
+      "fact": "Italy won 3–2 on penalties at Wembley after the final finished 1–1."
+    },
+    {
+      "theme": "Legends",
+      "level": 1,
+      "q": "Which England striker scored a hat-trick in the 5–1 win over Germany in Munich in 2001?",
+      "options": ["Teddy Sheringham", "Emile Heskey", "Michael Owen", "Robbie Fowler"],
+      "answer": 2,
+      "fact": "Michael Owen scored three times in Munich, and Steven Gerrard and Emile Heskey got the others."
+    },
+    {
+      "theme": "Legends",
+      "level": 1,
+      "q": "What shirt number did David Beckham famously wear for England?",
+      "options": ["9", "10", "11", "7"],
+      "answer": 3,
+      "fact": "David Beckham wore the number 7 shirt for England, the same number he wore at Manchester United."
+    },
+    {
+      "theme": "Tournaments",
+      "level": 2,
+      "q": "Who was England manager when they reached the semi-finals of the 1990 World Cup?",
+      "options": ["Graham Taylor", "Terry Venables", "Bobby Robson", "Glenn Hoddle"],
+      "answer": 2,
+      "fact": "Bobby Robson led England to the last four in Italy, where they lost to West Germany on penalties."
+    },
+    {
+      "theme": "Tournaments",
+      "level": 2,
+      "q": "Who scored England's goal in the 1990 World Cup semi-final against West Germany?",
+      "options": ["Gary Lineker", "Paul Gascoigne", "David Platt", "Peter Beardsley"],
+      "answer": 0,
+      "fact": "Gary Lineker equalised in the 80th minute, and the match went to extra time and then penalties."
+    },
+    {
+      "theme": "Tournaments",
+      "level": 2,
+      "q": "Who scored England's goal in the Euro 1996 semi-final against Germany?",
+      "options": ["Teddy Sheringham", "Paul Gascoigne", "Darren Anderton", "Alan Shearer"],
+      "answer": 3,
+      "fact": "Alan Shearer put England ahead at Wembley, but Germany equalised and won on penalties."
+    },
+    {
+      "theme": "Tournaments",
+      "level": 2,
+      "q": "Which England player was sent off against Argentina at the 1998 World Cup?",
+      "options": ["Paul Ince", "David Beckham", "Sol Campbell", "Michael Owen"],
+      "answer": 1,
+      "fact": "David Beckham was sent off early in the second half, and England lost on penalties after a 2–2 draw."
+    },
+    {
+      "theme": "Tournaments",
+      "level": 2,
+      "q": "Who scored England's first goal of the 2018 World Cup, in the 2–1 win over Tunisia?",
+      "options": ["John Stones", "Dele Alli", "Harry Kane", "Raheem Sterling"],
+      "answer": 2,
+      "fact": "Harry Kane scored the opener and then added a stoppage-time winner in Volgograd."
+    },
+    {
+      "theme": "Wembley & Records",
+      "level": 2,
+      "q": "Who holds the England men's record for most international goals?",
+      "options": ["Wayne Rooney", "Bobby Charlton", "Gary Lineker", "Harry Kane"],
+      "answer": 3,
+      "fact": "Harry Kane passed Wayne Rooney's record of 53 goals in March 2023 and has added more since."
+    },
+    {
+      "theme": "World Cup 1966",
+      "level": 2,
+      "q": "Who was England's manager at the 1966 World Cup?",
+      "options": ["Alf Ramsey", "Walter Winterbottom", "Ron Greenwood", "Don Revie"],
+      "answer": 0,
+      "fact": "Sir Alf Ramsey was in charge from 1963 to 1974 and guided England to their only World Cup title."
+    },
+    {
+      "theme": "Wembley & Records",
+      "level": 2,
+      "q": "Which England goalkeeper saved a penalty in the Euro 2020 final shootout?",
+      "options": ["Dean Henderson", "Jordan Pickford", "Nick Pope", "Aaron Ramsdale"],
+      "answer": 1,
+      "fact": "Jordan Pickford saved Jorginho's penalty in the shootout, but Italy still won 3–2."
+    },
+    {
+      "theme": "World Cup 1966",
+      "level": 3,
+      "q": "Who scored both England goals in the 1966 World Cup semi-final win over Portugal?",
+      "options": ["Geoff Hurst", "Martin Peters", "Bobby Charlton", "Nobby Stiles"],
+      "answer": 2,
+      "fact": "Bobby Charlton scored twice in a 2–1 win at Wembley. Eusébio scored Portugal's goal from the penalty spot."
+    },
+    {
+      "theme": "Wembley & Records",
+      "level": 3,
+      "q": "Which player missed England's final penalty in the 1990 World Cup semi-final shootout against West Germany?",
+      "options": ["Stuart Pearce", "Chris Waddle", "Gary Lineker", "David Platt"],
+      "answer": 1,
+      "fact": "Chris Waddle shot over the bar with England's last kick. Stuart Pearce had also missed earlier in the shootout."
+    },
+    {
+      "theme": "Legends",
+      "level": 3,
+      "q": "Who was the first England player to be sent off at a World Cup?",
+      "options": ["Ray Wilkins", "David Beckham", "Steven Gerrard", "Wayne Rooney"],
+      "answer": 0,
+      "fact": "Ray Wilkins was sent off against Morocco at the 1986 World Cup in Mexico."
+    },
+    {
+      "theme": "Tournaments",
+      "level": 3,
+      "q": "Which country knocked England out of the 2002 World Cup?",
+      "options": ["Germany", "Denmark", "Brazil", "Turkey"],
+      "answer": 2,
+      "fact": "Brazil beat England 2–1 in the quarter-final in Shizuoka, with Ronaldinho scoring the winner."
+    },
+    {
+      "theme": "Tournaments",
+      "level": 3,
+      "q": "Who scored England's goal in their 2–1 opening defeat by Italy at the 2014 World Cup?",
+      "options": ["Wayne Rooney", "Daniel Sturridge", "Steven Gerrard", "Raheem Sterling"],
+      "answer": 1,
+      "fact": "Daniel Sturridge equalised for England, but Mario Balotelli scored Italy's winner in Manaus."
+    },
+    {
+      "theme": "World Cup 1966",
+      "level": 3,
+      "q": "Who scored England's fourth goal in the 1966 World Cup final?",
+      "options": ["Martin Peters", "Roger Hunt", "Bobby Charlton", "Geoff Hurst"],
+      "answer": 3,
+      "fact": "Geoff Hurst completed his hat-trick in the last minute of extra time to make it 4–2."
+    },
+    {
+      "theme": "Wembley & Records",
+      "level": 3,
+      "q": "Who scored England's first senior goal at the new Wembley Stadium, in a friendly against Brazil in June 2007?",
+      "options": ["Frank Lampard", "Wayne Rooney", "Michael Owen", "John Terry"],
+      "answer": 3,
+      "fact": "John Terry headed England in front, and Brazil equalised late on to draw 1–1."
+    },
+    {
+      "theme": "Tournaments",
+      "level": 3,
+      "q": "Who scored England's goal in their 2022 World Cup quarter-final defeat to France?",
+      "options": ["Jude Bellingham", "Bukayo Saka", "Phil Foden", "Harry Kane"],
+      "answer": 3,
+      "fact": "Harry Kane scored a penalty to make it 1–1, then missed a second penalty later in the 2–1 defeat."
+    }
+  ]
+}

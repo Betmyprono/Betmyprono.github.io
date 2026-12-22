@@ -1,0 +1,429 @@
+{
+  "id": "liverpool",
+  "questions": [
+    {
+      "theme": "Foundation & Origins",
+      "level": 1,
+      "q": "In which year was Liverpool FC officially founded?",
+      "options": ["1892", "1886", "1889", "1901"],
+      "answer": 0,
+      "fact": "Liverpool FC was officially formed on 3 June 1892, when the Board of Trade approved John Houlding's creation of the club."
+    },
+    {
+      "theme": "Anfield",
+      "level": 1,
+      "q": "What is the name of Liverpool's historic stadium?",
+      "options": ["Goodison Park", "Anfield", "Old Trafford", "Etihad Stadium"],
+      "answer": 1,
+      "fact": "Liverpool have played at Anfield since the club was founded in 1892, after Everton left the ground."
+    },
+    {
+      "theme": "Anfield",
+      "level": 1,
+      "q": "In which English city is Anfield located?",
+      "options": ["Manchester", "London", "Liverpool", "Birmingham"],
+      "answer": 2,
+      "fact": "Anfield is in the Anfield district of Liverpool, in north-west England."
+    },
+    {
+      "theme": "Colours & Anthem",
+      "level": 1,
+      "q": "What nickname are Liverpool's players given because of the colour of their shirts?",
+      "options": ["The Blues", "The Gunners", "The Red Devils", "The Reds"],
+      "answer": 3,
+      "fact": "Liverpool are nicknamed 'The Reds', a reference to the red of their shirts and club colours."
+    },
+    {
+      "theme": "Colours & Anthem",
+      "level": 1,
+      "q": "Which anthem, played before every match at Anfield, has become the symbol of the Reds' supporters?",
+      "options": ["You'll Never Walk Alone", "Blue Moon", "Hey Jude", "Abide With Me"],
+      "answer": 0,
+      "fact": "Gerry and the Pacemakers' version reached number one in the UK charts in October 1963 and became the Kop's anthem."
+    },
+    {
+      "theme": "Honours",
+      "level": 1,
+      "q": "How many English league titles had Liverpool won after their 2025 triumph?",
+      "options": ["18", "20", "19", "21"],
+      "answer": 1,
+      "fact": "With the 2024-25 Premier League title, Liverpool reached 20 English league championships, equalling Manchester United."
+    },
+    {
+      "theme": "Europe & Finals",
+      "level": 1,
+      "q": "How many European Cups / Champions Leagues have Liverpool won?",
+      "options": ["4", "5", "6", "7"],
+      "answer": 2,
+      "fact": "Liverpool won the European Cup in 1977, 1978, 1981, 1984, 2005 and 2019, a record for an English club."
+    },
+    {
+      "theme": "Europe & Finals",
+      "level": 1,
+      "q": "In which year did Liverpool win the Champions League by beating Tottenham 2-0 in Madrid?",
+      "options": ["2018", "2020", "2005", "2019"],
+      "answer": 3,
+      "fact": "On 1 June 2019, at the Metropolitano Stadium in Madrid, Liverpool beat Tottenham 2-0 thanks to Mohamed Salah and Divock Origi."
+    },
+    {
+      "theme": "Managers",
+      "level": 1,
+      "q": "Which Scottish manager arrived at Liverpool in December 1959 and built the team of the 1960s and 1970s?",
+      "options": ["Bill Shankly", "Bob Paisley", "Joe Fagan", "Kenny Dalglish"],
+      "answer": 0,
+      "fact": "Bill Shankly was appointed on 1 December 1959. He took charge of 784 matches and won three league titles, two FA Cups and a UEFA Cup."
+    },
+    {
+      "theme": "Managers",
+      "level": 1,
+      "q": "Which manager won the 2019 Champions League and the 2020 Premier League title with Liverpool?",
+      "options": ["Arne Slot", "Jürgen Klopp", "Rafael Benítez", "Brendan Rodgers"],
+      "answer": 1,
+      "fact": "Jürgen Klopp, in charge from October 2015 to 2024, gave Liverpool the 2019 Champions League, the 2019 Club World Cup and the 2020 league title."
+    },
+    {
+      "theme": "2024-25 Season",
+      "level": 1,
+      "q": "In which season did Liverpool win their 20th English league title?",
+      "options": ["2019-20", "2023-24", "2024-25", "2025-26"],
+      "answer": 2,
+      "fact": "In his first season in charge of the Reds, Arne Slot led Liverpool to the 2024-25 Premier League title."
+    },
+    {
+      "theme": "2024-25 Season",
+      "level": 1,
+      "q": "Against which club did Liverpool seal their 2024-25 title with a 5-1 win at Anfield on 27 April 2025?",
+      "options": ["Manchester United", "Arsenal", "Chelsea", "Tottenham Hotspur"],
+      "answer": 3,
+      "fact": "On 27 April 2025, Liverpool thrashed Tottenham 5-1 at Anfield to secure the title with four games to spare."
+    },
+    {
+      "theme": "2025-26 Season",
+      "level": 1,
+      "q": "Where did Liverpool finish in the 2025-26 Premier League?",
+      "options": ["5th", "2nd", "3rd", "6th"],
+      "answer": 0,
+      "fact": "Liverpool finished 5th in the 2025-26 Premier League with 60 points and qualified for the 2026-27 Champions League."
+    },
+    {
+      "theme": "2026-27 Season",
+      "level": 1,
+      "q": "Which manager has been in charge of Liverpool since 4 June 2026?",
+      "options": ["Arne Slot", "Andoni Iraola", "Xabi Alonso", "Rafael Benítez"],
+      "answer": 1,
+      "fact": "Andoni Iraola, the former Bournemouth manager, was appointed on 4 June 2026 for two seasons, replacing Arne Slot."
+    },
+    {
+      "theme": "Transfers",
+      "level": 1,
+      "q": "Which club did Liverpool sign Swedish striker Alexander Isak from in the summer of 2025?",
+      "options": ["Arsenal", "Chelsea", "Newcastle United", "Brighton"],
+      "answer": 2,
+      "fact": "Liverpool signed Alexander Isak from Newcastle United on 1 September 2025 for £125 million, a British transfer record at the time."
+    },
+    {
+      "theme": "Foundation & Origins",
+      "level": 2,
+      "q": "Which club did Liverpool emerge from after the split at Anfield in 1892?",
+      "options": ["Manchester United", "Preston North End", "Blackburn Rovers", "Everton"],
+      "answer": 3,
+      "fact": "On 15 March 1892, Everton left Anfield after a dispute with ground owner John Houlding, who then founded Liverpool."
+    },
+    {
+      "theme": "Foundation & Origins",
+      "level": 2,
+      "q": "What was the score when Liverpool won their first competitive match against Higher Walton in September 1892?",
+      "options": ["8-0", "3-0", "5-1", "7-2"],
+      "answer": 0,
+      "fact": "In their first Lancashire League match in September 1892, Liverpool thrashed Higher Walton 8-0."
+    },
+    {
+      "theme": "Anfield",
+      "level": 2,
+      "q": "What is the name of Anfield's most famous stand, inspired by a hill from the Boer War?",
+      "options": ["The Stretford End", "The Spion Kop", "The Holte End", "The Shed End"],
+      "answer": 1,
+      "fact": "In 1906, Anfield's large terrace was named the Spion Kop after a hill in South Africa; its occupants became known as Kopites."
+    },
+    {
+      "theme": "Colours & Anthem",
+      "level": 2,
+      "q": "Against which team did Liverpool first wear their all-red kit, in November 1964?",
+      "options": ["Inter Milan", "Real Madrid", "Anderlecht", "Cologne"],
+      "answer": 2,
+      "fact": "In November 1964, for a home European Cup match against Anderlecht, Bill Shankly had his players wear an all-red kit."
+    },
+    {
+      "theme": "Honours",
+      "level": 2,
+      "q": "How many FA Cups have Liverpool won?",
+      "options": ["6", "7", "9", "8"],
+      "answer": 3,
+      "fact": "Liverpool have won 8 FA Cups, in 1965, 1974, 1986, 1989, 1992, 2001, 2006 and 2022."
+    },
+    {
+      "theme": "Honours",
+      "level": 2,
+      "q": "How many League Cups / EFL Cups have Liverpool won, an English record?",
+      "options": ["10", "8", "9", "11"],
+      "answer": 0,
+      "fact": "Liverpool are the most successful club in the League Cup with 10 wins, most recently against Chelsea in 2024 (1-0 after extra time)."
+    },
+    {
+      "theme": "Europe & Finals",
+      "level": 2,
+      "q": "In which year did Liverpool win the Champions League against AC Milan after trailing 3-0 at half-time?",
+      "options": ["2004", "2005", "2006", "2007"],
+      "answer": 1,
+      "fact": "On 25 May 2005 in Istanbul, Liverpool came back from 0-3 to 3-3 and then won 3-2 on penalties against AC Milan."
+    },
+    {
+      "theme": "Reds Legends",
+      "level": 2,
+      "q": "Which player is Liverpool's all-time top scorer with 346 goals?",
+      "options": ["Roger Hunt", "Mohamed Salah", "Ian Rush", "Steven Gerrard"],
+      "answer": 2,
+      "fact": "Ian Rush scored 346 goals in 660 matches for Liverpool between 1980 and 1996, including 39 in the FA Cup and 48 in the League Cup."
+    },
+    {
+      "theme": "Reds Legends",
+      "level": 2,
+      "q": "Which legendary Liverpool captain started the Istanbul comeback by scoring the Reds' first goal in the 2005 final?",
+      "options": ["Jamie Carragher", "Xabi Alonso", "Dietmar Hamann", "Steven Gerrard"],
+      "answer": 3,
+      "fact": "Reds captain Steven Gerrard pulled Liverpool back into the match against AC Milan in the 54th minute; Xabi Alonso made it 3-3 soon after."
+    },
+    {
+      "theme": "Managers",
+      "level": 2,
+      "q": "Which manager succeeded Bill Shankly in 1974 and won three European Cups with Liverpool?",
+      "options": ["Bob Paisley", "Joe Fagan", "Kenny Dalglish", "Roy Evans"],
+      "answer": 0,
+      "fact": "Bob Paisley managed Liverpool from 1974 to 1983 and won 14 major trophies, including the European Cups in 1977, 1978 and 1981."
+    },
+    {
+      "theme": "Records & Stats",
+      "level": 2,
+      "q": "Which player holds the record of 857 competitive appearances for Liverpool?",
+      "options": ["Steven Gerrard", "Ian Callaghan", "Jamie Carragher", "Phil Neal"],
+      "answer": 1,
+      "fact": "Ian Callaghan made 857 appearances for Liverpool between 1958 and 1978, ahead of Jamie Carragher (737) and Steven Gerrard (710)."
+    },
+    {
+      "theme": "Records & Stats",
+      "level": 2,
+      "q": "How many points did Liverpool collect in their 2019-20 Premier League title season, a club record?",
+      "options": ["95", "97", "99", "100"],
+      "answer": 2,
+      "fact": "Liverpool won the 2019-20 title with 99 points and 32 victories, two club records for a league season."
+    },
+    {
+      "theme": "2024-25 Season",
+      "level": 2,
+      "q": "How many Premier League goals did Mohamed Salah score in the 2024-25 season?",
+      "options": ["27", "31", "32", "29"],
+      "answer": 3,
+      "fact": "Mohamed Salah scored 29 goals in 38 Premier League matches in 2024-25 and won his fourth Golden Boot."
+    },
+    {
+      "theme": "2026-27 Season",
+      "level": 2,
+      "q": "What is Liverpool's position and points total after 15 Premier League matches of the 2026-27 season?",
+      "options": ["4th with 26 points", "2nd with 28 points", "3rd with 27 points", "5th with 25 points"],
+      "answer": 0,
+      "fact": "As of 19 December 2026, before hosting Tottenham, Liverpool are 4th with 26 points from 15 matches (7 wins, 5 draws, 3 defeats)."
+    },
+    {
+      "theme": "2026-27 Season",
+      "level": 2,
+      "q": "By what score did Liverpool beat Manchester United at Anfield on 22 November 2026?",
+      "options": ["3-0", "4-0", "4-1", "2-0"],
+      "answer": 1,
+      "fact": "On 22 November 2026, Liverpool thrashed Manchester United 4-0 at Anfield with goals from Szoboszlai, Wirtz, Ngumoha and Muñoz."
+    },
+    {
+      "theme": "Transfers",
+      "level": 2,
+      "q": "Which German attacking midfielder did Liverpool sign from Bayer Leverkusen in the summer of 2025?",
+      "options": ["Jamal Musiala", "Kai Havertz", "Florian Wirtz", "Leon Goretzka"],
+      "answer": 2,
+      "fact": "Liverpool signed Florian Wirtz from Bayer Leverkusen in June 2025 for an initial £100 million, potentially rising to £116 million."
+    },
+    {
+      "theme": "Rivalries & Fans",
+      "level": 2,
+      "q": "Which neighbouring club contests the Merseyside derby with Liverpool?",
+      "options": ["Manchester United", "Manchester City", "Tranmere Rovers", "Everton"],
+      "answer": 3,
+      "fact": "Liverpool and Everton, both based in Liverpool, contest the Merseyside derby, one of the oldest in English football."
+    },
+    {
+      "theme": "Rivalries & Fans",
+      "level": 2,
+      "q": "What nickname is given to Liverpool's supporters?",
+      "options": ["Kopites", "Toffees", "Mancunians", "Geordies"],
+      "answer": 0,
+      "fact": "Liverpool supporters are nicknamed Kopites, in reference to the Spion Kop, Anfield's famous terrace."
+    },
+    {
+      "theme": "Rivalries & Fans",
+      "level": 2,
+      "q": "Which club shares Liverpool's record of 20 English league titles after 2025?",
+      "options": ["Arsenal", "Manchester United", "Manchester City", "Everton"],
+      "answer": 1,
+      "fact": "By winning their 20th title in 2024-25, Liverpool equalled Manchester United, who also have 20 English league championships."
+    },
+    {
+      "theme": "Culture & Memory",
+      "level": 2,
+      "q": "In which year did the Hillsborough disaster occur at Liverpool's FA Cup semi-final against Nottingham Forest?",
+      "options": ["1985", "1988", "1989", "1990"],
+      "answer": 2,
+      "fact": "On 15 April 1989, a fatal crush at Hillsborough Stadium in Sheffield claimed the lives of 97 Liverpool supporters."
+    },
+    {
+      "theme": "Foundation & Origins",
+      "level": 3,
+      "q": "Which secretary-manager, signed from Sunderland in 1896, led Liverpool to their first league title in 1901?",
+      "options": ["John McKenna", "George Kay", "William E. Barclay", "Tom Watson"],
+      "answer": 3,
+      "fact": "Tom Watson arrived from Sunderland in August 1896 and led Liverpool to the first English league title in their history in 1900-01."
+    },
+    {
+      "theme": "Europe & Finals",
+      "level": 3,
+      "q": "Which Liverpool player scored the decisive penalty in the shoot-out against AS Roma in the 1984 European Cup final?",
+      "options": ["Alan Kennedy", "Phil Neal", "Graeme Souness", "Ian Rush"],
+      "answer": 0,
+      "fact": "In Rome, after a 1-1 draw, Alan Kennedy scored the winning spot-kick to give Liverpool their fourth European Cup."
+    },
+    {
+      "theme": "Reds Legends",
+      "level": 3,
+      "q": "Which Dutch defender headed the winning goal in the 118th minute of the 2024 League Cup final against Chelsea?",
+      "options": ["Ibrahima Konaté", "Virgil van Dijk", "Joe Gomez", "Andy Robertson"],
+      "answer": 1,
+      "fact": "On 25 February 2024 at Wembley, captain Virgil van Dijk met Kostas Tsimikas's corner to give Liverpool their 10th League Cup (1-0)."
+    },
+    {
+      "theme": "Reds Legends",
+      "level": 3,
+      "q": "Where does Mohamed Salah rank among Liverpool's all-time top scorers with 257 goals?",
+      "options": ["2nd", "4th", "3rd", "5th"],
+      "answer": 2,
+      "fact": "Mohamed Salah left Liverpool in 2026 with 257 goals in 442 matches, behind Ian Rush (346) and Roger Hunt (285)."
+    },
+    {
+      "theme": "Managers",
+      "level": 3,
+      "q": "Which Liverpool player-manager won the league and FA Cup Double in 1986?",
+      "options": ["Joe Fagan", "Graeme Souness", "Roy Evans", "Kenny Dalglish"],
+      "answer": 3,
+      "fact": "Kenny Dalglish succeeded Joe Fagan in 1985 as player-manager and led Liverpool to the league and FA Cup Double in his first season, in 1986."
+    },
+    {
+      "theme": "Records & Stats",
+      "level": 3,
+      "q": "What is Liverpool's biggest top-flight win, achieved twice against Crystal Palace (1989) and Bournemouth (2022)?",
+      "options": ["9-0", "8-0", "10-0", "7-0"],
+      "answer": 0,
+      "fact": "Liverpool beat Crystal Palace 9-0 on 12 September 1989 and Bournemouth 9-0 on 27 August 2022, their biggest top-flight victory."
+    },
+    {
+      "theme": "Records & Stats",
+      "level": 3,
+      "q": "What was the record attendance at Anfield on 2 February 1952 for the FA Cup match against Wolverhampton?",
+      "options": ["59,450", "61,905", "60,725", "63,200"],
+      "answer": 1,
+      "fact": "On 2 February 1952, 61,905 spectators watched the FA Cup match against Wolverhampton at Anfield, a record that still stands."
+    },
+    {
+      "theme": "2024-25 Season",
+      "level": 3,
+      "q": "How many points did Liverpool collect to win the 2024-25 Premier League title?",
+      "options": ["82", "86", "84", "88"],
+      "answer": 2,
+      "fact": "With 25 wins, 9 draws and 4 defeats, Liverpool finished the 2024-25 season with 84 points, ten more than Arsenal."
+    },
+    {
+      "theme": "2025-26 Season",
+      "level": 3,
+      "q": "How many points did Liverpool collect in the Premier League in the 2025-26 season?",
+      "options": ["57", "63", "65", "60"],
+      "answer": 3,
+      "fact": "Liverpool finished 5th in the 2025-26 Premier League with 60 points (17 wins, 9 draws, 12 defeats)."
+    },
+    {
+      "theme": "2025-26 Season",
+      "level": 3,
+      "q": "Which player was Liverpool's top scorer in all competitions in 2025-26 with 16 goals?",
+      "options": ["Hugo Ekitike", "Mohamed Salah", "Alexander Isak", "Cody Gakpo"],
+      "answer": 0,
+      "fact": "In his first season, Hugo Ekitike scored 16 goals in all competitions (11 in the Premier League), the club's highest total."
+    },
+    {
+      "theme": "2025-26 Season",
+      "level": 3,
+      "q": "Which club knocked Liverpool out in the 2025-26 Champions League quarter-finals, winning 4-0 on aggregate?",
+      "options": ["Real Madrid", "Paris Saint-Germain", "Bayern Munich", "Arsenal"],
+      "answer": 1,
+      "fact": "Liverpool lost 0-2 in Paris and then 0-2 at Anfield on 8 and 14 April 2026; PSG went on to win the competition."
+    },
+    {
+      "theme": "2026-27 Season",
+      "level": 3,
+      "q": "Who scored in the 90+5th minute to give Liverpool a 2-1 win over Sunderland at Anfield on 2 December 2026?",
+      "options": ["Alexander Isak", "Florian Wirtz", "Bradley Barcola", "Dominik Szoboszlai"],
+      "answer": 2,
+      "fact": "After Florian Wirtz opened the scoring and Isidor equalised, Bradley Barcola gave Liverpool victory in stoppage time in front of 60,417 spectators."
+    },
+    {
+      "theme": "Transfers",
+      "level": 3,
+      "q": "How much did Liverpool initially pay Paris Saint-Germain to sign Bradley Barcola on 31 August 2026?",
+      "options": ["£80m", "£90m", "£125m", "£106m"],
+      "answer": 3,
+      "fact": "Liverpool paid PSG £106 million, plus up to £17 million in add-ons, for a potential total of £123 million."
+    },
+    {
+      "theme": "Great Matches",
+      "level": 3,
+      "q": "Which team did Liverpool beat 2-1 at Wembley in the 1965 FA Cup final to win their first title in the competition?",
+      "options": ["Leeds United", "Manchester United", "Everton", "Arsenal"],
+      "answer": 0,
+      "fact": "On 1 May 1965, Liverpool beat Leeds United 2-1 at Wembley thanks to goals from Roger Hunt and Ian St John, their first FA Cup triumph under Bill Shankly."
+    },
+    {
+      "theme": "Great Matches",
+      "level": 3,
+      "q": "Which Liverpool captain equalised in the 90+1st minute to force extra time in the 2006 FA Cup final against West Ham (3-3)?",
+      "options": ["Xabi Alonso", "Steven Gerrard", "Sami Hyypiä", "Djibril Cissé"],
+      "answer": 1,
+      "fact": "On 13 May 2006 in Cardiff, Steven Gerrard scored his second goal of the match in stoppage time to make it 3-3; Liverpool then won the penalty shoot-out 3-1."
+    },
+    {
+      "theme": "Great Matches",
+      "level": 3,
+      "q": "By what score did Liverpool lose to Sevilla in the 2016 Europa League final in Basel?",
+      "options": ["0-2", "1-2", "1-3", "2-3"],
+      "answer": 2,
+      "fact": "On 18 May 2016, Liverpool took the lead through Daniel Sturridge but lost 1-3 to Sevilla, with Coke scoring twice."
+    },
+    {
+      "theme": "Culture & Memory",
+      "level": 3,
+      "q": "At which stadium was the 1985 European Cup final, which Liverpool lost 0-1 to Juventus, played?",
+      "options": ["Wembley", "Stadio Olimpico in Rome", "Parc des Princes", "Heysel"],
+      "answer": 3,
+      "fact": "On 29 May 1985, the Liverpool-Juventus final (0-1) was played at Heysel Stadium in Brussels, where 39 supporters lost their lives before the match."
+    },
+    {
+      "theme": "Culture & Memory",
+      "level": 3,
+      "q": "In which year did supporters stand on the old Kop for the last time before it was demolished and rebuilt as an all-seater stand?",
+      "options": ["1994", "1989", "1990", "1997"],
+      "answer": 0,
+      "fact": "In April 1994, supporters stood on the Kop one last time before it was demolished and rebuilt as an all-seater stand."
+    }
+  ]
+}

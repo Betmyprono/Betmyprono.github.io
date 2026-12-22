@@ -1,0 +1,694 @@
+{
+  "id": "coventry-city",
+  "questions": [
+    {
+      "theme": "Identidad del club",
+      "level": 1,
+      "q": "¿Por qué apodo se conoce al Coventry City?",
+      "options": [
+        "The Sky Blues",
+        "The Bluebirds",
+        "The Robins",
+        "The Tigers"
+      ],
+      "answer": 0,
+      "fact": "Al Coventry se le conoce como los Sky Blues desde que adoptó su equipación azul celeste a principios de los años sesenta, cuando el equipo de Jimmy Hill se hizo famoso con ella."
+    },
+    {
+      "theme": "Identidad del club",
+      "level": 1,
+      "q": "¿Cuál es el color tradicional de la equipación del Coventry City como local?",
+      "options": [
+        "Granate y azul",
+        "Rojo y blanco",
+        "Azul celeste",
+        "Ámbar y negro"
+      ],
+      "answer": 2,
+      "fact": "El Coventry adoptó el azul celeste en 1962 con el entrenador Jimmy Hill, y ese color dio al club su identidad moderna."
+    },
+    {
+      "theme": "Estadio y afición",
+      "level": 1,
+      "q": "¿Qué estadio es la casa del Coventry City desde 2005?",
+      "options": [
+        "Highfield Road",
+        "Coventry Building Society Arena",
+        "St Andrew's",
+        "Sixfields Stadium"
+      ],
+      "answer": 1,
+      "fact": "El campo se inauguró en 2005 como Ricoh Arena y pasó a llamarse Coventry Building Society Arena en 2021. El Coventry también jugó en St Andrew's y en Sixfields durante un conflicto por el estadio."
+    },
+    {
+      "theme": "Récords y orígenes",
+      "level": 1,
+      "q": "¿El Coventry City se fundó en 1883 con qué nombre?",
+      "options": [
+        "Coventry Rovers",
+        "Coventry Athletic",
+        "Foleshill United",
+        "Singers FC"
+      ],
+      "answer": 3,
+      "fact": "El club lo formaron trabajadores de la empresa de bicicletas Singers y se llamó Singers FC hasta que pasó a ser Coventry City en 1898."
+    },
+    {
+      "theme": "Estadio y afición",
+      "level": 1,
+      "q": "¿En qué campo jugó el Coventry City durante más de un siglo antes de mudarse en 2005?",
+      "options": [
+        "Meadow Lane",
+        "Highfield Road",
+        "The Baseball Ground",
+        "Filbert Street"
+      ],
+      "answer": 1,
+      "fact": "El Coventry jugó en Highfield Road desde 1899 hasta 2005, cuando se trasladó al nuevo estadio de la Ricoh Arena."
+    },
+    {
+      "theme": "Leyendas",
+      "level": 1,
+      "q": "¿Qué portero tiene el récord de más partidos con el Coventry City, con 601?",
+      "options": [
+        "Peter Shilton",
+        "Neville Southall",
+        "Steve Ogrizovic",
+        "David Seaman"
+      ],
+      "answer": 2,
+      "fact": "Steve Ogrizovic pasó 16 años en el Coventry, de 1984 a 2000, y disputó 601 partidos oficiales."
+    },
+    {
+      "theme": "Gloria copera",
+      "level": 1,
+      "q": "¿En qué año ganó el Coventry City la FA Cup?",
+      "options": [
+        "1978",
+        "1981",
+        "1990",
+        "1987"
+      ],
+      "answer": 3,
+      "fact": "El Coventry venció 3-2 al Tottenham Hotspur tras la prórroga en Wembley el 16 de mayo de 1987 y ganó su único gran trofeo."
+    },
+    {
+      "theme": "Cultura del club",
+      "level": 1,
+      "q": "¿El famoso himno del Coventry City, 'The Sky Blue Song', se canta con la melodía de qué canción tradicional?",
+      "options": [
+        "The Eton Boating Song",
+        "Rule, Britannia!",
+        "The Blaydon Races",
+        "Sailing"
+      ],
+      "answer": 0,
+      "fact": "The Sky Blue Song se adoptó en los años sesenta y los aficionados lo siguen cantando con la melodía de The Eton Boating Song."
+    },
+    {
+      "theme": "Leyendas",
+      "level": 2,
+      "q": "¿Qué entrenador llevó al Coventry City al título de Second Division en 1966-67 e impulsó la 'Revolución Sky Blue'?",
+      "options": [
+        "Noel Cantwell",
+        "Jimmy Hill",
+        "Gordon Milne",
+        "Bobby Gould"
+      ],
+      "answer": 1,
+      "fact": "Jimmy Hill se hizo cargo del equipo en 1961, ganó el título de Third Division en 1963-64 y el de Second Division en 1966-67, y ayudó a introducir la equipación azul celeste y las gradas de asientos."
+    },
+    {
+      "theme": "Gloria copera",
+      "level": 2,
+      "q": "¿Quién marcó de cabeza en plancha el gol del Coventry City en la final de la FA Cup de 1987?",
+      "options": [
+        "Cyrille Regis",
+        "Dave Bennett",
+        "Keith Houchen",
+        "Micky Gynn"
+      ],
+      "answer": 2,
+      "fact": "El cabezazo en plancha de Keith Houchen a centro de Dave Bennett hizo el 2-2 contra el Tottenham, y el Coventry acabó ganando 3-2 en la prórroga."
+    },
+    {
+      "theme": "Gloria copera",
+      "level": 2,
+      "q": "¿Qué jugador del Coventry marcó el primer gol de los Sky Blues en la final de la FA Cup de 1987?",
+      "options": [
+        "Keith Houchen",
+        "Lloyd McGrath",
+        "Brian Kilcline",
+        "Dave Bennett"
+      ],
+      "answer": 3,
+      "fact": "Dave Bennett regateó al portero del Tottenham Ray Clemence para empatar el tempranero gol de Clive Allen en Wembley."
+    },
+    {
+      "theme": "Era de la Premier League",
+      "level": 2,
+      "q": "¿El Coventry City terminó 11.º en la Premier League en 1993-94 y en qué otra temporada, su mejor puesto conjunto en la máxima categoría?",
+      "options": [
+        "1992-93",
+        "1995-96",
+        "1997-98",
+        "1999-2000"
+      ],
+      "answer": 2,
+      "fact": "El Coventry terminó 11.º en 1993-94 y 1997-98. Su mejor puesto liguero histórico fue el sexto de la antigua First Division en 1969-70."
+    },
+    {
+      "theme": "Leyendas",
+      "level": 2,
+      "q": "¿Qué delantero del Coventry marcó 61 goles en la Premier League con el club?",
+      "options": [
+        "Darren Huckerby",
+        "Noel Whelan",
+        "Dion Dublin",
+        "Robbie Keane"
+      ],
+      "answer": 2,
+      "fact": "Dion Dublin marcó 61 goles en la Premier League con el Coventry, incluidos 23 en la temporada 1997-98, y es el máximo goleador del club en la competición."
+    },
+    {
+      "theme": "Récords y orígenes",
+      "level": 2,
+      "q": "¿Quién es el máximo goleador histórico del Coventry City, con 182 goles?",
+      "options": [
+        "Clarrie Bourton",
+        "Billy Lake",
+        "Ray Straw",
+        "Dion Dublin"
+      ],
+      "answer": 0,
+      "fact": "Clarrie Bourton marcó 182 goles en 241 partidos entre 1931 y 1937, incluidos 50 en la temporada 1931-32, récord del club."
+    },
+    {
+      "theme": "Noches europeas",
+      "level": 2,
+      "q": "¿Qué club alemán eliminó al Coventry City de la Copa de Ferias en 1970-71 a pesar de perder 2-1 la vuelta en Highfield Road?",
+      "options": [
+        "Borussia Dortmund",
+        "Schalke 04",
+        "Eintracht Frankfurt",
+        "Bayern de Múnich"
+      ],
+      "answer": 3,
+      "fact": "El Bayern de Múnich ganó 6-1 la ida en Alemania y, aunque el Coventry venció 2-1 a la vuelta, el Bayern pasó por 7-3 en el global."
+    },
+    {
+      "theme": "Era moderna",
+      "level": 2,
+      "q": "¿Quién era el entrenador del Coventry City cuando ganó el título de la Championship 2025-26?",
+      "options": [
+        "Mark Robins",
+        "Frank Lampard",
+        "Chris Wilder",
+        "Michael Carrick"
+      ],
+      "answer": 1,
+      "fact": "Frank Lampard fue nombrado en noviembre de 2024, llevó al Coventry del 17.º puesto a los play-offs en 2024-25 y después al título de la Championship y al ascenso a la Premier League en 2025-26."
+    },
+    {
+      "theme": "Gloria copera",
+      "level": 3,
+      "q": "¿De quién fue el centro que se desvió en la rodilla de Gary Mabbutt para el gol de la victoria del Coventry en la prórroga de la final de la FA Cup de 1987?",
+      "options": [
+        "Micky Gynn",
+        "Dave Bennett",
+        "Keith Houchen",
+        "Lloyd McGrath"
+      ],
+      "answer": 3,
+      "fact": "El centro de Lloyd McGrath desde la derecha se coló por encima del portero del Tottenham Ray Clemence tras tocar en la rodilla de Gary Mabbutt en la prórroga y decidió la final por 3-2."
+    },
+    {
+      "theme": "Era moderna",
+      "level": 3,
+      "q": "¿Qué club derrotó al Coventry City por 6-5 en los penaltis en la final del play-off de la Championship de 2023 tras un 1-1?",
+      "options": [
+        "Middlesbrough",
+        "Luton Town",
+        "Sunderland",
+        "Norwich City"
+      ],
+      "answer": 1,
+      "fact": "El Luton Town ganó la tanda de penaltis por 6-5 en Wembley el 27 de mayo de 2023 tras el 1-1. El Coventry había llegado a la final con Mark Robins."
+    },
+    {
+      "theme": "Era moderna",
+      "level": 3,
+      "q": "¿A qué club derrotó el Coventry City por 5-1 el 21 de abril de 2026 para proclamarse campeón de la Championship?",
+      "options": [
+        "Middlesbrough",
+        "Portsmouth",
+        "Blackburn Rovers",
+        "Wrexham"
+      ],
+      "answer": 1,
+      "fact": "El Coventry venció 5-1 al Portsmouth en casa y selló el título de la Championship 2025-26, cuatro días después de que un 1-1 en el campo del Blackburn Rovers le asegurase el ascenso."
+    },
+    {
+      "theme": "Estadio y afición",
+      "level": 3,
+      "q": "¿Con qué club compartió el Coventry City el estadio St Andrew's entre 2019 y 2021?",
+      "options": [
+        "Birmingham City",
+        "Wolverhampton Wanderers",
+        "Leicester City",
+        "Nottingham Forest"
+      ],
+      "answer": 0,
+      "fact": "El Coventry jugó como local en St Andrew's, el campo del Birmingham City, de 2019 a 2021 durante un conflicto por su propio estadio, antes de regresar al Coventry Building Society Arena."
+    },
+    {
+      "theme": "Récords y orígenes",
+      "level": 3,
+      "q": "¿Qué jugador del Coventry City comparte con Steve Ogrizovic el récord de más partidos en la Premier League, con 191?",
+      "options": [
+        "Gary McAllister",
+        "Paul Telfer",
+        "Marcus Hall",
+        "Richard Shaw"
+      ],
+      "answer": 1,
+      "fact": "Paul Telfer y el portero Steve Ogrizovic disputaron 191 partidos cada uno en la Premier League con el Coventry."
+    },
+    {
+      "theme": "Era moderna",
+      "level": 3,
+      "q": "¿Cuántos puntos sumó el Coventry City para ganar el título de la Championship 2025-26?",
+      "options": [
+        "89",
+        "92",
+        "101",
+        "95"
+      ],
+      "answer": 3,
+      "fact": "El Coventry ganó la Championship 2025-26 con 95 puntos en 46 partidos, marcó 97 goles y solo perdió siete encuentros."
+    },
+    {
+      "theme": "Era moderna",
+      "level": 3,
+      "q": "¿Qué delantero del Coventry City marcó un triplete en la victoria por 3-1 en casa ante el Middlesbrough el 16 de febrero de 2026?",
+      "options": [
+        "Ellis Simms",
+        "Jack Rudoni",
+        "Haji Wright",
+        "Brandon Thomas-Asante"
+      ],
+      "answer": 2,
+      "fact": "El triplete de Haji Wright ayudó al Coventry a vencer 3-1 al Middlesbrough en el Coventry Building Society Arena y a volver al liderato de la Championship."
+    },
+    {
+      "theme": "Leyendas",
+      "level": 3,
+      "q": "¿Qué delantero fichó el Coventry City del Wolves en 1999 y vendió al Inter de Milán un año después?",
+      "options": [
+        "Robbie Keane",
+        "Craig Bellamy",
+        "John Hartson",
+        "Nathan Blake"
+      ],
+      "answer": 0,
+      "fact": "Robbie Keane llegó al Coventry desde el Wolves en 1999 y se fue al Inter de Milán en 2000 tras una temporada en Highfield Road."
+    },
+    {
+      "theme": "Identidad del club",
+      "level": 1,
+      "q": "¿En qué ciudad está el Coventry City?",
+      "options": [
+        "Birmingham",
+        "Coventry",
+        "Leicester",
+        "Wolverhampton"
+      ],
+      "answer": 1,
+      "fact": "El Coventry City juega en Coventry, en las West Midlands, en el Coventry Building Society Arena."
+    },
+    {
+      "theme": "Estadio y afición",
+      "level": 1,
+      "q": "¿En qué año dejó el Coventry City Highfield Road?",
+      "options": [
+        "1999",
+        "2001",
+        "2003",
+        "2005"
+      ],
+      "answer": 3,
+      "fact": "El Coventry City jugó en Highfield Road desde 1899 hasta 2005, cuando se trasladó al nuevo estadio de Coventry."
+    },
+    {
+      "theme": "Era de la Premier League",
+      "level": 1,
+      "q": "¿En qué año fue el Coventry City uno de los clubes fundadores de la Premier League?",
+      "options": [
+        "1992",
+        "1988",
+        "1990",
+        "1995"
+      ],
+      "answer": 0,
+      "fact": "El Coventry City fue uno de los 22 clubes fundadores de la Premier League en 1992 y se mantuvo en la máxima categoría hasta 2001."
+    },
+    {
+      "theme": "Era de la Premier League",
+      "level": 1,
+      "q": "¿En qué año descendió el Coventry City de la Premier League?",
+      "options": [
+        "1998",
+        "2000",
+        "2001",
+        "2003"
+      ],
+      "answer": 2,
+      "fact": "El Coventry City descendió de la Premier League en mayo de 2001 tras 34 temporadas consecutivas en la máxima categoría."
+    },
+    {
+      "theme": "Gloria copera",
+      "level": 1,
+      "q": "¿A qué club derrotó el Coventry City en la final de la FA Cup de 1987?",
+      "options": [
+        "Liverpool",
+        "Tottenham Hotspur",
+        "Arsenal",
+        "Everton"
+      ],
+      "answer": 1,
+      "fact": "El Coventry City venció 3-2 al Tottenham Hotspur tras la prórroga en Wembley el 16 de mayo de 1987 y ganó la FA Cup."
+    },
+    {
+      "theme": "Récords y orígenes",
+      "level": 1,
+      "q": "¿Cuál es el mejor puesto liguero de la historia del Coventry City?",
+      "options": [
+        "Primero",
+        "Tercero",
+        "Undécimo",
+        "Sexto"
+      ],
+      "answer": 3,
+      "fact": "El Coventry City terminó sexto en la antigua First Division en 1969-70, su mejor posición liguera histórica."
+    },
+    {
+      "theme": "Palmarés",
+      "level": 1,
+      "q": "¿Qué título de liga ganó el Coventry City en 2019-20?",
+      "options": [
+        "League One",
+        "League Two",
+        "Championship",
+        "Premier League"
+      ],
+      "answer": 0,
+      "fact": "El Coventry City se proclamó campeón de la League One en 2019-20 con Mark Robins y volvió a la Championship tras ocho años de ausencia."
+    },
+    {
+      "theme": "Entrenadores",
+      "level": 2,
+      "q": "¿Qué entrenador llevó al Coventry City a ganar la final de la FA Cup de 1987?",
+      "options": [
+        "Jimmy Hill",
+        "Bobby Gould",
+        "John Sillett",
+        "Gordon Milne"
+      ],
+      "answer": 2,
+      "fact": "John Sillett, junto a George Curtis, entrenó al Coventry City en la victoria por 3-2 sobre el Tottenham en la final de la FA Cup de 1987."
+    },
+    {
+      "theme": "Entrenadores",
+      "level": 2,
+      "q": "¿Qué entrenador estaba al frente cuando el Coventry City descendió de la Premier League en 2001?",
+      "options": [
+        "Bobby Gould",
+        "Gordon Strachan",
+        "Ron Atkinson",
+        "Gary McAllister"
+      ],
+      "answer": 1,
+      "fact": "Gordon Strachan entrenó al Coventry City de 1996 a 2001, y el descenso llegó al final de la temporada 2000-01."
+    },
+    {
+      "theme": "Leyendas",
+      "level": 2,
+      "q": "¿Qué ex capitán del Coventry City se convirtió en jugador-entrenador del club en 2002?",
+      "options": [
+        "Dion Dublin",
+        "Steve Ogrizovic",
+        "David Busst",
+        "Gary McAllister"
+      ],
+      "answer": 3,
+      "fact": "Gary McAllister fue capitán del Coventry City y después se convirtió en jugador-entrenador en 2002."
+    },
+    {
+      "theme": "Fichajes",
+      "level": 2,
+      "q": "¿A qué club fichó el Coventry City a Dion Dublin en 1994?",
+      "options": [
+        "Manchester United",
+        "Aston Villa",
+        "Norwich City",
+        "Cambridge United"
+      ],
+      "answer": 0,
+      "fact": "El Coventry City fichó a Dion Dublin del Manchester United en 1994, y se convirtió en el máximo goleador del club en la Premier League."
+    },
+    {
+      "theme": "Récords y orígenes",
+      "level": 2,
+      "q": "¿Qué entrenador dirigía al Coventry City cuando terminó sexto en 1969-70?",
+      "options": [
+        "Jimmy Hill",
+        "Gordon Milne",
+        "Noel Cantwell",
+        "Bobby Gould"
+      ],
+      "answer": 2,
+      "fact": "Noel Cantwell entrenó al Coventry City de 1967 a 1972, etapa que incluyó su mejor puesto liguero histórico, el sexto de 1969-70."
+    },
+    {
+      "theme": "Estadio y afición",
+      "level": 2,
+      "q": "¿En qué año regresó el Coventry City a su estadio de Coventry tras compartir campo?",
+      "options": [
+        "2018",
+        "2021",
+        "2019",
+        "2020"
+      ],
+      "answer": 1,
+      "fact": "El Coventry City regresó al Coventry Building Society Arena en 2021 tras sus etapas en Sixfields, en Northampton, y en St Andrew's, en Birmingham."
+    },
+    {
+      "theme": "Era moderna",
+      "level": 2,
+      "q": "¿En qué año fue nombrado Mark Robins entrenador del Coventry City?",
+      "options": [
+        "2015",
+        "2016",
+        "2018",
+        "2017"
+      ],
+      "answer": 3,
+      "fact": "Mark Robins fue nombrado en marzo de 2017 y después ganó con el Coventry City el EFL Trophy, el ascenso desde League Two y el título de League One."
+    },
+    {
+      "theme": "Era moderna",
+      "level": 2,
+      "q": "¿A qué club derrotó el Coventry City en la final del play-off de la League Two de 2018?",
+      "options": [
+        "Exeter City",
+        "Notts County",
+        "Lincoln City",
+        "Mansfield Town"
+      ],
+      "answer": 0,
+      "fact": "El Coventry City venció 3-1 al Exeter City en Wembley en mayo de 2018 y logró el ascenso a League One."
+    },
+    {
+      "theme": "Fichajes",
+      "level": 2,
+      "q": "¿A qué club fichó el Coventry City a Gary McAllister en 1996?",
+      "options": [
+        "Rangers",
+        "Motherwell",
+        "Leeds United",
+        "Liverpool"
+      ],
+      "answer": 2,
+      "fact": "El Coventry City fichó a Gary McAllister del Leeds United en 1996, y más tarde fue capitán y entrenador del club."
+    },
+    {
+      "theme": "Fichajes",
+      "level": 2,
+      "q": "¿A qué club fichó el Coventry City al delantero Micky Quinn en 1992?",
+      "options": [
+        "Portsmouth",
+        "Newcastle United",
+        "Leicester City",
+        "Sunderland"
+      ],
+      "answer": 1,
+      "fact": "El Coventry City fichó a Micky Quinn del Newcastle United en 1992, y marcó 17 goles en liga en su primera temporada."
+    },
+    {
+      "theme": "Fichajes",
+      "level": 2,
+      "q": "¿A qué club se unió Emile Heskey al dejar el Coventry City en 2000?",
+      "options": [
+        "Manchester United",
+        "Chelsea",
+        "Leicester City",
+        "Liverpool"
+      ],
+      "answer": 3,
+      "fact": "Emile Heskey salió de la cantera del Coventry City y se unió al Liverpool en marzo de 2000."
+    },
+    {
+      "theme": "Fichajes",
+      "level": 2,
+      "q": "¿A qué club fichó el Coventry City a Cyrille Regis en 1984?",
+      "options": [
+        "West Bromwich Albion",
+        "Aston Villa",
+        "Wolverhampton Wanderers",
+        "Birmingham City"
+      ],
+      "answer": 0,
+      "fact": "Cyrille Regis llegó al Coventry City procedente del West Bromwich Albion en 1984 y formó parte de la plantilla que ganó la FA Cup de 1987."
+    },
+    {
+      "theme": "Gloria copera",
+      "level": 3,
+      "q": "¿A qué club derrotó el Coventry City por 3-2 tras la prórroga en la semifinal de la FA Cup de 1987?",
+      "options": [
+        "Tottenham Hotspur",
+        "Arsenal",
+        "Leeds United",
+        "Liverpool"
+      ],
+      "answer": 2,
+      "fact": "El Coventry City venció 3-2 al Leeds United tras la prórroga en Hillsborough en la semifinal de la FA Cup de 1987 y llegó a Wembley."
+    },
+    {
+      "theme": "Fichajes",
+      "level": 3,
+      "q": "¿A qué club vendió el Coventry City a Peter Ndlovu en 1997?",
+      "options": [
+        "Sheffield United",
+        "Birmingham City",
+        "Wolverhampton Wanderers",
+        "Leicester City"
+      ],
+      "answer": 1,
+      "fact": "Peter Ndlovu, el primer zimbabuense que jugó en la Premier League, llegó al Birmingham City procedente del Coventry City en marzo de 1997."
+    },
+    {
+      "theme": "Estadio y afición",
+      "level": 3,
+      "q": "¿Qué club de rugby union compartió el Coventry Building Society Arena con el Coventry City de 2014 a 2022?",
+      "options": [
+        "Leicester Tigers",
+        "Northampton Saints",
+        "Saracens",
+        "Wasps"
+      ],
+      "answer": 3,
+      "fact": "Los Wasps jugaron sus partidos como local en la Ricoh Arena, hoy Coventry Building Society Arena, de 2014 a 2022."
+    },
+    {
+      "theme": "Leyendas",
+      "level": 3,
+      "q": "¿A qué club fichó el Coventry City al portero Steve Ogrizovic, récord de partidos, en 1984?",
+      "options": [
+        "Shrewsbury Town",
+        "Wrexham",
+        "Chester City",
+        "Hereford United"
+      ],
+      "answer": 0,
+      "fact": "El Coventry City fichó a Steve Ogrizovic del Shrewsbury Town en 1984, y disputó 601 partidos antes de retirarse en 2000."
+    },
+    {
+      "theme": "Fichajes",
+      "level": 3,
+      "q": "¿A qué club escocés fichó el Coventry City al héroe de la final de la FA Cup de 1987, Keith Houchen?",
+      "options": [
+        "Heart of Midlothian",
+        "Rangers",
+        "Hibernian",
+        "Celtic"
+      ],
+      "answer": 2,
+      "fact": "Keith Houchen llegó al Coventry City procedente del Hibernian en 1986 y marcó el famoso cabezazo en plancha de la final de la FA Cup de 1987."
+    },
+    {
+      "theme": "Fichajes",
+      "level": 3,
+      "q": "¿A qué club vendió el Coventry City a Chris Sutton por 5 millones de libras en 1994?",
+      "options": [
+        "Chelsea",
+        "Blackburn Rovers",
+        "Manchester United",
+        "Newcastle United"
+      ],
+      "answer": 1,
+      "fact": "El Coventry City vendió a Chris Sutton al Blackburn Rovers por 5 millones de libras en 1994, entonces récord del fútbol británico."
+    },
+    {
+      "theme": "Gloria copera",
+      "level": 3,
+      "q": "¿Qué competición ganó el Coventry City en Wembley en abril de 2017?",
+      "options": [
+        "FA Trophy",
+        "League Cup",
+        "FA Cup",
+        "EFL Trophy"
+      ],
+      "answer": 3,
+      "fact": "El Coventry City venció 2-1 al Oxford United en Wembley el 2 de abril de 2017 y ganó el EFL Trophy."
+    },
+    {
+      "theme": "Entrenadores",
+      "level": 3,
+      "q": "¿Qué entrenador tuvo la etapa más larga e ininterrumpida al frente del Coventry City, de 1972 a 1981?",
+      "options": [
+        "Gordon Milne",
+        "Jimmy Hill",
+        "Noel Cantwell",
+        "John Sillett"
+      ],
+      "answer": 0,
+      "fact": "Gordon Milne entrenó al Coventry City de 1972 a 1981, la etapa de entrenador más longeva de la historia del club."
+    },
+    {
+      "theme": "Fichajes",
+      "level": 3,
+      "q": "¿A qué club fichó el Coventry City a Darren Huckerby en 1996?",
+      "options": [
+        "Notts County",
+        "Cambridge United",
+        "Lincoln City",
+        "Peterborough United"
+      ],
+      "answer": 2,
+      "fact": "El Coventry City fichó a Darren Huckerby del Lincoln City en 1996, y más tarde se incorporó al Leeds United en 1999."
+    },
+    {
+      "theme": "Fichajes",
+      "level": 3,
+      "q": "¿A qué club fichó el Coventry City al centrocampista marroquí Mustapha Hadji en 1999?",
+      "options": [
+        "Deportivo de La Coruña",
+        "Derby County",
+        "Nancy",
+        "Sporting CP"
+      ],
+      "answer": 1,
+      "fact": "El Coventry City fichó a Mustapha Hadji del Derby County en 1999, y más tarde se incorporó al Aston Villa."
+    }
+  ]
+}

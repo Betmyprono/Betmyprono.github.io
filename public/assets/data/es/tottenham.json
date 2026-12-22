@@ -1,0 +1,429 @@
+{
+  "id": "tottenham",
+  "questions": [
+    {
+      "theme": "Campos de casa",
+      "level": 1,
+      "q": "¿Qué estadio es la casa permanente del Tottenham desde 2019?",
+      "options": ["White Hart Lane", "Tottenham Hotspur Stadium", "Wembley Stadium", "London Stadium"],
+      "answer": 1,
+      "fact": "El Tottenham Hotspur Stadium abrió en 2019 en el mismo lugar que el antiguo White Hart Lane. Tiene capacidad para más de 62.000 espectadores."
+    },
+    {
+      "theme": "Iconos del club",
+      "level": 1,
+      "q": "¿Por qué apodo corto se conoce habitualmente al Tottenham Hotspur?",
+      "options": ["The Gunners", "The Blues", "Spurs", "The Foxes"],
+      "answer": 2,
+      "fact": "Al Tottenham Hotspur se le llama habitualmente Spurs. El escudo del club muestra un gallo subido a un balón."
+    },
+    {
+      "theme": "Iconos del club",
+      "level": 1,
+      "q": "¿Quién es el máximo goleador histórico del Tottenham?",
+      "options": ["Jimmy Greaves", "Harry Kane", "Son Heung-min", "Gary Lineker"],
+      "answer": 1,
+      "fact": "Harry Kane marcó 280 goles con el Tottenham en todas las competiciones. Superó el récord de Jimmy Greaves, 266 goles, en 2023."
+    },
+    {
+      "theme": "Copas y Europa",
+      "level": 1,
+      "q": "¿A qué final europea llegó el Tottenham por primera vez en 2019?",
+      "options": ["FA Cup", "League Cup", "Europa League", "Champions League"],
+      "answer": 3,
+      "fact": "El Tottenham llegó a la final de la Champions League de 2019 tras una famosa remontada contra el Ajax. Perdió 2-0 ante el Liverpool en Madrid."
+    },
+    {
+      "theme": "Palmarés",
+      "level": 1,
+      "q": "¿Cuántos títulos de liga inglesa había ganado el Tottenham en 2024?",
+      "options": ["0", "1", "2", "3"],
+      "answer": 2,
+      "fact": "El Tottenham ganó la liga en 1950-51 y 1960-61. El segundo título formó parte del famoso doblete del club."
+    },
+    {
+      "theme": "Campos de casa",
+      "level": 1,
+      "q": "¿Qué campo fue la casa del Tottenham durante más de un siglo antes de 2017?",
+      "options": ["Highbury", "Upton Park", "White Hart Lane", "Maine Road"],
+      "answer": 2,
+      "fact": "El Tottenham jugó en White Hart Lane de 1899 a 2017. El nuevo estadio se construyó en el mismo lugar."
+    },
+    {
+      "theme": "Iconos del club",
+      "level": 1,
+      "q": "¿Qué club es el principal rival del Tottenham en el norte de Londres?",
+      "options": ["Arsenal", "Chelsea", "West Ham United", "Watford"],
+      "answer": 0,
+      "fact": "El Tottenham y el Arsenal disputan el derbi del norte de Londres. Sus campos están a solo unos seis kilómetros y medio."
+    },
+    {
+      "theme": "Iconos del club",
+      "level": 1,
+      "q": "¿Quién era el entrenador del Tottenham en su camino hacia la final de la Champions League de 2019?",
+      "options": ["Mauricio Pochettino", "Harry Redknapp", "André Villas-Boas", "Tim Sherwood"],
+      "answer": 0,
+      "fact": "Mauricio Pochettino dirigió al Tottenham de 2014 a 2019. Llevó al club a la final de la Champions League de 2019 y a tres puestos entre los tres primeros de la liga."
+    },
+    {
+      "theme": "Palmarés",
+      "level": 2,
+      "q": "¿En qué temporada ganó el Tottenham el doblete de liga y FA Cup?",
+      "options": ["1950-51", "1960-61", "1981-82", "1966-67"],
+      "answer": 1,
+      "fact": "El Tottenham ganó la First Division y la FA Cup en 1960-61. Fue el primer club en lograr el doblete en el siglo XX."
+    },
+    {
+      "theme": "Copas y Europa",
+      "level": 2,
+      "q": "¿Quién marcó el gol de la victoria del Tottenham en el minuto 96 contra el Ajax en la semifinal de la Champions League de 2019?",
+      "options": ["Son Heung-min", "Christian Eriksen", "Lucas Moura", "Fernando Llorente"],
+      "answer": 2,
+      "fact": "Lucas Moura completó un triplete en Ámsterdam y el Tottenham ganó 3-2. Se clasificó por goles a domicilio después de ir perdiendo 3-0 en el global."
+    },
+    {
+      "theme": "Palmarés",
+      "level": 2,
+      "q": "¿Quién era el entrenador del Tottenham cuando ganó la League Cup de 2008?",
+      "options": ["Juande Ramos", "Martin Jol", "Harry Redknapp", "André Villas-Boas"],
+      "answer": 0,
+      "fact": "Juande Ramos llegó en octubre de 2007 y llevó al Tottenham a la League Cup de 2008. Fue el primer título importante del club desde 1999."
+    },
+    {
+      "theme": "Palmarés",
+      "level": 2,
+      "q": "¿A qué club venció el Tottenham en la final de la League Cup de 2008?",
+      "options": ["Arsenal", "Manchester United", "Liverpool", "Chelsea"],
+      "answer": 3,
+      "fact": "El Tottenham venció 2-1 al Chelsea tras la prórroga en Wembley. Jonathan Woodgate marcó el gol de la victoria en el minuto 94."
+    },
+    {
+      "theme": "Iconos del club",
+      "level": 2,
+      "q": "¿Qué delantero del Tottenham marcó 266 goles con el club entre 1961 y 1970?",
+      "options": ["Bobby Smith", "Jimmy Greaves", "Martin Chivers", "Clive Allen"],
+      "answer": 1,
+      "fact": "Jimmy Greaves fue el máximo goleador histórico del Tottenham hasta que Harry Kane lo superó. También marcó 44 goles con Inglaterra."
+    },
+    {
+      "theme": "Iconos del club",
+      "level": 2,
+      "q": "¿Qué delantero del Tottenham ganó la Bota de Oro de la Premier League en 2015-16 y en 2016-17?",
+      "options": ["Dele Alli", "Christian Eriksen", "Son Heung-min", "Harry Kane"],
+      "answer": 3,
+      "fact": "Harry Kane marcó 25 goles de liga en 2015-16 y 29 en 2016-17. En total ha ganado tres veces la Bota de Oro de la Premier League."
+    },
+    {
+      "theme": "Campos de casa",
+      "level": 2,
+      "q": "¿Quién marcó el primer gol en el nuevo Tottenham Hotspur Stadium en abril de 2019?",
+      "options": ["Harry Kane", "Dele Alli", "Son Heung-min", "Christian Eriksen"],
+      "answer": 2,
+      "fact": "Son Heung-min marcó en el minuto 55 contra el Crystal Palace. El Tottenham ganó 2-0 el primer partido en su nuevo estadio."
+    },
+    {
+      "theme": "Palmarés",
+      "level": 2,
+      "q": "¿A qué club venció el Tottenham por 9-1 en la Premier League en noviembre de 2009?",
+      "options": ["Sunderland", "Hull City", "Burnley", "Wigan Athletic"],
+      "answer": 3,
+      "fact": "El Tottenham goleó 9-1 al Wigan Athletic en White Hart Lane. Es la mayor victoria del club en la historia de la Premier League."
+    },
+    {
+      "theme": "Copas y Europa",
+      "level": 3,
+      "q": "¿A qué club español venció el Tottenham por 5-1 en la final de la Recopa de Europa de 1963?",
+      "options": ["Real Madrid", "Barcelona", "Atlético de Madrid", "Valencia"],
+      "answer": 2,
+      "fact": "El Tottenham venció 5-1 al Atlético de Madrid en Róterdam. Fue el primer trofeo europeo ganado por un club inglés."
+    },
+    {
+      "theme": "Copas y Europa",
+      "level": 3,
+      "q": "¿Quién era el entrenador del Tottenham cuando ganó la Copa de la UEFA en 1984?",
+      "options": ["Bill Nicholson", "Keith Burkinshaw", "Terry Venables", "Peter Shreeves"],
+      "answer": 1,
+      "fact": "Keith Burkinshaw dirigió al Tottenham en la Copa de la UEFA de 1984. Fue el segundo título del club en la competición, después del de 1972."
+    },
+    {
+      "theme": "Copas y Europa",
+      "level": 3,
+      "q": "¿A qué club venció el Tottenham en los penaltis en la final de la Copa de la UEFA de 1984?",
+      "options": ["Anderlecht", "Benfica", "Hajduk Split", "Bayern de Múnich"],
+      "answer": 0,
+      "fact": "La final contra el Anderlecht terminó 2-2 en el global tras los dos partidos. El Tottenham ganó la tanda de penaltis por 4-3 en White Hart Lane."
+    },
+    {
+      "theme": "Iconos del club",
+      "level": 3,
+      "q": "¿Quién capitaneó al Tottenham en el doblete de 1960-61?",
+      "options": ["Jimmy Greaves", "Dave Mackay", "Cliff Jones", "Danny Blanchflower"],
+      "answer": 3,
+      "fact": "Danny Blanchflower fue el capitán y el cerebro del Tottenham en la temporada del doblete. También fue nombrado Futbolista del Año de la FWA en 1961."
+    },
+    {
+      "theme": "Iconos del club",
+      "level": 3,
+      "q": "¿Qué dos jugadores argentinos se unieron al Tottenham en 1978, meses después de ganar el Mundial?",
+      "options": ["Ossie Ardiles y Ricky Villa", "Diego Maradona y Jorge Valdano", "Mario Kempes y Daniel Passarella", "Gabriel Batistuta y Hernán Crespo"],
+      "answer": 0,
+      "fact": "Ossie Ardiles y Ricky Villa firmaron por el Tottenham desde clubes argentinos en 1978. Villa marcó después el gol de la victoria en el desempate de la final de la FA Cup de 1981."
+    },
+    {
+      "theme": "Copas y Europa",
+      "level": 3,
+      "q": "¿Quién marcó el gol de la victoria del Tottenham en la prórroga de la final de la FA Cup de 1991 contra el Nottingham Forest?",
+      "options": ["Paul Gascoigne", "Gary Lineker", "Stuart Pearce", "Des Walker (en propia puerta)"],
+      "answer": 3,
+      "fact": "Des Walker marcó en su propia portería en la prórroga y el Tottenham ganó 2-1 en Wembley. Fue la octava FA Cup del club."
+    },
+    {
+      "theme": "Iconos del club",
+      "level": 3,
+      "q": "¿Qué delantero del Tottenham marcó 49 goles en todas las competiciones en la temporada 1986-87, récord del club?",
+      "options": ["Gary Lineker", "Clive Allen", "Garth Crooks", "Chris Waddle"],
+      "answer": 1,
+      "fact": "Clive Allen marcó 49 goles en 1986-87, 33 de ellos en la liga. Ganó los premios de Futbolista del Año de la FWA y de la PFA esa temporada."
+    },
+    {
+      "theme": "Palmarés",
+      "level": 3,
+      "q": "¿En qué año ganó el Tottenham su primera FA Cup, siendo todavía un club no profesional?",
+      "options": ["1882", "1921", "1951", "1901"],
+      "answer": 3,
+      "fact": "El Tottenham venció 3-1 al Sheffield United en un desempate en Bolton en 1901. Sigue siendo el último club no profesional en ganar la FA Cup."
+    },
+    {
+      "theme": "Iconos del club",
+      "level": 1,
+      "q": "¿En qué año se fundó el Tottenham Hotspur?",
+      "options": ["1878", "1882", "1892", "1899"],
+      "answer": 1,
+      "fact": "El club se fundó en 1882 como Hotspur Football Club por chicos de la iglesia de All Hallows en Tottenham."
+    },
+    {
+      "theme": "Iconos del club",
+      "level": 1,
+      "q": "¿De qué color es la camiseta tradicional del Tottenham como local?",
+      "options": ["Blanca", "Roja", "Azul", "Granate"],
+      "answer": 0,
+      "fact": "El Tottenham viste camiseta blanca en casa desde la década de 1890, por eso se le llama a menudo the Lilywhites."
+    },
+    {
+      "theme": "Campos de casa",
+      "level": 1,
+      "q": "¿Qué deporte estadounidense disputa partidos de temporada regular en el Tottenham Hotspur Stadium?",
+      "options": ["NFL", "NBA", "MLB", "NHL"],
+      "answer": 0,
+      "fact": "El Tottenham Hotspur Stadium acoge los NFL London Games desde su apertura en 2019, con un campo de fútbol americano construido a propósito."
+    },
+    {
+      "theme": "Iconos del club",
+      "level": 1,
+      "q": "¿Quién capitaneó al Tottenham en la final de la Champions League de 2019?",
+      "options": ["Hugo Lloris", "Harry Kane", "Toby Alderweireld", "Jan Vertonghen"],
+      "answer": 0,
+      "fact": "El portero francés Hugo Lloris capitaneó al Tottenham en la final de la Champions League de 2019 en Madrid, que los Spurs perdieron 2-0 contra el Liverpool."
+    },
+    {
+      "theme": "Iconos del club",
+      "level": 1,
+      "q": "En el escudo del Tottenham, ¿sobre qué está subido el gallo?",
+      "options": ["Un balón", "Un escudo", "Una corona", "Un castillo"],
+      "answer": 0,
+      "fact": "El escudo del Tottenham muestra un gallo subido a un balón, un símbolo que el club usa desde principios del siglo XX."
+    },
+    {
+      "theme": "Copas y Europa",
+      "level": 1,
+      "q": "¿A qué club venció el Tottenham en el desempate de la final de la FA Cup de 1981?",
+      "options": ["Manchester City", "Arsenal", "Chelsea", "Liverpool"],
+      "answer": 0,
+      "fact": "El Tottenham venció 3-2 al Manchester City en el desempate de la final de la FA Cup de 1981, con un famoso gol de Ricky Villa tras una jugada individual."
+    },
+    {
+      "theme": "Palmarés",
+      "level": 1,
+      "q": "¿Cuántas FA Cups había ganado el Tottenham en 2024?",
+      "options": ["6", "7", "8", "9"],
+      "answer": 2,
+      "fact": "El Tottenham había ganado ocho FA Cups en 2024, la primera en 1901 y la más reciente en 1991."
+    },
+    {
+      "theme": "Iconos del club",
+      "level": 2,
+      "q": "¿Cuál es el lema latino del Tottenham?",
+      "options": ["Audere est Facere", "Nil Satis Nisi Optimum", "Victoria Concordia Crescit", "Forti Nihil Difficile"],
+      "answer": 0,
+      "fact": "Audere est Facere significa 'Atreverse es hacerlo' y es el lema del Tottenham desde hace más de un siglo."
+    },
+    {
+      "theme": "Iconos del club",
+      "level": 2,
+      "q": "¿A qué club fichó el Tottenham a Christian Eriksen en 2013?",
+      "options": ["Ajax", "PSV Eindhoven", "Feyenoord", "Lille"],
+      "answer": 0,
+      "fact": "Christian Eriksen llegó al Tottenham procedente del Ajax en agosto de 2013 y disputó 305 partidos con el club."
+    },
+    {
+      "theme": "Iconos del club",
+      "level": 2,
+      "q": "¿A qué club fichó el Tottenham a Son Heung-min en 2015?",
+      "options": ["Bayer Leverkusen", "Borussia Dortmund", "Hamburger SV", "Lyon"],
+      "answer": 0,
+      "fact": "Son Heung-min llegó al Tottenham procedente del Bayer Leverkusen por unos 22 millones de libras en agosto de 2015."
+    },
+    {
+      "theme": "Iconos del club",
+      "level": 2,
+      "q": "¿A qué club vendió el Tottenham a Harry Kane en 2023?",
+      "options": ["Real Madrid", "Bayern de Múnich", "Manchester United", "Paris Saint-Germain"],
+      "answer": 1,
+      "fact": "Harry Kane dejó el Tottenham para irse al Bayern de Múnich en agosto de 2023 después de marcar 280 goles con el club."
+    },
+    {
+      "theme": "Iconos del club",
+      "level": 2,
+      "q": "¿A qué club fichó el Tottenham a Luka Modrić en 2008?",
+      "options": ["Estrella Roja", "Dinamo de Zagreb", "Hajduk Split", "Partizan"],
+      "answer": 1,
+      "fact": "Luka Modrić llegó al Tottenham procedente del Dinamo de Zagreb en 2008 y se marchó al Real Madrid en 2012."
+    },
+    {
+      "theme": "Iconos del club",
+      "level": 2,
+      "q": "¿A qué club vendió el Tottenham a Gareth Bale en 2013?",
+      "options": ["Manchester United", "Barcelona", "Real Madrid", "Bayern de Múnich"],
+      "answer": 2,
+      "fact": "Gareth Bale llegó al Real Madrid desde el Tottenham en 2013 por un precio que entonces era récord mundial, antes de regresar cedido en 2020."
+    },
+    {
+      "theme": "Palmarés",
+      "level": 2,
+      "q": "¿En qué temporada acabó segundo el Tottenham en la Premier League con 86 puntos?",
+      "options": ["2015-16", "2016-17", "2018-19", "2019-20"],
+      "answer": 1,
+      "fact": "El Tottenham acabó segundo en 2016-17 con 86 puntos, su mejor total en una temporada de Premier League, por detrás del Chelsea."
+    },
+    {
+      "theme": "Copas y Europa",
+      "level": 2,
+      "q": "¿A qué club venció el Tottenham por 3-1 en la final de la FA Cup de 1962?",
+      "options": ["Burnley", "Leicester City", "Arsenal", "Liverpool"],
+      "answer": 0,
+      "fact": "El Tottenham venció 3-1 al Burnley en Wembley en 1962 y ganó la FA Cup por segundo año consecutivo."
+    },
+    {
+      "theme": "Copas y Europa",
+      "level": 2,
+      "q": "¿A qué club venció el Tottenham en el desempate de la final de la FA Cup de 1982?",
+      "options": ["Queens Park Rangers", "Chelsea", "Arsenal", "West Ham United"],
+      "answer": 0,
+      "fact": "Después del empate 1-1, el Tottenham venció 1-0 al Queens Park Rangers en el desempate en Wembley con un penalti de Glenn Hoddle."
+    },
+    {
+      "theme": "Palmarés",
+      "level": 2,
+      "q": "¿Cuántos títulos importantes ganó el Tottenham en la década de 1960?",
+      "options": ["2", "3", "4", "5"],
+      "answer": 3,
+      "fact": "El Tottenham ganó cinco títulos importantes en los años 1960: la liga de 1961, la FA Cup de 1961, 1962 y 1967 y la Recopa de 1963."
+    },
+    {
+      "theme": "Copas y Europa",
+      "level": 2,
+      "q": "¿En qué temporada jugó el Tottenham por primera vez la Champions League?",
+      "options": ["2009-10", "2010-11", "2011-12", "2016-17"],
+      "answer": 1,
+      "fact": "El Tottenham llegó a la Champions League por primera vez en 2010-11 y eliminó al AC Milan en su camino hasta los cuartos de final."
+    },
+    {
+      "theme": "Leyendas y entrenadores",
+      "level": 2,
+      "q": "¿Qué entrenador llevó al Tottenham al doblete en 1960-61?",
+      "options": ["Bill Nicholson", "Arthur Rowe", "Alf Ramsey", "Jimmy Anderson"],
+      "answer": 0,
+      "fact": "Bill Nicholson fue el entrenador del Tottenham en el doblete de 1961 y llegó a ganar ocho títulos importantes con el club."
+    },
+    {
+      "theme": "Iconos del club",
+      "level": 3,
+      "q": "¿Quién tiene el récord de partidos del Tottenham, con 854 encuentros?",
+      "options": ["Gary Mabbutt", "Steve Perryman", "Glenn Hoddle", "Cyril Knowles"],
+      "answer": 1,
+      "fact": "Steve Perryman jugó 854 partidos con el Tottenham entre 1969 y 1986 y capitaneó al club en las FA Cups de 1981 y 1982."
+    },
+    {
+      "theme": "Copas y Europa",
+      "level": 3,
+      "q": "¿A qué club venció el Tottenham por 3-2 en el global en la final de la Copa de la UEFA de 1972?",
+      "options": ["Wolverhampton Wanderers", "Liverpool", "Leeds United", "Borussia Mönchengladbach"],
+      "answer": 0,
+      "fact": "El Tottenham venció 3-2 en el global al Wolverhampton Wanderers en 1972 y ganó la primera Copa de la UEFA, tras un 2-1 en casa y un 1-1 fuera."
+    },
+    {
+      "theme": "Copas y Europa",
+      "level": 3,
+      "q": "¿A qué rival del norte de Londres venció el Tottenham por 3-1 en la semifinal de la FA Cup de 1991 en Wembley?",
+      "options": ["Arsenal", "Chelsea", "West Ham United", "Queens Park Rangers"],
+      "answer": 0,
+      "fact": "El Tottenham venció 3-1 al Arsenal en Wembley en la semifinal de la FA Cup de 1991, con una famosa falta de Paul Gascoigne."
+    },
+    {
+      "theme": "Iconos del club",
+      "level": 3,
+      "q": "¿Qué jugador del Tottenham ganó el premio PFA Players' Player of the Year en 2012-13?",
+      "options": ["Gareth Bale", "Luka Modrić", "Harry Kane", "Rafael van der Vaart"],
+      "answer": 0,
+      "fact": "Gareth Bale ganó en 2012-13 el PFA Players' Player of the Year y el premio de Futbolista del Año de la FWA."
+    },
+    {
+      "theme": "Iconos del club",
+      "level": 3,
+      "q": "¿Qué centrocampista del Tottenham ganó el premio de Futbolista del Año de la FWA en 2011-12?",
+      "options": ["Scott Parker", "Luka Modrić", "Gareth Bale", "Emmanuel Adebayor"],
+      "answer": 0,
+      "fact": "Scott Parker ganó el premio de Futbolista del Año de la Football Writers' Association en 2011-12, su primera temporada en White Hart Lane."
+    },
+    {
+      "theme": "Leyendas y entrenadores",
+      "level": 3,
+      "q": "¿Quién fue el portero del Tottenham durante toda la temporada del doblete de 1960-61?",
+      "options": ["Bill Brown", "Pat Jennings", "Ray Clemence", "Erik Thorstvedt"],
+      "answer": 0,
+      "fact": "El portero escocés Bill Brown jugó todos los partidos de liga de la temporada del doblete del Tottenham en 1961."
+    },
+    {
+      "theme": "Iconos del club",
+      "level": 3,
+      "q": "¿Qué defensa central del Tottenham jugó 323 partidos y capitaneó al club pese a una lesión crónica de rodilla?",
+      "options": ["Ledley King", "Michael Dawson", "Jonathan Woodgate", "Younès Kaboul"],
+      "answer": 0,
+      "fact": "Ledley King pasó toda su carrera en el Tottenham, jugó 323 partidos y capitaneó al club con un problema de rodilla que le impedía entrenar a pleno rendimiento."
+    },
+    {
+      "theme": "Iconos del club",
+      "level": 3,
+      "q": "¿Quién marcó cinco goles en la victoria del Tottenham por 9-1 sobre el Wigan Athletic en noviembre de 2009?",
+      "options": ["Jermain Defoe", "Peter Crouch", "Robbie Keane", "Aaron Lennon"],
+      "answer": 0,
+      "fact": "Jermain Defoe marcó cinco goles en White Hart Lane en la mayor victoria del Tottenham en la Premier League."
+    },
+    {
+      "theme": "Leyendas y entrenadores",
+      "level": 3,
+      "q": "¿Qué capitán del Tottenham jugó 611 partidos y levantó la FA Cup de 1991?",
+      "options": ["Gary Mabbutt", "Steve Perryman", "Glenn Hoddle", "Chris Waddle"],
+      "answer": 0,
+      "fact": "Gary Mabbutt jugó 611 partidos con el Tottenham entre 1982 y 1998 y capitaneó al equipo en la FA Cup de 1991."
+    },
+    {
+      "theme": "Leyendas y entrenadores",
+      "level": 3,
+      "q": "¿Qué entrenador llevó al Tottenham a ganar la League Cup de 1999?",
+      "options": ["George Graham", "Christian Gross", "Glenn Hoddle", "David Pleat"],
+      "answer": 0,
+      "fact": "El Tottenham de George Graham venció 1-0 al Leicester City en Wembley en 1999, con un gol de Allan Nielsen en el último minuto."
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+// Spanish site copy: static labels, categories, countries and formats.
+// Per-quiz Spanish display copy lives in scripts/es-meta/<slug>.json and the
+// Spanish question banks live in public/assets/data/es/<slug>.json.
+
+export const siteEs = {
+  name: "Three Lions Quiz",
+  shortName: "Three Lions Quiz",
+  tagline: "El quiz de fútbol de Inglaterra",
+  description:
+    "Setenta y un quizzes de fútbol hechos por aficionados: Inglaterra, veinte clubes de la Premier League, veinticuatro de la Championship, tres clubes amateur y veintitrés gigantes europeos de siete países. 3734 preguntas, cuatro formatos y cuatro modos de juego.",
+};
+
+export const categoriesEs = [
+  {
+    id: "premier-league",
+    label: "Premier League",
+    aria: "Clubes de la Premier League",
+    blurb: "Veinte clubes de la primera división inglesa. Elige tu escudo y demuestra lo que sabes.",
+  },
+  {
+    id: "championship",
+    label: "Championship",
+    aria: "Clubes de la Championship",
+    blurb: "Veinticuatro clubes de la segunda división. Elige tu escudo y demuestra lo que sabes.",
+  },
+  {
+    id: "amateur-club",
+    label: "Fútbol amateur",
+    aria: "Clubes de fútbol amateur",
+    blurb: "Clubes semiprofesionales y de las ligas no profesionales de la pirámide inglesa. Elige tu escudo y demuestra lo que sabes.",
+  },
+  {
+    id: "europe",
+    label: "Europa",
+    aria: "Clubes europeos",
+    blurb: "Veintitrés gigantes de siete países. Elige un país, luego tu club y demuestra lo que sabes.",
+  },
+  {
+    id: "three-lions",
+    label: "Three Lions",
+    aria: "Three Lions e Inglaterra",
+    blurb: "La selección, los grandes torneos y las noches que paralizan al país.",
+  },
+];
+
+export const europeCountriesEs = [
+  { id: "spain", label: "España" },
+  { id: "portugal", label: "Portugal" },
+  { id: "france", label: "Francia" },
+  { id: "italy", label: "Italia" },
+  { id: "germany", label: "Alemania" },
+  { id: "netherlands", label: "Países Bajos" },
+  { id: "scotland", label: "Escocia" },
+];
+
+export const formatsEs = [
+  { id: "warmup", name: "Calentamiento", count: 8, time: 25, dots: 1, mix: { 1: 5, 2: 3, 3: 0 } },
+  { id: "starter", name: "Inicio", count: 10, time: 20, dots: 2, mix: { 1: 3, 2: 4, 3: 3 } },
+  { id: "legend", name: "Leyenda", count: 12, time: 15, dots: 3, mix: { 1: 1, 2: 4, 3: 7 } },
+  { id: "marathon", name: "Maratón", count: 30, time: 20, dots: 3, mix: { 1: 8, 2: 12, 3: 10 } },
+];

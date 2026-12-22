@@ -1,0 +1,694 @@
+{
+  "id": "charlton-athletic",
+  "questions": [
+    {
+      "theme": "Stadium & Fans",
+      "level": 1,
+      "q": "Which stadium is Charlton Athletic's home ground?",
+      "options": [
+        "The Den",
+        "Selhurst Park",
+        "Loftus Road",
+        "The Valley"
+      ],
+      "answer": 3,
+      "fact": "The Valley has been Charlton's home since 1919, though the club had to play elsewhere between 1985 and 1992."
+    },
+    {
+      "theme": "Club Identity",
+      "level": 1,
+      "q": "What is Charlton Athletic's nickname?",
+      "options": [
+        "Baggies",
+        "Blades",
+        "Addicks",
+        "Rams"
+      ],
+      "answer": 2,
+      "fact": "Charlton are known as the Addicks, a nickname whose exact origin is still debated by supporters and historians."
+    },
+    {
+      "theme": "Club Identity",
+      "level": 1,
+      "q": "Which two colours do Charlton Athletic traditionally wear?",
+      "options": [
+        "Red and white",
+        "Blue and white",
+        "Claret and blue",
+        "Yellow and black"
+      ],
+      "answer": 0,
+      "fact": "Charlton have played in red and white for most of their history, with white shorts and red shirts the classic combination."
+    },
+    {
+      "theme": "Origins & History",
+      "level": 1,
+      "q": "In which year was Charlton Athletic founded?",
+      "options": [
+        "1905",
+        "1885",
+        "1898",
+        "1919"
+      ],
+      "answer": 0,
+      "fact": "Charlton Athletic was formed in 1905 by a group of young players in south-east London and turned professional after the First World War."
+    },
+    {
+      "theme": "Origins & History",
+      "level": 1,
+      "q": "Which London borough is Charlton based in?",
+      "options": [
+        "Wandsworth",
+        "Greenwich",
+        "Camden",
+        "Brent"
+      ],
+      "answer": 1,
+      "fact": "Charlton is in the Royal Borough of Greenwich, on the south-east side of London beside the River Thames."
+    },
+    {
+      "theme": "Cup Glory",
+      "level": 1,
+      "q": "Which trophy did Charlton Athletic win in 1947?",
+      "options": [
+        "League Cup",
+        "Full Members Cup",
+        "UEFA Cup",
+        "FA Cup"
+      ],
+      "answer": 3,
+      "fact": "Charlton beat Burnley 1-0 after extra time at Wembley in 1947 to win the FA Cup for the only time in the club's history."
+    },
+    {
+      "theme": "Legends",
+      "level": 1,
+      "q": "Which Charlton goalkeeper made a club-record 623 appearances between 1934 and 1956?",
+      "options": [
+        "Sam Bartram",
+        "Ted Ditchburn",
+        "Gordon Banks",
+        "Peter Shilton"
+      ],
+      "answer": 0,
+      "fact": "Sam Bartram joined Charlton in 1934 and stayed for 22 years, making 623 appearances and becoming one of the club's greatest figures."
+    },
+    {
+      "theme": "Stadium & Fans",
+      "level": 1,
+      "q": "Which song do Charlton fans sing at The Valley?",
+      "options": [
+        "Delilah",
+        "On the Ball, City",
+        "The Red Red Robin",
+        "Hi Ho Silver Lining"
+      ],
+      "answer": 2,
+      "fact": "The Red Red Robin, a 1926 song by Harry Woods, has long been sung by Charlton supporters on the terraces."
+    },
+    {
+      "theme": "Cup Glory",
+      "level": 2,
+      "q": "Who scored Charlton's winner in the 1947 FA Cup final against Burnley?",
+      "options": [
+        "Clive Mendonca",
+        "Chris Duffy",
+        "Derek Hales",
+        "Stuart Leary"
+      ],
+      "answer": 1,
+      "fact": "Chris Duffy scored in the 114th minute at Wembley, volleying home after a Burnley clearance to settle the final 1-0."
+    },
+    {
+      "theme": "Legends",
+      "level": 2,
+      "q": "Which manager led Charlton to the 1947 FA Cup win and their 1936-37 league runners-up finish?",
+      "options": [
+        "Jimmy Seed",
+        "Alan Curbishley",
+        "Terry Venables",
+        "Jimmy Hill"
+      ],
+      "answer": 0,
+      "fact": "Jimmy Seed took charge in 1933 and guided Charlton from the Third Division to the top flight, where they finished second in 1936-37 and won the FA Cup in 1947."
+    },
+    {
+      "theme": "Records",
+      "level": 2,
+      "q": "What is Charlton Athletic's highest-ever league finish?",
+      "options": [
+        "Third in 1938-39",
+        "Runners-up in 1936-37",
+        "Ninth in 2000-01",
+        "Seventh in 2003-04"
+      ],
+      "answer": 1,
+      "fact": "In their first season in the First Division, Charlton finished runners-up to Manchester City in 1936-37, three points behind the champions."
+    },
+    {
+      "theme": "Stadium & Fans",
+      "level": 2,
+      "q": "Why did Charlton play away from The Valley between 1985 and 1992?",
+      "options": [
+        "The club moved to a new stadium in Kent",
+        "The league ordered a groundshare with Millwall",
+        "The Valley was sold for housing",
+        "The Valley was closed and the club had to leave"
+      ],
+      "answer": 3,
+      "fact": "Charlton left The Valley in 1985 and shared Selhurst Park and Upton Park before returning in December 1992 after a long fan-led campaign."
+    },
+    {
+      "theme": "Legends",
+      "level": 2,
+      "q": "Which Charlton striker scored a hat-trick in the 1998 Division One play-off final against Sunderland?",
+      "options": [
+        "Derek Hales",
+        "Darren Bent",
+        "Clive Mendonca",
+        "Jason Euell"
+      ],
+      "answer": 2,
+      "fact": "Clive Mendonca scored three goals in a 4-4 draw at Wembley, and Charlton won the penalty shoot-out 7-6 to reach the Premier League."
+    },
+    {
+      "theme": "Records",
+      "level": 2,
+      "q": "Which Charlton player became the first substitute used in a Football League match in 1965?",
+      "options": [
+        "Sam Bartram",
+        "Luke Young",
+        "Mark Kinsella",
+        "Keith Peacock"
+      ],
+      "answer": 3,
+      "fact": "Keith Peacock came on after 11 minutes for injured goalkeeper Mike Rose against Bolton Wanderers on 21 August 1965, the first substitute in Football League history."
+    },
+    {
+      "theme": "Modern Era",
+      "level": 2,
+      "q": "Who was Charlton's manager for their 2019 League One play-off final win over Sunderland?",
+      "options": [
+        "Nathan Jones",
+        "Chris Powell",
+        "Lee Bowyer",
+        "Karl Robinson"
+      ],
+      "answer": 2,
+      "fact": "Lee Bowyer led Charlton to a 2-1 win over Sunderland at Wembley in 2019, with Patrick Bauer scoring a last-minute winner."
+    },
+    {
+      "theme": "Records",
+      "level": 2,
+      "q": "How many league points did Charlton collect in their 2011-12 League One title-winning season?",
+      "options": [
+        "92",
+        "101",
+        "87",
+        "95"
+      ],
+      "answer": 1,
+      "fact": "Chris Powell's Charlton won League One with 101 points in 2011-12, a club record for league points in a season."
+    },
+    {
+      "theme": "Cup Glory",
+      "level": 3,
+      "q": "Which club beat Charlton in the 1946 FA Cup final, their first Wembley final?",
+      "options": [
+        "Derby County",
+        "Wolverhampton Wanderers",
+        "Burnley",
+        "Portsmouth"
+      ],
+      "answer": 0,
+      "fact": "Derby County beat Charlton 4-1 at Wembley in 1946. Charlton returned a year later and won the competition."
+    },
+    {
+      "theme": "Records",
+      "level": 3,
+      "q": "Who is Charlton Athletic's all-time record goalscorer in all competitions, with 168 goals?",
+      "options": [
+        "Stuart Leary",
+        "Derek Hales",
+        "Clive Mendonca",
+        "Ralph Allen"
+      ],
+      "answer": 1,
+      "fact": "Derek Hales scored 168 goals in 368 matches across two spells. Stuart Leary holds the separate record for league goals with 153."
+    },
+    {
+      "theme": "Records",
+      "level": 3,
+      "q": "What is the record attendance at The Valley, set in 1938?",
+      "options": [
+        "66,000",
+        "51,482",
+        "75,031",
+        "82,000"
+      ],
+      "answer": 2,
+      "fact": "A crowd of 75,031 watched Charlton draw 1-1 with Aston Villa in an FA Cup fifth-round tie on 12 February 1938."
+    },
+    {
+      "theme": "Modern Era",
+      "level": 3,
+      "q": "Who scored Charlton's injury-time winner in the 2019 League One play-off final against Sunderland?",
+      "options": [
+        "Lyle Taylor",
+        "Macaulay Gillesphey",
+        "Chuks Aneke",
+        "Patrick Bauer"
+      ],
+      "answer": 3,
+      "fact": "Patrick Bauer scored in stoppage time at Wembley to give Charlton a 2-1 victory over Sunderland and promotion to the Championship."
+    },
+    {
+      "theme": "Modern Era",
+      "level": 3,
+      "q": "Who scored Charlton's goal in their 1-0 win over Leyton Orient in the 2025 League One play-off final?",
+      "options": [
+        "Macaulay Gillesphey",
+        "Alfie May",
+        "Miles Leaburn",
+        "Luke Berry"
+      ],
+      "answer": 0,
+      "fact": "Macaulay Gillesphey's first-half free-kick gave Charlton a 1-0 win at Wembley on 25 May 2025 and a return to the Championship."
+    },
+    {
+      "theme": "Modern Era",
+      "level": 3,
+      "q": "What league position did Charlton finish in their first season back in the Championship, 2025-26?",
+      "options": [
+        "14th",
+        "19th",
+        "21st",
+        "9th"
+      ],
+      "answer": 1,
+      "fact": "Charlton finished 19th in the 2025-26 Championship with 53 points, securing another season in the second tier."
+    },
+    {
+      "theme": "Modern Era",
+      "level": 3,
+      "q": "Which manager was in charge for Charlton's 2025 play-off final win and the 2025-26 Championship season?",
+      "options": [
+        "Lee Bowyer",
+        "Ben Garner",
+        "Nathan Jones",
+        "Michael Appleton"
+      ],
+      "answer": 2,
+      "fact": "Nathan Jones was appointed in February 2024 and led Charlton to promotion in 2025 and safety in the Championship in 2025-26."
+    },
+    {
+      "theme": "Records",
+      "level": 3,
+      "q": "Which Charlton striker scored 153 league goals for the club between 1951 and 1962, the league record?",
+      "options": [
+        "Derek Hales",
+        "Eddie Firmani",
+        "Stuart Leary",
+        "Johnny Summers"
+      ],
+      "answer": 2,
+      "fact": "Stuart Leary scored 153 league goals for Charlton, a club league record, although Derek Hales has more goals in all competitions."
+    },
+    {
+      "theme": "Club Identity",
+      "level": 1,
+      "q": "In which city is Charlton Athletic based?",
+      "options": [
+        "Manchester",
+        "Birmingham",
+        "London",
+        "Leeds"
+      ],
+      "answer": 2,
+      "fact": "Charlton Athletic is based in south-east London, in the Royal Borough of Greenwich."
+    },
+    {
+      "theme": "Cup Glory",
+      "level": 1,
+      "q": "In which year did Charlton Athletic win the FA Cup?",
+      "options": [
+        "1937",
+        "1947",
+        "1957",
+        "1962"
+      ],
+      "answer": 1,
+      "fact": "Charlton beat Burnley 1-0 at Wembley in the 1947 FA Cup final. It is still the club's only major trophy."
+    },
+    {
+      "theme": "Cup Glory",
+      "level": 1,
+      "q": "How many FA Cups have Charlton Athletic won?",
+      "options": [
+        "One",
+        "Two",
+        "Three",
+        "Four"
+      ],
+      "answer": 0,
+      "fact": "Charlton have won the FA Cup once, in 1947. They were also runners-up in 1946."
+    },
+    {
+      "theme": "Modern Era",
+      "level": 1,
+      "q": "Which league did Charlton Athletic win in the 2011-12 season?",
+      "options": [
+        "League Two",
+        "League One",
+        "Championship",
+        "National League"
+      ],
+      "answer": 1,
+      "fact": "Charlton won League One in 2011-12 with 101 points under Chris Powell."
+    },
+    {
+      "theme": "Modern Era",
+      "level": 1,
+      "q": "Which club did Charlton Athletic beat in the 1998 Division One play-off final?",
+      "options": [
+        "Middlesbrough",
+        "Crystal Palace",
+        "Sunderland",
+        "Ipswich Town"
+      ],
+      "answer": 2,
+      "fact": "Charlton drew 4-4 with Sunderland after extra time at Wembley and won 7-6 on penalties."
+    },
+    {
+      "theme": "Modern Era",
+      "level": 1,
+      "q": "In which competition did Charlton win the 2019 play-off final?",
+      "options": [
+        "League One",
+        "League Two",
+        "Championship",
+        "FA Trophy"
+      ],
+      "answer": 0,
+      "fact": "Charlton beat Sunderland 2-1 at Wembley in the 2019 League One play-off final."
+    },
+    {
+      "theme": "Stadium & Fans",
+      "level": 1,
+      "q": "Which club is Charlton Athletic's main south London rival?",
+      "options": [
+        "Chelsea",
+        "Arsenal",
+        "Watford",
+        "Millwall"
+      ],
+      "answer": 3,
+      "fact": "Charlton and Millwall share a long south London rivalry. The clubs have met many times in the league and cups."
+    },
+    {
+      "theme": "Legends",
+      "level": 2,
+      "q": "Who was Charlton Athletic's manager for their 1998 Division One play-off final win?",
+      "options": [
+        "Alan Curbishley",
+        "Chris Powell",
+        "Lennie Lawrence",
+        "Alan Pardew"
+      ],
+      "answer": 0,
+      "fact": "Alan Curbishley managed Charlton from 1991 to 2006. He led the club back to the Premier League in 1998 and again in 2000."
+    },
+    {
+      "theme": "Modern Era",
+      "level": 2,
+      "q": "Which club did Charlton sign striker Clive Mendonca from in 1997?",
+      "options": [
+        "Hull City",
+        "Grimsby Town",
+        "Southend United",
+        "Gillingham"
+      ],
+      "answer": 1,
+      "fact": "Clive Mendonca joined Charlton from Grimsby Town in 1997. He scored a hat-trick in the 1998 play-off final."
+    },
+    {
+      "theme": "Modern Era",
+      "level": 2,
+      "q": "How many goals did Clive Mendonca score in the 1998 Division One play-off final?",
+      "options": [
+        "One",
+        "Two",
+        "Four",
+        "Three"
+      ],
+      "answer": 3,
+      "fact": "Mendonca scored a hat-trick in the 4-4 draw with Sunderland. Charlton went on to win the penalty shoot-out 7-6."
+    },
+    {
+      "theme": "Modern Era",
+      "level": 2,
+      "q": "What was the score after extra time in the 1998 Division One play-off final?",
+      "options": [
+        "3-3",
+        "4-4",
+        "2-2",
+        "5-4"
+      ],
+      "answer": 1,
+      "fact": "Charlton and Sunderland drew 4-4 at Wembley after extra time. It is often called one of the greatest play-off finals."
+    },
+    {
+      "theme": "Stadium & Fans",
+      "level": 2,
+      "q": "In which year did Charlton Athletic move to The Valley?",
+      "options": [
+        "1919",
+        "1923",
+        "1905",
+        "1930"
+      ],
+      "answer": 0,
+      "fact": "Charlton moved to The Valley in 1919. The ground sits in a natural dip in the land in Charlton, south-east London."
+    },
+    {
+      "theme": "Legends",
+      "level": 2,
+      "q": "Which manager led Charlton Athletic to the 2011-12 League One title?",
+      "options": [
+        "Phil Parkinson",
+        "Chris Powell",
+        "Alan Pardew",
+        "Karl Robinson"
+      ],
+      "answer": 1,
+      "fact": "Chris Powell managed Charlton to the League One title in 2011-12 with 101 points."
+    },
+    {
+      "theme": "Records",
+      "level": 2,
+      "q": "What is Charlton Athletic's best-ever Premier League finish?",
+      "options": [
+        "7th",
+        "4th",
+        "6th",
+        "9th"
+      ],
+      "answer": 0,
+      "fact": "Charlton finished 7th in the Premier League in 2003-04 under Alan Curbishley."
+    },
+    {
+      "theme": "Records",
+      "level": 2,
+      "q": "How many consecutive seasons did Charlton Athletic play in the Premier League from 2000 to 2007?",
+      "options": [
+        "Five",
+        "Six",
+        "Eight",
+        "Seven"
+      ],
+      "answer": 3,
+      "fact": "Charlton played seven seasons in the Premier League from 2000-01 to 2006-07 before relegation."
+    },
+    {
+      "theme": "Records",
+      "level": 2,
+      "q": "In which year did Charlton win the Division One title and return to the Premier League?",
+      "options": [
+        "1998",
+        "2000",
+        "2002",
+        "2004"
+      ],
+      "answer": 1,
+      "fact": "Charlton won the Division One title in 1999-2000, one year after being relegated from the Premier League."
+    },
+    {
+      "theme": "Modern Era",
+      "level": 2,
+      "q": "Which Belgian businessman bought Charlton Athletic in 2014?",
+      "options": [
+        "Roland Duchâtelet",
+        "Vincent Tan",
+        "Tony Bloom",
+        "Maxim Demin"
+      ],
+      "answer": 0,
+      "fact": "Roland Duchâtelet bought Charlton Athletic in January 2014. He owned the club until 2020."
+    },
+    {
+      "theme": "Cup Glory",
+      "level": 2,
+      "q": "Where was the 1947 FA Cup final played?",
+      "options": [
+        "Highbury",
+        "Old Trafford",
+        "Wembley Stadium",
+        "The Valley"
+      ],
+      "answer": 2,
+      "fact": "Charlton beat Burnley 1-0 at Wembley in the first FA Cup final after the Second World War."
+    },
+    {
+      "theme": "Modern Era",
+      "level": 2,
+      "q": "Which manager was appointed by Charlton Athletic after Alan Curbishley left in 2006?",
+      "options": [
+        "Iain Dowie",
+        "Les Reed",
+        "Alan Pardew",
+        "Phil Parkinson"
+      ],
+      "answer": 0,
+      "fact": "Iain Dowie took charge in May 2006 but left in November. Les Reed and then Alan Pardew followed during the 2006-07 season."
+    },
+    {
+      "theme": "Legends",
+      "level": 3,
+      "q": "Which Charlton goalkeeper saved Michael Gray's penalty to win the 1998 play-off final shoot-out?",
+      "options": [
+        "Dean Kiely",
+        "Sasa Ilic",
+        "Scott Carson",
+        "Nicky Weaver"
+      ],
+      "answer": 1,
+      "fact": "Sasa Ilic saved Sunderland defender Michael Gray's spot-kick as Charlton won the shoot-out 7-6 at Wembley."
+    },
+    {
+      "theme": "Stadium & Fans",
+      "level": 3,
+      "q": "Which party formed by Charlton fans won seats on Greenwich Council in 1990 in the campaign to return to The Valley?",
+      "options": [
+        "The Valley Party",
+        "The Addicks Alliance",
+        "Greenwich United",
+        "Charlton First"
+      ],
+      "answer": 0,
+      "fact": "The Valley Party was formed by Charlton supporters in 1989. It won seats on Greenwich Council in 1990 and helped push the return to The Valley in 1992."
+    },
+    {
+      "theme": "Modern Era",
+      "level": 3,
+      "q": "Which club did Charlton Athletic sell Darren Bent to in 2007?",
+      "options": [
+        "Sunderland",
+        "Tottenham Hotspur",
+        "Aston Villa",
+        "Fulham"
+      ],
+      "answer": 1,
+      "fact": "Darren Bent joined Tottenham Hotspur from Charlton in June 2007 for a fee rising to about £16.5 million."
+    },
+    {
+      "theme": "Origins & History",
+      "level": 3,
+      "q": "In which season did Charlton Athletic first play in the top flight?",
+      "options": [
+        "1936-37",
+        "1934-35",
+        "1938-39",
+        "1946-47"
+      ],
+      "answer": 0,
+      "fact": "Charlton won the Second Division in 1935-36 and played their first First Division season in 1936-37, finishing runners-up."
+    },
+    {
+      "theme": "Stadium & Fans",
+      "level": 3,
+      "q": "Which two clubs did Charlton ground-share with between 1985 and 1992?",
+      "options": [
+        "Crystal Palace and West Ham United",
+        "Millwall and Chelsea",
+        "Fulham and QPR",
+        "Tottenham and Arsenal"
+      ],
+      "answer": 0,
+      "fact": "During their time away from The Valley, Charlton played at Crystal Palace's Selhurst Park and then West Ham's Upton Park."
+    },
+    {
+      "theme": "Modern Era",
+      "level": 3,
+      "q": "Which manager was in charge when Charlton were relegated from the Premier League in 2007?",
+      "options": [
+        "Alan Curbishley",
+        "Iain Dowie",
+        "Alan Pardew",
+        "Lee Bowyer"
+      ],
+      "answer": 2,
+      "fact": "Alan Pardew took over in December 2006 but could not stop Charlton dropping into the Championship at the end of 2006-07."
+    },
+    {
+      "theme": "Cup Glory",
+      "level": 3,
+      "q": "Which club did Charlton Athletic beat in the 1947 FA Cup final?",
+      "options": [
+        "Derby County",
+        "Burnley",
+        "Bolton Wanderers",
+        "Preston North End"
+      ],
+      "answer": 1,
+      "fact": "Charlton beat Burnley 1-0 at Wembley in 1947. Chris Duffy scored the only goal."
+    },
+    {
+      "theme": "Modern Era",
+      "level": 3,
+      "q": "Which club did Charlton Athletic sell Jonjo Shelvey to in 2010?",
+      "options": [
+        "West Ham United",
+        "Liverpool",
+        "Newcastle United",
+        "Swansea City"
+      ],
+      "answer": 1,
+      "fact": "Liverpool signed 18-year-old midfielder Jonjo Shelvey from Charlton in May 2010."
+    },
+    {
+      "theme": "Modern Era",
+      "level": 3,
+      "q": "Which club did Charlton Athletic sell Ademola Lookman to in 2017?",
+      "options": [
+        "Everton",
+        "Leicester City",
+        "Fulham",
+        "Crystal Palace"
+      ],
+      "answer": 0,
+      "fact": "Ademola Lookman joined Everton from Charlton in January 2017. He had come through the club's academy."
+    },
+    {
+      "theme": "Modern Era",
+      "level": 3,
+      "q": "Which club did Charlton Athletic sell Ezri Konsa to in 2018?",
+      "options": [
+        "Aston Villa",
+        "Brentford",
+        "Leeds United",
+        "Norwich City"
+      ],
+      "answer": 1,
+      "fact": "Ezri Konsa moved from Charlton to Brentford in 2018. He later joined Aston Villa in 2019."
+    }
+  ]
+}

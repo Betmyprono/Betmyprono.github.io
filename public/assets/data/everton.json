@@ -1,0 +1,694 @@
+{
+  "id": "everton",
+  "questions": [
+    {
+      "theme": "Club Identity",
+      "level": 1,
+      "q": "Which nickname is most closely associated with Everton?",
+      "options": [
+        "The Magpies",
+        "The Toffees",
+        "The Hammers",
+        "The Seagulls"
+      ],
+      "answer": 1,
+      "fact": "Everton are called the Toffees after the Everton Mint sweets traditionally sold near Goodison Park; they are also known simply as the Blues."
+    },
+    {
+      "theme": "Club Identity",
+      "level": 1,
+      "q": "What is Everton's traditional home shirt colour?",
+      "options": [
+        "Red",
+        "Claret and blue",
+        "Royal blue",
+        "Black and white stripes"
+      ],
+      "answer": 2,
+      "fact": "Everton have worn royal blue since 1901, which gave the club its other famous nickname, the Blues."
+    },
+    {
+      "theme": "Club Identity",
+      "level": 1,
+      "q": "In which city is Everton based?",
+      "options": [
+        "Liverpool",
+        "Manchester",
+        "Birmingham",
+        "Leeds"
+      ],
+      "answer": 0,
+      "fact": "Everton are based in Liverpool and were founded in 1878; they are the city's older club."
+    },
+    {
+      "theme": "Stadium & Fans",
+      "level": 1,
+      "q": "Which ground was Everton's home from 1892 until 2025?",
+      "options": [
+        "Anfield",
+        "Villa Park",
+        "Goodison Park",
+        "Prenton Park"
+      ],
+      "answer": 2,
+      "fact": "Goodison Park was Everton's home from 1892 until May 2025, when they said goodbye with a 2-0 win over Southampton."
+    },
+    {
+      "theme": "Stadium & Fans",
+      "level": 1,
+      "q": "What is the name of Everton's stadium at Bramley-Moore Dock?",
+      "options": [
+        "Anfield",
+        "Villa Park",
+        "Prenton Park",
+        "Hill Dickinson Stadium"
+      ],
+      "answer": 3,
+      "fact": "Hill Dickinson Stadium at Bramley-Moore Dock opened in 2025 with a capacity of 52,769; its first competitive match was a 2-0 win over Brighton on 24 August 2025."
+    },
+    {
+      "theme": "Legends",
+      "level": 1,
+      "q": "Who is Everton's all-time record goalscorer?",
+      "options": [
+        "Graeme Sharp",
+        "Bob Latchford",
+        "Dixie Dean",
+        "Romelu Lukaku"
+      ],
+      "answer": 2,
+      "fact": "Dixie Dean scored 383 goals in 433 appearances for Everton between 1925 and 1937, including 60 league goals in 1927-28."
+    },
+    {
+      "theme": "Stadium & Fans",
+      "level": 1,
+      "q": "Which TV theme tune is played when Everton's teams walk out?",
+      "options": [
+        "Match of the Day",
+        "Z-Cars",
+        "Coronation Street",
+        "The Sweeney"
+      ],
+      "answer": 1,
+      "fact": "Everton's teams traditionally run out to the theme from the TV police series Z-Cars."
+    },
+    {
+      "theme": "Records & Origins",
+      "level": 1,
+      "q": "Everton were founder members of which competition in 1888?",
+      "options": [
+        "FA Cup",
+        "League Cup",
+        "Premier League",
+        "The Football League"
+      ],
+      "answer": 3,
+      "fact": "Everton were one of the 12 founder members of the Football League when it was formed in 1888."
+    },
+    {
+      "theme": "Records & Origins",
+      "level": 2,
+      "q": "Everton were founded in 1878 under what name?",
+      "options": [
+        "St Domingo's",
+        "St Luke's",
+        "Everton Athletic",
+        "Anfield Rovers"
+      ],
+      "answer": 0,
+      "fact": "The club began in 1878 as St Domingo's FC, a team for St Domingo's Methodist church Sunday school, and was renamed Everton in 1879."
+    },
+    {
+      "theme": "Records & Origins",
+      "level": 2,
+      "q": "Which club was formed in 1892 after a dispute involving Everton and Anfield owner John Houlding?",
+      "options": [
+        "Everton Reserves",
+        "Tranmere Rovers",
+        "Preston North End",
+        "Liverpool"
+      ],
+      "answer": 3,
+      "fact": "A dispute with Anfield owner John Houlding led Everton to move to Goodison Park in 1892; Houlding stayed at Anfield and formed Liverpool FC."
+    },
+    {
+      "theme": "Records & Origins",
+      "level": 2,
+      "q": "Which Everton goalkeeper made a club-record 750 appearances?",
+      "options": [
+        "Neville Southall",
+        "Gordon West",
+        "Tim Howard",
+        "Ray Clemence"
+      ],
+      "answer": 0,
+      "fact": "Welsh goalkeeper Neville Southall made 750 appearances for Everton between 1981 and 1997, a club record."
+    },
+    {
+      "theme": "Legends",
+      "level": 2,
+      "q": "Which Scottish striker joined Everton from Rangers in 1994 and became a cult hero at Goodison Park?",
+      "options": [
+        "Graeme Sharp",
+        "Joe Royle",
+        "Duncan Ferguson",
+        "Kevin Campbell"
+      ],
+      "answer": 2,
+      "fact": "Duncan Ferguson signed from Rangers in 1994 and became a fan favourite at Goodison Park for his powerful, whole-hearted style of play."
+    },
+    {
+      "theme": "Legends",
+      "level": 2,
+      "q": "Which Australian midfielder joined Everton from Millwall in 2004 and scored 68 goals for the club?",
+      "options": [
+        "Harry Kewell",
+        "Mark Viduka",
+        "Tim Cahill",
+        "Lucas Neill"
+      ],
+      "answer": 2,
+      "fact": "Tim Cahill joined Everton from Millwall in 2004 and scored 68 goals in 278 appearances from midfield."
+    },
+    {
+      "theme": "Cup Glory & Europe",
+      "level": 2,
+      "q": "Who managed Everton to victory in the 1995 FA Cup final?",
+      "options": [
+        "Howard Kendall",
+        "Harry Catterick",
+        "Colin Harvey",
+        "Joe Royle"
+      ],
+      "answer": 3,
+      "fact": "Joe Royle took over in 1994 and led Everton to the 1995 FA Cup, beating Manchester United 1-0 at Wembley through Paul Rideout's goal."
+    },
+    {
+      "theme": "Records & Origins",
+      "level": 2,
+      "q": "In which season did Everton last win the league title?",
+      "options": [
+        "1984-85",
+        "1986-87",
+        "1989-90",
+        "1969-70"
+      ],
+      "answer": 1,
+      "fact": "Everton's ninth and most recent league title came in 1986-87 under Howard Kendall, finishing nine points clear of Liverpool."
+    },
+    {
+      "theme": "Cup Glory & Europe",
+      "level": 2,
+      "q": "How many times have Everton won the FA Cup?",
+      "options": [
+        "5",
+        "3",
+        "4",
+        "6"
+      ],
+      "answer": 0,
+      "fact": "Everton have won the FA Cup five times: in 1906, 1933, 1966, 1984 and 1995."
+    },
+    {
+      "theme": "Cup Glory & Europe",
+      "level": 3,
+      "q": "Which Austrian club did Everton beat 3-1 in Rotterdam to win the 1985 European Cup Winners' Cup?",
+      "options": [
+        "Bayern Munich",
+        "Rapid Wien",
+        "Austria Wien",
+        "Sturm Graz"
+      ],
+      "answer": 1,
+      "fact": "Everton beat Rapid Wien 3-1 in Rotterdam on 15 May 1985, with goals from Andy Gray, Trevor Steven and Kevin Sheedy; it remains the club's only major European trophy."
+    },
+    {
+      "theme": "Cup Glory & Europe",
+      "level": 3,
+      "q": "Which Everton substitute scored twice in the 1966 FA Cup final after coming on with his side 2-0 down?",
+      "options": [
+        "Derek Temple",
+        "Fred Pickering",
+        "Alex Young",
+        "Mike Trebilcock"
+      ],
+      "answer": 3,
+      "fact": "Everton trailed Sheffield Wednesday 2-0 in the 1966 FA Cup final, but substitute Mike Trebilcock scored twice and Derek Temple grabbed the 3-2 winner."
+    },
+    {
+      "theme": "Legends",
+      "level": 3,
+      "q": "Everton's 1960s midfield trio the 'Holy Trinity' was Alan Ball, Colin Harvey and who else?",
+      "options": [
+        "Howard Kendall",
+        "Peter Reid",
+        "Kevin Sheedy",
+        "Trevor Steven"
+      ],
+      "answer": 0,
+      "fact": "Alan Ball, Colin Harvey and Howard Kendall were nicknamed the Holy Trinity; Kendall later managed Everton to two league titles and the 1984 FA Cup."
+    },
+    {
+      "theme": "Legends",
+      "level": 3,
+      "q": "Which left-footed midfielder joined Everton from Liverpool in 1982 and scored in the 1985 Cup Winners' Cup final?",
+      "options": [
+        "Trevor Steven",
+        "Peter Reid",
+        "Kevin Sheedy",
+        "Paul Bracewell"
+      ],
+      "answer": 2,
+      "fact": "Kevin Sheedy joined Everton from Liverpool in 1982 and became a key left-sided player in Howard Kendall's side; he scored Everton's third goal in the 1985 Cup Winners' Cup final."
+    },
+    {
+      "theme": "Stadium & Fans",
+      "level": 3,
+      "q": "Which 1966 World Cup semi-final was played at Goodison Park?",
+      "options": [
+        "England v Portugal",
+        "West Germany v Soviet Union",
+        "Portugal v Soviet Union",
+        "Brazil v Portugal"
+      ],
+      "answer": 1,
+      "fact": "Goodison Park hosted five matches at the 1966 World Cup, including West Germany's 2-1 semi-final win over the Soviet Union."
+    },
+    {
+      "theme": "Club Identity",
+      "level": 3,
+      "q": "Which Derby County and England striker is widely credited with inspiring Everton's 'School of Science' nickname in 1928?",
+      "options": [
+        "Dixie Dean",
+        "Tom Finney",
+        "Nat Lofthouse",
+        "Steve Bloomer"
+      ],
+      "answer": 3,
+      "fact": "Derby County and England striker Steve Bloomer is said to have praised Everton's 'football of the highest scientific order' in 1928, and the School of Science nickname stuck."
+    },
+    {
+      "theme": "Modern Era",
+      "level": 3,
+      "q": "Who scored the first competitive goal at Hill Dickinson Stadium on 24 August 2025?",
+      "options": [
+        "James Garner",
+        "Iliman Ndiaye",
+        "Jordan Pickford",
+        "Jack Grealish"
+      ],
+      "answer": 1,
+      "fact": "Iliman Ndiaye scored the first goal at Hill Dickinson Stadium in Everton's 2-0 win over Brighton on 24 August 2025, having also scored the last goal at Goodison Park."
+    },
+    {
+      "theme": "Modern Era",
+      "level": 3,
+      "q": "Who scored Everton's winner in the 1-0 league match at Anfield in September 1999?",
+      "options": [
+        "Kevin Campbell",
+        "Duncan Ferguson",
+        "Francis Jeffers",
+        "Nick Barmby"
+      ],
+      "answer": 0,
+      "fact": "Kevin Campbell struck after four minutes as Everton won 1-0 at Anfield in September 1999, in a fiery derby that saw three players sent off."
+    },
+    {
+      "theme": "Origins",
+      "level": 1,
+      "q": "Which ground did Everton play at before moving to Goodison Park in 1892?",
+      "options": [
+        "Anfield",
+        "Goodison Park",
+        "Prenton Park",
+        "Roker Park"
+      ],
+      "answer": 0,
+      "fact": "Everton played at Anfield from 1884 until 1892, when a dispute with the ground's owner John Houlding led the club to build Goodison Park."
+    },
+    {
+      "theme": "Club Identity",
+      "level": 1,
+      "q": "What is Everton's Latin motto?",
+      "options": [
+        "Nil Satis Nisi Optimum",
+        "Audere Est Facere",
+        "Superbia in Proelio",
+        "Victoria Concordia Crescit"
+      ],
+      "answer": 0,
+      "fact": "Nil Satis Nisi Optimum means 'Nothing but the best is good enough' and has appeared on the club's crest for decades."
+    },
+    {
+      "theme": "Club Identity",
+      "level": 1,
+      "q": "Which landmark appears on Everton's club crest?",
+      "options": [
+        "The Royal Liver Building",
+        "Prince Rupert's Tower",
+        "St George's Hall",
+        "Blackpool Tower"
+      ],
+      "answer": 1,
+      "fact": "Prince Rupert's Tower, the old lock-up in Everton, is the landmark on the club's crest."
+    },
+    {
+      "theme": "Rivalry",
+      "level": 1,
+      "q": "Which club are Everton's opponents in the Merseyside derby?",
+      "options": [
+        "Liverpool",
+        "Manchester United",
+        "Manchester City",
+        "Tranmere Rovers"
+      ],
+      "answer": 0,
+      "fact": "The Merseyside derby between Everton and Liverpool is one of the fiercest rivalries in English football; the two clubs came from the same Anfield split in 1892."
+    },
+    {
+      "theme": "Honours",
+      "level": 1,
+      "q": "How many English league titles have Everton won?",
+      "options": [
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "answer": 3,
+      "fact": "Everton have won nine league championships, the most recent in 1986-87 under Howard Kendall."
+    },
+    {
+      "theme": "Managers",
+      "level": 1,
+      "q": "Which manager led Everton to the league title in 1986-87?",
+      "options": [
+        "Harry Catterick",
+        "Joe Royle",
+        "Howard Kendall",
+        "Gordon Lee"
+      ],
+      "answer": 2,
+      "fact": "Howard Kendall managed Everton from 1981 to 1987 and won two league titles, the 1984 FA Cup and the 1985 Cup Winners' Cup."
+    },
+    {
+      "theme": "Cup Glory",
+      "level": 1,
+      "q": "In which year did Everton win their first FA Cup?",
+      "options": [
+        "1893",
+        "1906",
+        "1933",
+        "1966"
+      ],
+      "answer": 1,
+      "fact": "Everton beat Newcastle United 1-0 at Crystal Palace in the 1906 final to win their first FA Cup."
+    },
+    {
+      "theme": "Cup Glory",
+      "level": 2,
+      "q": "Who captained Everton in the 1995 FA Cup final?",
+      "options": [
+        "Peter Beardsley",
+        "Gary Ablett",
+        "Dave Watson",
+        "Barry Horne"
+      ],
+      "answer": 2,
+      "fact": "Centre-back Dave Watson captained Everton to the 1-0 win over Manchester United at Wembley in 1995."
+    },
+    {
+      "theme": "Cup Glory",
+      "level": 2,
+      "q": "Who was Everton's goalkeeper in the 1966 FA Cup final?",
+      "options": [
+        "Neville Southall",
+        "Gordon West",
+        "Ted Sagar",
+        "Albert Dunlop"
+      ],
+      "answer": 1,
+      "fact": "Gordon West kept goal as Everton came from 2-0 down to beat Sheffield Wednesday 3-2 at Wembley in 1966."
+    },
+    {
+      "theme": "Honours",
+      "level": 2,
+      "q": "Which major domestic trophy have Everton never won?",
+      "options": [
+        "FA Cup",
+        "League Cup",
+        "First Division",
+        "Community Shield"
+      ],
+      "answer": 1,
+      "fact": "Everton have won the league nine times and the FA Cup five times, but they have never won the League Cup; they were runners-up in 1977 and 1984."
+    },
+    {
+      "theme": "Transfers",
+      "level": 2,
+      "q": "Which club did Everton sign striker Romelu Lukaku from in 2014?",
+      "options": [
+        "Anderlecht",
+        "West Bromwich Albion",
+        "Chelsea",
+        "Aston Villa"
+      ],
+      "answer": 2,
+      "fact": "Lukaku spent 2013-14 on loan at Everton from Chelsea, then joined permanently in July 2014 for a club-record £28 million."
+    },
+    {
+      "theme": "Managers",
+      "level": 2,
+      "q": "Which manager was in charge of Everton from 2002 to 2013?",
+      "options": [
+        "Walter Smith",
+        "Roberto Martínez",
+        "Sam Allardyce",
+        "David Moyes"
+      ],
+      "answer": 3,
+      "fact": "David Moyes managed Everton for more than 500 matches in the Premier League before leaving for Manchester United in 2013."
+    },
+    {
+      "theme": "Cup Glory",
+      "level": 2,
+      "q": "Which Everton captain led the team out in the 2009 FA Cup final?",
+      "options": [
+        "Phil Neville",
+        "Tony Hibbert",
+        "Joleon Lescott",
+        "Joseph Yobo"
+      ],
+      "answer": 0,
+      "fact": "Phil Neville captained Everton in the 2009 final, which they lost 2-1 to Chelsea at Wembley."
+    },
+    {
+      "theme": "Transfers",
+      "level": 2,
+      "q": "Which club did Wayne Rooney join when he left Everton in 2004?",
+      "options": [
+        "Chelsea",
+        "Arsenal",
+        "Manchester United",
+        "Newcastle United"
+      ],
+      "answer": 2,
+      "fact": "Rooney left his boyhood club Everton for Manchester United in August 2004 for a fee of around £27 million."
+    },
+    {
+      "theme": "Cup Glory",
+      "level": 2,
+      "q": "Which club did Everton beat in the 1984 FA Cup final?",
+      "options": [
+        "Watford",
+        "Chelsea",
+        "Manchester United",
+        "Brighton"
+      ],
+      "answer": 0,
+      "fact": "Everton beat Watford 2-0 at Wembley in 1984, with goals from Graeme Sharp and Andy Gray."
+    },
+    {
+      "theme": "Managers",
+      "level": 2,
+      "q": "Which manager led Everton to the league titles in 1963 and 1970?",
+      "options": [
+        "Cliff Britton",
+        "Johnny Carey",
+        "Harry Catterick",
+        "Billy Bingham"
+      ],
+      "answer": 2,
+      "fact": "Harry Catterick was Everton's manager for their 1962-63 and 1969-70 First Division title wins."
+    },
+    {
+      "theme": "Transfers",
+      "level": 2,
+      "q": "Which club did Everton sign goalkeeper Neville Southall from in 1981?",
+      "options": [
+        "Chester City",
+        "Bury",
+        "Wrexham",
+        "Tranmere Rovers"
+      ],
+      "answer": 1,
+      "fact": "Everton signed Neville Southall from Bury in 1981, and he went on to make a club-record 750 appearances."
+    },
+    {
+      "theme": "Transfers",
+      "level": 2,
+      "q": "Which club did Everton sign Gary Lineker from in 1985?",
+      "options": [
+        "Leicester City",
+        "Nottingham Forest",
+        "Tottenham Hotspur",
+        "Barcelona"
+      ],
+      "answer": 0,
+      "fact": "Everton signed Gary Lineker from Leicester City in the summer of 1985, and he scored 40 goals in his only season at Goodison Park."
+    },
+    {
+      "theme": "Europe",
+      "level": 2,
+      "q": "Which Spanish club knocked Everton out in the 2005-06 Champions League qualifying round?",
+      "options": [
+        "Real Betis",
+        "Sevilla",
+        "Valencia",
+        "Villarreal"
+      ],
+      "answer": 3,
+      "fact": "Everton lost 2-1 at home and 2-0 away to Villarreal in the third qualifying round, and dropped into the UEFA Cup."
+    },
+    {
+      "theme": "Records & Origins",
+      "level": 3,
+      "q": "How many consecutive seasons had Everton played in the English top flight when they were relegated in 2023?",
+      "options": [
+        "57",
+        "64",
+        "69",
+        "72"
+      ],
+      "answer": 2,
+      "fact": "Everton's relegation at the end of 2022-23 ended a run of 69 consecutive seasons in the top division, a record in English football at the time."
+    },
+    {
+      "theme": "Transfers",
+      "level": 3,
+      "q": "Which club did Everton sign Alan Ball from in 1966?",
+      "options": [
+        "Blackpool",
+        "Bolton Wanderers",
+        "Preston North End",
+        "Burnley"
+      ],
+      "answer": 0,
+      "fact": "Everton signed Alan Ball from Blackpool in August 1966 for £112,000, and he became a key figure in the club's 1970 title side."
+    },
+    {
+      "theme": "Cup Glory",
+      "level": 3,
+      "q": "Who scored Everton's goal in the 1986 FA Cup final?",
+      "options": [
+        "Graeme Sharp",
+        "Andy Gray",
+        "Kevin Sheedy",
+        "Gary Lineker"
+      ],
+      "answer": 3,
+      "fact": "Gary Lineker scored for Everton in the 1986 FA Cup final, but Liverpool won 3-1 at Wembley."
+    },
+    {
+      "theme": "Cup Glory",
+      "level": 3,
+      "q": "Which club did Everton beat in the 1906 FA Cup final?",
+      "options": [
+        "Newcastle United",
+        "Sheffield Wednesday",
+        "Manchester City",
+        "Blackburn Rovers"
+      ],
+      "answer": 0,
+      "fact": "Sandy Young scored the only goal as Everton beat Newcastle United 1-0 at Crystal Palace in the 1906 final."
+    },
+    {
+      "theme": "Cup Glory",
+      "level": 3,
+      "q": "Which club did Everton beat 3-0 in the 1933 FA Cup final?",
+      "options": [
+        "Arsenal",
+        "Newcastle United",
+        "Manchester City",
+        "Portsmouth"
+      ],
+      "answer": 2,
+      "fact": "Everton beat Manchester City 3-0 at Wembley in 1933 to win the FA Cup for the second time."
+    },
+    {
+      "theme": "Cup Glory",
+      "level": 3,
+      "q": "Which Everton striker scored the fastest goal in FA Cup final history, after 25 seconds in 2009?",
+      "options": [
+        "Louis Saha",
+        "James Vaughan",
+        "Victor Anichebe",
+        "Jô"
+      ],
+      "answer": 0,
+      "fact": "Louis Saha gave Everton the lead after 25 seconds at Wembley, the fastest goal in FA Cup final history, but Chelsea won 2-1."
+    },
+    {
+      "theme": "Transfers",
+      "level": 3,
+      "q": "Which club did Everton sign striker Kevin Campbell from in 1999?",
+      "options": [
+        "Nottingham Forest",
+        "Leicester City",
+        "West Bromwich Albion",
+        "Derby County"
+      ],
+      "answer": 0,
+      "fact": "Kevin Campbell joined Everton on loan from Nottingham Forest in March 1999 and signed permanently that summer; his goals helped keep the club up."
+    },
+    {
+      "theme": "Transfers",
+      "level": 3,
+      "q": "Which club did Everton sign Andrei Kanchelskis from in 1995?",
+      "options": [
+        "Manchester City",
+        "Manchester United",
+        "Rangers",
+        "Fiorentina"
+      ],
+      "answer": 1,
+      "fact": "Andrei Kanchelskis joined Everton from Manchester United in 1995 and became a fan favourite on the right wing."
+    },
+    {
+      "theme": "Honours",
+      "level": 3,
+      "q": "In which season did Everton win their first league championship?",
+      "options": [
+        "1888-89",
+        "1890-91",
+        "1894-95",
+        "1901-02"
+      ],
+      "answer": 1,
+      "fact": "Everton won their first league championship in 1890-91, two seasons after the Football League began."
+    },
+    {
+      "theme": "Transfers",
+      "level": 3,
+      "q": "Which club did Everton sign striker Tony Cottee from in 1988?",
+      "options": [
+        "West Ham United",
+        "Chelsea",
+        "Tottenham Hotspur",
+        "Arsenal"
+      ],
+      "answer": 0,
+      "fact": "Everton paid West Ham United £2.2 million for Tony Cottee in 1988, a record fee between British clubs at the time."
+    }
+  ]
+}

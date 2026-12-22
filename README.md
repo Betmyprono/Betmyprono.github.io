@@ -1,0 +1,85 @@
+# Three Lions Quiz
+
+A football quiz site with an England-inspired look: 71 quizzes, 3734
+questions, four formats and four game modes. The site is available in English
+and in Spanish (all 71 quizzes and the whole interface are translated). All twenty Premier League clubs,
+all twenty-four Championship clubs, the three amateur clubs (South Liverpool,
+Moorside Rangers and Heaton Stannington) and the twenty-three European clubs from
+seven countries have 53 questions; the England quiz has 24.
+
+## What is inside
+
+  - `/` — English hub page with tabs for Premier League, Championship, Amateur Club, Europe and Three Lions. The Europe tab has one sub-tab per country (Spain, Portugal, France, Italy, Germany, Netherlands, Scotland).
+- `/es/` — Spanish hub page (same tabs and countries). A flag button in the top bar switches between English and Spanish on the hub and on every quiz page.
+- `/quiz/<slug>/` — one playable quiz per club or competition (English).
+- `/es/quiz/<slug>/` — the Spanish version of each quiz.
+- Four formats, each with its own difficulty mix:
+  - Warm-up: 8 questions, 25 s, 5 easy / 3 medium.
+  - Starter: 10 questions, 20 s, 3 easy / 4 medium / 3 expert.
+  - Legend: 12 questions, 15 s, 1 easy / 4 medium / 7 expert.
+  - Marathon: 30 questions, 20 s, 8 easy / 12 medium / 10 expert. On the
+    24-question banks it is capped at 24 questions.
+- Four game modes:
+  - Solo: one player, with a countdown and speed bonus.
+  - Duel: two players on one phone, taking alternate questions.
+  - Multi: two to four players on one phone, taking turns. The total is
+    rounded down to a multiple of the number of players so everyone gets the
+    same number of questions.
+  - Online: two to four players in a room, each on their own phone. Everyone
+    answers the same question at the same time. The server owns the timer,
+    answers, scores and ranking. After each reveal the room advances on its
+    own, and the host can skip ahead. The host can start a rematch.
+- Hall of fame: the top five solo scores are saved in the browser.
+- Every answer comes with a short fact, and the result screen has a full answer
+  sheet. Online results include the room ranking and the answer sheet.
+
+Question banks are JSON files in `public/assets/data/` (English) and
+`public/assets/data/es/` (Spanish). Site metadata, colours and copy live in
+`scripts/site-data.mjs`. Spanish static copy lives in `scripts/site-data-es.mjs`
+and `scripts/es-meta/<slug>.json`. Online rooms load the bank in the language
+sent by the client (`lang: "es"`), so Spanish rooms ask Spanish questions.
+
+## Run locally
+
+```sh
+bun install
+bun run dev
+```
+
+`dev` regenerates the hub and quiz pages before it starts Vite on `0.0.0.0`.
+The Vite dev and preview servers expose the online room API at `/api/room/*`
+through `worker/rooms.mjs`. Rooms are kept in memory and expire after a period
+of inactivity.
+
+## Build and publish
+
+```sh
+bun run build
+bun run preview
+```
+
+The build regenerates the pages and writes `dist/`. The Cloudflare Worker in
+`worker/index.js` serves the built assets through the `ASSETS` binding and
+routes `/api/room/*` to `worker/rooms.mjs`. Its room storage is in memory per
+Worker isolate, so online rooms work for live games but are not durable across
+isolates. Any static host can serve `dist/`, but online rooms need the Worker or
+another server that implements the room API.
+
+An invite link uses `?room=CODE` on a quiz page and opens the Online setup with
+the room code filled in.
+
+## Edit the quiz content
+
+1. Change a question bank in `public/assets/data/<slug>.json`. For the Spanish
+   version, change `public/assets/data/es/<slug>.json` as well; keep the same
+   order, levels and answer indices.
+2. Change titles, colours or poster text in `scripts/site-data.mjs` (English)
+   and `scripts/es-meta/<slug>.json` (Spanish).
+3. Run `bun run pages` (or `bun run dev` / `bun run build`) to regenerate the
+   English and Spanish static HTML. The generator checks that every bank has at
+   least 20 valid questions with four options and a valid answer index.
+4. Run `node scripts/validate-es.mjs` to compare the Spanish banks with the
+   English ones (same count, levels and answer indices, translated text).
+
+All quizzes are unofficial, fan-made and not linked to the FA, the Premier
+League, the EFL or any club.

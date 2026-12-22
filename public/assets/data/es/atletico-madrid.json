@@ -1,0 +1,694 @@
+{
+  "id": "atletico-madrid",
+  "questions": [
+    {
+      "theme": "Identidad del club",
+      "level": 1,
+      "q": "¿En qué año se fundó el Atlético de Madrid?",
+      "options": [
+        "1903",
+        "1901",
+        "1899",
+        "1907"
+      ],
+      "answer": 0,
+      "fact": "El Atlético de Madrid se fundó el 26 de abril de 1903 como Athletic Club Sucursal de Madrid, filial del Athletic Club de Bilbao, por un grupo de estudiantes vascos en Madrid."
+    },
+    {
+      "theme": "Identidad del club",
+      "level": 1,
+      "q": "¿Cuáles son los colores tradicionales de la camiseta del Atlético de Madrid?",
+      "options": [
+        "Rayas azules y blancas",
+        "Rayas rojas y negras",
+        "Rayas amarillas y verdes",
+        "Rayas rojas y blancas"
+      ],
+      "answer": 3,
+      "fact": "El Atlético juega con camiseta de rayas rojas y blancas y pantalón azul marino."
+    },
+    {
+      "theme": "Identidad del club",
+      "level": 1,
+      "q": "¿En qué ciudad juega el Atlético de Madrid?",
+      "options": [
+        "Valencia",
+        "Bilbao",
+        "Madrid",
+        "Sevilla"
+      ],
+      "answer": 2,
+      "fact": "El Atlético está en Madrid y su estadio se encuentra en el noreste de la ciudad, cerca del aeropuerto de Barajas."
+    },
+    {
+      "theme": "Identidad del club",
+      "level": 2,
+      "q": "¿Por qué se conoce al Atlético de Madrid como «Los Colchoneros»?",
+      "options": [
+        "Porque jugaban sus primeros partidos en una fábrica de colchones",
+        "Porque sus rayas rojas y blancas parecían la tela de los colchones antiguos",
+        "Porque el club lo fundaron unos colchoneros",
+        "Porque una empresa de colchones fue su primer patrocinador"
+      ],
+      "answer": 1,
+      "fact": "Los colchones antiguos se forraban con tela a rayas rojas y blancas, así que los aficionados relacionaron la camiseta con los colchoneros."
+    },
+    {
+      "theme": "Identidad del club",
+      "level": 2,
+      "q": "¿Qué club del Ejército del Aire se fusionó con el Athletic Club de Madrid en 1939 para formar el Atlético Aviación?",
+      "options": [
+        "Aviación Nacional",
+        "Real Aviación",
+        "Aviación Española",
+        "Deportivo Militar"
+      ],
+      "answer": 0,
+      "fact": "El Athletic Club de Madrid se fusionó con el Aviación Nacional el 4 de octubre de 1939; el club adoptó el nombre de Club Atlético de Madrid el 1 de enero de 1947."
+    },
+    {
+      "theme": "Identidad del club",
+      "level": 3,
+      "q": "¿En qué año adoptó oficialmente el club el nombre de Club Atlético de Madrid?",
+      "options": [
+        "1939",
+        "1941",
+        "1950",
+        "1947"
+      ],
+      "answer": 3,
+      "fact": "El 1 de enero de 1947 el club pasó a llamarse Club Atlético de Madrid; el escudo perdió las alas y la corona y la camiseta quedó con cuatro rayas rojas y cuatro blancas."
+    },
+    {
+      "theme": "Identidad del club",
+      "level": 3,
+      "q": "¿Qué símbolo de Madrid aparece en la esquina superior izquierda del escudo del Atlético?",
+      "options": [
+        "La fuente de Neptuno",
+        "El Palacio Real",
+        "El oso y el madroño",
+        "La Puerta de Alcalá"
+      ],
+      "answer": 2,
+      "fact": "El oso junto al madroño es el símbolo de Madrid y aparece en el escudo rojiblanco."
+    },
+    {
+      "theme": "Estadio",
+      "level": 1,
+      "q": "¿Cómo se llama actualmente el estadio del Atlético de Madrid?",
+      "options": [
+        "Estadio de La Cartuja",
+        "Riyadh Air Metropolitano",
+        "Estadio Santiago Bernabéu",
+        "Estadio Vicente Calderón"
+      ],
+      "answer": 1,
+      "fact": "El Atlético juega en el Riyadh Air Metropolitano desde el 16 de septiembre de 2017; el acuerdo con Riyadh Air empezó en octubre de 2024."
+    },
+    {
+      "theme": "Estadio",
+      "level": 2,
+      "q": "¿En qué año disputó el Atlético su primer partido en el Metropolitano?",
+      "options": [
+        "2017",
+        "1994",
+        "2007",
+        "2014"
+      ],
+      "answer": 0,
+      "fact": "El estadio reconstruido se inauguró el 16 de septiembre de 2017 con una victoria por 1-0 ante el Málaga en LaLiga; Antoine Griezmann marcó el primer gol."
+    },
+    {
+      "theme": "Estadio",
+      "level": 1,
+      "q": "¿Qué estadio fue la casa del Atlético entre 1966 y 2017?",
+      "options": [
+        "Estadio Metropolitano",
+        "Estadio de La Peineta",
+        "Campo de Vallecas",
+        "Vicente Calderón"
+      ],
+      "answer": 3,
+      "fact": "El Vicente Calderón se inauguró en 1966 como Estadio del Manzanares y recibió su nombre actual en 1971, en honor al presidente Vicente Calderón."
+    },
+    {
+      "theme": "Estadio",
+      "level": 2,
+      "q": "¿Cuál es la capacidad aproximada del Riyadh Air Metropolitano?",
+      "options": [
+        "55.000",
+        "85.000",
+        "70.460",
+        "40.000"
+      ],
+      "answer": 2,
+      "fact": "Tras las obras terminadas en 2023, el estadio tiene capacidad para unos 70.460 espectadores."
+    },
+    {
+      "theme": "Estadio",
+      "level": 2,
+      "q": "¿Qué final acogió el Metropolitano el 1 de junio de 2019?",
+      "options": [
+        "La final del Mundial de Clubes",
+        "La final de la Champions League",
+        "La final de la Europa League",
+        "La final de la Copa del Rey"
+      ],
+      "answer": 1,
+      "fact": "El Liverpool ganó 2-0 al Tottenham Hotspur en la final de la Champions League de 2019 en el Metropolitano."
+    },
+    {
+      "theme": "Estadio",
+      "level": 2,
+      "q": "¿En qué gran torneo fue sede el Vicente Calderón en 1982?",
+      "options": [
+        "La Copa del Mundo de la FIFA",
+        "La Eurocopa de 1984",
+        "Los Juegos Olímpicos de 1992",
+        "El Mundial de 1990"
+      ],
+      "answer": 0,
+      "fact": "El Vicente Calderón fue una de las sedes del Mundial de 1982 en España."
+    },
+    {
+      "theme": "Estadio",
+      "level": 3,
+      "q": "¿Cómo se llamaba el Metropolitano justo antes de que Riyadh Air diera su nombre al estadio en 2024?",
+      "options": [
+        "Wanda Metropolitano",
+        "Estadio de La Peineta",
+        "Estadio Olímpico de Madrid",
+        "Cívitas Metropolitano"
+      ],
+      "answer": 3,
+      "fact": "El estadio fue el Wanda Metropolitano entre 2017 y 2022, el Cívitas Metropolitano entre 2022 y 2024 y el Riyadh Air Metropolitano desde octubre de 2024."
+    },
+    {
+      "theme": "Estadio",
+      "level": 3,
+      "q": "¿Qué apodo tenía el antiguo estadio de atletismo construido en el solar del Metropolitano?",
+      "options": [
+        "El Manzanares",
+        "El Coliseo",
+        "La Peineta",
+        "El Calderón"
+      ],
+      "answer": 2,
+      "fact": "El estadio de atletismo abrió en 1994 con capacidad para 20.000 personas y se conocía como La Peineta antes de reconstruirse como casa del Atlético."
+    },
+    {
+      "theme": "Títulos y trofeos",
+      "level": 1,
+      "q": "¿Cuántos títulos de LaLiga ha ganado el Atlético de Madrid?",
+      "options": [
+        "13",
+        "11",
+        "9",
+        "10"
+      ],
+      "answer": 1,
+      "fact": "El Atlético ha ganado 11 títulos de LaLiga, el primero en 1940 y el último en 2021; solo el Real Madrid y el Barcelona tienen más."
+    },
+    {
+      "theme": "Títulos y trofeos",
+      "level": 1,
+      "q": "¿Cuántas Copas del Rey ha ganado el Atlético de Madrid?",
+      "options": [
+        "10",
+        "8",
+        "9",
+        "12"
+      ],
+      "answer": 0,
+      "fact": "El Atlético ha ganado 10 Copas del Rey, desde la primera en 1960 hasta la décima en 2013."
+    },
+    {
+      "theme": "Títulos y trofeos",
+      "level": 1,
+      "q": "¿Cuántas Europa League ha ganado el Atlético de Madrid?",
+      "options": [
+        "1",
+        "2",
+        "4",
+        "3"
+      ],
+      "answer": 3,
+      "fact": "El Atlético ganó la Europa League en 2010, 2012 y 2018."
+    },
+    {
+      "theme": "Títulos y trofeos",
+      "level": 2,
+      "q": "¿En qué año ganó el Atlético su primer título de LaLiga?",
+      "options": [
+        "1946",
+        "1950",
+        "1940",
+        "1936"
+      ],
+      "answer": 2,
+      "fact": "El Atlético (como Atlético Aviación) ganó LaLiga 1939-40 en la última jornada y la revalidó en 1940-41."
+    },
+    {
+      "theme": "Títulos y trofeos",
+      "level": 2,
+      "q": "¿Cuántas Supercopas de Europa ha ganado el Atlético de Madrid?",
+      "options": [
+        "4",
+        "3",
+        "1",
+        "2"
+      ],
+      "answer": 1,
+      "fact": "El Atlético ganó la Supercopa de Europa en 2010 ante el Inter, en 2012 ante el Chelsea y en 2018 ante el Real Madrid."
+    },
+    {
+      "theme": "Títulos y trofeos",
+      "level": 2,
+      "q": "¿En qué año ganó el Atlético su último título de LaLiga?",
+      "options": [
+        "2021",
+        "2014",
+        "2018",
+        "2023"
+      ],
+      "answer": 0,
+      "fact": "El Atlético ganó LaLiga 2020-21 con una victoria por 2-1 en Valladolid en la última jornada, el 22 de mayo de 2021."
+    },
+    {
+      "theme": "Títulos y trofeos",
+      "level": 2,
+      "q": "¿Qué trofeo europeo ganó el Atlético en 1962 al vencer a la Fiorentina en un desempate?",
+      "options": [
+        "La Copa de Europa",
+        "La Copa de la UEFA",
+        "La Copa Intertoto",
+        "La Recopa de Europa"
+      ],
+      "answer": 3,
+      "fact": "La final de la Recopa de 1962 terminó 1-1 en Glasgow; el Atlético ganó el desempate por 3-0 en Stuttgart y logró su primer título europeo."
+    },
+    {
+      "theme": "Títulos y trofeos",
+      "level": 3,
+      "q": "¿Cuántas Copas Intercontinentales ha ganado el Atlético de Madrid?",
+      "options": [
+        "2",
+        "3",
+        "1",
+        "0"
+      ],
+      "answer": 2,
+      "fact": "El Atlético ganó la Copa Intercontinental de 1974 ante el Independiente (0-1 y 2-0) en marzo y abril de 1975."
+    },
+    {
+      "theme": "Títulos y trofeos",
+      "level": 3,
+      "q": "¿En qué temporada logró el Atlético su primer doblete de LaLiga y Copa del Rey?",
+      "options": [
+        "1973-74",
+        "1995-96",
+        "1985-86",
+        "2013-14"
+      ],
+      "answer": 1,
+      "fact": "Con Radomir Antić en el banquillo, el Atlético ganó 1-0 al Barcelona en la final de Copa y se proclamó campeón de LaLiga al vencer 2-0 al Albacete en la última jornada."
+    },
+    {
+      "theme": "Títulos y trofeos",
+      "level": 3,
+      "q": "¿Qué club eliminó al Atlético en los penaltis en la final de la Copa del Rey de 2026?",
+      "options": [
+        "La Real Sociedad",
+        "El Athletic Club",
+        "El Barcelona",
+        "El Real Madrid"
+      ],
+      "answer": 0,
+      "fact": "La final de Sevilla terminó 2-2 tras la prórroga y la Real Sociedad ganó la tanda de penaltis por 4-3 el 18 de abril de 2026."
+    },
+    {
+      "theme": "Noches europeas",
+      "level": 1,
+      "q": "¿En qué competición llegó el Atlético a la final en 2014 y en 2016?",
+      "options": [
+        "La Europa League",
+        "La Recopa de Europa",
+        "La Copa Intertoto",
+        "La Champions League"
+      ],
+      "answer": 3,
+      "fact": "El Atlético perdió las dos finales de la Champions League ante el Real Madrid: 1-4 en la prórroga en Lisboa en 2014 y en los penaltis en Milán en 2016."
+    },
+    {
+      "theme": "Noches europeas",
+      "level": 1,
+      "q": "¿Qué club venció al Atlético en la final de la Champions League de 2014?",
+      "options": [
+        "El Bayern de Múnich",
+        "El Chelsea",
+        "El Real Madrid",
+        "El Barcelona"
+      ],
+      "answer": 2,
+      "fact": "El Real Madrid ganó 4-1 en la prórroga en Lisboa el 24 de mayo de 2014; Diego Godín había adelantado al Atlético."
+    },
+    {
+      "theme": "Noches europeas",
+      "level": 2,
+      "q": "¿A qué club francés venció el Atlético por 3-0 en la final de la Europa League de 2018?",
+      "options": [
+        "Al Paris Saint-Germain",
+        "Al Olympique de Marsella",
+        "Al Olympique de Lyon",
+        "Al Mónaco"
+      ],
+      "answer": 1,
+      "fact": "Antoine Griezmann marcó dos goles y Gabi uno en la victoria del Atlético en Lyon el 16 de mayo de 2018."
+    },
+    {
+      "theme": "Noches europeas",
+      "level": 2,
+      "q": "¿A qué club inglés venció el Atlético por 2-1 en la prórroga en la final de la Europa League de 2010?",
+      "options": [
+        "Al Fulham",
+        "Al Liverpool",
+        "Al Chelsea",
+        "Al Middlesbrough"
+      ],
+      "answer": 0,
+      "fact": "Diego Forlán marcó los dos goles, el segundo en el minuto 116, en Hamburgo el 12 de mayo de 2010."
+    },
+    {
+      "theme": "Noches europeas",
+      "level": 2,
+      "q": "¿A qué club español venció el Atlético por 3-0 en la final de la Europa League de 2012?",
+      "options": [
+        "Al Valencia",
+        "Al Sevilla",
+        "A la Real Sociedad",
+        "Al Athletic Club"
+      ],
+      "answer": 3,
+      "fact": "Radamel Falcao marcó dos goles y Diego Ribas uno en Bucarest el 9 de mayo de 2012, en la primera temporada de Diego Simeone como entrenador."
+    },
+    {
+      "theme": "Noches europeas",
+      "level": 3,
+      "q": "¿A qué club inglés venció el Atlético por 3-1 en Stamford Bridge en la semifinal de la Champions League de 2014?",
+      "options": [
+        "Al Manchester City",
+        "Al Liverpool",
+        "Al Chelsea",
+        "Al Arsenal"
+      ],
+      "answer": 2,
+      "fact": "El Atlético ganó 3-1 la vuelta el 30 de abril de 2014 tras el 0-0 de Madrid y se clasificó para la final."
+    },
+    {
+      "theme": "Noches europeas",
+      "level": 3,
+      "q": "¿A qué club inglés venció el Atlético por 3-2 en la prórroga en Anfield en marzo de 2020?",
+      "options": [
+        "Al Tottenham Hotspur",
+        "Al Liverpool",
+        "Al Manchester United",
+        "Al Arsenal"
+      ],
+      "answer": 1,
+      "fact": "Marcos Llorente salió del banquillo y marcó dos goles, y Álvaro Morata añadió el tercero al final para dar el pase al Atlético (4-2 en el global)."
+    },
+    {
+      "theme": "Noches europeas",
+      "level": 3,
+      "q": "¿Qué club eliminó al Atlético en las semifinales de la Champions League de 2025-26?",
+      "options": [
+        "El Arsenal",
+        "El Real Madrid",
+        "El Liverpool",
+        "El Paris Saint-Germain"
+      ],
+      "answer": 0,
+      "fact": "La eliminatoria terminó 1-1 en Madrid y el Arsenal ganó 1-0 en Londres para pasar por 2-1 en el global."
+    },
+    {
+      "theme": "Noches europeas",
+      "level": 3,
+      "q": "¿A qué club eliminó el Atlético por la regla del gol fuera de casa en las semifinales de la Champions League de 2016?",
+      "options": [
+        "Al Barcelona",
+        "Al Real Madrid",
+        "Al Manchester City",
+        "Al Bayern de Múnich"
+      ],
+      "answer": 3,
+      "fact": "El Atlético ganó 1-0 en casa y perdió 2-1 en Múnich; el 2-2 en el global le dio el pase por los goles fuera de casa."
+    },
+    {
+      "theme": "Leyendas",
+      "level": 1,
+      "q": "¿Quién es el máximo goleador histórico del Atlético de Madrid?",
+      "options": [
+        "Diego Forlán",
+        "Fernando Torres",
+        "Antoine Griezmann",
+        "Luis Aragonés"
+      ],
+      "answer": 2,
+      "fact": "Griezmann marcó 212 goles en 501 partidos en sus dos etapas y se fue al Orlando City en mayo de 2026, por delante de los 173 de Luis Aragonés."
+    },
+    {
+      "theme": "Leyendas",
+      "level": 1,
+      "q": "¿Quién es el capitán y el jugador con más partidos en la historia del Atlético de Madrid?",
+      "options": [
+        "Fernando Torres",
+        "Koke",
+        "Adelardo Rodríguez",
+        "Jan Oblak"
+      ],
+      "answer": 1,
+      "fact": "Koke alcanzó los 750 partidos con el Atlético en noviembre de 2026, todos con el club en el que se formó."
+    },
+    {
+      "theme": "Leyendas",
+      "level": 2,
+      "q": "¿Qué «Sabio de Hortaleza» marcó 173 goles con el Atlético y después llevó a España al título de la Eurocopa 2008?",
+      "options": [
+        "Luis Aragonés",
+        "Fernando Torres",
+        "José Antonio Reyes",
+        "Joaquín Peiró"
+      ],
+      "answer": 0,
+      "fact": "Luis Aragonés jugó 370 partidos con el Atlético entre 1964 y 1974; también entrenó al club en varias etapas y a España entre 2004 y 2008."
+    },
+    {
+      "theme": "Leyendas",
+      "level": 2,
+      "q": "¿Qué portero del Atlético tiene el récord de seis Trofeos Zamora?",
+      "options": [
+        "Thibaut Courtois",
+        "Abel Resino",
+        "José Francisco Molina",
+        "Jan Oblak"
+      ],
+      "answer": 3,
+      "fact": "Oblak ganó el Trofeo Zamora en 2015-16, 2016-17, 2017-18, 2018-19, 2020-21 y 2024-25, más que cualquier otro portero de LaLiga."
+    },
+    {
+      "theme": "Leyendas",
+      "level": 2,
+      "q": "¿Qué delantero uruguayo marcó dos goles en la final de la Europa League de 2010 y ganó el Balón de Oro del Mundial de 2010?",
+      "options": [
+        "Diego Godín",
+        "Edinson Cavani",
+        "Diego Forlán",
+        "Luis Suárez"
+      ],
+      "answer": 2,
+      "fact": "Forlán ganó el Pichichi y la Bota de Oro europea en 2008-09 y fue elegido mejor jugador del Mundial de 2010."
+    },
+    {
+      "theme": "Leyendas",
+      "level": 3,
+      "q": "¿Quién marcó el gol de la victoria del Atlético en la prórroga de la final de la Copa del Rey de 1996 ante el Barcelona?",
+      "options": [
+        "José Caminero",
+        "Milinko Pantić",
+        "Kiko",
+        "Lyuboslav Penev"
+      ],
+      "answer": 1,
+      "fact": "Pantić marcó en el minuto 102 en La Romareda para el 1-0 del Atlético; fue el máximo goleador de aquella Copa con siete goles."
+    },
+    {
+      "theme": "Leyendas",
+      "level": 3,
+      "q": "¿Qué delantero del Atlético marcó un triplete en la victoria por 4-1 ante el Chelsea en la Supercopa de Europa de 2012?",
+      "options": [
+        "Radamel Falcao",
+        "Diego Costa",
+        "Sergio Agüero",
+        "Diego Forlán"
+      ],
+      "answer": 0,
+      "fact": "Falcao marcó tres goles en la primera mitad en Mónaco el 31 de agosto de 2012; Miranda hizo el cuarto."
+    },
+    {
+      "theme": "Entrenadores",
+      "level": 1,
+      "q": "¿Qué argentino es el entrenador del Atlético de Madrid desde diciembre de 2011?",
+      "options": [
+        "Marcelo Bielsa",
+        "Mauricio Pochettino",
+        "Jorge Sampaoli",
+        "Diego Simeone"
+      ],
+      "answer": 3,
+      "fact": "Simeone ha ganado ocho títulos con el Atlético, entre ellos LaLiga en 2014 y 2021, y llegó a los 800 partidos al frente del equipo en mayo de 2026."
+    },
+    {
+      "theme": "Entrenadores",
+      "level": 2,
+      "q": "¿Quién entrenó al Atlético en el doblete de LaLiga y Copa del Rey de 1995-96?",
+      "options": [
+        "Javier Irureta",
+        "Vicente del Bosque",
+        "Radomir Antić",
+        "Luis Aragonés"
+      ],
+      "answer": 2,
+      "fact": "Radomir Antić llevó al Atlético a su primer doblete en 1995-96; el club llevaba 19 años sin ganar la liga."
+    },
+    {
+      "theme": "Entrenadores",
+      "level": 2,
+      "q": "¿Quién era el entrenador del Atlético cuando ganó la Europa League de 2010?",
+      "options": [
+        "Unai Emery",
+        "Quique Sánchez Flores",
+        "Abel Resino",
+        "Javier Aguirre"
+      ],
+      "answer": 1,
+      "fact": "Quique Sánchez Flores llegó en octubre de 2009 y ganó la Europa League en mayo de 2010 y la Supercopa de Europa tres meses después."
+    },
+    {
+      "theme": "Entrenadores",
+      "level": 3,
+      "q": "¿Qué entrenador ganó la Copa Intercontinental de 1974 con el Atlético y la Eurocopa de 2008 con España?",
+      "options": [
+        "Luis Aragonés",
+        "José Villalonga",
+        "Miguel Muñoz",
+        "Vicente del Bosque"
+      ],
+      "answer": 0,
+      "fact": "Luis Aragonés entrenó al Atlético en cuatro etapas; la Copa Intercontinental de 1974 se disputó en marzo y abril de 1975."
+    },
+    {
+      "theme": "Entrenadores",
+      "level": 3,
+      "q": "¿Qué antiguo portero, que da nombre al premio al mejor portero de LaLiga, entrenó al Atlético en su primer título de liga en 1940?",
+      "options": [
+        "Fernando Tabales",
+        "Miguel Reina",
+        "Abel Resino",
+        "Ricardo Zamora"
+      ],
+      "answer": 3,
+      "fact": "Ricardo Zamora entrenó al Atlético Aviación en los títulos de LaLiga de 1939-40 y 1940-41."
+    },
+    {
+      "theme": "Cultura del club",
+      "level": 1,
+      "q": "¿Qué club es el principal rival del Atlético en el derbi de Madrid?",
+      "options": [
+        "El Getafe",
+        "El Leganés",
+        "El Real Madrid",
+        "El Rayo Vallecano"
+      ],
+      "answer": 2,
+      "fact": "El Atlético y el Real Madrid disputan el derbi madrileño; se enfrentaron en las finales de la Champions League de 2014 y 2016."
+    },
+    {
+      "theme": "Cultura del club",
+      "level": 1,
+      "q": "¿De qué color son los pantalones tradicionales del Atlético de Madrid?",
+      "options": [
+        "Rojo",
+        "Azul marino",
+        "Blanco",
+        "Negro"
+      ],
+      "answer": 1,
+      "fact": "La camiseta de rayas rojas y blancas se lleva con pantalón azul marino y medias azules."
+    },
+    {
+      "theme": "Cultura del club",
+      "level": 2,
+      "q": "¿Quién era el presidente del Atlético durante el doblete de 1995-96?",
+      "options": [
+        "Jesús Gil",
+        "Enrique Cerezo",
+        "Vicente Calderón",
+        "Ramón Mendoza"
+      ],
+      "answer": 0,
+      "fact": "Jesús Gil fue presidente entre 1987 y 2003; Enrique Cerezo es presidente desde 2003."
+    },
+    {
+      "theme": "Cultura del club",
+      "level": 3,
+      "q": "¿Qué presidente del Atlético dio nombre al antiguo estadio del club?",
+      "options": [
+        "Jesús Gil",
+        "Enrique Cerezo",
+        "Luis Aragonés",
+        "Vicente Calderón"
+      ],
+      "answer": 3,
+      "fact": "Vicente Calderón fue presidente del club entre 1964 y 1980 y entre 1982 y 1987; el estadio recibió su nombre en 1971."
+    },
+    {
+      "theme": "Historia",
+      "level": 2,
+      "q": "¿En qué año ganó el Atlético su primera Copa del Rey?",
+      "options": [
+        "1950",
+        "1965",
+        "1960",
+        "1935"
+      ],
+      "answer": 2,
+      "fact": "El Atlético ganó 3-1 al Real Madrid en el Santiago Bernabéu el 26 de junio de 1960 para conquistar su primera Copa del Rey."
+    },
+    {
+      "theme": "Historia",
+      "level": 3,
+      "q": "¿Quién marcó el gol de la victoria del Atlético en la final de la Copa del Rey de 2013 ante el Real Madrid?",
+      "options": [
+        "Koke",
+        "Miranda",
+        "Diego Godín",
+        "Gabi"
+      ],
+      "answer": 1,
+      "fact": "Miranda marcó de cabeza en la prórroga en el 2-1 del Atlético al Real Madrid en el Bernabéu; Diego Costa había marcado el empate."
+    },
+    {
+      "theme": "Historia",
+      "level": 3,
+      "q": "¿En qué año volvió el Atlético a LaLiga como campeón de la Segunda División con Luis Aragonés?",
+      "options": [
+        "2002",
+        "1999",
+        "2000",
+        "2004"
+      ],
+      "answer": 0,
+      "fact": "El Atlético descendió en mayo de 2000 y ganó la Segunda División en 2001-02 con Luis Aragonés para volver a la máxima categoría."
+    }
+  ]
+}

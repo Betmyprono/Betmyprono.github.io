@@ -1,0 +1,151 @@
+/* Three Lions Quiz — hub page tabs, share button and deep links. */
+(function () {
+  "use strict";
+
+  const LANG = document.documentElement.lang === "es" ? "es" : "en";
+  const L = (en, es) => (LANG === "es" ? es : en);
+  const HOME_PATH = LANG === "es" ? "/es/" : "/";
+  const tabs = Array.from(document.querySelectorAll("[data-hub-tab]"));
+  const panels = Array.from(document.querySelectorAll("[data-hub-panel]"));
+  if (!tabs.length || !panels.length) return;
+
+  function activate(id, { focus = false } = {}) {
+    tabs.forEach((tab) => {
+      const active = tab.getAttribute("data-hub-tab") === id;
+      tab.classList.toggle("is-active", active);
+      tab.setAttribute("aria-selected", active ? "true" : "false");
+      tab.tabIndex = active ? 0 : -1;
+      if (active && focus) tab.focus();
+    });
+    panels.forEach((panel) => {
+      panel.hidden = panel.getAttribute("data-hub-panel") !== id;
+    });
+  }
+
+  tabs.forEach((tab, index) => {
+    tab.addEventListener("click", () => activate(tab.getAttribute("data-hub-tab")));
+    tab.addEventListener("keydown", (event) => {
+      let nextIndex = null;
+      if (event.key === "ArrowRight" || event.key === "ArrowDown") nextIndex = (index + 1) % tabs.length;
+      else if (event.key === "ArrowLeft" || event.key === "ArrowUp") nextIndex = (index - 1 + tabs.length) % tabs.length;
+      else if (event.key === "Home") nextIndex = 0;
+      else if (event.key === "End") nextIndex = tabs.length - 1;
+      if (nextIndex === null) return;
+      event.preventDefault();
+      activate(tabs[nextIndex].getAttribute("data-hub-tab"), { focus: true });
+    });
+  });
+
+  /* Country tabs inside the Europe panel. */
+  const countryTabs = Array.from(document.querySelectorAll("[data-hub-country]"));
+  const countryPanels = Array.from(document.querySelectorAll("[data-hub-country-panel]"));
+
+  function activateCountry(id, { focus = false } = {}) {
+    countryTabs.forEach((tab) => {
+      const active = tab.getAttribute("data-hub-country") === id;
+      tab.classList.toggle("is-active", active);
+      tab.setAttribute("aria-selected", active ? "true" : "false");
+      tab.tabIndex = active ? 0 : -1;
+      if (active && focus) tab.focus();
+    });
+    countryPanels.forEach((panel) => {
+      panel.hidden = panel.getAttribute("data-hub-country-panel") !== id;
+    });
+  }
+
+  countryTabs.forEach((tab, index) => {
+    tab.addEventListener("click", () => activateCountry(tab.getAttribute("data-hub-country")));
+    tab.addEventListener("keydown", (event) => {
+      let nextIndex = null;
+      if (event.key === "ArrowRight" || event.key === "ArrowDown") nextIndex = (index + 1) % countryTabs.length;
+      else if (event.key === "ArrowLeft" || event.key === "ArrowUp") nextIndex = (index - 1 + countryTabs.length) % countryTabs.length;
+      else if (event.key === "Home") nextIndex = 0;
+      else if (event.key === "End") nextIndex = countryTabs.length - 1;
+      if (nextIndex === null) return;
+      event.preventDefault();
+      activateCountry(countryTabs[nextIndex].getAttribute("data-hub-country"), { focus: true });
+    });
+  });
+
+  /* Deep link: /#card-arsenal should open the right tab (and country) and scroll to the card. */
+  function openHashTarget() {
+    const id = decodeURIComponent(window.location.hash.replace(/^#/, ""));
+    if (!id) return;
+    const target = document.getElementById(id);
+    if (!target) return;
+    const panel = target.closest("[data-hub-panel]");
+    if (panel) {
+      activate(panel.getAttribute("data-hub-panel"));
+      const country = target.closest("[data-hub-country-panel]");
+      if (country) activateCountry(country.getAttribute("data-hub-country-panel"));
+      if (id.startsWith("card-")) {
+        window.setTimeout(() => target.scrollIntoView({ behavior: "smooth", block: "start" }), 60);
+      }
+    }
+  }
+  window.addEventListener("hashchange", openHashTarget);
+  openHashTarget();
+
+  /* WhatsApp share link: always point at the address of the current language. */
+  const whatsappBtn = document.getElementById("share-whatsapp");
+  if (whatsappBtn) {
+    const siteUrl = window.location.origin + HOME_PATH;
+    const text = L(
+      `Three Lions Quiz — 71 free football quizzes. Pick your badge and prove your football knowledge: ${siteUrl}`,
+      `Three Lions Quiz — 71 quizzes de fútbol gratis. Elige tu escudo y demuestra lo que sabes de fútbol: ${siteUrl}`,
+    );
+    whatsappBtn.href = `https://wa.me/?text=${encodeURIComponent(text)}`;
+  }
+
+  /* Share button: native share sheet when available, otherwise copy the link. */
+  const shareBtn = document.getElementById("share-site");
+  if (!shareBtn) return;
+
+  function fallbackCopy(text) {
+    const area = document.createElement("textarea");
+    area.value = text;
+    area.setAttribute("readonly", "");
+    area.style.position = "fixed";
+    area.style.opacity = "0";
+    document.body.appendChild(area);
+    area.select();
+    let ok = false;
+    try {
+      ok = document.execCommand("copy");
+    } catch (error) {
+      ok = false;
+    }
+    area.remove();
+    return ok;
+  }
+
+  shareBtn.addEventListener("click", async () => {
+    const url = window.location.origin + window.location.pathname;
+    const original = shareBtn.textContent;
+    let message = L("Link copied!", "¡Enlace copiado!");
+    try {
+      if (navigator.share) {
+        await navigator.share({
+          title: "Three Lions Quiz",
+          text: L(
+            "Seventy-one football quizzes. Pick your badge and prove you know your football.",
+            "Setenta y un quizzes de fútbol. Elige tu escudo y demuestra lo que sabes de fútbol.",
+          ),
+          url,
+        });
+        message = L("Thanks for sharing!", "¡Gracias por compartir!");
+      } else if (navigator.clipboard && navigator.clipboard.writeText) {
+        await navigator.clipboard.writeText(url);
+      } else if (!fallbackCopy(url)) {
+        message = L("Copy failed", "No se pudo copiar");
+      }
+    } catch (error) {
+      if (error && error.name === "AbortError") return;
+      message = fallbackCopy(url) ? L("Link copied!", "¡Enlace copiado!") : L("Copy failed", "No se pudo copiar");
+    }
+    shareBtn.textContent = message;
+    window.setTimeout(() => {
+      shareBtn.textContent = original;
+    }, 1800);
+  });
+})();

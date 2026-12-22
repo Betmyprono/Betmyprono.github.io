@@ -1,0 +1,694 @@
+{
+  "id": "wolves",
+  "questions": [
+    {
+      "theme": "Club Identity",
+      "level": 1,
+      "q": "Which stadium is Wolverhampton Wanderers' home ground?",
+      "options": [
+        "Molineux Stadium",
+        "Villa Park",
+        "The Hawthorns",
+        "Ricoh Arena"
+      ],
+      "answer": 0,
+      "fact": "Wolves have played at Molineux since 1889. The ground is named after the Molineux family, who owned the land, and holds about 31,750 fans today."
+    },
+    {
+      "theme": "Club Identity",
+      "level": 1,
+      "q": "Which of these is Wolverhampton Wanderers' well-known nickname?",
+      "options": [
+        "The Baggies",
+        "Wolves",
+        "The Bluebirds",
+        "The Foxes"
+      ],
+      "answer": 1,
+      "fact": "The club is universally known as Wolves, short for Wolverhampton Wanderers. The team is also called the Old Gold after its traditional colours."
+    },
+    {
+      "theme": "Club Identity",
+      "level": 1,
+      "q": "What are Wolverhampton Wanderers' traditional home colours?",
+      "options": [
+        "Red and white",
+        "Claret and blue",
+        "Old gold and black",
+        "Blue and white"
+      ],
+      "answer": 2,
+      "fact": "Wolves play in old gold shirts with black shorts. The distinctive gold shade gives the club its other nickname, the Old Gold."
+    },
+    {
+      "theme": "Origins",
+      "level": 1,
+      "q": "In which year was Wolverhampton Wanderers founded?",
+      "options": [
+        "1877",
+        "1888",
+        "1863",
+        "1901"
+      ],
+      "answer": 0,
+      "fact": "The club was founded in 1877 as St Luke's. It took the name Wolverhampton Wanderers in 1879 after linking up with the Wanderers Cricket Club."
+    },
+    {
+      "theme": "Club Identity",
+      "level": 1,
+      "q": "In which English city do Wolverhampton Wanderers play?",
+      "options": [
+        "Birmingham",
+        "Wolverhampton",
+        "Leicester",
+        "Coventry"
+      ],
+      "answer": 1,
+      "fact": "Wolves are based in Wolverhampton in the West Midlands, at the heart of the Black Country. Their stadium sits close to the city centre."
+    },
+    {
+      "theme": "Cup Glory",
+      "level": 1,
+      "q": "How many FA Cups have Wolverhampton Wanderers won?",
+      "options": [
+        "1",
+        "2",
+        "4",
+        "6"
+      ],
+      "answer": 2,
+      "fact": "Wolves have won the FA Cup four times: in 1893, 1908, 1949 and 1960. The 1949 and 1960 triumphs came during the club's golden era after the Second World War."
+    },
+    {
+      "theme": "Legends",
+      "level": 1,
+      "q": "Who is Wolverhampton Wanderers' all-time record goalscorer?",
+      "options": [
+        "John Richards",
+        "Derek Dougan",
+        "Kenny Hibbitt",
+        "Steve Bull"
+      ],
+      "answer": 3,
+      "fact": "Steve Bull scored 306 goals in 561 appearances for Wolves between 1986 and 1999. He joined from local rivals West Bromwich Albion and became a club legend."
+    },
+    {
+      "theme": "Fans & Rivalry",
+      "level": 1,
+      "q": "What is the name of Wolves' fierce local derby against West Bromwich Albion?",
+      "options": [
+        "Black Country derby",
+        "Second City derby",
+        "Merseyside derby",
+        "East Midlands derby"
+      ],
+      "answer": 0,
+      "fact": "Wolves and West Bromwich Albion both come from the Black Country, so their meetings are called the Black Country derby. The rivalry dates back to the 19th century."
+    },
+    {
+      "theme": "Origins",
+      "level": 2,
+      "q": "In which year were Wolves founder members of the Football League?",
+      "options": [
+        "1888",
+        "1892",
+        "1877",
+        "1901"
+      ],
+      "answer": 0,
+      "fact": "Wolves were one of the 12 founder members of the Football League in 1888, the world's first professional league. They have been members of all four professional English divisions since."
+    },
+    {
+      "theme": "Cup Glory",
+      "level": 2,
+      "q": "Which club did Wolves beat 1-0 in the 1893 FA Cup final to win their first major trophy?",
+      "options": [
+        "Newcastle United",
+        "Leicester City",
+        "Everton",
+        "Blackburn Rovers"
+      ],
+      "answer": 2,
+      "fact": "Wolves beat Everton 1-0 at Fallowfield in Manchester in 1893 to lift the FA Cup for the first time. It was the club's first major honour."
+    },
+    {
+      "theme": "Cup Glory",
+      "level": 2,
+      "q": "Which team did Wolves beat 3-1 in the 1949 FA Cup final at Wembley?",
+      "options": [
+        "Blackburn Rovers",
+        "Leicester City",
+        "Newcastle United",
+        "Portsmouth"
+      ],
+      "answer": 1,
+      "fact": "Wolves won the 1949 FA Cup final 3-1 against Leicester City at Wembley. It was the club's third FA Cup triumph and their first since 1908."
+    },
+    {
+      "theme": "Legends",
+      "level": 2,
+      "q": "Which manager led Wolves to three First Division titles in the 1950s?",
+      "options": [
+        "Bill McGarry",
+        "Graham Turner",
+        "Stan Cullis",
+        "Jack Addenbrooke"
+      ],
+      "answer": 2,
+      "fact": "Stan Cullis managed Wolves from 1948 to 1964. He led the club to the First Division title in 1953-54, 1957-58 and 1958-59, plus the FA Cup in 1949 and 1960."
+    },
+    {
+      "theme": "Legends",
+      "level": 2,
+      "q": "Which Wolves and England captain became the first footballer to win 100 international caps?",
+      "options": [
+        "Billy Wright",
+        "Ron Flowers",
+        "Bert Williams",
+        "Johnny Hancocks"
+      ],
+      "answer": 0,
+      "fact": "Billy Wright won his 100th England cap against Scotland in April 1959. He finished with 105 caps, captaining his country 90 times, and made 541 appearances for Wolves."
+    },
+    {
+      "theme": "European Nights",
+      "level": 2,
+      "q": "Which Hungarian club did Wolves beat 3-2 under the Molineux floodlights in December 1954?",
+      "options": [
+        "Ferencváros",
+        "Budapest Honvéd",
+        "Újpest",
+        "MTK Budapest"
+      ],
+      "answer": 1,
+      "fact": "Wolves came from 2-0 down to beat Budapest Honvéd 3-2 at Molineux in a famous floodlit friendly. Honvéd included Hungarian stars such as Ferenc Puskás and Sándor Kocsis, and the match helped inspire the European Cup."
+    },
+    {
+      "theme": "Cup Glory",
+      "level": 2,
+      "q": "Which Wolves player scored twice in the 1960 FA Cup final win over Blackburn Rovers?",
+      "options": [
+        "Peter Broadbent",
+        "Johnny Hancocks",
+        "Norman Deeley",
+        "Derek Dougan"
+      ],
+      "answer": 2,
+      "fact": "Wolves beat Blackburn Rovers 3-0 at Wembley in 1960, with Norman Deeley scoring in the 67th and 88th minutes after an own goal had opened the scoring. It was Wolves' fourth FA Cup win."
+    },
+    {
+      "theme": "European Nights",
+      "level": 2,
+      "q": "Which English club beat Wolves 3-2 on aggregate in the 1972 UEFA Cup final?",
+      "options": [
+        "Arsenal",
+        "Manchester City",
+        "Liverpool",
+        "Tottenham Hotspur"
+      ],
+      "answer": 3,
+      "fact": "Wolves reached the first ever UEFA Cup final in 1972 but lost 3-2 on aggregate to Tottenham Hotspur. Spurs won the first leg 2-1 at Molineux and drew 1-1 in the second leg at White Hart Lane."
+    },
+    {
+      "theme": "Golden Era",
+      "level": 3,
+      "q": "In which season did Wolves win the First Division title for the first time?",
+      "options": [
+        "1953-54",
+        "1949-50",
+        "1957-58",
+        "1958-59"
+      ],
+      "answer": 0,
+      "fact": "Wolves won their first First Division championship in 1953-54 under Stan Cullis. They added further titles in 1957-58 and 1958-59 and were runners-up five times in the same era."
+    },
+    {
+      "theme": "Records",
+      "level": 3,
+      "q": "Who holds the record for the most appearances for Wolverhampton Wanderers?",
+      "options": [
+        "Billy Wright",
+        "Kenny Hibbitt",
+        "Steve Bull",
+        "Derek Parkin"
+      ],
+      "answer": 3,
+      "fact": "Derek Parkin made 609 appearances for Wolves between 1968 and 1982. Kenny Hibbitt is next on 574, followed by Steve Bull on 561 and Billy Wright on 541."
+    },
+    {
+      "theme": "Cup Glory",
+      "level": 3,
+      "q": "Who scored Wolves' 85th-minute winner against Manchester City in the 1974 League Cup final?",
+      "options": [
+        "Kenny Hibbitt",
+        "John Richards",
+        "Derek Dougan",
+        "David Wagstaffe"
+      ],
+      "answer": 1,
+      "fact": "John Richards scored the decisive goal in the 85th minute as Wolves beat Manchester City 2-1 at Wembley. Kenny Hibbitt had opened the scoring before Colin Bell equalised for City."
+    },
+    {
+      "theme": "Cup Glory",
+      "level": 3,
+      "q": "Which player scored Wolves' only goal in the 1980 League Cup final against Nottingham Forest?",
+      "options": [
+        "John Richards",
+        "Kenny Hibbitt",
+        "Andy Gray",
+        "Derek Dougan"
+      ],
+      "answer": 2,
+      "fact": "Andy Gray scored in the 67th minute as Wolves beat Nottingham Forest 1-0 at Wembley in the 1980 League Cup final. It gave Wolves their second League Cup, after their 1974 win."
+    },
+    {
+      "theme": "Modern Era",
+      "level": 3,
+      "q": "How many points did Wolves collect to win the Championship title in 2017-18?",
+      "options": [
+        "87",
+        "91",
+        "103",
+        "99"
+      ],
+      "answer": 3,
+      "fact": "Wolves won the 2017-18 Championship title with 99 points, finishing nine points clear of second-placed Cardiff City. They sealed promotion with four games to spare."
+    },
+    {
+      "theme": "Modern Era",
+      "level": 3,
+      "q": "Who was Wolves' head coach when they won the Championship title in 2017-18?",
+      "options": [
+        "Bruno Lage",
+        "Nuno Espírito Santo",
+        "Julen Lopetegui",
+        "Vítor Pereira"
+      ],
+      "answer": 1,
+      "fact": "Nuno Espírito Santo took charge in May 2017 and led Wolves to the Championship title with 99 points in his first season. He then guided them to seventh place in the Premier League in 2018-19."
+    },
+    {
+      "theme": "European Nights",
+      "level": 3,
+      "q": "Which Spanish club knocked Wolves out of the Europa League in the 2019-20 quarter-finals?",
+      "options": [
+        "Valencia",
+        "Real Betis",
+        "Villarreal",
+        "Sevilla"
+      ],
+      "answer": 3,
+      "fact": "Sevilla beat Wolves 1-0 in a one-off quarter-final in Duisburg in August 2020. Sevilla went on to win the competition, while Wolves' run included a last-16 win over Olympiacos."
+    },
+    {
+      "theme": "Records",
+      "level": 3,
+      "q": "In which season did Wolves win the League One title with a club-record 103 points?",
+      "options": [
+        "2008-09",
+        "2011-12",
+        "2014-15",
+        "2013-14"
+      ],
+      "answer": 3,
+      "fact": "Wolves won League One in 2013-14 under Kenny Jackett with 103 points, a club record. It came after back-to-back relegations had taken the club down to the third tier."
+    },
+    {
+      "theme": "Legends",
+      "level": 1,
+      "q": "Which Wolves striker played for England at the 1990 World Cup?",
+      "options": [
+        "Steve Bull",
+        "John Richards",
+        "Andy Gray",
+        "Kenny Hibbitt"
+      ],
+      "answer": 0,
+      "fact": "Steve Bull was called up by England in 1989 while playing in the Second Division for Wolves. He went to the 1990 World Cup and scored four goals in 13 caps."
+    },
+    {
+      "theme": "Cup Glory",
+      "level": 1,
+      "q": "How many League Cups have Wolverhampton Wanderers won?",
+      "options": [
+        "None",
+        "One",
+        "Two",
+        "Three"
+      ],
+      "answer": 2,
+      "fact": "Wolves won the League Cup in 1974 and 1980, both times at Wembley. It is the club's most recent major trophy."
+    },
+    {
+      "theme": "Modern Era",
+      "level": 1,
+      "q": "Which country is Fosun, the company that bought Wolves in 2016, from?",
+      "options": [
+        "China",
+        "United States",
+        "United Arab Emirates",
+        "India"
+      ],
+      "answer": 0,
+      "fact": "Fosun International is a Chinese conglomerate. It bought Wolves in July 2016 and the club returned to the Premier League under its ownership."
+    },
+    {
+      "theme": "Club Identity",
+      "level": 1,
+      "q": "What is Wolves' motto, shown on the club crest?",
+      "options": [
+        "Keep right on",
+        "Out of darkness cometh light",
+        "Fortune favours the brave",
+        "Audere est facere"
+      ],
+      "answer": 1,
+      "fact": "The motto 'Out of darkness cometh light' appears on the Wolves crest. It is linked to the city's Latin motto and the club's old gold and black colours."
+    },
+    {
+      "theme": "Legends",
+      "level": 1,
+      "q": "Which Wolves goalkeeper played for England in the 1950s?",
+      "options": [
+        "Bert Williams",
+        "Ron Flowers",
+        "Bill Slater",
+        "Billy Wright"
+      ],
+      "answer": 0,
+      "fact": "Bert Williams was Wolves' goalkeeper from 1945 to 1957 and played 24 times for England. He was in goal for the 1949 FA Cup final win."
+    },
+    {
+      "theme": "Legends",
+      "level": 1,
+      "q": "Which Wolves striker formed a famous partnership with Steve Bull in the late 1980s and early 1990s?",
+      "options": [
+        "John Richards",
+        "Derek Dougan",
+        "Kevin Doyle",
+        "Andy Mutch"
+      ],
+      "answer": 3,
+      "fact": "Steve Bull and Andy Mutch were known as 'The Bull and Mutch Show'. They scored the goals that took Wolves from the Fourth Division back up the leagues."
+    },
+    {
+      "theme": "Cup Glory",
+      "level": 1,
+      "q": "In which year did Wolves last win the FA Cup?",
+      "options": [
+        "1949",
+        "1974",
+        "1960",
+        "1980"
+      ],
+      "answer": 2,
+      "fact": "Wolves won the FA Cup for the fourth time in 1960, beating Blackburn Rovers 3-0 at Wembley. They have not won it since."
+    },
+    {
+      "theme": "Cup Glory",
+      "level": 2,
+      "q": "Which manager led Wolves to the 1980 League Cup title?",
+      "options": [
+        "John Barnwell",
+        "Stan Cullis",
+        "Bill McGarry",
+        "Graham Turner"
+      ],
+      "answer": 0,
+      "fact": "John Barnwell managed Wolves from 1978 to 1982. His side beat Nottingham Forest 1-0 in the 1980 League Cup final."
+    },
+    {
+      "theme": "Records",
+      "level": 2,
+      "q": "Which Wolves striker scored a club-record 52 goals in the 1987-88 season?",
+      "options": [
+        "Andy Mutch",
+        "John Richards",
+        "Steve Bull",
+        "Mel Eves"
+      ],
+      "answer": 2,
+      "fact": "Steve Bull scored 52 goals in all competitions in 1987-88, a Wolves record. He had joined from West Bromwich Albion in 1986 for £20,000."
+    },
+    {
+      "theme": "Golden Era",
+      "level": 2,
+      "q": "In which season did Wolves win the Fourth Division title?",
+      "options": [
+        "1985-86",
+        "1987-88",
+        "1986-87",
+        "1988-89"
+      ],
+      "answer": 1,
+      "fact": "Wolves won the Fourth Division in 1987-88, two years after dropping into the bottom tier for the first time. They also won the Third Division title in 1988-89."
+    },
+    {
+      "theme": "Legends",
+      "level": 2,
+      "q": "Which manager led Wolves to promotion in 1987-88 and the Third Division title in 1988-89?",
+      "options": [
+        "John Barnwell",
+        "Mick McCarthy",
+        "Sammy Chung",
+        "Graham Turner"
+      ],
+      "answer": 3,
+      "fact": "Graham Turner took over in 1986 and rebuilt Wolves after their fall to the Fourth Division. His young side, built around Steve Bull and Andy Mutch, climbed back to the Second Division."
+    },
+    {
+      "theme": "Legends",
+      "level": 2,
+      "q": "Which club did Wolves sign Andy Gray from in 1979 for a then-British record fee?",
+      "options": [
+        "Aston Villa",
+        "Everton",
+        "Manchester United",
+        "Nottingham Forest"
+      ],
+      "answer": 0,
+      "fact": "Andy Gray joined Wolves from Aston Villa in 1979 for £1.47 million. He scored the winner in the 1980 League Cup final."
+    },
+    {
+      "theme": "Cup Glory",
+      "level": 2,
+      "q": "Which trophy did Wolves win at Wembley in 1988 by beating Burnley 2-0?",
+      "options": [
+        "League Cup",
+        "FA Trophy",
+        "Football League Trophy",
+        "Full Members Cup"
+      ],
+      "answer": 2,
+      "fact": "Wolves won the 1988 Football League Trophy, then called the Sherpa Van Trophy, beating Burnley 2-0 at Wembley in front of more than 80,000 fans."
+    },
+    {
+      "theme": "Modern Era",
+      "level": 2,
+      "q": "Which manager led Wolves to the Championship title in 2008-09?",
+      "options": [
+        "Glenn Hoddle",
+        "Mick McCarthy",
+        "Dave Jones",
+        "Nuno Espírito Santo"
+      ],
+      "answer": 1,
+      "fact": "Mick McCarthy took charge in 2006 and led Wolves to the Championship title in 2008-09, returning the club to the Premier League after five years."
+    },
+    {
+      "theme": "Modern Era",
+      "level": 2,
+      "q": "Which striker did Wolves sign from Benfica in 2018, first on loan and then permanently?",
+      "options": [
+        "Raúl Jiménez",
+        "Diogo Jota",
+        "Jonny Otto",
+        "Hélder Costa"
+      ],
+      "answer": 0,
+      "fact": "Raúl Jiménez joined Wolves on loan from Benfica in 2018, then signed permanently in 2019. He became the club's leading Premier League scorer."
+    },
+    {
+      "theme": "European Nights",
+      "level": 2,
+      "q": "Which Spanish club did Wolves beat 4-0 at Molineux in the 2019-20 Europa League?",
+      "options": [
+        "Sevilla",
+        "Valencia",
+        "Getafe",
+        "Espanyol"
+      ],
+      "answer": 3,
+      "fact": "Wolves beat Espanyol 4-0 at Molineux in February 2020, with Diogo Jota scoring a hat-trick. They won the tie 6-3 on aggregate."
+    },
+    {
+      "theme": "Modern Era",
+      "level": 2,
+      "q": "Which manager took charge of Wolves in November 2022?",
+      "options": [
+        "Bruno Lage",
+        "Vítor Pereira",
+        "Julen Lopetegui",
+        "Gary O'Neil"
+      ],
+      "answer": 2,
+      "fact": "Julen Lopetegui was appointed in November 2022 and led Wolves away from relegation trouble in 2022-23. He left in August 2023."
+    },
+    {
+      "theme": "Modern Era",
+      "level": 2,
+      "q": "Which club did Wolves sell Diogo Jota to in 2020?",
+      "options": [
+        "Manchester City",
+        "Liverpool",
+        "Manchester United",
+        "Tottenham Hotspur"
+      ],
+      "answer": 1,
+      "fact": "Diogo Jota joined Liverpool in September 2020 for a reported £41 million. He had scored 44 goals in 131 games for Wolves."
+    },
+    {
+      "theme": "Modern Era",
+      "level": 2,
+      "q": "Which club did Wolves sell Rúben Neves to in 2023?",
+      "options": [
+        "Al-Hilal",
+        "Al-Nassr",
+        "Al-Ittihad",
+        "Al-Ahli"
+      ],
+      "answer": 0,
+      "fact": "Rúben Neves left Wolves for Al-Hilal in Saudi Arabia in June 2023 after six seasons at Molineux. He had joined from Porto in 2017."
+    },
+    {
+      "theme": "Modern Era",
+      "level": 3,
+      "q": "How many points did Wolves win the 2008-09 Championship title with?",
+      "options": [
+        "86",
+        "94",
+        "90",
+        "99"
+      ],
+      "answer": 2,
+      "fact": "Wolves finished the 2008-09 Championship season with 90 points, seven clear of second-placed Birmingham City."
+    },
+    {
+      "theme": "Golden Era",
+      "level": 3,
+      "q": "Who captained Wolves to the 1953-54 First Division title?",
+      "options": [
+        "Ron Flowers",
+        "Bill Slater",
+        "Eddie Stuart",
+        "Billy Wright"
+      ],
+      "answer": 3,
+      "fact": "Billy Wright captained Wolves to their first league title in 1953-54. He made 541 appearances for the club and won 105 England caps."
+    },
+    {
+      "theme": "European Nights",
+      "level": 3,
+      "q": "Which manager led Wolves to the 1972 UEFA Cup final?",
+      "options": [
+        "Bill McGarry",
+        "Stan Cullis",
+        "Ronnie Allen",
+        "John Barnwell"
+      ],
+      "answer": 0,
+      "fact": "Bill McGarry managed Wolves from 1968 to 1976. He led them to the first UEFA Cup final in 1972, where they lost 3-2 on aggregate to Tottenham Hotspur."
+    },
+    {
+      "theme": "Legends",
+      "level": 3,
+      "q": "How many goals did Steve Bull score in his 13 England caps?",
+      "options": [
+        "Two",
+        "Four",
+        "Seven",
+        "Nine"
+      ],
+      "answer": 1,
+      "fact": "Steve Bull scored four goals for England in 13 appearances, including a goal against Scotland at Wembley in 1989. He never played in the top flight."
+    },
+    {
+      "theme": "Cup Glory",
+      "level": 3,
+      "q": "Which Wolves goalkeeper played in the 1949 FA Cup final?",
+      "options": [
+        "Nigel Martyn",
+        "Phil Parkes",
+        "Bert Williams",
+        "Tim Flowers"
+      ],
+      "answer": 2,
+      "fact": "Bert Williams kept goal as Wolves beat Leicester City 3-1 in the 1949 FA Cup final. He was one of English football's leading goalkeepers of his era."
+    },
+    {
+      "theme": "Records",
+      "level": 3,
+      "q": "How many seasons did Wolves play in the Premier League between 2003 and 2012?",
+      "options": [
+        "Two",
+        "Three",
+        "Four",
+        "Five"
+      ],
+      "answer": 2,
+      "fact": "Wolves played in the Premier League in 2003-04, 2009-10, 2010-11 and 2011-12. They were relegated at the end of the 2011-12 season."
+    },
+    {
+      "theme": "Modern Era",
+      "level": 3,
+      "q": "Which club did Wolves sign Kevin Doyle from in 2009?",
+      "options": [
+        "Reading",
+        "Sunderland",
+        "Coventry City",
+        "Hibernian"
+      ],
+      "answer": 0,
+      "fact": "Kevin Doyle joined Wolves from Reading in July 2009 for a then-club-record fee of about £6.5 million. He spent five seasons at Molineux."
+    },
+    {
+      "theme": "Cup Glory",
+      "level": 3,
+      "q": "Which club did Wolves beat 2-1 at Molineux in the 2018-19 FA Cup quarter-final?",
+      "options": [
+        "Arsenal",
+        "Manchester United",
+        "Liverpool",
+        "Chelsea"
+      ],
+      "answer": 1,
+      "fact": "Wolves beat Manchester United 2-1 in the 2018-19 FA Cup quarter-final, with goals from Raúl Jiménez and Diogo Jota. It was their first FA Cup semi-final since 1998."
+    },
+    {
+      "theme": "Cup Glory",
+      "level": 3,
+      "q": "Which club beat Wolves 3-2 after extra time in the 2019 FA Cup semi-final?",
+      "options": [
+        "Watford",
+        "Manchester City",
+        "Brighton & Hove Albion",
+        "Crystal Palace"
+      ],
+      "answer": 0,
+      "fact": "Watford beat Wolves 3-2 at Wembley in the 2019 semi-final, scoring twice late in extra time to come back from 2-0 down."
+    },
+    {
+      "theme": "Modern Era",
+      "level": 3,
+      "q": "At the end of which season did Nuno Espírito Santo leave Wolves?",
+      "options": [
+        "2018-19",
+        "2019-20",
+        "2021-22",
+        "2020-21"
+      ],
+      "answer": 3,
+      "fact": "Nuno left Wolves by mutual consent at the end of the 2020-21 season after four years in charge. He had led them from the Championship to the Europa League quarter-finals."
+    }
+  ]
+}

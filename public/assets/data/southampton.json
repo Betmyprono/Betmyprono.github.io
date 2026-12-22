@@ -1,0 +1,694 @@
+{
+  "id": "southampton",
+  "questions": [
+    {
+      "theme": "Club Identity",
+      "level": 1,
+      "q": "Which stadium is Southampton's home ground?",
+      "options": [
+        "St Mary's Stadium",
+        "Fratton Park",
+        "The Dell",
+        "Vitality Stadium"
+      ],
+      "answer": 0,
+      "fact": "Southampton moved into St Mary's Stadium in 2001, ending 103 years at The Dell."
+    },
+    {
+      "theme": "Club Identity",
+      "level": 1,
+      "q": "What is Southampton's main nickname?",
+      "options": [
+        "The Seagulls",
+        "The Saints",
+        "The Cherries",
+        "The Blues"
+      ],
+      "answer": 1,
+      "fact": "The Saints nickname comes from the club's origins as St Mary's Church Young Men's Association, formed in 1885."
+    },
+    {
+      "theme": "Club Identity",
+      "level": 1,
+      "q": "What do Southampton traditionally wear at home?",
+      "options": [
+        "Blue and white stripes",
+        "Claret and blue",
+        "Red and white stripes",
+        "Yellow and green"
+      ],
+      "answer": 2,
+      "fact": "Southampton's traditional home kit is red and white stripes, worn for most of the club's history."
+    },
+    {
+      "theme": "Club Identity",
+      "level": 1,
+      "q": "In which city is Southampton based?",
+      "options": [
+        "Portsmouth",
+        "Bournemouth",
+        "Brighton",
+        "Southampton"
+      ],
+      "answer": 3,
+      "fact": "The club is based in Southampton on the south coast of England and has played its home games in the city throughout its history."
+    },
+    {
+      "theme": "Cup Glory",
+      "level": 1,
+      "q": "Which major trophy did Southampton win in 1976?",
+      "options": [
+        "FA Cup",
+        "League Cup",
+        "UEFA Cup",
+        "League title"
+      ],
+      "answer": 0,
+      "fact": "Southampton, then in the Second Division, beat Manchester United 1-0 at Wembley in the 1976 FA Cup final."
+    },
+    {
+      "theme": "Cup Glory",
+      "level": 1,
+      "q": "Who scored Southampton's winning goal in the 1976 FA Cup final?",
+      "options": [
+        "Mick Channon",
+        "Bobby Stokes",
+        "Matt Le Tissier",
+        "Peter Osgood"
+      ],
+      "answer": 1,
+      "fact": "Bobby Stokes scored the only goal in the 83rd minute at Wembley as Second Division Southampton beat Manchester United 1-0."
+    },
+    {
+      "theme": "Legends",
+      "level": 1,
+      "q": "Which midfielder spent his whole senior career at Southampton from 1986 to 2002 and scored 209 goals?",
+      "options": [
+        "Terry Paine",
+        "Rickie Lambert",
+        "Matt Le Tissier",
+        "Alan Ball"
+      ],
+      "answer": 2,
+      "fact": "Matt Le Tissier made 540 appearances for Southampton between 1986 and 2002 and scored 209 goals."
+    },
+    {
+      "theme": "Club Identity",
+      "level": 1,
+      "q": "Which song is Southampton's famous club anthem?",
+      "options": [
+        "You'll Never Walk Alone",
+        "Blue Moon",
+        "Bubbles",
+        "When the Saints Go Marching In"
+      ],
+      "answer": 3,
+      "fact": "'When the Saints Go Marching In' is the club's anthem and is sung by fans at St Mary's Stadium."
+    },
+    {
+      "theme": "Stadium & Fans",
+      "level": 2,
+      "q": "Which ground did Southampton leave in 2001 to move to St Mary's Stadium?",
+      "options": [
+        "The Dell",
+        "Goldstone Ground",
+        "Fratton Park",
+        "Elm Park"
+      ],
+      "answer": 0,
+      "fact": "The Dell was Southampton's home from 1898 until 2001, when the club moved to St Mary's Stadium."
+    },
+    {
+      "theme": "Records & Origins",
+      "level": 2,
+      "q": "In which year was Southampton founded as St Mary's Young Men's Association?",
+      "options": [
+        "1875",
+        "1885",
+        "1895",
+        "1901"
+      ],
+      "answer": 1,
+      "fact": "Southampton were formed in 1885 as St Mary's Young Men's Association, a church team, and turned professional in 1894."
+    },
+    {
+      "theme": "Cup Glory",
+      "level": 2,
+      "q": "Under which manager did Southampton win the 1976 FA Cup?",
+      "options": [
+        "Ted Bates",
+        "Lawrie McMenemy",
+        "Chris Nicholl",
+        "Gordon Strachan"
+      ],
+      "answer": 1,
+      "fact": "Lawrie McMenemy managed Southampton from 1973 to 1985 and led the Second Division side to the 1976 FA Cup."
+    },
+    {
+      "theme": "Legends",
+      "level": 2,
+      "q": "Which former European Footballer of the Year joined Southampton from Hamburger SV in 1980?",
+      "options": [
+        "Peter Shilton",
+        "Alan Shearer",
+        "Kevin Keegan",
+        "Ron Davies"
+      ],
+      "answer": 2,
+      "fact": "Kevin Keegan joined Southampton from Hamburger SV in 1980 after winning the Ballon d'Or in 1978 and 1979."
+    },
+    {
+      "theme": "Legends",
+      "level": 2,
+      "q": "Which striker joined Southampton from Bristol Rovers in 2009 and scored 117 goals for the club?",
+      "options": [
+        "Adam Lallana",
+        "Jay Rodriguez",
+        "Sadio Mané",
+        "Rickie Lambert"
+      ],
+      "answer": 3,
+      "fact": "Rickie Lambert joined Southampton from Bristol Rovers in 2009 and scored 117 goals in 235 appearances, helping the club rise from League One to the Premier League."
+    },
+    {
+      "theme": "Modern Era",
+      "level": 2,
+      "q": "Which manager led Southampton to successive promotions from League One and the Championship in 2011 and 2012?",
+      "options": [
+        "Alan Pardew",
+        "Nigel Adkins",
+        "Mauricio Pochettino",
+        "Harry Redknapp"
+      ],
+      "answer": 1,
+      "fact": "Nigel Adkins led Southampton to promotion from League One in 2010-11 and from the Championship in 2011-12."
+    },
+    {
+      "theme": "Cup Glory",
+      "level": 2,
+      "q": "Which club beat Southampton 3-2 in the 1979 League Cup final?",
+      "options": [
+        "Nottingham Forest",
+        "Manchester United",
+        "Liverpool",
+        "Tottenham Hotspur"
+      ],
+      "answer": 0,
+      "fact": "Nottingham Forest beat Southampton 3-2 in the 1979 League Cup final at Wembley."
+    },
+    {
+      "theme": "Club History",
+      "level": 2,
+      "q": "In which season did Southampton finish as runners-up in the First Division, three points behind Liverpool?",
+      "options": [
+        "1978-79",
+        "1981-82",
+        "1983-84",
+        "1991-92"
+      ],
+      "answer": 2,
+      "fact": "Southampton finished second in the First Division in 1983-84, three points behind Liverpool, in their closest title challenge."
+    },
+    {
+      "theme": "Records & Origins",
+      "level": 3,
+      "q": "Who holds Southampton's record for most appearances, with 815 games between 1956 and 1974?",
+      "options": [
+        "Terry Paine",
+        "Mick Channon",
+        "Matt Le Tissier",
+        "Ted Bates"
+      ],
+      "answer": 0,
+      "fact": "Terry Paine made 815 appearances for Southampton between 1956 and 1974, a club record."
+    },
+    {
+      "theme": "Records & Origins",
+      "level": 3,
+      "q": "Who is Southampton's all-time record goalscorer, with 228 goals?",
+      "options": [
+        "Matt Le Tissier",
+        "Ron Davies",
+        "Mick Channon",
+        "Rickie Lambert"
+      ],
+      "answer": 2,
+      "fact": "Mick Channon scored 228 goals for Southampton across two spells between 1966 and 1982, a club record."
+    },
+    {
+      "theme": "Legends",
+      "level": 3,
+      "q": "Which Welsh striker scored 37 league goals for Southampton in the 1966-67 First Division season?",
+      "options": [
+        "Ron Davies",
+        "Mick Channon",
+        "Derek Reeves",
+        "Kevin Keegan"
+      ],
+      "answer": 0,
+      "fact": "Ron Davies scored 37 league goals in 1966-67, a Southampton top-flight record, in his first season after joining from Norwich City."
+    },
+    {
+      "theme": "Records & Origins",
+      "level": 3,
+      "q": "Which Southampton striker scored a club-record 44 goals in all competitions in the 1959-60 season?",
+      "options": [
+        "Charlie Wayman",
+        "Ron Davies",
+        "Mick Channon",
+        "Derek Reeves"
+      ],
+      "answer": 3,
+      "fact": "Derek Reeves scored 44 goals in all competitions in 1959-60, a Southampton record for a single season, including 39 league goals."
+    },
+    {
+      "theme": "Cup Glory",
+      "level": 3,
+      "q": "Who scored Arsenal's only goal in the 2003 FA Cup final win over Southampton?",
+      "options": [
+        "Thierry Henry",
+        "Robert Pires",
+        "Patrick Vieira",
+        "Dennis Bergkamp"
+      ],
+      "answer": 1,
+      "fact": "Robert Pires scored after 38 minutes as Arsenal beat Southampton 1-0 in the 2003 FA Cup final at the Millennium Stadium in Cardiff."
+    },
+    {
+      "theme": "Cup Glory",
+      "level": 3,
+      "q": "Which Southampton striker scored twice in the 2017 EFL Cup final against Manchester United?",
+      "options": [
+        "Graziano Pellè",
+        "Dani Osvaldo",
+        "Manolo Gabbiadini",
+        "Charlie Austin"
+      ],
+      "answer": 2,
+      "fact": "Manolo Gabbiadini scored twice for Southampton in the 2017 EFL Cup final, but Manchester United won 3-2 at Wembley."
+    },
+    {
+      "theme": "Modern Era",
+      "level": 3,
+      "q": "How many points did Southampton collect in the 2024-25 Premier League season before relegation?",
+      "options": [
+        "18",
+        "22",
+        "25",
+        "12"
+      ],
+      "answer": 3,
+      "fact": "Southampton finished bottom of the Premier League in 2024-25 with 12 points from two wins and six draws, and were relegated after 31 matches."
+    },
+    {
+      "theme": "Modern Era",
+      "level": 3,
+      "q": "Who scored Southampton's goal in the 1-0 Championship play-off final win over Leeds United in May 2024?",
+      "options": [
+        "Che Adams",
+        "Stuart Armstrong",
+        "Ryan Fraser",
+        "Adam Armstrong"
+      ],
+      "answer": 3,
+      "fact": "Adam Armstrong scored in the 24th minute as Southampton beat Leeds United 1-0 in the 2024 Championship play-off final at Wembley."
+    },
+    {
+      "theme": "Club History",
+      "level": 1,
+      "q": "Which club is Southampton's main rival on the south coast?",
+      "options": [
+        "Portsmouth",
+        "Bournemouth",
+        "Brighton & Hove Albion",
+        "Reading"
+      ],
+      "answer": 0,
+      "fact": "Southampton and Portsmouth contest the south-coast derby, a rivalry that dates back to their Southern League days."
+    },
+    {
+      "theme": "Modern Era",
+      "level": 1,
+      "q": "In which year did Southampton return to the Premier League after seven seasons away?",
+      "options": [
+        "2009",
+        "2010",
+        "2012",
+        "2014"
+      ],
+      "answer": 2,
+      "fact": "Southampton finished second in the Championship in 2011-12 to return to the Premier League, where they stayed until 2023."
+    },
+    {
+      "theme": "Cup Glory",
+      "level": 1,
+      "q": "Which trophy did Southampton win at Wembley in 2010?",
+      "options": [
+        "The Football League Trophy",
+        "The League Cup",
+        "The FA Cup",
+        "The FA Trophy"
+      ],
+      "answer": 0,
+      "fact": "Southampton beat Carlisle United 4-1 in the 2010 Johnstone's Paint Trophy final at Wembley, their first silverware since 1976."
+    },
+    {
+      "theme": "Cup Glory",
+      "level": 1,
+      "q": "Which club did Southampton beat 4-1 in the 2010 Football League Trophy final?",
+      "options": [
+        "Milton Keynes Dons",
+        "Carlisle United",
+        "Swindon Town",
+        "Colchester United"
+      ],
+      "answer": 1,
+      "fact": "Southampton beat Carlisle United 4-1 at Wembley on 28 March 2010, with goals from Rickie Lambert, Adam Lallana, Papa Waigo and Michail Antonio."
+    },
+    {
+      "theme": "Legends",
+      "level": 1,
+      "q": "Which club did Southampton sell Theo Walcott to in 2006?",
+      "options": [
+        "Arsenal",
+        "Chelsea",
+        "Tottenham Hotspur",
+        "Liverpool"
+      ],
+      "answer": 0,
+      "fact": "Theo Walcott joined Arsenal from Southampton in January 2006 at the age of 16, after coming through the Saints academy."
+    },
+    {
+      "theme": "Legends",
+      "level": 1,
+      "q": "Which club did Southampton sell Gareth Bale to in 2007?",
+      "options": [
+        "Manchester United",
+        "Tottenham Hotspur",
+        "Arsenal",
+        "Liverpool"
+      ],
+      "answer": 1,
+      "fact": "Gareth Bale moved from Southampton to Tottenham Hotspur in May 2007 and later became a star for Real Madrid."
+    },
+    {
+      "theme": "Legends",
+      "level": 1,
+      "q": "Which club did Southampton sell Virgil van Dijk to in 2018?",
+      "options": [
+        "Manchester City",
+        "Manchester United",
+        "Liverpool",
+        "Chelsea"
+      ],
+      "answer": 2,
+      "fact": "Virgil van Dijk joined Liverpool from Southampton in January 2018 for a reported £75 million."
+    },
+    {
+      "theme": "Cup Glory",
+      "level": 2,
+      "q": "Which manager led Southampton to the 2010 Football League Trophy win?",
+      "options": [
+        "Nigel Adkins",
+        "Alan Pardew",
+        "George Burley",
+        "Jan Poortvliet"
+      ],
+      "answer": 1,
+      "fact": "Alan Pardew managed Southampton from 2009 to 2010 and led them to the 2010 Football League Trophy final win over Carlisle United."
+    },
+    {
+      "theme": "Legends",
+      "level": 2,
+      "q": "Which club did Southampton sell Alan Shearer to in 1992?",
+      "options": [
+        "Newcastle United",
+        "Blackburn Rovers",
+        "Manchester United",
+        "Liverpool"
+      ],
+      "answer": 1,
+      "fact": "Alan Shearer left Southampton for Blackburn Rovers in July 1992 for £3.3 million, then moved to Newcastle United in 1996."
+    },
+    {
+      "theme": "Legends",
+      "level": 2,
+      "q": "Which club did Southampton sell Sadio Mané to in 2016?",
+      "options": [
+        "Chelsea",
+        "Liverpool",
+        "Arsenal",
+        "Manchester City"
+      ],
+      "answer": 1,
+      "fact": "Sadio Mané joined Liverpool from Southampton in June 2016 after scoring 25 goals in 75 games for the Saints."
+    },
+    {
+      "theme": "Modern Era",
+      "level": 2,
+      "q": "Which club did Southampton sign Sadio Mané from in 2014?",
+      "options": [
+        "Metz",
+        "Red Bull Salzburg",
+        "RB Leipzig",
+        "Genk"
+      ],
+      "answer": 1,
+      "fact": "Southampton signed Sadio Mané from Red Bull Salzburg in September 2014 for around £11.8 million."
+    },
+    {
+      "theme": "Modern Era",
+      "level": 2,
+      "q": "Which club did Southampton sign Virgil van Dijk from in 2015?",
+      "options": [
+        "Groningen",
+        "Celtic",
+        "Feyenoord",
+        "Rangers"
+      ],
+      "answer": 1,
+      "fact": "Southampton signed Virgil van Dijk from Celtic in September 2015 for a reported £13 million."
+    },
+    {
+      "theme": "Modern Era",
+      "level": 2,
+      "q": "Which manager led Southampton to the 2017 EFL Cup final?",
+      "options": [
+        "Ronald Koeman",
+        "Mauricio Pellegrino",
+        "Claude Puel",
+        "Mark Hughes"
+      ],
+      "answer": 2,
+      "fact": "Claude Puel guided Southampton to the 2017 EFL Cup final, where they lost 3-2 to Manchester United."
+    },
+    {
+      "theme": "Modern Era",
+      "level": 2,
+      "q": "Which club did Southampton beat in the semi-final of the 2016-17 EFL Cup?",
+      "options": [
+        "Arsenal",
+        "Liverpool",
+        "Manchester United",
+        "Chelsea"
+      ],
+      "answer": 1,
+      "fact": "Southampton beat Liverpool 2-0 on aggregate in the semi-final to reach the 2017 EFL Cup final."
+    },
+    {
+      "theme": "Modern Era",
+      "level": 2,
+      "q": "Which manager took Southampton back to the Premier League via the play-offs in 2024?",
+      "options": [
+        "Nathan Jones",
+        "Ralph Hasenhüttl",
+        "Russell Martin",
+        "Rubén Sellés"
+      ],
+      "answer": 2,
+      "fact": "Russell Martin led Southampton to a 1-0 win over Leeds United in the 2024 Championship play-off final."
+    },
+    {
+      "theme": "Modern Era",
+      "level": 2,
+      "q": "Which club did Southampton sell Adam Lallana to in 2014?",
+      "options": [
+        "Manchester United",
+        "Liverpool",
+        "Tottenham Hotspur",
+        "Arsenal"
+      ],
+      "answer": 1,
+      "fact": "Adam Lallana joined Liverpool in July 2014 after eight years at Southampton."
+    },
+    {
+      "theme": "Modern Era",
+      "level": 2,
+      "q": "Which club did Southampton sell Luke Shaw to in 2014?",
+      "options": [
+        "Chelsea",
+        "Liverpool",
+        "Manchester United",
+        "Arsenal"
+      ],
+      "answer": 2,
+      "fact": "Luke Shaw joined Manchester United in June 2014 for a reported £30 million, a record fee for a teenager at the time."
+    },
+    {
+      "theme": "Legends",
+      "level": 2,
+      "q": "Which club did Southampton sell Kevin Keegan to in 1982?",
+      "options": [
+        "Liverpool",
+        "Newcastle United",
+        "Arsenal",
+        "Everton"
+      ],
+      "answer": 1,
+      "fact": "Kevin Keegan left Southampton for Newcastle United in 1982 and helped them win promotion to the First Division."
+    },
+    {
+      "theme": "Modern Era",
+      "level": 2,
+      "q": "Which club did Southampton sell Morgan Schneiderlin to in 2015?",
+      "options": [
+        "Tottenham Hotspur",
+        "Arsenal",
+        "Liverpool",
+        "Manchester United"
+      ],
+      "answer": 3,
+      "fact": "Morgan Schneiderlin joined Manchester United from Southampton in July 2015 for a reported £24 million."
+    },
+    {
+      "theme": "Modern Era",
+      "level": 3,
+      "q": "Which manager led Southampton to the 2003 FA Cup final?",
+      "options": [
+        "Glenn Hoddle",
+        "Gordon Strachan",
+        "Dave Jones",
+        "Harry Redknapp"
+      ],
+      "answer": 1,
+      "fact": "Gordon Strachan managed Southampton from 2001 to 2004 and took them to the 2003 FA Cup final, where they lost 1-0 to Arsenal."
+    },
+    {
+      "theme": "Records & Origins",
+      "level": 3,
+      "q": "How many Southern League titles did Southampton win before joining the Football League?",
+      "options": [
+        "Three",
+        "Four",
+        "Five",
+        "Six"
+      ],
+      "answer": 3,
+      "fact": "Southampton won the Southern League six times between 1897 and 1904 before joining the Football League in 1920."
+    },
+    {
+      "theme": "Records & Origins",
+      "level": 3,
+      "q": "In which year did Southampton join the Football League?",
+      "options": [
+        "1901",
+        "1908",
+        "1920",
+        "1930"
+      ],
+      "answer": 2,
+      "fact": "Southampton joined the Football League in 1920 as one of the founder members of the Third Division South."
+    },
+    {
+      "theme": "Legends",
+      "level": 3,
+      "q": "Which manager led Southampton to the Third Division title in 1959-60?",
+      "options": [
+        "Lawrie McMenemy",
+        "Chris Nicholl",
+        "Ted Bates",
+        "Ian Branfoot"
+      ],
+      "answer": 2,
+      "fact": "Ted Bates managed Southampton from 1955 to 1973 and led them to the Third Division title in 1959-60."
+    },
+    {
+      "theme": "Cup Glory",
+      "level": 3,
+      "q": "Who captained Southampton to the 1976 FA Cup final win?",
+      "options": [
+        "Mick Channon",
+        "Peter Rodrigues",
+        "Terry Paine",
+        "Jim McCalliog"
+      ],
+      "answer": 1,
+      "fact": "Welsh defender Peter Rodrigues captained Second Division Southampton to their 1-0 FA Cup final win over Manchester United in 1976."
+    },
+    {
+      "theme": "Cup Glory",
+      "level": 3,
+      "q": "Which club did Southampton beat in the 1976 FA Cup semi-final?",
+      "options": [
+        "West Ham United",
+        "Crystal Palace",
+        "Aston Villa",
+        "Sunderland"
+      ],
+      "answer": 1,
+      "fact": "Southampton beat Crystal Palace 2-0 at Stamford Bridge in the 1976 FA Cup semi-final to reach Wembley."
+    },
+    {
+      "theme": "Modern Era",
+      "level": 3,
+      "q": "Which manager was in charge of Southampton's 8-0 win over Sunderland in October 2014?",
+      "options": [
+        "Mauricio Pochettino",
+        "Ronald Koeman",
+        "Nigel Adkins",
+        "Claude Puel"
+      ],
+      "answer": 1,
+      "fact": "Ronald Koeman's Southampton beat Sunderland 8-0 at St Mary's on 18 October 2014, their biggest Premier League win."
+    },
+    {
+      "theme": "Modern Era",
+      "level": 3,
+      "q": "In which season did Southampton first play in the Premier League?",
+      "options": [
+        "1988-89",
+        "1990-91",
+        "1992-93",
+        "2001-02"
+      ],
+      "answer": 2,
+      "fact": "Southampton were founder members of the Premier League in 1992-93 and stayed in the top flight until relegation in 2005."
+    },
+    {
+      "theme": "Legends",
+      "level": 3,
+      "q": "Which club did Southampton sign José Fonte from in 2010?",
+      "options": [
+        "Benfica",
+        "Crystal Palace",
+        "Sporting CP",
+        "Vitória Setúbal"
+      ],
+      "answer": 1,
+      "fact": "José Fonte joined Southampton from Crystal Palace in January 2010 and later captained Portugal to Euro 2016 glory."
+    },
+    {
+      "theme": "Modern Era",
+      "level": 3,
+      "q": "Which club did Southampton sell José Fonte to in 2017?",
+      "options": [
+        "Crystal Palace",
+        "West Ham United",
+        "Everton",
+        "Watford"
+      ],
+      "answer": 1,
+      "fact": "José Fonte left Southampton for West Ham United in January 2017 after seven years at St Mary's."
+    }
+  ]
+}

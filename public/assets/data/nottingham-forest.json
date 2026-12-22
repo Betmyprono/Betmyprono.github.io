@@ -1,0 +1,694 @@
+{
+  "id": "nottingham-forest",
+  "questions": [
+    {
+      "theme": "Club Identity",
+      "level": 1,
+      "q": "Which city do Nottingham Forest play in?",
+      "options": [
+        "Derby",
+        "Nottingham",
+        "Leicester",
+        "Sheffield"
+      ],
+      "answer": 1,
+      "fact": "Nottingham Forest are based in Nottingham, with their home ground on the banks of the River Trent."
+    },
+    {
+      "theme": "Stadium & Fans",
+      "level": 1,
+      "q": "What is Nottingham Forest's home stadium?",
+      "options": [
+        "Meadow Lane",
+        "City Ground",
+        "Pride Park",
+        "Villa Park"
+      ],
+      "answer": 1,
+      "fact": "Forest have played at the City Ground since 1898. It sits close to Trent Bridge in Nottingham."
+    },
+    {
+      "theme": "Club Identity",
+      "level": 1,
+      "q": "Which nickname is commonly used for Nottingham Forest?",
+      "options": [
+        "The Reds",
+        "The Magpies",
+        "The Hornets",
+        "The Tigers"
+      ],
+      "answer": 0,
+      "fact": "Forest are known as the Reds, matching their traditional red home shirts."
+    },
+    {
+      "theme": "Club Identity",
+      "level": 1,
+      "q": "In which year was Nottingham Forest founded?",
+      "options": [
+        "1885",
+        "1898",
+        "1905",
+        "1865"
+      ],
+      "answer": 3,
+      "fact": "Forest were founded in 1865, making them one of the oldest football clubs in England."
+    },
+    {
+      "theme": "Club Identity",
+      "level": 1,
+      "q": "What colour do Nottingham Forest traditionally wear at home?",
+      "options": [
+        "Blue",
+        "Red",
+        "Claret and blue",
+        "Black and white"
+      ],
+      "answer": 1,
+      "fact": "Nottingham Forest's traditional home kit is red, usually with white shorts and red socks."
+    },
+    {
+      "theme": "Stadium & Fans",
+      "level": 1,
+      "q": "Which stand at the City Ground takes its name from the river beside the stadium?",
+      "options": [
+        "Trent End",
+        "Kop End",
+        "Shed End",
+        "Stretford End"
+      ],
+      "answer": 0,
+      "fact": "The Trent End is the stand behind one of the goals at the City Ground, named after the River Trent."
+    },
+    {
+      "theme": "Legends",
+      "level": 1,
+      "q": "Which manager led Nottingham Forest to back-to-back European Cup titles?",
+      "options": [
+        "Don Revie",
+        "Bill Shankly",
+        "Brian Clough",
+        "Alex Ferguson"
+      ],
+      "answer": 2,
+      "fact": "Brian Clough managed Forest from 1975 to 1993 and led them to the European Cup in 1979 and 1980."
+    },
+    {
+      "theme": "Cup Glory & Europe",
+      "level": 1,
+      "q": "In which years did Nottingham Forest win the European Cup in succession?",
+      "options": [
+        "1977 and 1978",
+        "1981 and 1982",
+        "1979 and 1980",
+        "1983 and 1984"
+      ],
+      "answer": 2,
+      "fact": "Forest won the European Cup in 1979, beating Malmö FF, and again in 1980, beating Hamburger SV."
+    },
+    {
+      "theme": "Records & Origins",
+      "level": 2,
+      "q": "Which club did Nottingham Forest beat in the 1898 FA Cup final?",
+      "options": [
+        "Luton Town",
+        "Sheffield United",
+        "Southampton",
+        "Derby County"
+      ],
+      "answer": 3,
+      "fact": "Forest beat Derby County 3-1 at the Crystal Palace ground in 1898 for their first FA Cup."
+    },
+    {
+      "theme": "Cup Glory & Europe",
+      "level": 2,
+      "q": "Which club did Forest beat 2-1 in the 1959 FA Cup final?",
+      "options": [
+        "Manchester United",
+        "Blackburn Rovers",
+        "Luton Town",
+        "West Ham United"
+      ],
+      "answer": 2,
+      "fact": "Forest beat Luton Town 2-1 at Wembley to win the FA Cup for the second time. Roy Dwight and Tommy Wilson scored."
+    },
+    {
+      "theme": "Legends",
+      "level": 2,
+      "q": "Who was Brian Clough's long-time assistant during Forest's golden era?",
+      "options": [
+        "Peter Taylor",
+        "Brian Kidd",
+        "Ron Atkinson",
+        "Dave Bassett"
+      ],
+      "answer": 0,
+      "fact": "Peter Taylor worked alongside Brian Clough at Hartlepool, Derby, Brighton and Nottingham Forest. Their partnership transformed Forest in the 1970s."
+    },
+    {
+      "theme": "Cup Glory & Europe",
+      "level": 2,
+      "q": "Who scored the only goal in Nottingham Forest's 1979 European Cup final win over Malmö FF?",
+      "options": [
+        "John Robertson",
+        "Garry Birtles",
+        "Trevor Francis",
+        "Martin O'Neill"
+      ],
+      "answer": 2,
+      "fact": "Trevor Francis scored the winner in Munich. He had become Britain's first £1 million player when Forest signed him from Birmingham City earlier in 1979."
+    },
+    {
+      "theme": "Cup Glory & Europe",
+      "level": 2,
+      "q": "Who scored the only goal in Forest's 1980 European Cup final win over Hamburger SV?",
+      "options": [
+        "Trevor Francis",
+        "Ian Bowyer",
+        "John Robertson",
+        "Kenny Burns"
+      ],
+      "answer": 2,
+      "fact": "John Robertson scored the only goal as Forest beat Hamburger SV 1-0 at the Santiago Bernabéu in Madrid."
+    },
+    {
+      "theme": "Legends",
+      "level": 2,
+      "q": "Which goalkeeper kept goal for Nottingham Forest in the 1979 and 1980 European Cup finals?",
+      "options": [
+        "Peter Shilton",
+        "Ray Clemence",
+        "David Seaman",
+        "Chris Woods"
+      ],
+      "answer": 0,
+      "fact": "Peter Shilton joined Forest from Stoke City in 1977 and won the PFA Players' Player of the Year award in 1978."
+    },
+    {
+      "theme": "Legends",
+      "level": 2,
+      "q": "Which Nottingham Forest defender was nicknamed 'Psycho' and later managed the club?",
+      "options": [
+        "Des Walker",
+        "Kenny Burns",
+        "Viv Anderson",
+        "Stuart Pearce"
+      ],
+      "answer": 3,
+      "fact": "Stuart Pearce made over 500 appearances for Forest and won 78 caps for England. He managed the club from 2014 to 2015."
+    },
+    {
+      "theme": "Cup Glory & Europe",
+      "level": 2,
+      "q": "Which reigning European champions did Forest knock out in the first round of the 1978-79 European Cup?",
+      "options": [
+        "Ajax",
+        "Liverpool",
+        "Bayern Munich",
+        "Real Madrid"
+      ],
+      "answer": 1,
+      "fact": "Forest beat two-time defending champions Liverpool 2-0 on aggregate, winning the home leg 2-0 and drawing 0-0 at Anfield."
+    },
+    {
+      "theme": "Cup Glory & Europe",
+      "level": 3,
+      "q": "Which club did Forest beat in the 1990 League Cup final?",
+      "options": [
+        "Oldham Athletic",
+        "Luton Town",
+        "Manchester United",
+        "Sheffield Wednesday"
+      ],
+      "answer": 0,
+      "fact": "Nottingham Forest beat Oldham Athletic 1-0 at Wembley in 1990 to win the League Cup for the fourth time."
+    },
+    {
+      "theme": "Cup Glory & Europe",
+      "level": 3,
+      "q": "Which club beat Nottingham Forest in the 1991 FA Cup final?",
+      "options": [
+        "Arsenal",
+        "Manchester United",
+        "Tottenham Hotspur",
+        "Chelsea"
+      ],
+      "answer": 2,
+      "fact": "Tottenham Hotspur beat Forest 2-1 after extra time at Wembley in 1991. It is the last FA Cup final Forest have reached."
+    },
+    {
+      "theme": "Records & Origins",
+      "level": 3,
+      "q": "Who holds Nottingham Forest's record for the most competitive appearances?",
+      "options": [
+        "Stuart Pearce",
+        "Bob McKinlay",
+        "Ian Bowyer",
+        "Des Walker"
+      ],
+      "answer": 1,
+      "fact": "Bob McKinlay made 692 appearances for Forest between 1951 and 1970. Ian Bowyer is next on 564."
+    },
+    {
+      "theme": "Records & Origins",
+      "level": 3,
+      "q": "Who is Nottingham Forest's all-time top goalscorer?",
+      "options": [
+        "Grenville Morris",
+        "Nigel Clough",
+        "Wally Ardron",
+        "Garry Birtles"
+      ],
+      "answer": 0,
+      "fact": "Grenville Morris scored 217 goals for Forest between 1898 and 1913. Nigel Clough is second with 131."
+    },
+    {
+      "theme": "Legends",
+      "level": 3,
+      "q": "Who captained Nottingham Forest in both the 1979 and 1980 European Cup finals?",
+      "options": [
+        "Kenny Burns",
+        "Larry Lloyd",
+        "Stuart Pearce",
+        "John McGovern"
+      ],
+      "answer": 3,
+      "fact": "John McGovern lifted the European Cup in both Munich and Madrid under Brian Clough."
+    },
+    {
+      "theme": "Legends",
+      "level": 3,
+      "q": "Which Forest defender won the Football Writers' Association Footballer of the Year award in 1978?",
+      "options": [
+        "Viv Anderson",
+        "Kenny Burns",
+        "Larry Lloyd",
+        "Frank Clark"
+      ],
+      "answer": 1,
+      "fact": "Kenny Burns won the FWA award after Forest's title-winning 1977-78 season. Goalkeeper Peter Shilton won the PFA award that year."
+    },
+    {
+      "theme": "Cup Glory & Europe",
+      "level": 3,
+      "q": "In which stadium did Forest win the 1979 European Cup final?",
+      "options": [
+        "Santiago Bernabéu",
+        "Parc des Princes",
+        "Olympiastadion in Munich",
+        "Stadio Olimpico in Rome"
+      ],
+      "answer": 2,
+      "fact": "Forest beat Malmö FF 1-0 at the Olympiastadion in Munich. A year later they won the final at the Santiago Bernabéu in Madrid."
+    },
+    {
+      "theme": "Records & Origins",
+      "level": 3,
+      "q": "Which club did Forest sell Trevor Francis to in 1981?",
+      "options": [
+        "Sampdoria",
+        "Aston Villa",
+        "Birmingham City",
+        "Manchester City"
+      ],
+      "answer": 3,
+      "fact": "Francis joined Manchester City for £1.2 million in September 1981. He moved from City to Sampdoria a year later."
+    },
+    {
+      "theme": "Honours",
+      "level": 1,
+      "q": "In which season did Nottingham Forest win their only English league title?",
+      "options": [
+        "1976-77",
+        "1977-78",
+        "1978-79",
+        "1979-80"
+      ],
+      "answer": 1,
+      "fact": "Forest won the First Division in 1977-78, their first season back in the top flight, finishing seven points ahead of Liverpool."
+    },
+    {
+      "theme": "Rivalry",
+      "level": 1,
+      "q": "Which club is Nottingham Forest's local rival from the same city?",
+      "options": [
+        "Notts County",
+        "Derby County",
+        "Leicester City",
+        "Mansfield Town"
+      ],
+      "answer": 0,
+      "fact": "Nottingham Forest and Notts County contest the Nottingham derby; Forest's other big rivalry is with Derby County in the East Midlands derby."
+    },
+    {
+      "theme": "Stadium & Fans",
+      "level": 1,
+      "q": "Which stand at the City Ground is named after Forest's famous manager?",
+      "options": [
+        "Trent End",
+        "Bridgford End",
+        "Brian Clough Stand",
+        "Main Stand"
+      ],
+      "answer": 2,
+      "fact": "The Brian Clough Stand at the City Ground is named after the manager who led Forest to two European Cups."
+    },
+    {
+      "theme": "Club Identity",
+      "level": 1,
+      "q": "What symbol is at the centre of Nottingham Forest's crest?",
+      "options": [
+        "A lion",
+        "A stag",
+        "A ship",
+        "A tree"
+      ],
+      "answer": 3,
+      "fact": "A tree, a reference to the Forest name, is the main symbol on Nottingham Forest's crest."
+    },
+    {
+      "theme": "Honours",
+      "level": 1,
+      "q": "How many FA Cups have Nottingham Forest won?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "answer": 1,
+      "fact": "Forest have won the FA Cup twice: in 1898 against Derby County and in 1959 against Luton Town."
+    },
+    {
+      "theme": "Honours",
+      "level": 1,
+      "q": "How many times have Nottingham Forest won the League Cup?",
+      "options": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "answer": 2,
+      "fact": "Forest won the League Cup four times: in 1978, 1979, 1989 and 1990."
+    },
+    {
+      "theme": "Club Identity",
+      "level": 1,
+      "q": "In which English county is Nottingham Forest based?",
+      "options": [
+        "Derbyshire",
+        "Nottinghamshire",
+        "Leicestershire",
+        "Staffordshire"
+      ],
+      "answer": 1,
+      "fact": "Nottingham Forest are based in Nottingham, the county town of Nottinghamshire."
+    },
+    {
+      "theme": "Cup Glory & Europe",
+      "level": 2,
+      "q": "Which club did Forest beat in the replay to win the 1978 League Cup final?",
+      "options": [
+        "Liverpool",
+        "Everton",
+        "Manchester United",
+        "Aston Villa"
+      ],
+      "answer": 0,
+      "fact": "After a 0-0 draw at Wembley, Forest beat Liverpool 1-0 in a replay at Old Trafford to win the 1978 League Cup."
+    },
+    {
+      "theme": "Transfers",
+      "level": 2,
+      "q": "Which club did Forest sign defender Stuart Pearce from in 1985?",
+      "options": [
+        "Coventry City",
+        "Wealdstone",
+        "Leicester City",
+        "Notts County"
+      ],
+      "answer": 0,
+      "fact": "Stuart Pearce joined Forest from Coventry City in 1985 and made more than 500 appearances for the club."
+    },
+    {
+      "theme": "Transfers",
+      "level": 2,
+      "q": "Which club did Forest sell midfielder Nigel Clough to in 1993?",
+      "options": [
+        "Liverpool",
+        "Manchester United",
+        "Aston Villa",
+        "Leeds United"
+      ],
+      "answer": 0,
+      "fact": "Nigel Clough, son of manager Brian, left Forest for Liverpool in 1993 after scoring 131 goals for the club."
+    },
+    {
+      "theme": "Transfers",
+      "level": 2,
+      "q": "Which club did Forest sell midfielder Roy Keane to in 1993?",
+      "options": [
+        "Manchester City",
+        "Celtic",
+        "Arsenal",
+        "Manchester United"
+      ],
+      "answer": 3,
+      "fact": "Forest sold Roy Keane to Manchester United in July 1993 for a British transfer record of £3.75 million."
+    },
+    {
+      "theme": "Transfers",
+      "level": 2,
+      "q": "Which club did Forest sell defender Des Walker to in 1992?",
+      "options": [
+        "Sampdoria",
+        "Inter Milan",
+        "AC Milan",
+        "Juventus"
+      ],
+      "answer": 0,
+      "fact": "Des Walker joined Italian club Sampdoria in 1992 after more than 400 appearances for Forest."
+    },
+    {
+      "theme": "Transfers",
+      "level": 2,
+      "q": "Which club did Forest sign striker Stan Collymore from in 1993?",
+      "options": [
+        "Crystal Palace",
+        "Southend United",
+        "West Ham United",
+        "Luton Town"
+      ],
+      "answer": 1,
+      "fact": "Forest signed Stan Collymore from Southend United in 1993 for £2 million, and he scored 41 goals in 65 league appearances before joining Liverpool."
+    },
+    {
+      "theme": "Transfers",
+      "level": 2,
+      "q": "Which club did Forest sell striker Stan Collymore to in 1995?",
+      "options": [
+        "Liverpool",
+        "Aston Villa",
+        "Leeds United",
+        "Newcastle United"
+      ],
+      "answer": 0,
+      "fact": "Stan Collymore moved from Forest to Liverpool in the summer of 1995 for a British transfer record of £8.5 million."
+    },
+    {
+      "theme": "Modern Era",
+      "level": 2,
+      "q": "Which club did Forest beat in the 2022 Championship play-off final?",
+      "options": [
+        "Huddersfield Town",
+        "Sheffield United",
+        "Luton Town",
+        "Middlesbrough"
+      ],
+      "answer": 0,
+      "fact": "Forest beat Huddersfield Town 1-0 at Wembley in May 2022 to return to the Premier League after 23 years."
+    },
+    {
+      "theme": "Modern Era",
+      "level": 2,
+      "q": "How did Nottingham Forest score in the 2022 Championship play-off final?",
+      "options": [
+        "A Ryan Yates header",
+        "A Levi Colwill own goal",
+        "A Brennan Johnson penalty",
+        "A Taiwo Awoniyi finish"
+      ],
+      "answer": 1,
+      "fact": "Chelsea loanee Levi Colwill turned the ball into his own net in the 43rd minute to give Forest a 1-0 win over Huddersfield Town."
+    },
+    {
+      "theme": "Transfers",
+      "level": 2,
+      "q": "Which club did Forest sign striker Taiwo Awoniyi from in 2022?",
+      "options": [
+        "Union Berlin",
+        "Liverpool",
+        "Mainz 05",
+        "Werder Bremen"
+      ],
+      "answer": 0,
+      "fact": "Forest signed Taiwo Awoniyi from Union Berlin in the summer of 2022, and he scored 10 Premier League goals in his first season."
+    },
+    {
+      "theme": "Transfers",
+      "level": 2,
+      "q": "Which club did Forest sign midfielder Morgan Gibbs-White from in 2022?",
+      "options": [
+        "Wolverhampton Wanderers",
+        "Aston Villa",
+        "Leicester City",
+        "Burnley"
+      ],
+      "answer": 0,
+      "fact": "Forest signed Morgan Gibbs-White from Wolverhampton Wanderers in August 2022 for a club-record fee of about £42.5 million."
+    },
+    {
+      "theme": "Transfers",
+      "level": 2,
+      "q": "Which club did Forest sell forward Brennan Johnson to in 2023?",
+      "options": [
+        "Tottenham Hotspur",
+        "West Ham United",
+        "Aston Villa",
+        "Brentford"
+      ],
+      "answer": 0,
+      "fact": "Forest sold academy graduate Brennan Johnson to Tottenham Hotspur in September 2023."
+    },
+    {
+      "theme": "Cup Glory & Europe",
+      "level": 3,
+      "q": "Which club did Forest beat 3-2 in the 1979 League Cup final?",
+      "options": [
+        "Southampton",
+        "Wolverhampton Wanderers",
+        "Everton",
+        "Aston Villa"
+      ],
+      "answer": 0,
+      "fact": "Forest beat Southampton 3-2 at Wembley in 1979, with Garry Birtles scoring twice and Tony Woodcock adding the third, to retain the League Cup."
+    },
+    {
+      "theme": "Cup Glory & Europe",
+      "level": 3,
+      "q": "Which club did Forest beat 3-1 in the 1989 League Cup final?",
+      "options": [
+        "Luton Town",
+        "Oldham Athletic",
+        "Sheffield Wednesday",
+        "West Ham United"
+      ],
+      "answer": 0,
+      "fact": "Forest beat Luton Town 3-1 at Wembley in 1989 to win the League Cup for the third time."
+    },
+    {
+      "theme": "Cup Glory & Europe",
+      "level": 3,
+      "q": "Which club did Forest beat 2-1 on aggregate to win the 1979 European Super Cup?",
+      "options": [
+        "Real Madrid",
+        "Barcelona",
+        "Valencia",
+        "Bayern Munich"
+      ],
+      "answer": 1,
+      "fact": "Forest won the 1979 European Super Cup 2-1 on aggregate against Barcelona, with Charlie George scoring in the 1-0 first-leg win and Kenny Burns equalising at Camp Nou."
+    },
+    {
+      "theme": "Transfers",
+      "level": 3,
+      "q": "Which non-league club did Forest sign Garry Birtles from in 1976?",
+      "options": [
+        "Long Eaton United",
+        "Worksop Town",
+        "Grantham Town",
+        "Altrincham"
+      ],
+      "answer": 0,
+      "fact": "Forest signed Garry Birtles from non-league Long Eaton United for £2,000; he went on to score twice in the 1979 League Cup final and in Europe."
+    },
+    {
+      "theme": "Transfers",
+      "level": 3,
+      "q": "Which club did Forest sign midfielder Archie Gemmill from in 1977?",
+      "options": [
+        "Derby County",
+        "Leeds United",
+        "Notts County",
+        "Birmingham City"
+      ],
+      "answer": 0,
+      "fact": "Archie Gemmill joined Forest from Derby County in September 1977 and became a key midfielder in the title-winning and European Cup sides."
+    },
+    {
+      "theme": "Transfers",
+      "level": 3,
+      "q": "Which club did Forest sign defender Larry Lloyd from in 1976?",
+      "options": [
+        "Liverpool",
+        "Coventry City",
+        "Bristol Rovers",
+        "Stoke City"
+      ],
+      "answer": 1,
+      "fact": "Larry Lloyd joined Forest from Coventry City in 1976 and won two European Cups with the club."
+    },
+    {
+      "theme": "Transfers",
+      "level": 3,
+      "q": "Which club did Forest sign defender Kenny Burns from in 1977?",
+      "options": [
+        "Birmingham City",
+        "Derby County",
+        "Rangers",
+        "Notts County"
+      ],
+      "answer": 0,
+      "fact": "Forest signed Kenny Burns from Birmingham City in 1977, and Brian Clough converted him from forward to defender."
+    },
+    {
+      "theme": "Transfers",
+      "level": 3,
+      "q": "Which club did Forest sign captain John McGovern from in 1975?",
+      "options": [
+        "Leeds United",
+        "Derby County",
+        "Hartlepool United",
+        "Rangers"
+      ],
+      "answer": 0,
+      "fact": "Brian Clough signed John McGovern, his former player at Hartlepool and Derby, from Leeds United in February 1975; McGovern captained Forest in both European Cup finals."
+    },
+    {
+      "theme": "Transfers",
+      "level": 3,
+      "q": "Which club did Forest sign defender Frank Clark from in 1975?",
+      "options": [
+        "Newcastle United",
+        "Leeds United",
+        "Sunderland",
+        "Middlesbrough"
+      ],
+      "answer": 0,
+      "fact": "Frank Clark joined Nottingham Forest on a free transfer from Newcastle United in 1975 and later managed the club."
+    },
+    {
+      "theme": "Legends",
+      "level": 3,
+      "q": "Who captained Nottingham Forest to the 1989 and 1990 League Cup wins?",
+      "options": [
+        "John McGovern",
+        "Stuart Pearce",
+        "Des Walker",
+        "Nigel Clough"
+      ],
+      "answer": 1,
+      "fact": "Stuart Pearce, Forest's long-serving left-back, captained the club when they won the League Cup in 1989 and 1990."
+    }
+  ]
+}

@@ -1,0 +1,429 @@
+{
+  "id": "psg",
+  "questions": [
+    {
+      "theme": "Identidad del club",
+      "level": 1,
+      "q": "¿En qué ciudad tiene su sede el Paris Saint-Germain?",
+      "options": ["París", "Lyon", "Lille", "Marsella"],
+      "answer": 0,
+      "fact": "El Paris Saint-Germain tiene su sede en París, la capital de Francia."
+    },
+    {
+      "theme": "Identidad del club",
+      "level": 1,
+      "q": "¿Cuáles son los colores tradicionales del PSG?",
+      "options": ["Rojo y amarillo", "Verde y blanco", "Negro y blanco", "Azul marino, rojo y blanco"],
+      "answer": 3,
+      "fact": "El PSG juega de azul marino con una franja roja central y es conocido como Les Rouge-et-Bleu."
+    },
+    {
+      "theme": "Identidad del club",
+      "level": 1,
+      "q": "¿En qué año se fundó el Paris Saint-Germain?",
+      "options": ["1980", "1970", "1950", "1960"],
+      "answer": 1,
+      "fact": "El Paris Saint-Germain se fundó el 12 de agosto de 1970."
+    },
+    {
+      "theme": "Identidad del club",
+      "level": 3,
+      "q": "El PSG nació en 1970 de la fusión del Paris FC y ¿qué otro club?",
+      "options": ["Stade Français", "Red Star", "Racing Club de Paris", "Stade Saint-Germain"],
+      "answer": 3,
+      "fact": "El Paris Saint-Germain se creó en 1970 con la fusión del Paris FC y el Stade Saint-Germain."
+    },
+    {
+      "theme": "Identidad del club",
+      "level": 2,
+      "q": "¿En qué año compró Qatar Sports Investments el Paris Saint-Germain?",
+      "options": ["2008", "2007", "2014", "2011"],
+      "answer": 3,
+      "fact": "Qatar Sports Investments se convirtió en propietario del PSG en 2011, con Nasser Al-Khelaifi como presidente."
+    },
+    {
+      "theme": "Identidad del club",
+      "level": 2,
+      "q": "¿Qué famoso monumento de París aparece en el escudo del PSG?",
+      "options": ["La Torre Eiffel", "El Arco de Triunfo", "Notre-Dame", "Sacré-Cœur"],
+      "answer": 0,
+      "fact": "El escudo del PSG muestra la Torre Eiffel, el símbolo de París."
+    },
+    {
+      "theme": "Primeros años y primeros títulos",
+      "level": 1,
+      "q": "¿Qué trofeo ganó el PSG por primera vez en 1982?",
+      "options": ["Copa de la Liga", "Champions League", "Ligue 1", "Copa de Francia"],
+      "answer": 3,
+      "fact": "La Copa de Francia de 1982 fue el primer gran título del PSG, logrado 15 años después de la fundación del club."
+    },
+    {
+      "theme": "Primeros años y primeros títulos",
+      "level": 1,
+      "q": "¿A qué club francés venció el PSG en los penaltis en la final de la Copa de Francia de 1982?",
+      "options": ["Lyon", "Saint-Étienne", "Nantes", "Marsella"],
+      "answer": 1,
+      "fact": "La final en el Parc des Princes terminó 2-2 tras la prórroga y el PSG ganó 6-5 en los penaltis al Saint-Étienne."
+    },
+    {
+      "theme": "Primeros años y primeros títulos",
+      "level": 2,
+      "q": "¿Quién era el entrenador del PSG cuando ganó su primer título de Ligue 1 en 1985-86?",
+      "options": ["Luis Fernández", "Gérard Houllier", "Tomislav Ivić", "Artur Jorge"],
+      "answer": 1,
+      "fact": "Gérard Houllier dirigió al PSG de 1985 a 1988 y lo llevó a su primer título de liga en 1985-86."
+    },
+    {
+      "theme": "Primeros años y primeros títulos",
+      "level": 2,
+      "q": "¿En qué año ganó el PSG la Recopa de Europa?",
+      "options": ["1994", "1996", "1995", "1997"],
+      "answer": 1,
+      "fact": "El PSG venció 1-0 al Rapid de Viena en la final de la Recopa de 1996, disputada en Bruselas el 15 de mayo de 1996."
+    },
+    {
+      "theme": "Primeros años y primeros títulos",
+      "level": 3,
+      "q": "¿Quién marcó el gol del PSG en la final de la Recopa de 1996?",
+      "options": ["Patrice Loko", "Youri Djorkaeff", "Bruno N'Gotty", "Raí"],
+      "answer": 2,
+      "fact": "El defensa Bruno N'Gotty marcó el único gol en la victoria por 1-0 del PSG ante el Rapid de Viena en Bruselas."
+    },
+    {
+      "theme": "Primeros años y primeros títulos",
+      "level": 2,
+      "q": "¿Qué jugador del PSG ganó el Balón de Oro en 1995?",
+      "options": ["George Weah", "David Ginola", "Raí", "Youri Djorkaeff"],
+      "answer": 0,
+      "fact": "George Weah ganó el Balón de Oro y el FIFA World Player of the Year en 1995 mientras jugaba en el PSG, antes de fichar por el Milan."
+    },
+    {
+      "theme": "Parc des Princes",
+      "level": 1,
+      "q": "¿Cómo se llama el estadio del PSG?",
+      "options": ["Stade Vélodrome", "Stade Geoffroy-Guichard", "Stade de France", "Parc des Princes"],
+      "answer": 3,
+      "fact": "El PSG disputa sus partidos como local en el Parc des Princes desde 1974."
+    },
+    {
+      "theme": "Parc des Princes",
+      "level": 2,
+      "q": "¿En qué ciudad está el Parc des Princes?",
+      "options": ["Marsella", "Lyon", "París", "Burdeos"],
+      "answer": 2,
+      "fact": "El Parc des Princes está en el suroeste de París, dentro del anillo de bulevares de la ciudad."
+    },
+    {
+      "theme": "Parc des Princes",
+      "level": 2,
+      "q": "¿Cuántos espectadores caben aproximadamente en el Parc des Princes?",
+      "options": ["65.000", "30.000", "80.000", "48.000"],
+      "answer": 3,
+      "fact": "El Parc des Princes tiene capacidad para unos 48.000 espectadores."
+    },
+    {
+      "theme": "Parc des Princes",
+      "level": 3,
+      "q": "¿En qué año se trasladó el PSG al Parc des Princes?",
+      "options": ["1970", "1977", "1974", "1972"],
+      "answer": 2,
+      "fact": "El PSG se trasladó al Parc des Princes en 1974, el año en que regresó a la primera división francesa."
+    },
+    {
+      "theme": "La era QSI",
+      "level": 1,
+      "q": "¿Quién es presidente del PSG desde 2011?",
+      "options": ["Nasser Al-Khelaifi", "Jean-Michel Aulas", "Florentino Pérez", "Karl-Heinz Rummenigge"],
+      "answer": 0,
+      "fact": "Nasser Al-Khelaifi se convirtió en presidente del PSG en 2011 tras la compra por QSI."
+    },
+    {
+      "theme": "La era QSI",
+      "level": 3,
+      "q": "¿Quién era el entrenador del PSG cuando ganó su primer título de Ligue 1 de la era QSI en 2012-13?",
+      "options": ["Unai Emery", "Laurent Blanc", "Thomas Tuchel", "Carlo Ancelotti"],
+      "answer": 3,
+      "fact": "Carlo Ancelotti llevó al PSG al título de Ligue 1 de 2012-13 en su primera temporada completa en el club."
+    },
+    {
+      "theme": "La era QSI",
+      "level": 2,
+      "q": "¿Qué delantero sueco fichó por el PSG en 2012 y se convirtió entonces en el máximo goleador del club?",
+      "options": ["Gonzalo Higuaín", "Zlatan Ibrahimović", "Karim Benzema", "Edinson Cavani"],
+      "answer": 1,
+      "fact": "Zlatan Ibrahimović marcó 156 goles en 180 partidos con el PSG entre 2012 y 2016."
+    },
+    {
+      "theme": "La era QSI",
+      "level": 2,
+      "q": "¿Cuántos goles marcó Zlatan Ibrahimović en la Ligue 1 en 2015-16, récord del club?",
+      "options": ["30", "44", "25", "38"],
+      "answer": 3,
+      "fact": "Zlatan Ibrahimović marcó 38 goles ligueros en 2015-16, récord del PSG en una sola temporada de Ligue 1."
+    },
+    {
+      "theme": "La era QSI",
+      "level": 3,
+      "q": "¿Qué delantero fichó por el PSG procedente del Barcelona en 2017 por un precio récord mundial?",
+      "options": ["Kylian Mbappé", "Ousmane Dembélé", "Neymar", "Philippe Coutinho"],
+      "answer": 2,
+      "fact": "Neymar fichó por el PSG en agosto de 2017 por 222 millones de euros, el traspaso más caro de la historia."
+    },
+    {
+      "theme": "La era QSI",
+      "level": 3,
+      "q": "¿Qué delantero del PSG marcó 200 goles con el club entre 2013 y 2020?",
+      "options": ["Edinson Cavani", "Safet Sušić", "Pedro Pauleta", "Zlatan Ibrahimović"],
+      "answer": 0,
+      "fact": "Edinson Cavani marcó 200 goles en 301 partidos con el PSG, solo por detrás de Kylian Mbappé en la lista histórica del club."
+    },
+    {
+      "theme": "La era QSI",
+      "level": 3,
+      "q": "El PSG jugó su primera final de la Champions League en 2019-20; ¿qué club le venció 1-0 en Lisboa?",
+      "options": ["Lyon", "Borussia Dortmund", "RB Leipzig", "Bayern Múnich"],
+      "answer": 3,
+      "fact": "Kingsley Coman marcó el único gol en la victoria por 1-0 del Bayern Múnich sobre el PSG en la final de la Champions League de 2020 en Lisboa."
+    },
+    {
+      "theme": "Noches europeas",
+      "level": 1,
+      "q": "¿Cuántas Champions League ha ganado el Paris Saint-Germain?",
+      "options": ["0", "2", "1", "3"],
+      "answer": 1,
+      "fact": "El PSG ganó la Champions League en 2025 y de nuevo en 2026, ambas veces con Luis Enrique."
+    },
+    {
+      "theme": "Noches europeas",
+      "level": 1,
+      "q": "¿En qué ciudad ganó el PSG su primera Champions League, venciendo 5-0 al Inter en 2025?",
+      "options": ["Londres", "Lisboa", "Múnich", "París"],
+      "answer": 2,
+      "fact": "El PSG venció 5-0 al Inter de Milán en la final de la Champions League de 2025 en Múnich, el 31 de mayo de 2025."
+    },
+    {
+      "theme": "Noches europeas",
+      "level": 1,
+      "q": "¿A qué club italiano venció el PSG por 5-0 en la final de la Champions League de 2025?",
+      "options": ["Juventus", "AC Milan", "Napoli", "Inter de Milán"],
+      "answer": 3,
+      "fact": "El 5-0 del PSG al Inter de Milán es la mayor diferencia de goles en una final de la Copa de Europa y de la Champions League."
+    },
+    {
+      "theme": "Noches europeas",
+      "level": 2,
+      "q": "¿Quién marcó dos goles para el PSG en la final de la Champions League de 2025?",
+      "options": ["Achraf Hakimi", "Khvicha Kvaratskhelia", "Désiré Doué", "Ousmane Dembélé"],
+      "answer": 2,
+      "fact": "Désiré Doué marcó dos goles en el 5-0 al Inter; Hakimi, Kvaratskhelia y Mayulu marcaron los demás."
+    },
+    {
+      "theme": "Noches europeas",
+      "level": 3,
+      "q": "¿A qué club venció el PSG en los penaltis en la final de la Champions League de 2026 en Budapest?",
+      "options": ["Real Madrid", "Liverpool", "Manchester City", "Arsenal"],
+      "answer": 3,
+      "fact": "La final terminó 1-1 tras la prórroga y el PSG ganó 4-3 en los penaltis el 30 de mayo de 2026 en Budapest."
+    },
+    {
+      "theme": "Noches europeas",
+      "level": 2,
+      "q": "¿Qué delantero del PSG fue el máximo goleador de la Champions League 2025-26 con 10 goles?",
+      "options": ["Bradley Barcola", "Ousmane Dembélé", "Khvicha Kvaratskhelia", "Désiré Doué"],
+      "answer": 2,
+      "fact": "Khvicha Kvaratskhelia marcó 10 goles en la Champions League 2025-26 y dio además seis asistencias."
+    },
+    {
+      "theme": "Noches europeas",
+      "level": 3,
+      "q": "¿A qué club venció el PSG por 6-1 en la vuelta de los octavos de final de la Champions League 2016-17 para completar una famosa 'Remontada'?",
+      "options": ["Chelsea", "Barcelona", "Bayern Múnich", "Real Madrid"],
+      "answer": 1,
+      "fact": "El Barcelona ganó 6-1 en el Camp Nou el 8 de marzo de 2017 después de que el PSG se hubiera impuesto 4-0 en la ida."
+    },
+    {
+      "theme": "Noches europeas",
+      "level": 3,
+      "q": "¿Quién marcó el gol del PSG en el empate 1-1 con el Arsenal en la final de la Champions League de 2026?",
+      "options": ["Vitinha", "Désiré Doué", "Ousmane Dembélé", "Khvicha Kvaratskhelia"],
+      "answer": 2,
+      "fact": "Ousmane Dembélé marcó de penalti en el minuto 65 después de que Kai Havertz adelantara al Arsenal en el minuto 6."
+    },
+    {
+      "theme": "Noches europeas",
+      "level": 3,
+      "q": "¿Qué club venció 3-0 al PSG en la final del Mundial de Clubes de la FIFA de 2025 en Estados Unidos?",
+      "options": ["Real Madrid", "Flamengo", "Palmeiras", "Chelsea"],
+      "answer": 3,
+      "fact": "El Chelsea venció 3-0 al PSG en la final del Mundial de Clubes de la FIFA de 2025, disputada en el MetLife Stadium el 13 de julio de 2025."
+    },
+    {
+      "theme": "Leyendas",
+      "level": 1,
+      "q": "¿Qué delantero francés es el máximo goleador histórico del PSG?",
+      "options": ["Zlatan Ibrahimović", "Edinson Cavani", "Kylian Mbappé", "Neymar"],
+      "answer": 2,
+      "fact": "Kylian Mbappé marcó 256 goles en 308 partidos con el PSG entre 2017 y 2024."
+    },
+    {
+      "theme": "Leyendas",
+      "level": 2,
+      "q": "¿Qué centrocampista ofensivo y capitán brasileño jugó en el PSG de 1993 a 1998?",
+      "options": ["Raí", "Cafu", "Roberto Carlos", "Aldair"],
+      "answer": 0,
+      "fact": "Raí llegó al PSG procedente del São Paulo en 1993 y fue capitán del club antes de regresar a Brasil en 1998."
+    },
+    {
+      "theme": "Leyendas",
+      "level": 2,
+      "q": "¿Qué portero defendió la portería del PSG en la final de la Recopa de 1996?",
+      "options": ["Lionel Letizi", "Fabien Barthez", "Bernard Lama", "Ulrich Ramé"],
+      "answer": 2,
+      "fact": "Bernard Lama dejó la portería a cero en el 1-0 del PSG al Rapid de Viena en la final de 1996."
+    },
+    {
+      "theme": "Leyendas",
+      "level": 3,
+      "q": "¿Qué delantero portugués marcó 109 goles con el PSG entre 2003 y 2008?",
+      "options": ["Pedro Pauleta", "Nuno Gomes", "Hélder Postiga", "Hugo Almeida"],
+      "answer": 0,
+      "fact": "Pedro Pauleta marcó 109 goles en 211 partidos con el PSG y fue el máximo goleador del club hasta la llegada de Zlatan Ibrahimović."
+    },
+    {
+      "theme": "Leyendas",
+      "level": 2,
+      "q": "¿Qué delantero brasileño brilló en el PSG de 2001 a 2003 antes de fichar por el Barcelona?",
+      "options": ["Kaká", "Ronaldinho", "Robinho", "Rivaldo"],
+      "answer": 1,
+      "fact": "Ronaldinho jugó en el PSG de 2001 a 2003 antes de firmar por el Barcelona."
+    },
+    {
+      "theme": "Leyendas",
+      "level": 2,
+      "q": "¿Qué campeón del mundo de 1998 jugó en el PSG entre 1990 y 1995?",
+      "options": ["Laurent Blanc", "Didier Deschamps", "Youri Djorkaeff", "Zinedine Zidane"],
+      "answer": 2,
+      "fact": "Youri Djorkaeff jugó en el PSG de 1990 a 1995 y formó parte de la selección francesa campeona del mundo en 1998."
+    },
+    {
+      "theme": "Leyendas",
+      "level": 3,
+      "q": "¿Quién es el jugador con más partidos en la historia del PSG?",
+      "options": ["Jean-Marc Pilorget", "Safet Sušić", "Marquinhos", "Thiago Silva"],
+      "answer": 2,
+      "fact": "Marquinhos llegó al PSG en 2013 y se convirtió en el jugador con más partidos del club, superando el récord de Jean-Marc Pilorget."
+    },
+    {
+      "theme": "Entrenadores",
+      "level": 1,
+      "q": "¿Qué entrenador llevó al PSG a ganar la Champions League y el triplete en 2024-25?",
+      "options": ["Luis Enrique", "Mauricio Pochettino", "Thomas Tuchel", "Christophe Galtier"],
+      "answer": 0,
+      "fact": "Luis Enrique ganó el triplete de Ligue 1, Copa de Francia y Champions League con el PSG en 2024-25."
+    },
+    {
+      "theme": "Entrenadores",
+      "level": 2,
+      "q": "¿Qué entrenador dirigía al PSG en la final de la Champions League de 2020?",
+      "options": ["Mauricio Pochettino", "Thomas Tuchel", "Laurent Blanc", "Unai Emery"],
+      "answer": 1,
+      "fact": "Thomas Tuchel entrenó al PSG de 2018 a 2020 y lo llevó a la final de la Champions League de 2020."
+    },
+    {
+      "theme": "Entrenadores",
+      "level": 2,
+      "q": "¿Qué entrenador español dirigió al PSG en 2016-17 y después ganó la Europa League con el Villarreal?",
+      "options": ["Julen Lopetegui", "Luis Enrique", "Unai Emery", "Rafa Benítez"],
+      "answer": 2,
+      "fact": "Unai Emery entrenó al PSG en 2016-17 y ganó la Europa League 2020-21 con el Villarreal."
+    },
+    {
+      "theme": "Entrenadores",
+      "level": 3,
+      "q": "¿Quién dirigió al PSG en la Recopa de 1995-96?",
+      "options": ["Gérard Houllier", "Luis Fernández", "Philippe Bergeroo", "Artur Jorge"],
+      "answer": 1,
+      "fact": "Luis Fernández entrenó al PSG de 1994 a 1996 y lo llevó a ganar la Recopa en 1996."
+    },
+    {
+      "theme": "Entrenadores",
+      "level": 2,
+      "q": "¿Qué entrenador fue destituido por el PSG en diciembre de 2011 y sustituido por Carlo Ancelotti?",
+      "options": ["Antoine Kombouaré", "Laurent Blanc", "Paul Le Guen", "Christophe Galtier"],
+      "answer": 0,
+      "fact": "Antoine Kombouaré fue destituido en diciembre de 2011 y Carlo Ancelotti se hizo cargo del banquillo del Parc des Princes."
+    },
+    {
+      "theme": "Trofeos y récords",
+      "level": 1,
+      "q": "¿Cuántos títulos de Ligue 1 tenía el PSG tras levantar el trofeo de 2025-26?",
+      "options": ["14", "15", "12", "13"],
+      "answer": 0,
+      "fact": "El título de 2025-26 fue el decimocuarto de Ligue 1 del PSG y el quinto consecutivo."
+    },
+    {
+      "theme": "Trofeos y récords",
+      "level": 1,
+      "q": "¿Qué club ha ganado más títulos de la Copa de Francia?",
+      "options": ["Paris Saint-Germain", "Marsella", "Saint-Étienne", "Lille"],
+      "answer": 0,
+      "fact": "El PSG ha ganado 16 veces la Copa de Francia, récord; el Marsella es segundo con 10."
+    },
+    {
+      "theme": "Trofeos y récords",
+      "level": 3,
+      "q": "¿A qué club venció el PSG por 3-0 en la final de la Copa de Francia de 2025?",
+      "options": ["Lyon", "Mónaco", "Reims", "Rennes"],
+      "answer": 2,
+      "fact": "El PSG venció 3-0 al Reims en el Stade de France el 24 de mayo de 2025, con dos goles de Bradley Barcola y uno de Achraf Hakimi."
+    },
+    {
+      "theme": "Trofeos y récords",
+      "level": 2,
+      "q": "El PSG ganó cinco títulos consecutivos de Ligue 1 de 2021-22 a 2025-26; ¿qué tuvo de especial esa racha?",
+      "options": ["Se logró con cinco entrenadores distintos", "Fue la primera vez que el club ganó cinco títulos de liga seguidos", "Fue la primera vez que un club francés ganó cinco seguidos", "Incluyó una temporada invicta"],
+      "answer": 1,
+      "fact": "El título de 2025-26 supuso por primera vez en la historia del PSG cinco títulos de Ligue 1 consecutivos."
+    },
+    {
+      "theme": "Trofeos y récords",
+      "level": 3,
+      "q": "En agosto de 2025, ¿qué trofeo ganó el PSG por primera vez al vencer al Tottenham en los penaltis?",
+      "options": ["UEFA Europa League", "Copa Intercontinental de la FIFA", "Recopa de Europa de la UEFA", "Supercopa de Europa de la UEFA"],
+      "answer": 3,
+      "fact": "El PSG empató 2-2 con el Tottenham y ganó la Supercopa de Europa de 2025 por 4-3 en los penaltis el 13 de agosto de 2025 en Udine."
+    },
+    {
+      "theme": "Trofeos y récords",
+      "level": 3,
+      "q": "¿Qué extremo del PSG ganó el Balón de Oro de 2025?",
+      "options": ["Kylian Mbappé", "Ousmane Dembélé", "Khvicha Kvaratskhelia", "Désiré Doué"],
+      "answer": 1,
+      "fact": "Ousmane Dembélé ganó el Balón de Oro de 2025 después de la temporada del triplete del PSG."
+    },
+    {
+      "theme": "Rivalidades y cultura",
+      "level": 1,
+      "q": "¿Cómo se llama la rivalidad entre el PSG y el Marsella?",
+      "options": ["Le Classique", "Old Firm", "Derby della Madonnina", "Der Klassiker"],
+      "answer": 0,
+      "fact": "Le Classique es el nombre que reciben los partidos entre el Paris Saint-Germain y el Olympique de Marsella."
+    },
+    {
+      "theme": "Rivalidades y cultura",
+      "level": 2,
+      "q": "¿Qué lema del PSG, creado por los ultras Supras Auteuil, es famoso en el Parc des Princes?",
+      "options": ["Vive la France", "Ici c'est Paris", "Allez les Bleus", "Paris toujours"],
+      "answer": 1,
+      "fact": "'Ici, c'est Paris' fue creado por los ultras Supras Auteuil y registrado como marca en 2008; 'Paris est magique' es otro lema emblemático del PSG."
+    },
+    {
+      "theme": "Rivalidades y cultura",
+      "level": 3,
+      "q": "¿Qué gran torneo internacional acogió el Parc des Princes en 2016?",
+      "options": ["La Eurocopa 2016 de la UEFA", "Los Juegos Olímpicos de 2012", "La Copa Confederaciones de 2017", "El Mundial de 2018"],
+      "answer": 0,
+      "fact": "El Parc des Princes fue uno de los estadios de la Eurocopa 2016 de la UEFA en Francia."
+    }
+  ]
+}

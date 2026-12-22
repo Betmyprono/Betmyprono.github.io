@@ -1,0 +1,694 @@
+{
+  "id": "aston-villa",
+  "questions": [
+    {
+      "theme": "Stadium & Fans",
+      "level": 1,
+      "q": "Which stadium is Aston Villa's home ground?",
+      "options": [
+        "St Andrew's",
+        "Villa Park",
+        "The Hawthorns",
+        "King Power Stadium"
+      ],
+      "answer": 1,
+      "fact": "Villa Park in Birmingham has been Aston Villa's home since April 1897 and is the largest football stadium in the English Midlands."
+    },
+    {
+      "theme": "Club Identity",
+      "level": 1,
+      "q": "What are Aston Villa's traditional club colours?",
+      "options": [
+        "Red and white",
+        "Blue and white",
+        "Claret and sky blue",
+        "Black and white"
+      ],
+      "answer": 2,
+      "fact": "Villa have worn claret shirts with sky-blue sleeves since the 1880s, and the combination is still the heart of the club's identity."
+    },
+    {
+      "theme": "Club Identity",
+      "level": 1,
+      "q": "What is Aston Villa's best-known nickname?",
+      "options": [
+        "The Villans",
+        "The Cherries",
+        "The Toffees",
+        "The Foxes"
+      ],
+      "answer": 0,
+      "fact": "Aston Villa are known as the Villans, and also as the Lions, a nod to the rampant lion on the club crest."
+    },
+    {
+      "theme": "Club Identity",
+      "level": 1,
+      "q": "In which English city is Aston Villa based?",
+      "options": [
+        "London",
+        "Manchester",
+        "Liverpool",
+        "Birmingham"
+      ],
+      "answer": 3,
+      "fact": "Aston Villa are based in Aston, Birmingham, and have played in the city at Villa Park since 1897."
+    },
+    {
+      "theme": "Stadium & Fans",
+      "level": 1,
+      "q": "Which famous stand at Villa Park is the big home end behind one of the goals?",
+      "options": [
+        "The Kop",
+        "The Shed End",
+        "The Holte End",
+        "The Stretford End"
+      ],
+      "answer": 2,
+      "fact": "The Holte End is Villa Park's most famous stand and was once the largest behind-the-goal terrace in Europe."
+    },
+    {
+      "theme": "Club Identity",
+      "level": 1,
+      "q": "Which animal is featured on Aston Villa's crest?",
+      "options": [
+        "An eagle",
+        "A lion",
+        "A magpie",
+        "A seagull"
+      ],
+      "answer": 1,
+      "fact": "A rampant lion sits on Aston Villa's claret-and-blue crest, which is why the club is also nicknamed the Lions."
+    },
+    {
+      "theme": "Rivalry",
+      "level": 1,
+      "q": "What is the name of the derby between Aston Villa and Birmingham City?",
+      "options": [
+        "The Second City derby",
+        "The North London derby",
+        "The Merseyside derby",
+        "The Manchester derby"
+      ],
+      "answer": 0,
+      "fact": "Villa's meetings with Birmingham City are called the Second City derby because both clubs come from Birmingham, England's second-largest city."
+    },
+    {
+      "theme": "Rivalry",
+      "level": 1,
+      "q": "Which of these clubs is Aston Villa's closest local rival?",
+      "options": [
+        "Wolverhampton Wanderers",
+        "West Bromwich Albion",
+        "Coventry City",
+        "Birmingham City"
+      ],
+      "answer": 3,
+      "fact": "Aston Villa's fiercest rivalry is with Birmingham City, while West Bromwich Albion and Wolves are also long-standing West Midlands rivals."
+    },
+    {
+      "theme": "Origins",
+      "level": 2,
+      "q": "In which year was Aston Villa founded?",
+      "options": [
+        "1874",
+        "1878",
+        "1882",
+        "1868"
+      ],
+      "answer": 0,
+      "fact": "Aston Villa were founded on 21 November 1874 by members of a Wesleyan chapel cricket team in Aston."
+    },
+    {
+      "theme": "Origins",
+      "level": 2,
+      "q": "Aston Villa director William McGregor is known as the father of which competition?",
+      "options": [
+        "The FA Cup",
+        "The Football League",
+        "The League Cup",
+        "The Community Shield"
+      ],
+      "answer": 1,
+      "fact": "William McGregor proposed the creation of the Football League in 1888, and Aston Villa became one of its 12 founder members."
+    },
+    {
+      "theme": "Origins",
+      "level": 2,
+      "q": "In which year were Aston Villa founder members of the Football League?",
+      "options": [
+        "1885",
+        "1892",
+        "1888",
+        "1900"
+      ],
+      "answer": 2,
+      "fact": "The Football League's first season was 1888-89, with 12 clubs including Aston Villa, Blackburn Rovers and Preston North End."
+    },
+    {
+      "theme": "Cup Glory",
+      "level": 2,
+      "q": "In which year did Aston Villa win the inaugural Football League Cup?",
+      "options": [
+        "1957",
+        "1967",
+        "1975",
+        "1961"
+      ],
+      "answer": 3,
+      "fact": "Villa beat Rotherham United 3-2 on aggregate in the first League Cup final in 1960-61, recovering from a 2-0 first-leg defeat."
+    },
+    {
+      "theme": "Honours",
+      "level": 2,
+      "q": "How many league titles have Aston Villa won?",
+      "options": [
+        "Five",
+        "Four",
+        "Seven",
+        "Nine"
+      ],
+      "answer": 2,
+      "fact": "Aston Villa have won the First Division seven times, most recently in 1980-81."
+    },
+    {
+      "theme": "Honours",
+      "level": 2,
+      "q": "How many FA Cups have Aston Villa won?",
+      "options": [
+        "Five",
+        "Six",
+        "Eight",
+        "Seven"
+      ],
+      "answer": 3,
+      "fact": "Villa have won the FA Cup seven times, first in 1887 and most recently in 1957."
+    },
+    {
+      "theme": "Legends",
+      "level": 2,
+      "q": "Who managed Aston Villa to the First Division title in 1980-81?",
+      "options": [
+        "Ron Saunders",
+        "Tony Barton",
+        "Graham Taylor",
+        "Ron Atkinson"
+      ],
+      "answer": 0,
+      "fact": "Ron Saunders led Villa to the 1980-81 league title, the club's seventh and most recent top-flight championship."
+    },
+    {
+      "theme": "Cup Glory & Europe",
+      "level": 2,
+      "q": "Which Aston Villa winger crossed for Peter Withe's winning goal in the 1982 European Cup final?",
+      "options": [
+        "Gordon Cowans",
+        "Tony Morley",
+        "Gary Shaw",
+        "Des Bremner"
+      ],
+      "answer": 1,
+      "fact": "Tony Morley beat his marker on the left and crossed for Peter Withe to score the only goal of the 1982 European Cup final in the 67th minute."
+    },
+    {
+      "theme": "Cup Glory",
+      "level": 3,
+      "q": "Aston Villa won the 1896-97 double as League champions and FA Cup winners. Which club had been the first to win that double?",
+      "options": [
+        "Sunderland",
+        "Blackburn Rovers",
+        "Everton",
+        "Preston North End"
+      ],
+      "answer": 3,
+      "fact": "Preston North End completed the first League and FA Cup double in 1888-89, and Aston Villa became the second club to do it in 1896-97."
+    },
+    {
+      "theme": "Cup Glory",
+      "level": 3,
+      "q": "Bob Chatt is credited with the fastest goal in FA Cup final history, scoring for Villa in 1895. How quickly was his goal timed?",
+      "options": [
+        "15 seconds",
+        "20 seconds",
+        "30 seconds",
+        "60 seconds"
+      ],
+      "answer": 2,
+      "fact": "Chatt scored after about 30 seconds in the 1895 final against West Bromwich Albion, a record that stood for 114 years until Louis Saha scored after 25 seconds in 2009."
+    },
+    {
+      "theme": "Cup Glory",
+      "level": 3,
+      "q": "Who scored both Aston Villa goals in the 1957 FA Cup final win over Manchester United?",
+      "options": [
+        "Peter McParland",
+        "Johnny Dixon",
+        "Gerry Hitchens",
+        "Les Smith"
+      ],
+      "answer": 0,
+      "fact": "Peter McParland scored in the 68th and 73rd minutes as Villa beat Manchester United 2-1 at Wembley, denying the Busby Babes the double."
+    },
+    {
+      "theme": "Cup Glory & Europe",
+      "level": 3,
+      "q": "Who captained Aston Villa when they won the European Cup in 1982?",
+      "options": [
+        "Allan Evans",
+        "Dennis Mortimer",
+        "Kenny Swain",
+        "Gordon Cowans"
+      ],
+      "answer": 1,
+      "fact": "Dennis Mortimer captained Villa to a 1-0 win over Bayern Munich in Rotterdam on 26 May 1982 and lifted the European Cup."
+    },
+    {
+      "theme": "Cup Glory & Europe",
+      "level": 3,
+      "q": "Which goalkeeper came on for the injured Jimmy Rimmer and starred in Villa's 1982 European Cup final win?",
+      "options": [
+        "Nigel Spink",
+        "Mark Bosnich",
+        "David James",
+        "Peter Enckelman"
+      ],
+      "answer": 0,
+      "fact": "Nigel Spink replaced Jimmy Rimmer early in the first half and made a series of fine saves against Bayern Munich in only his second senior appearance for Villa."
+    },
+    {
+      "theme": "Modern Era",
+      "level": 3,
+      "q": "Which manager led Aston Villa to a fourth-place Premier League finish and Champions League qualification in 2023-24?",
+      "options": [
+        "Mikel Arteta",
+        "Unai Emery",
+        "Mauricio Pochettino",
+        "Rafael Benitez"
+      ],
+      "answer": 1,
+      "fact": "Unai Emery took over in October 2022 and guided Villa to fourth place in 2023-24, returning the club to Europe's top competition for the first time since 1982-83."
+    },
+    {
+      "theme": "Records",
+      "level": 3,
+      "q": "Who is Aston Villa's all-time record appearance maker, with 660 games between 1961 and 1975?",
+      "options": [
+        "Billy Walker",
+        "Gareth Barry",
+        "Charlie Aitken",
+        "Gordon Cowans"
+      ],
+      "answer": 2,
+      "fact": "Charlie Aitken made 660 appearances for Aston Villa between 1961 and 1975, more than any other player in the club's history."
+    },
+    {
+      "theme": "Modern Era",
+      "level": 3,
+      "q": "Which lifelong Villa fan managed the club to promotion via the 2019 Championship play-off final?",
+      "options": [
+        "Steve Bruce",
+        "Tim Sherwood",
+        "Rémi Garde",
+        "Dean Smith"
+      ],
+      "answer": 3,
+      "fact": "Dean Smith took charge in October 2018 and led Aston Villa to a 2-1 win over Derby County in the 2019 Championship play-off final at Wembley, returning the club to the Premier League."
+    },
+    {
+      "theme": "Stadium & Fans",
+      "level": 1,
+      "q": "What is the approximate capacity of Villa Park?",
+      "options": [
+        "About 60,700 seats",
+        "About 42,600 seats",
+        "About 52,300 seats",
+        "About 30,000 seats"
+      ],
+      "answer": 1,
+      "fact": "Villa Park holds around 42,650 fans and is the largest football stadium in the English Midlands."
+    },
+    {
+      "theme": "Stadium & Fans",
+      "level": 1,
+      "q": "Which of these is the name of a stand at Villa Park?",
+      "options": [
+        "The Shed End",
+        "The Trinity Road Stand",
+        "The Kop",
+        "The Gallowgate End"
+      ],
+      "answer": 1,
+      "fact": "The Trinity Road Stand is one of the main stands at Villa Park, alongside the Holte End and the Doug Ellis Stand."
+    },
+    {
+      "theme": "Honours",
+      "level": 1,
+      "q": "How many European Cups have Aston Villa won?",
+      "options": [
+        "One",
+        "Three",
+        "Two",
+        "None"
+      ],
+      "answer": 0,
+      "fact": "Aston Villa won the European Cup once, beating Bayern Munich 1-0 in the 1982 final in Rotterdam."
+    },
+    {
+      "theme": "Honours",
+      "level": 1,
+      "q": "How many League Cups have Aston Villa won?",
+      "options": [
+        "Three",
+        "Five",
+        "Six",
+        "Four"
+      ],
+      "answer": 1,
+      "fact": "Aston Villa have won the League Cup five times: in 1961, 1975, 1977, 1994 and 1996."
+    },
+    {
+      "theme": "Modern Era",
+      "level": 1,
+      "q": "Which club did Aston Villa sell Jack Grealish to in 2021?",
+      "options": [
+        "Chelsea",
+        "Arsenal",
+        "Manchester City",
+        "Manchester United"
+      ],
+      "answer": 2,
+      "fact": "Jack Grealish joined Manchester City in August 2021 for a British record fee of £100 million."
+    },
+    {
+      "theme": "Modern Era",
+      "level": 1,
+      "q": "Which goalkeeper did Aston Villa sign from Arsenal in 2020?",
+      "options": [
+        "Pepe Reina",
+        "Bernd Leno",
+        "Tom Heaton",
+        "Emiliano Martínez"
+      ],
+      "answer": 3,
+      "fact": "Emiliano Martínez joined Aston Villa from Arsenal in September 2020 and became the club's first-choice goalkeeper."
+    },
+    {
+      "theme": "Modern Era",
+      "level": 1,
+      "q": "Which club did Aston Villa sign Ollie Watkins from in 2020?",
+      "options": [
+        "Exeter City",
+        "Norwich City",
+        "Bristol City",
+        "Brentford"
+      ],
+      "answer": 3,
+      "fact": "Ollie Watkins joined Aston Villa from Brentford in September 2020 for a club-record fee that could reach £33 million."
+    },
+    {
+      "theme": "Origins",
+      "level": 2,
+      "q": "In which year did Aston Villa move to Villa Park?",
+      "options": [
+        "1897",
+        "1888",
+        "1919",
+        "1905"
+      ],
+      "answer": 0,
+      "fact": "Aston Villa moved to Villa Park in 1897 after playing at several grounds in the Birmingham area."
+    },
+    {
+      "theme": "Legends",
+      "level": 2,
+      "q": "Who managed Aston Villa in the 1982 European Cup final?",
+      "options": [
+        "Ron Atkinson",
+        "Tony Barton",
+        "Ron Saunders",
+        "Graham Taylor"
+      ],
+      "answer": 1,
+      "fact": "Tony Barton took over from Ron Saunders in February 1982 and led Villa to European Cup glory in Rotterdam that May."
+    },
+    {
+      "theme": "Modern Era",
+      "level": 2,
+      "q": "Which club did Aston Villa sign John McGinn from in 2018?",
+      "options": [
+        "Aberdeen",
+        "Celtic",
+        "Hibernian",
+        "Rangers"
+      ],
+      "answer": 2,
+      "fact": "Aston Villa signed Scotland midfielder John McGinn from Hibernian in August 2018."
+    },
+    {
+      "theme": "Modern Era",
+      "level": 2,
+      "q": "Which club did Aston Villa sign Tyrone Mings from in 2019?",
+      "options": [
+        "Ipswich Town",
+        "Southampton",
+        "Reading",
+        "Bournemouth"
+      ],
+      "answer": 3,
+      "fact": "Tyrone Mings joined Aston Villa on loan from Bournemouth in January 2019 and signed permanently in July 2019."
+    },
+    {
+      "theme": "Legends",
+      "level": 2,
+      "q": "Which manager led Aston Villa to the 1994 League Cup win?",
+      "options": [
+        "Brian Little",
+        "Billy McNeill",
+        "Ron Atkinson",
+        "David O'Leary"
+      ],
+      "answer": 2,
+      "fact": "Ron Atkinson managed Aston Villa to the 1994 League Cup final win over Manchester United."
+    },
+    {
+      "theme": "Legends",
+      "level": 2,
+      "q": "Which manager led Aston Villa to the 1996 League Cup win?",
+      "options": [
+        "Brian Little",
+        "Ron Atkinson",
+        "Graham Taylor",
+        "John Gregory"
+      ],
+      "answer": 0,
+      "fact": "Brian Little led Aston Villa to a 3-0 win over Leeds United in the 1996 League Cup final."
+    },
+    {
+      "theme": "Modern Era",
+      "level": 2,
+      "q": "Who managed Aston Villa to the 2015 FA Cup final?",
+      "options": [
+        "Tim Sherwood",
+        "Alex McLeish",
+        "Paul Lambert",
+        "Rémi Garde"
+      ],
+      "answer": 0,
+      "fact": "Tim Sherwood took charge in February 2015 and led Aston Villa to the FA Cup final, where they lost 4-0 to Arsenal."
+    },
+    {
+      "theme": "Cup Glory",
+      "level": 2,
+      "q": "Which club did Aston Villa beat 2-1 in the 2015 FA Cup semi-final?",
+      "options": [
+        "Liverpool",
+        "Manchester United",
+        "Tottenham Hotspur",
+        "Arsenal"
+      ],
+      "answer": 0,
+      "fact": "Aston Villa beat Liverpool 2-1 at Wembley in the 2015 FA Cup semi-final."
+    },
+    {
+      "theme": "Cup Glory & Europe",
+      "level": 2,
+      "q": "Which club did Aston Villa beat to win the 1982 European Super Cup?",
+      "options": [
+        "Liverpool",
+        "Bayern Munich",
+        "Juventus",
+        "Barcelona"
+      ],
+      "answer": 3,
+      "fact": "Aston Villa beat Barcelona 3-1 on aggregate in the 1982 European Super Cup, with the home leg won 3-0 after extra time."
+    },
+    {
+      "theme": "Cup Glory",
+      "level": 2,
+      "q": "Which two players scored for Aston Villa in the 2019 Championship play-off final?",
+      "options": [
+        "Anwar El Ghazi and John McGinn",
+        "Ollie Watkins and Tyrone Mings",
+        "Jack Grealish and Tammy Abraham",
+        "Conor Hourihane and Albert Adomah"
+      ],
+      "answer": 0,
+      "fact": "Anwar El Ghazi and John McGinn scored in Aston Villa's 2-1 win over Derby County at Wembley in May 2019."
+    },
+    {
+      "theme": "Modern Era",
+      "level": 2,
+      "q": "Who was Aston Villa's top scorer in the 2023-24 Premier League season?",
+      "options": [
+        "Ollie Watkins",
+        "Douglas Luiz",
+        "Leon Bailey",
+        "Moussa Diaby"
+      ],
+      "answer": 0,
+      "fact": "Ollie Watkins scored 19 Premier League goals in 2023-24 as Aston Villa finished fourth."
+    },
+    {
+      "theme": "Cup Glory",
+      "level": 2,
+      "q": "In which year did Aston Villa win the FA Cup for the first time?",
+      "options": [
+        "1897",
+        "1887",
+        "1895",
+        "1905"
+      ],
+      "answer": 1,
+      "fact": "Aston Villa won their first FA Cup in 1887, beating West Bromwich Albion 2-0 at the Kennington Oval."
+    },
+    {
+      "theme": "Modern Era",
+      "level": 3,
+      "q": "Which club did Aston Villa sign Douglas Luiz from in 2019?",
+      "options": [
+        "Arsenal",
+        "Manchester City",
+        "Chelsea",
+        "Tottenham Hotspur"
+      ],
+      "answer": 1,
+      "fact": "Douglas Luiz joined Aston Villa from Manchester City in July 2019 and became a key midfielder before moving to Juventus in 2024."
+    },
+    {
+      "theme": "Modern Era",
+      "level": 3,
+      "q": "Which club did Aston Villa sign Emiliano Buendía from in 2021?",
+      "options": [
+        "Norwich City",
+        "Watford",
+        "Leeds United",
+        "Southampton"
+      ],
+      "answer": 0,
+      "fact": "Emiliano Buendía signed from Norwich City in June 2021 for a then club-record fee."
+    },
+    {
+      "theme": "Records",
+      "level": 3,
+      "q": "Who is Aston Villa's all-time record goalscorer?",
+      "options": [
+        "Peter Withe",
+        "Dean Saunders",
+        "Gabriel Agbonlahor",
+        "Billy Walker"
+      ],
+      "answer": 3,
+      "fact": "Billy Walker scored 244 goals in 531 appearances for Aston Villa between 1919 and 1934."
+    },
+    {
+      "theme": "Modern Era",
+      "level": 3,
+      "q": "Who captained Aston Villa in the 2015 FA Cup final?",
+      "options": [
+        "Ron Vlaar",
+        "Micah Richards",
+        "Gabriel Agbonlahor",
+        "Fabian Delph"
+      ],
+      "answer": 3,
+      "fact": "Fabian Delph captained Aston Villa in the 2015 FA Cup final before joining Manchester City that summer."
+    },
+    {
+      "theme": "Records",
+      "level": 3,
+      "q": "How many Premier League goals did Ollie Watkins score in 2023-24?",
+      "options": [
+        "19",
+        "13",
+        "15",
+        "17"
+      ],
+      "answer": 0,
+      "fact": "Ollie Watkins scored 19 goals in the 2023-24 Premier League season, his best return for Aston Villa."
+    },
+    {
+      "theme": "Cup Glory & Europe",
+      "level": 3,
+      "q": "Which club knocked Aston Villa out of the 1982-83 European Cup?",
+      "options": [
+        "Liverpool",
+        "Juventus",
+        "Bayern Munich",
+        "Hamburger SV"
+      ],
+      "answer": 1,
+      "fact": "Juventus beat Aston Villa 5-2 on aggregate in the 1982-83 European Cup quarter-finals."
+    },
+    {
+      "theme": "Cup Glory",
+      "level": 3,
+      "q": "Who managed Aston Villa to the 1957 FA Cup win?",
+      "options": [
+        "Billy Walker",
+        "Eric Houghton",
+        "Joe Mercer",
+        "Tony Barton"
+      ],
+      "answer": 1,
+      "fact": "Eric Houghton was Aston Villa manager when they beat Manchester United 2-1 in the 1957 FA Cup final."
+    },
+    {
+      "theme": "Modern Era",
+      "level": 3,
+      "q": "In which season did Aston Villa finish runners-up in the Premier League?",
+      "options": [
+        "1992-93",
+        "1995-96",
+        "1994-95",
+        "1993-94"
+      ],
+      "answer": 0,
+      "fact": "Aston Villa finished second in the first Premier League season, 1992-93, ten points behind Manchester United."
+    },
+    {
+      "theme": "Cup Glory & Europe",
+      "level": 3,
+      "q": "Which club knocked Aston Villa out in the 2024 Conference League semi-finals?",
+      "options": [
+        "Olympiacos",
+        "Fenerbahçe",
+        "Marseille",
+        "Fiorentina"
+      ],
+      "answer": 0,
+      "fact": "Olympiacos beat Aston Villa in the 2023-24 Conference League semi-finals and went on to win the competition."
+    },
+    {
+      "theme": "Modern Era",
+      "level": 3,
+      "q": "Which club did Aston Villa sign Boubacar Kamara from in 2022?",
+      "options": [
+        "Marseille",
+        "Lille",
+        "Nice",
+        "Lyon"
+      ],
+      "answer": 0,
+      "fact": "Aston Villa signed French midfielder Boubacar Kamara from Marseille in May 2022."
+    }
+  ]
+}

@@ -1,0 +1,694 @@
+{
+  "id": "hull-city",
+  "questions": [
+    {
+      "theme": "Club Identity",
+      "level": 1,
+      "q": "Which stadium is Hull City's home ground?",
+      "options": [
+        "MKM Stadium",
+        "Boothferry Park",
+        "Elland Road",
+        "Hillsborough"
+      ],
+      "answer": 0,
+      "fact": "Hull City have played at the MKM Stadium, originally opened as the KC Stadium in 2002, since leaving Boothferry Park. The ground is shared with Hull FC rugby league club."
+    },
+    {
+      "theme": "Club Identity",
+      "level": 1,
+      "q": "What is Hull City's nickname?",
+      "options": [
+        "The Owls",
+        "The Tigers",
+        "The Blades",
+        "The Magpies"
+      ],
+      "answer": 1,
+      "fact": "Hull City are known as the Tigers, a nickname reflected in their amber and black colours and the tiger on the club badge."
+    },
+    {
+      "theme": "Club Identity",
+      "level": 1,
+      "q": "What are Hull City's traditional home colours?",
+      "options": [
+        "Red and white",
+        "Claret and blue",
+        "Amber and black",
+        "Blue and white"
+      ],
+      "answer": 2,
+      "fact": "Hull City have worn amber and black stripes for most of their history, giving rise to the Tigers identity."
+    },
+    {
+      "theme": "Origins",
+      "level": 1,
+      "q": "In which year was Hull City founded?",
+      "options": [
+        "1884",
+        "1890",
+        "1899",
+        "1904"
+      ],
+      "answer": 3,
+      "fact": "Hull City were formed in 1904 and joined the Football League a year later, in 1905."
+    },
+    {
+      "theme": "Club Identity",
+      "level": 1,
+      "q": "In which English city do Hull City play?",
+      "options": [
+        "Kingston upon Hull",
+        "Leeds",
+        "Sheffield",
+        "Grimsby"
+      ],
+      "answer": 0,
+      "fact": "Hull City are based in Kingston upon Hull, a port city on the Humber estuary in East Yorkshire."
+    },
+    {
+      "theme": "Stadium & Fans",
+      "level": 1,
+      "q": "Which ground was Hull City's home for 56 years before they moved in 2002?",
+      "options": [
+        "The Boulevard",
+        "Boothferry Park",
+        "Craven Park",
+        "Blundell Park"
+      ],
+      "answer": 1,
+      "fact": "Boothferry Park opened in 1946 and served as Hull City's home until the move to the KC Stadium, now the MKM Stadium, in 2002."
+    },
+    {
+      "theme": "Stadium & Fans",
+      "level": 1,
+      "q": "Which famous bridge near Hull opened in 1981 and crosses the Humber estuary?",
+      "options": [
+        "Tower Bridge",
+        "Clifton Suspension Bridge",
+        "Humber Bridge",
+        "Forth Bridge"
+      ],
+      "answer": 2,
+      "fact": "The Humber Bridge opened in 1981 and links Hull with North Lincolnshire, becoming a landmark of the city."
+    },
+    {
+      "theme": "Honours",
+      "level": 1,
+      "q": "Which league title did Hull City win in the 2020-21 season?",
+      "options": [
+        "Premier League",
+        "Championship",
+        "League Two",
+        "League One"
+      ],
+      "answer": 3,
+      "fact": "Hull City won the 2020-21 League One title under Grant McCann, bouncing straight back to the Championship after relegation in 2020."
+    },
+    {
+      "theme": "Play-off Glory",
+      "level": 2,
+      "q": "Who scored Hull City's winner in the 2008 Championship play-off final against Bristol City?",
+      "options": [
+        "Dean Windass",
+        "Fraizer Campbell",
+        "Nick Barmby",
+        "Matty Fryatt"
+      ],
+      "answer": 0,
+      "fact": "Hull-born striker Dean Windass volleyed in the 38th minute at Wembley to give Hull a 1-0 win and their first-ever place in the top flight."
+    },
+    {
+      "theme": "Play-off Glory",
+      "level": 2,
+      "q": "Which club did Hull City beat 1-0 in the 2016 Championship play-off final?",
+      "options": [
+        "Sheffield United",
+        "Leeds United",
+        "Sheffield Wednesday",
+        "Middlesbrough"
+      ],
+      "answer": 2,
+      "fact": "Hull City beat Sheffield Wednesday 1-0 at Wembley in May 2016 thanks to Mohamed Diamé's curling second-half strike, sealing an immediate return to the Premier League."
+    },
+    {
+      "theme": "Managers",
+      "level": 2,
+      "q": "Which manager led Hull City to the Premier League through the 2008 play-off final?",
+      "options": [
+        "Steve Bruce",
+        "Phil Brown",
+        "Nigel Pearson",
+        "Nick Barmby"
+      ],
+      "answer": 1,
+      "fact": "Phil Brown managed Hull City from 2006 to 2010. He won promotion in 2008 and then kept the club in the Premier League in 2008-09."
+    },
+    {
+      "theme": "Cup Finals",
+      "level": 2,
+      "q": "Which manager was in charge of Hull City for their 2014 FA Cup final run?",
+      "options": [
+        "Mike Phelan",
+        "Nigel Adkins",
+        "Leonid Slutsky",
+        "Steve Bruce"
+      ],
+      "answer": 3,
+      "fact": "Steve Bruce guided Hull City to the 2014 FA Cup final, where they lost 3-2 after extra time to Arsenal at Wembley."
+    },
+    {
+      "theme": "Cup Finals",
+      "level": 2,
+      "q": "Which Hull City defender scored the opening goal of the 2014 FA Cup final?",
+      "options": [
+        "James Chester",
+        "Curtis Davies",
+        "Tom Huddlestone",
+        "Stephen Quinn"
+      ],
+      "answer": 0,
+      "fact": "James Chester put Hull ahead inside the opening four minutes at Wembley, and Curtis Davies made it 2-0 inside the first eight minutes before Arsenal fought back to win 3-2 after extra time."
+    },
+    {
+      "theme": "Legends",
+      "level": 2,
+      "q": "Which future Liverpool and Scotland left-back played for Hull City from 2014 to 2017?",
+      "options": [
+        "Kieran Tierney",
+        "Andy Robertson",
+        "Aaron Cresswell",
+        "Leighton Baines"
+      ],
+      "answer": 1,
+      "fact": "Hull City signed Andy Robertson from Dundee United in 2014 and sold him to Liverpool in 2017. He later won the Premier League and Champions League at Anfield."
+    },
+    {
+      "theme": "Legends",
+      "level": 2,
+      "q": "Which Hull City winger joined West Ham United in January 2020?",
+      "options": [
+        "Robert Snodgrass",
+        "Sam Clucas",
+        "Jarrod Bowen",
+        "Harry Maguire"
+      ],
+      "answer": 2,
+      "fact": "Jarrod Bowen came through Hull City's academy and joined West Ham in January 2020. He later helped the Hammers win the 2023 Europa Conference League."
+    },
+    {
+      "theme": "Cup Finals",
+      "level": 2,
+      "q": "In which year did Hull City reach their only FA Cup final?",
+      "options": [
+        "2008",
+        "2010",
+        "2012",
+        "2014"
+      ],
+      "answer": 3,
+      "fact": "Hull City reached the 2014 FA Cup final after beating Sheffield United 5-3 in the semi-final, then lost 3-2 after extra time to Arsenal."
+    },
+    {
+      "theme": "European Nights",
+      "level": 3,
+      "q": "Which Belgian club knocked Hull City out of the 2014-15 Europa League play-off round on away goals?",
+      "options": [
+        "Lokeren",
+        "Club Brugge",
+        "Anderlecht",
+        "Gent"
+      ],
+      "answer": 0,
+      "fact": "Hull lost 1-0 away to Lokeren and won 2-1 at home through a Robbie Brady brace, but Lokeren went through on away goals after a 2-2 aggregate score."
+    },
+    {
+      "theme": "Records",
+      "level": 3,
+      "q": "Who holds the Hull City record for the most appearances in all competitions, with 579?",
+      "options": [
+        "George Maddison",
+        "Andy Davidson",
+        "Chris Chilton",
+        "Garreth Roberts"
+      ],
+      "answer": 1,
+      "fact": "Andy Davidson made 579 appearances for Hull City between 1952 and 1968, including 520 league games, a club record."
+    },
+    {
+      "theme": "Records",
+      "level": 3,
+      "q": "Who is Hull City's all-time leading goalscorer, with 222 goals?",
+      "options": [
+        "Ken Wagstaff",
+        "Dean Windass",
+        "Chris Chilton",
+        "Andy Payton"
+      ],
+      "answer": 2,
+      "fact": "Chris Chilton scored 222 goals for Hull City between 1960 and 1971, including 193 league goals, more than any other player in the club's history."
+    },
+    {
+      "theme": "Legends",
+      "level": 3,
+      "q": "Which Brazilian midfielder scored a famous long-range winner for Hull City at Arsenal in September 2008?",
+      "options": [
+        "Jimmy Bullard",
+        "Robert Koren",
+        "Tom Cairney",
+        "Geovanni"
+      ],
+      "answer": 3,
+      "fact": "Geovanni joined Hull City from Manchester City in 2008. His long-range strike helped the Tigers win 2-1 at Arsenal in September of their first Premier League season."
+    },
+    {
+      "theme": "Modern Era",
+      "level": 3,
+      "q": "Who was Hull City's head coach during their 2025-26 promotion season?",
+      "options": [
+        "Sergej Jakirović",
+        "Liam Rosenior",
+        "Grant McCann",
+        "Tim Walter"
+      ],
+      "answer": 0,
+      "fact": "Bosnian coach Sergej Jakirović took charge in summer 2025 and led Hull to sixth place and promotion via the play-offs in his first season."
+    },
+    {
+      "theme": "Modern Era",
+      "level": 3,
+      "q": "Who scored Hull City's stoppage-time winner in the 2026 Championship play-off final against Middlesbrough?",
+      "options": [
+        "Dean Windass",
+        "Oli McBurnie",
+        "Abel Hernández",
+        "Matty Fryatt"
+      ],
+      "answer": 1,
+      "fact": "Oli McBurnie scored in the fifth minute of stoppage time at Wembley to give Hull City a 1-0 win over Middlesbrough and a return to the Premier League for 2026-27."
+    },
+    {
+      "theme": "Premier League",
+      "level": 3,
+      "q": "In which season did Hull City achieve their highest-ever Premier League finish of 16th?",
+      "options": [
+        "2008-09",
+        "2010-11",
+        "2013-14",
+        "2016-17"
+      ],
+      "answer": 2,
+      "fact": "Hull City finished 16th in the 2013-14 Premier League under Steve Bruce, the same season they reached the FA Cup final."
+    },
+    {
+      "theme": "Premier League",
+      "level": 3,
+      "q": "Before returning to the Premier League in 2026, how many seasons had Hull City played in the competition?",
+      "options": [
+        "Two",
+        "Three",
+        "Four",
+        "Five"
+      ],
+      "answer": 3,
+      "fact": "Hull City had played five previous Premier League seasons: 2008-09, 2009-10, 2013-14, 2014-15 and 2016-17. Their best finish was 16th in 2013-14."
+    },
+    {
+      "theme": "Premier League",
+      "level": 1,
+      "q": "In which year did Hull City first play in the Premier League?",
+      "options": [
+        "2005",
+        "2008",
+        "2010",
+        "2014"
+      ],
+      "answer": 1,
+      "fact": "Hull City won the 2008 Championship play-off final and played their first Premier League season in 2008-09."
+    },
+    {
+      "theme": "Play-off Glory",
+      "level": 1,
+      "q": "Which club did Hull City beat 1-0 in the 2008 Championship play-off final?",
+      "options": [
+        "Sheffield United",
+        "Leeds United",
+        "Crystal Palace",
+        "Bristol City"
+      ],
+      "answer": 3,
+      "fact": "Dean Windass scored the only goal at Wembley as Hull beat Bristol City 1-0 to reach the top flight for the first time."
+    },
+    {
+      "theme": "Club Identity",
+      "level": 1,
+      "q": "Hull City are in which English county?",
+      "options": [
+        "East Riding of Yorkshire",
+        "West Yorkshire",
+        "Lancashire",
+        "Norfolk"
+      ],
+      "answer": 0,
+      "fact": "Hull City are based in Kingston upon Hull, in the East Riding of Yorkshire on the Humber estuary."
+    },
+    {
+      "theme": "Stadium & Fans",
+      "level": 1,
+      "q": "Which sport does Hull FC, the other team at the MKM Stadium, play?",
+      "options": [
+        "Rugby union",
+        "Cricket",
+        "Rugby league",
+        "Basketball"
+      ],
+      "answer": 2,
+      "fact": "Hull City share the MKM Stadium with Hull FC, a rugby league club, and the ground opened in 2002."
+    },
+    {
+      "theme": "Club Identity",
+      "level": 1,
+      "q": "Which river is Hull built beside?",
+      "options": [
+        "The Thames",
+        "The Humber",
+        "The Mersey",
+        "The Tyne"
+      ],
+      "answer": 1,
+      "fact": "Hull sits on the north bank of the Humber estuary, and the Humber Bridge opened in 1981."
+    },
+    {
+      "theme": "Stadium & Fans",
+      "level": 1,
+      "q": "In which year did Hull City move into the stadium now called the MKM Stadium?",
+      "options": [
+        "1998",
+        "2000",
+        "2005",
+        "2002"
+      ],
+      "answer": 3,
+      "fact": "Hull City left Boothferry Park and moved into the new KC Stadium, now the MKM Stadium, in 2002."
+    },
+    {
+      "theme": "Play-off Glory",
+      "level": 1,
+      "q": "Who scored Hull City's goal in the 2016 Championship play-off final?",
+      "options": [
+        "Mohamed Diamé",
+        "Abel Hernández",
+        "Robert Snodgrass",
+        "Chuba Akpom"
+      ],
+      "answer": 0,
+      "fact": "Mohamed Diamé's curling strike gave Hull City a 1-0 win over Sheffield Wednesday at Wembley in the 2016 play-off final."
+    },
+    {
+      "theme": "Legends",
+      "level": 2,
+      "q": "Which club did Hull City sign 2008 play-off final hero Dean Windass from?",
+      "options": [
+        "Middlesbrough",
+        "Sheffield Wednesday",
+        "Bradford City",
+        "Grimsby Town"
+      ],
+      "answer": 2,
+      "fact": "Hull signed Hull-born Dean Windass from Bradford City in 2007, and his goal at Wembley sent the Tigers up in 2008."
+    },
+    {
+      "theme": "Managers",
+      "level": 2,
+      "q": "Who replaced Phil Brown as Hull City manager in March 2010?",
+      "options": [
+        "Nigel Pearson",
+        "Iain Dowie",
+        "Nick Barmby",
+        "Steve Bruce"
+      ],
+      "answer": 1,
+      "fact": "Iain Dowie took over for the last nine games of 2009-10, but Hull City were relegated from the Premier League."
+    },
+    {
+      "theme": "Honours",
+      "level": 2,
+      "q": "In which season did Hull City finish second in the Championship under Steve Bruce?",
+      "options": [
+        "2010-11",
+        "2013-14",
+        "2015-16",
+        "2012-13"
+      ],
+      "answer": 3,
+      "fact": "Hull City finished second in the 2012-13 Championship behind Cardiff City to return to the Premier League."
+    },
+    {
+      "theme": "Cup Finals",
+      "level": 2,
+      "q": "Which goalkeeper played for Hull City in the 2014 FA Cup final?",
+      "options": [
+        "Allan McGregor",
+        "Steve Harper",
+        "Eldin Jakupović",
+        "David Stockdale"
+      ],
+      "answer": 0,
+      "fact": "Scotland goalkeeper Allan McGregor played the full 120 minutes of Hull's 3-2 extra-time defeat to Arsenal in the 2014 FA Cup final."
+    },
+    {
+      "theme": "Managers",
+      "level": 2,
+      "q": "Which Portuguese manager took charge of Hull City in January 2017?",
+      "options": [
+        "Carlos Carvalhal",
+        "José Mourinho",
+        "Marco Silva",
+        "Nuno Espírito Santo"
+      ],
+      "answer": 2,
+      "fact": "Marco Silva replaced Mike Phelan in January 2017, but Hull City were relegated from the Premier League at the end of that season."
+    },
+    {
+      "theme": "Transfers",
+      "level": 2,
+      "q": "Which Italian club did Hull City sign Abel Hernández from in 2014?",
+      "options": [
+        "Napoli",
+        "Palermo",
+        "Udinese",
+        "Lazio"
+      ],
+      "answer": 1,
+      "fact": "Hull City signed Uruguayan striker Abel Hernández from Palermo in August 2014 for a club-record fee."
+    },
+    {
+      "theme": "Transfers",
+      "level": 2,
+      "q": "Which club did Hull City sign Tom Huddlestone from in 2013?",
+      "options": [
+        "Derby County",
+        "Aston Villa",
+        "Sunderland",
+        "Tottenham Hotspur"
+      ],
+      "answer": 3,
+      "fact": "Hull City signed midfielder Tom Huddlestone from Tottenham Hotspur in 2013."
+    },
+    {
+      "theme": "Cup Finals",
+      "level": 2,
+      "q": "Which club did Hull City beat 3-0 in the 2014 FA Cup quarter-final?",
+      "options": [
+        "Sunderland",
+        "Everton",
+        "Manchester City",
+        "Liverpool"
+      ],
+      "answer": 0,
+      "fact": "Hull City beat Sunderland 3-0 at the KC Stadium to reach the 2014 FA Cup semi-finals."
+    },
+    {
+      "theme": "Premier League",
+      "level": 2,
+      "q": "What position did Hull City finish in their first Premier League season, 2008-09?",
+      "options": [
+        "14th",
+        "15th",
+        "17th",
+        "18th"
+      ],
+      "answer": 2,
+      "fact": "Hull City finished 17th in 2008-09 with 35 points, staying up in their first top-flight season."
+    },
+    {
+      "theme": "Managers",
+      "level": 2,
+      "q": "Which former Hull City player managed the club from November 2011 to May 2012?",
+      "options": [
+        "Dean Windass",
+        "Nick Barmby",
+        "Andy Payton",
+        "Garreth Roberts"
+      ],
+      "answer": 1,
+      "fact": "Nick Barmby ended his playing career at Hull City and then managed the club in the Championship until May 2012."
+    },
+    {
+      "theme": "Transfers",
+      "level": 2,
+      "q": "Which club did Hull City sign Harry Maguire from in 2014?",
+      "options": [
+        "Sheffield Wednesday",
+        "Leeds United",
+        "Barnsley",
+        "Sheffield United"
+      ],
+      "answer": 3,
+      "fact": "Hull City signed defender Harry Maguire from Sheffield United in 2014, and he later moved to Leicester City in 2017."
+    },
+    {
+      "theme": "Legends",
+      "level": 2,
+      "q": "Who scored on his Hull City debut in the 2-1 win over Fulham on the opening day of 2008-09?",
+      "options": [
+        "Geovanni",
+        "Dean Windass",
+        "Caleb Folan",
+        "Nick Barmby"
+      ],
+      "answer": 0,
+      "fact": "Geovanni marked his Hull City debut with a goal as the Tigers beat Fulham 2-1 in their first-ever Premier League match in August 2008."
+    },
+    {
+      "theme": "Modern Era",
+      "level": 3,
+      "q": "Who was Hull City chairman from 2007 to 2010, during the club's rise to the Premier League?",
+      "options": [
+        "Adam Pearson",
+        "Assem Allam",
+        "Paul Duffen",
+        "Ehab Allam"
+      ],
+      "answer": 2,
+      "fact": "Paul Duffen was Hull City chairman from 2007 until 2010, a period that included the 2008 play-off win and two top-flight seasons."
+    },
+    {
+      "theme": "Modern Era",
+      "level": 3,
+      "q": "Which businessman bought Hull City in December 2010 and later proposed renaming the club Hull Tigers?",
+      "options": [
+        "Paul Duffen",
+        "Assem Allam",
+        "Adam Pearson",
+        "Acun Ilıcalı"
+      ],
+      "answer": 1,
+      "fact": "Assem Allam bought Hull City in December 2010, and his proposed Hull Tigers name change was rejected by the FA in 2014."
+    },
+    {
+      "theme": "Modern Era",
+      "level": 3,
+      "q": "Which Turkish businessman completed a takeover of Hull City in January 2022?",
+      "options": [
+        "Assem Allam",
+        "Ehab Allam",
+        "Cem Uzan",
+        "Acun Ilıcalı"
+      ],
+      "answer": 3,
+      "fact": "Acun Ilıcalı, a Turkish television producer, bought Hull City from the Allam family in January 2022."
+    },
+    {
+      "theme": "Transfers",
+      "level": 3,
+      "q": "Which club did Hull City sign Scotland winger Robert Snodgrass from in 2014?",
+      "options": [
+        "Norwich City",
+        "Leeds United",
+        "Sheffield United",
+        "Celtic"
+      ],
+      "answer": 0,
+      "fact": "Hull City signed Robert Snodgrass from Norwich City in 2014, and he later joined West Ham United in 2017."
+    },
+    {
+      "theme": "Managers",
+      "level": 3,
+      "q": "Which manager led Hull City to promotion to the Championship in 2004-05?",
+      "options": [
+        "Jan Mølby",
+        "Brian Little",
+        "Peter Taylor",
+        "Terry Dolan"
+      ],
+      "answer": 2,
+      "fact": "Peter Taylor managed Hull City from 2002 to 2006, winning promotion from League One as runners-up in 2004-05."
+    },
+    {
+      "theme": "Transfers",
+      "level": 3,
+      "q": "Which club did Hull City sign defender Michael Dawson from in 2014?",
+      "options": [
+        "Nottingham Forest",
+        "Tottenham Hotspur",
+        "Derby County",
+        "Leeds United"
+      ],
+      "answer": 1,
+      "fact": "Michael Dawson joined Hull City from Tottenham Hotspur in 2014 and spent seven years at the club."
+    },
+    {
+      "theme": "Records",
+      "level": 3,
+      "q": "Which goalkeeper was Hull City's regular number one in their first Premier League season?",
+      "options": [
+        "Matt Duke",
+        "Vito Mannone",
+        "Allan McGregor",
+        "Boaz Myhill"
+      ],
+      "answer": 3,
+      "fact": "Wales international Boaz Myhill was Hull City's first-choice goalkeeper during the 2008-09 Premier League season."
+    },
+    {
+      "theme": "Legends",
+      "level": 3,
+      "q": "Who captained Hull City from the fourth tier up to the Premier League?",
+      "options": [
+        "Ian Ashbee",
+        "Dean Windass",
+        "Nick Barmby",
+        "Andy Dawson"
+      ],
+      "answer": 0,
+      "fact": "Midfielder Ian Ashbee captained Hull City through successive promotions from League Two to the Premier League."
+    },
+    {
+      "theme": "Premier League",
+      "level": 3,
+      "q": "How many points did Hull City collect in their first Premier League season, 2008-09?",
+      "options": [
+        "32",
+        "38",
+        "35",
+        "40"
+      ],
+      "answer": 2,
+      "fact": "Hull City finished 17th with 35 points in 2008-09, one point above the relegation zone."
+    },
+    {
+      "theme": "Legends",
+      "level": 3,
+      "q": "Which club did Hull City sign Fraizer Campbell from on loan for 2007-08?",
+      "options": [
+        "Liverpool",
+        "Manchester United",
+        "Manchester City",
+        "Leeds United"
+      ],
+      "answer": 1,
+      "fact": "Fraizer Campbell scored 15 league goals on loan at Hull City from Manchester United in 2007-08, helping the Tigers win promotion."
+    }
+  ]
+}

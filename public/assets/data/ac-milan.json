@@ -1,0 +1,694 @@
+{
+  "id": "ac-milan",
+  "questions": [
+    {
+      "theme": "Club Identity",
+      "level": 1,
+      "q": "In which city does AC Milan play?",
+      "options": [
+        "Milan",
+        "Turin",
+        "Rome",
+        "Naples"
+      ],
+      "answer": 0,
+      "fact": "AC Milan are based in Milan, the capital of Lombardy in northern Italy."
+    },
+    {
+      "theme": "Club Identity",
+      "level": 1,
+      "q": "Which nickname is used for AC Milan because of their red-and-black stripes?",
+      "options": [
+        "Bianconeri",
+        "Rossoneri",
+        "Nerazzurri",
+        "Giallorossi"
+      ],
+      "answer": 1,
+      "fact": "Rossoneri means 'red and blacks'. Juventus are the Bianconeri and Inter the Nerazzurri."
+    },
+    {
+      "theme": "Club Identity",
+      "level": 1,
+      "q": "In which year was AC Milan founded?",
+      "options": [
+        "1897",
+        "1902",
+        "1899",
+        "1908"
+      ],
+      "answer": 2,
+      "fact": "Englishman Herbert Kilpin and Alfred Edwards founded the club in 1899."
+    },
+    {
+      "theme": "Club Identity",
+      "level": 1,
+      "q": "Who was AC Milan's English founder and first captain?",
+      "options": [
+        "John Charles",
+        "Herbert Chapman",
+        "Fred Pentland",
+        "Herbert Kilpin"
+      ],
+      "answer": 3,
+      "fact": "Herbert Kilpin, from Nottingham, helped found Milan in 1899 and was the club's first captain."
+    },
+    {
+      "theme": "Club Identity",
+      "level": 2,
+      "q": "What does AC Milan's nickname 'Il Diavolo' mean in English?",
+      "options": [
+        "The Devil",
+        "The Lion",
+        "The Wolf",
+        "The Dragon"
+      ],
+      "answer": 0,
+      "fact": "Milan are called Il Diavolo, and a red devil appears on the club badge."
+    },
+    {
+      "theme": "Club Identity",
+      "level": 3,
+      "q": "The red cross on AC Milan's badge represents which city?",
+      "options": [
+        "Genoa",
+        "Milan",
+        "Florence",
+        "Bologna"
+      ],
+      "answer": 1,
+      "fact": "The red cross on white is the banner of the city of Milan; the badge also shows the devil and a star."
+    },
+    {
+      "theme": "San Siro",
+      "level": 1,
+      "q": "What is the usual name of AC Milan's stadium?",
+      "options": [
+        "Stadio Olimpico",
+        "Stadio Artemio Franchi",
+        "San Siro",
+        "Stadio Diego Armando Maradona"
+      ],
+      "answer": 2,
+      "fact": "The stadium is officially the Stadio Giuseppe Meazza but is known as San Siro, the district where it stands."
+    },
+    {
+      "theme": "San Siro",
+      "level": 1,
+      "q": "Which Inter legend is the San Siro officially named after?",
+      "options": [
+        "Sandro Mazzola",
+        "Giacinto Facchetti",
+        "Luis Suárez",
+        "Giuseppe Meazza"
+      ],
+      "answer": 3,
+      "fact": "The stadium was renamed Stadio Giuseppe Meazza in 1980. Meazza won the 1934 and 1938 World Cups with Italy."
+    },
+    {
+      "theme": "San Siro",
+      "level": 2,
+      "q": "In which year did San Siro open?",
+      "options": [
+        "1926",
+        "1930",
+        "1922",
+        "1934"
+      ],
+      "answer": 0,
+      "fact": "San Siro opened in 1926 and was built by AC Milan president Piero Pirelli."
+    },
+    {
+      "theme": "San Siro",
+      "level": 2,
+      "q": "Which other club shares San Siro with AC Milan?",
+      "options": [
+        "Juventus",
+        "Inter Milan",
+        "Atalanta",
+        "Monza"
+      ],
+      "answer": 1,
+      "fact": "Inter have played at San Siro since 1947, and the two clubs share the stadium."
+    },
+    {
+      "theme": "San Siro",
+      "level": 2,
+      "q": "Which tournament did San Siro host in 1990, including the opening match?",
+      "options": [
+        "Euro 1988",
+        "1994 World Cup",
+        "1990 World Cup",
+        "1980 European Championship"
+      ],
+      "answer": 2,
+      "fact": "San Siro hosted the opening match of the 1990 World Cup, where Argentina lost 1-0 to Cameroon."
+    },
+    {
+      "theme": "San Siro",
+      "level": 3,
+      "q": "Which AC Milan president built San Siro in 1926?",
+      "options": [
+        "Silvio Berlusconi",
+        "Andrea Rizzoli",
+        "Giuseppe Meazza",
+        "Piero Pirelli"
+      ],
+      "answer": 3,
+      "fact": "The tyre magnate Piero Pirelli built the stadium; the club owned it until selling it to the Milan city council in 1935."
+    },
+    {
+      "theme": "European Glory",
+      "level": 1,
+      "q": "How many European Cups or Champions Leagues have AC Milan won?",
+      "options": [
+        "7",
+        "5",
+        "9",
+        "6"
+      ],
+      "answer": 0,
+      "fact": "Milan have won seven: 1963, 1969, 1989, 1990, 1994, 2003 and 2007, an Italian record."
+    },
+    {
+      "theme": "European Glory",
+      "level": 1,
+      "q": "In which city did Milan win the 2007 Champions League final?",
+      "options": [
+        "Istanbul",
+        "Athens",
+        "Manchester",
+        "Vienna"
+      ],
+      "answer": 1,
+      "fact": "Milan beat Liverpool 2-1 in Athens on 23 May 2007."
+    },
+    {
+      "theme": "European Glory",
+      "level": 1,
+      "q": "Which club did Milan beat in the 2007 Champions League final?",
+      "options": [
+        "Arsenal",
+        "Bayern Munich",
+        "Liverpool",
+        "Ajax"
+      ],
+      "answer": 2,
+      "fact": "Filippo Inzaghi scored twice as Milan beat Liverpool 2-1 in Athens, two years after the 2005 final."
+    },
+    {
+      "theme": "European Glory",
+      "level": 3,
+      "q": "Which club did Milan beat 2-1 at Wembley to win their first European Cup in 1963?",
+      "options": [
+        "Real Madrid",
+        "Inter Milan",
+        "Ajax",
+        "Benfica"
+      ],
+      "answer": 3,
+      "fact": "Milan beat holders Benfica 2-1 at Wembley on 22 May 1963 to become the first Italian club to win the European Cup."
+    },
+    {
+      "theme": "European Glory",
+      "level": 3,
+      "q": "Who scored both Milan goals in the 1963 European Cup final?",
+      "options": [
+        "José Altafini",
+        "Gunnar Nordahl",
+        "Gianni Rivera",
+        "Cesare Maldini"
+      ],
+      "answer": 0,
+      "fact": "José Altafini, born in Brazil, scored twice against Benfica at Wembley."
+    },
+    {
+      "theme": "European Glory",
+      "level": 2,
+      "q": "Which club beat Milan on penalties in the 2005 Champions League final after Milan had led 3-0 at half-time?",
+      "options": [
+        "Arsenal",
+        "Liverpool",
+        "Manchester United",
+        "Chelsea"
+      ],
+      "answer": 1,
+      "fact": "Liverpool came back from 3-0 down to draw 3-3 in Istanbul and won the shoot-out 3-2."
+    },
+    {
+      "theme": "European Glory",
+      "level": 2,
+      "q": "Which manager led Milan to Champions League titles in 2003 and 2007?",
+      "options": [
+        "Fabio Capello",
+        "Arrigo Sacchi",
+        "Carlo Ancelotti",
+        "Massimiliano Allegri"
+      ],
+      "answer": 2,
+      "fact": "Carlo Ancelotti won the Champions League twice as Milan coach, in 2003 and 2007, after winning it twice as a player in 1989 and 1990."
+    },
+    {
+      "theme": "European Glory",
+      "level": 2,
+      "q": "Which Dutch club beat Milan 1-0 in the 1995 Champions League final?",
+      "options": [
+        "PSV Eindhoven",
+        "Feyenoord",
+        "AZ Alkmaar",
+        "Ajax"
+      ],
+      "answer": 3,
+      "fact": "Ajax beat Milan 1-0 in Vienna in 1995, with Patrick Kluivert scoring in the 85th minute."
+    },
+    {
+      "theme": "Italian Dominance",
+      "level": 1,
+      "q": "How many Serie A titles have AC Milan won?",
+      "options": [
+        "19",
+        "18",
+        "16",
+        "20"
+      ],
+      "answer": 0,
+      "fact": "Milan have won 19 Scudetti, most recently in 2022."
+    },
+    {
+      "theme": "Italian Dominance",
+      "level": 2,
+      "q": "In which year did Milan last win Serie A?",
+      "options": [
+        "2011",
+        "2022",
+        "2016",
+        "2020"
+      ],
+      "answer": 1,
+      "fact": "Milan won the 2021-22 Serie A title under Stefano Pioli, clinching it on the final day at Sassuolo."
+    },
+    {
+      "theme": "Italian Dominance",
+      "level": 2,
+      "q": "How many Coppa Italia titles have AC Milan won?",
+      "options": [
+        "3",
+        "7",
+        "5",
+        "9"
+      ],
+      "answer": 2,
+      "fact": "Milan have won the Coppa Italia five times: 1967, 1972, 1973, 1977 and 2003."
+    },
+    {
+      "theme": "Italian Dominance",
+      "level": 2,
+      "q": "How many Supercoppa Italiana titles have AC Milan won?",
+      "options": [
+        "4",
+        "6",
+        "10",
+        "8"
+      ],
+      "answer": 3,
+      "fact": "Milan have won eight Supercoppe Italiane, the latest in January 2025 against Inter."
+    },
+    {
+      "theme": "Italian Dominance",
+      "level": 2,
+      "q": "In which season did AC Milan win their first Italian championship?",
+      "options": [
+        "1900-01",
+        "1899-1900",
+        "1905-06",
+        "1906-07"
+      ],
+      "answer": 0,
+      "fact": "Milan won their first Italian title in 1901, two years after the club was founded."
+    },
+    {
+      "theme": "Italian Dominance",
+      "level": 3,
+      "q": "Which club did Milan beat 6-3 on aggregate in the 2003 Coppa Italia final?",
+      "options": [
+        "Lazio",
+        "Roma",
+        "Juventus",
+        "Inter"
+      ],
+      "answer": 1,
+      "fact": "Milan beat Roma 6-3 on aggregate in the 2003 final, their first Coppa Italia since 1977."
+    },
+    {
+      "theme": "Italian Dominance",
+      "level": 3,
+      "q": "How many Serie A matches did Milan go unbeaten in the 1991-92 season?",
+      "options": [
+        "30",
+        "32",
+        "34",
+        "38"
+      ],
+      "answer": 2,
+      "fact": "Capello's Milan went unbeaten through the 34-match 1991-92 Serie A season, with 22 wins and 12 draws."
+    },
+    {
+      "theme": "Italian Dominance",
+      "level": 2,
+      "q": "Which club did Milan beat on penalties in the 2016 Supercoppa Italiana in Doha?",
+      "options": [
+        "Inter",
+        "Roma",
+        "Napoli",
+        "Juventus"
+      ],
+      "answer": 3,
+      "fact": "The match finished 1-1 after extra time and Milan won 4-3 on penalties on 23 December 2016."
+    },
+    {
+      "theme": "Legends",
+      "level": 1,
+      "q": "Which Milan captain, son of Cesare, wore the No. 3 shirt for 25 seasons?",
+      "options": [
+        "Paolo Maldini",
+        "Franco Baresi",
+        "Alessandro Nesta",
+        "Mauro Tassotti"
+      ],
+      "answer": 0,
+      "fact": "Paolo Maldini played 902 matches for Milan between 1984 and 2009, winning five European Cups and seven Serie A titles."
+    },
+    {
+      "theme": "Legends",
+      "level": 1,
+      "q": "Which Dutch striker won three Ballons d'Or while playing for Milan?",
+      "options": [
+        "Ruud Gullit",
+        "Marco van Basten",
+        "Frank Rijkaard",
+        "Dennis Bergkamp"
+      ],
+      "answer": 1,
+      "fact": "Marco van Basten won the Ballon d'Or in 1988, 1989 and 1992 and scored twice in the 1989 European Cup final."
+    },
+    {
+      "theme": "Legends",
+      "level": 1,
+      "q": "Which Milan midfielder won the Ballon d'Or in 2007?",
+      "options": [
+        "Ronaldinho",
+        "Andrea Pirlo",
+        "Kaká",
+        "Clarence Seedorf"
+      ],
+      "answer": 2,
+      "fact": "Kaká was the top scorer in the 2006-07 Champions League and won the 2007 Ballon d'Or before joining Real Madrid in 2009."
+    },
+    {
+      "theme": "Legends",
+      "level": 3,
+      "q": "Which Swedish striker is AC Milan's all-time record goalscorer?",
+      "options": [
+        "Gunnar Gren",
+        "Kurt Hamrin",
+        "Zlatan Ibrahimović",
+        "Gunnar Nordahl"
+      ],
+      "answer": 3,
+      "fact": "Gunnar Nordahl scored 221 goals for Milan and won the Serie A top-scorer award five times."
+    },
+    {
+      "theme": "Legends",
+      "level": 2,
+      "q": "Which Milan defender wore the No. 6 shirt, retired after he left the club in 1997?",
+      "options": [
+        "Franco Baresi",
+        "Paolo Maldini",
+        "Alessandro Costacurta",
+        "Filippo Galli"
+      ],
+      "answer": 0,
+      "fact": "Franco Baresi played 719 matches for Milan, won three European Cups and lifted the 1982 World Cup with Italy."
+    },
+    {
+      "theme": "Legends",
+      "level": 2,
+      "q": "Who scored the winning penalty for Milan in the 2003 Champions League final?",
+      "options": [
+        "Filippo Inzaghi",
+        "Andriy Shevchenko",
+        "Rivaldo",
+        "Kaká"
+      ],
+      "answer": 1,
+      "fact": "Shevchenko scored the decisive kick as Milan beat Juventus 3-2 on penalties after a 0-0 draw at Old Trafford; he won the 2004 Ballon d'Or."
+    },
+    {
+      "theme": "Legends",
+      "level": 2,
+      "q": "Which club did Milan sign Andrea Pirlo from in 2001?",
+      "options": [
+        "Juventus",
+        "Roma",
+        "Inter",
+        "Atalanta"
+      ],
+      "answer": 2,
+      "fact": "Pirlo joined Milan from city rivals Inter in 2001 and went on to win two Champions Leagues and two Serie A titles with the club."
+    },
+    {
+      "theme": "Legends",
+      "level": 3,
+      "q": "Who scored Milan's first two goals in their 4-0 win over Barcelona in the 1994 Champions League final?",
+      "options": [
+        "Dejan Savićević",
+        "Marcel Desailly",
+        "Zvonimir Boban",
+        "Daniele Massaro"
+      ],
+      "answer": 3,
+      "fact": "Daniele Massaro scored in the 22nd and 45th minutes in Athens; Savićević and Desailly added two more in the second half."
+    },
+    {
+      "theme": "Managers",
+      "level": 1,
+      "q": "Which manager led Milan to back-to-back European Cups in 1989 and 1990?",
+      "options": [
+        "Arrigo Sacchi",
+        "Fabio Capello",
+        "Nereo Rocco",
+        "Giovanni Trapattoni"
+      ],
+      "answer": 0,
+      "fact": "Arrigo Sacchi coached Milan from 1987 to 1991, winning the European Cup in 1989 and 1990 and the 1988 Serie A title."
+    },
+    {
+      "theme": "Managers",
+      "level": 2,
+      "q": "Which manager led Milan to the 1994 Champions League title and a 58-match unbeaten league run?",
+      "options": [
+        "Arrigo Sacchi",
+        "Fabio Capello",
+        "Carlo Ancelotti",
+        "Alberto Zaccheroni"
+      ],
+      "answer": 1,
+      "fact": "Fabio Capello coached Milan from 1991 to 1996, winning four Serie A titles and the 1994 European Cup."
+    },
+    {
+      "theme": "Managers",
+      "level": 2,
+      "q": "Which manager coached Milan to their first European Cup in 1963?",
+      "options": [
+        "Nils Liedholm",
+        "Giovanni Trapattoni",
+        "Nereo Rocco",
+        "Arrigo Sacchi"
+      ],
+      "answer": 2,
+      "fact": "Nereo Rocco, known as 'El Paròn', led Milan to the 1963 and 1969 European Cups."
+    },
+    {
+      "theme": "Managers",
+      "level": 2,
+      "q": "Which manager won the Serie A title in his first season at Milan in 2010-11?",
+      "options": [
+        "Carlo Ancelotti",
+        "Clarence Seedorf",
+        "Filippo Inzaghi",
+        "Massimiliano Allegri"
+      ],
+      "answer": 3,
+      "fact": "Massimiliano Allegri joined from Cagliari in 2010 and won Serie A and the Supercoppa in his first season before leaving for Juventus in 2014."
+    },
+    {
+      "theme": "Managers",
+      "level": 3,
+      "q": "Which Portuguese manager won the Supercoppa Italiana in January 2025, weeks after taking over at Milan?",
+      "options": [
+        "Sérgio Conceição",
+        "Paulo Fonseca",
+        "José Mourinho",
+        "Rui Vitória"
+      ],
+      "answer": 0,
+      "fact": "Sérgio Conceição replaced Paulo Fonseca in December 2024 and beat Inter 3-2 in Riyadh on 6 January 2025."
+    },
+    {
+      "theme": "Managers",
+      "level": 3,
+      "q": "Who was Milan's head coach at the start of the 2026-27 season?",
+      "options": [
+        "Massimiliano Allegri",
+        "Rúben Amorim",
+        "Gennaro Gattuso",
+        "Stefano Pioli"
+      ],
+      "answer": 1,
+      "fact": "After finishing fifth in 2025-26 under Massimiliano Allegri, Milan appointed Rúben Amorim ahead of 2026-27."
+    },
+    {
+      "theme": "Rivalries & Culture",
+      "level": 1,
+      "q": "What is the name of the derby between AC Milan and Inter?",
+      "options": [
+        "Derby della Mole",
+        "Derby di Roma",
+        "Derby della Madonnina",
+        "Derby d'Italia"
+      ],
+      "answer": 2,
+      "fact": "The derby is named after the Madonnina statue on top of Milan Cathedral. The Derby della Mole is the Turin derby."
+    },
+    {
+      "theme": "Rivalries & Culture",
+      "level": 2,
+      "q": "Which anthem is played at San Siro before Milan's home games?",
+      "options": [
+        "Forza Milan",
+        "Rossoneri siamo noi",
+        "Oh Milan",
+        "Milan, Milan"
+      ],
+      "answer": 3,
+      "fact": "'Milan, Milan', also known as the Inno Milan, is the club's anthem and is sung by fans at San Siro."
+    },
+    {
+      "theme": "Rivalries & Culture",
+      "level": 2,
+      "q": "Which Italian Prime Minister owned AC Milan from 1986 to 2017?",
+      "options": [
+        "Silvio Berlusconi",
+        "Romano Prodi",
+        "Matteo Renzi",
+        "Giulio Andreotti"
+      ],
+      "answer": 0,
+      "fact": "Silvio Berlusconi bought Milan in 1986; under him the club won five European Cups and eight Serie A titles."
+    },
+    {
+      "theme": "Rivalries & Culture",
+      "level": 3,
+      "q": "Which American investment firm became AC Milan's majority owner in 2022?",
+      "options": [
+        "Elliott Management",
+        "RedBird Capital Partners",
+        "Fosun International",
+        "Suning"
+      ],
+      "answer": 1,
+      "fact": "RedBird Capital Partners completed its takeover from Elliott Management in August 2022."
+    },
+    {
+      "theme": "Rivalries & Culture",
+      "level": 3,
+      "q": "Which club beat Milan in the 2023 Champions League semi-final?",
+      "options": [
+        "Juventus",
+        "Napoli",
+        "Inter Milan",
+        "Real Madrid"
+      ],
+      "answer": 2,
+      "fact": "Inter won the semi-final 2-0 and 1-0 in May 2023; the two rivals had also met in the 2003 semi-final."
+    },
+    {
+      "theme": "Rivalries & Culture",
+      "level": 3,
+      "q": "Which end of San Siro do AC Milan's ultras occupy?",
+      "options": [
+        "Curva Nord",
+        "Curva Est",
+        "Curva Ovest",
+        "Curva Sud"
+      ],
+      "answer": 3,
+      "fact": "Milan's organised supporters are based in the Curva Sud, while Inter's are in the Curva Nord."
+    },
+    {
+      "theme": "Records & Hard History",
+      "level": 3,
+      "q": "Which club beat Milan 1-0 in the 1993 Champions League final?",
+      "options": [
+        "Marseille",
+        "Barcelona",
+        "Porto",
+        "Sampdoria"
+      ],
+      "answer": 0,
+      "fact": "Marseille beat Milan 1-0 in Munich in 1993, with Basile Boli scoring the only goal."
+    },
+    {
+      "theme": "Records & Hard History",
+      "level": 3,
+      "q": "Which club did Milan beat 1-0 in the 1990 European Cup final?",
+      "options": [
+        "Porto",
+        "Benfica",
+        "Barcelona",
+        "Bayern Munich"
+      ],
+      "answer": 1,
+      "fact": "Frank Rijkaard scored the only goal in Vienna as Milan retained the European Cup."
+    },
+    {
+      "theme": "Records & Hard History",
+      "level": 3,
+      "q": "Which Italian club did Milan beat on penalties in the 2003 Champions League final?",
+      "options": [
+        "Inter",
+        "Roma",
+        "Juventus",
+        "Lazio"
+      ],
+      "answer": 2,
+      "fact": "The all-Italian final at Old Trafford ended 0-0, and Milan won the shoot-out 3-2."
+    },
+    {
+      "theme": "Records & Hard History",
+      "level": 3,
+      "q": "Which Romanian club did Milan beat 4-0 in the 1989 European Cup final?",
+      "options": [
+        "Dinamo București",
+        "Rapid București",
+        "CFR Cluj",
+        "Steaua București"
+      ],
+      "answer": 3,
+      "fact": "Milan beat Steaua București 4-0 in Barcelona in 1989, with Ruud Gullit and Marco van Basten each scoring twice."
+    },
+    {
+      "theme": "Records & Hard History",
+      "level": 3,
+      "q": "Which Milan striker was Serie A's top scorer with 24 goals in 2003-04?",
+      "options": [
+        "Andriy Shevchenko",
+        "Filippo Inzaghi",
+        "Kaká",
+        "Jon Dahl Tomasson"
+      ],
+      "answer": 0,
+      "fact": "Shevchenko's 24 league goals helped Milan win the 2003-04 Scudetto; he won the 2004 Ballon d'Or."
+    }
+  ]
+}

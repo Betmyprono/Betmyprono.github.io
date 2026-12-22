@@ -1,0 +1,429 @@
+{
+  "id": "psv-eindhoven",
+  "questions": [
+    {
+      "theme": "Identidad del club",
+      "level": 1,
+      "q": "¿Qué significan las siglas PSV?",
+      "options": ["Philips Sport Vereniging", "Philips Sportclub Eindhoven", "PSV Eindhoven Sport", "Philips Stedelijke Vereniging"],
+      "answer": 0,
+      "fact": "PSV son las siglas de Philips Sport Vereniging (Asociación Deportiva Philips). El club se fundó el 31 de agosto de 1913 como club deportivo para los empleados de Philips."
+    },
+    {
+      "theme": "Identidad del club",
+      "level": 1,
+      "q": "¿En qué ciudad tiene su sede el PSV?",
+      "options": ["Tilburgo", "Eindhoven", "Ámsterdam", "Róterdam"],
+      "answer": 1,
+      "fact": "El PSV tiene su sede en Eindhoven, en la provincia de Brabante Septentrional. Su estadio, el Philips Stadion, ocupa el mismo lugar desde la fundación del club."
+    },
+    {
+      "theme": "Identidad del club",
+      "level": 1,
+      "q": "¿Qué empresa de electrónica fundó el PSV y le dio su nombre?",
+      "options": ["Siemens", "Nokia", "Philips", "Sony"],
+      "answer": 2,
+      "fact": "Philips, con sede en Eindhoven, fundó el PSV en 1913. Durante décadas el club solo estuvo abierto a empleados de Philips."
+    },
+    {
+      "theme": "Identidad del club",
+      "level": 1,
+      "q": "¿Cuáles son los colores tradicionales del PSV como local?",
+      "options": ["Franjas azules y blancas", "Amarillo y negro", "Franjas circulares verdes y blancas", "Franjas rojas y blancas"],
+      "answer": 3,
+      "fact": "El PSV juega con camisetas de franjas rojas y blancas, lo que le vale el apodo de Rood-witten (rojiblancos). Los colores se eligieron en la reunión fundacional de 1913."
+    },
+    {
+      "theme": "Identidad del club",
+      "level": 2,
+      "q": "¿Cuál de estos es un apodo muy conocido del PSV y de sus aficionados?",
+      "options": ["The Bhoys", "The Lilywhites", "Die Königsblauen", "Boeren (granjeros)"],
+      "answer": 3,
+      "fact": "Los aficionados del PSV se llaman a sí mismos boeren (granjeros o campesinos), en homenaje a las raíces brabanzonas de Eindhoven. El club también recibe el apodo de Lampen (bombillas) por Philips."
+    },
+    {
+      "theme": "Identidad del club",
+      "level": 2,
+      "q": "¿En qué año se fundó el PSV?",
+      "options": ["1913", "1908", "1900", "1920"],
+      "answer": 0,
+      "fact": "El PSV se fundó el 31 de agosto de 1913, tres años después de que se creara un equipo de la fábrica Philips llamado Philips Elftal. El club celebró su centenario en 2013."
+    },
+    {
+      "theme": "Identidad del club",
+      "level": 3,
+      "q": "¿Cómo se llamaba el equipo de la fábrica Philips formado en 1910, tres años antes del PSV?",
+      "options": ["Rood-Wit", "Philips Elftal", "Philips XI", "Eindhoven Philips"],
+      "answer": 1,
+      "fact": "En 1910 Philips fundó un equipo de empresa llamado Philips Elftal, que jugaba en el Philips Sportpark. El PSV se fundó en 1913 para atender a esos mismos empleados de Philips."
+    },
+    {
+      "theme": "El Philips Stadion",
+      "level": 1,
+      "q": "¿Cómo se llama el estadio del PSV?",
+      "options": ["Johan Cruijff Arena", "GelreDome", "Philips Stadion", "De Kuip"],
+      "answer": 2,
+      "fact": "El PSV juega en el Philips Stadion en el mismo lugar desde su fundación. El estadio es propiedad del club y lleva el nombre de su empresa fundadora."
+    },
+    {
+      "theme": "El Philips Stadion",
+      "level": 2,
+      "q": "¿En qué año se instalaron cuatro focos en el estadio del PSV, de los primeros de los Países Bajos?",
+      "options": ["1978", "1995", "1958", "1938"],
+      "answer": 2,
+      "fact": "Philips instaló cuatro focos en el estadio en 1958. En 1950, ese mismo campo había acogido el primer partido de fútbol televisado de los Países Bajos, entre el PSV y el FC Eindhoven."
+    },
+    {
+      "theme": "El Philips Stadion",
+      "level": 2,
+      "q": "¿Cómo se llama el complejo de entrenamiento y la cantera del PSV?",
+      "options": ["De Toekomst", "Sportpark De Aftrap", "De Braak", "De Herdgang"],
+      "answer": 3,
+      "fact": "El PSV entrena en De Herdgang, a las afueras de Eindhoven, con diez campos y los equipos juveniles del club. De Toekomst es la cantera del rival, el Ajax."
+    },
+    {
+      "theme": "El Philips Stadion",
+      "level": 2,
+      "q": "¿Cuál es el récord de asistencia del Philips Stadion?",
+      "options": ["35.200", "40.000", "30.100", "50.500"],
+      "answer": 0,
+      "fact": "El récord de 35.200 espectadores se registró en el PSV-Feyenoord del 17 de noviembre de 2002. El aforo del estadio ronda los 35.000."
+    },
+    {
+      "theme": "El Philips Stadion",
+      "level": 3,
+      "q": "¿Por qué está retirado el número 12 en el PSV?",
+      "options": ["Está reservado para el consejo de Philips", "Está reservado para los aficionados", "Pertenecía al fundador del club", "Se retiró por Willy van der Kuijlen"],
+      "answer": 1,
+      "fact": "El PSV reserva el número 12 para sus aficionados, que se llaman a sí mismos el jugador número 12. Los seguidores cantan 'boeren' en el estadio tras cada gol del PSV."
+    },
+    {
+      "theme": "El Philips Stadion",
+      "level": 3,
+      "q": "El PSV venció 10-0 al Feyenoord en casa el 24 de octubre de 2010. ¿Qué tuvo de especial ese resultado?",
+      "options": ["Fue la primera victoria del PSV sobre el Feyenoord en 20 años", "Fue la derrota más dura de la historia del Feyenoord", "Fue el primer partido de 10 goles de la Eredivisie", "Ese día el PSV se proclamó campeón"],
+      "answer": 1,
+      "fact": "El PSV ganó 10-0 con Fred Rutten de entrenador e infligió al Feyenoord la derrota más dura de su historia. También es la mayor victoria del PSV en este duelo."
+    },
+    {
+      "theme": "Primeros años y récords",
+      "level": 2,
+      "q": "¿Contra qué club austriaco jugó el PSV su primera eliminatoria de la Copa de Europa en 1955?",
+      "options": ["Sturm Graz", "Red Bull Salzburgo", "Rapid Viena", "Austria Viena"],
+      "answer": 2,
+      "fact": "El PSV fue el primer club neerlandés en participar en la Copa de Europa en 1955. Perdió 6-1 fuera contra el Rapid Viena y ganó 1-0 en casa."
+    },
+    {
+      "theme": "Primeros años y récords",
+      "level": 3,
+      "q": "¿Qué delantero del PSV marcó un récord de 43 goles de liga en la temporada 1956-57, la primera de la Eredivisie?",
+      "options": ["Willy van der Kuijlen", "Ruud Gullit", "Romário", "Coen Dillen"],
+      "answer": 3,
+      "fact": "Coen Dillen marcó 43 goles en 34 partidos de liga en 1956-57, la primera temporada de la Eredivisie. El récord neerlandés sigue vigente."
+    },
+    {
+      "theme": "Primeros años y récords",
+      "level": 2,
+      "q": "¿Quién es el máximo goleador histórico del PSV en la liga, con 308 goles?",
+      "options": ["Willy van der Kuijlen", "Coen Dillen", "Luc Nilis", "Romário"],
+      "answer": 0,
+      "fact": "Willy van der Kuijlen, apodado 'Skiete Willy', marcó 308 goles en 528 partidos de liga con el PSV entre 1964 y 1981. Ambas son marcas del club."
+    },
+    {
+      "theme": "Primeros años y récords",
+      "level": 2,
+      "q": "¿A qué club venció el PSV por 4-3 tras la prórroga en la final de la Copa KNVB de 1950, el primer título de copa de su historia?",
+      "options": ["HFC Haarlem", "Ajax", "Feyenoord", "Sparta Rotterdam"],
+      "answer": 0,
+      "fact": "El PSV ganó su primera Copa KNVB en 1950 al vencer 4-3 al HFC Haarlem tras la prórroga. Fue el primer trofeo de posguerra del club."
+    },
+    {
+      "theme": "Primeros años y récords",
+      "level": 3,
+      "q": "¿Qué portero del PSV disputó 291 partidos de liga y defendió la portería en la final de la Copa de la UEFA de 1978?",
+      "options": ["Andreas Isaksson", "Jan van Beveren", "Hans van Breukelen", "Ronald Waterreus"],
+      "answer": 1,
+      "fact": "Jan van Beveren fue portero del PSV de 1965 a 1980 y capitán del equipo. Se marchó a Estados Unidos en 1980."
+    },
+    {
+      "theme": "Primeros años y récords",
+      "level": 3,
+      "q": "En 2004 el PSV estableció un récord neerlandés de 1.159 minutos sin encajar gol en liga. ¿Qué dos porteros compartieron esa racha?",
+      "options": ["Ronald Waterreus y Andreas Isaksson", "Jeroen Zoet y Nick Olij", "Heurelho Gomes y Edwin Zoetebier", "Hans van Breukelen y Patrick Lodewijks"],
+      "answer": 2,
+      "fact": "El brasileño Heurelho Gomes y Edwin Zoetebier compartieron la racha de 1.159 minutos sin encajar gol en 2004. Gomes llegó al PSV ese año y después jugó en el Tottenham Hotspur."
+    },
+    {
+      "theme": "Noches europeas",
+      "level": 1,
+      "q": "¿Qué trofeo europeo ganó el PSV en 1988?",
+      "options": ["Copa de la UEFA", "Recopa de Europa", "Copa Intertoto", "Copa de Europa"],
+      "answer": 3,
+      "fact": "El PSV ganó la Copa de Europa 1987-88 al vencer al Benfica en la tanda de penaltis en la final. Fue la primera Copa de Europa del club."
+    },
+    {
+      "theme": "Noches europeas",
+      "level": 1,
+      "q": "¿A qué club francés venció el PSV en la final de la Copa de la UEFA de 1978?",
+      "options": ["Marsella", "Burdeos", "Saint-Étienne", "Bastia"],
+      "answer": 3,
+      "fact": "El PSV empató 0-0 en casa del Bastia y ganó 3-0 la vuelta en Eindhoven. Fue el primer trofeo europeo del club."
+    },
+    {
+      "theme": "Noches europeas",
+      "level": 2,
+      "q": "¿Cuál fue el resultado tras la prórroga en la final de la Copa de Europa de 1988 entre el PSV y el Benfica?",
+      "options": ["0-0", "1-1", "2-1", "3-2"],
+      "answer": 0,
+      "fact": "La final de Stuttgart terminó 0-0 tras la prórroga. El PSV ganó la tanda de penaltis por 6-5."
+    },
+    {
+      "theme": "Noches europeas",
+      "level": 2,
+      "q": "¿Qué penalti paró Hans van Breukelen en la tanda de la final de la Copa de Europa de 1988?",
+      "options": ["João Pinto", "António Veloso", "Eusébio", "Rui Costa"],
+      "answer": 1,
+      "fact": "El portero Hans van Breukelen paró el lanzamiento de António Veloso y dio al PSV una victoria por 6-5 en la tanda de penaltis contra el Benfica en Stuttgart. Selló el triplete del club en 1988."
+    },
+    {
+      "theme": "Noches europeas",
+      "level": 2,
+      "q": "¿Qué club eliminó al PSV en las semifinales de la Champions League 2004-05 por los goles fuera de casa?",
+      "options": ["Chelsea", "Juventus", "AC Milan", "Liverpool"],
+      "answer": 2,
+      "fact": "El PSV perdió 2-0 en casa del AC Milan y después ganó 3-1 la vuelta, pero cayó por los goles fuera de casa tras el 3-3 global. Fue la mejor racha del PSV en la Champions League desde que ganó la Copa de Europa."
+    },
+    {
+      "theme": "Noches europeas",
+      "level": 3,
+      "q": "¿Quién marcó el gol fuera de casa del PSV en el Santiago Bernabéu en las semifinales de la Copa de Europa 1987-88, que lo clasificó contra el Real Madrid?",
+      "options": ["Ronald Koeman", "Gerald Vanenburg", "Edward Linskens", "Wim Kieft"],
+      "answer": 2,
+      "fact": "Edward Linskens marcó en el Bernabéu y la vuelta terminó 0-0, dando al PSV el pase por los goles fuera de casa ante el Real Madrid. El PSV acabaría levantando la Copa de Europa."
+    },
+    {
+      "theme": "Noches europeas",
+      "level": 3,
+      "q": "¿A qué club español venció el PSV en las semifinales de la Copa de la UEFA 1977-78?",
+      "options": ["Real Madrid", "Athletic de Bilbao", "Valencia", "Barcelona"],
+      "answer": 3,
+      "fact": "El PSV ganó 3-0 en casa al Barcelona y perdió 3-1 la vuelta, pero pasó por 4-3 en el global gracias al gol de Nick Deacy en el Camp Nou. Después venció al Bastia en la final."
+    },
+    {
+      "theme": "El triplete de 1988",
+      "level": 1,
+      "q": "¿Qué tres competiciones ganó el PSV en la temporada 1987-88?",
+      "options": ["Eredivisie, Copa KNVB y Copa de Europa", "Eredivisie, Copa de la UEFA y Copa KNVB", "Copa de Europa, Supercopa de la UEFA y Eredivisie", "Eredivisie, Recopa de Europa y Copa KNVB"],
+      "answer": 0,
+      "fact": "El PSV ganó la Eredivisie, la Copa KNVB y la Copa de Europa en 1987-88 y completó un triplete. Fue el primer club neerlandés en lograrlo."
+    },
+    {
+      "theme": "El triplete de 1988",
+      "level": 1,
+      "q": "¿Quién dirigió al PSV en su temporada del triplete de 1987-88?",
+      "options": ["Dick Advocaat", "Guus Hiddink", "Bobby Robson", "Kees Rijvers"],
+      "answer": 1,
+      "fact": "Guus Hiddink se hizo cargo del PSV en marzo de 1987 y llevó al club al triplete de 1988. Después dirigió a los Países Bajos y a Corea del Sur."
+    },
+    {
+      "theme": "El triplete de 1988",
+      "level": 2,
+      "q": "¿En qué ciudad alemana se jugó la final de la Copa de Europa de 1988?",
+      "options": ["Hamburgo", "Stuttgart", "Múnich", "Berlín"],
+      "answer": 1,
+      "fact": "La final se jugó en el Neckarstadion de Stuttgart el 25 de mayo de 1988. El PSV venció al Benfica en la tanda de penaltis tras el 0-0."
+    },
+    {
+      "theme": "El triplete de 1988",
+      "level": 2,
+      "q": "¿Qué extremo neerlandés dejó el PSV para fichar por el AC Milan en 1987 por un traspaso récord mundial?",
+      "options": ["Gerald Vanenburg", "Wim Kieft", "Ruud Gullit", "Ronald Koeman"],
+      "answer": 2,
+      "fact": "Ruud Gullit fichó por el AC Milan en 1987 por un traspaso récord mundial y ese mismo año ganó el Balón de Oro. Había sido capitán del PSV."
+    },
+    {
+      "theme": "El triplete de 1988",
+      "level": 3,
+      "q": "¿Cuántos goles marcó el PSV en la Eredivisie en 1987-88?",
+      "options": ["98", "103", "132", "117"],
+      "answer": 3,
+      "fact": "El PSV marcó 117 goles de liga en 1987-88 y ganó el título con cuatro jornadas de antelación. La cifra sigue siendo un récord del club en una temporada liguera."
+    },
+    {
+      "theme": "El triplete de 1988",
+      "level": 3,
+      "q": "¿A qué club venció el PSV por 3-2 tras la prórroga en la final de la Copa KNVB de 1988 para completar el triplete?",
+      "options": ["Roda JC", "Feyenoord", "Ajax", "Groningen"],
+      "answer": 0,
+      "fact": "El PSV venció 3-2 al Roda JC tras la prórroga en la final de la Copa KNVB de 1988. Fue la segunda pieza de su triplete."
+    },
+    {
+      "theme": "El triplete de 1988",
+      "level": 3,
+      "q": "¿Qué defensa belga llegó al PSV en 1985 y jugó en el club hasta su retirada en 1992?",
+      "options": ["Eric Gerets", "Jan Ceulemans", "Enzo Scifo", "Franky Vercauteren"],
+      "answer": 0,
+      "fact": "Eric Gerets llegó al PSV desde el Standard de Lieja en 1985 y se quedó hasta 1992. Formó parte de la plantilla que ganó el triplete en 1987-88."
+    },
+    {
+      "theme": "Leyendas rojiblancas",
+      "level": 1,
+      "q": "¿Qué delantero brasileño jugó en el PSV de 1988 a 1993 antes de fichar por el Barcelona?",
+      "options": ["Rivaldo", "Romário", "Ronaldo", "Ronaldinho"],
+      "answer": 1,
+      "fact": "Romário marcó 128 goles en 148 partidos oficiales con el PSV. En 1989 marcó un famoso triplete en solitario contra el Steaua de Bucarest."
+    },
+    {
+      "theme": "Leyendas rojiblancas",
+      "level": 1,
+      "q": "¿Qué delantero brasileño comenzó su carrera europea en el PSV en 1994?",
+      "options": ["Kaká", "Neymar", "Ronaldo", "Romário"],
+      "answer": 2,
+      "fact": "Ronaldo llegó al PSV en 1994 y marcó 30 goles de liga en su primera temporada. Se marchó al Barcelona en 1996."
+    },
+    {
+      "theme": "Leyendas rojiblancas",
+      "level": 1,
+      "q": "¿Qué delantero del PSV ganó después la Bota de Oro de la Premier League con el Manchester United?",
+      "options": ["Marco van Basten", "Dennis Bergkamp", "Patrick Kluivert", "Ruud van Nistelrooy"],
+      "answer": 3,
+      "fact": "Ruud van Nistelrooy marcó 62 goles de liga en 67 partidos con el PSV entre 1998 y 2001. Fichó por el Manchester United en 2001."
+    },
+    {
+      "theme": "Leyendas rojiblancas",
+      "level": 2,
+      "q": "¿Qué delantero belga fue el máximo goleador de la Eredivisie en 1996-97 con 21 goles?",
+      "options": ["Ronaldo", "Ruud van Nistelrooy", "Arnold Bruggink", "Luc Nilis"],
+      "answer": 3,
+      "fact": "Luc Nilis marcó 21 goles de liga en 1996-97 y el PSV ganó la Eredivisie. Jugó en el PSV de 1994 a 2000 y después fichó por el Aston Villa."
+    },
+    {
+      "theme": "Leyendas rojiblancas",
+      "level": 2,
+      "q": "¿Qué extremo ganó la Eredivisie con el PSV en 2002-03 antes de fichar por el Chelsea?",
+      "options": ["Arjen Robben", "Robin van Persie", "Wesley Sneijder", "Rafael van der Vaart"],
+      "answer": 0,
+      "fact": "Arjen Robben llegó al PSV procedente del Groningen en 2002 y ganó la Eredivisie 2002-03. Se marchó al Chelsea en 2004."
+    },
+    {
+      "theme": "Leyendas rojiblancas",
+      "level": 2,
+      "q": "¿Qué centrocampista surcoreano jugó en el PSV de 2002 a 2005 antes de fichar por el Manchester United?",
+      "options": ["Ki Sung-yueng", "Park Ji-sung", "Lee Young-pyo", "Son Heung-min"],
+      "answer": 1,
+      "fact": "Park Ji-sung se dio a conocer en el PSV a las órdenes de Guus Hiddink y se marchó al Manchester United en 2005. Después ganó la Champions League con el United en 2008."
+    },
+    {
+      "theme": "Leyendas rojiblancas",
+      "level": 3,
+      "q": "¿Qué delantero sueco llegó al PSV en 1973 y formó una famosa pareja con Willy van der Kuijlen?",
+      "options": ["Zlatan Ibrahimović", "Kennet Andersson", "Ralf Edström", "Jesper Olsen"],
+      "answer": 2,
+      "fact": "Ralf Edström llegó al PSV en 1973 y formó una prolífica pareja de ataque con Willy van der Kuijlen. Era conocido por su juego de cabeza."
+    },
+    {
+      "theme": "Entrenadores y era moderna",
+      "level": 1,
+      "q": "¿Qué entrenador inglés dirigió al PSV a principios de los noventa y de nuevo en 1998-99?",
+      "options": ["Terry Venables", "Roy Hodgson", "Bobby Robson", "Sir Alf Ramsey"],
+      "answer": 2,
+      "fact": "Bobby Robson dirigió al PSV de 1990 a 1992 y regresó para la temporada 1998-99. Ganó la Johan Cruyff Shield en 1998."
+    },
+    {
+      "theme": "Entrenadores y era moderna",
+      "level": 3,
+      "q": "¿Qué entrenador neerlandés llevó al PSV a su primer trofeo europeo, la Copa de la UEFA de 1978?",
+      "options": ["Guus Hiddink", "Jan Reker", "Hans Kraay", "Kees Rijvers"],
+      "answer": 3,
+      "fact": "Kees Rijvers fue entrenador del PSV de 1972 a 1980 y construyó el equipo que ganó la Copa de la UEFA de 1978. También ganó tres Eredivisies y dos Copas KNVB en el club."
+    },
+    {
+      "theme": "Entrenadores y era moderna",
+      "level": 2,
+      "q": "¿Quién era el entrenador del PSV cuando ganó la Eredivisie 2023-24 con una primera vuelta perfecta?",
+      "options": ["Peter Bosz", "Ruud van Nistelrooy", "Roger Schmidt", "Mark van Bommel"],
+      "answer": 0,
+      "fact": "Peter Bosz se hizo cargo del equipo en 2023 y llevó al PSV al título de 2023-24, ganando los 17 partidos de liga de la primera vuelta. El PSV volvió a ganar el título en 2024-25 y 2025-26."
+    },
+    {
+      "theme": "Entrenadores y era moderna",
+      "level": 2,
+      "q": "¿Qué ex delantero del PSV era el entrenador cuando el club ganó la Copa KNVB en 2022-23?",
+      "options": ["Ernest Faber", "Ruud van Nistelrooy", "Phillip Cocu", "Peter Bosz"],
+      "answer": 1,
+      "fact": "Ruud van Nistelrooy dirigió al PSV en 2022-23 y ganó la Copa KNVB y la Johan Cruyff Shield. Dejó el club al final de la temporada."
+    },
+    {
+      "theme": "Entrenadores y era moderna",
+      "level": 3,
+      "q": "¿Qué entrenador alemán llevó al PSV a la Copa KNVB de 2022 y a la Johan Cruyff Shield de 2021?",
+      "options": ["Bruno Labbadia", "Roger Schmidt", "Ralf Rangnick", "Christian Streich"],
+      "answer": 1,
+      "fact": "Roger Schmidt dirigió al PSV de 2020 a 2022 y ganó la Johan Cruyff Shield en 2021 y la Copa KNVB en 2022. Después entrenó al Benfica."
+    },
+    {
+      "theme": "Entrenadores y era moderna",
+      "level": 3,
+      "q": "¿Qué entrenador dirigió al PSV de 2013 a 2018 y ganó tres títulos de la Eredivisie?",
+      "options": ["Fred Rutten", "Dick Advocaat", "Phillip Cocu", "Mark van Bommel"],
+      "answer": 2,
+      "fact": "Phillip Cocu llevó al PSV al título de la Eredivisie en 2014-15, 2015-16 y 2017-18. Como jugador también había ganado títulos con el PSV."
+    },
+    {
+      "theme": "Trofeos y rivalidades",
+      "level": 1,
+      "q": "¿Qué club de Ámsterdam es el principal rival del PSV?",
+      "options": ["Feyenoord", "FC Eindhoven", "Vitesse", "Ajax"],
+      "answer": 3,
+      "fact": "El principal rival del PSV es el Ajax, y ambos clubes luchan habitualmente por el título de la Eredivisie. El PSV también mantiene una intensa rivalidad con el Feyenoord."
+    },
+    {
+      "theme": "Trofeos y rivalidades",
+      "level": 1,
+      "q": "¿Cuántos títulos de la Eredivisie había ganado el PSV tras su triunfo de 2025-26?",
+      "options": ["27", "24", "30", "36"],
+      "answer": 0,
+      "fact": "El título de 2025-26 fue el 27.º campeonato de liga neerlandés del PSV. Solo el Ajax, con 36, ha ganado más."
+    },
+    {
+      "theme": "Trofeos y rivalidades",
+      "level": 2,
+      "q": "¿Cuántas veces había ganado el PSV la Copa KNVB después de 2022-23?",
+      "options": ["11", "8", "13", "15"],
+      "answer": 0,
+      "fact": "El PSV ha ganado la Copa KNVB 11 veces, la última en 2022-23. Solo el Ajax y el Feyenoord la han ganado más veces."
+    },
+    {
+      "theme": "Trofeos y rivalidades",
+      "level": 2,
+      "q": "¿Qué club neerlandés ha ganado más títulos de la Eredivisie que el PSV?",
+      "options": ["AZ Alkmaar", "Ajax", "Feyenoord", "FC Twente"],
+      "answer": 1,
+      "fact": "El Ajax ha ganado 36 títulos de la Eredivisie, mientras que el PSV es segundo en la lista histórica con 27. El Feyenoord es tercero."
+    },
+    {
+      "theme": "Trofeos y rivalidades",
+      "level": 3,
+      "q": "La victoria del PSV por 2-1 sobre el Go Ahead Eagles el 3 de agosto de 2025 le dio un récord de ¿cuántas Johan Cruyff Shields?",
+      "options": ["13", "14", "15", "12"],
+      "answer": 2,
+      "fact": "El PSV venció 2-1 al Go Ahead Eagles y ganó la Johan Cruyff Shield de 2025. Era la 15.ª, un récord del fútbol neerlandés."
+    },
+    {
+      "theme": "Trofeos y rivalidades",
+      "level": 3,
+      "q": "¿Cuántos puntos sumó el PSV al ganar la Eredivisie 2025-26?",
+      "options": ["79", "88", "81", "84"],
+      "answer": 3,
+      "fact": "El PSV ganó el título de 2025-26 con 84 puntos, 101 goles a favor y 19 puntos de ventaja. Fue su tercer título consecutivo."
+    },
+    {
+      "theme": "Trofeos y rivalidades",
+      "level": 3,
+      "q": "¿Qué club acabó segundo por detrás del PSV en 2025-26, a 19 puntos?",
+      "options": ["Ajax", "NEC Nimega", "FC Twente", "Feyenoord"],
+      "answer": 3,
+      "fact": "El Feyenoord acabó segundo con 65 puntos, 19 menos que el PSV. El NEC Nimega fue tercero con 59."
+    }
+  ]
+}

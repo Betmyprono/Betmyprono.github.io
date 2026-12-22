@@ -1,0 +1,694 @@
+{
+  "id": "bayern-munich",
+  "questions": [
+    {
+      "theme": "Club Identity",
+      "level": 1,
+      "q": "In which German city is Bayern Munich based?",
+      "options": [
+        "Munich",
+        "Berlin",
+        "Hamburg",
+        "Cologne"
+      ],
+      "answer": 0,
+      "fact": "Bayern Munich are based in Munich, the capital of Bavaria, and play their home games at the Allianz Arena."
+    },
+    {
+      "theme": "Club Identity",
+      "level": 1,
+      "q": "What are Bayern Munich's traditional home colours?",
+      "options": [
+        "Green and white",
+        "Blue and white",
+        "Yellow and black",
+        "Red and white"
+      ],
+      "answer": 3,
+      "fact": "Bayern's home kit has been red and white for most of their history, and the Allianz Arena glows red on matchdays."
+    },
+    {
+      "theme": "Club Identity",
+      "level": 1,
+      "q": "In which year was FC Bayern Munich founded?",
+      "options": [
+        "1899",
+        "1909",
+        "1903",
+        "1900"
+      ],
+      "answer": 3,
+      "fact": "FC Bayern Munich was founded on 27 February 1900 in Munich."
+    },
+    {
+      "theme": "Club Identity",
+      "level": 2,
+      "q": "Bayern Munich is based in which German state?",
+      "options": [
+        "Saxony",
+        "Bavaria",
+        "Hesse",
+        "North Rhine-Westphalia"
+      ],
+      "answer": 1,
+      "fact": "Munich is the capital of Bavaria, in southern Germany."
+    },
+    {
+      "theme": "Club Identity",
+      "level": 2,
+      "q": "Which local sports club did Bayern's founders leave to create the new club in 1900?",
+      "options": [
+        "TSV 1860 Munich",
+        "SpVgg Unterhaching",
+        "MTV 1879 Munich",
+        "FC Wacker Munich"
+      ],
+      "answer": 2,
+      "fact": "Eleven members of MTV 1879 Munich, led by Franz John, left after a dispute over joining the German Football Association and founded FC Bayern on 27 February 1900."
+    },
+    {
+      "theme": "Club Identity",
+      "level": 2,
+      "q": "What pattern is shown in the centre of Bayern Munich's crest?",
+      "options": [
+        "Red-and-white stripes",
+        "Blue-and-white Bavarian lozenges",
+        "Black-and-yellow diamonds",
+        "Green-and-white hoops"
+      ],
+      "answer": 1,
+      "fact": "The centre of the Bayern badge shows the blue-and-white lozenge pattern of the Bavarian flag, surrounded by the club's name."
+    },
+    {
+      "theme": "Club Identity",
+      "level": 2,
+      "q": "Which song is Bayern Munich's anthem, played before home games at the Allianz Arena?",
+      "options": [
+        "Hala Madrid y nada más",
+        "You'll Never Walk Alone",
+        "Stern des Südens",
+        "Heja BVB"
+      ],
+      "answer": 2,
+      "fact": "'Stern des Südens' ('Star of the South') was written by Claus Lessmann and Michael Kunze and is played before Bayern's home matches."
+    },
+    {
+      "theme": "The Ground",
+      "level": 1,
+      "q": "Which stadium do Bayern Munich play at today?",
+      "options": [
+        "Olympiastadion Munich",
+        "Veltins-Arena",
+        "Signal Iduna Park",
+        "Allianz Arena"
+      ],
+      "answer": 3,
+      "fact": "Bayern have played at the Allianz Arena in the north of Munich since 2005."
+    },
+    {
+      "theme": "The Ground",
+      "level": 2,
+      "q": "The Allianz Arena's exterior is covered with 2,874 panels that can glow in different colours. What shape are they?",
+      "options": [
+        "Triangles",
+        "Circles",
+        "Diamonds",
+        "Hexagons"
+      ],
+      "answer": 2,
+      "fact": "The inflatable panels are diamond-shaped. They glow red for Bayern, blue for 1860 Munich and white for the German national team."
+    },
+    {
+      "theme": "The Ground",
+      "level": 2,
+      "q": "Which stadium did Bayern Munich use for home games from 1972 to 2005?",
+      "options": [
+        "Grünwalder Stadion",
+        "Olympiastadion Munich",
+        "Allianz Arena",
+        "Stadion Rote Erde"
+      ],
+      "answer": 1,
+      "fact": "The Olympiastadion in Munich was built for the 1972 Summer Olympics and was Bayern's home until the move to the Allianz Arena."
+    },
+    {
+      "theme": "The Ground",
+      "level": 3,
+      "q": "Which other club shared the Allianz Arena with Bayern from 2005 until 2017?",
+      "options": [
+        "TSV 1860 Munich",
+        "FC Augsburg",
+        "SpVgg Greuther Fürth",
+        "FC Ingolstadt 04"
+      ],
+      "answer": 0,
+      "fact": "City rivals TSV 1860 Munich were co-tenants of the Allianz Arena until 2017, when they moved back to the Grünwalder Stadion."
+    },
+    {
+      "theme": "The Ground",
+      "level": 2,
+      "q": "At which stadium did Bayern Munich lose the 2012 Champions League final on penalties to Chelsea?",
+      "options": [
+        "Olympiastadion Munich",
+        "Allianz Arena",
+        "Wembley Stadium",
+        "Stamford Bridge"
+      ],
+      "answer": 1,
+      "fact": "The 2012 final was played at Bayern's own Allianz Arena. Bayern drew 1-1, missed a penalty in extra time and lost 4-3 on spot-kicks."
+    },
+    {
+      "theme": "The Ground",
+      "level": 3,
+      "q": "Which architecture firm designed the Allianz Arena?",
+      "options": [
+        "Gerkan, Marg and Partners",
+        "Foster + Partners",
+        "Populous",
+        "Herzog & de Meuron"
+      ],
+      "answer": 3,
+      "fact": "The Swiss firm Herzog & de Meuron, also behind Beijing's Bird's Nest stadium, designed the Allianz Arena."
+    },
+    {
+      "theme": "European Nights",
+      "level": 1,
+      "q": "How many European Cups had Bayern Munich won by 2024?",
+      "options": [
+        "4",
+        "5",
+        "7",
+        "6"
+      ],
+      "answer": 3,
+      "fact": "Bayern won the European Cup in 1974, 1975, 1976, 2001, 2013 and 2020."
+    },
+    {
+      "theme": "European Nights",
+      "level": 1,
+      "q": "Which club did Bayern Munich beat 2-1 in the 2013 Champions League final at Wembley?",
+      "options": [
+        "Borussia Dortmund",
+        "Real Madrid",
+        "Chelsea",
+        "Juventus"
+      ],
+      "answer": 0,
+      "fact": "Bayern beat Borussia Dortmund 2-1 at Wembley thanks to goals from Mario Mandžukić and Arjen Robben."
+    },
+    {
+      "theme": "European Nights",
+      "level": 2,
+      "q": "Who captained Bayern Munich during their three consecutive European Cup wins from 1974 to 1976?",
+      "options": [
+        "Gerd Müller",
+        "Franz Beckenbauer",
+        "Sepp Maier",
+        "Uli Hoeneß"
+      ],
+      "answer": 1,
+      "fact": "Franz Beckenbauer captained Bayern to the 1974, 1975 and 1976 European Cups, beating Atlético Madrid, Leeds United and Saint-Étienne."
+    },
+    {
+      "theme": "European Nights",
+      "level": 2,
+      "q": "Which club did Bayern Munich beat 1-0 in the 2020 Champions League final in Lisbon?",
+      "options": [
+        "Paris Saint-Germain",
+        "Olympique Lyonnais",
+        "Barcelona",
+        "Chelsea"
+      ],
+      "answer": 0,
+      "fact": "Kingsley Coman scored the only goal against Paris Saint-Germain as Bayern won their sixth European Cup."
+    },
+    {
+      "theme": "European Nights",
+      "level": 3,
+      "q": "Which club did Bayern Munich beat 8-2 in the 2019-20 Champions League quarter-final?",
+      "options": [
+        "Real Madrid",
+        "Barcelona",
+        "Chelsea",
+        "Tottenham Hotspur"
+      ],
+      "answer": 1,
+      "fact": "Bayern thrashed Barcelona 8-2 in the single-leg quarter-final in Lisbon on 14 August 2020."
+    },
+    {
+      "theme": "European Nights",
+      "level": 3,
+      "q": "In the 1999 Champions League final, Bayern led 1-0 in stoppage time but lost 2-1 to which club?",
+      "options": [
+        "AC Milan",
+        "Real Madrid",
+        "Juventus",
+        "Manchester United"
+      ],
+      "answer": 3,
+      "fact": "Manchester United scored twice in injury time at Camp Nou through Teddy Sheringham and Ole Gunnar Solskjær."
+    },
+    {
+      "theme": "European Nights",
+      "level": 3,
+      "q": "Who scored Bayern Munich's goal in the 2012 Champions League final against Chelsea?",
+      "options": [
+        "Arjen Robben",
+        "Mario Gomez",
+        "Thomas Müller",
+        "Franck Ribéry"
+      ],
+      "answer": 2,
+      "fact": "Thomas Müller put Bayern ahead in the 83rd minute, Didier Drogba equalised for Chelsea in the 88th, and Chelsea won on penalties."
+    },
+    {
+      "theme": "Legends",
+      "level": 1,
+      "q": "Which Bayern Munich striker was nicknamed 'Der Bomber der Nation' and scored 68 goals for West Germany?",
+      "options": [
+        "Karl-Heinz Rummenigge",
+        "Gerd Müller",
+        "Miroslav Klose",
+        "Jürgen Klinsmann"
+      ],
+      "answer": 1,
+      "fact": "Gerd Müller scored 68 goals in 62 caps for West Germany and is Bayern's all-time top scorer."
+    },
+    {
+      "theme": "Legends",
+      "level": 1,
+      "q": "Which Bayern Munich goalkeeper, known as 'Die Katze von Anzing', made 632 Bundesliga appearances for the club?",
+      "options": [
+        "Oliver Kahn",
+        "Sepp Maier",
+        "Manuel Neuer",
+        "Jean-Marie Pfaff"
+      ],
+      "answer": 1,
+      "fact": "Sepp Maier played 632 Bundesliga matches for Bayern, a club record, and won the 1974 World Cup with West Germany."
+    },
+    {
+      "theme": "Legends",
+      "level": 2,
+      "q": "Which former Bayern captain and World Cup winner was club president from 1994 to 2009?",
+      "options": [
+        "Uli Hoeneß",
+        "Karl-Heinz Rummenigge",
+        "Franz Beckenbauer",
+        "Karl Hopfner"
+      ],
+      "answer": 2,
+      "fact": "Franz Beckenbauer served as Bayern president from 1994 to 2009 and was later made honorary president."
+    },
+    {
+      "theme": "Legends",
+      "level": 3,
+      "q": "Which French winger joined Bayern from Marseille in 2007 and won nine Bundesliga titles in Munich?",
+      "options": [
+        "Samir Nasri",
+        "Hatem Ben Arfa",
+        "Franck Ribéry",
+        "Kingsley Coman"
+      ],
+      "answer": 2,
+      "fact": "Franck Ribéry won nine Bundesliga titles and the 2013 Champions League during twelve years at Bayern."
+    },
+    {
+      "theme": "Legends",
+      "level": 2,
+      "q": "Which Dutch winger scored Bayern Munich's winning goal in the 2013 Champions League final?",
+      "options": [
+        "Mario Mandžukić",
+        "Franck Ribéry",
+        "Arjen Robben",
+        "Bastian Schweinsteiger"
+      ],
+      "answer": 2,
+      "fact": "Arjen Robben slid in the winner in the 89th minute at Wembley to give Bayern their fifth European Cup."
+    },
+    {
+      "theme": "Legends",
+      "level": 2,
+      "q": "Which Bayern goalkeeper captained the side to the 2020 Champions League title in Lisbon?",
+      "options": [
+        "Oliver Kahn",
+        "Hans-Jörg Butt",
+        "Sven Ulreich",
+        "Manuel Neuer"
+      ],
+      "answer": 3,
+      "fact": "Manuel Neuer captained Bayern to the 2020 treble and kept a clean sheet in the 1-0 final win over Paris Saint-Germain."
+    },
+    {
+      "theme": "Legends",
+      "level": 3,
+      "q": "Which Bayern striker scored 41 Bundesliga goals in 2020-21, breaking Gerd Müller's record for a single season?",
+      "options": [
+        "Robert Lewandowski",
+        "Harry Kane",
+        "Mario Mandžukić",
+        "Claudio Pizarro"
+      ],
+      "answer": 0,
+      "fact": "Robert Lewandowski scored 41 league goals in 2020-21, beating Gerd Müller's record of 40 set in 1971-72."
+    },
+    {
+      "theme": "Legends",
+      "level": 3,
+      "q": "Which Bayern midfielder scored Germany's winning goal in the 2014 World Cup final?",
+      "options": [
+        "Thomas Müller",
+        "Mario Götze",
+        "Toni Kroos",
+        "Bastian Schweinsteiger"
+      ],
+      "answer": 1,
+      "fact": "Mario Götze, then a Bayern player, scored in extra time as Germany beat Argentina 1-0 in Rio de Janeiro."
+    },
+    {
+      "theme": "Managers",
+      "level": 3,
+      "q": "Which German coach led Bayern Munich to the treble in 2012-13?",
+      "options": [
+        "Jupp Heynckes",
+        "Pep Guardiola",
+        "Ottmar Hitzfeld",
+        "Louis van Gaal"
+      ],
+      "answer": 0,
+      "fact": "Jupp Heynckes won the Bundesliga, DFB-Pokal and Champions League in his second spell as Bayern coach, then retired before Guardiola took over."
+    },
+    {
+      "theme": "Managers",
+      "level": 2,
+      "q": "Which coach guided Bayern Munich to the treble in 2019-20?",
+      "options": [
+        "Niko Kovač",
+        "Carlo Ancelotti",
+        "Julian Nagelsmann",
+        "Hansi Flick"
+      ],
+      "answer": 3,
+      "fact": "Hansi Flick took over in November 2019 and led Bayern to the Bundesliga, DFB-Pokal and Champions League in 2019-20."
+    },
+    {
+      "theme": "Managers",
+      "level": 3,
+      "q": "Which coach won the 2001 Champions League with Bayern Munich?",
+      "options": [
+        "Otto Rehhagel",
+        "Jupp Heynckes",
+        "Giovanni Trapattoni",
+        "Ottmar Hitzfeld"
+      ],
+      "answer": 3,
+      "fact": "Ottmar Hitzfeld's Bayern beat Valencia 5-4 on penalties in Milan after a 1-1 draw in the 2001 final."
+    },
+    {
+      "theme": "Managers",
+      "level": 3,
+      "q": "Which Italian coach, known as 'Il Trap', led Bayern Munich to the 1996-97 Bundesliga title?",
+      "options": [
+        "Fabio Capello",
+        "Giovanni Trapattoni",
+        "Carlo Ancelotti",
+        "Marcello Lippi"
+      ],
+      "answer": 1,
+      "fact": "Giovanni Trapattoni had two spells at Bayern in the 1990s and won the Bundesliga in 1996-97."
+    },
+    {
+      "theme": "Managers",
+      "level": 3,
+      "q": "Which coach led Bayern Munich to their first European Cup in 1974?",
+      "options": [
+        "Udo Lattek",
+        "Dettmar Cramer",
+        "Branko Zebec",
+        "Pál Csernai"
+      ],
+      "answer": 0,
+      "fact": "Udo Lattek's Bayern beat Atlético Madrid in the 1974 final after a replay; Dettmar Cramer then guided them to the cup in 1975 and 1976."
+    },
+    {
+      "theme": "Managers",
+      "level": 2,
+      "q": "Which Belgian coach, appointed in 2024, led Bayern to the 2025-26 Bundesliga and DFB-Pokal double?",
+      "options": [
+        "Thomas Tuchel",
+        "Julian Nagelsmann",
+        "Vincent Kompany",
+        "Hansi Flick"
+      ],
+      "answer": 2,
+      "fact": "Vincent Kompany became Bayern head coach in July 2024, won the Bundesliga in 2024-25 and added the DFB-Pokal in 2025-26."
+    },
+    {
+      "theme": "Trophies & Records",
+      "level": 1,
+      "q": "How many Bundesliga titles had Bayern Munich won by the end of the 2025-26 season?",
+      "options": [
+        "30",
+        "32",
+        "34",
+        "36"
+      ],
+      "answer": 2,
+      "fact": "Bayern won the 2025-26 Bundesliga with 89 points, their 34th Bundesliga title and 35th German championship overall."
+    },
+    {
+      "theme": "Trophies & Records",
+      "level": 1,
+      "q": "Who is Bayern Munich's all-time top scorer in competitive matches?",
+      "options": [
+        "Gerd Müller",
+        "Robert Lewandowski",
+        "Thomas Müller",
+        "Karl-Heinz Rummenigge"
+      ],
+      "answer": 0,
+      "fact": "Gerd Müller scored 565 goals in 607 games for Bayern; Robert Lewandowski is second with 344."
+    },
+    {
+      "theme": "Trophies & Records",
+      "level": 2,
+      "q": "Which club did Bayern Munich beat 3-0 in the 2025-26 DFB-Pokal final?",
+      "options": [
+        "VfB Stuttgart",
+        "RB Leipzig",
+        "Borussia Dortmund",
+        "Bayer Leverkusen"
+      ],
+      "answer": 0,
+      "fact": "Harry Kane scored a second-half hat-trick in Berlin on 23 May 2026 as Bayern won their 21st DFB-Pokal."
+    },
+    {
+      "theme": "Trophies & Records",
+      "level": 3,
+      "q": "Bayern Munich set a new Bundesliga record for goals in a season in 2025-26. How many did they score?",
+      "options": [
+        "122",
+        "110",
+        "101",
+        "128"
+      ],
+      "answer": 0,
+      "fact": "Bayern scored 122 goals in 34 Bundesliga games in 2025-26, winning 28, drawing five and losing once."
+    },
+    {
+      "theme": "Trophies & Records",
+      "level": 1,
+      "q": "What is the name of the trophy awarded to the Bundesliga champions?",
+      "options": [
+        "Torjägerkanone",
+        "DFB-Pokal",
+        "Meisterschale",
+        "Supercup"
+      ],
+      "answer": 2,
+      "fact": "The Meisterschale is the silver salver presented to the German champions."
+    },
+    {
+      "theme": "Trophies & Records",
+      "level": 3,
+      "q": "In which year did Bayern Munich win the first of their European Cups?",
+      "options": [
+        "1985",
+        "1975",
+        "1974",
+        "1997"
+      ],
+      "answer": 2,
+      "fact": "Bayern won their first European Cup in 1974, beating Atlético Madrid 4-0 in a replay after a 1-1 draw in Lisbon."
+    },
+    {
+      "theme": "Trophies & Records",
+      "level": 1,
+      "q": "Which club has won the most DFB-Pokals?",
+      "options": [
+        "Werder Bremen",
+        "Bayern Munich",
+        "Borussia Dortmund",
+        "Schalke 04"
+      ],
+      "answer": 1,
+      "fact": "Bayern have won the DFB-Pokal 21 times, including a 3-0 win over VfB Stuttgart in the 2026 final."
+    },
+    {
+      "theme": "Rivalries",
+      "level": 1,
+      "q": "Which club is Bayern Munich's city rival?",
+      "options": [
+        "TSV 1860 Munich",
+        "FC Augsburg",
+        "SpVgg Unterhaching",
+        "FC Ingolstadt 04"
+      ],
+      "answer": 0,
+      "fact": "Bayern and TSV 1860 Munich contest the Munich city derby, and the two clubs shared the Allianz Arena from 2005 to 2017."
+    },
+    {
+      "theme": "Rivalries",
+      "level": 1,
+      "q": "What is the name of the Bundesliga rivalry between Bayern Munich and Borussia Dortmund?",
+      "options": [
+        "Derbyshire",
+        "Revierderby",
+        "El Clásico",
+        "Der Klassiker"
+      ],
+      "answer": 3,
+      "fact": "The Bundesliga markets Bayern against Borussia Dortmund as 'Der Klassiker', German football's biggest modern rivalry."
+    },
+    {
+      "theme": "Rivalries",
+      "level": 2,
+      "q": "Which club ended Bayern Munich's run of eleven consecutive Bundesliga titles in 2023-24?",
+      "options": [
+        "Bayer Leverkusen",
+        "Borussia Dortmund",
+        "RB Leipzig",
+        "VfB Stuttgart"
+      ],
+      "answer": 0,
+      "fact": "Bayer Leverkusen won the 2023-24 Bundesliga without losing a single game, ending Bayern's eleven-year run as champions."
+    },
+    {
+      "theme": "Rivalries",
+      "level": 3,
+      "q": "On the final day of the 2022-23 season, which club had led the table but drew 2-2 at home, allowing Bayern to win the title?",
+      "options": [
+        "RB Leipzig",
+        "Borussia Dortmund",
+        "Union Berlin",
+        "SC Freiburg"
+      ],
+      "answer": 1,
+      "fact": "Dortmund drew 2-2 with Mainz while Bayern won 2-1 at Köln, so Bayern took the title on goal difference."
+    },
+    {
+      "theme": "Rivalries",
+      "level": 3,
+      "q": "Which Spanish club knocked Bayern Munich out of the Champions League in 2014, 2017 and 2018?",
+      "options": [
+        "Barcelona",
+        "Real Madrid",
+        "Atlético Madrid",
+        "Sevilla"
+      ],
+      "answer": 1,
+      "fact": "Real Madrid beat Bayern in the 2014 semi-finals, the 2017 quarter-finals and the 2018 semi-finals."
+    },
+    {
+      "theme": "Rivalries",
+      "level": 3,
+      "q": "Which Portuguese club beat Bayern Munich 2-1 in the 1987 European Cup final?",
+      "options": [
+        "Benfica",
+        "Sporting CP",
+        "Boavista",
+        "Porto"
+      ],
+      "answer": 3,
+      "fact": "Porto beat Bayern 2-1 in Vienna in 1987, thanks in part to Rabah Madjer's famous back-heel."
+    },
+    {
+      "theme": "Club Culture",
+      "level": 1,
+      "q": "What is Bayern Munich's famous motto, meaning 'We are who we are' in Bavarian dialect?",
+      "options": [
+        "Echte Liebe",
+        "Més que un club",
+        "Mia san mia",
+        "Ici c'est Paris"
+      ],
+      "answer": 2,
+      "fact": "Mia san mia is Bavarian dialect for 'we are who we are' and has long been the club's rallying cry."
+    },
+    {
+      "theme": "Club Culture",
+      "level": 2,
+      "q": "Which company has been Bayern Munich's main shirt sponsor since 2002?",
+      "options": [
+        "Adidas",
+        "Allianz",
+        "Deutsche Telekom",
+        "Opel"
+      ],
+      "answer": 2,
+      "fact": "Deutsche Telekom became Bayern's main shirt sponsor in 2002, taking over from Opel."
+    },
+    {
+      "theme": "Club Culture",
+      "level": 2,
+      "q": "Which sportswear company has supplied Bayern Munich's kits since 1965?",
+      "options": [
+        "Puma",
+        "Nike",
+        "Umbro",
+        "Adidas"
+      ],
+      "answer": 3,
+      "fact": "Adidas has been Bayern's kit supplier since 1965, one of the longest partnerships in football."
+    },
+    {
+      "theme": "Club Culture",
+      "level": 2,
+      "q": "Which club was nicknamed 'FC Hollywood' by the German media in the 1990s?",
+      "options": [
+        "Bayern Munich",
+        "Borussia Dortmund",
+        "Schalke 04",
+        "Hamburger SV"
+      ],
+      "answer": 0,
+      "fact": "Bayern earned the 'FC Hollywood' label in the 1990s for the constant stream of headlines about stars, coaches and boardroom rows."
+    },
+    {
+      "theme": "Club Culture",
+      "level": 2,
+      "q": "What is the Säbener Straße?",
+      "options": [
+        "A famous Bayern fan club",
+        "A stand at the Allianz Arena",
+        "Bayern's club museum",
+        "Bayern Munich's training centre"
+      ],
+      "answer": 3,
+      "fact": "The Säbener Straße in Munich is the site of Bayern's training ground and club offices."
+    },
+    {
+      "theme": "Club Culture",
+      "level": 3,
+      "q": "Which former Bayern striker and general manager served as club president from 2009 to 2014 and again from 2016 to 2019?",
+      "options": [
+        "Uli Hoeneß",
+        "Karl-Heinz Rummenigge",
+        "Franz Beckenbauer",
+        "Karl Hopfner"
+      ],
+      "answer": 0,
+      "fact": "Uli Hoeneß was Bayern president from 2009 to 2014 and again from 2016 to 2019, and is now the club's honorary president."
+    }
+  ]
+}

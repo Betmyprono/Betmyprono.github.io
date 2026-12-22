@@ -1,0 +1,429 @@
+{
+  "id": "inter-milan",
+  "questions": [
+    {
+      "theme": "Club Identity",
+      "level": 1,
+      "q": "In which city is Inter Milan based?",
+      "options": ["Turin", "Milan", "Rome", "Naples"],
+      "answer": 1,
+      "fact": "Inter are based in Milan, the capital of Lombardy, and share the San Siro stadium with AC Milan."
+    },
+    {
+      "theme": "Club Identity",
+      "level": 1,
+      "q": "What are Inter's traditional club colours?",
+      "options": ["Red and black", "White and sky blue", "Blue and black", "Yellow and red"],
+      "answer": 2,
+      "fact": "Inter's black-and-blue stripes gave the club its nickname, the Nerazzurri."
+    },
+    {
+      "theme": "Club Identity",
+      "level": 1,
+      "q": "In which year was Inter Milan founded?",
+      "options": ["1899", "1902", "1897", "1908"],
+      "answer": 3,
+      "fact": "Inter was founded on 9 March 1908 by a group of former AC Milan members."
+    },
+    {
+      "theme": "Club Identity",
+      "level": 2,
+      "q": "What is Inter's most common nickname?",
+      "options": ["Nerazzurri", "Bianconeri", "Rossoneri", "Giallorossi"],
+      "answer": 0,
+      "fact": "Nerazzurri means 'black and blue' in Italian. The club is also called Il Biscione after the serpent on its badge."
+    },
+    {
+      "theme": "Club Identity",
+      "level": 2,
+      "q": "Why was Inter founded in 1908?",
+      "options": ["A group left AC Milan to form a club open to foreign players", "A dispute over the price of stadium tickets", "Two local clubs merged to avoid relegation", "A protest against the Italian football federation"],
+      "answer": 0,
+      "fact": "Inter was founded on 9 March 1908 by 44 former AC Milan members; the name Internazionale reflected the club's welcome for foreign players."
+    },
+    {
+      "theme": "Club Identity",
+      "level": 2,
+      "q": "Which animal appears on Inter's badge?",
+      "options": ["A roaring lion", "A she-wolf", "A grass snake", "A bull"],
+      "answer": 2,
+      "fact": "The Biscione, a serpent, is the emblem of the Visconti and Sforza families who once ruled Milan."
+    },
+    {
+      "theme": "Club Identity",
+      "level": 3,
+      "q": "Who was Inter's first president?",
+      "options": ["Giovanni Paramithiotti", "Giorgio Muggiani", "Giuseppe Meazza", "Angelo Moratti"],
+      "answer": 0,
+      "fact": "Giovanni Paramithiotti was Inter's first president in 1908; co-founder Giorgio Muggiani, a painter, designed the club's first badge and black-and-blue colours."
+    },
+    {
+      "theme": "The Ground",
+      "level": 1,
+      "q": "What is the usual English name of Inter's stadium?",
+      "options": ["Stadio Olimpico", "Stadio delle Alpi", "San Siro", "Stadio Artemio Franchi"],
+      "answer": 2,
+      "fact": "San Siro is the common name; the stadium's official name is Stadio Giuseppe Meazza."
+    },
+    {
+      "theme": "The Ground",
+      "level": 1,
+      "q": "Which other Serie A club shares Inter's stadium?",
+      "options": ["Juventus", "Roma", "Atalanta", "AC Milan"],
+      "answer": 3,
+      "fact": "Inter and AC Milan both play at San Siro, which is owned by the city of Milan."
+    },
+    {
+      "theme": "The Ground",
+      "level": 2,
+      "q": "After whom is Inter's stadium officially named?",
+      "options": ["Giovanni Ferrari", "Angelo Moratti", "Giacinto Facchetti", "Giuseppe Meazza"],
+      "answer": 3,
+      "fact": "The stadium was named after Giuseppe Meazza in 1980; he won two World Cups and played for both Inter and AC Milan."
+    },
+    {
+      "theme": "The Ground",
+      "level": 2,
+      "q": "Which stand at San Siro is home to Inter's ultras?",
+      "options": ["Curva Sud", "Curva Nord", "Curva Fiesole", "Tribuna Monte Mario"],
+      "answer": 1,
+      "fact": "Inter's organised fans occupy the Curva Nord at San Siro, while AC Milan's ultras sit in the Curva Sud."
+    },
+    {
+      "theme": "The Ground",
+      "level": 3,
+      "q": "In which year did San Siro open?",
+      "options": ["1926", "1930", "1955", "1910"],
+      "answer": 0,
+      "fact": "San Siro opened on 19 September 1926 with a match between Inter and AC Milan."
+    },
+    {
+      "theme": "The Ground",
+      "level": 3,
+      "q": "San Siro's distinctive spiral towers were added for which event?",
+      "options": ["The 1934 World Cup", "The 1960 Summer Olympics", "UEFA Euro 1980", "The 1990 FIFA World Cup"],
+      "answer": 3,
+      "fact": "Eleven spiral towers were added for the 1990 World Cup, which opened at San Siro with Argentina against Cameroon."
+    },
+    {
+      "theme": "The Grande Inter",
+      "level": 1,
+      "q": "Which coach led Inter to back-to-back European Cups in 1964 and 1965?",
+      "options": ["Helenio Herrera", "Nereo Rocco", "Giovanni Trapattoni", "Arrigo Sacchi"],
+      "answer": 0,
+      "fact": "Helenio Herrera coached Inter from 1960 to 1968 and built the team known as the Grande Inter."
+    },
+    {
+      "theme": "The Grande Inter",
+      "level": 1,
+      "q": "What defensive style is Herrera's Inter famous for?",
+      "options": ["Total football", "Tiki-taka", "Catenaccio", "Gegenpressing"],
+      "answer": 2,
+      "fact": "Catenaccio means 'door bolt' in Italian and describes a tightly organised defence with a sweeper."
+    },
+    {
+      "theme": "The Grande Inter",
+      "level": 2,
+      "q": "Which Spanish-born playmaker won the 1960 Ballon d'Or before joining Inter from Barcelona?",
+      "options": ["Omar Sívori", "Alfredo Di Stéfano", "Luis Suárez", "Sandro Mazzola"],
+      "answer": 2,
+      "fact": "Luis Suárez Miramontes won the 1960 Ballon d'Or at Barcelona and joined Inter in 1961, winning the European Cup in 1964 and 1965."
+    },
+    {
+      "theme": "The Grande Inter",
+      "level": 2,
+      "q": "Who scored twice in Inter's 1964 European Cup final win over Real Madrid?",
+      "options": ["Giacinto Facchetti", "Mario Corso", "Jair da Costa", "Sandro Mazzola"],
+      "answer": 3,
+      "fact": "Sandro Mazzola scored twice in Inter's 3-1 win over Real Madrid in Vienna in May 1964."
+    },
+    {
+      "theme": "The Grande Inter",
+      "level": 2,
+      "q": "Which team is known as the Grande Inter?",
+      "options": ["Inter's 2010 treble side", "The 1939 Coppa Italia winners", "The 1989 title team", "The Herrera team of the 1960s"],
+      "answer": 3,
+      "fact": "Grande Inter is the name given to Helenio Herrera's side of the 1960s, winners of three Serie A titles and two European Cups."
+    },
+    {
+      "theme": "The Grande Inter",
+      "level": 3,
+      "q": "Which Brazilian winger scored the only goal of the 1965 European Cup final?",
+      "options": ["Jairzinho", "Rivaldo", "Jair da Costa", "Roberto Carlos"],
+      "answer": 2,
+      "fact": "Jair da Costa scored the only goal as Inter beat Benfica 1-0 at San Siro in the 1965 final."
+    },
+    {
+      "theme": "The Grande Inter",
+      "level": 3,
+      "q": "Sandro Mazzola's father, Valentino, died in the 1949 Superga air disaster. Which club did Valentino captain?",
+      "options": ["Inter", "Torino", "Juventus", "Milan"],
+      "answer": 1,
+      "fact": "Valentino Mazzola captained Torino's great side and died at Superga in May 1949; his son Sandro won two European Cups with Inter."
+    },
+    {
+      "theme": "European Nights",
+      "level": 1,
+      "q": "How many times has Inter won the European Cup or Champions League?",
+      "options": ["One", "Two", "Three", "Four"],
+      "answer": 2,
+      "fact": "Inter won the European Cup in 1964 and 1965 and the Champions League in 2010."
+    },
+    {
+      "theme": "European Nights",
+      "level": 1,
+      "q": "In which city was the 2010 Champions League final played?",
+      "options": ["Lisbon", "Paris", "Vienna", "Madrid"],
+      "answer": 3,
+      "fact": "Inter beat Bayern Munich 2-0 at Real Madrid's Santiago Bernabéu on 22 May 2010."
+    },
+    {
+      "theme": "European Nights",
+      "level": 2,
+      "q": "Which club did Inter beat in the 2010 Champions League final?",
+      "options": ["Bayern Munich", "Barcelona", "Chelsea", "Lyon"],
+      "answer": 0,
+      "fact": "Diego Milito scored both goals in Inter's 2-0 win over Bayern Munich in Madrid."
+    },
+    {
+      "theme": "European Nights",
+      "level": 2,
+      "q": "In which year did Inter win the UEFA Cup for the first time?",
+      "options": ["1989", "1991", "1994", "1998"],
+      "answer": 1,
+      "fact": "Inter beat Roma 2-1 on aggregate in the 1991 UEFA Cup final, an all-Italian affair."
+    },
+    {
+      "theme": "European Nights",
+      "level": 2,
+      "q": "Who scored both goals in the 2010 Champions League final?",
+      "options": ["Samuel Eto'o", "Diego Milito", "Wesley Sneijder", "Goran Pandev"],
+      "answer": 1,
+      "fact": "Diego Milito scored in each half as Inter beat Bayern Munich 2-0 in Madrid."
+    },
+    {
+      "theme": "European Nights",
+      "level": 3,
+      "q": "By what score did Inter lose the 2025 Champions League final to Paris Saint-Germain?",
+      "options": ["0-3", "1-3", "0-2", "0-5"],
+      "answer": 3,
+      "fact": "Paris Saint-Germain beat Inter 5-0 in Munich on 31 May 2025 to win their first Champions League title."
+    },
+    {
+      "theme": "European Nights",
+      "level": 3,
+      "q": "Which Norwegian club knocked Inter out of the 2025-26 Champions League in the knockout phase play-offs?",
+      "options": ["Celtic", "Benfica", "Feyenoord", "Bodø/Glimt"],
+      "answer": 3,
+      "fact": "Bodø/Glimt eliminated Inter in the 2025-26 knockout phase play-offs, one of the shocks of the season."
+    },
+    {
+      "theme": "European Nights",
+      "level": 3,
+      "q": "Which South American club did Inter beat in a deciding play-off to win the 1964 Intercontinental Cup?",
+      "options": ["Boca Juniors", "Peñarol", "Santos", "Independiente"],
+      "answer": 3,
+      "fact": "Inter beat Argentina's Independiente in a play-off to win the 1964 Intercontinental Cup and be crowned world club champions."
+    },
+    {
+      "theme": "Treble & Modern Era",
+      "level": 1,
+      "q": "In which year did Inter win the treble?",
+      "options": ["2005", "2007", "2010", "2011"],
+      "answer": 2,
+      "fact": "In 2009-10 Inter won Serie A, the Coppa Italia and the Champions League under José Mourinho."
+    },
+    {
+      "theme": "Treble & Modern Era",
+      "level": 1,
+      "q": "Which coach led Inter to the 2010 treble?",
+      "options": ["José Mourinho", "Roberto Mancini", "Antonio Conte", "Rafa Benítez"],
+      "answer": 0,
+      "fact": "José Mourinho left Inter for Real Madrid days after the Champions League final in May 2010."
+    },
+    {
+      "theme": "Treble & Modern Era",
+      "level": 2,
+      "q": "Which trophy did Inter lose in August 2010, a few months after their treble?",
+      "options": ["Supercoppa Italiana", "UEFA Super Cup", "FIFA Club World Cup", "Coppa Italia"],
+      "answer": 1,
+      "fact": "Atlético Madrid beat Inter 2-0 in Monaco in the 2010 UEFA Super Cup; Inter still ended the year with the Supercoppa and the Club World Cup."
+    },
+    {
+      "theme": "Treble & Modern Era",
+      "level": 2,
+      "q": "Which Argentine forward joined Inter from Genoa in 2009 and became the hero of the treble?",
+      "options": ["Diego Milito", "Mauro Icardi", "Gonzalo Higuaín", "Carlos Tevez"],
+      "answer": 0,
+      "fact": "Diego Milito scored the only goal against Siena that sealed the 2009-10 title and both goals in the Champions League final."
+    },
+    {
+      "theme": "Treble & Modern Era",
+      "level": 2,
+      "q": "Which Romanian coach led Inter to the 2025-26 Serie A title in his first season in charge?",
+      "options": ["Simone Inzaghi", "Antonio Conte", "Daniele De Rossi", "Cristian Chivu"],
+      "answer": 3,
+      "fact": "Cristian Chivu, a treble-winning defender with Inter in 2010, won the 2025-26 double; Inter beat Lazio 2-0 in the Coppa Italia final."
+    },
+    {
+      "theme": "Treble & Modern Era",
+      "level": 3,
+      "q": "Inter clinched the 2009-10 Serie A title on the final day with a 1-0 win away at which club?",
+      "options": ["Siena", "Lazio", "Roma", "Parma"],
+      "answer": 0,
+      "fact": "Inter won 1-0 away at Siena on 16 May 2010 with a goal from Diego Milito to finish two points ahead of Roma."
+    },
+    {
+      "theme": "Treble & Modern Era",
+      "level": 3,
+      "q": "Which club did Inter beat 1-0 in the 2010 Coppa Italia final?",
+      "options": ["Fiorentina", "Roma", "Juventus", "Palermo"],
+      "answer": 1,
+      "fact": "Diego Milito scored the only goal as Inter beat Roma in the 2010 Coppa Italia final in Rome."
+    },
+    {
+      "theme": "Legends",
+      "level": 1,
+      "q": "Which Argentine holds Inter's record for most appearances?",
+      "options": ["Javier Zanetti", "Diego Milito", "Mauro Icardi", "Lautaro Martínez"],
+      "answer": 0,
+      "fact": "Javier Zanetti made 858 appearances for Inter between 1995 and 2014 and captained the club for much of that time."
+    },
+    {
+      "theme": "Legends",
+      "level": 1,
+      "q": "Which Inter striker was nicknamed 'Il Fenomeno'?",
+      "options": ["Christian Vieri", "Ronaldo", "Romelu Lukaku", "Lautaro Martínez"],
+      "answer": 1,
+      "fact": "Brazilian Ronaldo joined from Barcelona in 1997 for a then world-record fee, won the 1997 Ballon d'Or and scored in the 1998 UEFA Cup final."
+    },
+    {
+      "theme": "Legends",
+      "level": 2,
+      "q": "Which defender, a 1982 World Cup winner, spent his whole playing career at Inter?",
+      "options": ["Giacinto Facchetti", "Marco Materazzi", "Fabio Cannavaro", "Giuseppe Bergomi"],
+      "answer": 3,
+      "fact": "Giuseppe Bergomi spent his entire playing career at Inter from 1980 to 1999, making 756 appearances and winning the 1982 World Cup at 18."
+    },
+    {
+      "theme": "Legends",
+      "level": 2,
+      "q": "Which striker, a 1982 World Cup winner, is Inter's second-highest scorer of all time?",
+      "options": ["Alessandro Altobelli", "Roberto Boninsegna", "Sandro Mazzola", "Christian Vieri"],
+      "answer": 0,
+      "fact": "Alessandro Altobelli scored 209 goals for Inter between 1977 and 1988, behind only Giuseppe Meazza's 284."
+    },
+    {
+      "theme": "Legends",
+      "level": 3,
+      "q": "Which German midfielder won the 1990 Ballon d'Or while playing for Inter?",
+      "options": ["Andreas Brehme", "Lothar Matthäus", "Jürgen Klinsmann", "Rudi Völler"],
+      "answer": 1,
+      "fact": "Lothar Matthäus won the 1990 Ballon d'Or after captaining West Germany to the World Cup, and helped Inter win the 1991 UEFA Cup."
+    },
+    {
+      "theme": "Legends",
+      "level": 3,
+      "q": "Which Chilean forward, nicknamed 'Bam Bam', formed a famous strike partnership with Ronaldo at Inter?",
+      "options": ["Marcelo Salas", "Alexis Sánchez", "Iván Zamorano", "Arturo Vidal"],
+      "answer": 2,
+      "fact": "Iván Zamorano, nicknamed 'Bam Bam', joined from Sevilla in 1996 and formed a famous partnership with Ronaldo."
+    },
+    {
+      "theme": "Legends",
+      "level": 3,
+      "q": "Which Italian playmaker left Inter for AC Milan in 2001 and later won two Champions Leagues with Milan?",
+      "options": ["Youri Djorkaeff", "Álvaro Recoba", "Andrea Pirlo", "Stéphane Dalmat"],
+      "answer": 2,
+      "fact": "Andrea Pirlo came through Inter's youth system, made his first-team debut in 1998 and joined AC Milan in 2001, where he won two Champions Leagues."
+    },
+    {
+      "theme": "Rivalries & Records",
+      "level": 1,
+      "q": "What is the name of the derby between Inter and AC Milan?",
+      "options": ["Derby d'Italia", "Derby della Mole", "Derby della Capitale", "Derby della Madonnina"],
+      "answer": 3,
+      "fact": "The derby is named after the statue of the Virgin Mary on top of the Milan Cathedral, the Madonnina."
+    },
+    {
+      "theme": "Rivalries & Records",
+      "level": 2,
+      "q": "What is the derby between Inter and Juventus called?",
+      "options": ["Derby d'Italia", "Derby della Madonnina", "Derby della Capitale", "Derby di Milano"],
+      "answer": 0,
+      "fact": "Inter against Juventus is called the Derby d'Italia, or Derby of Italy, because of the two clubs' long rivalry."
+    },
+    {
+      "theme": "Rivalries & Records",
+      "level": 2,
+      "q": "Which club did Inter beat 4-2 after extra time in the 2022 Coppa Italia final?",
+      "options": ["Fiorentina", "Juventus", "Roma", "Milan"],
+      "answer": 1,
+      "fact": "Inter beat Juventus 4-2 after extra time in the 2022 Coppa Italia final at the Stadio Olimpico in Rome."
+    },
+    {
+      "theme": "Rivalries & Records",
+      "level": 3,
+      "q": "In which season did Inter win their first Serie A title?",
+      "options": ["1909-10", "1919-20", "1929-30", "1937-38"],
+      "answer": 0,
+      "fact": "Inter won the 1909-10 Serie A title in their first season in the top division."
+    },
+    {
+      "theme": "Rivalries & Records",
+      "level": 3,
+      "q": "Which Inter goalkeeper kept goal in both the 1964 and 1965 European Cup finals?",
+      "options": ["Walter Zenga", "Francesco Toldo", "Giuliano Sarti", "Gianluca Pagliuca"],
+      "answer": 2,
+      "fact": "Giuliano Sarti was Inter's goalkeeper in both European Cup final wins in 1964 and 1965."
+    },
+    {
+      "theme": "Rivalries & Records",
+      "level": 3,
+      "q": "Which scandal led to Inter being awarded the 2005-06 Serie A title?",
+      "options": ["Totonero", "Calciopoli", "Passaportopoli", "Scommessopoli"],
+      "answer": 1,
+      "fact": "The Calciopoli investigation led to Juventus being stripped of the 2004-05 title and Inter being awarded the 2005-06 Scudetto."
+    },
+    {
+      "theme": "Trophies & Numbers",
+      "level": 1,
+      "q": "How many Serie A titles did Inter have after winning the 2025-26 Scudetto?",
+      "options": ["19", "21", "20", "22"],
+      "answer": 1,
+      "fact": "The 2025-26 title was Inter's 21st Serie A championship, won in Cristian Chivu's first season as coach."
+    },
+    {
+      "theme": "Trophies & Numbers",
+      "level": 2,
+      "q": "How many Coppa Italia titles had Inter won after beating Lazio 2-0 in the 2026 final?",
+      "options": ["8", "9", "10", "11"],
+      "answer": 2,
+      "fact": "The 2026 win over Lazio was Inter's tenth Coppa Italia, following wins in 1939, 1978, 1982, 2005, 2006, 2010, 2011, 2022 and 2023."
+    },
+    {
+      "theme": "Trophies & Numbers",
+      "level": 2,
+      "q": "How many Supercoppa Italiana titles have Inter won?",
+      "options": ["8", "7", "9", "6"],
+      "answer": 0,
+      "fact": "Inter have won eight Supercoppa Italiana titles, most recently against Napoli in January 2024."
+    },
+    {
+      "theme": "Trophies & Numbers",
+      "level": 3,
+      "q": "How many Serie A titles in a row did Inter win from 2005-06 to 2009-10?",
+      "options": ["Four", "Five", "Six", "Three"],
+      "answer": 1,
+      "fact": "Inter won five Serie A titles in a row from 2005-06 to 2009-10; the run ended when AC Milan won the 2010-11 title."
+    },
+    {
+      "theme": "Trophies & Numbers",
+      "level": 3,
+      "q": "Which coach was in charge when Inter were awarded the 2005-06 Scudetto?",
+      "options": ["José Mourinho", "Héctor Cúper", "Roberto Mancini", "Alberto Zaccheroni"],
+      "answer": 2,
+      "fact": "Roberto Mancini coached Inter from 2004 to 2008 and won three straight Scudetti."
+    }
+  ]
+}

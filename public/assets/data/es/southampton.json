@@ -1,0 +1,429 @@
+{
+  "id": "southampton",
+  "questions": [
+    {
+      "theme": "Identidad del club",
+      "level": 1,
+      "q": "¿Cuál es el estadio del Southampton?",
+      "options": ["St Mary's Stadium", "Fratton Park", "The Dell", "Vitality Stadium"],
+      "answer": 0,
+      "fact": "El Southampton se mudó al St Mary's Stadium en 2001, poniendo fin a 103 años en The Dell."
+    },
+    {
+      "theme": "Identidad del club",
+      "level": 1,
+      "q": "¿Cuál es el principal apodo del Southampton?",
+      "options": ["The Seagulls", "The Saints", "The Cherries", "The Blues"],
+      "answer": 1,
+      "fact": "El apodo de los Saints viene de los orígenes del club como St Mary's Church Young Men's Association, formado en 1885."
+    },
+    {
+      "theme": "Identidad del club",
+      "level": 1,
+      "q": "¿Qué viste tradicionalmente el Southampton como local?",
+      "options": ["Rayas azules y blancas", "Granate y azul claro", "Rayas rojas y blancas", "Amarillo y verde"],
+      "answer": 2,
+      "fact": "La equipación tradicional del Southampton como local es de rayas rojas y blancas, la que ha llevado durante la mayor parte de su historia."
+    },
+    {
+      "theme": "Identidad del club",
+      "level": 1,
+      "q": "¿En qué ciudad tiene su sede el Southampton?",
+      "options": ["Portsmouth", "Bournemouth", "Brighton", "Southampton"],
+      "answer": 3,
+      "fact": "El club tiene su sede en Southampton, en la costa sur de Inglaterra, y ha jugado sus partidos en casa en la ciudad a lo largo de toda su historia."
+    },
+    {
+      "theme": "Gloria en las copas",
+      "level": 1,
+      "q": "¿Qué título importante ganó el Southampton en 1976?",
+      "options": ["FA Cup", "Copa de la Liga", "Copa de la UEFA", "Título de liga"],
+      "answer": 0,
+      "fact": "El Southampton, entonces en Segunda División, venció 1-0 al Manchester United en Wembley en la final de la FA Cup de 1976."
+    },
+    {
+      "theme": "Gloria en las copas",
+      "level": 1,
+      "q": "¿Quién marcó el gol de la victoria del Southampton en la final de la FA Cup de 1976?",
+      "options": ["Mick Channon", "Bobby Stokes", "Matt Le Tissier", "Peter Osgood"],
+      "answer": 1,
+      "fact": "Bobby Stokes marcó el único gol en el minuto 83 en Wembley y el Southampton, de Segunda División, venció 1-0 al Manchester United."
+    },
+    {
+      "theme": "Leyendas",
+      "level": 1,
+      "q": "¿Qué centrocampista pasó toda su carrera profesional en el Southampton entre 1986 y 2002 y marcó 209 goles?",
+      "options": ["Terry Paine", "Rickie Lambert", "Matt Le Tissier", "Alan Ball"],
+      "answer": 2,
+      "fact": "Matt Le Tissier jugó 540 partidos con el Southampton entre 1986 y 2002 y marcó 209 goles."
+    },
+    {
+      "theme": "Identidad del club",
+      "level": 1,
+      "q": "¿Qué canción es el famoso himno del Southampton?",
+      "options": ["You'll Never Walk Alone", "Blue Moon", "Bubbles", "When the Saints Go Marching In"],
+      "answer": 3,
+      "fact": "'When the Saints Go Marching In' es el himno del club y la cantan los aficionados en el St Mary's Stadium."
+    },
+    {
+      "theme": "Estadio y afición",
+      "level": 2,
+      "q": "¿Qué estadio dejó el Southampton en 2001 para mudarse al St Mary's Stadium?",
+      "options": ["The Dell", "Goldstone Ground", "Fratton Park", "Elm Park"],
+      "answer": 0,
+      "fact": "The Dell fue la casa del Southampton desde 1898 hasta 2001, cuando el club se mudó al St Mary's Stadium."
+    },
+    {
+      "theme": "Récords y orígenes",
+      "level": 2,
+      "q": "¿En qué año se fundó el Southampton como St Mary's Young Men's Association?",
+      "options": ["1875", "1885", "1895", "1901"],
+      "answer": 1,
+      "fact": "El Southampton se formó en 1885 como St Mary's Young Men's Association, un equipo de iglesia, y se profesionalizó en 1894."
+    },
+    {
+      "theme": "Gloria en las copas",
+      "level": 2,
+      "q": "¿Con qué entrenador ganó el Southampton la FA Cup de 1976?",
+      "options": ["Ted Bates", "Lawrie McMenemy", "Chris Nicholl", "Gordon Strachan"],
+      "answer": 1,
+      "fact": "Lawrie McMenemy entrenó al Southampton entre 1973 y 1985 y llevó al equipo de Segunda División a la FA Cup de 1976."
+    },
+    {
+      "theme": "Leyendas",
+      "level": 2,
+      "q": "¿Qué exfutbolista europeo del año llegó al Southampton desde el Hamburgo SV en 1980?",
+      "options": ["Peter Shilton", "Alan Shearer", "Kevin Keegan", "Ron Davies"],
+      "answer": 2,
+      "fact": "Kevin Keegan llegó al Southampton desde el Hamburgo SV en 1980, después de ganar el Balón de Oro en 1978 y 1979."
+    },
+    {
+      "theme": "Leyendas",
+      "level": 2,
+      "q": "¿Qué delantero llegó al Southampton desde el Bristol Rovers en 2009 y marcó 117 goles con el club?",
+      "options": ["Adam Lallana", "Jay Rodriguez", "Sadio Mané", "Rickie Lambert"],
+      "answer": 3,
+      "fact": "Rickie Lambert llegó al Southampton desde el Bristol Rovers en 2009 y marcó 117 goles en 235 partidos, ayudando al club a subir de la League One a la Premier League."
+    },
+    {
+      "theme": "Era moderna",
+      "level": 2,
+      "q": "¿Qué entrenador llevó al Southampton a ascender de forma consecutiva desde la League One y el Championship en 2011 y 2012?",
+      "options": ["Alan Pardew", "Nigel Adkins", "Mauricio Pochettino", "Harry Redknapp"],
+      "answer": 1,
+      "fact": "Nigel Adkins llevó al Southampton a ascender desde la League One en 2010-11 y desde el Championship en 2011-12."
+    },
+    {
+      "theme": "Gloria en las copas",
+      "level": 2,
+      "q": "¿Qué club venció al Southampton por 3-2 en la final de la Copa de la Liga de 1979?",
+      "options": ["Nottingham Forest", "Manchester United", "Liverpool", "Tottenham Hotspur"],
+      "answer": 0,
+      "fact": "El Nottingham Forest venció 3-2 al Southampton en la final de la Copa de la Liga de 1979 en Wembley."
+    },
+    {
+      "theme": "Historia del club",
+      "level": 2,
+      "q": "¿En qué temporada acabó el Southampton subcampeón de la First Division, a tres puntos del Liverpool?",
+      "options": ["1978-79", "1981-82", "1983-84", "1991-92"],
+      "answer": 2,
+      "fact": "El Southampton acabó segundo en la First Division en 1983-84, a tres puntos del Liverpool, en su intento más cercano de ganar el título."
+    },
+    {
+      "theme": "Récords y orígenes",
+      "level": 3,
+      "q": "¿Quién tiene el récord de más partidos con el Southampton, con 815 entre 1956 y 1974?",
+      "options": ["Terry Paine", "Mick Channon", "Matt Le Tissier", "Ted Bates"],
+      "answer": 0,
+      "fact": "Terry Paine jugó 815 partidos con el Southampton entre 1956 y 1974, un récord del club."
+    },
+    {
+      "theme": "Récords y orígenes",
+      "level": 3,
+      "q": "¿Quién es el máximo goleador histórico del Southampton, con 228 goles?",
+      "options": ["Matt Le Tissier", "Ron Davies", "Mick Channon", "Rickie Lambert"],
+      "answer": 2,
+      "fact": "Mick Channon marcó 228 goles con el Southampton en dos etapas entre 1966 y 1982, un récord del club."
+    },
+    {
+      "theme": "Leyendas",
+      "level": 3,
+      "q": "¿Qué delantero galés marcó 37 goles de liga con el Southampton en la temporada 1966-67 de la First Division?",
+      "options": ["Ron Davies", "Mick Channon", "Derek Reeves", "Kevin Keegan"],
+      "answer": 0,
+      "fact": "Ron Davies marcó 37 goles de liga en 1966-67, récord del Southampton en la máxima categoría, en su primera temporada tras llegar del Norwich City."
+    },
+    {
+      "theme": "Récords y orígenes",
+      "level": 3,
+      "q": "¿Qué delantero del Southampton marcó un récord del club de 44 goles en todas las competiciones en la temporada 1959-60?",
+      "options": ["Charlie Wayman", "Ron Davies", "Mick Channon", "Derek Reeves"],
+      "answer": 3,
+      "fact": "Derek Reeves marcó 44 goles en todas las competiciones en 1959-60, récord del Southampton para una sola temporada, incluidos 39 goles de liga."
+    },
+    {
+      "theme": "Gloria en las copas",
+      "level": 3,
+      "q": "¿Quién marcó el único gol del Arsenal en la victoria de la final de la FA Cup de 2003 sobre el Southampton?",
+      "options": ["Thierry Henry", "Robert Pires", "Patrick Vieira", "Dennis Bergkamp"],
+      "answer": 1,
+      "fact": "Robert Pires marcó en el minuto 38 y el Arsenal venció 1-0 al Southampton en la final de la FA Cup de 2003 en el Millennium Stadium de Cardiff."
+    },
+    {
+      "theme": "Gloria en las copas",
+      "level": 3,
+      "q": "¿Qué delantero del Southampton marcó dos goles en la final de la EFL Cup de 2017 contra el Manchester United?",
+      "options": ["Graziano Pellè", "Dani Osvaldo", "Manolo Gabbiadini", "Charlie Austin"],
+      "answer": 2,
+      "fact": "Manolo Gabbiadini marcó dos goles para el Southampton en la final de la EFL Cup de 2017, pero el Manchester United ganó 3-2 en Wembley."
+    },
+    {
+      "theme": "Era moderna",
+      "level": 3,
+      "q": "¿Cuántos puntos sumó el Southampton en la temporada 2024-25 de la Premier League antes de descender?",
+      "options": ["18", "22", "25", "12"],
+      "answer": 3,
+      "fact": "El Southampton acabó último de la Premier League en 2024-25 con 12 puntos, producto de dos victorias y seis empates, y descendió tras 31 partidos."
+    },
+    {
+      "theme": "Era moderna",
+      "level": 3,
+      "q": "¿Quién marcó el gol del Southampton en la victoria por 1-0 sobre el Leeds United en la final del play-off del Championship en mayo de 2024?",
+      "options": ["Che Adams", "Stuart Armstrong", "Ryan Fraser", "Adam Armstrong"],
+      "answer": 3,
+      "fact": "Adam Armstrong marcó en el minuto 24 y el Southampton venció 1-0 al Leeds United en la final del play-off del Championship de 2024 en Wembley."
+    },
+    {
+      "theme": "Historia del club",
+      "level": 1,
+      "q": "¿Qué club es el principal rival del Southampton en la costa sur?",
+      "options": ["Portsmouth", "Bournemouth", "Brighton & Hove Albion", "Reading"],
+      "answer": 0,
+      "fact": "El Southampton y el Portsmouth disputan el derbi de la costa sur, una rivalidad que se remonta a sus tiempos en la Southern League."
+    },
+    {
+      "theme": "Era moderna",
+      "level": 1,
+      "q": "¿En qué año volvió el Southampton a la Premier League después de siete temporadas fuera?",
+      "options": ["2009", "2010", "2012", "2014"],
+      "answer": 2,
+      "fact": "El Southampton acabó segundo del Championship en 2011-12 y volvió a la Premier League, donde permaneció hasta 2023."
+    },
+    {
+      "theme": "Gloria en las copas",
+      "level": 1,
+      "q": "¿Qué trofeo ganó el Southampton en Wembley en 2010?",
+      "options": ["El Football League Trophy", "La Copa de la Liga", "La FA Cup", "El FA Trophy"],
+      "answer": 0,
+      "fact": "El Southampton venció 4-1 al Carlisle United en la final del Johnstone's Paint Trophy de 2010 en Wembley, su primer título desde 1976."
+    },
+    {
+      "theme": "Gloria en las copas",
+      "level": 1,
+      "q": "¿A qué club venció el Southampton por 4-1 en la final del Football League Trophy de 2010?",
+      "options": ["Milton Keynes Dons", "Carlisle United", "Swindon Town", "Colchester United"],
+      "answer": 1,
+      "fact": "El Southampton venció 4-1 al Carlisle United en Wembley el 28 de marzo de 2010, con goles de Rickie Lambert, Adam Lallana, Papa Waigo y Michail Antonio."
+    },
+    {
+      "theme": "Leyendas",
+      "level": 1,
+      "q": "¿A qué club vendió el Southampton a Theo Walcott en 2006?",
+      "options": ["Arsenal", "Chelsea", "Tottenham Hotspur", "Liverpool"],
+      "answer": 0,
+      "fact": "Theo Walcott fichó por el Arsenal procedente del Southampton en enero de 2006 con 16 años, después de salir de la cantera de los Saints."
+    },
+    {
+      "theme": "Leyendas",
+      "level": 1,
+      "q": "¿A qué club vendió el Southampton a Gareth Bale en 2007?",
+      "options": ["Manchester United", "Tottenham Hotspur", "Arsenal", "Liverpool"],
+      "answer": 1,
+      "fact": "Gareth Bale pasó del Southampton al Tottenham Hotspur en mayo de 2007 y después se convirtió en estrella del Real Madrid."
+    },
+    {
+      "theme": "Leyendas",
+      "level": 1,
+      "q": "¿A qué club vendió el Southampton a Virgil van Dijk en 2018?",
+      "options": ["Manchester City", "Manchester United", "Liverpool", "Chelsea"],
+      "answer": 2,
+      "fact": "Virgil van Dijk fichó por el Liverpool procedente del Southampton en enero de 2018 por unos 75 millones de libras."
+    },
+    {
+      "theme": "Gloria en las copas",
+      "level": 2,
+      "q": "¿Qué entrenador llevó al Southampton a ganar el Football League Trophy en 2010?",
+      "options": ["Nigel Adkins", "Alan Pardew", "George Burley", "Jan Poortvliet"],
+      "answer": 1,
+      "fact": "Alan Pardew entrenó al Southampton entre 2009 y 2010 y lo llevó a ganar la final del Football League Trophy de 2010 contra el Carlisle United."
+    },
+    {
+      "theme": "Leyendas",
+      "level": 2,
+      "q": "¿A qué club vendió el Southampton a Alan Shearer en 1992?",
+      "options": ["Newcastle United", "Blackburn Rovers", "Manchester United", "Liverpool"],
+      "answer": 1,
+      "fact": "Alan Shearer dejó el Southampton para fichar por el Blackburn Rovers en julio de 1992 por 3,3 millones de libras, y después se fue al Newcastle United en 1996."
+    },
+    {
+      "theme": "Leyendas",
+      "level": 2,
+      "q": "¿A qué club vendió el Southampton a Sadio Mané en 2016?",
+      "options": ["Chelsea", "Liverpool", "Arsenal", "Manchester City"],
+      "answer": 1,
+      "fact": "Sadio Mané fichó por el Liverpool procedente del Southampton en junio de 2016 después de marcar 25 goles en 75 partidos con los Saints."
+    },
+    {
+      "theme": "Era moderna",
+      "level": 2,
+      "q": "¿De qué club fichó el Southampton a Sadio Mané en 2014?",
+      "options": ["Metz", "Red Bull Salzburg", "RB Leipzig", "Genk"],
+      "answer": 1,
+      "fact": "El Southampton fichó a Sadio Mané del Red Bull Salzburg en septiembre de 2014 por unos 11,8 millones de libras."
+    },
+    {
+      "theme": "Era moderna",
+      "level": 2,
+      "q": "¿De qué club fichó el Southampton a Virgil van Dijk en 2015?",
+      "options": ["Groningen", "Celtic", "Feyenoord", "Rangers"],
+      "answer": 1,
+      "fact": "El Southampton fichó a Virgil van Dijk del Celtic en septiembre de 2015 por unos 13 millones de libras."
+    },
+    {
+      "theme": "Era moderna",
+      "level": 2,
+      "q": "¿Qué entrenador llevó al Southampton a la final de la EFL Cup de 2017?",
+      "options": ["Ronald Koeman", "Mauricio Pellegrino", "Claude Puel", "Mark Hughes"],
+      "answer": 2,
+      "fact": "Claude Puel guio al Southampton a la final de la EFL Cup de 2017, donde perdió 3-2 contra el Manchester United."
+    },
+    {
+      "theme": "Era moderna",
+      "level": 2,
+      "q": "¿A qué club venció el Southampton en la semifinal de la EFL Cup 2016-17?",
+      "options": ["Arsenal", "Liverpool", "Manchester United", "Chelsea"],
+      "answer": 1,
+      "fact": "El Southampton venció al Liverpool por 2-0 en el global en la semifinal y llegó a la final de la EFL Cup de 2017."
+    },
+    {
+      "theme": "Era moderna",
+      "level": 2,
+      "q": "¿Qué entrenador devolvió al Southampton a la Premier League por los play-offs en 2024?",
+      "options": ["Nathan Jones", "Ralph Hasenhüttl", "Russell Martin", "Rubén Sellés"],
+      "answer": 2,
+      "fact": "Russell Martin llevó al Southampton a una victoria por 1-0 sobre el Leeds United en la final del play-off del Championship de 2024."
+    },
+    {
+      "theme": "Era moderna",
+      "level": 2,
+      "q": "¿A qué club vendió el Southampton a Adam Lallana en 2014?",
+      "options": ["Manchester United", "Liverpool", "Tottenham Hotspur", "Arsenal"],
+      "answer": 1,
+      "fact": "Adam Lallana fichó por el Liverpool en julio de 2014 después de ocho años en el Southampton."
+    },
+    {
+      "theme": "Era moderna",
+      "level": 2,
+      "q": "¿A qué club vendió el Southampton a Luke Shaw en 2014?",
+      "options": ["Chelsea", "Liverpool", "Manchester United", "Arsenal"],
+      "answer": 2,
+      "fact": "Luke Shaw fichó por el Manchester United en junio de 2014 por unos 30 millones de libras, un récord para un adolescente en aquel momento."
+    },
+    {
+      "theme": "Leyendas",
+      "level": 2,
+      "q": "¿A qué club vendió el Southampton a Kevin Keegan en 1982?",
+      "options": ["Liverpool", "Newcastle United", "Arsenal", "Everton"],
+      "answer": 1,
+      "fact": "Kevin Keegan dejó el Southampton para fichar por el Newcastle United en 1982 y ayudó al equipo a ascender a la First Division."
+    },
+    {
+      "theme": "Era moderna",
+      "level": 2,
+      "q": "¿A qué club vendió el Southampton a Morgan Schneiderlin en 2015?",
+      "options": ["Tottenham Hotspur", "Arsenal", "Liverpool", "Manchester United"],
+      "answer": 3,
+      "fact": "Morgan Schneiderlin fichó por el Manchester United procedente del Southampton en julio de 2015 por unos 24 millones de libras."
+    },
+    {
+      "theme": "Era moderna",
+      "level": 3,
+      "q": "¿Qué entrenador llevó al Southampton a la final de la FA Cup de 2003?",
+      "options": ["Glenn Hoddle", "Gordon Strachan", "Dave Jones", "Harry Redknapp"],
+      "answer": 1,
+      "fact": "Gordon Strachan entrenó al Southampton entre 2001 y 2004 y lo llevó a la final de la FA Cup de 2003, donde perdió 1-0 contra el Arsenal."
+    },
+    {
+      "theme": "Récords y orígenes",
+      "level": 3,
+      "q": "¿Cuántos títulos de la Southern League ganó el Southampton antes de unirse a la Football League?",
+      "options": ["Tres", "Cuatro", "Cinco", "Seis"],
+      "answer": 3,
+      "fact": "El Southampton ganó la Southern League seis veces entre 1897 y 1904 antes de unirse a la Football League en 1920."
+    },
+    {
+      "theme": "Récords y orígenes",
+      "level": 3,
+      "q": "¿En qué año se unió el Southampton a la Football League?",
+      "options": ["1901", "1908", "1920", "1930"],
+      "answer": 2,
+      "fact": "El Southampton se unió a la Football League en 1920 como uno de los miembros fundadores de la Third Division South."
+    },
+    {
+      "theme": "Leyendas",
+      "level": 3,
+      "q": "¿Qué entrenador llevó al Southampton al título de la Tercera División en 1959-60?",
+      "options": ["Lawrie McMenemy", "Chris Nicholl", "Ted Bates", "Ian Branfoot"],
+      "answer": 2,
+      "fact": "Ted Bates entrenó al Southampton entre 1955 y 1973 y lo llevó al título de la Tercera División en 1959-60."
+    },
+    {
+      "theme": "Gloria en las copas",
+      "level": 3,
+      "q": "¿Quién capitaneó al Southampton en la victoria de la final de la FA Cup de 1976?",
+      "options": ["Mick Channon", "Peter Rodrigues", "Terry Paine", "Jim McCalliog"],
+      "answer": 1,
+      "fact": "El defensa galés Peter Rodrigues capitaneó al Southampton de Segunda División en la victoria por 1-0 sobre el Manchester United en la final de la FA Cup de 1976."
+    },
+    {
+      "theme": "Gloria en las copas",
+      "level": 3,
+      "q": "¿A qué club venció el Southampton en la semifinal de la FA Cup de 1976?",
+      "options": ["West Ham United", "Crystal Palace", "Aston Villa", "Sunderland"],
+      "answer": 1,
+      "fact": "El Southampton venció 2-0 al Crystal Palace en Stamford Bridge en la semifinal de la FA Cup de 1976 y llegó a Wembley."
+    },
+    {
+      "theme": "Era moderna",
+      "level": 3,
+      "q": "¿Qué entrenador dirigía al Southampton en la victoria por 8-0 sobre el Sunderland en octubre de 2014?",
+      "options": ["Mauricio Pochettino", "Ronald Koeman", "Nigel Adkins", "Claude Puel"],
+      "answer": 1,
+      "fact": "El Southampton de Ronald Koeman venció 8-0 al Sunderland en St Mary's el 18 de octubre de 2014, su mayor victoria en la Premier League."
+    },
+    {
+      "theme": "Era moderna",
+      "level": 3,
+      "q": "¿En qué temporada jugó el Southampton por primera vez en la Premier League?",
+      "options": ["1988-89", "1990-91", "1992-93", "2001-02"],
+      "answer": 2,
+      "fact": "El Southampton fue miembro fundador de la Premier League en 1992-93 y se mantuvo en la máxima categoría hasta su descenso en 2005."
+    },
+    {
+      "theme": "Leyendas",
+      "level": 3,
+      "q": "¿De qué club fichó el Southampton a José Fonte en 2010?",
+      "options": ["Benfica", "Crystal Palace", "Sporting CP", "Vitória de Setúbal"],
+      "answer": 1,
+      "fact": "José Fonte llegó al Southampton desde el Crystal Palace en enero de 2010 y después capitaneó a Portugal hasta el título de la Eurocopa 2016."
+    },
+    {
+      "theme": "Era moderna",
+      "level": 3,
+      "q": "¿A qué club vendió el Southampton a José Fonte en 2017?",
+      "options": ["Crystal Palace", "West Ham United", "Everton", "Watford"],
+      "answer": 1,
+      "fact": "José Fonte dejó el Southampton para fichar por el West Ham United en enero de 2017 después de siete años en St Mary's."
+    }
+  ]
+}

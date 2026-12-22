@@ -1,0 +1,429 @@
+{
+  "id": "ajax",
+  "questions": [
+    {
+      "theme": "Identidad del club",
+      "level": 1,
+      "q": "¿En qué ciudad tiene su sede el AFC Ajax?",
+      "options": ["Ámsterdam", "Róterdam", "Eindhoven", "La Haya"],
+      "answer": 0,
+      "fact": "El Ajax tiene su sede en Ámsterdam y juega en su estadio actual desde 1996."
+    },
+    {
+      "theme": "Identidad del club",
+      "level": 1,
+      "q": "¿Cuáles son los colores principales del Ajax?",
+      "options": ["Azul y blanco", "Amarillo y negro", "Verde y blanco", "Rojo y blanco"],
+      "answer": 3,
+      "fact": "El Ajax juega con camiseta blanca y una ancha franja vertical roja, y sus pantalones suelen ser rojos o blancos."
+    },
+    {
+      "theme": "Identidad del club",
+      "level": 1,
+      "q": "¿Qué significa el apodo del Ajax 'De Godenzonen' en español?",
+      "options": ["El Ejército Rojo", "Los Reyes de Holanda", "Hijos de los Dioses", "Los Leones de Ámsterdam"],
+      "answer": 2,
+      "fact": "'De Godenzonen' refleja la apuesta del club por un fútbol elegante y ofensivo y su famosa cantera."
+    },
+    {
+      "theme": "El estadio",
+      "level": 1,
+      "q": "¿En qué estadio juega el Ajax como local desde 1996?",
+      "options": ["De Meer", "Johan Cruyff Arena", "De Kuip", "Philips Stadion"],
+      "answer": 1,
+      "fact": "El estadio se inauguró como Amsterdam Arena en 1996 y fue rebautizado en honor a Johan Cruyff en 2018."
+    },
+    {
+      "theme": "El estadio",
+      "level": 1,
+      "q": "¿En honor a qué legendario jugador del Ajax se llama así el estadio del club?",
+      "options": ["Johan Cruyff", "Marco van Basten", "Frank Rijkaard", "Dennis Bergkamp"],
+      "answer": 0,
+      "fact": "Johan Cruyff jugó en el Ajax de 1964 a 1973 y regresó como entrenador, ganando la Recopa de Europa de 1987."
+    },
+    {
+      "theme": "Trofeos",
+      "level": 1,
+      "q": "¿En qué liga neerlandesa juega el Ajax?",
+      "options": ["Eerste Divisie", "KNVB Beker", "Tweede Divisie", "Eredivisie"],
+      "answer": 3,
+      "fact": "El Ajax es uno de los tradicionales 'tres grandes' de la Eredivisie, junto al Feyenoord y el PSV."
+    },
+    {
+      "theme": "Trofeos",
+      "level": 1,
+      "q": "¿Cuántas Copas de Europa había ganado el Ajax a finales de 1995?",
+      "options": ["Tres", "Cinco", "Cuatro", "Dos"],
+      "answer": 2,
+      "fact": "El Ajax ganó la Copa de Europa en 1971, 1972, 1973 y 1995."
+    },
+    {
+      "theme": "Trofeos",
+      "level": 1,
+      "q": "¿En qué año ganó el Ajax su cuarta Copa de Europa al vencer 1-0 al AC Milan?",
+      "options": ["1996", "1995", "1989", "1992"],
+      "answer": 1,
+      "fact": "Patrick Kluivert, entonces un adolescente, marcó el único gol en Viena en la final de 1995."
+    },
+    {
+      "theme": "Entrenadores",
+      "level": 1,
+      "q": "¿Qué entrenador neerlandés llevó al Ajax a su primera Copa de Europa en 1971 y después dirigió al Barcelona?",
+      "options": ["Rinus Michels", "Stefan Kovács", "Louis van Gaal", "Johan Cruyff"],
+      "answer": 0,
+      "fact": "Michels es considerado el padre del Fútbol Total y dirigió al Ajax de 1965 a 1971."
+    },
+    {
+      "theme": "Leyendas",
+      "level": 1,
+      "q": "¿Qué capitán del Ajax y de los Países Bajos, famoso por llevar el número 14, es el mayor icono del club?",
+      "options": ["Marco van Basten", "Dennis Bergkamp", "Frank de Boer", "Johan Cruyff"],
+      "answer": 3,
+      "fact": "Cruyff salió de la cantera del Ajax, ganó tres Copas de Europa y después fue entrenador del club."
+    },
+    {
+      "theme": "Récords y cultura",
+      "level": 1,
+      "q": "¿Qué significa en español el nombre de la cantera del Ajax, 'De Toekomst'?",
+      "options": ["El Sueño", "La Escuela", "El Futuro", "La Academia"],
+      "answer": 2,
+      "fact": "De Toekomst es la famosa ciudad deportiva del Ajax en Ámsterdam, conocida por formar jugadores de talla mundial."
+    },
+    {
+      "theme": "Leyendas",
+      "level": 1,
+      "q": "¿Qué delantero del Ajax ganó el Balón de Oro de 1988 después de marcharse al AC Milan?",
+      "options": ["Frank Rijkaard", "Marco van Basten", "Dennis Bergkamp", "Ruud Gullit"],
+      "answer": 1,
+      "fact": "Van Basten marcó 128 goles con el Ajax antes de fichar por el AC Milan en 1987."
+    },
+    {
+      "theme": "Leyendas",
+      "level": 1,
+      "q": "¿Qué adolescente del Ajax marcó el gol de la victoria en la final de la Champions League de 1995?",
+      "options": ["Patrick Kluivert", "Edgar Davids", "Jari Litmanen", "Marc Overmars"],
+      "answer": 0,
+      "fact": "Kluivert salió del banquillo y marcó en el minuto 85 contra el AC Milan."
+    },
+    {
+      "theme": "Rivalidades",
+      "level": 1,
+      "q": "¿Qué club de Róterdam es el principal rival del Ajax?",
+      "options": ["Sparta Rotterdam", "PSV Eindhoven", "AZ Alkmaar", "Feyenoord"],
+      "answer": 3,
+      "fact": "Los enfrentamientos entre el Ajax y el Feyenoord se conocen como 'De Klassieker', la mayor rivalidad del fútbol neerlandés."
+    },
+    {
+      "theme": "Trofeos",
+      "level": 1,
+      "q": "¿A qué club venció el Ajax por 1-0 en la final de la Champions League de 1995?",
+      "options": ["Real Madrid", "Bayern de Múnich", "AC Milan", "Juventus"],
+      "answer": 2,
+      "fact": "El Ajax venció al vigente campeón, el AC Milan, en Viena y ganó la Champions League por cuarta vez."
+    },
+    {
+      "theme": "Identidad del club",
+      "level": 2,
+      "q": "¿En qué año se fundó el AFC Ajax?",
+      "options": ["1908", "1900", "1899", "1902"],
+      "answer": 1,
+      "fact": "El Ajax se fundó en Ámsterdam el 18 de marzo de 1900."
+    },
+    {
+      "theme": "Identidad del club",
+      "level": 2,
+      "q": "¿Qué héroe griego de la Ilíada de Homero da nombre al Ajax?",
+      "options": ["Áyax el Grande", "Aquiles", "Héctor", "Odiseo"],
+      "answer": 0,
+      "fact": "El club lleva el nombre de Áyax, el guerrero griego de la Ilíada, y su escudo muestra su perfil."
+    },
+    {
+      "theme": "Identidad del club",
+      "level": 2,
+      "q": "¿En qué año se trasladó el Ajax al Amsterdam Arena, hoy Johan Cruyff Arena?",
+      "options": ["1992", "1998", "2000", "1996"],
+      "answer": 3,
+      "fact": "El estadio sustituyó a De Meer y abrió sus puertas en 1996."
+    },
+    {
+      "theme": "El estadio",
+      "level": 2,
+      "q": "¿Aproximadamente cuántos espectadores caben en el Johan Cruyff Arena en los partidos del Ajax como local?",
+      "options": ["48.000", "65.000", "55.000", "40.000"],
+      "answer": 2,
+      "fact": "El Johan Cruyff Arena acoge a unos 55.000 aficionados en los partidos de fútbol y es el estadio más grande de los Países Bajos."
+    },
+    {
+      "theme": "Trofeos",
+      "level": 2,
+      "q": "¿Cuántos títulos de la Eredivisie había ganado el Ajax al final de 2025-26?",
+      "options": ["39", "36", "30", "33"],
+      "answer": 1,
+      "fact": "El Ajax es segundo, solo por detrás del PSV, en la lista de campeones de los Países Bajos."
+    },
+    {
+      "theme": "Trofeos",
+      "level": 2,
+      "q": "¿Qué trofeo europeo ganó el Ajax en 1987 al vencer 1-0 al Lokomotiv Leipzig?",
+      "options": ["Recopa de Europa", "Copa de Europa", "Copa de la UEFA", "Copa Intercontinental"],
+      "answer": 0,
+      "fact": "El Ajax ganó la final de la Recopa de Europa de 1987 en Atenas bajo la dirección de Johan Cruyff."
+    },
+    {
+      "theme": "Trofeos",
+      "level": 2,
+      "q": "¿A qué club italiano venció el Ajax en la final de la Copa de la UEFA de 1992?",
+      "options": ["Juventus", "Inter de Milán", "Nápoles", "Torino"],
+      "answer": 3,
+      "fact": "El Ajax ganó la final de la Copa de la UEFA de 1992 por los goles fuera de casa tras dos empates, 2-2 y 0-0."
+    },
+    {
+      "theme": "Trofeos",
+      "level": 2,
+      "q": "¿Qué club italiano venció al Ajax en la final de la Champions League de 1996 en la tanda de penaltis?",
+      "options": ["Inter de Milán", "Roma", "Juventus", "AC Milan"],
+      "answer": 2,
+      "fact": "La final de 1996 en Roma acabó 1-1 y la Juventus ganó 4-2 en la tanda de penaltis."
+    },
+    {
+      "theme": "Trofeos",
+      "level": 2,
+      "q": "¿Qué club italiano venció al Ajax por 4-1 en la final de la Copa de Europa de 1969?",
+      "options": ["Fiorentina", "AC Milan", "Inter de Milán", "Juventus"],
+      "answer": 1,
+      "fact": "El AC Milan venció al Ajax por 4-1 en Madrid en la final de 1969."
+    },
+    {
+      "theme": "Noches europeas",
+      "level": 2,
+      "q": "¿A qué club griego venció el Ajax por 2-0 en la final de la Copa de Europa de 1971 en Wembley?",
+      "options": ["Panathinaikos", "Olympiacos", "AEK Atenas", "PAOK"],
+      "answer": 0,
+      "fact": "El Ajax ganó su primera Copa de Europa en Wembley en 1971 bajo la dirección de Rinus Michels."
+    },
+    {
+      "theme": "Noches europeas",
+      "level": 2,
+      "q": "¿Quién marcó el gol del Ajax en la final de la Copa de Europa de 1973 contra la Juventus?",
+      "options": ["Johan Cruyff", "Johan Neeskens", "Arie Haan", "Johnny Rep"],
+      "answer": 3,
+      "fact": "El gol de Johnny Rep en Belgrado dio al Ajax una victoria por 1-0 y su tercera Copa de Europa consecutiva."
+    },
+    {
+      "theme": "Noches europeas",
+      "level": 2,
+      "q": "¿A qué club venció el Ajax por 4-1 en el Bernabéu en los octavos de final de la Champions League 2018-19?",
+      "options": ["Atlético de Madrid", "Juventus", "Real Madrid", "Barcelona"],
+      "answer": 2,
+      "fact": "El Ajax remontó una derrota por 2-1 en casa para eliminar al vigente campeón por 5-3 en el global."
+    },
+    {
+      "theme": "Noches europeas",
+      "level": 2,
+      "q": "¿A qué club italiano venció el Ajax en los cuartos de final de la Champions League 2018-19?",
+      "options": ["AC Milan", "Juventus", "Roma", "Nápoles"],
+      "answer": 1,
+      "fact": "El Ajax empató 1-1 en Ámsterdam y ganó 2-1 en Turín, con Matthijs de Ligt marcando el gol de la victoria."
+    },
+    {
+      "theme": "Noches europeas",
+      "level": 2,
+      "q": "¿Qué club inglés venció al Ajax en las semifinales de la Champions League 2018-19?",
+      "options": ["Tottenham Hotspur", "Liverpool", "Arsenal", "Manchester City"],
+      "answer": 0,
+      "fact": "El Ajax ganaba 2-0 al descanso en Ámsterdam y 3-0 en el global, pero Lucas Moura marcó un triplete y el Tottenham pasó por los goles fuera de casa."
+    },
+    {
+      "theme": "Entrenadores",
+      "level": 2,
+      "q": "¿Qué entrenador llevó al Ajax al título de la Champions League de 1995?",
+      "options": ["Rinus Michels", "Stefan Kovács", "Johan Cruyff", "Louis van Gaal"],
+      "answer": 3,
+      "fact": "Van Gaal dirigió al Ajax de 1991 a 1997 y después entrenó al Barcelona, al Bayern de Múnich y al Manchester United."
+    },
+    {
+      "theme": "Entrenadores",
+      "level": 2,
+      "q": "¿Qué entrenador llevó al Ajax a la final de la Europa League de 2017?",
+      "options": ["Erik ten Hag", "Ronald Koeman", "Peter Bosz", "Frank de Boer"],
+      "answer": 2,
+      "fact": "El Ajax de Bosz perdió la final de 2017 por 2-0 contra el Manchester United en Estocolmo."
+    },
+    {
+      "theme": "Leyendas",
+      "level": 2,
+      "q": "¿Qué centrocampista finlandés ganó la Champions League de 1995 con el Ajax y fue elegido jugador del siglo del club?",
+      "options": ["Frank Rijkaard", "Jari Litmanen", "Johan Cruyff", "Dennis Bergkamp"],
+      "answer": 1,
+      "fact": "Litmanen marcó 129 goles con el Ajax en sus dos etapas y ganó la Champions League de 1995."
+    },
+    {
+      "theme": "Leyendas",
+      "level": 2,
+      "q": "¿Qué defensa neerlandés fue el capitán del Ajax en la final de la Champions League de 1995?",
+      "options": ["Danny Blind", "Frank de Boer", "Winston Bogarde", "Michael Reiziger"],
+      "answer": 0,
+      "fact": "Danny Blind levantó la Copa de Europa en Viena y después fue entrenador del Ajax."
+    },
+    {
+      "theme": "Rivalidades",
+      "level": 2,
+      "q": "¿Cómo se llama en neerlandés la rivalidad entre el Ajax y el Feyenoord?",
+      "options": ["De Topper", "De Derby van Nederland", "Het Grote Duel", "De Klassieker"],
+      "answer": 3,
+      "fact": "'De Klassieker' significa literalmente 'el clásico', y los partidos entre el Ajax y el Feyenoord deciden a menudo la lucha por el título."
+    },
+    {
+      "theme": "Noches europeas",
+      "level": 2,
+      "q": "¿A qué club francés venció el Ajax en las semifinales de la Europa League 2016-17?",
+      "options": ["Mónaco", "Burdeos", "Lyon", "Marsella"],
+      "answer": 2,
+      "fact": "El Ajax ganó 4-1 en casa y resistió pese a perder 3-1 en Lyon para llegar a la final."
+    },
+    {
+      "theme": "Entrenadores",
+      "level": 3,
+      "q": "¿Qué entrenador rumano llevó al Ajax a las Copas de Europa de 1972 y 1973?",
+      "options": ["Constantin Gâlcă", "Stefan Kovács", "Rinus Michels", "Louis van Gaal"],
+      "answer": 1,
+      "fact": "Kovács sucedió a Rinus Michels en 1971 y ganó dos Copas de Europa consecutivas."
+    },
+    {
+      "theme": "Récords y cultura",
+      "level": 3,
+      "q": "¿En qué temporada ganó el Ajax la Eredivisie por última vez?",
+      "options": ["2021-22", "2018-19", "2020-21", "2022-23"],
+      "answer": 0,
+      "fact": "El Ajax ganó la Eredivisie 2021-22 con Erik ten Hag y después vio al PSV ganar tres de los cuatro títulos siguientes."
+    },
+    {
+      "theme": "El estadio",
+      "level": 3,
+      "q": "¿Cómo se llamaba el estadio del Ajax antes de que abriera el Amsterdam Arena en 1996?",
+      "options": ["Het Hout", "De Kuip", "Sportpark De Toekomst", "De Meer"],
+      "answer": 3,
+      "fact": "De Meer fue la casa del Ajax de 1934 a 1996."
+    },
+    {
+      "theme": "Trofeos",
+      "level": 3,
+      "q": "¿A qué club sudamericano venció el Ajax en la Copa Intercontinental de 1972?",
+      "options": ["Boca Juniors", "Peñarol", "Independiente", "Estudiantes"],
+      "answer": 2,
+      "fact": "El Ajax empató 1-1 en Buenos Aires y ganó 3-0 en Ámsterdam para conquistar la Copa Intercontinental de 1972."
+    },
+    {
+      "theme": "Noches europeas",
+      "level": 3,
+      "q": "¿A qué club alemán venció el Ajax en las semifinales de la Champions League de 1995?",
+      "options": ["VfB Stuttgart", "Bayern de Múnich", "Borussia Dortmund", "Werder Bremen"],
+      "answer": 1,
+      "fact": "El Ajax venció al Bayern por 5-2 en el global para llegar a la final de 1995 contra el AC Milan."
+    },
+    {
+      "theme": "Noches europeas",
+      "level": 3,
+      "q": "¿Qué club portugués eliminó al Ajax en los octavos de final de la Champions League 2021-22?",
+      "options": ["Benfica", "Porto", "Sporting CP", "Braga"],
+      "answer": 0,
+      "fact": "El Benfica ganó 1-0 en Ámsterdam tras el 2-2 de Lisboa y pasó a los cuartos de final."
+    },
+    {
+      "theme": "Leyendas",
+      "level": 3,
+      "q": "¿Qué delantero uruguayo llegó al Ajax procedente del FC Groningen en 2007?",
+      "options": ["Edinson Cavani", "Diego Forlán", "Darwin Núñez", "Luis Suárez"],
+      "answer": 3,
+      "fact": "Suárez marcó 111 goles con el Ajax antes de fichar por el Liverpool en 2011."
+    },
+    {
+      "theme": "Leyendas",
+      "level": 3,
+      "q": "¿Qué delantero nigeriano, después jugador del Arsenal, ganó la Champions League de 1995 con el Ajax?",
+      "options": ["Victor Ikpeba", "Celestine Babayaro", "Nwankwo Kanu", "Finidi George"],
+      "answer": 2,
+      "fact": "Kanu llegó al Ajax desde Nigeria y ganó la Champions League, la Eredivisie y la Copa Intercontinental antes de marcharse al Inter y al Arsenal."
+    },
+    {
+      "theme": "Récords y cultura",
+      "level": 3,
+      "q": "¿Qué capitán del Ajax marcó de cabeza el primer gol en la semifinal de la Champions League de 2019 contra el Tottenham?",
+      "options": ["Virgil van Dijk", "Matthijs de Ligt", "Daley Blind", "Stefan de Vrij"],
+      "answer": 1,
+      "fact": "De Ligt marcó a los cinco minutos en Ámsterdam; el Ajax ganaba 2-0 al descanso, pero perdió 3-2 esa noche."
+    },
+    {
+      "theme": "Récords y cultura",
+      "level": 3,
+      "q": "¿Qué club inglés venció al Ajax por 2-0 en la final de la Europa League de 2017?",
+      "options": ["Manchester United", "Chelsea", "Arsenal", "Tottenham Hotspur"],
+      "answer": 0,
+      "fact": "Paul Pogba y Henrikh Mkhitaryan marcaron en Estocolmo y el Manchester United ganó con José Mourinho."
+    },
+    {
+      "theme": "Trofeos",
+      "level": 3,
+      "q": "¿En qué año disputó el Ajax su última final europea?",
+      "options": ["2019", "2016", "2021", "2017"],
+      "answer": 3,
+      "fact": "El Ajax perdió la final de la Europa League de 2017 contra el Manchester United; su racha de 2019 terminó en las semifinales de la Champions League."
+    },
+    {
+      "theme": "Récords y cultura",
+      "level": 3,
+      "q": "¿A qué club neerlandés venció el Ajax por 13-0 en la Eredivisie en octubre de 2020?",
+      "options": ["RKC Waalwijk", "Fortuna Sittard", "VVV-Venlo", "Willem II"],
+      "answer": 2,
+      "fact": "La victoria por 13-0 del Ajax en octubre de 2020 fue la mayor goleada de la historia de la Eredivisie."
+    },
+    {
+      "theme": "Récords y cultura",
+      "level": 3,
+      "q": "¿Cuántos goles marcó Luis Suárez en la Eredivisie con el Ajax en la temporada 2009-10?",
+      "options": ["38", "35", "29", "31"],
+      "answer": 1,
+      "fact": "Suárez marcó 35 goles ligueros en 2009-10 y fue elegido Futbolista Neerlandés del Año."
+    },
+    {
+      "theme": "Leyendas",
+      "level": 3,
+      "q": "¿Qué ex defensa del Ajax fichó por el Manchester United en 2014 y regresó al Ajax en 2018?",
+      "options": ["Daley Blind", "Danny Blind", "Denzel Dumfries", "Matthijs de Ligt"],
+      "answer": 0,
+      "fact": "Daley Blind, hijo de la leyenda del Ajax Danny Blind, ganó la Eredivisie con el Ajax en 2018-19 y 2020-21."
+    },
+    {
+      "theme": "Leyendas",
+      "level": 3,
+      "q": "¿Qué lateral izquierdo argentino llegó al Ajax procedente de Independiente en 2018?",
+      "options": ["Nicolás Otamendi", "Marcos Acuña", "Gonzalo Montiel", "Nicolás Tagliafico"],
+      "answer": 3,
+      "fact": "Tagliafico llegó al Ajax en enero de 2018 y después ganó el Mundial con Argentina en 2022."
+    },
+    {
+      "theme": "Identidad del club",
+      "level": 3,
+      "q": "¿En qué año ganó el Ajax su primer campeonato nacional de los Países Bajos?",
+      "options": ["1931", "1945", "1918", "1900"],
+      "answer": 2,
+      "fact": "El Ajax ganó el campeonato neerlandés de 1917-18, el primero de sus 36 títulos de liga."
+    },
+    {
+      "theme": "Entrenadores",
+      "level": 3,
+      "q": "¿Qué ex defensa del Ajax llevó al club a cuatro títulos consecutivos de la Eredivisie de 2011 a 2014?",
+      "options": ["Peter Bosz", "Frank de Boer", "Ronald Koeman", "Danny Blind"],
+      "answer": 1,
+      "fact": "Frank de Boer tomó el equipo en diciembre de 2010 y ganó la Eredivisie en cada una de sus cuatro primeras temporadas."
+    },
+    {
+      "theme": "Leyendas",
+      "level": 3,
+      "q": "¿Qué mediapunta danés llegó al Ajax en 2008 y después jugó en el Tottenham Hotspur y el Manchester United?",
+      "options": ["Christian Eriksen", "Michael Laudrup", "Pierre-Emile Højbjerg", "Thomas Delaney"],
+      "answer": 0,
+      "fact": "Eriksen salió de la cantera del Ajax y ganó la Eredivisie en 2010-11, 2011-12 y 2012-13 antes de fichar por el Tottenham."
+    }
+  ]
+}

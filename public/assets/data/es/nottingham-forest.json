@@ -1,0 +1,429 @@
+{
+  "id": "nottingham-forest",
+  "questions": [
+    {
+      "theme": "Identidad del club",
+      "level": 1,
+      "q": "¿En qué ciudad juega el Nottingham Forest?",
+      "options": ["Derby", "Nottingham", "Leicester", "Sheffield"],
+      "answer": 1,
+      "fact": "El Nottingham Forest tiene su sede en Nottingham y su estadio está a orillas del río Trent."
+    },
+    {
+      "theme": "Estadio y afición",
+      "level": 1,
+      "q": "¿Cómo se llama el estadio del Nottingham Forest?",
+      "options": ["Meadow Lane", "City Ground", "Pride Park", "Villa Park"],
+      "answer": 1,
+      "fact": "El Forest juega en el City Ground desde 1898. Está muy cerca de Trent Bridge, en Nottingham."
+    },
+    {
+      "theme": "Identidad del club",
+      "level": 1,
+      "q": "¿Qué apodo se usa habitualmente para el Nottingham Forest?",
+      "options": ["The Reds", "The Magpies", "The Hornets", "The Tigers"],
+      "answer": 0,
+      "fact": "Al Forest se le conoce como los Reds, en línea con sus tradicionales camisetas rojas de local."
+    },
+    {
+      "theme": "Identidad del club",
+      "level": 1,
+      "q": "¿En qué año se fundó el Nottingham Forest?",
+      "options": ["1885", "1898", "1905", "1865"],
+      "answer": 3,
+      "fact": "El Forest se fundó en 1865, lo que lo convierte en uno de los clubes de fútbol más antiguos de Inglaterra."
+    },
+    {
+      "theme": "Identidad del club",
+      "level": 1,
+      "q": "¿De qué color viste tradicionalmente el Nottingham Forest como local?",
+      "options": ["Azul", "Rojo", "Granate y azul celeste", "Blanco y negro"],
+      "answer": 1,
+      "fact": "La equipación tradicional del Nottingham Forest es roja, normalmente con pantalón blanco y medias rojas."
+    },
+    {
+      "theme": "Estadio y afición",
+      "level": 1,
+      "q": "¿Qué grada del City Ground lleva el nombre del río que pasa junto al estadio?",
+      "options": ["Trent End", "Kop End", "Shed End", "Stretford End"],
+      "answer": 0,
+      "fact": "Trent End es la grada situada detrás de una de las porterías del City Ground, llamada así por el río Trent."
+    },
+    {
+      "theme": "Leyendas",
+      "level": 1,
+      "q": "¿Qué entrenador llevó al Nottingham Forest a dos Copas de Europa consecutivas?",
+      "options": ["Don Revie", "Bill Shankly", "Brian Clough", "Alex Ferguson"],
+      "answer": 2,
+      "fact": "Brian Clough entrenó al Forest de 1975 a 1993 y lo llevó a ganar la Copa de Europa en 1979 y 1980."
+    },
+    {
+      "theme": "Glorias coperas y Europa",
+      "level": 1,
+      "q": "¿En qué años ganó el Nottingham Forest la Copa de Europa de forma consecutiva?",
+      "options": ["1977 y 1978", "1981 y 1982", "1979 y 1980", "1983 y 1984"],
+      "answer": 2,
+      "fact": "El Forest ganó la Copa de Europa en 1979 ante el Malmö FF y de nuevo en 1980 ante el Hamburger SV."
+    },
+    {
+      "theme": "Récords y orígenes",
+      "level": 2,
+      "q": "¿A qué club derrotó el Nottingham Forest en la final de la FA Cup de 1898?",
+      "options": ["Luton Town", "Sheffield United", "Southampton", "Derby County"],
+      "answer": 3,
+      "fact": "El Forest venció 3-1 al Derby County en el Crystal Palace de 1898 y conquistó su primera FA Cup."
+    },
+    {
+      "theme": "Glorias coperas y Europa",
+      "level": 2,
+      "q": "¿A qué club derrotó el Forest por 2-1 en la final de la FA Cup de 1959?",
+      "options": ["Manchester United", "Blackburn Rovers", "Luton Town", "West Ham United"],
+      "answer": 2,
+      "fact": "El Forest venció 2-1 al Luton Town en Wembley y ganó la FA Cup por segunda vez. Marcaron Roy Dwight y Tommy Wilson."
+    },
+    {
+      "theme": "Leyendas",
+      "level": 2,
+      "q": "¿Quién fue el asistente de Brian Clough durante la época dorada del Forest?",
+      "options": ["Peter Taylor", "Brian Kidd", "Ron Atkinson", "Dave Bassett"],
+      "answer": 0,
+      "fact": "Peter Taylor trabajó junto a Brian Clough en el Hartlepool, el Derby, el Brighton y el Nottingham Forest. Su sociedad transformó al Forest en los años setenta."
+    },
+    {
+      "theme": "Glorias coperas y Europa",
+      "level": 2,
+      "q": "¿Quién marcó el único gol en la victoria del Nottingham Forest sobre el Malmö FF en la final de la Copa de Europa de 1979?",
+      "options": ["John Robertson", "Garry Birtles", "Trevor Francis", "Martin O'Neill"],
+      "answer": 2,
+      "fact": "Trevor Francis marcó el gol de la victoria en Múnich. A principios de 1979 se había convertido en el primer futbolista británico en costar un millón de libras, cuando el Forest lo fichó del Birmingham City."
+    },
+    {
+      "theme": "Glorias coperas y Europa",
+      "level": 2,
+      "q": "¿Quién marcó el único gol en la victoria del Forest sobre el Hamburger SV en la final de la Copa de Europa de 1980?",
+      "options": ["Trevor Francis", "Ian Bowyer", "John Robertson", "Kenny Burns"],
+      "answer": 2,
+      "fact": "John Robertson marcó el único gol del partido y el Forest venció 1-0 al Hamburger SV en el Santiago Bernabéu de Madrid."
+    },
+    {
+      "theme": "Leyendas",
+      "level": 2,
+      "q": "¿Qué portero defendió la portería del Nottingham Forest en las finales de la Copa de Europa de 1979 y 1980?",
+      "options": ["Peter Shilton", "Ray Clemence", "David Seaman", "Chris Woods"],
+      "answer": 0,
+      "fact": "Peter Shilton llegó al Forest procedente del Stoke City en 1977 y ganó el premio al Jugador del Año de la PFA en 1978."
+    },
+    {
+      "theme": "Leyendas",
+      "level": 2,
+      "q": "¿Qué defensa del Nottingham Forest era apodado 'Psycho' y más tarde entrenó al club?",
+      "options": ["Des Walker", "Kenny Burns", "Viv Anderson", "Stuart Pearce"],
+      "answer": 3,
+      "fact": "Stuart Pearce disputó más de 500 partidos con el Forest y ganó 78 internacionalidades con Inglaterra. Entrenó al club de 2014 a 2015."
+    },
+    {
+      "theme": "Glorias coperas y Europa",
+      "level": 2,
+      "q": "¿A qué vigente campeón de Europa eliminó el Forest en la primera ronda de la Copa de Europa 1978-79?",
+      "options": ["Ajax", "Liverpool", "Bayern de Múnich", "Real Madrid"],
+      "answer": 1,
+      "fact": "El Forest eliminó al Liverpool, bicampeón defensor, por 2-0 en el global, con un 2-0 en casa y un 0-0 en Anfield."
+    },
+    {
+      "theme": "Glorias coperas y Europa",
+      "level": 3,
+      "q": "¿A qué club derrotó el Forest en la final de la League Cup de 1990?",
+      "options": ["Oldham Athletic", "Luton Town", "Manchester United", "Sheffield Wednesday"],
+      "answer": 0,
+      "fact": "El Nottingham Forest venció 1-0 al Oldham Athletic en Wembley en 1990 y ganó la League Cup por cuarta vez."
+    },
+    {
+      "theme": "Glorias coperas y Europa",
+      "level": 3,
+      "q": "¿Qué club derrotó al Nottingham Forest en la final de la FA Cup de 1991?",
+      "options": ["Arsenal", "Manchester United", "Tottenham Hotspur", "Chelsea"],
+      "answer": 2,
+      "fact": "El Tottenham Hotspur venció 2-1 al Forest tras la prórroga en Wembley en 1991. Es la última final de la FA Cup que ha disputado el Forest."
+    },
+    {
+      "theme": "Récords y orígenes",
+      "level": 3,
+      "q": "¿Quién tiene el récord de más partidos oficiales con el Nottingham Forest?",
+      "options": ["Stuart Pearce", "Bob McKinlay", "Ian Bowyer", "Des Walker"],
+      "answer": 1,
+      "fact": "Bob McKinlay disputó 692 partidos con el Forest entre 1951 y 1970. Le sigue Ian Bowyer, con 564."
+    },
+    {
+      "theme": "Récords y orígenes",
+      "level": 3,
+      "q": "¿Quién es el máximo goleador histórico del Nottingham Forest?",
+      "options": ["Grenville Morris", "Nigel Clough", "Wally Ardron", "Garry Birtles"],
+      "answer": 0,
+      "fact": "Grenville Morris marcó 217 goles con el Forest entre 1898 y 1913. Nigel Clough es segundo, con 131."
+    },
+    {
+      "theme": "Leyendas",
+      "level": 3,
+      "q": "¿Quién fue el capitán del Nottingham Forest en las finales de la Copa de Europa de 1979 y 1980?",
+      "options": ["Kenny Burns", "Larry Lloyd", "Stuart Pearce", "John McGovern"],
+      "answer": 3,
+      "fact": "John McGovern levantó la Copa de Europa en Múnich y en Madrid a las órdenes de Brian Clough."
+    },
+    {
+      "theme": "Leyendas",
+      "level": 3,
+      "q": "¿Qué defensa del Forest ganó el premio al Futbolista del Año de la FWA en 1978?",
+      "options": ["Viv Anderson", "Kenny Burns", "Larry Lloyd", "Frank Clark"],
+      "answer": 1,
+      "fact": "Kenny Burns ganó el premio de la FWA tras la temporada 1977-78, en la que el Forest se proclamó campeón de liga. El portero Peter Shilton ganó el premio de la PFA ese mismo año."
+    },
+    {
+      "theme": "Glorias coperas y Europa",
+      "level": 3,
+      "q": "¿En qué estadio ganó el Forest la final de la Copa de Europa de 1979?",
+      "options": ["Santiago Bernabéu", "Parc des Princes", "Olympiastadion de Múnich", "Stadio Olimpico de Roma"],
+      "answer": 2,
+      "fact": "El Forest venció 1-0 al Malmö FF en el Olympiastadion de Múnich. Un año después ganó la final en el Santiago Bernabéu de Madrid."
+    },
+    {
+      "theme": "Récords y orígenes",
+      "level": 3,
+      "q": "¿A qué club vendió el Forest a Trevor Francis en 1981?",
+      "options": ["Sampdoria", "Aston Villa", "Birmingham City", "Manchester City"],
+      "answer": 3,
+      "fact": "Francis se incorporó al Manchester City por 1,2 millones de libras en septiembre de 1981. Un año después pasó del City a la Sampdoria."
+    },
+    {
+      "theme": "Palmarés",
+      "level": 1,
+      "q": "¿En qué temporada ganó el Nottingham Forest su único título de liga inglés?",
+      "options": ["1976-77", "1977-78", "1978-79", "1979-80"],
+      "answer": 1,
+      "fact": "El Forest ganó la First Division en 1977-78, su primera temporada de vuelta en la máxima categoría, con siete puntos de ventaja sobre el Liverpool."
+    },
+    {
+      "theme": "Rivalidad",
+      "level": 1,
+      "q": "¿Qué club es el rival local del Nottingham Forest en la misma ciudad?",
+      "options": ["Notts County", "Derby County", "Leicester City", "Mansfield Town"],
+      "answer": 0,
+      "fact": "El Nottingham Forest y el Notts County disputan el derbi de Nottingham; la otra gran rivalidad del Forest es con el Derby County en el derbi de las Midlands Orientales."
+    },
+    {
+      "theme": "Estadio y afición",
+      "level": 1,
+      "q": "¿Qué grada del City Ground lleva el nombre del famoso entrenador del Forest?",
+      "options": ["Trent End", "Bridgford End", "Brian Clough Stand", "Main Stand"],
+      "answer": 2,
+      "fact": "La Brian Clough Stand del City Ground lleva el nombre del entrenador que llevó al Forest a ganar dos Copas de Europa."
+    },
+    {
+      "theme": "Identidad del club",
+      "level": 1,
+      "q": "¿Qué símbolo ocupa el centro del escudo del Nottingham Forest?",
+      "options": ["Un león", "Un ciervo", "Un barco", "Un árbol"],
+      "answer": 3,
+      "fact": "Un árbol, en referencia al nombre Forest, es el símbolo principal del escudo del Nottingham Forest."
+    },
+    {
+      "theme": "Palmarés",
+      "level": 1,
+      "q": "¿Cuántas FA Cups ha ganado el Nottingham Forest?",
+      "options": ["1", "2", "3", "4"],
+      "answer": 1,
+      "fact": "El Forest ha ganado la FA Cup dos veces: en 1898 contra el Derby County y en 1959 contra el Luton Town."
+    },
+    {
+      "theme": "Palmarés",
+      "level": 1,
+      "q": "¿Cuántas veces ha ganado el Nottingham Forest la League Cup?",
+      "options": ["2", "3", "4", "5"],
+      "answer": 2,
+      "fact": "El Forest ganó la League Cup en cuatro ocasiones: en 1978, 1979, 1989 y 1990."
+    },
+    {
+      "theme": "Identidad del club",
+      "level": 1,
+      "q": "¿En qué condado inglés tiene su sede el Nottingham Forest?",
+      "options": ["Derbyshire", "Nottinghamshire", "Leicestershire", "Staffordshire"],
+      "answer": 1,
+      "fact": "El Nottingham Forest está en Nottingham, la capital del condado de Nottinghamshire."
+    },
+    {
+      "theme": "Glorias coperas y Europa",
+      "level": 2,
+      "q": "¿A qué club derrotó el Forest en el desempate para ganar la final de la League Cup de 1978?",
+      "options": ["Liverpool", "Everton", "Manchester United", "Aston Villa"],
+      "answer": 0,
+      "fact": "Tras un 0-0 en Wembley, el Forest venció 1-0 al Liverpool en el desempate en Old Trafford y ganó la League Cup de 1978."
+    },
+    {
+      "theme": "Fichajes",
+      "level": 2,
+      "q": "¿A qué club fichó el Forest al defensa Stuart Pearce en 1985?",
+      "options": ["Coventry City", "Wealdstone", "Leicester City", "Notts County"],
+      "answer": 0,
+      "fact": "Stuart Pearce llegó al Forest procedente del Coventry City en 1985 y disputó más de 500 partidos con el club."
+    },
+    {
+      "theme": "Fichajes",
+      "level": 2,
+      "q": "¿A qué club vendió el Forest al centrocampista Nigel Clough en 1993?",
+      "options": ["Liverpool", "Manchester United", "Aston Villa", "Leeds United"],
+      "answer": 0,
+      "fact": "Nigel Clough, hijo del entrenador Brian, dejó el Forest para irse al Liverpool en 1993 después de marcar 131 goles con el club."
+    },
+    {
+      "theme": "Fichajes",
+      "level": 2,
+      "q": "¿A qué club vendió el Forest al centrocampista Roy Keane en 1993?",
+      "options": ["Manchester City", "Celtic", "Arsenal", "Manchester United"],
+      "answer": 3,
+      "fact": "El Forest vendió a Roy Keane al Manchester United en julio de 1993 por un récord británico de 3,75 millones de libras."
+    },
+    {
+      "theme": "Fichajes",
+      "level": 2,
+      "q": "¿A qué club vendió el Forest al defensa Des Walker en 1992?",
+      "options": ["Sampdoria", "Inter de Milán", "AC Milan", "Juventus"],
+      "answer": 0,
+      "fact": "Des Walker se incorporó al club italiano Sampdoria en 1992 después de más de 400 partidos con el Forest."
+    },
+    {
+      "theme": "Fichajes",
+      "level": 2,
+      "q": "¿A qué club fichó el Forest al delantero Stan Collymore en 1993?",
+      "options": ["Crystal Palace", "Southend United", "West Ham United", "Luton Town"],
+      "answer": 1,
+      "fact": "El Forest fichó a Stan Collymore del Southend United en 1993 por 2 millones de libras, y marcó 41 goles en 65 partidos de liga antes de irse al Liverpool."
+    },
+    {
+      "theme": "Fichajes",
+      "level": 2,
+      "q": "¿A qué club vendió el Forest al delantero Stan Collymore en 1995?",
+      "options": ["Liverpool", "Aston Villa", "Leeds United", "Newcastle United"],
+      "answer": 0,
+      "fact": "Stan Collymore pasó del Forest al Liverpool en el verano de 1995 por un récord británico de 8,5 millones de libras."
+    },
+    {
+      "theme": "Era moderna",
+      "level": 2,
+      "q": "¿A qué club derrotó el Forest en la final del play-off de la Championship de 2022?",
+      "options": ["Huddersfield Town", "Sheffield United", "Luton Town", "Middlesbrough"],
+      "answer": 0,
+      "fact": "El Forest venció 1-0 al Huddersfield Town en Wembley en mayo de 2022 y volvió a la Premier League después de 23 años."
+    },
+    {
+      "theme": "Era moderna",
+      "level": 2,
+      "q": "¿Cómo marcó el Nottingham Forest en la final del play-off de la Championship de 2022?",
+      "options": ["Un cabezazo de Ryan Yates", "Un gol en propia puerta de Levi Colwill", "Un penalti de Brennan Johnson", "Una definición de Taiwo Awoniyi"],
+      "answer": 1,
+      "fact": "Levi Colwill, cedido por el Chelsea, introdujo el balón en su propia portería en el minuto 43 y dio al Forest un 1-0 ante el Huddersfield Town."
+    },
+    {
+      "theme": "Fichajes",
+      "level": 2,
+      "q": "¿A qué club fichó el Forest al delantero Taiwo Awoniyi en 2022?",
+      "options": ["Union Berlin", "Liverpool", "Mainz 05", "Werder Bremen"],
+      "answer": 0,
+      "fact": "El Forest fichó a Taiwo Awoniyi del Union Berlin en el verano de 2022, y marcó 10 goles en la Premier League en su primera temporada."
+    },
+    {
+      "theme": "Fichajes",
+      "level": 2,
+      "q": "¿A qué club fichó el Forest al centrocampista Morgan Gibbs-White en 2022?",
+      "options": ["Wolverhampton Wanderers", "Aston Villa", "Leicester City", "Burnley"],
+      "answer": 0,
+      "fact": "El Forest fichó a Morgan Gibbs-White del Wolverhampton Wanderers en agosto de 2022 por un récord del club de unos 42,5 millones de libras."
+    },
+    {
+      "theme": "Fichajes",
+      "level": 2,
+      "q": "¿A qué club vendió el Forest al delantero Brennan Johnson en 2023?",
+      "options": ["Tottenham Hotspur", "West Ham United", "Aston Villa", "Brentford"],
+      "answer": 0,
+      "fact": "El Forest vendió al canterano Brennan Johnson al Tottenham Hotspur en septiembre de 2023."
+    },
+    {
+      "theme": "Glorias coperas y Europa",
+      "level": 3,
+      "q": "¿A qué club derrotó el Forest por 3-2 en la final de la League Cup de 1979?",
+      "options": ["Southampton", "Wolverhampton Wanderers", "Everton", "Aston Villa"],
+      "answer": 0,
+      "fact": "El Forest venció 3-2 al Southampton en Wembley en 1979, con dos goles de Garry Birtles y uno de Tony Woodcock, y revalidó la League Cup."
+    },
+    {
+      "theme": "Glorias coperas y Europa",
+      "level": 3,
+      "q": "¿A qué club derrotó el Forest por 3-1 en la final de la League Cup de 1989?",
+      "options": ["Luton Town", "Oldham Athletic", "Sheffield Wednesday", "West Ham United"],
+      "answer": 0,
+      "fact": "El Forest venció 3-1 al Luton Town en Wembley en 1989 y ganó la League Cup por tercera vez."
+    },
+    {
+      "theme": "Glorias coperas y Europa",
+      "level": 3,
+      "q": "¿A qué club derrotó el Forest por 2-1 en el global para ganar la Supercopa de Europa de 1979?",
+      "options": ["Real Madrid", "Barcelona", "Valencia", "Bayern de Múnich"],
+      "answer": 1,
+      "fact": "El Forest ganó la Supercopa de Europa de 1979 por 2-1 en el global al Barcelona, con un gol de Charlie George en el 1-0 de la ida y otro de Kenny Burns en el Camp Nou."
+    },
+    {
+      "theme": "Fichajes",
+      "level": 3,
+      "q": "¿A qué club no profesional fichó el Forest a Garry Birtles en 1976?",
+      "options": ["Long Eaton United", "Worksop Town", "Grantham Town", "Altrincham"],
+      "answer": 0,
+      "fact": "El Forest fichó a Garry Birtles del Long Eaton United, de fuera de la liga, por 2.000 libras; después marcó dos goles en la final de la League Cup de 1979 y también en Europa."
+    },
+    {
+      "theme": "Fichajes",
+      "level": 3,
+      "q": "¿A qué club fichó el Forest al centrocampista Archie Gemmill en 1977?",
+      "options": ["Derby County", "Leeds United", "Notts County", "Birmingham City"],
+      "answer": 0,
+      "fact": "Archie Gemmill llegó al Forest procedente del Derby County en septiembre de 1977 y se convirtió en un centrocampista clave de los equipos campeones de liga y de Europa."
+    },
+    {
+      "theme": "Fichajes",
+      "level": 3,
+      "q": "¿A qué club fichó el Forest al defensa Larry Lloyd en 1976?",
+      "options": ["Liverpool", "Coventry City", "Bristol Rovers", "Stoke City"],
+      "answer": 1,
+      "fact": "Larry Lloyd llegó al Forest procedente del Coventry City en 1976 y ganó dos Copas de Europa con el club."
+    },
+    {
+      "theme": "Fichajes",
+      "level": 3,
+      "q": "¿A qué club fichó el Forest al defensa Kenny Burns en 1977?",
+      "options": ["Birmingham City", "Derby County", "Rangers", "Notts County"],
+      "answer": 0,
+      "fact": "El Forest fichó a Kenny Burns del Birmingham City en 1977, y Brian Clough lo reconvirtió de delantero en defensa."
+    },
+    {
+      "theme": "Fichajes",
+      "level": 3,
+      "q": "¿A qué club fichó el Forest al capitán John McGovern en 1975?",
+      "options": ["Leeds United", "Derby County", "Hartlepool United", "Rangers"],
+      "answer": 0,
+      "fact": "Brian Clough fichó a John McGovern, su antiguo jugador en el Hartlepool y el Derby, del Leeds United en febrero de 1975; McGovern fue capitán del Forest en las dos finales de la Copa de Europa."
+    },
+    {
+      "theme": "Fichajes",
+      "level": 3,
+      "q": "¿A qué club fichó el Forest al defensa Frank Clark en 1975?",
+      "options": ["Newcastle United", "Leeds United", "Sunderland", "Middlesbrough"],
+      "answer": 0,
+      "fact": "Frank Clark llegó al Nottingham Forest libre procedente del Newcastle United en 1975 y más tarde entrenó al club."
+    },
+    {
+      "theme": "Leyendas",
+      "level": 3,
+      "q": "¿Quién fue el capitán del Nottingham Forest en las victorias de la League Cup de 1989 y 1990?",
+      "options": ["John McGovern", "Stuart Pearce", "Des Walker", "Nigel Clough"],
+      "answer": 1,
+      "fact": "Stuart Pearce, el lateral izquierdo que más tiempo jugó en el Forest, fue el capitán del club cuando ganó la League Cup en 1989 y 1990."
+    }
+  ]
+}

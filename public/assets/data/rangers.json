@@ -1,0 +1,454 @@
+{
+  "id": "rangers",
+  "questions": [
+    {
+      "theme": "Club Identity",
+      "level": 1,
+      "q": "In which city is Rangers FC based?",
+      "options": ["Glasgow", "Edinburgh", "Aberdeen", "Dundee"],
+      "answer": 0,
+      "fact": "Rangers are based in Glasgow and have played at Ibrox Stadium in the Govan area since the current ground opened in 1899."
+    },
+    {
+      "theme": "Club Identity",
+      "level": 1,
+      "q": "What is Rangers' traditional shirt colour?",
+      "options": ["Red", "Royal blue", "Green", "Yellow"],
+      "answer": 1,
+      "fact": "Rangers have always worn royal blue shirts, which is why they are nicknamed the Light Blues."
+    },
+    {
+      "theme": "Club Identity",
+      "level": 1,
+      "q": "Which of these is a common nickname for Rangers?",
+      "options": ["The Bhoys", "The Dons", "The Light Blues", "The Jambos"],
+      "answer": 2,
+      "fact": "Rangers are known as the Light Blues, the Gers or the Teddy Bears. The Bhoys are Celtic, the Dons are Aberdeen and the Jambos are Hearts."
+    },
+    {
+      "theme": "Club Identity",
+      "level": 2,
+      "q": "In which year was Rangers founded?",
+      "options": ["1867", "1888", "1890", "1872"],
+      "answer": 3,
+      "fact": "Rangers were founded in March 1872, making them one of the oldest football clubs in Scotland."
+    },
+    {
+      "theme": "Club Identity",
+      "level": 2,
+      "q": "Where did Rangers play their first matches after being founded in 1872?",
+      "options": ["Ibrox", "Fleshers Haugh on Glasgow Green", "Hampden Park", "Celtic Park"],
+      "answer": 1,
+      "fact": "The founders played their first games on Fleshers Haugh, an open space on Glasgow Green, before the club moved through several grounds and settled at Ibrox."
+    },
+    {
+      "theme": "Club Identity",
+      "level": 2,
+      "q": "Which word appears on the Rangers crest alongside the lion rampant?",
+      "options": ["Forward", "Progress", "Ready", "United"],
+      "answer": 2,
+      "fact": "The Rangers crest shows a lion rampant and the word 'Ready'."
+    },
+    {
+      "theme": "Club Identity",
+      "level": 3,
+      "q": "Which four young men are credited with founding Rangers in 1872?",
+      "options": [
+        "Brother Walfrid and friends",
+        "Archibald Leitch and his sons",
+        "Willie Waddell, John Greig and Ally McCoist",
+        "Moses McNeil, Peter McNeil, William McBeath and Peter Campbell"
+      ],
+      "answer": 3,
+      "fact": "Moses McNeil, his brother Peter, William McBeath and Peter Campbell founded the club in 1872."
+    },
+    {
+      "theme": "Ibrox Stadium",
+      "level": 1,
+      "q": "What is the name of Rangers' home stadium?",
+      "options": ["Ibrox Stadium", "Hampden Park", "Celtic Park", "Firhill Stadium"],
+      "answer": 0,
+      "fact": "Rangers play at Ibrox Stadium, which opened in 1899 and is one of Scotland's largest club grounds."
+    },
+    {
+      "theme": "Ibrox Stadium",
+      "level": 1,
+      "q": "In which Glasgow area is Ibrox Stadium?",
+      "options": ["Maryhill", "Govan", "Partick", "Dennistoun"],
+      "answer": 1,
+      "fact": "Ibrox is in Govan, on the south bank of the River Clyde in Glasgow."
+    },
+    {
+      "theme": "Ibrox Stadium",
+      "level": 1,
+      "q": "What is the approximate capacity of Ibrox Stadium today?",
+      "options": ["About 25,000", "About 75,000", "About 50,800", "About 100,000"],
+      "answer": 2,
+      "fact": "Ibrox holds 50,817 spectators."
+    },
+    {
+      "theme": "Ibrox Stadium",
+      "level": 2,
+      "q": "Which famous stadium architect designed the Ibrox main stand?",
+      "options": ["Walter Smith", "Bill Struth", "James Miller", "Archibald Leitch"],
+      "answer": 3,
+      "fact": "Archibald Leitch designed the red-brick main stand at Ibrox, which opened in 1929."
+    },
+    {
+      "theme": "Ibrox Stadium",
+      "level": 2,
+      "q": "What is the record attendance at Ibrox?",
+      "options": ["118,567", "90,412", "136,259", "149,415"],
+      "answer": 0,
+      "fact": "A crowd of 118,567 watched Rangers play Celtic at Ibrox on 2 January 1939."
+    },
+    {
+      "theme": "Ibrox Stadium",
+      "level": 3,
+      "q": "How many Rangers fans died in the Ibrox disaster on 2 January 1971?",
+      "options": ["26", "46", "66", "96"],
+      "answer": 2,
+      "fact": "Sixty-six people died in a crush on Stairway 13 at the end of an Old Firm match. The club and supporters hold commemorations for the victims."
+    },
+    {
+      "theme": "Ibrox Stadium",
+      "level": 3,
+      "q": "Which stand was renamed in honour of Rangers' longest-serving manager?",
+      "options": ["The Govan Stand", "The Bill Struth Main Stand", "The Copland Stand", "The Broomloan Stand"],
+      "answer": 1,
+      "fact": "The main stand was renamed the Bill Struth Main Stand in 2006, honouring the manager who led Rangers from 1920 to 1954."
+    },
+    {
+      "theme": "Trophies & Trebles",
+      "level": 1,
+      "q": "How many times had Rangers won the Scottish league title as of 2026?",
+      "options": ["45", "50", "60", "55"],
+      "answer": 3,
+      "fact": "Rangers have won 55 league titles, second only to Celtic's 56 after the 2025-26 season."
+    },
+    {
+      "theme": "Trophies & Trebles",
+      "level": 1,
+      "q": "Which domestic cup have Rangers won a record number of times?",
+      "options": ["Scottish Cup", "Scottish League Cup", "Scottish Challenge Cup", "Drybrough Cup"],
+      "answer": 1,
+      "fact": "Rangers have won the Scottish League Cup 29 times, more than any other club."
+    },
+    {
+      "theme": "Trophies & Trebles",
+      "level": 2,
+      "q": "Which club shared the very first Scottish league championship with Rangers in 1890-91?",
+      "options": ["Dumbarton", "Celtic", "Hearts", "Hibernian"],
+      "answer": 0,
+      "fact": "Dumbarton and Rangers finished level in 1890-91 and were declared joint champions."
+    },
+    {
+      "theme": "Trophies & Trebles",
+      "level": 2,
+      "q": "How many domestic trebles have Rangers won?",
+      "options": ["3", "5", "7", "9"],
+      "answer": 2,
+      "fact": "Rangers have won the league, Scottish Cup and League Cup in the same season seven times, first in 1948-49 and most recently in 2002-03."
+    },
+    {
+      "theme": "Trophies & Trebles",
+      "level": 2,
+      "q": "In which season did Rangers win their 55th league title, finishing the Premiership unbeaten?",
+      "options": ["2018-19", "2019-20", "2021-22", "2020-21"],
+      "answer": 3,
+      "fact": "Steven Gerrard's Rangers went unbeaten in 2020-21, winning 32 and drawing 6 of their 38 league games for 102 points."
+    },
+    {
+      "theme": "Trophies & Trebles",
+      "level": 3,
+      "q": "Which Rangers manager led the club to its first domestic treble in 1948-49?",
+      "options": ["Bill Struth", "Scot Symon", "Willie Waddell", "Jock Wallace"],
+      "answer": 0,
+      "fact": "Bill Struth won the first of Rangers' seven trebles in 1948-49."
+    },
+    {
+      "theme": "Trophies & Trebles",
+      "level": 3,
+      "q": "Which trophy did Rangers win on 13 December 2026, beating Hibernian 3-1 in the final?",
+      "options": ["Scottish Cup", "Scottish Challenge Cup", "Scottish League Cup", "UEFA Europa League"],
+      "answer": 2,
+      "fact": "Rangers beat Hibernian 3-1 at Hampden Park to win the 2026-27 Scottish League Cup, the first trophy of Derek McInnes's reign."
+    },
+    {
+      "theme": "European Nights",
+      "level": 1,
+      "q": "Which European trophy did Rangers win in 1972?",
+      "options": ["European Cup", "UEFA Cup", "European Cup Winners' Cup", "Inter-Cities Fairs Cup"],
+      "answer": 2,
+      "fact": "Rangers won the 1972 European Cup Winners' Cup, their only European trophy to date."
+    },
+    {
+      "theme": "European Nights",
+      "level": 2,
+      "q": "Where did Rangers beat Dynamo Moscow 3-2 to win the 1972 Cup Winners' Cup final?",
+      "options": ["Camp Nou in Barcelona", "Hampden Park in Glasgow", "San Siro in Milan", "Wembley Stadium in London"],
+      "answer": 0,
+      "fact": "The final was played at Barcelona's Camp Nou on 24 May 1972 instead of a home ground."
+    },
+    {
+      "theme": "European Nights",
+      "level": 2,
+      "q": "Who managed Rangers when they won the Cup Winners' Cup in 1972?",
+      "options": ["Bill Struth", "Jock Wallace", "Scot Symon", "Willie Waddell"],
+      "answer": 3,
+      "fact": "Willie Waddell, a former Rangers player, managed the 1972 side and later oversaw the rebuilding of Ibrox."
+    },
+    {
+      "theme": "European Nights",
+      "level": 3,
+      "q": "Which German club beat Rangers 1-0 after extra time in the 1967 Cup Winners' Cup final?",
+      "options": ["Borussia Dortmund", "Bayern Munich", "Hamburg", "Eintracht Frankfurt"],
+      "answer": 1,
+      "fact": "Bayern Munich won the 1967 final in Nuremberg thanks to a Franz Roth goal in extra time."
+    },
+    {
+      "theme": "European Nights",
+      "level": 3,
+      "q": "Who scored Rangers' goals in the 1972 Cup Winners' Cup final?",
+      "options": [
+        "John Greig and Alex MacDonald",
+        "Derek Parlane and Tommy McLean",
+        "Colin Stein and Willie Johnston",
+        "Davie Cooper and Ally McCoist"
+      ],
+      "answer": 2,
+      "fact": "Colin Stein scored one and Willie Johnston scored twice as Rangers beat Dynamo Moscow 3-2 in Barcelona."
+    },
+    {
+      "theme": "European Nights",
+      "level": 3,
+      "q": "Which Russian club beat Rangers 2-0 in the 2008 UEFA Cup final in Manchester?",
+      "options": ["CSKA Moscow", "Lokomotiv Moscow", "Spartak Moscow", "Zenit St Petersburg"],
+      "answer": 3,
+      "fact": "Zenit St Petersburg won the 2008 UEFA Cup final, denying Walter Smith's Rangers a second European trophy."
+    },
+    {
+      "theme": "European Nights",
+      "level": 3,
+      "q": "How did Rangers lose the 2022 Europa League final to Eintracht Frankfurt in Seville?",
+      "options": [
+        "On penalties after a 1-1 draw",
+        "2-3 after extra time",
+        "0-1 in normal time",
+        "On the away goals rule"
+      ],
+      "answer": 0,
+      "fact": "Joe Aribo put Rangers ahead, Rafael Borre equalised and Eintracht won the shootout 5-4 after Aaron Ramsey's kick was saved."
+    },
+    {
+      "theme": "Legends",
+      "level": 1,
+      "q": "Who is Rangers' all-time record goalscorer?",
+      "options": ["John Greig", "Ally McCoist", "Willie Waddell", "Derek Johnstone"],
+      "answer": 1,
+      "fact": "Ally McCoist scored 355 goals for Rangers between 1983 and 1998."
+    },
+    {
+      "theme": "Legends",
+      "level": 1,
+      "q": "Which Rangers legend is known as 'The Greatest Ranger'?",
+      "options": ["Davie Cooper", "Andy Goram", "Jim Baxter", "John Greig"],
+      "answer": 3,
+      "fact": "John Greig, captain of the 1972 European Cup Winners' Cup winning side, was voted the Greatest Ranger by supporters."
+    },
+    {
+      "theme": "Legends",
+      "level": 2,
+      "q": "Which Danish winger joined Rangers from Fiorentina in 1994 and became a star of the nine-in-a-row era?",
+      "options": ["Brian Laudrup", "Michael Laudrup", "Jesper Olsen", "Peter Schmeichel"],
+      "answer": 0,
+      "fact": "Brian Laudrup joined Rangers in 1994 and won three league titles, a Scottish Cup and a League Cup at Ibrox."
+    },
+    {
+      "theme": "Legends",
+      "level": 2,
+      "q": "Which England midfielder joined Rangers from Lazio in 1995?",
+      "options": ["David Platt", "Steve McManaman", "Paul Gascoigne", "Paul Ince"],
+      "answer": 2,
+      "fact": "Paul Gascoigne spent three seasons at Rangers and helped the club win the 1996-97 league title."
+    },
+    {
+      "theme": "Legends",
+      "level": 3,
+      "q": "Which future World Cup winner spent the 1997-98 season at Rangers?",
+      "options": ["Andrea Pirlo", "Gennaro Gattuso", "Francesco Totti", "Fabio Cannavaro"],
+      "answer": 1,
+      "fact": "Gennaro Gattuso, who later won the 2006 World Cup with Italy, played one season at Ibrox before joining Salernitana."
+    },
+    {
+      "theme": "Legends",
+      "level": 3,
+      "q": "Which England international striker joined Rangers from Monaco in 1990 and formed a famous partnership with Ally McCoist?",
+      "options": ["Gary Lineker", "Peter Beardsley", "Teddy Sheringham", "Mark Hateley"],
+      "answer": 3,
+      "fact": "Mark Hateley joined Rangers from Monaco in 1990 and scored regularly alongside Ally McCoist as the club dominated the early 1990s."
+    },
+    {
+      "theme": "Legends",
+      "level": 3,
+      "q": "Which Dutch Rangers player, who died in 2019, is remembered through a charity foundation after living with motor neurone disease?",
+      "options": ["Ronald de Boer", "Arthur Numan", "Fernando Ricksen", "Giovanni van Bronckhorst"],
+      "answer": 2,
+      "fact": "Fernando Ricksen played for Rangers from 2000 to 2006 and later raised awareness of motor neurone disease. He died in September 2019."
+    },
+    {
+      "theme": "Managers",
+      "level": 1,
+      "q": "Which manager led Rangers from 1920 to 1954 and is the club's longest-serving boss?",
+      "options": ["Scot Symon", "Jock Wallace", "Graeme Souness", "Bill Struth"],
+      "answer": 3,
+      "fact": "Bill Struth managed Rangers for 34 years and won 18 league titles."
+    },
+    {
+      "theme": "Managers",
+      "level": 2,
+      "q": "Which former Rangers player became player-manager in 1986 and helped start the nine-in-a-row era?",
+      "options": ["Graeme Souness", "Walter Smith", "John Greig", "Jock Wallace"],
+      "answer": 0,
+      "fact": "Graeme Souness joined as player-manager in April 1986 and transformed Rangers, signing a string of England internationals."
+    },
+    {
+      "theme": "Managers",
+      "level": 2,
+      "q": "Which manager led Rangers to the 2008 UEFA Cup final?",
+      "options": ["Alex McLeish", "Dick Advocaat", "Walter Smith", "Paul Le Guen"],
+      "answer": 2,
+      "fact": "Walter Smith led Rangers to the 2008 UEFA Cup final in his second spell as manager. He won 21 major trophies across his two spells."
+    },
+    {
+      "theme": "Managers",
+      "level": 3,
+      "q": "Which Rangers manager won the 2002-03 treble on the final day of the season?",
+      "options": ["Dick Advocaat", "Alex McLeish", "Walter Smith", "Paul Le Guen"],
+      "answer": 1,
+      "fact": "Alex McLeish's Rangers won 6-1 against Dunfermline on the final day to clinch the 2002-03 treble on goal difference."
+    },
+    {
+      "theme": "Managers",
+      "level": 3,
+      "q": "Which manager was in charge for the 55th league title in 2020-21 before leaving for Aston Villa?",
+      "options": ["Steven Gerrard", "Giovanni van Bronckhorst", "Russell Martin", "Danny Röhl"],
+      "answer": 0,
+      "fact": "Steven Gerrard managed Rangers from 2018 to November 2021, when he joined Aston Villa."
+    },
+    {
+      "theme": "Managers",
+      "level": 3,
+      "q": "Who was appointed Rangers manager in June 2026 and won the League Cup that December?",
+      "options": ["Danny Röhl", "Russell Martin", "Barry Ferguson", "Derek McInnes"],
+      "answer": 3,
+      "fact": "Derek McInnes joined Rangers from Hearts in June 2026 and won the 2026-27 Scottish League Cup in December."
+    },
+    {
+      "theme": "Old Firm & Rivalries",
+      "level": 1,
+      "q": "Which club is Rangers' great Old Firm rival?",
+      "options": ["Aberdeen", "Hearts", "Celtic", "Hibernian"],
+      "answer": 2,
+      "fact": "Rangers and Celtic, both from Glasgow, contest the Old Firm derby."
+    },
+    {
+      "theme": "Old Firm & Rivalries",
+      "level": 1,
+      "q": "Which club won the 2025-26 Scottish Premiership, finishing ahead of Hearts and Rangers?",
+      "options": ["Celtic", "Aberdeen", "Hibernian", "Motherwell"],
+      "answer": 0,
+      "fact": "Celtic beat Hearts 3-1 on the final day to win a record 56th Scottish league title. Rangers finished third."
+    },
+    {
+      "theme": "Old Firm & Rivalries",
+      "level": 2,
+      "q": "What happened when Rangers met Celtic in the 2024-25 Scottish League Cup final?",
+      "options": [
+        "Rangers won 2-1",
+        "Rangers won on penalties after a 0-0 draw",
+        "Celtic won 1-0",
+        "Celtic won 5-4 on penalties after a 3-3 draw"
+      ],
+      "answer": 3,
+      "fact": "The final finished 3-3 after extra time and Celtic won the shootout 5-4 on 15 December 2024."
+    },
+    {
+      "theme": "Old Firm & Rivalries",
+      "level": 2,
+      "q": "Which Glasgow club was formed by Brother Walfrid and shares the city with Rangers?",
+      "options": ["Partick Thistle", "Celtic", "Queen's Park", "Clyde"],
+      "answer": 1,
+      "fact": "Celtic were founded in 1887 by Brother Walfrid in the East End of Glasgow. The two clubs first met in 1888."
+    },
+    {
+      "theme": "Old Firm & Rivalries",
+      "level": 3,
+      "q": "How did the 2025-26 Scottish Cup quarter-final between Rangers and Celtic at Ibrox end?",
+      "options": [
+        "Celtic won 4-2 on penalties after a 0-0 draw",
+        "Rangers won 2-1 after extra time",
+        "Rangers won 3-1 on penalties",
+        "Celtic won 1-0"
+      ],
+      "answer": 0,
+      "fact": "The tie finished 0-0 after extra time on 8 March 2026, and Celtic won the shootout 4-2 at Ibrox."
+    },
+    {
+      "theme": "Old Firm & Rivalries",
+      "level": 3,
+      "q": "Which other Glasgow club, founded in 1876, plays at Firhill Stadium?",
+      "options": ["Queen's Park", "Clyde", "Pollok", "Partick Thistle"],
+      "answer": 3,
+      "fact": "Partick Thistle, founded in 1876, play at Firhill on the west side of Glasgow."
+    },
+    {
+      "theme": "Records & Club Culture",
+      "level": 1,
+      "q": "Which famous anthem is sung by Rangers supporters at Ibrox and away grounds?",
+      "options": ["You'll Never Walk Alone", "Follow Follow", "The Fields of Athenry", "Flower of Scotland"],
+      "answer": 1,
+      "fact": "'Follow Follow' is Rangers' anthem, sung by supporters at Ibrox and at away games."
+    },
+    {
+      "theme": "Records & Club Culture",
+      "level": 2,
+      "q": "Which Tina Turner song is played before Rangers home games at Ibrox?",
+      "options": ["We Don't Need Another Hero", "What's Love Got to Do with It", "Simply the Best", "Private Dancer"],
+      "answer": 2,
+      "fact": "Rangers fans adopted 'Simply the Best' as a club anthem in the early 1990s."
+    },
+    {
+      "theme": "Records & Club Culture",
+      "level": 2,
+      "q": "Who holds the record for the most appearances for Rangers?",
+      "options": ["John Greig", "Ally McCoist", "Sandy Jardine", "Davie Cooper"],
+      "answer": 0,
+      "fact": "John Greig made 755 appearances for Rangers between 1960 and 1978."
+    },
+    {
+      "theme": "Records & Club Culture",
+      "level": 2,
+      "q": "In which year were Rangers placed in the Scottish Third Division after the club's operating company was liquidated?",
+      "options": ["2009", "2010", "2014", "2012"],
+      "answer": 3,
+      "fact": "After administration and liquidation in 2012, Rangers started the 2012-13 season in the Third Division and climbed back to the Premiership by 2016."
+    },
+    {
+      "theme": "Records & Club Culture",
+      "level": 2,
+      "q": "Which Rangers captain of the 2000s later returned as interim manager in 2025?",
+      "options": ["David Weir", "Barry Ferguson", "Lee McCulloch", "Steven Davis"],
+      "answer": 1,
+      "fact": "Barry Ferguson captained Rangers to the 2002-03 treble and was interim manager from February to May 2025."
+    },
+    {
+      "theme": "Records & Club Culture",
+      "level": 3,
+      "q": "Which trophy did Rangers win in 2015-16 to return to the Scottish Premiership?",
+      "options": ["The Scottish Cup", "The Scottish League Cup", "The Scottish Championship", "The Scottish Challenge Cup"],
+      "answer": 2,
+      "fact": "Rangers won the 2015-16 Scottish Championship and returned to the top flight after four seasons away."
+    }
+  ]
+}

@@ -1,0 +1,95 @@
+import { handleRoomRequest } from "./rooms.mjs";
+import { createD1Store, createLiveTracker, handleAnalyticsRequest } from "./analytics.mjs";
+
+// Online rooms live in memory in this isolate. They are fine for local wrangler
+// runs and single-isolate previews; a production multiplayer deployment should
+// move the room store to a durable backend.
+const loadBankFromAssets = (request, env) => async (quizId, lang = "en") => {
+  if (!/^[a-z0-9-]+$/.test(quizId)) throw new Error("Bad quiz id");
+  const dataPath = lang === "es" ? `/assets/data/es/${quizId}.json` : `/assets/data/${quizId}.json`;
+  const bankUrl = new URL(dataPath, request.url);
+  const response = await env.ASSETS.fetch(new Request(bankUrl, { method: "GET" }));
+  if (!response.ok) throw new Error(`Bank not found: ${quizId}`);
+  return response.json();
+};
+
+const analyticsJson = (data, status = 200) =>
+  Response.json(data, { status, headers: { "Cache-Control": "no-store" } });
+
+// One D1 store per database binding, so the schema check runs once per isolate.
+let analyticsDb = null;
+let analyticsStore = null;
+const getAnalyticsStore = (env) => {
+  if (!env.DB) return null;
+  if (analyticsDb !== env.DB) {
+    analyticsDb = env.DB;
+    analyticsStore = createD1Store(env.DB);
+  }
+  return analyticsStore;
+};
+
+// Anonymous visitors seen in the last few minutes (in memory per isolate).
+const liveTracker = createLiveTracker();
+
+const quizExistsFromAssets = (request, env) => async (slug) => {
+  const bankUrl = new URL(`/assets/data/${slug}.json`, request.url);
+  const response = await env.ASSETS.fetch(new Request(bankUrl, { method: "HEAD" }));
+  return response.ok;
+};
+
+// Freebuff Sites supplies the ASSETS binding for the built website.
+export default {
+  async fetch(request, env) {
+    const url = new URL(request.url);
+
+    if (url.pathname.startsWith("/api/room/")) {
+      let body = {};
+      if (request.method === "POST") {
+        try {
+          body = await request.json();
+        } catch (error) {
+          return Response.json({ ok: false, error: "Bad request body." }, { status: 400 });
+        }
+      }
+      const result = await handleRoomRequest({
+        method: request.method,
+        pathname: url.pathname,
+        searchParams: url.searchParams,
+        body,
+        loadBank: loadBankFromAssets(request, env),
+      });
+      return Response.json(result.data, {
+        status: result.status,
+        headers: { "Cache-Control": "no-store" },
+      });
+    }
+
+    if (url.pathname.startsWith("/api/visits/") || url.pathname.startsWith("/api/analytics/")) {
+      const store = getAnalyticsStore(env);
+      if (!store) return analyticsJson({ ok: false, error: "Analytics storage is not configured." }, 503);
+      let body = {};
+      if (request.method === "POST") {
+        try {
+          body = await request.json();
+        } catch (error) {
+          return analyticsJson({ ok: false, error: "Bad request body." }, 400);
+        }
+      }
+      try {
+        const result = await handleAnalyticsRequest({
+          method: request.method,
+          pathname: url.pathname,
+          body,
+          store,
+          live: liveTracker,
+          quizExists: quizExistsFromAssets(request, env),
+        });
+        return analyticsJson(result.data, result.status);
+      } catch (error) {
+        return analyticsJson({ ok: false, error: "Analytics storage error." }, 500);
+      }
+    }
+
+    return env.ASSETS.fetch(request);
+  },
+};

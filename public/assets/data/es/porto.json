@@ -1,0 +1,429 @@
+{
+  "id": "porto",
+  "questions": [
+    {
+      "theme": "Identidad del club",
+      "level": 1,
+      "q": "¿En qué ciudad está el FC Porto?",
+      "options": ["Braga", "Lisboa", "Coímbra", "Oporto"],
+      "answer": 3,
+      "fact": "El FC Porto está en Oporto, la segunda ciudad más grande de Portugal, en la orilla norte del río Duero."
+    },
+    {
+      "theme": "Identidad del club",
+      "level": 1,
+      "q": "¿Cuál es el apodo del FC Porto?",
+      "options": ["Os Leões (los Leones)", "Os Dragões (los Dragones)", "As Águias (las Águilas)", "Os Lobos (los Lobos)"],
+      "answer": 1,
+      "fact": "Al Porto se le llama Os Dragões (los Dragones), y su estadio también lleva el nombre del dragón."
+    },
+    {
+      "theme": "Identidad del club",
+      "level": 1,
+      "q": "¿Cuáles son los colores tradicionales del FC Porto?",
+      "options": ["Azul y blanco", "Rojo y verde", "Amarillo y azul", "Negro y blanco"],
+      "answer": 0,
+      "fact": "El Porto juega con rayas azules y blancas y se le conoce como los Azuis e Brancos (azules y blancos)."
+    },
+    {
+      "theme": "Identidad del club",
+      "level": 2,
+      "q": "¿En qué año se fundó el FC Porto?",
+      "options": ["1885", "1893", "1906", "1904"],
+      "answer": 1,
+      "fact": "El club se fundó el 28 de septiembre de 1893 por António Nicolau de Almeida."
+    },
+    {
+      "theme": "Identidad del club",
+      "level": 2,
+      "q": "¿Quién fundó el FC Porto en 1893?",
+      "options": ["Jorge Nuno Pinto da Costa", "José Maria Pedroto", "António Nicolau de Almeida", "Artur Jorge"],
+      "answer": 2,
+      "fact": "António Nicolau de Almeida fundó el club en 1893 y fue su primer presidente."
+    },
+    {
+      "theme": "Identidad del club",
+      "level": 2,
+      "q": "¿Qué dos clubes completan el 'Big Three' de Portugal junto al FC Porto?",
+      "options": ["Boavista y Belenenses", "Benfica y Sporting CP", "Braga y Vitória de Guimarães", "Académica y Leixões"],
+      "answer": 1,
+      "fact": "Porto, Benfica y Sporting CP son conocidos tradicionalmente como el 'Big Three' (Os Três Grandes) del fútbol portugués."
+    },
+    {
+      "theme": "Identidad del club",
+      "level": 2,
+      "q": "¿En qué región de Portugal está Oporto?",
+      "options": ["Norte", "Alentejo", "Madeira", "Algarve"],
+      "answer": 0,
+      "fact": "Oporto está en la región Norte, en el noroeste de Portugal."
+    },
+    {
+      "theme": "Identidad del club",
+      "level": 2,
+      "q": "¿Cómo se llama el himno oficial del FC Porto?",
+      "options": ["Ser Benfiquista", "Marcha do Sporting", "Hino do FC Porto ('Oh meu Porto')", "A Portuguesa"],
+      "answer": 2,
+      "fact": "El himno, también conocido como 'Oh meu Porto', tiene letra de Heitor Campos Monteiro y música de António Figueiredo y Melo."
+    },
+    {
+      "theme": "Identidad del club",
+      "level": 1,
+      "q": "¿Cómo se llama la primera división del fútbol portugués, en la que juega el Porto?",
+      "options": ["Primeira Liga", "La Liga", "Serie A", "Ligue 1"],
+      "answer": 0,
+      "fact": "La Primeira Liga es la máxima categoría del fútbol portugués; el Porto la ha ganado más veces que cualquier otro club salvo el Benfica."
+    },
+    {
+      "theme": "El Estádio do Dragão",
+      "level": 1,
+      "q": "¿Cómo se llama el estadio del FC Porto?",
+      "options": ["Estádio das Antas", "Estádio da Luz", "Estádio do Dragão", "Estádio José Alvalade"],
+      "answer": 2,
+      "fact": "El FC Porto juega en el Estádio do Dragão desde su inauguración en noviembre de 2003."
+    },
+    {
+      "theme": "El Estádio do Dragão",
+      "level": 1,
+      "q": "¿En qué año se inauguró el Estádio do Dragão?",
+      "options": ["1998", "2003", "2010", "2004"],
+      "answer": 1,
+      "fact": "El Estádio do Dragão se inauguró el 16 de noviembre de 2003 y sustituyó al Estádio das Antas."
+    },
+    {
+      "theme": "El Estádio do Dragão",
+      "level": 2,
+      "q": "¿Cuántos espectadores caben aproximadamente en el Estádio do Dragão?",
+      "options": ["95.000", "30.000", "50.000", "75.000"],
+      "answer": 2,
+      "fact": "El estadio tiene capacidad para unos 50.000 espectadores y es uno de los campos más grandes de Portugal."
+    },
+    {
+      "theme": "El Estádio do Dragão",
+      "level": 2,
+      "q": "¿Qué estadio usaba el FC Porto antes del Estádio do Dragão?",
+      "options": ["Estádio D. Afonso Henriques", "Estádio do Bessa", "Estádio das Antas", "Estádio Municipal de Aveiro"],
+      "answer": 2,
+      "fact": "El Estádio das Antas se inauguró en 1952 y fue el campo del Porto hasta 2004."
+    },
+    {
+      "theme": "El Estádio do Dragão",
+      "level": 3,
+      "q": "¿Qué gran torneo acogió el Estádio do Dragão en 2004, incluido su partido inaugural?",
+      "options": ["El Mundial de 2006", "La Eurocopa 2004", "La Eurocopa 2008", "La Copa Confederaciones de 2017"],
+      "answer": 1,
+      "fact": "El Dragão acogió el partido inaugural de la Eurocopa 2004, en el que Grecia venció 2-1 a Portugal el 12 de junio de 2004."
+    },
+    {
+      "theme": "El Estádio do Dragão",
+      "level": 3,
+      "q": "¿Qué final de la UEFA se jugó en el Estádio do Dragão en junio de 2019?",
+      "options": ["Final de la Champions League", "Final de la Champions League femenina", "Final de la Nations League", "Final de la Europa League"],
+      "answer": 2,
+      "fact": "Portugal venció 1-0 a los Países Bajos en la primera final de la Nations League de la UEFA en el Dragão el 9 de junio de 2019."
+    },
+    {
+      "theme": "El Estádio do Dragão",
+      "level": 3,
+      "q": "¿Qué arquitecto portugués diseñó el Estádio do Dragão?",
+      "options": ["Tomás Taveira", "Álvaro Siza", "Manuel Salgado", "Eduardo Souto de Moura"],
+      "answer": 2,
+      "fact": "El Estádio do Dragão fue diseñado por Manuel Salgado y se inauguró en 2003."
+    },
+    {
+      "theme": "Leyendas del Dragão",
+      "level": 1,
+      "q": "¿Qué delantero del Porto es el máximo goleador histórico del club?",
+      "options": ["Radamel Falcao", "Fernando Gomes", "Mário Jardel", "Hulk"],
+      "answer": 1,
+      "fact": "Fernando Gomes marcó 355 goles en 452 partidos oficiales con el Porto y ganó dos Botas de Oro europeas."
+    },
+    {
+      "theme": "Leyendas del Dragão",
+      "level": 1,
+      "q": "¿Qué extremo argelino es recordado por su famoso gol de tacón en la final de la Copa de Europa de 1987?",
+      "options": ["Yacine Brahimi", "Rabah Madjer", "Riyad Mahrez", "Adel Taarabt"],
+      "answer": 1,
+      "fact": "El gol de tacón de Rabah Madjer ayudó al Porto a vencer 2-1 al Bayern de Múnich en la final de la Copa de Europa de 1987 en Viena."
+    },
+    {
+      "theme": "Leyendas del Dragão",
+      "level": 2,
+      "q": "¿Qué capitán del Porto levantó el trofeo de la Champions League de 2004 en Gelsenkirchen?",
+      "options": ["Vítor Baía", "Deco", "João Pinto", "Jorge Costa"],
+      "answer": 3,
+      "fact": "El central Jorge Costa, capitán del Porto durante muchos años, levantó el trofeo tras la victoria por 3-0 sobre el Mónaco."
+    },
+    {
+      "theme": "Leyendas del Dragão",
+      "level": 3,
+      "q": "¿Qué centrocampista brasileño marcó en la final de la Champions League de 2004 y fichó por el Barcelona ese mismo año?",
+      "options": ["Deco", "Ronaldinho", "Kaká", "Rivaldo"],
+      "answer": 0,
+      "fact": "Deco marcó el segundo gol del Porto en la victoria por 3-0 sobre el Mónaco y se fue al Barcelona en el verano de 2004."
+    },
+    {
+      "theme": "Leyendas del Dragão",
+      "level": 2,
+      "q": "¿Qué delantero colombiano marcó el único gol de la final de la Europa League de 2011 del Porto contra el Braga?",
+      "options": ["Luis Suárez", "James Rodríguez", "Jackson Martínez", "Radamel Falcao"],
+      "answer": 3,
+      "fact": "Un remate de cabeza de Radamel Falcao dio al Porto la victoria por 1-0 sobre el Braga en la final de la Europa League de 2011 en Dublín."
+    },
+    {
+      "theme": "Leyendas del Dragão",
+      "level": 3,
+      "q": "¿Qué delantero brasileño ganó la Bota de Oro europea en 1999 como jugador del Porto?",
+      "options": ["Ronaldo", "Bebeto", "Mário Jardel", "Romário"],
+      "answer": 2,
+      "fact": "Mário Jardel marcó 36 goles de liga en 1998-99 y compartió la Bota de Oro europea."
+    },
+    {
+      "theme": "Leyendas del Dragão",
+      "level": 2,
+      "q": "¿Qué portero defendió la portería del Porto en la final de la Champions League de 2004?",
+      "options": ["Helton", "Vítor Baía", "Józef Młynarczyk", "Iker Casillas"],
+      "answer": 1,
+      "fact": "Vítor Baía dejó la portería a cero en la final ganada 3-0 al Mónaco y pasó la mayor parte de su carrera en el Porto."
+    },
+    {
+      "theme": "Leyendas del Dragão",
+      "level": 3,
+      "q": "¿Qué delantero brasileño fichó por el Zenit de San Petersburgo en 2012 después de cuatro temporadas en el Porto?",
+      "options": ["Hulk", "Radamel Falcao", "James Rodríguez", "Oscar"],
+      "answer": 0,
+      "fact": "Hulk jugó en el Porto de 2008 a 2012 y ganó tres títulos de liga y la Europa League de 2011."
+    },
+    {
+      "theme": "Leyendas del Dragão",
+      "level": 3,
+      "q": "¿Qué delantero del Porto marcó dos goles, incluido el gol de oro, en la final de la Copa de la UEFA de 2003 contra el Celtic?",
+      "options": ["Derlei", "Capucho", "Deco", "Alenichev"],
+      "answer": 0,
+      "fact": "Derlei marcó dos goles, incluido el de la prórroga, en la victoria del Porto por 3-2 sobre el Celtic en Sevilla el 21 de mayo de 2003."
+    },
+    {
+      "theme": "Leyendas del Dragão",
+      "level": 3,
+      "q": "¿Qué lateral izquierdo disputó un récord de 587 partidos con el FC Porto?",
+      "options": ["João Pinto", "Vítor Baía", "Aloísio", "Jorge Costa"],
+      "answer": 0,
+      "fact": "João Pinto disputó 587 partidos oficiales con el Porto, récord del club."
+    },
+    {
+      "theme": "Entrenadores y presidentes",
+      "level": 1,
+      "q": "¿Qué entrenador portugués llevó al Porto al título de la Champions League de 2004 antes de fichar por el Chelsea?",
+      "options": ["Vítor Pereira", "José Mourinho", "Sérgio Conceição", "André Villas-Boas"],
+      "answer": 1,
+      "fact": "José Mourinho ganó la Copa de la UEFA en 2003 y la Champions League en 2004 con el Porto, y después se marchó al Chelsea."
+    },
+    {
+      "theme": "Entrenadores y presidentes",
+      "level": 1,
+      "q": "¿Quién era el entrenador del Porto cuando ganó la Europa League de 2011?",
+      "options": ["José Mourinho", "Jesualdo Ferreira", "Paulo Fonseca", "André Villas-Boas"],
+      "answer": 3,
+      "fact": "André Villas-Boas llevó al Porto al triplete de 2010-11 con 33 años."
+    },
+    {
+      "theme": "Entrenadores y presidentes",
+      "level": 2,
+      "q": "¿Qué entrenador portugués llevó al Porto a la Copa de Europa de 1987?",
+      "options": ["José Maria Pedroto", "Bobby Robson", "Artur Jorge", "Octávio Machado"],
+      "answer": 2,
+      "fact": "Artur Jorge dirigía al Porto cuando venció 2-1 al Bayern de Múnich en la final de la Copa de Europa de 1987 en Viena."
+    },
+    {
+      "theme": "Entrenadores y presidentes",
+      "level": 2,
+      "q": "¿Qué entrenador inglés dirigió al Porto en los años noventa y luego entrenó al Barcelona y al Newcastle United?",
+      "options": ["Ron Atkinson", "Terry Venables", "Bobby Robson", "Roy Hodgson"],
+      "answer": 2,
+      "fact": "Bobby Robson dirigió al Porto de 1994 a 1996 y ganó dos títulos de liga antes de fichar por el Barcelona."
+    },
+    {
+      "theme": "Entrenadores y presidentes",
+      "level": 2,
+      "q": "¿Quién fue presidente del FC Porto de 1982 a 2024?",
+      "options": ["Luís Filipe Vieira", "Jorge Nuno Pinto da Costa", "Gilberto Madaíl", "André Villas-Boas"],
+      "answer": 1,
+      "fact": "Jorge Nuno Pinto da Costa dirigió al Porto de 1982 a 2024, un mandato que incluyó las Copas de Europa de 1987 y 2004."
+    },
+    {
+      "theme": "Entrenadores y presidentes",
+      "level": 2,
+      "q": "¿Qué entrenador portugués dirigió al Porto de 2017 a 2024 y ganó tres títulos de la Primeira Liga?",
+      "options": ["Paulo Fonseca", "Sérgio Conceição", "Nuno Espírito Santo", "Vítor Pereira"],
+      "answer": 1,
+      "fact": "Sérgio Conceição ganó la Primeira Liga con el Porto en 2018, 2020 y 2022."
+    },
+    {
+      "theme": "Entrenadores y presidentes",
+      "level": 3,
+      "q": "¿Qué entrenador italiano llevó al Porto al título de la Primeira Liga de 2025-26 en su primera temporada al frente?",
+      "options": ["Paulo Fonseca", "Sérgio Conceição", "Francesco Farioli", "Vítor Pereira"],
+      "answer": 2,
+      "fact": "Francesco Farioli llegó al Porto desde el Ajax en 2025 y selló el 31.º título de liga del club el 2 de mayo de 2026."
+    },
+    {
+      "theme": "Trofeos y récords",
+      "level": 1,
+      "q": "¿Cuántas Copas de Europa o Champions League ha ganado el FC Porto?",
+      "options": ["3", "1", "2", "4"],
+      "answer": 2,
+      "fact": "El Porto ganó la Copa de Europa en 1987 y la Champions League en 2004."
+    },
+    {
+      "theme": "Trofeos y récords",
+      "level": 1,
+      "q": "¿En qué año ganó el Porto la Champions League con José Mourinho?",
+      "options": ["2003", "2005", "2002", "2004"],
+      "answer": 3,
+      "fact": "El Porto venció 3-0 al Mónaco en la final de la Champions League de 2004 en Gelsenkirchen el 26 de mayo de 2004."
+    },
+    {
+      "theme": "Trofeos y récords",
+      "level": 2,
+      "q": "¿A qué club venció el Porto 3-0 en la final de la Champions League de 2004?",
+      "options": ["Milan", "Marsella", "Lyon", "Mónaco"],
+      "answer": 3,
+      "fact": "Los goles de Carlos Alberto, Deco y Alenichev dieron al Porto la victoria por 3-0 sobre el Mónaco."
+    },
+    {
+      "theme": "Trofeos y récords",
+      "level": 2,
+      "q": "¿A qué club alemán venció el Porto 2-1 en la final de la Copa de Europa de 1987?",
+      "options": ["Borussia Dortmund", "Eintracht Fráncfort", "Hamburgo SV", "Bayern de Múnich"],
+      "answer": 3,
+      "fact": "El Porto remontó para vencer 2-1 al Bayern de Múnich en Viena el 27 de mayo de 1987."
+    },
+    {
+      "theme": "Trofeos y récords",
+      "level": 3,
+      "q": "¿En qué ciudad alemana se jugó la final de la Champions League de 2004?",
+      "options": ["Gelsenkirchen", "Múnich", "Berlín", "Hamburgo"],
+      "answer": 0,
+      "fact": "La final de 2004 se jugó en el Arena AufSchalke de Gelsenkirchen, hoy conocido como Veltins-Arena."
+    },
+    {
+      "theme": "Trofeos y récords",
+      "level": 3,
+      "q": "¿A qué club venció el Porto 2-0 en la final de la Taça da Liga de 2022-23?",
+      "options": ["Braga", "Vitória de Guimarães", "Benfica", "Sporting CP"],
+      "answer": 3,
+      "fact": "El Porto venció 2-0 al Sporting CP en Leiria el 28 de enero de 2023 y ganó la Taça da Liga."
+    },
+    {
+      "theme": "Trofeos y récords",
+      "level": 3,
+      "q": "¿Con cuántos puntos terminó el Porto su temporada del título de la Primeira Liga de 2025-26?",
+      "options": ["82", "91", "85", "88"],
+      "answer": 3,
+      "fact": "El Porto terminó la temporada de liga 2025-26 con 88 puntos, gracias a 28 victorias, 4 empates y 2 derrotas, seis puntos por delante del Sporting CP."
+    },
+    {
+      "theme": "Gloria europea",
+      "level": 1,
+      "q": "¿A qué club escocés venció el Porto 3-2 en la final de la Copa de la UEFA de 2003?",
+      "options": ["Aberdeen", "Rangers", "Hibernian", "Celtic"],
+      "answer": 3,
+      "fact": "El Porto venció 3-2 al Celtic tras la prórroga en Sevilla el 21 de mayo de 2003 y ganó la Copa de la UEFA."
+    },
+    {
+      "theme": "Gloria europea",
+      "level": 1,
+      "q": "¿En qué ciudad venció el Porto 1-0 al Braga en la final de la Europa League de 2011?",
+      "options": ["Glasgow", "Dublín", "Sevilla", "Estambul"],
+      "answer": 1,
+      "fact": "La final de la Europa League de 2011 se jugó en el Dublin Arena el 18 de mayo de 2011."
+    },
+    {
+      "theme": "Gloria europea",
+      "level": 3,
+      "q": "¿En qué temporada ganó el Porto la Copa de la UEFA y la Primeira Liga con José Mourinho?",
+      "options": ["2001-02", "2004-05", "2002-03", "2003-04"],
+      "answer": 2,
+      "fact": "El Porto ganó la liga y la Copa de la UEFA en 2002-03 y después sumó la Champions League en 2003-04."
+    },
+    {
+      "theme": "Gloria europea",
+      "level": 2,
+      "q": "¿A qué club neerlandés venció el Porto para ganar la Supercopa de la UEFA de 1987?",
+      "options": ["PSV Eindhoven", "AZ Alkmaar", "Feyenoord", "Ajax"],
+      "answer": 3,
+      "fact": "El Porto venció al Ajax a doble partido en la Supercopa de la UEFA de 1987."
+    },
+    {
+      "theme": "Gloria europea",
+      "level": 3,
+      "q": "¿A qué club sudamericano venció el Porto en los penaltis para ganar la Copa Intercontinental de 2004?",
+      "options": ["Once Caldas", "Boca Juniors", "Peñarol", "River Plate"],
+      "answer": 0,
+      "fact": "El partido en Tokio terminó 0-0 tras la prórroga y el Porto ganó 8-7 en los penaltis el 12 de diciembre de 2004."
+    },
+    {
+      "theme": "Gloria europea",
+      "level": 2,
+      "q": "¿Cuántos trofeos ganó el Porto en su triplete de 2010-11?",
+      "options": ["3", "5", "2", "4"],
+      "answer": 0,
+      "fact": "El Porto ganó la Primeira Liga, la Taça de Portugal y la Europa League en 2010-11 con André Villas-Boas."
+    },
+    {
+      "theme": "Gloria europea",
+      "level": 3,
+      "q": "¿Hasta qué ronda de la Europa League de 2025-26 llegó el Porto?",
+      "options": ["Final", "Octavos de final", "Semifinales", "Cuartos de final"],
+      "answer": 3,
+      "fact": "El Porto llegó a los cuartos de final de la Europa League en 2025-26 y a las semifinales de la Taça de Portugal."
+    },
+    {
+      "theme": "Gloria europea",
+      "level": 3,
+      "q": "¿Cuál fue el único otro club portugués que había ganado la Copa de Europa antes del Porto en 1987?",
+      "options": ["Benfica", "Belenenses", "Boavista", "Sporting CP"],
+      "answer": 0,
+      "fact": "El Benfica ganó la Copa de Europa en 1961 y 1962 antes de que el Porto se le uniera con su triunfo de 1987."
+    },
+    {
+      "theme": "Rivalidades y cultura",
+      "level": 1,
+      "q": "¿Contra qué club de Lisboa se conoce el partido del FC Porto como 'O Clássico'?",
+      "options": ["Estoril Praia", "Benfica", "Sporting CP", "Belenenses"],
+      "answer": 1,
+      "fact": "O Clássico es el nombre de los partidos entre el Porto y el Benfica, los dos clubes más laureados de Portugal."
+    },
+    {
+      "theme": "Rivalidades y cultura",
+      "level": 2,
+      "q": "¿Qué club de Oporto, apodado Os Axadrezados (los Ajedrezados), es el rival histórico de ciudad del FC Porto?",
+      "options": ["Académica", "Leixões", "Salgueiros", "Boavista"],
+      "answer": 3,
+      "fact": "El Boavista está en la ciudad de Oporto y es el rival local histórico del FC Porto."
+    },
+    {
+      "theme": "Rivalidades y cultura",
+      "level": 2,
+      "q": "¿Qué famoso grupo ultra apoya al FC Porto?",
+      "options": ["Super Dragões", "Ultras Sur", "No Name Boys", "Juve Leo"],
+      "answer": 0,
+      "fact": "Super Dragões es un conocido grupo ultra del Porto fundado en 1986; No Name Boys apoya al Benfica y Juve Leo, al Sporting CP."
+    },
+    {
+      "theme": "Rivalidades y cultura",
+      "level": 3,
+      "q": "¿Cuál de estos clubes nunca ha ganado la primera división portuguesa?",
+      "options": ["Belenenses", "Boavista", "Braga", "Porto"],
+      "answer": 2,
+      "fact": "El Belenenses ganó la liga en 1946 y el Boavista en 2001, mientras que el Braga nunca ha sido campeón de Portugal."
+    },
+    {
+      "theme": "Trofeos y récords",
+      "level": 3,
+      "q": "¿A qué club venció el Porto 6-2 en la final de la Taça de Portugal de 2011 para completar su triplete?",
+      "options": ["Vitória de Guimarães", "Braga", "Sporting CP", "Benfica"],
+      "answer": 0,
+      "fact": "El Porto venció 6-2 al Vitória de Guimarães en la final de la Taça de Portugal de 2011, con un triplete de James Rodríguez."
+    }
+  ]
+}

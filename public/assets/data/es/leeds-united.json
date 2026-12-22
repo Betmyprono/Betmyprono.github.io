@@ -1,0 +1,694 @@
+{
+  "id": "leeds-united",
+  "questions": [
+    {
+      "theme": "Identidad del club",
+      "level": 1,
+      "q": "¿Cuál es el estadio del Leeds United?",
+      "options": [
+        "Elland Road",
+        "Bramall Lane",
+        "Hillsborough",
+        "Oakwell"
+      ],
+      "answer": 0,
+      "fact": "El Leeds United juega en Elland Road, en Beeston, desde la fundación del club en 1919. El récord de asistencia del campo es de 57.892 espectadores, en un desempate de la FA Cup contra el Sunderland en 1967."
+    },
+    {
+      "theme": "Identidad del club",
+      "level": 1,
+      "q": "¿Cuál es el apodo del Leeds United?",
+      "options": [
+        "The Blades",
+        "The Whites",
+        "The Bantams",
+        "The Tigers"
+      ],
+      "answer": 1,
+      "fact": "Al Leeds se le conoce como The Whites por su equipación completamente blanca. La rosa blanca de Yorkshire también aparece en el escudo del club."
+    },
+    {
+      "theme": "Identidad del club",
+      "level": 1,
+      "q": "¿Cuáles son los colores tradicionales del Leeds United como local?",
+      "options": [
+        "Rayas rojas y blancas",
+        "Granate y azul celeste",
+        "Blanco con detalles azules y amarillos",
+        "Rayas ámbar y negras"
+      ],
+      "answer": 2,
+      "fact": "La camiseta blanca con detalles azules y amarillos es la imagen clásica del Leeds, la que lució el gran equipo de Don Revie en los años sesenta y setenta."
+    },
+    {
+      "theme": "Identidad del club",
+      "level": 1,
+      "q": "¿En qué condado inglés está Leeds?",
+      "options": [
+        "Lancashire",
+        "Yorkshire",
+        "Cheshire",
+        "Devon"
+      ],
+      "answer": 1,
+      "fact": "Leeds está en West Yorkshire, y la rosa blanca de Yorkshire es un símbolo tanto de la ciudad como del club."
+    },
+    {
+      "theme": "Estadio y afición",
+      "level": 1,
+      "q": "¿Cuál es el famoso himno del Leeds United?",
+      "options": [
+        "Blue Moon",
+        "You'll Never Walk Alone",
+        "Marching On Together",
+        "I'm Forever Blowing Bubbles"
+      ],
+      "answer": 2,
+      "fact": "«Marching On Together», también conocida como «Leeds, Leeds, Leeds», se publicó en 1972 y suena antes de los partidos en Elland Road."
+    },
+    {
+      "theme": "Récords y orígenes",
+      "level": 1,
+      "q": "¿En qué año se fundó el Leeds United?",
+      "options": [
+        "1888",
+        "1919",
+        "1904",
+        "1923"
+      ],
+      "answer": 1,
+      "fact": "El Leeds United se fundó el 17 de octubre de 1919 y ocupó Elland Road tras la expulsión del Leeds City."
+    },
+    {
+      "theme": "Leyendas",
+      "level": 1,
+      "q": "¿Quién es el máximo goleador histórico del Leeds United?",
+      "options": [
+        "Billy Bremner",
+        "Allan Clarke",
+        "John Charles",
+        "Peter Lorimer"
+      ],
+      "answer": 3,
+      "fact": "Peter Lorimer marcó 238 goles con el Leeds en sus dos etapas. John Charles tiene el récord del club de goles en una sola temporada, con 43 en 1953-54."
+    },
+    {
+      "theme": "Estadio y afición",
+      "level": 1,
+      "q": "¿Contra qué club disputa el Leeds United el derbi de la 'Guerra de las Rosas'?",
+      "options": [
+        "Manchester United",
+        "Sheffield Wednesday",
+        "Huddersfield Town",
+        "Chelsea"
+      ],
+      "answer": 0,
+      "fact": "El Leeds y el Manchester United protagonizan una de las rivalidades más intensas del fútbol inglés, heredera de la histórica enemistad entre Yorkshire y Lancashire."
+    },
+    {
+      "theme": "Récords y orígenes",
+      "level": 2,
+      "q": "¿El Leeds United se formó en 1919 como sucesor de qué club?",
+      "options": [
+        "Leeds City",
+        "Leeds Rovers",
+        "Leeds Athletic",
+        "Holbeck"
+      ],
+      "answer": 0,
+      "fact": "El Leeds City fue expulsado de la Football League en octubre de 1919 por pagos ilegales a jugadores. El Leeds United se fundó ese mismo mes."
+    },
+    {
+      "theme": "Leyendas",
+      "level": 2,
+      "q": "¿Qué entrenador llevó al Leeds United a los títulos de First Division de 1968-69 y 1973-74?",
+      "options": [
+        "Howard Wilkinson",
+        "Brian Clough",
+        "Don Revie",
+        "Jimmy Armfield"
+      ],
+      "answer": 2,
+      "fact": "Don Revie entrenó al Leeds de 1961 a 1974 y ganó dos títulos de liga, una FA Cup y dos Copas de Ferias. Dejó el club en 1974 para entrenar a Inglaterra."
+    },
+    {
+      "theme": "Glorias coperas y Europa",
+      "level": 2,
+      "q": "¿Qué gran trofeo ganó el Leeds United en 1972?",
+      "options": [
+        "League Cup",
+        "Copa de Europa",
+        "FA Cup",
+        "Recopa de Europa"
+      ],
+      "answer": 2,
+      "fact": "El Leeds venció 1-0 al Arsenal en Wembley en la final de la FA Cup de 1972 gracias al gol de Allan Clarke. Sigue siendo el único título de FA Cup del club."
+    },
+    {
+      "theme": "Glorias coperas y Europa",
+      "level": 2,
+      "q": "¿Quién marcó el único gol en la victoria del Leeds United en la final de la FA Cup de 1972?",
+      "options": [
+        "Mick Jones",
+        "Billy Bremner",
+        "Peter Lorimer",
+        "Allan Clarke"
+      ],
+      "answer": 3,
+      "fact": "Allan Clarke marcó el gol de la victoria contra el Arsenal en Wembley y el Leeds levantó la FA Cup por única vez en su historia."
+    },
+    {
+      "theme": "Leyendas",
+      "level": 2,
+      "q": "¿Qué entrenador llevó al Leeds United al título de First Division de 1991-92?",
+      "options": [
+        "George Graham",
+        "Terry Venables",
+        "Jimmy Armfield",
+        "Howard Wilkinson"
+      ],
+      "answer": 3,
+      "fact": "El Leeds de Howard Wilkinson ganó el último título de la First Division antes de que naciera la Premier League. Wilkinson sigue siendo el último entrenador inglés que ha ganado la máxima categoría inglesa."
+    },
+    {
+      "theme": "Era moderna",
+      "level": 2,
+      "q": "¿Quién era el entrenador del Leeds United cuando ganó el título de la Championship en 2019-20?",
+      "options": [
+        "Marcelo Bielsa",
+        "Daniel Farke",
+        "Paul Heckingbottom",
+        "Thomas Christiansen"
+      ],
+      "answer": 0,
+      "fact": "Marcelo Bielsa devolvió al Leeds a la Premier League tras 16 años de ausencia al ganar la Championship en 2019-20. En 2020-21 terminaron novenos en la Premier League."
+    },
+    {
+      "theme": "Glorias coperas y Europa",
+      "level": 2,
+      "q": "¿En qué temporada llegó el Leeds United a las semifinales de la Champions League?",
+      "options": [
+        "1999-2000",
+        "2000-01",
+        "2001-02",
+        "1991-92"
+      ],
+      "answer": 1,
+      "fact": "El joven equipo de David O'Leary alcanzó las semifinales de la Champions League en 2000-01, donde cayó ante el Valencia. Fue la mejor andadura del Leeds en la máxima competición europea desde la final de la Copa de Europa de 1975."
+    },
+    {
+      "theme": "Récords y orígenes",
+      "level": 2,
+      "q": "¿Quién tiene el récord de más partidos con el Leeds United, con 773?",
+      "options": [
+        "Billy Bremner",
+        "Paul Reaney",
+        "Jack Charlton",
+        "Norman Hunter"
+      ],
+      "answer": 2,
+      "fact": "Jack Charlton disputó 773 partidos con el Leeds entre 1952 y 1973. Billy Bremner es segundo en la lista, con 772."
+    },
+    {
+      "theme": "Glorias coperas y Europa",
+      "level": 3,
+      "q": "¿A qué club derrotó el Leeds United en la final de la Copa de Ferias de 1968?",
+      "options": [
+        "Juventus",
+        "Barcelona",
+        "Napoli",
+        "Ferencváros"
+      ],
+      "answer": 3,
+      "fact": "El Leeds venció al Ferencváros por 1-0 en el global en la final de la Copa de Ferias de 1968, con victoria en la ida en Elland Road y un 0-0 en Budapest. Volvió a ganar la competición en 1971 ante la Juventus por la regla del gol fuera de casa."
+    },
+    {
+      "theme": "Glorias coperas y Europa",
+      "level": 3,
+      "q": "¿Qué club derrotó al Leeds United por 2-0 en la final de la Copa de Europa de 1975?",
+      "options": [
+        "Borussia Mönchengladbach",
+        "Bayern de Múnich",
+        "Ajax",
+        "Liverpool"
+      ],
+      "answer": 1,
+      "fact": "El Bayern de Múnich venció 2-0 al Leeds en la final de la Copa de Europa de 1975 en el Parc des Princes de París, con goles de Franz Roth y Gerd Müller."
+    },
+    {
+      "theme": "Glorias coperas y Europa",
+      "level": 3,
+      "q": "¿Qué club español eliminó al Leeds United en las semifinales de la Champions League 2000-01?",
+      "options": [
+        "Real Madrid",
+        "Barcelona",
+        "Valencia",
+        "Deportivo de La Coruña"
+      ],
+      "answer": 2,
+      "fact": "El Valencia venció al Leeds por 3-0 en el global en las semifinales de la Champions League de 2001, con un 0-0 en Elland Road y un 3-0 en Mestalla."
+    },
+    {
+      "theme": "Récords y orígenes",
+      "level": 3,
+      "q": "¿Quién marcó 43 goles con el Leeds United en la temporada 1953-54, récord del club?",
+      "options": [
+        "John Charles",
+        "Peter Lorimer",
+        "Jack Charlton",
+        "Allan Clarke"
+      ],
+      "answer": 0,
+      "fact": "John Charles marcó 43 goles en 1953-54, récord del Leeds en una sola temporada. El delantero galés se convirtió más tarde en estrella de la Juventus."
+    },
+    {
+      "theme": "Estadio y afición",
+      "level": 3,
+      "q": "¿Cuál es el récord de asistencia en Elland Road?",
+      "options": [
+        "49.335",
+        "57.892",
+        "56.796",
+        "60.120"
+      ],
+      "answer": 1,
+      "fact": "57.892 espectadores vieron al Leeds jugar contra el Sunderland en el desempate de la quinta ronda de la FA Cup el 15 de marzo de 1967. El récord en liga es de 56.796, ante el Arsenal en diciembre de 1932."
+    },
+    {
+      "theme": "Era moderna",
+      "level": 3,
+      "q": "¿En qué puesto terminó el Leeds United en la Premier League 2025-26?",
+      "options": [
+        "14.º",
+        "9.º",
+        "17.º",
+        "11.º"
+      ],
+      "answer": 0,
+      "fact": "El Leeds terminó 14.º con 47 puntos en su primera temporada de vuelta en la Premier League a las órdenes de Daniel Farke, después de ganar la Championship en 2024-25."
+    },
+    {
+      "theme": "Era moderna",
+      "level": 3,
+      "q": "¿Con cuántos puntos ganó el Leeds el título de la Championship 2024-25?",
+      "options": [
+        "89",
+        "93",
+        "95",
+        "100"
+      ],
+      "answer": 3,
+      "fact": "El Leeds llegó a 100 puntos para ganar la Championship 2024-25, por delante del Burnley por diferencia de goles. Ascendió el 21 de abril de 2025 y se proclamó campeón en mayo."
+    },
+    {
+      "theme": "Glorias coperas y Europa",
+      "level": 3,
+      "q": "¿Qué club italiano derrotó al Leeds United en la final de la Recopa de Europa de 1973?",
+      "options": [
+        "Juventus",
+        "Inter de Milán",
+        "Fiorentina",
+        "AC Milan"
+      ],
+      "answer": 3,
+      "fact": "El AC Milan venció 1-0 al Leeds en la final de la Recopa de Europa de 1973 en Salónica, Grecia."
+    },
+    {
+      "theme": "Identidad del club",
+      "level": 1,
+      "q": "¿En qué ciudad está el Leeds United?",
+      "options": [
+        "Bradford",
+        "Leeds",
+        "Sheffield",
+        "Manchester"
+      ],
+      "answer": 1,
+      "fact": "El Leeds United tiene su sede en Leeds, West Yorkshire, y juega en Elland Road desde 1919."
+    },
+    {
+      "theme": "Récords y orígenes",
+      "level": 1,
+      "q": "¿En qué temporada ganó el Leeds United su primer título de liga inglés?",
+      "options": [
+        "1964-65",
+        "1973-74",
+        "1991-92",
+        "1968-69"
+      ],
+      "answer": 3,
+      "fact": "El Leeds ganó su primer campeonato de liga en 1968-69 con Don Revie, por delante del Liverpool."
+    },
+    {
+      "theme": "Identidad del club",
+      "level": 1,
+      "q": "¿Qué flor aparece en el escudo del Leeds United?",
+      "options": [
+        "La rosa blanca de Yorkshire",
+        "La rosa roja de Lancashire",
+        "Un cardo",
+        "Un trébol"
+      ],
+      "answer": 0,
+      "fact": "La rosa blanca de Yorkshire aparece en el escudo del Leeds United y es un símbolo del condado."
+    },
+    {
+      "theme": "Palmarés",
+      "level": 1,
+      "q": "¿Cuántos títulos de liga inglesa ha ganado el Leeds United?",
+      "options": [
+        "Uno",
+        "Dos",
+        "Tres",
+        "Cuatro"
+      ],
+      "answer": 2,
+      "fact": "El Leeds ganó la First Division en 1968-69 y 1973-74 con Don Revie, y de nuevo en 1991-92 con Howard Wilkinson."
+    },
+    {
+      "theme": "Leyendas",
+      "level": 1,
+      "q": "¿Qué centrocampista escocés fue capitán del Leeds United durante gran parte de la etapa de Don Revie?",
+      "options": [
+        "Peter Lorimer",
+        "Billy Bremner",
+        "Norman Hunter",
+        "Jack Charlton"
+      ],
+      "answer": 1,
+      "fact": "Billy Bremner fue capitán del Leeds desde mediados de los años sesenta y es segundo en la lista de partidos del club, con 772."
+    },
+    {
+      "theme": "Rivalidad",
+      "level": 1,
+      "q": "¿Qué club de West Yorkshire es un rival local tradicional del Leeds United?",
+      "options": [
+        "Barnsley",
+        "York City",
+        "Hull City",
+        "Huddersfield Town"
+      ],
+      "answer": 3,
+      "fact": "El Leeds comparte rivalidad local con el Huddersfield Town y el Bradford City, aunque su mayor rival a nivel general es el Manchester United."
+    },
+    {
+      "theme": "Estadio y afición",
+      "level": 1,
+      "q": "¿En qué zona de Leeds está Elland Road?",
+      "options": [
+        "Beeston",
+        "Headingley",
+        "Chapel Allerton",
+        "Roundhay"
+      ],
+      "answer": 0,
+      "fact": "Elland Road está en Beeston, al suroeste del centro de Leeds, y es la casa del club desde 1919."
+    },
+    {
+      "theme": "Glorias coperas y Europa",
+      "level": 2,
+      "q": "¿A qué club derrotó el Leeds United en la final de la FA Cup de 1972?",
+      "options": [
+        "Liverpool",
+        "Chelsea",
+        "Arsenal",
+        "Tottenham Hotspur"
+      ],
+      "answer": 2,
+      "fact": "El Leeds venció 1-0 al Arsenal en Wembley en 1972 gracias al gol de Allan Clarke, su único título de FA Cup."
+    },
+    {
+      "theme": "Leyendas",
+      "level": 2,
+      "q": "¿Qué centrocampista irlandés fichó el Leeds United del Manchester United en 1963?",
+      "options": [
+        "Billy Bremner",
+        "Johnny Giles",
+        "Eddie Gray",
+        "Peter Lorimer"
+      ],
+      "answer": 1,
+      "fact": "El Leeds fichó a Johnny Giles del Manchester United en 1963, y se convirtió en un creador de juego clave del gran equipo de Don Revie."
+    },
+    {
+      "theme": "Leyendas",
+      "level": 2,
+      "q": "¿Qué entrenador llevó al Leeds United a la final de la Copa de Europa de 1975?",
+      "options": [
+        "Brian Clough",
+        "Don Revie",
+        "Terry Venables",
+        "Jimmy Armfield"
+      ],
+      "answer": 3,
+      "fact": "Jimmy Armfield sustituyó a Brian Clough en octubre de 1974 y llevó al Leeds a la final de la Copa de Europa de 1975, donde perdió contra el Bayern de Múnich."
+    },
+    {
+      "theme": "Entrenadores",
+      "level": 2,
+      "q": "¿Cuántos días pasó Brian Clough como entrenador del Leeds United en 1974?",
+      "options": [
+        "44",
+        "24",
+        "64",
+        "144"
+      ],
+      "answer": 0,
+      "fact": "Brian Clough sustituyó a Don Revie en el verano de 1974, pero solo duró 44 días antes de que el Leeds nombrara a Jimmy Armfield."
+    },
+    {
+      "theme": "Leyendas",
+      "level": 2,
+      "q": "¿Quién fue el capitán del Leeds United en el título de First Division de 1991-92?",
+      "options": [
+        "Gary McAllister",
+        "Gary Speed",
+        "Gordon Strachan",
+        "David Batty"
+      ],
+      "answer": 2,
+      "fact": "Gordon Strachan, fichado del Manchester United en 1989, fue el capitán del equipo campeón de Howard Wilkinson en 1991-92."
+    },
+    {
+      "theme": "Leyendas",
+      "level": 2,
+      "q": "¿Qué extremo del Leeds United ganó el premio al Jugador Joven del Año de la PFA en 1999-2000?",
+      "options": [
+        "Alan Smith",
+        "Harry Kewell",
+        "Robbie Keane",
+        "Lee Bowyer"
+      ],
+      "answer": 1,
+      "fact": "El extremo australiano Harry Kewell ganó el premio al Jugador Joven del Año de la PFA tras una gran temporada 1999-2000 con el Leeds."
+    },
+    {
+      "theme": "Fichajes",
+      "level": 2,
+      "q": "¿A qué club fichó el Leeds United a Rio Ferdinand en 2000?",
+      "options": [
+        "Chelsea",
+        "Tottenham Hotspur",
+        "Arsenal",
+        "West Ham United"
+      ],
+      "answer": 3,
+      "fact": "El Leeds fichó a Rio Ferdinand del West Ham United en noviembre de 2000 por unos 18 millones de libras, y lo vendió al Manchester United en 2002."
+    },
+    {
+      "theme": "Glorias coperas y Europa",
+      "level": 2,
+      "q": "¿A qué club español derrotó el Leeds United en los cuartos de final de la Champions League 2000-01?",
+      "options": [
+        "Deportivo de La Coruña",
+        "Real Madrid",
+        "Barcelona",
+        "Valencia"
+      ],
+      "answer": 0,
+      "fact": "El Leeds eliminó al Deportivo de La Coruña por 3-2 en el global en los cuartos de final de 2001, con un 3-0 en Elland Road, antes de caer ante el Valencia en semifinales."
+    },
+    {
+      "theme": "Era moderna",
+      "level": 2,
+      "q": "¿Quién era el entrenador del Leeds United cuando descendió de la Premier League en 2004?",
+      "options": [
+        "Kevin Blackwell",
+        "David O'Leary",
+        "Eddie Gray",
+        "Terry Venables"
+      ],
+      "answer": 2,
+      "fact": "Eddie Gray se hizo cargo del equipo en noviembre de 2003 y no pudo evitar que el Leeds abandonase la Premier League al final de la temporada 2003-04."
+    },
+    {
+      "theme": "Récords y orígenes",
+      "level": 2,
+      "q": "¿Cuántos puntos le restaron al Leeds United al inicio de la temporada 2007-08 en League One?",
+      "options": [
+        "5",
+        "15",
+        "10",
+        "20"
+      ],
+      "answer": 1,
+      "fact": "El Leeds comenzó la temporada 2007-08 en League One con 15 puntos menos después de que el club entrase en administración concursal."
+    },
+    {
+      "theme": "Era moderna",
+      "level": 2,
+      "q": "¿Qué entrenador llevó al Leeds United de vuelta a la Championship en 2010?",
+      "options": [
+        "Gary McAllister",
+        "Neil Warnock",
+        "Brian McDermott",
+        "Simon Grayson"
+      ],
+      "answer": 3,
+      "fact": "El Leeds de Simon Grayson venció 2-1 al Bristol Rovers en Elland Road en la última jornada de 2009-10 y logró el ascenso desde League One."
+    },
+    {
+      "theme": "Era moderna",
+      "level": 2,
+      "q": "¿Qué club derrotó al Leeds United en la final del play-off de la Championship de 2024?",
+      "options": [
+        "Southampton",
+        "Leicester City",
+        "Ipswich Town",
+        "Norwich City"
+      ],
+      "answer": 0,
+      "fact": "El Southampton venció 1-0 al Leeds en Wembley en la final del play-off de la Championship de 2024 y negó al equipo de Daniel Farke el regreso inmediato a la Premier League."
+    },
+    {
+      "theme": "Récords y orígenes",
+      "level": 3,
+      "q": "¿A qué club noruego derrotó el Leeds United por 10-0 en Elland Road en la Copa de Ferias 1969-70?",
+      "options": [
+        "Rosenborg",
+        "Brann",
+        "Lyn Oslo",
+        "Vålerenga"
+      ],
+      "answer": 2,
+      "fact": "El Leeds venció 10-0 al Lyn Oslo en la Copa de Ferias en septiembre de 1969, el mayor margen de victoria de su historia."
+    },
+    {
+      "theme": "Glorias coperas y Europa",
+      "level": 3,
+      "q": "¿Qué club derrotó al Leeds United por 3-0 en la final de la League Cup de 1996?",
+      "options": [
+        "Liverpool",
+        "Aston Villa",
+        "Manchester United",
+        "Tottenham Hotspur"
+      ],
+      "answer": 1,
+      "fact": "El Aston Villa venció 3-0 al Leeds en Wembley en la final de la League Cup de 1996."
+    },
+    {
+      "theme": "Leyendas",
+      "level": 3,
+      "q": "¿Qué delantero del Leeds United marcó cuatro goles en la victoria por 4-3 sobre el Liverpool en noviembre de 2000?",
+      "options": [
+        "Robbie Fowler",
+        "Harry Kewell",
+        "Alan Smith",
+        "Mark Viduka"
+      ],
+      "answer": 3,
+      "fact": "Mark Viduka marcó los cuatro goles del Leeds en la victoria por 4-3 sobre el Liverpool en la Premier League en Elland Road el 4 de noviembre de 2000."
+    },
+    {
+      "theme": "Era moderna",
+      "level": 3,
+      "q": "¿Quién era el presidente del Leeds United durante el gran gasto que llevó al club a la crisis financiera de principios de los 2000?",
+      "options": [
+        "Peter Ridsdale",
+        "Ken Bates",
+        "Leslie Silver",
+        "Massimo Cellino"
+      ],
+      "answer": 0,
+      "fact": "Peter Ridsdale fue presidente de 1997 a 2003, un periodo de fuertes inversiones en jugadores y de un fallido proyecto de nuevo estadio."
+    },
+    {
+      "theme": "Fichajes",
+      "level": 3,
+      "q": "¿A qué club francés fichó el Leeds United a Eric Cantona en 1992?",
+      "options": [
+        "Marsella",
+        "Burdeos",
+        "Nîmes",
+        "Auxerre"
+      ],
+      "answer": 2,
+      "fact": "El Leeds fichó a Eric Cantona del Nîmes en 1992 y lo vendió al Manchester United en noviembre del mismo año."
+    },
+    {
+      "theme": "Glorias coperas y Europa",
+      "level": 3,
+      "q": "¿Qué club eliminó al Leeds United en las semifinales de la Copa de Europa 1969-70?",
+      "options": [
+        "Rangers",
+        "Celtic",
+        "Ajax",
+        "Feyenoord"
+      ],
+      "answer": 1,
+      "fact": "El Celtic derrotó al Leeds en las semifinales de la Copa de Europa 1969-70 y puso fin a la primera participación europea del club en la máxima competición."
+    },
+    {
+      "theme": "Glorias coperas y Europa",
+      "level": 3,
+      "q": "¿Qué club derrotó al Leeds United en el desempate de la final de la FA Cup de 1970?",
+      "options": [
+        "Arsenal",
+        "Liverpool",
+        "West Ham United",
+        "Chelsea"
+      ],
+      "answer": 3,
+      "fact": "La final de la FA Cup de 1970 terminó 2-2 en Wembley, y el Chelsea ganó el desempate por 2-1 en Old Trafford."
+    },
+    {
+      "theme": "Fichajes",
+      "level": 3,
+      "q": "¿A qué club vendió el Leeds United a Alan Smith tras el descenso de 2004?",
+      "options": [
+        "Manchester United",
+        "Liverpool",
+        "Newcastle United",
+        "Aston Villa"
+      ],
+      "answer": 0,
+      "fact": "Alan Smith se incorporó al Manchester United en mayo de 2004, poco después del descenso del Leeds de la Premier League."
+    },
+    {
+      "theme": "Era moderna",
+      "level": 3,
+      "q": "¿Cuántos goles marcó Patrick Bamford en la Premier League 2020-21?",
+      "options": [
+        "11",
+        "14",
+        "17",
+        "20"
+      ],
+      "answer": 2,
+      "fact": "Patrick Bamford marcó 17 goles en la Premier League 2020-21, su mejor temporada con el Leeds."
+    },
+    {
+      "theme": "Fichajes",
+      "level": 3,
+      "q": "¿A qué club sudafricano fichó el Leeds United a Lucas Radebe en 1994?",
+      "options": [
+        "Orlando Pirates",
+        "Kaizer Chiefs",
+        "Mamelodi Sundowns",
+        "Ajax Cape Town"
+      ],
+      "answer": 1,
+      "fact": "Lucas Radebe llegó al Leeds procedente de los Kaizer Chiefs en 1994 y pasó 11 años en Elland Road, muchos de ellos como capitán."
+    }
+  ]
+}
