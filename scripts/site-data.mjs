@@ -1622,7 +1622,7 @@ export const quizzes = [
       { value: "2002", label: "Founded" },
     ],
     imageAlt:
-      "Retro poster of a football and a blue-and-yellow scarf in front of AFC Wimbledon's modern Plough Lane stadium at dusk, with the Wimbledon Common windmill and London brick houses on the skyline",
+      "Retro poster of a football and a blue-and-yellow scarf on the pitch at AFC Wimbledon's Plough Lane, with the low white-roofed stand, blue-and-yellow seats, the tall brick apartment blocks behind and a floodlight mast at dusk",
     colors: {
       primary: "#1d3fbf",
       deep: "#0a1740",
