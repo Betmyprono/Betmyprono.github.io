@@ -1719,7 +1719,7 @@ export const quizzes = [
       { value: "1899", label: "Founded" },
     ],
     imageAlt:
-      "Retro poster of a round football and a blue-and-red scarf in front of a floodlit Camp Nou-style bowl, with the Sagrada Família towers and a hilltop palace on the Barcelona skyline",
+      "Retro poster of a football and a blue-and-red scarf on the pitch in front of Camp Nou at night, its three tiers lit pink and blue under a sweeping white roof, with the Sagrada Família towers on the Barcelona skyline",
     colors: {
       primary: "#c81e3a",
       deep: "#0c1b4a",
