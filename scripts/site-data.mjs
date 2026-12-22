@@ -1656,7 +1656,7 @@ export const quizzes = [
       { value: "1887", label: "Founded" },
     ],
     imageAlt:
-      "Retro poster of a football and a red-and-white scarf on the pitch at Barnsley's Oakwell, in front of the West Stand with its red seats spelling BARNSLEY F.C. in white, a red roof and a lattice floodlight pylon",
+      "Retro aerial poster of Barnsley's Oakwell ground with all four stands around the pitch: the red West Stand with BARNSLEY FC in white seats, the pale-roofed stand, the two older stands, floodlight pylons, green hills, a football and a red-and-white scarf in the foreground",
     colors: {
       primary: "#d81e2c",
       deep: "#24060a",
