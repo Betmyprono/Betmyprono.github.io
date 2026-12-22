@@ -6,6 +6,7 @@
   "use strict";
 
   const LANG = document.documentElement.lang === "es" ? "es" : "en";
+  const API_BASE = String(window.TL_API_BASE || "").replace(/\/$/, "");
   const L = (en, es) => (LANG === "es" ? es : en);
 
   const $ = (selector, root = document) => root.querySelector(selector);
@@ -214,7 +215,7 @@
 
   async function postJson(path, body) {
     try {
-      const response = await fetch(path, {
+      const response = await fetch(API_BASE + path, {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify(body || {}),
@@ -360,7 +361,7 @@
     if (!session.active) return;
     const params = new URLSearchParams(creds());
     try {
-      const response = await fetch(`/api/room/state?${params.toString()}`, { cache: "no-store" });
+      const response = await fetch(`${API_BASE}/api/room/state?${params.toString()}`, { cache: "no-store" });
       let data = null;
       try {
         data = await response.json();
@@ -834,7 +835,7 @@
     if (!session.active) return;
     const payload = creds();
     try {
-      await fetch("/api/room/leave", {
+      await fetch(`${API_BASE}/api/room/leave`, {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify(payload),
@@ -979,7 +980,7 @@
     if (!saved) return false;
     const params = new URLSearchParams({ code: saved.roomCode, playerId: saved.playerId, token: saved.token, lang: LANG });
     try {
-      const response = await fetch(`/api/room/state?${params.toString()}`, { cache: "no-store" });
+      const response = await fetch(`${API_BASE}/api/room/state?${params.toString()}`, { cache: "no-store" });
       const data = await response.json();
       if (!response.ok || !data || !data.ok || !data.view) {
         clearStoredSession();

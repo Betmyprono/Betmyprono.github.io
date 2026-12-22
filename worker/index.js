@@ -13,6 +13,32 @@ const loadBankFromAssets = (request, env) => async (quizId, lang = "en") => {
   return response.json();
 };
 
+// Static site on GitHub Pages calls this Worker from another origin.
+const ALLOWED_ORIGINS = [
+  "https://betmyprono.github.io",
+  "https://www.betmyprono.github.io",
+];
+
+const corsHeaders = (request) => {
+  const origin = request.headers.get("Origin");
+  if (!origin || !ALLOWED_ORIGINS.includes(origin)) return {};
+  return {
+    "Access-Control-Allow-Origin": origin,
+    "Access-Control-Allow-Methods": "GET, POST, OPTIONS",
+    "Access-Control-Allow-Headers": "Content-Type",
+    "Access-Control-Max-Age": "86400",
+    Vary: "Origin",
+  };
+};
+
+const withCors = (response, request) => {
+  const headers = Object.entries(corsHeaders(request));
+  if (!headers.length) return response;
+  const out = new Response(response.body, response);
+  for (const [name, value] of headers) out.headers.set(name, value);
+  return out;
+};
+
 const analyticsJson = (data, status = 200) =>
   Response.json(data, { status, headers: { "Cache-Control": "no-store" } });
 
@@ -38,10 +64,7 @@ const quizExistsFromAssets = (request, env) => async (slug) => {
 };
 
 // Freebuff Sites supplies the ASSETS binding for the built website.
-export default {
-  async fetch(request, env) {
-    const url = new URL(request.url);
-
+async function route(request, env, url) {
     if (url.pathname.startsWith("/api/room/")) {
       let body = {};
       if (request.method === "POST") {
@@ -91,5 +114,15 @@ export default {
     }
 
     return env.ASSETS.fetch(request);
+}
+
+export default {
+  async fetch(request, env) {
+    const url = new URL(request.url);
+    if (request.method === "OPTIONS") {
+      return new Response(null, { status: 204, headers: corsHeaders(request) });
+    }
+    const response = await route(request, env, url);
+    return withCors(response, request);
   },
 };

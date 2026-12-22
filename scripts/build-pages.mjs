@@ -39,6 +39,8 @@ const instagramIcon = `<svg class="btn__icon" viewBox="0 0 24 24" width="18" hei
 const flagEs = `<svg class="lang-switch__flag" viewBox="0 0 24 16" aria-hidden="true" focusable="false"><rect width="24" height="16" fill="#aa151b"/><rect y="4" width="24" height="8" fill="#f1bf00"/><path d="M6.4 5.3h2.2v5.4H6.4z" fill="#aa151b"/><path d="M4.5 6.3h6v1.5h-6zM4.5 8.2h6v1.5h-6z" fill="#aa151b"/></svg>`;
 const flagEn = `<svg class="lang-switch__flag" viewBox="0 0 24 16" aria-hidden="true" focusable="false"><rect width="24" height="16" fill="#fff"/><path d="M10 0h4v16h-4zM0 6h24v4H0z" fill="#ce1124"/></svg>`;
 
+const apiBaseScript = () => `  <script>window.TL_API_BASE=${JSON.stringify(site.apiBase || "")};</script>\n`;
+
 const themeVars = (colors) =>
   `--theme-primary:${colors.primary};--theme-deep:${colors.deep};--theme-accent:${colors.accent};--theme-hi:${colors.hi};--theme-on:${colors.on}`;
 
@@ -669,7 +671,7 @@ function buildHub(lang) {
   <link rel="preload" href="/assets/fonts/outfit-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/assets/css/base.css">
   <link rel="stylesheet" href="/assets/css/hub.css">
-  <script src="/assets/js/hub.js" defer></script>
+  ${apiBaseScript()}<script src="/assets/js/hub.js" defer></script>
   <script src="/assets/js/visits.js" defer></script>
 </head>
 <body data-view="hub"${langAttr(lang)}>${bgMarkup("1966")}
@@ -869,7 +871,7 @@ function buildQuizPage(lang, baseMeta) {
   <link rel="preload" href="/assets/img/quizzes/${meta.slug}.jpg" as="image">
   <link rel="stylesheet" href="/assets/css/base.css">
   <link rel="stylesheet" href="/assets/css/quiz.css">
-  <script src="/assets/js/quiz.js" defer></script>
+  ${apiBaseScript()}<script src="/assets/js/quiz.js" defer></script>
   <script src="/assets/js/online.js" defer></script>
   <script src="/assets/js/visits.js" defer></script>
 </head>
@@ -1220,7 +1222,7 @@ function buildAnalyticsPage() {
     <p class="footer__hand"><a href="/">Retour à l’accueil</a></p>
   </footer>
   <script type="application/json" id="an-quizzes">${json}</script>
-  <script src="/assets/js/analytics.js" defer></script>
+  ${apiBaseScript()}<script src="/assets/js/analytics.js" defer></script>
 </body>
 </html>
 `;

@@ -4,6 +4,7 @@
 (function () {
   "use strict";
 
+  var API_BASE = String(window.TL_API_BASE || "").replace(/\/$/, "");
   var rowsEl = document.querySelector("[data-analytics-rows]");
   if (!rowsEl) return;
   var updatedEl = document.querySelector("[data-analytics-updated]");
@@ -140,7 +141,7 @@
   }
 
   function load() {
-    fetch("/api/analytics/quizzes", { cache: "no-store" })
+    fetch(API_BASE + "/api/analytics/quizzes", { cache: "no-store" })
       .then(function (response) {
         if (!response.ok) throw new Error("http");
         return response.json();

@@ -6,6 +6,7 @@
 (function () {
   "use strict";
 
+  var API_BASE = String(window.TL_API_BASE || "").replace(/\/$/, "");
   var PING_MS = 90000;
   var STORAGE_KEY = "tlq_visitor_id";
   var ID_PATTERN = /^[A-Za-z0-9_-]{8,64}$/;
@@ -85,7 +86,7 @@
       payload.quizId = pendingView;
       payload.view = true;
     }
-    fetch("/api/visits/ping", {
+    fetch(API_BASE + "/api/visits/ping", {
       method: "POST",
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify(payload),

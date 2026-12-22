@@ -7,7 +7,9 @@ export const site = {
   tagline: "The England football quiz",
   description:
     "Seventy-one fan-made football quizzes: England, twenty Premier League clubs, twenty-four Championship clubs, three amateur clubs and twenty-three European giants from seven countries. 3734 questions, four formats and four ways to play.",
-  url: "https://football-quizz-threelions.freebuff.site",
+  url: "https://betmyprono.github.io",
+  // The Cloudflare Worker on Freebuff serves rooms, visits and analytics.
+  apiBase: "https://football-quizz-threelions.freebuff.site",
 };
 
 export const categories = [
