@@ -13,15 +13,20 @@ const loadBankFromAssets = (request, env) => async (quizId, lang = "en") => {
   return response.json();
 };
 
-// Static site on GitHub Pages calls this Worker from another origin.
+// Static site on GitHub Pages / Netlify calls this Worker from another origin.
 const ALLOWED_ORIGINS = [
   "https://betmyprono.github.io",
   "https://www.betmyprono.github.io",
 ];
+// Any Netlify site (https://<name>.netlify.app), for test deployments.
+const NETLIFY_ORIGIN = /^https:\/\/[a-z0-9](?:[a-z0-9-]{0,61}[a-z0-9])?\.netlify\.app$/;
+
+const isAllowedOrigin = (origin) =>
+  ALLOWED_ORIGINS.includes(origin) || NETLIFY_ORIGIN.test(origin);
 
 const corsHeaders = (request) => {
   const origin = request.headers.get("Origin");
-  if (!origin || !ALLOWED_ORIGINS.includes(origin)) return {};
+  if (!origin || !isAllowedOrigin(origin)) return {};
   return {
     "Access-Control-Allow-Origin": origin,
     "Access-Control-Allow-Methods": "GET, POST, OPTIONS",
