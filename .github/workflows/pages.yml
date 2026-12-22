@@ -26,6 +26,8 @@ jobs:
         run: npm install --no-audit --no-fund
       - name: Build site
         run: npm run build
+      - name: Disable Jekyll processing
+        run: touch dist/.nojekyll
       - uses: actions/configure-pages@v5
         with:
           enablement: true
