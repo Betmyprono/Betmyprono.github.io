@@ -12,7 +12,8 @@
 
 const VISITOR_RE = /^[A-Za-z0-9_-]{8,64}$/;
 const QUIZ_RE = /^[a-z0-9-]{2,40}$/;
-const LIVE_WINDOW_MS = 5 * 60 * 1000;
+// Le client envoie un ping toutes les 5 minutes : la fenêtre couvre un ping manqué.
+const LIVE_WINDOW_MS = 7 * 60 * 1000;
 const LIVE_MAX_ENTRIES = 4000;
 
 const dayFormat = new Intl.DateTimeFormat("en-CA", {

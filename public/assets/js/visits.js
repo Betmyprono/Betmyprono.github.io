@@ -7,7 +7,8 @@
   "use strict";
 
   var API_BASE = String(window.TL_API_BASE || "").replace(/\/$/, "");
-  var PING_MS = 90000;
+  var PING_MS = 300000; /* un ping toutes les 5 minutes */
+  var MIN_GAP_MS = 120000; /* pas de ping si le dernier date de moins de 2 minutes */
   var STORAGE_KEY = "tlq_visitor_id";
   var ID_PATTERN = /^[A-Za-z0-9_-]{8,64}$/;
 
@@ -48,6 +49,7 @@
   var pendingView = quizId || null;
   var busy = false;
   var stopped = false;
+  var lastPingAt = 0;
 
   /* L'appli installée (PWA) s'ouvre en mode standalone, ou signale son
    * installation par l'événement appinstalled. Dans les deux cas on envoie
@@ -80,6 +82,7 @@
   function ping() {
     if (stopped || busy || document.hidden) return;
     busy = true;
+    lastPingAt = Date.now();
     var payload = { visitorId: visitorId };
     if (isApp) payload.app = true;
     if (pendingView) {
@@ -127,7 +130,7 @@
   schedule();
   scheduleMidnight();
   document.addEventListener("visibilitychange", function () {
-    if (!document.hidden) ping();
+    if (!document.hidden && Date.now() - lastPingAt >= MIN_GAP_MS) ping();
   });
   window.addEventListener("appinstalled", function () {
     isApp = true;
