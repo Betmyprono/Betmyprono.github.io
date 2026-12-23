@@ -1282,7 +1282,7 @@ export const quizzes = [
       { value: "6", label: "FA Cups" },
     ],
     imageAlt:
-      "Retro poster of a football and blue-and-white scarf in front of a floodlit stadium with a cathedral and Lancashire mill chimneys",
+      "Retro aerial poster of Ewood Park among trees and red-brick terraced houses, with a smiling red Lancashire rose mascot lifting a silver trophy beside a row of six golden FA Cups, clean white ROVERS seat lettering, rose crests on the orange-brick towers, a twin-spired cathedral, a brick cotton mill with tall chimneys and green hills, with a football and blue-and-white scarves in the foreground",
     colors: {
       primary: "#1b4bb5",
       deep: "#07173a",
