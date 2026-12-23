@@ -48,7 +48,7 @@
     minute: "2-digit"
   });
   var sortButtons = Array.prototype.slice.call(document.querySelectorAll("[data-analytics-sort]"));
-  var state = { known: [], quizzes: [], sort: "total", loaded: false, retryTimer: null, retryDelay: 5000 };
+  var state = { known: [], quizzes: [], sort: "total", loaded: false, retryTimer: null, retryDelay: 5000, failures: 0 };
   var REQUEST_TIMEOUT_MS = 20000;
   var REFRESH_MS = 60000;
 
@@ -251,6 +251,7 @@
         if (!data || data.ok !== true || !Array.isArray(data.quizzes)) throw new Error("data");
         state.quizzes = mergeQuizzes(data.quizzes);
         state.loaded = true;
+        state.failures = 0;
         state.retryDelay = 5000;
         if (state.retryTimer) {
           window.clearTimeout(state.retryTimer);
@@ -278,6 +279,13 @@
         }
       })
       .catch(function () {
+        // A single network hiccup or cold API start must not show the error:
+        // retry quietly twice before telling the visitor.
+        state.failures += 1;
+        if (state.failures <= 2) {
+          scheduleRetry(1500 * state.failures);
+          return;
+        }
         var retrySeconds = Math.round(state.retryDelay / 1000);
         if (updatedEl) {
           updatedEl.textContent =
@@ -299,9 +307,21 @@
     });
   });
 
+  function loadNow() {
+    if (state.retryTimer) {
+      window.clearTimeout(state.retryTimer);
+      state.retryTimer = null;
+    }
+    load();
+  }
+
   setSort("total");
   load();
   window.setInterval(function () {
     if (!state.retryTimer) load();
   }, REFRESH_MS);
+  window.addEventListener("online", loadNow);
+  document.addEventListener("visibilitychange", function () {
+    if (!document.hidden) loadNow();
+  });
 })();

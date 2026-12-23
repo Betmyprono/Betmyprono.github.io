@@ -102,8 +102,23 @@ const SCHEMA = [
 export function createD1Store(db) {
   let schema = null;
   const runSchema = async () => {
+    // One failing statement (new table, concurrent DDL, ...) must not block the
+    // older tables that the visit counter already uses.
     for (const sql of SCHEMA) {
-      await db.prepare(sql).run();
+      try {
+        await db.prepare(sql).run();
+      } catch (error) {
+        // Ignored: the queries that need this table fall back below.
+      }
+    }
+  };
+  // Extra stats (source, language) are optional: a query error must not hide
+  // the main quiz statistics.
+  const safeAll = async (sql, ...args) => {
+    try {
+      return (await db.prepare(sql).bind(...args).all()).results ?? [];
+    } catch (error) {
+      return [];
     }
   };
   const ready = () => {
@@ -249,11 +264,10 @@ export function createD1Store(db) {
         .first();
       const totalDistinct = await db.prepare("SELECT COUNT(DISTINCT visitor) AS n FROM quiz_seen").first();
       const installsRow = await db.prepare("SELECT COUNT(*) AS n FROM app_installs").first();
-      const sourceDaily = (await db.prepare("SELECT source, visitors FROM source_daily WHERE day = ?").bind(day).all()).results ?? [];
-      const sourceTotals =
-        (await db.prepare("SELECT source, COUNT(*) AS visitors FROM source_visitors GROUP BY source").all()).results ?? [];
-      const langDaily = (await db.prepare("SELECT lang, views, visitors FROM lang_daily WHERE day = ?").bind(day).all()).results ?? [];
-      const langTotals = (await db.prepare("SELECT lang, views, visitors FROM lang_totals").all()).results ?? [];
+      const sourceDaily = await safeAll("SELECT source, visitors FROM source_daily WHERE day = ?", day);
+      const sourceTotals = await safeAll("SELECT source, COUNT(*) AS visitors FROM source_visitors GROUP BY source");
+      const langDaily = await safeAll("SELECT lang, views, visitors FROM lang_daily WHERE day = ?", day);
+      const langTotals = await safeAll("SELECT lang, views, visitors FROM lang_totals");
 
       const byQuiz = new Map();
       const ensure = (id) => {

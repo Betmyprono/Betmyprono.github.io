@@ -1267,7 +1267,7 @@ function buildAnalyticsPage() {
     <p class="footer__hand"><a href="/">Retour à l’accueil</a></p>
   </footer>
   <script type="application/json" id="an-quizzes">${json}</script>
-  ${apiBaseScript()}<script src="/assets/js/analytics.js" defer></script>
+  ${apiBaseScript()}<script src="/assets/js/analytics.js?v=2" defer></script>
 </body>
 </html>
 `;
