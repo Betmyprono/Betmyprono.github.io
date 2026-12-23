@@ -874,7 +874,7 @@ export const quizzes = [
       { value: "2006", label: "UEFA Cup final" },
     ],
     imageAlt:
-      "Retro poster of a football and red-and-white scarf in front of a floodlit stadium with the Transporter Bridge and Teesside chimneys",
+      "Retro poster of an aerial view of the Riverside Stadium in Middlesbrough with its red seats, white steel roofs and red lion roundels, the Transporter Bridge over the River Tees, Roseberry Topping and factories, with a football and a red-and-white scarf in the foreground",
     colors: {
       primary: "#e32636",
       deep: "#2a0709",
