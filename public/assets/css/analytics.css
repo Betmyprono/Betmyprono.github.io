@@ -600,23 +600,36 @@ img {
 
 @media (min-width: 721px) {
   .analytics__table--compact th {
-    padding: 12px 10px;
+    padding: 12px 8px;
     white-space: normal;
     vertical-align: bottom;
   }
 
   .analytics__table--compact td {
-    padding: 12px 10px;
+    padding: 12px 8px;
   }
 
   .analytics__table--compact th:first-child,
   .analytics__table--compact td:first-child {
-    padding-left: 22px;
+    padding-left: 18px;
   }
 
   .analytics__table--compact th:last-child,
   .analytics__table--compact td:last-child {
-    padding-right: 22px;
+    padding-right: 18px;
+  }
+}
+
+/* On tablets the quiz table headers wrap so the table fits without scrolling. */
+@media (min-width: 721px) and (max-width: 1100px) {
+  .analytics__table th {
+    padding: 12px 10px;
+    white-space: normal;
+    vertical-align: bottom;
+  }
+
+  .analytics__table td {
+    padding: 12px 10px;
   }
 }
 
