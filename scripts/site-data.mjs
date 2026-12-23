@@ -568,7 +568,7 @@ export const quizzes = [
       { value: "2022", label: "Championship title" },
     ],
     imageAlt:
-      "Retro poster of a football and white-and-black scarf in front of a riverside cottage stadium with a stone bridge on the Thames",
+      "Retro aerial poster of Fulham's Craven Cottage beside the Thames, with its four stands: the stand whose dark seats spell FULHAM in white, the white-roofed stand by the river, the old red-brick stand, the small gabled cottage, floodlight pylons, a football and a black-and-white scarf in the foreground",
     colors: {
       primary: "#f3efe4",
       deep: "#15161c",
