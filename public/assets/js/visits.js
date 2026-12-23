@@ -44,8 +44,52 @@
     hourCycle: "h23"
   });
   var visitorId = getVisitorId();
-  var quizId = document.body && document.body.dataset ? String(document.body.dataset.quiz || "") : "";
+  var bodyData = document.body && document.body.dataset ? document.body.dataset : {};
+  var quizId = String(bodyData.quiz || "");
   if (!/^[a-z0-9-]{2,40}$/.test(quizId)) quizId = "";
+
+  /* Langue de la page : "es" pour /es/, sinon "en". */
+  var pageLang = bodyData.lang === "es" || /^es/i.test(String(document.documentElement.lang || "")) ? "es" : "en";
+
+  /* Origine de la visite : catégorie grossière tirée du référent ou de
+   * utm_source. Aucune URL complète n'est envoyée, seulement un mot. */
+  function detectSource() {
+    var ref = "";
+    try {
+      if (document.referrer) ref = new URL(document.referrer).hostname.toLowerCase();
+    } catch (error) {
+      ref = "";
+    }
+    var host = String(window.location.hostname || "").toLowerCase();
+    if (ref && (ref === host || ref.slice(-host.length - 1) === "." + host)) ref = "";
+    var utm = "";
+    try {
+      var params = new URLSearchParams(window.location.search);
+      utm = String(params.get("utm_source") || "").toLowerCase().replace(/[^a-z0-9]+/g, "");
+    } catch (error) {
+      utm = "";
+    }
+    var key = utm || ref;
+    if (!key) return "direct";
+    if (key.indexOf("google") !== -1) return "google";
+    if (key.indexOf("bing") !== -1) return "bing";
+    if (key.indexOf("duckduckgo") !== -1 || key === "ddg") return "duckduckgo";
+    if (/(yahoo|ecosia|qwant|startpage|brave|yandex|baidu|search)/.test(key)) return "search";
+    if (key.indexOf("instagram") !== -1 || key === "ig") return "instagram";
+    if (key.indexOf("facebook") !== -1 || key === "fb" || key.indexOf("fb.me") !== -1) return "facebook";
+    if (key.indexOf("twitter") !== -1 || key === "x" || key.indexOf("t.co") !== -1 || /\.x\.com$/.test(key)) return "x";
+    if (key.indexOf("tiktok") !== -1) return "tiktok";
+    if (key.indexOf("youtube") !== -1 || key === "yt" || key.indexOf("youtu.be") !== -1) return "youtube";
+    if (key.indexOf("reddit") !== -1) return "reddit";
+    if (key.indexOf("linkedin") !== -1) return "linkedin";
+    if (key.indexOf("whatsapp") !== -1 || key === "wa") return "whatsapp";
+    if (key.indexOf("telegram") !== -1 || key === "tg") return "telegram";
+    if (key.indexOf("pinterest") !== -1) return "pinterest";
+    if (key.indexOf("snapchat") !== -1) return "snapchat";
+    if (key.indexOf("threads") !== -1) return "threads";
+    return "other";
+  }
+  var visitSource = detectSource();
   var pendingView = quizId || null;
   var busy = false;
   var stopped = false;
@@ -83,7 +127,7 @@
     if (stopped || busy || document.hidden) return;
     busy = true;
     lastPingAt = Date.now();
-    var payload = { visitorId: visitorId };
+    var payload = { visitorId: visitorId, lang: pageLang, source: visitSource };
     if (isApp) payload.app = true;
     if (pendingView) {
       payload.quizId = pendingView;

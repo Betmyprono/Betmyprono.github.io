@@ -1115,7 +1115,7 @@ function buildAnalyticsPage() {
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Analytics — ${esc(site.name)}</title>
   <meta name="robots" content="noindex, nofollow">
-  <meta name="description" content="Statistiques de visites par quiz : visites, visiteurs uniques et dernière visite.">
+  <meta name="description" content="Statistiques de visites par quiz : visites, visiteurs uniques, origine des visites et langue des quiz.">
   <meta name="theme-color" content="#060b17">
   <link rel="icon" type="image/png" sizes="32x32" href="/assets/img/icons/favicon-32.png">
   <link rel="icon" type="image/png" sizes="192x192" href="/assets/img/icons/icon-192.png">
@@ -1156,7 +1156,7 @@ function buildAnalyticsPage() {
     <section class="analytics__hero" aria-labelledby="analytics-title">
       <p class="kicker">Stats du site</p>
       <h1 class="analytics__title" id="analytics-title">Analytics <span>des quiz</span></h1>
-      <p class="analytics__lead">Visites et visiteurs uniques pour chacun des ${total} quiz, aujourd’hui depuis minuit et depuis le début du comptage. Le nombre de personnes qui ont installé l’appli est aussi compté. Comptage anonyme, journée calée sur l’heure de Paris.</p>
+      <p class="analytics__lead">Visites et visiteurs uniques pour chacun des ${total} quiz, aujourd’hui depuis minuit et depuis le début du comptage. La page montre aussi l’origine des visites (accès direct, moteur de recherche, réseau social…) et la langue des quiz (anglais ou espagnol). Le nombre de personnes qui ont installé l’appli est aussi compté. Comptage anonyme, journée calée sur l’heure de Paris.</p>
       <p class="analytics__updated" data-analytics-updated>Chargement des statistiques…</p>
     </section>
 
@@ -1185,6 +1185,51 @@ function buildAnalyticsPage() {
         <span class="analytics-card__label">Appli installée</span>
         <strong data-analytics-stat="installs">—</strong>
         <span class="analytics-card__hint">personnes ayant installé l’appli ou l’ouvrant depuis leur écran d’accueil</span>
+      </article>
+    </section>
+
+    <section class="analytics__split" aria-label="Origine des visites et langue des quiz">
+      <article class="analytics__panel">
+        <div class="analytics__panel-head">
+          <h2 class="analytics__panel-title" id="analytics-sources-title">Origine des visites</h2>
+          <span class="analytics__panel-note">1re origine du jour par visiteur</span>
+        </div>
+        <div class="analytics__table-wrap">
+          <table class="analytics__table analytics__table--compact">
+            <thead>
+              <tr>
+                <th scope="col">Source</th>
+                <th scope="col">Visiteurs aujourd’hui</th>
+                <th scope="col">Visiteurs uniques</th>
+              </tr>
+            </thead>
+            <tbody data-analytics-sources>
+              <tr><td class="analytics__empty" colspan="3">Chargement des statistiques…</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </article>
+      <article class="analytics__panel">
+        <div class="analytics__panel-head">
+          <h2 class="analytics__panel-title" id="analytics-langs-title">Langue des quiz</h2>
+          <span class="analytics__panel-note">pages quiz vues</span>
+        </div>
+        <div class="analytics__table-wrap">
+          <table class="analytics__table analytics__table--compact">
+            <thead>
+              <tr>
+                <th scope="col">Langue</th>
+                <th scope="col">Visites aujourd’hui</th>
+                <th scope="col">Visiteurs aujourd’hui</th>
+                <th scope="col">Visites cumulées</th>
+                <th scope="col">Visiteurs cumulés</th>
+              </tr>
+            </thead>
+            <tbody data-analytics-languages>
+              <tr><td class="analytics__empty" colspan="5">Chargement des statistiques…</td></tr>
+            </tbody>
+          </table>
+        </div>
       </article>
     </section>
 
@@ -1218,7 +1263,7 @@ function buildAnalyticsPage() {
   </main>
 
   <footer class="footer">
-    <p>${esc(site.name)} — comptage anonyme des visites par quiz, sans donnée personnelle.</p>
+    <p>${esc(site.name)} — comptage anonyme des visites par quiz, de leur origine et de la langue, sans donnée personnelle.</p>
     <p class="footer__hand"><a href="/">Retour à l’accueil</a></p>
   </footer>
   <script type="application/json" id="an-quizzes">${json}</script>

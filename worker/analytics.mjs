@@ -4,14 +4,43 @@
 // No cookie, no IP address and no personal data are stored.
 //
 // Routes:
-//   POST /api/visits/ping            { visitorId, quizId?, view?, app? } -> { ok, live, today }
-//   GET  /api/analytics/quizzes                                     -> { ok, day, generatedAt, live, siteTodayVisitors, totals, installs, quizzes }
+//   POST /api/visits/ping            { visitorId, quizId?, view?, app?, lang?, source? } -> { ok, live, today }
+//   GET  /api/analytics/quizzes                                     -> { ok, day, generatedAt, live, siteTodayVisitors, totals, installs, quizzes, sources, languages }
 //
 // App installs: a visitor who installs the PWA (appinstalled event) or opens
 // the site in standalone mode is counted once in app_installs (anonymous id).
+//
+// Visit source: the browser sends a coarse source token (direct, google,
+// instagram, ...) with its pings. The first source seen for a visitor each day
+// is kept in source_daily and source_visitors. No referrer URL is stored.
+// Quiz language: a quiz page view also carries lang (en or es), counted per
+// day and since the start in lang_daily / lang_totals.
 
 const VISITOR_RE = /^[A-Za-z0-9_-]{8,64}$/;
 const QUIZ_RE = /^[a-z0-9-]{2,40}$/;
+const LANG_RE = /^(en|es)$/;
+const SOURCE_LIST = [
+  "direct",
+  "google",
+  "bing",
+  "duckduckgo",
+  "search",
+  "instagram",
+  "facebook",
+  "x",
+  "tiktok",
+  "youtube",
+  "reddit",
+  "linkedin",
+  "whatsapp",
+  "telegram",
+  "pinterest",
+  "snapchat",
+  "threads",
+  "other",
+];
+const SOURCE_SET = new Set(SOURCE_LIST);
+const LANGUAGES = ["en", "es"];
 // Le client envoie un ping toutes les 5 minutes : la fenêtre couvre un ping manqué.
 const LIVE_WINDOW_MS = 7 * 60 * 1000;
 const LIVE_MAX_ENTRIES = 4000;
@@ -57,6 +86,15 @@ const SCHEMA = [
   "CREATE TABLE IF NOT EXISTS quiz_totals (quiz_id TEXT PRIMARY KEY, views INTEGER NOT NULL DEFAULT 0, visitors INTEGER NOT NULL DEFAULT 0, last_visit INTEGER NOT NULL DEFAULT 0)",
   "CREATE TABLE IF NOT EXISTS quiz_seen (quiz_id TEXT NOT NULL, visitor TEXT NOT NULL, PRIMARY KEY (quiz_id, visitor))",
   "CREATE TABLE IF NOT EXISTS app_installs (visitor TEXT PRIMARY KEY, first_seen INTEGER NOT NULL)",
+  // First visit source of the day for each visitor, and unique visitors per source.
+  "CREATE TABLE IF NOT EXISTS source_seen (day TEXT NOT NULL, visitor TEXT NOT NULL, source TEXT NOT NULL, PRIMARY KEY (day, visitor))",
+  "CREATE TABLE IF NOT EXISTS source_daily (day TEXT NOT NULL, source TEXT NOT NULL, visitors INTEGER NOT NULL DEFAULT 0, PRIMARY KEY (day, source))",
+  "CREATE TABLE IF NOT EXISTS source_visitors (source TEXT NOT NULL, visitor TEXT NOT NULL, PRIMARY KEY (source, visitor))",
+  // Quiz page views and unique visitors per language (en, es).
+  "CREATE TABLE IF NOT EXISTS lang_daily (day TEXT NOT NULL, lang TEXT NOT NULL, views INTEGER NOT NULL DEFAULT 0, visitors INTEGER NOT NULL DEFAULT 0, PRIMARY KEY (day, lang))",
+  "CREATE TABLE IF NOT EXISTS lang_daily_seen (day TEXT NOT NULL, lang TEXT NOT NULL, visitor TEXT NOT NULL, PRIMARY KEY (day, lang, visitor))",
+  "CREATE TABLE IF NOT EXISTS lang_totals (lang TEXT PRIMARY KEY, views INTEGER NOT NULL DEFAULT 0, visitors INTEGER NOT NULL DEFAULT 0, last_visit INTEGER NOT NULL DEFAULT 0)",
+  "CREATE TABLE IF NOT EXISTS lang_seen_all (lang TEXT NOT NULL, visitor TEXT NOT NULL, PRIMARY KEY (lang, visitor))",
   // Clean up the first simple counter used before this schema existed.
   "DROP TABLE IF EXISTS quiz_visits",
 ];
@@ -79,7 +117,7 @@ export function createD1Store(db) {
   };
 
   return {
-    async recordPing({ day, now, visitorId, quizId, view, app = false }) {
+    async recordPing({ day, now, visitorId, quizId, view, app = false, source = "", lang = "" }) {
       await ready();
 
       if (app) {
@@ -101,6 +139,26 @@ export function createD1Store(db) {
           )
           .bind(day)
           .run();
+      }
+
+      // Visit source: only the first known source of the day counts for a visitor.
+      if (source && SOURCE_SET.has(source)) {
+        const firstSource = await db
+          .prepare("INSERT OR IGNORE INTO source_seen (day, visitor, source) VALUES (?, ?, ?)")
+          .bind(day, visitorId, source)
+          .run();
+        if ((firstSource.meta?.changes ?? 0) > 0) {
+          await db
+            .prepare(
+              "INSERT INTO source_daily (day, source, visitors) VALUES (?, ?, 1) ON CONFLICT(day, source) DO UPDATE SET visitors = visitors + 1",
+            )
+            .bind(day, source)
+            .run();
+          await db
+            .prepare("INSERT OR IGNORE INTO source_visitors (source, visitor) VALUES (?, ?)")
+            .bind(source, visitorId)
+            .run();
+        }
       }
 
       if (!view || !quizId) return;
@@ -137,6 +195,39 @@ export function createD1Store(db) {
       if ((allTimeSeen.meta?.changes ?? 0) > 0) {
         await db.prepare("UPDATE quiz_totals SET visitors = visitors + 1 WHERE quiz_id = ?").bind(quizId).run();
       }
+
+      // Quiz page views and unique visitors per language.
+      if (lang && LANG_RE.test(lang)) {
+        await db
+          .prepare(
+            "INSERT INTO lang_daily (day, lang, views, visitors) VALUES (?, ?, 1, 0) ON CONFLICT(day, lang) DO UPDATE SET views = views + 1",
+          )
+          .bind(day, lang)
+          .run();
+        const langDaySeen = await db
+          .prepare("INSERT OR IGNORE INTO lang_daily_seen (day, lang, visitor) VALUES (?, ?, ?)")
+          .bind(day, lang, visitorId)
+          .run();
+        if ((langDaySeen.meta?.changes ?? 0) > 0) {
+          await db
+            .prepare("UPDATE lang_daily SET visitors = visitors + 1 WHERE day = ? AND lang = ?")
+            .bind(day, lang)
+            .run();
+        }
+        await db
+          .prepare(
+            "INSERT INTO lang_totals (lang, views, visitors, last_visit) VALUES (?, 1, 0, ?) ON CONFLICT(lang) DO UPDATE SET views = views + 1, last_visit = excluded.last_visit",
+          )
+          .bind(lang, now)
+          .run();
+        const langAllSeen = await db
+          .prepare("INSERT OR IGNORE INTO lang_seen_all (lang, visitor) VALUES (?, ?)")
+          .bind(lang, visitorId)
+          .run();
+        if ((langAllSeen.meta?.changes ?? 0) > 0) {
+          await db.prepare("UPDATE lang_totals SET visitors = visitors + 1 WHERE lang = ?").bind(lang).run();
+        }
+      }
     },
 
     async siteVisitorsToday(day) {
@@ -158,6 +249,11 @@ export function createD1Store(db) {
         .first();
       const totalDistinct = await db.prepare("SELECT COUNT(DISTINCT visitor) AS n FROM quiz_seen").first();
       const installsRow = await db.prepare("SELECT COUNT(*) AS n FROM app_installs").first();
+      const sourceDaily = (await db.prepare("SELECT source, visitors FROM source_daily WHERE day = ?").bind(day).all()).results ?? [];
+      const sourceTotals =
+        (await db.prepare("SELECT source, COUNT(*) AS visitors FROM source_visitors GROUP BY source").all()).results ?? [];
+      const langDaily = (await db.prepare("SELECT lang, views, visitors FROM lang_daily WHERE day = ?").bind(day).all()).results ?? [];
+      const langTotals = (await db.prepare("SELECT lang, views, visitors FROM lang_totals").all()).results ?? [];
 
       const byQuiz = new Map();
       const ensure = (id) => {
@@ -195,6 +291,9 @@ export function createD1Store(db) {
         (a, b) => b.totalViews - a.totalViews || b.todayViews - a.todayViews || a.id.localeCompare(b.id),
       );
 
+      const sources = buildSources(sourceDaily, sourceTotals);
+      const languages = buildLanguages(langDaily, langTotals);
+
       return {
         siteTodayVisitors,
         totals: {
@@ -207,9 +306,54 @@ export function createD1Store(db) {
           total: installsRow?.n ?? 0,
         },
         quizzes,
+        sources,
+        languages,
       };
     },
   };
+}
+
+/** Merge daily and all-time source rows into the API shape. */
+function buildSources(dailyRows, totalRows) {
+  const bySource = new Map();
+  const ensure = (id) => {
+    let row = bySource.get(id);
+    if (!row) {
+      row = { id, todayVisitors: 0, totalVisitors: 0 };
+      bySource.set(id, row);
+    }
+    return row;
+  };
+  for (const row of dailyRows) {
+    if (SOURCE_SET.has(row.source)) ensure(row.source).todayVisitors = row.visitors;
+  }
+  for (const row of totalRows) {
+    if (SOURCE_SET.has(row.source)) ensure(row.source).totalVisitors = row.visitors;
+  }
+  return Array.from(bySource.values()).sort(
+    (a, b) => b.totalVisitors - a.totalVisitors || b.todayVisitors - a.todayVisitors || a.id.localeCompare(b.id),
+  );
+}
+
+/** Merge daily and all-time language rows into the API shape (en and es always present). */
+function buildLanguages(dailyRows, totalRows) {
+  const byLang = new Map();
+  for (const id of LANGUAGES) {
+    byLang.set(id, { id, todayViews: 0, todayVisitors: 0, totalViews: 0, totalVisitors: 0 });
+  }
+  for (const row of dailyRows) {
+    const item = byLang.get(row.lang);
+    if (!item) continue;
+    item.todayViews = row.views;
+    item.todayVisitors = row.visitors;
+  }
+  for (const row of totalRows) {
+    const item = byLang.get(row.lang);
+    if (!item) continue;
+    item.totalViews = row.views;
+    item.totalVisitors = row.visitors;
+  }
+  return LANGUAGES.map((id) => byLang.get(id));
 }
 
 export function createMemoryStore() {
@@ -219,6 +363,13 @@ export function createMemoryStore() {
   const totals = new Map();
   const quizSeen = new Set();
   const appInstalls = new Set();
+  const sourceDay = new Map();
+  const sourceDaySeen = new Set();
+  const sourceVisitors = new Map();
+  const langDay = new Map();
+  const langDaySeen = new Set();
+  const langTotals = new Map();
+  const langAllSeen = new Set();
 
   const dailyRow = (day, quizId) => {
     const key = `${day}${SEP}${quizId}`;
@@ -231,12 +382,20 @@ export function createMemoryStore() {
   };
 
   return {
-    async recordPing({ day, now, visitorId, quizId, view, app = false }) {
+    async recordPing({ day, now, visitorId, quizId, view, app = false, source = "", lang = "" }) {
       if (app) appInstalls.add(visitorId);
       const siteKey = `${day}${SEP}${SEP}${visitorId}`;
       if (!dailySeen.has(siteKey)) {
         dailySeen.add(siteKey);
         dailyRow(day, "").visitors += 1;
+      }
+      if (source && SOURCE_SET.has(source)) {
+        const sDayKey = `${day}${SEP}${visitorId}`;
+        if (!sourceDaySeen.has(sDayKey)) {
+          sourceDaySeen.add(sDayKey);
+          sourceDay.set(`${day}${SEP}${source}`, (sourceDay.get(`${day}${SEP}${source}`) || 0) + 1);
+          sourceVisitors.set(source, (sourceVisitors.get(source) || 0) + 1);
+        }
       }
       if (!view || !quizId) return;
 
@@ -258,6 +417,33 @@ export function createMemoryStore() {
       if (!quizSeen.has(aKey)) {
         quizSeen.add(aKey);
         total.visitors += 1;
+      }
+
+      if (lang && LANG_RE.test(lang)) {
+        const lKey = `${day}${SEP}${lang}`;
+        let lrow = langDay.get(lKey);
+        if (!lrow) {
+          lrow = { views: 0, visitors: 0 };
+          langDay.set(lKey, lrow);
+        }
+        lrow.views += 1;
+        const ldKey = `${day}${SEP}${lang}${SEP}${visitorId}`;
+        if (!langDaySeen.has(ldKey)) {
+          langDaySeen.add(ldKey);
+          lrow.visitors += 1;
+        }
+        let ltotal = langTotals.get(lang);
+        if (!ltotal) {
+          ltotal = { views: 0, visitors: 0, lastVisit: 0 };
+          langTotals.set(lang, ltotal);
+        }
+        ltotal.views += 1;
+        ltotal.lastVisit = now;
+        const laKey = `${lang}${SEP}${visitorId}`;
+        if (!langAllSeen.has(laKey)) {
+          langAllSeen.add(laKey);
+          ltotal.visitors += 1;
+        }
       }
     },
 
@@ -315,6 +501,24 @@ export function createMemoryStore() {
         (a, b) => b.totalViews - a.totalViews || b.todayViews - a.todayViews || a.id.localeCompare(b.id),
       );
 
+      const sourceDaily = [];
+      const sourceTotals = [];
+      for (const [key, visitors] of sourceDay) {
+        const [rowDay, src] = key.split(SEP);
+        if (rowDay === day) sourceDaily.push({ source: src, visitors });
+      }
+      for (const [src, visitors] of sourceVisitors) sourceTotals.push({ source: src, visitors });
+
+      const langDailyRows = [];
+      const langTotalRows = [];
+      for (const [key, row] of langDay) {
+        const [rowDay, lg] = key.split(SEP);
+        if (rowDay === day) langDailyRows.push({ lang: lg, views: row.views, visitors: row.visitors });
+      }
+      for (const [lg, total] of langTotals) {
+        langTotalRows.push({ lang: lg, views: total.views, visitors: total.visitors });
+      }
+
       return {
         siteTodayVisitors,
         totals: {
@@ -327,6 +531,8 @@ export function createMemoryStore() {
           total: appInstalls.size,
         },
         quizzes,
+        sources: buildSources(sourceDaily, sourceTotals),
+        languages: buildLanguages(langDailyRows, langTotalRows),
       };
     },
   };
@@ -353,9 +559,11 @@ export async function handleAnalyticsRequest({ method, pathname, body, store, li
     }
 
     const app = body?.app === true;
+    const source = typeof body?.source === "string" && SOURCE_SET.has(body.source) ? body.source : "";
+    const lang = view && typeof body?.lang === "string" && LANG_RE.test(body.lang) ? body.lang : "";
 
     live.touch(visitorId, now);
-    await store.recordPing({ day, now, visitorId, quizId: view ? quizId : "", view, app });
+    await store.recordPing({ day, now, visitorId, quizId: view ? quizId : "", view, app, source, lang });
     return {
       status: 200,
       data: { ok: true, live: live.count(now), today: await store.siteVisitorsToday(day) },
@@ -376,6 +584,8 @@ export async function handleAnalyticsRequest({ method, pathname, body, store, li
         totals: report.totals,
         installs: report.installs,
         quizzes: report.quizzes,
+        sources: report.sources,
+        languages: report.languages,
       },
     };
   }

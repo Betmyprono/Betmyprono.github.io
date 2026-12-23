@@ -7,6 +7,30 @@
   var API_BASE = String(window.TL_API_BASE || "").replace(/\/$/, "");
   var rowsEl = document.querySelector("[data-analytics-rows]");
   if (!rowsEl) return;
+  var sourcesEl = document.querySelector("[data-analytics-sources]");
+  var languagesEl = document.querySelector("[data-analytics-languages]");
+  var SOURCE_LABELS = {
+    direct: "Accès direct",
+    google: "Google",
+    bing: "Bing",
+    duckduckgo: "DuckDuckGo",
+    search: "Autres moteurs de recherche",
+    instagram: "Instagram",
+    facebook: "Facebook",
+    x: "X (Twitter)",
+    tiktok: "TikTok",
+    youtube: "YouTube",
+    reddit: "Reddit",
+    linkedin: "LinkedIn",
+    whatsapp: "WhatsApp",
+    telegram: "Telegram",
+    pinterest: "Pinterest",
+    snapchat: "Snapchat",
+    threads: "Threads",
+    other: "Autres sites"
+  };
+  var LANGUAGE_LABELS = { en: "Anglais", es: "Espagnol" };
+  var LANGUAGE_HINTS = { en: "English", es: "Español" };
   var updatedEl = document.querySelector("[data-analytics-updated]");
   var listEl = document.getElementById("an-quizzes");
   var numberFormat = new Intl.NumberFormat("fr-FR");
@@ -132,6 +156,60 @@
       .join("");
   }
 
+  function renderSources(sources) {
+    if (!sourcesEl) return;
+    var list = (sources || []).filter(function (item) {
+      return item && (Number(item.todayVisitors) > 0 || Number(item.totalVisitors) > 0);
+    });
+    if (!list.length) {
+      sourcesEl.innerHTML = '<tr><td class="analytics__empty" colspan="3">Aucune donnée pour le moment.</td></tr>';
+      return;
+    }
+    var max = list.reduce(function (top, item) { return Math.max(top, Number(item.totalVisitors) || 0); }, 0) || 1;
+    sourcesEl.innerHTML = list
+      .map(function (item) {
+        var total = Number(item.totalVisitors) || 0;
+        var share = Math.max(2, Math.round((total / max) * 100));
+        return (
+          "<tr>" +
+          '<td class="analytics__source"><span class="analytics__source-name">' +
+          escapeHtml(SOURCE_LABELS[item.id] || item.id) +
+          '</span><span class="analytics__bar" aria-hidden="true"><span style="width:' + share + '%"></span></span></td>' +
+          '<td class="analytics__today" data-label="Visiteurs aujourd’hui">' + formatNumber(item.todayVisitors) + "</td>" +
+          '<td class="analytics__total" data-label="Visiteurs uniques">' + formatNumber(item.totalVisitors) + "</td>" +
+          "</tr>"
+        );
+      })
+      .join("");
+  }
+
+  function renderLanguages(languages) {
+    if (!languagesEl) return;
+    var list = (languages || []).filter(function (item) { return item && item.id; });
+    if (!list.length) {
+      languagesEl.innerHTML = '<tr><td class="analytics__empty" colspan="5">Aucune donnée pour le moment.</td></tr>';
+      return;
+    }
+    languagesEl.innerHTML = list
+      .map(function (item) {
+        return (
+          "<tr>" +
+          '<td class="analytics__lang"><span class="analytics__lang-code">' +
+          escapeHtml(String(item.id).toUpperCase()) +
+          '</span><span class="analytics__lang-name">' +
+          escapeHtml(LANGUAGE_LABELS[item.id] || item.id) +
+          (LANGUAGE_HINTS[item.id] ? ' <em>(' + escapeHtml(LANGUAGE_HINTS[item.id]) + ")</em>" : "") +
+          "</span></td>" +
+          '<td class="analytics__today" data-label="Visites aujourd’hui">' + formatNumber(item.todayViews) + "</td>" +
+          '<td data-label="Visiteurs aujourd’hui">' + formatNumber(item.todayVisitors) + "</td>" +
+          '<td class="analytics__total" data-label="Visites cumulées">' + formatNumber(item.totalViews) + "</td>" +
+          '<td data-label="Visiteurs cumulés">' + formatNumber(item.totalVisitors) + "</td>" +
+          "</tr>"
+        );
+      })
+      .join("");
+  }
+
   function setSort(sort) {
     state.sort = sort === "today" ? "today" : "total";
     sortButtons.forEach(function (button) {
@@ -191,6 +269,8 @@
         setStat("total-views", totalViews);
         setStat("installs", data.installs && typeof data.installs.total === "number" ? data.installs.total : 0);
         renderRows();
+        renderSources(data.sources);
+        renderLanguages(data.languages);
         if (updatedEl) {
           updatedEl.textContent =
             "Mis à jour à " + timeFormat.format(new Date()) + " (heure de Paris) · actualisation automatique toutes les 60 s.";
