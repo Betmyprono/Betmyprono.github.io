@@ -160,7 +160,7 @@ export const quizzes = [
       { value: "6", label: "European Cups" },
     ],
     imageAlt:
-      "Retro poster of a football and red scarf in front of a packed stand and the Liver Building skyline",
+      "Retro poster of an aerial dusk view of Anfield with its tall Main Stand, red seats spelling LFC, brick terraces and the Liverpool skyline, with a football and a red-and-white scarf in the foreground",
     colors: {
       primary: "#d5182b",
       deep: "#39070a",
