@@ -976,7 +976,7 @@ export const quizzes = [
       { value: "2011", label: "League Cup win" },
     ],
     imageAlt:
-      "Retro poster of a football and royal-blue-and-white scarf in front of a floodlit stadium with a domed clock tower and Birmingham skyline",
+      "Retro poster of an aerial view of St Andrew's in Birmingham with its royal-blue seats spelling BCFC, white roofs and globe-and-ball roundels, the Rotunda, the Selfridges building, the town hall, canal boats and a statue, with a football and a blue-and-white scarf in the foreground",
     colors: {
       primary: "#1d4ed8",
       deep: "#07143d",
