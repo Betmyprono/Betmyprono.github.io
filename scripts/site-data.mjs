@@ -942,7 +942,7 @@ export const quizzes = [
       { value: "2011", label: "FA Cup final" },
     ],
     imageAlt:
-      "Retro poster of a football and red-and-white scarf in front of a floodlit stadium with bottle kilns and Stoke-on-Trent factory chimneys",
+      "Retro poster of an aerial view of the bet365 Stadium in Stoke-on-Trent with its red seats, white roofs, red-brick walls and shield emblems, bottle kilns and pottery works, terraced houses and the canal with a narrowboat, with a football and a red-and-white scarf in the foreground",
     colors: {
       primary: "#e32636",
       deep: "#2a0709",
