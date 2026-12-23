@@ -2064,7 +2064,7 @@ export const quizzes = [
       { value: "2008", label: "EFL Trophy" },
     ],
     imageAlt:
-      "Retro poster of a football and white-and-red scarf in front of the floodlit Stadium MK bowl, with Milton Keynes' concrete cows and grid-road roundabouts",
+      "Retro aerial poster of Stadium MK with its white ribbed bowl roof, black seats with big white MK DONS letters, a giant smiling cow in a red, black and white scarf waving beside a silver trophy on the roof, a round crest, a glass pyramid, a white snow dome, a peace pagoda, a lake, grey concrete cows on a roundabout, a codebreaker at an Enigma machine, car parks, and a football, white-red-and-black scarf and big MK DONS lettering on the cream margin",
     colors: {
       primary: "#e2232f",
       deep: "#101018",
