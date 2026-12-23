@@ -1350,7 +1350,7 @@ export const quizzes = [
       { value: "1998", label: "Play-off winners" },
     ],
     imageAlt:
-      "Retro poster of a football and red-and-white scarf in front of a floodlit stadium with a domed arena and London skyline",
+      "Retro aerial poster of The Valley with red seats spelling VALLEY in white, a cheerful robin holding a gold FA Cup and a red-and-white scarf above the roof, a big leaping silver haddock fish beside it, the sword-and-hand crest, the Cutty Sark on the Thames, the twin white domes of Greenwich, The O2, Canary Wharf, the Thames Barrier and red-brick houses, with a football and red-and-white scarf in the foreground",
     colors: {
       primary: "#e32636",
       deep: "#2a0709",
