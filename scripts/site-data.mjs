@@ -1248,7 +1248,7 @@ export const quizzes = [
       { value: "2", label: "FA Cups" },
     ],
     imageAlt:
-      "Retro poster of a football and blue-and-white scarf in front of a floodlit stadium with Portsmouth's Spinnaker Tower and dockyard cranes",
+      "Retro aerial poster of Fratton Park among red-brick terraced houses, with a smiling Royal Navy sailor holding up the blue moon-and-star crest plaque beside musical notes, clean white POMPEY seat lettering, golden FA Cups on the roof, HMS Victory and other ships in the harbour, a white sail-shaped tower, and a football and blue-and-white scarf in the foreground",
     colors: {
       primary: "#2f6fd6",
       deep: "#071a3d",
