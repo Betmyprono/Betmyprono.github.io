@@ -2234,7 +2234,7 @@ export const quizzes = [
       { value: "1871", label: "Founded" },
     ],
     imageAlt:
-      "Retro poster of a football and a blue-and-white scarf in front of the floodlit Reading stadium, with the Maiwand Lion statue and the town behind",
+      "Retro aerial poster of Reading's white-roofed stadium with blue seats spelling ROYALS in white, a cheerful golden lion in a blue-and-white scarf holding a giant round biscuit on the roof beside a lion cub and a football, a round Reading Football Club crest with a lion, crown, red quarter and 1871, a round red-brick biscuit factory with two chimneys and a biscuit sign, stone abbey ruins and gateway, a bronze lion statue on a stone plinth, red-brick walls and an archway, a canal with a narrowboat, green fields, village houses, and a football and blue-and-white scarf on the cream margin",
     colors: {
       primary: "#1d5fbf",
       deep: "#081733",
