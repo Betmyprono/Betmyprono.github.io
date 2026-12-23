@@ -1690,7 +1690,7 @@ export const quizzes = [
       { value: "1887", label: "Founded" },
     ],
     imageAlt:
-      "Retro poster of a football and a tangerine-and-white scarf in front of Blackpool's Bloomfield Road stadium at dusk, with Blackpool Tower, the Pleasure Beach roller coaster and the sea on the skyline",
+      "Retro poster of a sunny aerial view of Bloomfield Road in Blackpool with its white roof and trusses, tangerine seats spelling BFC, red-brick terraces, Blackpool Tower, the pier and the sea, with a football and a tangerine-and-white scarf in the foreground",
     colors: {
       primary: "#f5820b",
       deep: "#2a1403",
