@@ -24,9 +24,17 @@ const NETLIFY_ORIGIN = /^https:\/\/[a-z0-9](?:[a-z0-9-]{0,61}[a-z0-9])?\.netlify
 const isAllowedOrigin = (origin) =>
   ALLOWED_ORIGINS.includes(origin) || NETLIFY_ORIGIN.test(origin);
 
-const corsHeaders = (request) => {
+// The quiz stats are public read-only data: any https page may read them
+// (GitHub Pages, Netlify, previews, the analytics dashboard itself).
+const isPublicAnalyticsRead = (request, url) =>
+  request.method === "GET" && url.pathname.startsWith("/api/analytics/");
+
+const httpsOrigin = (origin) => typeof origin === "string" && /^https:\/\/[^\s]+$/.test(origin);
+
+const corsHeaders = (request, url = null) => {
   const origin = request.headers.get("Origin");
-  if (!origin || !isAllowedOrigin(origin)) return {};
+  const allowed = isAllowedOrigin(origin) || (url && isPublicAnalyticsRead(request, url) && httpsOrigin(origin));
+  if (!origin || !allowed) return {};
   return {
     "Access-Control-Allow-Origin": origin,
     "Access-Control-Allow-Methods": "GET, POST, OPTIONS",
@@ -36,8 +44,8 @@ const corsHeaders = (request) => {
   };
 };
 
-const withCors = (response, request) => {
-  const headers = Object.entries(corsHeaders(request));
+const withCors = (response, request, url = null) => {
+  const headers = Object.entries(corsHeaders(request, url));
   if (!headers.length) return response;
   const out = new Response(response.body, response);
   for (const [name, value] of headers) out.headers.set(name, value);
@@ -125,9 +133,9 @@ export default {
   async fetch(request, env) {
     const url = new URL(request.url);
     if (request.method === "OPTIONS") {
-      return new Response(null, { status: 204, headers: corsHeaders(request) });
+      return new Response(null, { status: 204, headers: corsHeaders(request, url) });
     }
     const response = await route(request, env, url);
-    return withCors(response, request);
+    return withCors(response, request, url);
   },
 };

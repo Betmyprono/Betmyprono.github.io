@@ -24,7 +24,9 @@
     minute: "2-digit"
   });
   var sortButtons = Array.prototype.slice.call(document.querySelectorAll("[data-analytics-sort]"));
-  var state = { known: [], quizzes: [], sort: "total", loaded: false };
+  var state = { known: [], quizzes: [], sort: "total", loaded: false, retryTimer: null, retryDelay: 5000 };
+  var REQUEST_TIMEOUT_MS = 20000;
+  var REFRESH_MS = 60000;
 
   try {
     var parsed = JSON.parse(listEl ? listEl.textContent : "[]");
@@ -140,16 +142,42 @@
     renderRows();
   }
 
-  function load() {
-    fetch(API_BASE + "/api/analytics/quizzes", { cache: "no-store" })
+  function scheduleRetry(delay) {
+    if (state.retryTimer) window.clearTimeout(state.retryTimer);
+    state.retryTimer = window.setTimeout(function () {
+      state.retryTimer = null;
+      load();
+    }, delay);
+  }
+
+  function fetchStats() {
+    var controller = typeof AbortController === "function" ? new AbortController() : null;
+    var timeout = controller ? window.setTimeout(function () { controller.abort(); }, REQUEST_TIMEOUT_MS) : null;
+    return fetch(API_BASE + "/api/analytics/quizzes", {
+      cache: "no-store",
+      signal: controller ? controller.signal : undefined
+    })
       .then(function (response) {
-        if (!response.ok) throw new Error("http");
+        if (timeout) window.clearTimeout(timeout);
+        if (!response.ok) throw new Error("http " + response.status);
         return response.json();
-      })
+      }, function (error) {
+        if (timeout) window.clearTimeout(timeout);
+        throw error;
+      });
+  }
+
+  function load() {
+    fetchStats()
       .then(function (data) {
         if (!data || data.ok !== true || !Array.isArray(data.quizzes)) throw new Error("data");
         state.quizzes = mergeQuizzes(data.quizzes);
         state.loaded = true;
+        state.retryDelay = 5000;
+        if (state.retryTimer) {
+          window.clearTimeout(state.retryTimer);
+          state.retryTimer = null;
+        }
         var totals = data.totals || {};
         var todayViews = typeof totals.todayViews === "number"
           ? totals.todayViews
@@ -170,13 +198,18 @@
         }
       })
       .catch(function () {
+        var retrySeconds = Math.round(state.retryDelay / 1000);
         if (updatedEl) {
-          updatedEl.textContent = "Statistiques momentanément indisponibles. Les derniers chiffres affichés sont conservés.";
+          updatedEl.textContent =
+            "Statistiques momentanément indisponibles. Les derniers chiffres affichés sont conservés. Nouvelle tentative dans " +
+            retrySeconds + " s.";
           updatedEl.classList.add("is-error");
         }
         if (!state.loaded) {
-          rowsEl.innerHTML = '<tr><td class="analytics__empty" colspan="7">Statistiques momentanément indisponibles.</td></tr>';
+          rowsEl.innerHTML = '<tr><td class="analytics__empty" colspan="7">Statistiques momentanément indisponibles. Nouvelle tentative dans ' + retrySeconds + " s.</td></tr>";
         }
+        scheduleRetry(state.retryDelay);
+        state.retryDelay = Math.min(state.retryDelay * 2, REFRESH_MS);
       });
   }
 
@@ -188,5 +221,7 @@
 
   setSort("total");
   load();
-  window.setInterval(load, 60000);
+  window.setInterval(function () {
+    if (!state.retryTimer) load();
+  }, REFRESH_MS);
 })();
