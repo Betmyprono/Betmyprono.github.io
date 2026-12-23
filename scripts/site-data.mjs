@@ -704,7 +704,7 @@ export const quizzes = [
       { value: "1883", label: "Founded" },
     ],
     imageAlt:
-      "Retro poster of a football and sky-blue-and-white scarf in front of a modern stadium with Coventry's three spires and ruined cathedral arch",
+      "Retro poster of an aerial view of the Coventry Building Society Arena with its white roof and white steel masts, the COVENTRY CITY seat lettering, a car park and a railway line, with a football and a sky-blue-and-white scarf in the foreground",
     colors: {
       primary: "#57b9e6",
       deep: "#082231",
