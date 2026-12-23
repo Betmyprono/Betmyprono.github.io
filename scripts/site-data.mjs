@@ -1078,7 +1078,7 @@ export const quizzes = [
       { value: "1993", label: "Third in the top flight" },
     ],
     imageAlt:
-      "Retro poster of a football and yellow-and-green scarf in front of a floodlit stadium with a canary, cathedral spires and Norwich rooftops",
+      "Retro poster of a playful aerial view of Carrow Road in Norwich at sunset with yellow and green seats spelling OTBC, a canary-and-castle crest, canaries on the floodlights and a canary in a scarf perched on the ball, Norwich Castle, the cathedral, Tudor houses, wherries on the river, a windmill and market stalls, with a yellow-and-green scarf in the foreground",
     colors: {
       primary: "#ffe14b",
       deep: "#0c2a18",
