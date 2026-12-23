@@ -1146,7 +1146,7 @@ export const quizzes = [
       { value: "1982", label: "FA Cup final" },
     ],
     imageAlt:
-      "Retro poster of a football and blue-and-white hoop scarf in front of a floodlit stadium with a big wheel and London skyline",
+      "Retro poster of a playful golden-hour aerial view of Loftus Road squeezed among Victorian terraces with blue stands and QPR crests, blue-and-white hula hoops spinning in the sky, the round BBC Television Centre, Westfield's glass roof, the Shepherd's Bush Empire tower, a flyover, red buses and tube roundels, with a football, hooped scarf and hula hoop in the foreground",
     colors: {
       primary: "#1b4bb5",
       deep: "#0a1235",
