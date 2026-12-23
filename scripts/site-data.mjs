@@ -1316,7 +1316,7 @@ export const quizzes = [
       { value: "2012", label: "League Cup final" },
     ],
     imageAlt:
-      "Retro poster of a football and blue-and-white scarf in front of a floodlit stadium with Cardiff Castle's keep, towers and battlements",
+      "Retro aerial poster of Cardiff City Stadium with its crown of white trusses, a cheerful bluebird mascot flying over the roof with a golden FA Cup and a blue-and-white scarf, a red Welsh dragon peeking over the roof, clean white CARDIFF seat lettering, the bird-and-dragon crest, Cardiff Castle, City Hall, a bronze dome and white stadium roofs, with a football, scarf, daffodils and leek in the foreground",
     colors: {
       primary: "#1b6fd6",
       deep: "#071a3d",
