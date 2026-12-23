@@ -398,7 +398,7 @@ export const quizzes = [
       { value: "1899", label: "Founded" },
     ],
     imageAlt:
-"Retro poster of an aerial view of Vitality Stadium in Bournemouth with its white trussed main stand, black lattice roofs, red seats, a round club shop and a car park, with a football and red-and-black scarf in the foreground",
+"Retro poster of an aerial view of Vitality Stadium in Bournemouth with its white zigzag-trussed Main Stand, black lattice roofs, red seats, round club shop, car park and brick houses, with a football and a red-and-black scarf in the foreground",
     colors: {
       primary: "#d81e2c",
       deep: "#2a0608",
