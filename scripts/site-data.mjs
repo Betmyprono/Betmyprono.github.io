@@ -670,7 +670,7 @@ export const quizzes = [
       { value: "2016", label: "Play-off winners" },
     ],
     imageAlt:
-      "Retro poster of a football and amber-and-black scarf in front of a modern stadium by the Humber Bridge with a tiger silhouette in the sky",
+      "Retro poster of an aerial view of the white oval MKM Stadium in Hull with its masts and the HULL seat lettering, surrounded by parkland, car parks and a railway line, with a football and an amber-and-black scarf in the foreground",
     colors: {
       primary: "#f2a900",
       deep: "#1f1403",
