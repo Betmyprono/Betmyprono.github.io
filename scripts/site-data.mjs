@@ -840,7 +840,7 @@ export const quizzes = [
       { value: "4", label: "FA Cups" },
     ],
     imageAlt:
-      "Retro poster of a football and old-gold-and-black scarf in front of a floodlit stadium with a canal, factory chimneys and a wolf silhouette",
+      "Retro aerial poster of Molineux with old gold seats spelling WOLVES in white, a gold lattice-truss stand, a cheerful grey wolf mascot in an old gold shirt holding a club scarf on the roof, a golden trophy, wolf-head crests, a red-brick church tower, a canal with a narrowboat and bridge, factory chimneys, a black-and-white timbered manor house, red-brick houses, and a football and old-gold-and-black scarf in the foreground",
     colors: {
       primary: "#e0a526",
       deep: "#1a1204",
