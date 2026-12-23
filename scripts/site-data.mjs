@@ -534,7 +534,7 @@ export const quizzes = [
       { value: "5", label: "FA Cups" },
     ],
     imageAlt:
-      "Retro poster of a football and royal-blue scarf in front of a historic red-brick stadium with a Liverpool skyline and the River Mersey",
+      "Retro poster of a smiling toffee mascot in a blue-and-white scarf holding a football on a quay, in front of Everton's white-roofed dock stadium, with the Royal Liver Building, Radio City Tower and red port cranes",
     colors: {
       primary: "#1d4ed8",
       deep: "#07143d",
