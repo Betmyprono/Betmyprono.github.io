@@ -1214,7 +1214,7 @@ export const quizzes = [
       { value: "1923", label: "White Horse final" },
     ],
     imageAlt:
-      "Retro poster of a football and white-and-navy scarf in front of a floodlit stadium with Bolton's clock tower, dome and Lancashire mill chimneys",
+"Retro aerial poster of Bolton's blue-roofed stadium with a leaping white horse trailing a scarf and a friendly elephant on the roof, clean white BWFC seat lettering, the club rose crest, Bolton Town Hall, mill chimneys, timber-framed houses and Winter Hill, with a football and white-and-navy scarf in the foreground",
     colors: {
       primary: "#f4efe2",
       deep: "#0b1730",
