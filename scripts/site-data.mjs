@@ -1894,7 +1894,7 @@ export const quizzes = [
       { value: "1908", label: "Founded" },
     ],
     imageAlt:
-      "Retro poster of a football and blue-and-white scarf in front of Huddersfield's floodlit Accu Stadium with its white curved roof, a town hall clock tower and Castle Hill on the skyline",
+      "Retro aerial poster of the Accu Stadium with sweeping turquoise curved roofs, white lattice arches, blue seats and HUDDERSFIELD in white letters on the roof, two cheerful Yorkshire terriers with blue-and-white scarves on the roof, one lifting a silver trophy and one in a flat cap with a football, a red shield crest with a terrier and 1908, a grand classical railway station with columns and a statue, a stone clock tower, red-brick houses, a canal with a narrowboat, fields, green Pennine hills, trees and floodlights, and a football and blue-and-white scarf on the cream margin",
     colors: {
       primary: "#1767d2",
       deep: "#06142f",
