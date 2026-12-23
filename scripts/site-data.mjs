@@ -126,7 +126,7 @@ export const quizzes = [
       { value: "14", label: "FA Cups" },
     ],
     imageAlt:
-      "Retro poster of an aerial view of the Emirates Stadium with its white roof and steel trusses, red seats, glass facade and the London skyline, with a football and a red-and-white scarf in the foreground",
+      "Retro poster of an aerial view of the Emirates Stadium with its white roof and steel trusses, red seats, gold cannon shields and a clock, with Big Ben, the London Eye, Tower Bridge and red buses behind, and a football and a red-and-white scarf in the foreground",
     colors: {
       primary: "#e32636",
       deep: "#3d090c",
