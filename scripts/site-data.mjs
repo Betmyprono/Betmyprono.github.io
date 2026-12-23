@@ -330,7 +330,7 @@ export const quizzes = [
       { value: "6", label: "FA Cups" },
     ],
     imageAlt:
-      "Retro poster of a football and black-and-white scarf in front of a huge stadium with the Tyne Bridge and a magpie",
+      "Retro poster of an aerial view of St James' Park with its tall white roof and crown masts, black seats, curved glass corner and brick terraces, with a football and a black-and-white scarf in the foreground",
     colors: {
       primary: "#f3efe4",
       deep: "#14161f",
