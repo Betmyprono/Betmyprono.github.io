@@ -738,7 +738,7 @@ export const quizzes = [
       { value: "2", label: "FA Cups" },
     ],
     imageAlt:
-      "Retro poster of a football and red-and-white scarf in front of a stadium with a river bridge, a hilltop monument and a black cat silhouette",
+      "Retro poster of an aerial view of the Stadium of Light in Sunderland with its white curved roof and red seats, the River Wear and Wearmouth Bridge, Penshaw Monument on its hill and a black cat on a brick wall, with a football and a red-and-white scarf in the foreground",
     colors: {
       primary: "#e32636",
       deep: "#2a0709",
