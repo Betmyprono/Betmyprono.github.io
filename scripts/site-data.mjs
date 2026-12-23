@@ -1384,7 +1384,7 @@ export const quizzes = [
       { value: "2004", label: "FA Cup final" },
     ],
     imageAlt:
-      "Retro poster of a football and navy-and-white scarf in front of a floodlit stadium with Docklands cranes and a Thames ship",
+      "Retro aerial poster of The Den with brick railway arches around its base, a big smiling golden lion holding up a navy-and-white scarf on the grey roof, clean white THE DEN seat lettering, round lion crests, Tower Bridge and a white ship on the Thames, dockside cranes, Canary Wharf glass towers and a red-brick warehouse, with a football and navy-and-white scarf in the foreground",
     colors: {
       primary: "#0b2f6b",
       deep: "#06152f",
