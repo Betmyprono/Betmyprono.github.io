@@ -636,7 +636,7 @@ export const quizzes = [
       { value: "1", label: "FA Cup" },
     ],
     imageAlt:
-      "Retro poster of a football and white, blue and yellow scarf in front of a stadium with a white rose and Yorkshire mills",
+      "Retro poster of an aerial view of Elland Road stadium with its tall white-roofed East Stand and the LUFC seat lettering, surrounded by car parks, warehouses and red-brick terraces, with a football and a white, blue and yellow scarf in the foreground",
     colors: {
       primary: "#5a8ff5",
       deep: "#081b4c",
