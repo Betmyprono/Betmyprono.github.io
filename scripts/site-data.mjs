@@ -1010,7 +1010,7 @@ export const quizzes = [
       { value: "1885", label: "Founded" },
     ],
     imageAlt:
-      "Retro poster of a football and red-and-white scarf in front of a floodlit stadium with dockside cranes and an ocean liner at Southampton",
+      "Retro poster of an aerial view of St Mary's Stadium in Southampton under a glowing golden halo, with red seats spelling SFC, a Spitfire, ocean liners, the Itchen Bridge and the Bargate gatehouse, a round tree-and-waves badge, and a football, red-and-white scarf and white rose in the foreground",
     colors: {
       primary: "#d71920",
       deep: "#2b0608",
