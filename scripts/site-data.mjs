@@ -1724,7 +1724,7 @@ export const quizzes = [
       { value: "1903", label: "Founded" },
     ],
     imageAlt:
-      "Retro poster of a football and a claret-and-amber scarf in front of Bradford City's Valley Parade stadium at dusk, with the town hall clock tower and a mill chimney on the skyline",
+      "Retro aerial poster of Valley Parade with orange-red lattice roof trusses, claret and amber seats spelling BRADFORD in white, a big cheerful bantam rooster holding a gold FA Cup trophy with a star above the roof, round bantam crests, an Italianate clock tower, a theatre dome, a gothic spire, a red-brick mill with chimney, a canal with a narrowboat, green hills, and a football, claret scarf and film clapperboard on the cream margin",
     colors: {
       primary: "#7a1c2e",
       deep: "#24060c",
