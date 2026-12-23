@@ -772,7 +772,7 @@ export const quizzes = [
       { value: "1", label: "UEFA Cup" },
     ],
     imageAlt:
-      "Retro poster of a football and blue-and-white scarf in front of a traditional stadium with the Orwell Bridge, sailing boats and Suffolk fields",
+      "Retro poster of a smiling white horse mascot in a blue-and-white scarf holding a football at Portman Road, with a blue tractor, the white stadium roof, the Orwell Bridge, Christchurch Mansion and a red-sailed barge",
     colors: {
       primary: "#3a75d6",
       deep: "#071a3d",
