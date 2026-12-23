@@ -1792,7 +1792,7 @@ export const quizzes = [
       { value: "1", label: "League Two title" },
     ],
     imageAlt:
-      "Retro poster of a football and yellow-and-black scarf in front of a compact floodlit stadium with yellow-and-black covered stands, with brewery buildings and brick chimneys",
+      "Retro aerial poster of the Pirelli Stadium with grey stands, yellow seats and BURTON ALBION in yellow on the facades and roof sign, a big smiling beer barrel mascot in a yellow-and-black scarf raising a foaming pint of ale on the roof, hop vines, barley and a black tyre with a red stripe, a black-and-gold 1950 crest with a footballer, a stone arched bridge over the River Trent, an old red-brick brewery with chimney, narrowboats, a clock-tower hall, stone houses, green hills, and a football, a yellow-and-black scarf and a pint of ale on the cream margin",
     colors: {
       primary: "#f5c400",
       deep: "#151203",
