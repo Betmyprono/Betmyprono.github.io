@@ -500,7 +500,7 @@ export const quizzes = [
       { value: "1", label: "Conference League" },
     ],
     imageAlt:
-      "Retro poster of a football and red-and-blue scarf in front of a floodlit stadium with a transmitter tower, glass palace roofs and an eagle in the sky",
+      "Retro poster of a grinning eagle in a red-and-blue scarf flying over a blue-and-red stadium, with a football, a striped scarf, a red double-decker bus and the glass Crystal Palace beside the London Eye",
     colors: {
       primary: "#1b4bb5",
       deep: "#0a1235",
