@@ -2030,7 +2030,7 @@ export const quizzes = [
       { value: "1897", label: "Founded" },
     ],
     imageAlt:
-      "Retro poster of a football and amber-and-blue scarf on the Field Mill pitch, with a Sherwood Forest oak, the Robin Hood statue and a coal mine on the skyline",
+      "Retro aerial poster of Field Mill with white solar-panel roofs, blue trusses, amber seats and MANSFIELD in white on the blue fascia, a big smiling stag in an amber-and-blue scarf balancing a football on its nose beside a merry Robin Hood on the roof, a round stag crest with 1897, a huge hollow oak, a stone church tower with spire, a Georgian town hall, a brick railway viaduct with a steam train, red-brick terraces, car parks, green hills, and a football and amber-and-blue scarf on the cream margin",
     colors: {
       primary: "#f2b21b",
       deep: "#0d1630",
