@@ -364,7 +364,7 @@ export const quizzes = [
       { value: "1", label: "European Cup" },
     ],
     imageAlt:
-      "Retro poster of a football and claret-and-sky-blue scarf in front of a red-brick stadium with floodlights and a Birmingham skyline",
+      "Retro poster of a wide view inside Villa Park with sky-blue and claret seats, the Holte End stand, a smiling claret lion holding the European Cup, the Aston Villa crest, Birmingham landmarks with a balti bowl, and a football and claret-and-sky-blue scarf in the foreground",
     colors: {
       primary: "#8a1f4e",
       deep: "#280616",
