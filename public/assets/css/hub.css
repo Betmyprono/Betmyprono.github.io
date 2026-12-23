@@ -2,6 +2,16 @@
    Three Lions Quiz — hub page
    ========================================================================== */
 
+/* Home page: plain solid black background, no scenery. */
+body[data-view="hub"],
+body[data-view="hub"] .bg {
+  background: #000;
+}
+
+body[data-view="hub"] .bg > * {
+  display: none;
+}
+
 .hub {
   width: 100%;
   max-width: var(--max);
