@@ -1418,7 +1418,7 @@ export const quizzes = [
       { value: "2017", label: "FA Cup quarter-final" },
     ],
     imageAlt:
-      "Retro poster of a football and red-and-white scarf in front of a floodlit stadium with Lincoln Cathedral's three spires and city rooftops",
+      "Retro aerial poster of Sincil Bank with red steel lattice stands, a cheeky red Lincoln Imp holding a red-and-white scarf on the roof, clean white IMPS seat lettering, Lincoln Cathedral and castle walls on the green hill, the Roman stone arch, a white windmill, swans and narrowboats on a blue pool, with a football and red-and-white scarf on the cream margin",
     colors: {
       primary: "#e32636",
       deep: "#2a0709",
