@@ -1588,7 +1588,7 @@ export const quizzes = [
       { value: "1889", label: "FA Cup" },
     ],
     imageAlt:
-      "Retro poster of a football and white-and-navy scarf in front of a floodlit stadium with cathedral spires and Preston's mill chimneys",
+      "Retro aerial poster of Deepdale with a crown of white pointed steel masts around its ribbed roof, dark navy seats and big white P N E letters on the facade, a cheerful white lamb holding a white banner with a red cross and a striped scarf on the roof, golden trophies, the round lamb crest, a river with a stone bridge, red-brick terraced houses, a church spire, and a football, white-and-navy scarf and white lilies on the cream margin",
     colors: {
       primary: "#f4efe2",
       deep: "#0b1730",
