@@ -2098,7 +2098,7 @@ export const quizzes = [
       { value: "1894", label: "FA Cup" },
     ],
     imageAlt:
-      "Retro poster of a football and black-and-white striped scarf in front of Meadow Lane, with Nottingham Castle, the Council House dome and Trent Bridge on the skyline",
+      "Retro aerial poster of Meadow Lane with grey-roofed stands, a white gable with a gold shield crest, dark seats, green pitch and floodlights, a big cheerful black-and-white magpie in a striped scarf on the roof holding a football and a scarf, a stone castle on a green cliff beside an arched iron bridge over the river, a classical council house with a green dome and stone lions, a red-brick clock tower hall, a bronze Robin Hood statue drawing his bow, red-brick houses, deer and trees, and a football and black-and-white striped scarf on the cream margin",
     colors: {
       primary: "#f3f1ea",
       deep: "#101114",
