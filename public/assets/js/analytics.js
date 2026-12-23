@@ -48,9 +48,10 @@
     minute: "2-digit"
   });
   var sortButtons = Array.prototype.slice.call(document.querySelectorAll("[data-analytics-sort]"));
-  var state = { known: [], quizzes: [], sort: "total", loaded: false, retryTimer: null, retryDelay: 5000, failures: 0 };
+  var state = { known: [], quizzes: [], sort: "total", loaded: false, retryTimer: null, inFlight: false, failures: 0 };
   var REQUEST_TIMEOUT_MS = 20000;
   var REFRESH_MS = 60000;
+  var ERROR_RETRY_MS = 5000;
 
   try {
     var parsed = JSON.parse(listEl ? listEl.textContent : "[]");
@@ -231,8 +232,10 @@
   function fetchStats() {
     var controller = typeof AbortController === "function" ? new AbortController() : null;
     var timeout = controller ? window.setTimeout(function () { controller.abort(); }, REQUEST_TIMEOUT_MS) : null;
-    return fetch(API_BASE + "/api/analytics/quizzes", {
+    return fetch(API_BASE + "/api/analytics/quizzes?t=" + Date.now(), {
       cache: "no-store",
+      credentials: "omit",
+      referrerPolicy: "no-referrer",
       signal: controller ? controller.signal : undefined
     })
       .then(function (response) {
@@ -246,13 +249,15 @@
   }
 
   function load() {
+    if (state.inFlight) return;
+    state.inFlight = true;
     fetchStats()
       .then(function (data) {
         if (!data || data.ok !== true || !Array.isArray(data.quizzes)) throw new Error("data");
         state.quizzes = mergeQuizzes(data.quizzes);
         state.loaded = true;
         state.failures = 0;
-        state.retryDelay = 5000;
+        state.inFlight = false;
         if (state.retryTimer) {
           window.clearTimeout(state.retryTimer);
           state.retryTimer = null;
@@ -279,14 +284,16 @@
         }
       })
       .catch(function () {
-        // A single network hiccup or cold API start must not show the error:
-        // retry quietly twice before telling the visitor.
+        // A single network hiccup, a cold API start or a phone waking up must
+        // not show the error: retry quietly twice before telling the visitor.
+        // After that keep trying every 5 seconds so the page recovers fast.
+        state.inFlight = false;
         state.failures += 1;
         if (state.failures <= 2) {
           scheduleRetry(1500 * state.failures);
           return;
         }
-        var retrySeconds = Math.round(state.retryDelay / 1000);
+        var retrySeconds = Math.round(ERROR_RETRY_MS / 1000);
         if (updatedEl) {
           updatedEl.textContent =
             "Statistiques momentanément indisponibles. Les derniers chiffres affichés sont conservés. Nouvelle tentative dans " +
@@ -296,8 +303,7 @@
         if (!state.loaded) {
           rowsEl.innerHTML = '<tr><td class="analytics__empty" colspan="7">Statistiques momentanément indisponibles. Nouvelle tentative dans ' + retrySeconds + " s.</td></tr>";
         }
-        scheduleRetry(state.retryDelay);
-        state.retryDelay = Math.min(state.retryDelay * 2, REFRESH_MS);
+        scheduleRetry(ERROR_RETRY_MS);
       });
   }
 
@@ -312,6 +318,7 @@
       window.clearTimeout(state.retryTimer);
       state.retryTimer = null;
     }
+    state.failures = 0;
     load();
   }
 
@@ -321,6 +328,7 @@
     if (!state.retryTimer) load();
   }, REFRESH_MS);
   window.addEventListener("online", loadNow);
+  window.addEventListener("pageshow", loadNow);
   document.addEventListener("visibilitychange", function () {
     if (!document.hidden) loadNow();
   });
