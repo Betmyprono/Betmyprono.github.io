@@ -1758,7 +1758,7 @@ export const quizzes = [
       { value: "1892", label: "Founded" },
     ],
     imageAlt:
-      "Retro poster of a football and white-and-black scarf in front of a compact floodlit stadium with four stands, a clock tower and suburban London rooftops",
+      "Retro aerial poster of Hayes Lane with grey-blue corrugated roofs, three glossy black ravens holding a white-and-black scarf on the roof, a silver trophy and a gold-ringed 1892 roundel, rows of small cars, tall blocks of flats and suburban houses, a white Georgian palace with columns, a stone church tower, a glass theatre, a friendly brown tortoise on the grass, and a football and white-and-black scarf on the cream margin",
     colors: {
       primary: "#f2f0e8",
       deep: "#0d0e14",
