@@ -1860,7 +1860,7 @@ export const quizzes = [
       { value: "1879", label: "Founded" },
     ],
     imageAlt:
-      "Retro poster of a football and red-and-white hooped scarf in front of a modern all-seater floodlit stadium with four stands, with Doncaster Minster's Gothic spire on the skyline",
+      "Retro aerial poster of the Eco-Power Stadium with blue walls, a white curved roof with blue solar panels, red seats spelling DONCASTER in white, a big cheerful Viking in a red-and-white hooped shirt holding a football and a smiley round shield on the roof, red round Viking crests with 1879, a small brown-and-white dog with a scarf, Doncaster Minster with its spires, a round castle keep with a polar bear and cub on the hill, a racehorse and jockey, a blue streamlined steam locomotive, and a football and red-and-white scarf on the cream margin",
     colors: {
       primary: "#e21f2f",
       deep: "#1b0508",
