@@ -1622,7 +1622,7 @@ export const quizzes = [
       { value: "2002", label: "Founded" },
     ],
     imageAlt:
-      "Retro poster of a football and a blue-and-yellow scarf on the pitch at AFC Wimbledon's Plough Lane, with the low white-roofed stand, blue-and-yellow seats, the tall brick apartment blocks behind and a floodlight mast at dusk",
+      "Retro aerial poster of Plough Lane with solar-panel roofs, blue exterior walls, blue and yellow seats spelling THE DONS in yellow, a big black eagle holding a blue-and-yellow scarf above the roof, a golden trophy, small fluffy brown creatures peeking over the roof, a round eagle crest, red-brick apartment blocks, a white windmill on a green hill, a tennis court, the London skyline, two red strawberries, and a football and blue-and-yellow scarf on the cream margin",
     colors: {
       primary: "#1d3fbf",
       deep: "#0a1740",
