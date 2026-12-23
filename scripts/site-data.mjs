@@ -806,7 +806,7 @@ export const quizzes = [
       { value: "2", label: "European trophies" },
     ],
     imageAlt:
-      "Retro poster of a football and claret-and-sky-blue scarf in front of a modern stadium with white roof trusses and a London skyline at dusk",
+      "Retro aerial poster of the London Stadium with its white steel lattice bowl, dark roof ring and white membrane roof panels, claret, blue and white seats, giant golden crossed rivet hammers in the sky, shiny blue and white bubbles floating up, a claret West Ham crest, the red looped Orbit tower, Olympic rings, glass skyscrapers, black-hulled ships on the river, green park with trees, and a football and claret-and-sky-blue scarf on the cream margin",
     colors: {
       primary: "#7f2c5a",
       deep: "#210a1d",
