@@ -1520,7 +1520,7 @@ export const quizzes = [
       { value: "2015", label: "Football League Trophy" },
     ],
     imageAlt:
-      "Retro poster of a football and red-and-white scarf in front of a floodlit stadium with Clifton Suspension Bridge over the Avon Gorge",
+      "Retro aerial poster of Ashton Gate with white lattice-truss roofs and red seats spelling ROBINS in white, two cheerful robins holding a red-and-white scarf above the roof, hot air balloons including a football balloon and a crest balloon, Clifton Suspension Bridge, old black ships with masts, a round stone tower on a green hill, a gothic tower, red-brick terraced houses, and a football and red-and-white scarf in the foreground",
     colors: {
       primary: "#e32636",
       deep: "#2a0709",
