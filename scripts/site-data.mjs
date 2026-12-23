@@ -1486,7 +1486,7 @@ export const quizzes = [
       { value: "1946", label: "FA Cup" },
     ],
     imageAlt:
-      "Retro poster of a football and white-and-black scarf in front of a floodlit stadium with Derby's clock tower, dome and Midlands skyline",
+      "Retro aerial poster of Pride Park with a cheerful white ram mascot holding a black-and-white THE RAMS banner and a small lamb beside it, a golden FA Cup on the white roof, the round ram crest, Derby Cathedral with its spire, a brick railway roundhouse, the Silk Mill tower and bridge by the river, a white jet plane in the sky, and a football and black-and-white scarf in the foreground",
     colors: {
       primary: "#f4efe2",
       deep: "#151515",
