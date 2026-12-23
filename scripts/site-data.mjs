@@ -908,7 +908,7 @@ export const quizzes = [
       { value: "5", label: "FA Cups" },
     ],
     imageAlt:
-      "Retro poster of a football and navy-and-white scarf in front of a floodlit stadium with a throstle bird, town hall and Black Country rooftops",
+      "Retro poster of an aerial view of The Hawthorns in West Bromwich with its white roofs, navy seats, red-brick East Stand and white lattice gantry, a throstle on a hawthorn branch, the town hall and a timber-framed house, with a football and a navy-and-white scarf in the foreground",
     colors: {
       primary: "#1b3f8b",
       deep: "#08142e",
