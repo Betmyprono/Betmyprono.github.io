@@ -1826,7 +1826,7 @@ export const quizzes = [
       { value: "1", label: "FA Trophy" },
     ],
     imageAlt:
-      "Retro poster of a football and amber-and-black scarf in front of a compact floodlit stadium with covered stands, with a Gothic college chapel and spires on the night skyline of Cambridge",
+      "Retro aerial poster of the Abbey Stadium with grey roofs, bright yellow roof trusses, amber and black seats and CAMBRIDGE in amber on two signs, a big cheerful moose mascot in an amber-and-black scarf raising a coconut with a straw on the roof, a round amber-and-black 1912 crest with a bridge, King's College Chapel, a wooden arched bridge over the River Cam, a clock on a stone pillar, red-brick terraced houses, a student poling a punt, and a football and amber-and-black scarf on the cream margin",
     colors: {
       primary: "#f2a516",
       deep: "#151005",
