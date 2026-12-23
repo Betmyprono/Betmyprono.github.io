@@ -1127,7 +1127,7 @@ function buildAnalyticsPage() {
   <meta name="apple-mobile-web-app-title" content="Three Lions">
   <link rel="preload" href="/assets/fonts/anton-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/assets/fonts/outfit-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/assets/css/analytics.css">
+  <link rel="stylesheet" href="/assets/css/analytics.css?v=2">
 </head>
 <body data-view="analytics">
   <a class="skip-link" href="#main">Aller au contenu</a>

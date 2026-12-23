@@ -593,6 +593,33 @@ img {
   color: var(--muted);
 }
 
+/* Compact tables (sources, languages) must fit inside the two side panels. */
+.analytics__table.analytics__table--compact {
+  min-width: 0;
+}
+
+@media (min-width: 721px) {
+  .analytics__table--compact th {
+    padding: 12px 10px;
+    white-space: normal;
+    vertical-align: bottom;
+  }
+
+  .analytics__table--compact td {
+    padding: 12px 10px;
+  }
+
+  .analytics__table--compact th:first-child,
+  .analytics__table--compact td:first-child {
+    padding-left: 22px;
+  }
+
+  .analytics__table--compact th:last-child,
+  .analytics__table--compact td:last-child {
+    padding-right: 22px;
+  }
+}
+
 /* ---------- Footer ---------- */
 
 .footer {
