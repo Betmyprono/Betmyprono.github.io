@@ -1112,7 +1112,7 @@ export const quizzes = [
       { value: "4", label: "FA Cups" },
     ],
     imageAlt:
-      "Retro poster of a football and red-and-white scarf in front of a floodlit stadium with steelworks cooling towers and Sheffield chimneys",
+      "Retro poster of a playful dusk aerial view of Bramall Lane with red seats spelling SUFC in white, a blades-and-rose crest, golden sparks over old steelworks, Sheffield Town Hall clock tower, the glass dome of the Winter Garden, Park Hill flats, red-brick terraces, trams and the Peak District hills, with a football, red-and-white scarf, spoon and fork in the foreground",
     colors: {
       primary: "#e32636",
       deep: "#2a0709",
