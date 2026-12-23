@@ -2166,7 +2166,7 @@ export const quizzes = [
       { value: "1934", label: "Founded" },
     ],
     imageAlt:
-      "Retro poster of a football and a blue-and-white scarf in front of floodlit London Road, with Peterborough Cathedral and the city rooftops behind",
+      "Retro aerial poster of London Road with white-roofed stands, blue seats spelling POSH in giant white letters, a cheerful rabbit mascot in a top hat, monocle, bow tie and blue-and-white scarf holding a giant carrot and a football on the roof, a blue and gold shield crest with a winged lion holding keys and 1934, Peterborough Cathedral with its spires, a river with a stone bridge, a green steam train with red carriages, a red-brick mansion, terraced houses, trees and green fields, and a football and blue-and-white striped scarf on the cream margin",
     colors: {
       primary: "#0057b8",
       deep: "#071a3d",
