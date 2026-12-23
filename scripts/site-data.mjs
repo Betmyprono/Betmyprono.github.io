@@ -398,7 +398,7 @@ export const quizzes = [
       { value: "1899", label: "Founded" },
     ],
     imageAlt:
-      "Retro poster of a football and red-and-black scarf in front of a seaside stadium with a pier, beach huts and pine trees",
+"Retro poster of an aerial view of Vitality Stadium in Bournemouth with its white trussed main stand, black lattice roofs, red seats, a round club shop and a car park, with a football and red-and-black scarf in the foreground",
     colors: {
       primary: "#d81e2c",
       deep: "#2a0608",
