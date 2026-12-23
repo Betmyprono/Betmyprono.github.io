@@ -1554,7 +1554,7 @@ export const quizzes = [
       { value: "1914", label: "FA Cup" },
     ],
     imageAlt:
-      "Retro poster of a football and claret-and-sky-blue scarf in front of a floodlit stadium with Pendle Hill, trees and a hilltop tower",
+      "Retro aerial poster of Turf Moor with white lattice-truss roofs and claret and blue seats spelling CLARETS, a huge white stork holding a claret-and-light-blue scarf in its beak on the roof, the Singing Ringing Tree sculpture with musical notes on a green hill, a clock-tower hall, a red-brick cotton mill, a canal with a narrowboat, terraced houses, a dark bird in the sky, and a football and claret-and-sky-blue scarf in the foreground",
     colors: {
       primary: "#7a1f3d",
       deep: "#2a0615",
