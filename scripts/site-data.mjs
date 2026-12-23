@@ -1452,7 +1452,7 @@ export const quizzes = [
       { value: "2019", label: "FA Cup final" },
     ],
     imageAlt:
-      "Retro poster of a football and yellow-and-black scarf in front of a floodlit stadium with a giant hornet and elm trees",
+      "Retro aerial poster of Vicarage Road with yellow and red seats and WFC lettering, a giant cheerful hornet mascot holding a striped scarf over the roof, red-brown harts, a black grand piano with sparkly star sunglasses and musical notes, a hart crest, Cassiobury Park trees, a canal narrowboat, a white Art Deco town hall and red-brick houses, with a football and striped yellow-and-black scarf in the foreground",
     colors: {
       primary: "#ffe14b",
       deep: "#1c1503",
