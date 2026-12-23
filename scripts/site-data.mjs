@@ -432,7 +432,7 @@ export const quizzes = [
       { value: "2021", label: "Play-off winners" },
     ],
     imageAlt:
-      "Retro poster of a football and red-and-white scarf in front of a riverside stadium with a bridge and a bee in the sky",
+      "Retro poster of a floodlit night view inside Brentford's stadium with red-and-white seats, a smiling bee in a red-and-white scarf holding a honey jar, the Brentford FC crest, Kew Bridge, the Kew Gardens Palm House and London landmarks, with a football and red-and-white scarf in the foreground",
     colors: {
       primary: "#e30613",
       deep: "#2b0507",
