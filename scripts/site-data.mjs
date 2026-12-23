@@ -2200,7 +2200,7 @@ export const quizzes = [
       { value: "1886", label: "Founded" },
     ],
     imageAlt:
-      "Retro poster of a football and a green-and-white scarf in front of floodlit Home Park, with Plymouth's red-and-white lighthouse and the harbour behind",
+      "Retro aerial poster of Home Park with sweeping white curved roofs, dark green seats spelling ARGYLE in white letters, green pitch, red-brick base, a big park of trees and a city skyline, a cheerful pilgrim mascot in a black top hat, a green-and-white scarf and a football on a striped red-and-white lighthouse on the hill, a green shield crest with a white ship and 1886, two tall sailing ships on the blue sea, red flags, a columned portico beside a stone fort, and a cheerful grey shark in the harbour, with a football and a green-and-white scarf on the cream margin",
     colors: {
       primary: "#0b6e3b",
       deep: "#052416",
