@@ -1044,7 +1044,7 @@ export const quizzes = [
       { value: "1982", label: "Top-flight debut" },
     ],
     imageAlt:
-      "Retro poster of a football and white-and-black scarf in front of a floodlit stadium with a swan, a sailboat and Swansea Bay hills",
+      "Retro poster of a playful aerial view of the Swansea.com Stadium with its white roof of lattice masts, dark seats and a swan-and-castle crest, a giant white swan carrying a black-and-white scarf over Swansea Bay with Mumbles Lighthouse, the pier, a sailboat and Swansea Castle, and two cygnets with a football in the foreground",
     colors: {
       primary: "#eaf0f2",
       deep: "#0e1c24",
