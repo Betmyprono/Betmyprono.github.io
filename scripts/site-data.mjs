@@ -602,7 +602,7 @@ export const quizzes = [
       { value: "1", label: "League title" },
     ],
     imageAlt:
-      "Retro poster of a football and red-and-white scarf in front of a stadium by a river, with a castle on a hill and oak trees",
+      "Retro poster of a smiling Robin Hood mascot in green with a red-and-white scarf holding a football at the City Ground, with a red stand, Nottingham Castle, Wollaton Hall, the River Trent and a big oak tree",
     colors: {
       primary: "#e32636",
       deep: "#2a0709",
