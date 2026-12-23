@@ -1180,7 +1180,7 @@ export const quizzes = [
       { value: "1864", label: "Founded" },
     ],
     imageAlt:
-      "Retro poster of a football and red-and-white scarf in front of a floodlit stadium with a Welsh castle, round towers and hills",
+      "Retro poster of a playful aerial view of the Racecourse Ground with its red Kop stand, a big red Welsh dragon flying over it with a red-and-white scarf and a baby dragon peeking over the roof, a two-dragon crest, St Giles' church tower, a red-brick clock-tower hall, a brewery chimney, terraced houses, poplars and Welsh hills, with a football, red-and-white scarf, pint of lager and daffodils in the foreground",
     colors: {
       primary: "#e32636",
       deep: "#260608",
