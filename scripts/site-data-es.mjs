@@ -7,7 +7,7 @@ export const siteEs = {
   shortName: "Three Lions Quiz",
   tagline: "El quiz de fútbol de Inglaterra",
   description:
-    "Noventa y cinco quizzes de fútbol hechos por aficionados: Inglaterra, veinte clubes de la Premier League, veinticuatro de la Championship, veinticuatro de la League One, tres clubes amateur y veintitrés gigantes europeos de siete países. 5006 preguntas, cuatro formatos y cuatro modos de juego.",
+    "Ciento diecinueve quizzes de fútbol hechos por aficionados: Inglaterra, veinte clubes de la Premier League, veinticuatro de la Championship, veinticuatro de la League One, veinticuatro de la League Two, tres clubes amateur y veintitrés gigantes europeos de siete países. 6278 preguntas, cuatro formatos y cuatro modos de juego.",
 };
 
 export const categoriesEs = [
@@ -28,6 +28,12 @@ export const categoriesEs = [
     label: "League One",
     aria: "Clubes de la League One",
     blurb: "Veinticuatro clubes de la tercera división. Elige tu escudo y demuestra lo que sabes.",
+  },
+  {
+    id: "league-two",
+    label: "League Two",
+    aria: "Clubes de la League Two",
+    blurb: "Veinticuatro clubes de la cuarta división. Elige tu escudo y demuestra lo que sabes.",
   },
   {
     id: "amateur-club",

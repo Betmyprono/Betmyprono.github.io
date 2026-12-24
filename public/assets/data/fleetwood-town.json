@@ -1,0 +1,434 @@
+{
+  "id": "fleetwood-town",
+  "questions": [
+    {
+      "theme": "Club Identity",
+      "level": 1,
+      "q": "Which stadium is Fleetwood Town's home ground?",
+      "options": ["Highbury Stadium", "Bloomfield Road", "Vale Park", "Gresty Road"],
+      "answer": 0,
+      "fact": "Fleetwood Town play at Highbury Stadium in Fleetwood, Lancashire."
+    },
+    {
+      "theme": "Club Identity",
+      "level": 1,
+      "q": "What is Fleetwood Town's main nickname?",
+      "options": ["The Cod Army", "The Seasiders", "The Mariners", "The Shrimpers"],
+      "answer": 0,
+      "fact": "Fleetwood Town's supporters and club are known as the Cod Army."
+    },
+    {
+      "theme": "Club Identity",
+      "level": 1,
+      "q": "In which year was the original Fleetwood club founded?",
+      "options": ["1889", "1908", "1928", "1997"],
+      "answer": 1,
+      "fact": "The original Fleetwood club was founded in 1908, although the current club dates from a 1997 reformation."
+    },
+    {
+      "theme": "Club Identity",
+      "level": 1,
+      "q": "What are Fleetwood Town's home colours?",
+      "options": ["Red shirts with white sleeves", "Blue and white stripes", "Yellow and black", "Green and white"],
+      "answer": 0,
+      "fact": "Fleetwood wear red shirts with white sleeves and white shorts at home."
+    },
+    {
+      "theme": "Club Identity",
+      "level": 1,
+      "q": "In which English county is Fleetwood Town based?",
+      "options": ["Lancashire", "Yorkshire", "Cumbria", "Merseyside"],
+      "answer": 0,
+      "fact": "Fleetwood is a coastal town in Lancashire, on the Fylde coast."
+    },
+    {
+      "theme": "Club Identity",
+      "level": 1,
+      "q": "Which seaside town does Fleetwood Town represent?",
+      "options": ["Fleetwood", "Blackpool", "Morecambe", "Cleethorpes"],
+      "answer": 0,
+      "fact": "Fleetwood Town represent the town of Fleetwood, at the northern tip of the Fylde coast in Lancashire."
+    },
+    {
+      "theme": "Club Identity",
+      "level": 1,
+      "q": "In which year was the current Fleetwood Town club reformed?",
+      "options": ["1976", "1977", "1997", "2002"],
+      "answer": 2,
+      "fact": "The current club was formed in 1997 as Fleetwood Wanderers before taking the Fleetwood Town name in 2002."
+    },
+    {
+      "theme": "Stadium & Fans",
+      "level": 1,
+      "q": "Highbury Stadium stands next to which park in Fleetwood?",
+      "options": ["Memorial Park", "Stanley Park", "Victoria Park", "Moor Park"],
+      "answer": 0,
+      "fact": "Highbury Stadium is next to Memorial Park in Fleetwood."
+    },
+    {
+      "theme": "Stadium & Fans",
+      "level": 1,
+      "q": "What is the approximate capacity of Highbury Stadium?",
+      "options": ["3,200", "5,327", "8,500", "11,000"],
+      "answer": 1,
+      "fact": "Highbury Stadium has a capacity of about 5,327, with 2,672 seats."
+    },
+    {
+      "theme": "Honours",
+      "level": 1,
+      "q": "Which league did Fleetwood Town win in 2011-12 to reach the Football League?",
+      "options": ["Conference North", "Conference National", "League Two", "Northern Premier League"],
+      "answer": 1,
+      "fact": "Fleetwood won the Conference National in 2011-12 to reach the Football League for the first time."
+    },
+    {
+      "theme": "Honours",
+      "level": 1,
+      "q": "Which club did Fleetwood Town beat in the 2014 League Two play-off final?",
+      "options": ["Burton Albion", "York City", "Southend United", "Cambridge United"],
+      "answer": 0,
+      "fact": "Fleetwood beat Burton Albion 1-0 at Wembley in the 2014 League Two play-off final."
+    },
+    {
+      "theme": "Honours",
+      "level": 1,
+      "q": "Which club did Fleetwood Town beat in the 2010 Conference North play-off final?",
+      "options": ["Alfreton Town", "Droylsden", "Southport", "Barrow"],
+      "answer": 0,
+      "fact": "Fleetwood beat Alfreton Town 2-1 in the 2010 Conference North play-off final."
+    },
+    {
+      "theme": "Modern Era",
+      "level": 1,
+      "q": "In which year did Fleetwood Town first play in the Football League?",
+      "options": ["2010", "2011", "2012", "2014"],
+      "answer": 2,
+      "fact": "Fleetwood played their first Football League season in 2012-13 after winning the Conference."
+    },
+    {
+      "theme": "Modern Era",
+      "level": 1,
+      "q": "Which manager led Fleetwood Town to the 2011-12 Conference title?",
+      "options": ["Micky Mellon", "Graham Alexander", "Uwe Rösler", "Joey Barton"],
+      "answer": 0,
+      "fact": "Micky Mellon managed Fleetwood to the Conference National title in 2011-12."
+    },
+    {
+      "theme": "Cup Glory",
+      "level": 1,
+      "q": "Fleetwood Town reached the quarter-finals of which cup in 2026-27?",
+      "options": ["Carabao Cup", "FA Cup", "EFL Trophy", "FA Vase"],
+      "answer": 0,
+      "fact": "Fleetwood reached the 2026-27 Carabao Cup quarter-finals, the club's best ever run in the competition."
+    },
+    {
+      "theme": "Club History",
+      "level": 2,
+      "q": "The original Fleetwood club folded in 1976 and was reformed as Fleetwood Town in which year?",
+      "options": ["1976", "1977", "1982", "1997"],
+      "answer": 1,
+      "fact": "Fleetwood Town was re-established in 1977 after the previous club folded in 1976."
+    },
+    {
+      "theme": "Club History",
+      "level": 2,
+      "q": "Fleetwood were runners-up in the 1984-85 FA Vase, losing 3-1 at Wembley to which club?",
+      "options": ["Halesowen Town", "Bishop Auckland", "Matlock Town", "Alfreton Town"],
+      "answer": 0,
+      "fact": "Fleetwood lost 3-1 to Halesowen Town in the 1984-85 FA Vase final at Wembley."
+    },
+    {
+      "theme": "Cup Glory",
+      "level": 2,
+      "q": "In which year did Fleetwood Town beat Arsenal on penalties in the Carabao Cup?",
+      "options": ["2024", "2025", "2026", "2023"],
+      "answer": 2,
+      "fact": "Fleetwood beat Arsenal 5-3 on penalties after a 1-1 draw at Highbury Stadium on 27 October 2026."
+    },
+    {
+      "theme": "Cup Glory",
+      "level": 2,
+      "q": "How many penalties did Fleetwood Town score in their 2026 shoot-out win over Arsenal?",
+      "options": ["3", "4", "5", "6"],
+      "answer": 2,
+      "fact": "Fleetwood converted all five of their penalties, with Conor Haughey scoring the decisive kick."
+    },
+    {
+      "theme": "Cup Glory",
+      "level": 2,
+      "q": "Which Fleetwood goalkeeper saved Bruno Guimarães's penalty in the 2026 shoot-out against Arsenal?",
+      "options": ["Jay Lynch", "Jordan Pickford", "Thimothée Lo-Tutala", "David Button"],
+      "answer": 0,
+      "fact": "Jay Lynch saved Bruno Guimarães's spot-kick as Fleetwood beat Arsenal 5-3 on penalties in October 2026."
+    },
+    {
+      "theme": "Cup Glory",
+      "level": 2,
+      "q": "Who scored Fleetwood Town's goal in the 1-1 draw with Arsenal in October 2026?",
+      "options": ["Aaron Loupalo-Bi", "Mark Helm", "Ched Evans", "Ronan Coughlan"],
+      "answer": 0,
+      "fact": "Aaron Loupalo-Bi gave Fleetwood the lead in the 21st minute before Viktor Gyökeres equalised."
+    },
+    {
+      "theme": "Modern Era",
+      "level": 2,
+      "q": "Who was Fleetwood Town's head coach during their 2026-27 Carabao Cup run?",
+      "options": ["Matt Lawlor", "Pete Wild", "Charlie Adam", "Scott Brown"],
+      "answer": 0,
+      "fact": "Matt Lawlor was Fleetwood's head coach, having been given the job permanently in March 2026."
+    },
+    {
+      "theme": "Modern Era",
+      "level": 2,
+      "q": "Which club beat Fleetwood Town 4-0 in the 2026-27 Carabao Cup quarter-final?",
+      "options": ["Everton", "Liverpool", "Manchester City", "Newcastle United"],
+      "answer": 0,
+      "fact": "Everton won 4-0 at Highbury Stadium on 17 December 2026 to end Fleetwood's cup run."
+    },
+    {
+      "theme": "Modern Era",
+      "level": 2,
+      "q": "Who was Fleetwood Town's top league goalscorer in 2025-26?",
+      "options": ["Mark Helm", "Ronan Coughlan", "Jayden Stockley", "Ched Evans"],
+      "answer": 0,
+      "fact": "Mark Helm scored 10 league goals in 2025-26, Fleetwood's top league scorer that season."
+    },
+    {
+      "theme": "Modern Era",
+      "level": 2,
+      "q": "Where did Fleetwood Town finish in League Two in 2025-26?",
+      "options": ["9th", "12th", "15th", "18th"],
+      "answer": 2,
+      "fact": "Fleetwood finished 15th in League Two in 2025-26 with 61 points."
+    },
+    {
+      "theme": "Legends",
+      "level": 2,
+      "q": "Which future England striker played for Fleetwood Town in 2011-12 before joining Leicester City?",
+      "options": ["Jamie Vardy", "Charlie Austin", "Rickie Lambert", "Grant Holt"],
+      "answer": 0,
+      "fact": "Jamie Vardy scored regularly for Fleetwood in 2011-12 before joining Leicester City in May 2012."
+    },
+    {
+      "theme": "Legends",
+      "level": 2,
+      "q": "Who scored Fleetwood Town's winning goal in the 2014 League Two play-off final?",
+      "options": ["Antoni Sarcevic", "Jamie Vardy", "David Ball", "Matty Blair"],
+      "answer": 0,
+      "fact": "Antoni Sarcevic's free-kick gave Fleetwood a 1-0 win over Burton Albion in the 2014 play-off final."
+    },
+    {
+      "theme": "Legends",
+      "level": 2,
+      "q": "Who was Fleetwood Town's manager for the 2014 League Two play-off final win?",
+      "options": ["Graham Alexander", "Micky Mellon", "Uwe Rösler", "Joey Barton"],
+      "answer": 0,
+      "fact": "Graham Alexander was Fleetwood's manager when they won promotion to League One in 2014."
+    },
+    {
+      "theme": "Club History",
+      "level": 2,
+      "q": "Fleetwood Town's best league finish, 4th in League One in 2016-17, came under which manager?",
+      "options": ["Uwe Rösler", "Graham Alexander", "Joey Barton", "Simon Grayson"],
+      "answer": 0,
+      "fact": "Uwe Rösler managed Fleetwood to 4th in League One in 2016-17, their highest ever league finish."
+    },
+    {
+      "theme": "Club History",
+      "level": 2,
+      "q": "In which division did Fleetwood Town finish 4th in 2016-17?",
+      "options": ["League One", "Championship", "League Two", "Conference"],
+      "answer": 0,
+      "fact": "Fleetwood finished 4th in League One in 2016-17 before losing to Bradford City in the play-off semi-finals."
+    },
+    {
+      "theme": "Club History",
+      "level": 2,
+      "q": "In which year was Fleetwood Town relegated from League One to League Two?",
+      "options": ["2022", "2023", "2024", "2025"],
+      "answer": 2,
+      "fact": "Fleetwood were relegated to League Two at the end of the 2023-24 season."
+    },
+    {
+      "theme": "Stadium & Fans",
+      "level": 2,
+      "q": "The Parkside Stand at Highbury Stadium was completed in which year?",
+      "options": ["2007", "2011", "2014", "2018"],
+      "answer": 1,
+      "fact": "The Parkside Stand was completed in the spring of 2011 and opened fully that April."
+    },
+    {
+      "theme": "Club History",
+      "level": 2,
+      "q": "Fleetwood's Poolfoot Farm training ground was opened in 2016 by which Manchester United legend?",
+      "options": ["Sir Alex Ferguson", "Sir Bobby Charlton", "Gary Neville", "Ryan Giggs"],
+      "answer": 0,
+      "fact": "Sir Alex Ferguson officially opened the £8 million Poolfoot Farm training ground in April 2016."
+    },
+    {
+      "theme": "Club History",
+      "level": 2,
+      "q": "Which manager was sacked by Fleetwood Town in January 2026 before Matt Lawlor took over?",
+      "options": ["Pete Wild", "Charlie Adam", "Scott Brown", "Lee Johnson"],
+      "answer": 0,
+      "fact": "Pete Wild was sacked on 25 January 2026 and Matt Lawlor took charge as interim head coach."
+    },
+    {
+      "theme": "Club History",
+      "level": 2,
+      "q": "Which manager was in charge when Fleetwood Town were relegated from League One in 2024?",
+      "options": ["Charlie Adam", "Scott Brown", "Lee Johnson", "Pete Wild"],
+      "answer": 0,
+      "fact": "Charlie Adam was Fleetwood's head coach when the club was relegated from League One in 2024."
+    },
+    {
+      "theme": "Cup Glory",
+      "level": 3,
+      "q": "Fleetwood Town's best FA Cup run came in 2022-23, when they reached which round?",
+      "options": ["Third round", "Fourth round", "Fifth round", "Quarter-final"],
+      "answer": 2,
+      "fact": "Fleetwood reached the fifth round of the FA Cup in 2022-23, their best ever run in the competition."
+    },
+    {
+      "theme": "Club Identity",
+      "level": 3,
+      "q": "What is Fleetwood Town's traditional nickname besides the Cod Army?",
+      "options": ["The Fishermen", "The Seasiders", "The Tangerines", "The Shrimps"],
+      "answer": 0,
+      "fact": "Fleetwood's traditional nickname is the Fishermen, a nod to the town's fishing history."
+    },
+    {
+      "theme": "Club History",
+      "level": 3,
+      "q": "Which ground did Fleetwood leave in 1939 to move to Highbury Stadium?",
+      "options": ["North Euston Ground", "Bloomfield Road", "Deacon Road", "Park Avenue"],
+      "answer": 0,
+      "fact": "Fleetwood played at the North Euston Ground until moving to Highbury Stadium in 1939."
+    },
+    {
+      "theme": "Records & Origins",
+      "level": 3,
+      "q": "Fleetwood Town's record victory, 13-0, was against which club?",
+      "options": ["Oldham Town", "Oldham Athletic", "Matlock Town", "Halesowen Town"],
+      "answer": 0,
+      "fact": "Fleetwood's record win is 13-0 against Oldham Town."
+    },
+    {
+      "theme": "Records & Origins",
+      "level": 3,
+      "q": "In which year did Fleetwood Town move to Highbury Stadium?",
+      "options": ["1908", "1928", "1939", "1950"],
+      "answer": 2,
+      "fact": "Fleetwood moved to Highbury Stadium, next to Memorial Park, in 1939."
+    },
+    {
+      "theme": "Club History",
+      "level": 3,
+      "q": "Fleetwood became founder members of which league in 1968?",
+      "options": ["Northern Premier League", "North West Counties League", "Conference North", "Lancashire Combination"],
+      "answer": 0,
+      "fact": "Fleetwood were founder members of the Northern Premier League in 1968."
+    },
+    {
+      "theme": "Club History",
+      "level": 3,
+      "q": "In which season did the original Fleetwood club win the Lancashire Combination?",
+      "options": ["1908-09", "1923-24", "1933-34", "1946-47"],
+      "answer": 1,
+      "fact": "The original Fleetwood club won the Lancashire Combination in 1923-24."
+    },
+    {
+      "theme": "Club History",
+      "level": 3,
+      "q": "Which title did Fleetwood Wanderers win in 1998-99?",
+      "options": [
+        "North West Counties League First Division",
+        "Northern Premier League",
+        "Conference North",
+        "Lancashire League"
+      ],
+      "answer": 0,
+      "fact": "Fleetwood Wanderers won the North West Counties League First Division title in 1998-99."
+    },
+    {
+      "theme": "Modern Era",
+      "level": 3,
+      "q": "What was the score when Fleetwood Town beat Burton Albion in the 2014 League Two play-off final?",
+      "options": ["1-0", "2-0", "2-1", "3-2"],
+      "answer": 0,
+      "fact": "Fleetwood beat Burton Albion 1-0 at Wembley in the 2014 League Two play-off final."
+    },
+    {
+      "theme": "Modern Era",
+      "level": 3,
+      "q": "At which stadium was the 2014 League Two play-off final played?",
+      "options": ["Wembley Stadium", "Old Trafford", "Millennium Stadium", "Villa Park"],
+      "answer": 0,
+      "fact": "Fleetwood beat Burton Albion 1-0 at Wembley Stadium in the 2014 play-off final."
+    },
+    {
+      "theme": "Cup Glory",
+      "level": 3,
+      "q": "On what date did Fleetwood Town beat Arsenal on penalties in the Carabao Cup?",
+      "options": ["27 October 2026", "17 December 2026", "27 October 2025", "5 November 2026"],
+      "answer": 0,
+      "fact": "Fleetwood beat Arsenal 5-3 on penalties after a 1-1 draw at Highbury Stadium on 27 October 2026."
+    },
+    {
+      "theme": "Cup Glory",
+      "level": 3,
+      "q": "Who scored Everton's first goal in their 4-0 win at Fleetwood Town in December 2026?",
+      "options": ["James Tarkowski", "Thierno Barry", "Tyrique George", "Jordan Pickford"],
+      "answer": 0,
+      "fact": "James Tarkowski put Everton ahead in the 26th minute of their 4-0 Carabao Cup win at Highbury."
+    },
+    {
+      "theme": "Cup Glory",
+      "level": 3,
+      "q": "How many goals did Thierno Barry score for Everton at Highbury Stadium in December 2026?",
+      "options": ["1", "2", "3", "4"],
+      "answer": 1,
+      "fact": "Thierno Barry scored twice in six minutes early in the second half of Everton's 4-0 win at Fleetwood."
+    },
+    {
+      "theme": "Club Identity",
+      "level": 3,
+      "q": "Who was Fleetwood Town's chairman in 2026?",
+      "options": ["Jamie Pilley", "Andy Pilley", "Steve Curwood", "Brad Galinson"],
+      "answer": 0,
+      "fact": "Jamie Pilley took over as Fleetwood's owner and chairman in May 2024 after his father Andy."
+    },
+    {
+      "theme": "Club History",
+      "level": 3,
+      "q": "Andy Pilley, Fleetwood's former chairman, was jailed in 2023 for how many years?",
+      "options": ["5", "8", "13", "20"],
+      "answer": 2,
+      "fact": "Andy Pilley was jailed for 13 years in July 2023 for fraud offences relating to corporate energy contracts."
+    },
+    {
+      "theme": "Stadium & Fans",
+      "level": 3,
+      "q": "Which club is Fleetwood Town's main local rival on the Fylde coast?",
+      "options": ["Blackpool", "Preston North End", "Morecambe", "Wigan Athletic"],
+      "answer": 0,
+      "fact": "Fleetwood have a growing rivalry with Fylde coast neighbours Blackpool, known as the Fylde Coast derby."
+    },
+    {
+      "theme": "Cup Glory",
+      "level": 3,
+      "q": "In which round did Fleetwood Town's 2026-27 Carabao Cup run end?",
+      "options": ["Third round", "Fourth round", "Quarter-final", "Semi-final"],
+      "answer": 2,
+      "fact": "Fleetwood's 2026-27 Carabao Cup run ended in the quarter-finals with a 0-4 home defeat to Everton."
+    },
+    {
+      "theme": "Cup Glory",
+      "level": 3,
+      "q": "Fleetwood Town's penalty win over Arsenal in October 2026 came in which round of the Carabao Cup?",
+      "options": ["First round", "Second round", "Round of 16", "Quarter-final"],
+      "answer": 2,
+      "fact": "Fleetwood beat Arsenal in the round of 16 of the 2026-27 Carabao Cup to reach the quarter-finals for the first time."
+    }
+  ]
+}

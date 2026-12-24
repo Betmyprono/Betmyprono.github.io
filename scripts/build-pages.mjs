@@ -92,7 +92,7 @@ const STR = {
     hubKicker: "English football · 100% fan-made",
     hubH1: "The beautiful game,<span>club by club.</span>",
     hubLead: (n, q) =>
-      `Ninety-five quizzes. ${q} questions. From Wembley to Anfield, from the Premier League and the Championship to League One, the amateur game and Europe's biggest clubs. Pick your badge and prove you know your football.`,
+      `One hundred and nineteen quizzes. ${q} questions. From Wembley to Anfield, from the Premier League and the Championship to League One, League Two, the amateur game and Europe's biggest clubs. Pick your badge and prove you know your football.`,
     crestAlt: "Three Lions Quiz crest: three golden lions above a red cross shield and a football",
     tabsAria: "Choose a quiz category",
     statsAria: "The site in numbers",
@@ -128,7 +128,7 @@ const STR = {
     feature3Title: "A story with every answer",
     feature3Text:
       "Every question comes with a short, checked fact. Learn something new, settle an argument, and come back for a place in your club's local hall of fame.",
-    signoff: "Ninety-five badges. Seven countries. <span>Pick your quiz and sing your song.</span>",
+    signoff: "One hundred and nineteen badges. Seven countries. <span>Pick your quiz and sing your song.</span>",
     footerHub:
       "Three Lions Quiz — an unofficial quiz made by fans. Not linked to the FA, the Premier League, the EFL or any club.",
     footerHand: "Made with love in England.",
@@ -144,7 +144,7 @@ const STR = {
     chooseCountry: "Choose a country",
     panelCount: (num, total, n) => `${num} / ${total} · ${n} ${n === 1 ? "quiz" : "quizzes"}`,
     whatsappText: (url) =>
-      `Three Lions Quiz — 95 free football quizzes. Pick your badge and prove your football knowledge: ${url}`,
+      `Three Lions Quiz — 119 free football quizzes. Pick your badge and prove your football knowledge: ${url}`,
     metaDescSuffix: (n) => `${n} questions, four formats and four game modes.`,
     heroStatsAria: "Quiz in numbers",
     matchSheet: "Match sheet",
@@ -203,7 +203,7 @@ const STR = {
     hubKicker: "Fútbol inglés · 100 % hecho por aficionados",
     hubH1: "El bello juego,<span>club a club.</span>",
     hubLead: (n, q) =>
-      `Noventa y cinco quizzes. ${q} preguntas. De Wembley a Anfield, de la Premier League y la Championship a la League One, el fútbol amateur y los grandes clubes de Europa. Elige tu escudo y demuestra cuánto sabes de fútbol.`,
+      `Ciento diecinueve quizzes. ${q} preguntas. De Wembley a Anfield, de la Premier League y la Championship a la League One, la League Two, el fútbol amateur y los grandes clubes de Europa. Elige tu escudo y demuestra cuánto sabes de fútbol.`,
     crestAlt: "Escudo de Three Lions Quiz: tres leones dorados sobre un escudo con cruz roja y un balón",
     tabsAria: "Elige una categoría de quiz",
     statsAria: "El sitio en cifras",
@@ -239,7 +239,7 @@ const STR = {
     feature3Title: "Una historia en cada respuesta",
     feature3Text:
       "Cada pregunta incluye un dato breve y comprobado. Aprende algo nuevo, resuelve una discusión y vuelve a por un puesto en el salón de la fama de tu club.",
-    signoff: "Noventa y cinco escudos. Siete países. <span>Elige tu quiz y canta tu canción.</span>",
+    signoff: "Ciento diecinueve escudos. Siete países. <span>Elige tu quiz y canta tu canción.</span>",
     footerHub:
       "Three Lions Quiz — un quiz no oficial hecho por aficionados. Sin vínculo con la FA, la Premier League, la EFL ni ningún club.",
     footerHand: "Hecho con cariño en Inglaterra.",
@@ -256,7 +256,7 @@ const STR = {
     chooseCountry: "Elige un país",
     panelCount: (num, total, n) => `${num} / ${total} · ${n} ${n === 1 ? "quiz" : "quizzes"}`,
     whatsappText: (url) =>
-      `Three Lions Quiz — 95 quizzes de fútbol gratis. Elige tu escudo y demuestra lo que sabes de fútbol: ${url}`,
+      `Three Lions Quiz — 119 quizzes de fútbol gratis. Elige tu escudo y demuestra lo que sabes de fútbol: ${url}`,
     metaDescSuffix: (n) => `${n} preguntas, cuatro formatos y cuatro modos de juego.`,
     heroStatsAria: "El quiz en cifras",
     matchSheet: "Ficha del partido",

@@ -1,0 +1,429 @@
+{
+  "id": "northampton-town",
+  "questions": [
+    {
+      "theme": "Club Identity",
+      "level": 1,
+      "q": "What is Northampton Town's main nickname?",
+      "options": ["The Cobblers", "The Exiles", "The Bantams", "The Valiants"],
+      "answer": 0,
+      "fact": "Northampton Town are called the Cobblers after the town's historic shoe-making industry, and their fans are known as the Shoe Army."
+    },
+    {
+      "theme": "Club Identity",
+      "level": 1,
+      "q": "In which year was Northampton Town founded?",
+      "options": ["1897", "1889", "1905", "1876"],
+      "answer": 0,
+      "fact": "Northampton Town were founded in March 1897 by a group of local school teachers at The Princess Royal Inn on Wellingborough Road."
+    },
+    {
+      "theme": "Club Identity",
+      "level": 2,
+      "q": "What are Northampton Town's traditional colours?",
+      "options": ["Claret and white", "Blue and white", "Red and white", "Amber and black"],
+      "answer": 0,
+      "fact": "Northampton Town traditionally play in claret and white, colours that give the club its distinctive kits."
+    },
+    {
+      "theme": "Club Identity",
+      "level": 2,
+      "q": "Which pub was Northampton Town formed at in 1897?",
+      "options": ["The Princess Royal Inn", "The Red Lion", "The Swan and Helmet", "The White Hart"],
+      "answer": 0,
+      "fact": "The club was formed at The Princess Royal Inn on Wellingborough Road in 1897 by local teachers and a solicitor."
+    },
+    {
+      "theme": "Club Identity",
+      "level": 1,
+      "q": "Which stadium is Northampton Town's home ground?",
+      "options": ["Sixfields Stadium", "County Ground", "The Hive", "Vale Park"],
+      "answer": 0,
+      "fact": "Northampton Town have played at Sixfields Stadium, an all-seater ground with a capacity of 8,203, since 1994."
+    },
+    {
+      "theme": "Club Identity",
+      "level": 3,
+      "q": "What was the club's original chosen name before objections from the town's rugby club?",
+      "options": ["Northampton Football Club", "Northampton Athletic", "Northampton Rangers", "Northampton United"],
+      "answer": 0,
+      "fact": "The founders first chose 'Northampton Football Club' but changed it to Northampton Town Football Club after objections from the town's rugby club."
+    },
+    {
+      "theme": "Club History",
+      "level": 1,
+      "q": "In which year did Northampton Town join the Football League?",
+      "options": ["1920", "1912", "1930", "1905"],
+      "answer": 0,
+      "fact": "Northampton Town joined the Football League in 1920 as members of the new Division Three South."
+    },
+    {
+      "theme": "Club History",
+      "level": 1,
+      "q": "Which league title did Northampton win in 1908–09?",
+      "options": ["Southern League", "Division Three South", "Northern League", "Isthmian League"],
+      "answer": 0,
+      "fact": "Led by player-manager Herbert Chapman, Northampton won the Southern League in 1908–09."
+    },
+    {
+      "theme": "Club History",
+      "level": 2,
+      "q": "Which club beat Northampton 2–0 in the 1909 Charity Shield at The Oval?",
+      "options": ["Newcastle United", "Tottenham Hotspur", "Manchester United", "Aston Villa"],
+      "answer": 0,
+      "fact": "As Southern League champions, Northampton played Newcastle United in the 1909 Charity Shield and lost 2–0 at The Oval."
+    },
+    {
+      "theme": "Club History",
+      "level": 2,
+      "q": "Which club did Northampton lose 8–2 to in the FA Cup fifth round in 1970?",
+      "options": ["Manchester United", "Liverpool", "Leeds United", "Chelsea"],
+      "answer": 0,
+      "fact": "Northampton lost 8–2 to Manchester United in the 1970 FA Cup fifth round, with George Best scoring six goals."
+    },
+    {
+      "theme": "Club History",
+      "level": 3,
+      "q": "Which league did Northampton win in 1986–87 with 99 points and 103 goals?",
+      "options": ["Fourth Division", "Third Division", "Division Three South", "League Two"],
+      "answer": 0,
+      "fact": "Northampton won the 1986–87 Fourth Division title with a club record 99 points and 103 goals under manager Graham Carr."
+    },
+    {
+      "theme": "Club History",
+      "level": 2,
+      "q": "Which club beat Northampton 1–0 in the 1998 Second Division play-off final at Wembley?",
+      "options": ["Grimsby Town", "Bristol Rovers", "Cardiff City", "Swansea City"],
+      "answer": 0,
+      "fact": "Grimsby Town won 1–0 in the 1998 play-off final at Wembley in front of 62,998 fans, with around 40,000 following Northampton."
+    },
+    {
+      "theme": "Club History",
+      "level": 3,
+      "q": "Which club did Northampton beat 4–3 on aggregate in the 1998 play-off semi-final?",
+      "options": ["Bristol Rovers", "Grimsby Town", "Cardiff City", "Mansfield Town"],
+      "answer": 0,
+      "fact": "Northampton beat Bristol Rovers 4–3 on aggregate in the 1998 semi-final, winning the home leg 3–0 after a 3–1 away defeat."
+    },
+    {
+      "theme": "Club History",
+      "level": 3,
+      "q": "In how many years did Northampton move from the fourth tier to the first tier and back down again in the 1960s?",
+      "options": ["9", "5", "12", "15"],
+      "answer": 0,
+      "fact": "Northampton went from the Fourth Division to the First Division and back to the Fourth Division in nine years, a record in English football."
+    },
+    {
+      "theme": "Club History",
+      "level": 3,
+      "q": "How did Northampton's 2003–04 play-off semi-final against Mansfield Town end?",
+      "options": ["Mansfield won on penalties", "Northampton won on penalties", "Mansfield won 4–0", "Northampton won 2–1"],
+      "answer": 0,
+      "fact": "After a 3–3 aggregate draw in the 2004 semi-final, Mansfield Town won the penalty shoot-out 5–4."
+    },
+    {
+      "theme": "The 1960s Rise",
+      "level": 1,
+      "q": "Which manager led Northampton from the fourth tier to the first tier in the 1960s?",
+      "options": ["Dave Bowen", "Herbert Chapman", "Ian Atkins", "Graham Carr"],
+      "answer": 0,
+      "fact": "Dave Bowen managed Northampton from 1959 to 1967 and guided them from the Fourth Division to the First Division in five seasons."
+    },
+    {
+      "theme": "The 1960s Rise",
+      "level": 1,
+      "q": "Which club did Northampton beat 4–1 away on 17 April 1965 to seal promotion to the First Division?",
+      "options": ["Bury", "Carlisle United", "Exeter City", "Southend United"],
+      "answer": 0,
+      "fact": "Northampton won 4–1 at Bury on 17 April 1965 to reach the First Division for the first time in the club's history."
+    },
+    {
+      "theme": "The 1960s Rise",
+      "level": 2,
+      "q": "Where did Northampton finish in their only top-flight season, 1965–66?",
+      "options": ["21st, relegated", "17th", "14th", "22nd, relegated"],
+      "answer": 0,
+      "fact": "Northampton finished 21st in the First Division in 1965–66, their only season in the English top flight, and were relegated."
+    },
+    {
+      "theme": "The 1960s Rise",
+      "level": 3,
+      "q": "Who was Northampton's top league scorer in 1965–66 with nine goals?",
+      "options": ["Bobby Brown", "Don Martin", "Joe Kiernan", "Barry Lines"],
+      "answer": 0,
+      "fact": "Bobby Brown was Northampton's top league scorer in 1965–66 with nine goals and ten in all competitions."
+    },
+    {
+      "theme": "The 1960s Rise",
+      "level": 3,
+      "q": "Who did Northampton finish behind as runners-up in the Second Division in 1964–65?",
+      "options": ["Newcastle United", "Manchester United", "Leeds United", "Wolverhampton Wanderers"],
+      "answer": 0,
+      "fact": "Northampton were Second Division runners-up behind Newcastle United in 1964–65 and went up alongside them."
+    },
+    {
+      "theme": "The 1960s Rise",
+      "level": 3,
+      "q": "Which future England manager said the miracle of 1966 was Northampton reaching Division One?",
+      "options": ["Joe Mercer", "Alf Ramsey", "Don Revie", "Ron Greenwood"],
+      "answer": 0,
+      "fact": "Manchester City manager Joe Mercer later joked: 'The miracle of 1966 was not England winning the World Cup, but Northampton reaching Division One.'"
+    },
+    {
+      "theme": "Stadium & Fans",
+      "level": 1,
+      "q": "In which year did Northampton Town move to Sixfields Stadium?",
+      "options": ["1994", "1988", "2000", "1979"],
+      "answer": 0,
+      "fact": "Northampton left the County Ground and moved into the new Sixfields Stadium in October 1994."
+    },
+    {
+      "theme": "Stadium & Fans",
+      "level": 2,
+      "q": "Which club ground did Northampton share with Northamptonshire County Cricket Club?",
+      "options": ["The County Ground", "Sixfields Stadium", "Franklin's Gardens", "The Racecourse"],
+      "answer": 0,
+      "fact": "Northampton played at the County Ground from 1897 to 1994 and shared it with the county cricket club from 1905."
+    },
+    {
+      "theme": "Stadium & Fans",
+      "level": 3,
+      "q": "Which Northampton player and manager has the North Stand at Sixfields named after him?",
+      "options": ["Dave Bowen", "Tommy Fowler", "Ian Atkins", "Herbert Chapman"],
+      "answer": 0,
+      "fact": "The North Stand at Sixfields is the LCS Dave Bowen Stand, named after the man who took the club from the Fourth Division to the First."
+    },
+    {
+      "theme": "Stadium & Fans",
+      "level": 2,
+      "q": "Which club shared Sixfields Stadium with Northampton during the 2013–14 season?",
+      "options": ["Coventry City", "Milton Keynes Dons", "Peterborough United", "Rushden & Diamonds"],
+      "answer": 0,
+      "fact": "Coventry City played their home matches at Sixfields during the 2013–14 season while in dispute over their own ground."
+    },
+    {
+      "theme": "Stadium & Fans",
+      "level": 3,
+      "q": "What attendance was set at the County Ground for the 1965–66 league match with Fulham?",
+      "options": ["24,523", "18,000", "32,000", "21,000"],
+      "answer": 0,
+      "fact": "A County Ground record crowd of 24,523 watched Northampton lose 4–2 to Fulham in 1965–66, the club's highest home attendance."
+    },
+    {
+      "theme": "Honours & Records",
+      "level": 1,
+      "q": "Which league title did Northampton win in 2015–16?",
+      "options": ["League Two", "League One", "National League", "Southern League"],
+      "answer": 0,
+      "fact": "Northampton Town won the 2015–16 League Two championship under manager Chris Wilder."
+    },
+    {
+      "theme": "Honours & Records",
+      "level": 1,
+      "q": "In which season were Northampton promoted to League One as runners-up?",
+      "options": ["2005–06", "2003–04", "2009–10", "2012–13"],
+      "answer": 0,
+      "fact": "Northampton finished second in League Two in 2005–06 and were promoted to League One."
+    },
+    {
+      "theme": "Honours & Records",
+      "level": 2,
+      "q": "Which striker scored 29 league goals in Northampton's 1986–87 Fourth Division title season?",
+      "options": ["Richard Hill", "Trevor Morley", "George Reilly", "Steve Phillips"],
+      "answer": 0,
+      "fact": "Richard Hill scored 29 league goals in 1986–87 and was sold to Watford that summer."
+    },
+    {
+      "theme": "Honours & Records",
+      "level": 2,
+      "q": "Which player holds the Northampton Town record for most appearances?",
+      "options": ["Tommy Fowler", "Ian Sampson", "Richard Hill", "Dave Bowen"],
+      "answer": 0,
+      "fact": "Tommy Fowler made 552 first-team appearances for Northampton Town between 1946 and 1961."
+    },
+    {
+      "theme": "Honours & Records",
+      "level": 2,
+      "q": "How many successive wins did Northampton set as a club record in 2015–16?",
+      "options": ["9", "6", "12", "4"],
+      "answer": 0,
+      "fact": "Northampton broke their club record for successive wins in February 2016 by beating Wycombe Wanderers 1–0 for a ninth straight victory."
+    },
+    {
+      "theme": "Honours & Records",
+      "level": 3,
+      "q": "Which defender made 449 appearances for Northampton, second only to Tommy Fowler?",
+      "options": ["Ian Sampson", "Ian Hendon", "Charlie Goode", "Fraser Horsfall"],
+      "answer": 0,
+      "fact": "Centre-half and former captain Ian Sampson played 449 games for Northampton, second on the club's appearance list behind Tommy Fowler."
+    },
+    {
+      "theme": "Honours & Records",
+      "level": 3,
+      "q": "Which club did Northampton sign William Shaw from in 1925 in their first foreign transfer?",
+      "options": ["Barcelona", "Real Madrid", "Valencia", "Athletic Bilbao"],
+      "answer": 0,
+      "fact": "In 1925 Northampton signed William Shaw from Barcelona, the club's first transfer involving a foreign club."
+    },
+    {
+      "theme": "Cup Glory",
+      "level": 1,
+      "q": "Which club did Northampton beat 1–0 in the 1997 Third Division play-off final at Wembley?",
+      "options": ["Swansea City", "Cardiff City", "Bradford City", "Grimsby Town"],
+      "answer": 0,
+      "fact": "Northampton beat Swansea City 1–0 at Wembley on 24 May 1997 in their centenary season to win promotion to Division Two."
+    },
+    {
+      "theme": "Cup Glory",
+      "level": 1,
+      "q": "Which club beat Northampton 3–0 in the 2013 League Two play-off final at Wembley?",
+      "options": ["Bradford City", "Cheltenham Town", "Southend United", "Rochdale"],
+      "answer": 0,
+      "fact": "Bradford City beat Northampton Town 3–0 in the 2013 League Two play-off final at Wembley."
+    },
+    {
+      "theme": "Cup Glory",
+      "level": 2,
+      "q": "Who scored Northampton's 1997 play-off final winner from a twice-taken free kick in the 93rd minute?",
+      "options": ["John Frain", "Ian Sampson", "Neil Grayson", "Dave Savage"],
+      "answer": 0,
+      "fact": "Left-back John Frain scored with a retaken free kick deep into injury time to beat Swansea 1–0 in the 1997 play-off final."
+    },
+    {
+      "theme": "Cup Glory",
+      "level": 2,
+      "q": "What was the score when Manchester United beat Northampton in the 2016–17 EFL Cup third round?",
+      "options": ["3–1", "2–0", "4–1", "1–0"],
+      "answer": 0,
+      "fact": "Manchester United beat Northampton Town 3–1 at Sixfields in the third round of the 2016–17 EFL Cup."
+    },
+    {
+      "theme": "Cup Glory",
+      "level": 3,
+      "q": "Which club did Northampton beat 4–2 on aggregate in the 1997 play-off semi-final?",
+      "options": ["Cardiff City", "Swansea City", "Chester City", "Bristol Rovers"],
+      "answer": 0,
+      "fact": "Northampton beat Cardiff City 4–2 on aggregate in the 1997 play-off semi-final and then beat Swansea City in the final."
+    },
+    {
+      "theme": "Cup Glory",
+      "level": 3,
+      "q": "How did Northampton overturn a 2–0 first-leg deficit against Cheltenham in the 2013 play-off semi-final?",
+      "options": ["Won the second leg 3–0 away", "Won the second leg 4–1 away", "Won 2–0 and won on penalties", "Won the second leg 2–1 away"],
+      "answer": 0,
+      "fact": "After losing the home leg 2–0 to Cheltenham, Northampton won the away leg 3–0 to reach the 2013 League Two play-off final."
+    },
+    {
+      "theme": "Modern Era",
+      "level": 1,
+      "q": "Who was Northampton Town's manager in December 2026?",
+      "options": ["Stuart Maynard", "Chris Hogg", "Kevin Nolan", "Jon Brady"],
+      "answer": 0,
+      "fact": "Stuart Maynard was appointed Northampton Town manager on 8 December 2026 on a two-and-a-half-year contract."
+    },
+    {
+      "theme": "Modern Era",
+      "level": 1,
+      "q": "Where did Northampton finish in League One in 2025–26?",
+      "options": ["24th, relegated", "22nd, relegated", "19th", "21st, relegated"],
+      "answer": 0,
+      "fact": "Northampton finished bottom of League One in 2025–26 and were relegated to League Two."
+    },
+    {
+      "theme": "Modern Era",
+      "level": 2,
+      "q": "Which club did Stuart Maynard lead to the National League title before joining Northampton?",
+      "options": ["York City", "Chesterfield", "Wrexham", "Notts County"],
+      "answer": 0,
+      "fact": "Maynard won the 2025–26 National League title with York City, earning 108 points and scoring 114 goals as he was named Manager of the Year."
+    },
+    {
+      "theme": "Modern Era",
+      "level": 2,
+      "q": "On which date in December 2026 did Northampton sack manager Chris Hogg?",
+      "options": ["2 December 2026", "8 December 2026", "15 December 2026", "22 December 2026"],
+      "answer": 0,
+      "fact": "Northampton sacked Chris Hogg on 2 December 2026 after the club had won only four of their opening 23 matches in all competitions."
+    },
+    {
+      "theme": "Modern Era",
+      "level": 2,
+      "q": "Which manager was sacked by Northampton in March 2026 before their relegation from League One?",
+      "options": ["Kevin Nolan", "Jon Brady", "Chris Hogg", "Stuart Gray"],
+      "answer": 0,
+      "fact": "Kevin Nolan was dismissed in March 2026 prior to Northampton finishing bottom of League One."
+    },
+    {
+      "theme": "Modern Era",
+      "level": 2,
+      "q": "What happened to Northampton on the final day of the 2021–22 League Two season despite beating Barrow 3–1?",
+      "options": ["They missed automatic promotion", "They won the league title", "They were relegated", "They reached the play-off final"],
+      "answer": 0,
+      "fact": "Northampton won 3–1 at Barrow in 2021–22 but Bristol Rovers scored seven, so Northampton finished 4th and missed automatic promotion."
+    },
+    {
+      "theme": "Modern Era",
+      "level": 3,
+      "q": "Which club did Northampton beat on the final day of 2022–23 to finish third and go up to League One?",
+      "options": ["Tranmere Rovers", "Barrow", "Stockport County", "Sutton United"],
+      "answer": 0,
+      "fact": "Northampton beat Tranmere Rovers on the final day of 2022–23 to finish third in League Two and seal automatic promotion to League One."
+    },
+    {
+      "theme": "Modern Era",
+      "level": 3,
+      "q": "Former Brazil forward Alexandre Pato, part of the consortium that took over Northampton in September 2026, played for which Serie A club?",
+      "options": ["AC Milan", "Juventus", "Inter Milan", "AS Roma"],
+      "answer": 0,
+      "fact": "In September 2026 a consortium featuring former AC Milan and Brazil forward Alexandre Pato took over Northampton Town."
+    },
+    {
+      "theme": "Modern Era",
+      "level": 3,
+      "q": "Which club won 3–0 at Sixfields on 1 May 2021 as Northampton were relegated from League One?",
+      "options": ["Blackpool", "Wigan Athletic", "Portsmouth", "Sunderland"],
+      "answer": 0,
+      "fact": "Blackpool won 3–0 at Sixfields on 1 May 2021, confirming Northampton's relegation from League One after one season."
+    },
+    {
+      "theme": "Legends",
+      "level": 1,
+      "q": "Which manager guided Northampton to promotion from League Two in 2022–23?",
+      "options": ["Jon Brady", "Keith Curle", "Chris Wilder", "Ian Atkins"],
+      "answer": 0,
+      "fact": "Jon Brady managed Northampton Town from 2021 to 2025 and led them to third place and automatic promotion in 2022–23."
+    },
+    {
+      "theme": "Legends",
+      "level": 2,
+      "q": "Which player-manager led Northampton to the Southern League title in 1908–09?",
+      "options": ["Herbert Chapman", "Dave Bowen", "Jack English", "Tommy Fowler"],
+      "answer": 0,
+      "fact": "Herbert Chapman was Northampton's player-manager when they won the Southern League in 1908–09, before he went on to manage Arsenal."
+    },
+    {
+      "theme": "Legends",
+      "level": 2,
+      "q": "Which Northampton striker was named in the PFA League Two Team of the Year in 2022–23?",
+      "options": ["Sam Hoskins", "Mitch Pinnock", "Jon Guthrie", "Louis Appéré"],
+      "answer": 0,
+      "fact": "Sam Hoskins was included in the PFA League Two Team of the Year for his goals in Northampton's 2022–23 promotion season."
+    },
+    {
+      "theme": "Legends",
+      "level": 2,
+      "q": "Which manager led Northampton to promotion from League Two in 2005–06?",
+      "options": ["Colin Calderwood", "Martin Wilkinson", "Stuart Gray", "John Gorman"],
+      "answer": 0,
+      "fact": "Colin Calderwood managed Northampton to second place in League Two in 2005–06 before joining Nottingham Forest."
+    },
+    {
+      "theme": "Legends",
+      "level": 3,
+      "q": "Which manager was in charge when Northampton won the 1986–87 Fourth Division title?",
+      "options": ["Graham Carr", "Dave Bowen", "Ian Atkins", "Alan Buckley"],
+      "answer": 0,
+      "fact": "Graham Carr managed Northampton Town from 1985 to 1989 and led them to the Fourth Division title in 1986–87."
+    }
+  ]
+}

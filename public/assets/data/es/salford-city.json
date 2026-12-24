@@ -1,0 +1,694 @@
+{
+  "id": "salford-city",
+  "questions": [
+    {
+      "theme": "Identidad del club",
+      "level": 1,
+      "q": "¿Cuál es el apodo del Salford City?",
+      "options": [
+        "The Ammies",
+        "The Millers",
+        "The Dale",
+        "The Shrews"
+      ],
+      "answer": 0,
+      "fact": "Al Salford City se le conoce como The Ammies, nombre que procede de su antigua denominación, Salford Amateurs."
+    },
+    {
+      "theme": "Identidad del club",
+      "level": 1,
+      "q": "¿En qué año se fundó el Salford City?",
+      "options": [
+        "1940",
+        "1925",
+        "1886",
+        "1907"
+      ],
+      "answer": 0,
+      "fact": "El club se fundó en 1940 como Salford Central, con el nombre de una iglesia de Salford donde empezó a jugar."
+    },
+    {
+      "theme": "Identidad del club",
+      "level": 1,
+      "q": "¿Cómo se llama el estadio del Salford City?",
+      "options": [
+        "Moor Lane",
+        "Spotland",
+        "The Hive Stadium",
+        "Highbury Stadium"
+      ],
+      "answer": 0,
+      "fact": "El Salford juega en Moor Lane, conocido también como AIG Stadium desde 2026; el campo es su casa desde 1978."
+    },
+    {
+      "theme": "Identidad del club",
+      "level": 1,
+      "q": "¿Cuáles son los colores tradicionales del Salford City?",
+      "options": [
+        "Naranja y negro",
+        "Rojo y blanco",
+        "Azul y ámbar",
+        "Granate y azul claro"
+      ],
+      "answer": 0,
+      "fact": "Los colores tradicionales del Salford son el naranja y el negro, vestidos durante gran parte de su historia y recuperados para la temporada 2026–27."
+    },
+    {
+      "theme": "Identidad del club",
+      "level": 1,
+      "q": "¿En qué ciudad tiene su sede el Salford City?",
+      "options": [
+        "Salford, Gran Mánchester",
+        "Oldham, Gran Mánchester",
+        "Rochdale, Gran Mánchester",
+        "Stockport, Gran Mánchester"
+      ],
+      "answer": 0,
+      "fact": "Salford es una ciudad del Gran Mánchester, justo al oeste del centro de Mánchester."
+    },
+    {
+      "theme": "Identidad del club",
+      "level": 1,
+      "q": "¿Qué canción es el himno del Salford City, que suena cuando salen los equipos?",
+      "options": [
+        "Dirty Old Town",
+        "You'll Never Walk Alone",
+        "Blue Moon",
+        "Hi Ho Silver Lining"
+      ],
+      "answer": 0,
+      "fact": "Dirty Old Town la escribió el salfordense Ewan MacColl y la popularizaron The Pogues; suena antes de cada partido en casa del Salford."
+    },
+    {
+      "theme": "Identidad del club",
+      "level": 1,
+      "q": "¿En qué año completó la Class of '92 la compra del Salford City?",
+      "options": [
+        "2014",
+        "2008",
+        "2019",
+        "2017"
+      ],
+      "answer": 0,
+      "fact": "La compra por la Class of '92 del Manchester United se anunció el 27 de marzo de 2014, y Peter Lim compró después un 50% ese mismo año."
+    },
+    {
+      "theme": "Era moderna",
+      "level": 1,
+      "q": "¿En qué liga juega el Salford City en 2026–27?",
+      "options": [
+        "EFL League Two",
+        "EFL League One",
+        "La National League",
+        "La Championship"
+      ],
+      "answer": 0,
+      "fact": "El Salford City juega en la EFL League Two desde 2019 y en 2026–27 cumple su octava temporada consecutiva en la categoría."
+    },
+    {
+      "theme": "Era moderna",
+      "level": 1,
+      "q": "¿Cuál fue la primera temporada del Salford City en la English Football League?",
+      "options": [
+        "2019–20",
+        "2018–19",
+        "2016–17",
+        "2020–21"
+      ],
+      "answer": 0,
+      "fact": "El Salford llegó a la EFL por primera vez en 2019 tras ganar la final de los play-offs de la National League y jugó la 2019–20 en la League Two."
+    },
+    {
+      "theme": "Estadio y afición",
+      "level": 1,
+      "q": "¿Cuál es el aforo de Moor Lane, el estadio del Salford City?",
+      "options": [
+        "5.108",
+        "10.249",
+        "12.021",
+        "9.875"
+      ],
+      "answer": 0,
+      "fact": "Moor Lane tiene capacidad para 5.108 aficionados, 2.246 de ellos sentados, tras una gran remodelación entre 2016 y 2017."
+    },
+    {
+      "theme": "Palmarés",
+      "level": 1,
+      "q": "¿Qué copa ganó el Salford City en 2021?",
+      "options": [
+        "El EFL Trophy",
+        "El FA Trophy",
+        "La FA Cup",
+        "El título de la National League"
+      ],
+      "answer": 0,
+      "fact": "El Salford venció al Portsmouth por 4–2 en los penaltis en la final del EFL Trophy 2019–20, disputada el 13 de marzo de 2021."
+    },
+    {
+      "theme": "Palmarés",
+      "level": 1,
+      "q": "¿Qué ganó el Salford City en 2019 para llegar a la Football League?",
+      "options": [
+        "Los play-offs de la National League",
+        "El título de la National League North",
+        "El EFL Trophy",
+        "El FA Trophy"
+      ],
+      "answer": 0,
+      "fact": "El Salford ganó la final de los play-offs de la National League de 2019 en Wembley y llegó a la EFL por primera vez."
+    },
+    {
+      "theme": "Gloria copera",
+      "level": 1,
+      "q": "¿A qué club venció el Salford City en la final de los play-offs de la National League de 2019?",
+      "options": [
+        "AFC Fylde",
+        "Eastleigh",
+        "Solihull Moors",
+        "Notts County"
+      ],
+      "answer": 0,
+      "fact": "El Salford venció 3–0 al AFC Fylde en Wembley en la final de los play-offs de la National League de 2019."
+    },
+    {
+      "theme": "Historia del club",
+      "level": 1,
+      "q": "¿Qué título liguero ganó el Salford City en 2017–18?",
+      "options": [
+        "La National League North",
+        "La National League",
+        "La Northern Premier League",
+        "La North West Counties League"
+      ],
+      "answer": 0,
+      "fact": "El Salford ganó la National League North 2017–18 con los entrenadores Bernard Morley y Anthony Johnson."
+    },
+    {
+      "theme": "Identidad del club",
+      "level": 1,
+      "q": "¿Qué estrella inglesa se convirtió en socio del Salford City con un 10% en 2019?",
+      "options": [
+        "David Beckham",
+        "Wayne Rooney",
+        "Steven Gerrard",
+        "Frank Lampard"
+      ],
+      "answer": 0,
+      "fact": "David Beckham compró en 2019 a Peter Lim un 10% del Salford City y más tarde fue copropietario en el grupo de 2025."
+    },
+    {
+      "theme": "Historia del club",
+      "level": 2,
+      "q": "¿En qué año adoptó el club el nombre de Salford City?",
+      "options": [
+        "1989",
+        "1978",
+        "1963",
+        "2008"
+      ],
+      "answer": 0,
+      "fact": "El club pasó a llamarse Salford City en 1989; antes fue Salford Central, Salford Amateurs y Salford."
+    },
+    {
+      "theme": "Historia del club",
+      "level": 2,
+      "q": "¿A qué liga se unió el Salford Amateurs en 1963?",
+      "options": [
+        "La Manchester Football League",
+        "La Northern Premier League",
+        "La North West Counties League",
+        "La Cheshire County League"
+      ],
+      "answer": 0,
+      "fact": "El Salford Amateurs se unió a la Manchester Football League en 1963 tras ascender desde las ligas locales."
+    },
+    {
+      "theme": "Historia del club",
+      "level": 2,
+      "q": "¿En qué año se trasladó el Salford a su actual campo de Moor Lane?",
+      "options": [
+        "1978",
+        "1940",
+        "1989",
+        "2014"
+      ],
+      "answer": 0,
+      "fact": "El Salford se mudó a Moor Lane en 1978 y juega allí desde entonces."
+    },
+    {
+      "theme": "Gloria copera",
+      "level": 2,
+      "q": "¿A qué club venció el Salford por 4–0 en la final de la Lancashire Amateur Cup de 1971?",
+      "options": [
+        "Aintree Villa",
+        "Langton",
+        "Waterloo Dock",
+        "Cammell Laird"
+      ],
+      "answer": 0,
+      "fact": "El Salford venció 4–0 al Aintree Villa en Old Trafford en 1971, con los cuatro goles en la prórroga."
+    },
+    {
+      "theme": "Palmarés",
+      "level": 2,
+      "q": "El Salford ganó la League Challenge Cup de la North West Counties League en 2006 al vencer 3–2 a qué club?",
+      "options": [
+        "Cammell Laird",
+        "Ramsbottom United",
+        "Oldham Town",
+        "Curzon Ashton"
+      ],
+      "answer": 0,
+      "fact": "El Salford venció 3–2 a los vigentes campeones Cammell Laird en la final de la League Challenge Cup 2005–06 de la NWCFL, su primer título como club semiprofesional."
+    },
+    {
+      "theme": "Gloria copera",
+      "level": 2,
+      "q": "En la FA Cup de 2015, el Salford venció 2–0 al Notts County de la League Two en Moor Lane; ¿quién marcó el segundo gol?",
+      "options": [
+        "Richie Allen",
+        "Danny Webber",
+        "Emmanuel Dieseruvwe",
+        "Brandon Thomas-Asante"
+      ],
+      "answer": 0,
+      "fact": "Danny Webber y el suplente Richie Allen marcaron en la victoria por 2–0 ante el Notts County ante 1.400 aficionados y en directo en la BBC."
+    },
+    {
+      "theme": "Era moderna",
+      "level": 2,
+      "q": "¿Cuál fue el resultado de la final de los play-offs de la National League de 2019 entre el Salford City y el AFC Fylde?",
+      "options": [
+        "Victoria del Salford por 3–0",
+        "Victoria del Salford por 2–1",
+        "Victoria del Salford por 1–0",
+        "Victoria del Salford por 4–1"
+      ],
+      "answer": 0,
+      "fact": "El Salford venció 3–0 al AFC Fylde en Wembley el 11 de mayo de 2019 y ascendió a la EFL."
+    },
+    {
+      "theme": "Leyendas",
+      "level": 2,
+      "q": "¿Quién marcó los dos goles del Salford en su primer partido en la EFL, una victoria por 2–0 ante el Stevenage?",
+      "options": [
+        "Emmanuel Dieseruvwe",
+        "Brandon Thomas-Asante",
+        "Danny Webber",
+        "Richie Allen"
+      ],
+      "answer": 0,
+      "fact": "Emmanuel Dieseruvwe marcó los dos goles de la victoria por 2–0 ante el Stevenage el 3 de agosto de 2019."
+    },
+    {
+      "theme": "Gloria copera",
+      "level": 2,
+      "q": "El primer partido del Salford en la EFL Cup, en agosto de 2019, fue una derrota en casa por 3–0 ante qué club?",
+      "options": [
+        "Leeds United",
+        "Manchester United",
+        "Burnley",
+        "Sunderland"
+      ],
+      "answer": 0,
+      "fact": "El Leeds United venció al Salford por 3–0 en Moor Lane el 13 de agosto de 2019 ante un récord de 4.518 espectadores."
+    },
+    {
+      "theme": "Leyendas",
+      "level": 2,
+      "q": "¿Quién era el entrenador del Salford City cuando ganó el EFL Trophy en 2021?",
+      "options": [
+        "Richie Wellens",
+        "Graham Alexander",
+        "Gary Bowyer",
+        "Paul Scholes"
+      ],
+      "answer": 0,
+      "fact": "Richie Wellens llegó en noviembre de 2020 y llevó al Salford a la final aplazada del EFL Trophy 2019–20, ganada en los penaltis."
+    },
+    {
+      "theme": "Gloria copera",
+      "level": 2,
+      "q": "El Salford venció al Portsmouth en la final del EFL Trophy de 2021 tras un 0–0; ¿cuál fue el resultado de los penaltis?",
+      "options": [
+        "4–2 para el Salford",
+        "5–4 para el Salford",
+        "3–1 para el Salford",
+        "4–3 para el Salford"
+      ],
+      "answer": 0,
+      "fact": "El Salford ganó la tanda por 4–2, con penaltis acertados por Burgess, Dieseruvwe, Thomas-Asante y Jason Lowe."
+    },
+    {
+      "theme": "Historia del club",
+      "level": 2,
+      "q": "El Salford perdió en los penaltis la semifinal de los play-offs de la National League North de 2017 ante qué club?",
+      "options": [
+        "FC Halifax Town",
+        "AFC Fylde",
+        "Eastleigh",
+        "Stockport County"
+      ],
+      "answer": 0,
+      "fact": "El FC Halifax Town eliminó al Salford en los penaltis en la semifinal de los play-offs de la National League North de 2017."
+    },
+    {
+      "theme": "Historia del club",
+      "level": 2,
+      "q": "¿Qué liga ganó el Salford City en 2014–15?",
+      "options": [
+        "La Northern Premier League Division One North",
+        "La National League North",
+        "La Northern Premier League Premier Division",
+        "La North West Counties League"
+      ],
+      "answer": 0,
+      "fact": "El Salford ganó la Northern Premier League Division One North en 2014–15, el primero de cuatro ascensos en cinco temporadas."
+    },
+    {
+      "theme": "Era moderna",
+      "level": 2,
+      "q": "¿En qué temporada alcanzó el Salford City la tercera ronda de la FA Cup por primera vez?",
+      "options": [
+        "2024–25",
+        "2019–20",
+        "2021–22",
+        "2015–16"
+      ],
+      "answer": 0,
+      "fact": "El Salford llegó por primera vez a la tercera ronda de la FA Cup en 2024–25, donde le tocó jugar a domicilio contra el campeón de la Premier League, el Manchester City."
+    },
+    {
+      "theme": "Gloria copera",
+      "level": 2,
+      "q": "¿Qué club de la Premier League venció al Salford City por 8–0 en la tercera ronda de la FA Cup de 2024–25?",
+      "options": [
+        "Manchester City",
+        "Manchester United",
+        "Liverpool",
+        "Arsenal"
+      ],
+      "answer": 0,
+      "fact": "El Manchester City venció al Salford por 8–0 en el Etihad Stadium en la tercera ronda de la FA Cup en enero de 2025."
+    },
+    {
+      "theme": "Era moderna",
+      "level": 2,
+      "q": "El Salford City acabó 4.º en la League Two de 2025–26 y perdió la final de los play-offs por 3–0 ante qué club?",
+      "options": [
+        "Notts County",
+        "Chesterfield",
+        "Grimsby Town",
+        "Walsall"
+      ],
+      "answer": 0,
+      "fact": "El Notts County venció al Salford por 3–0 en la final de los play-offs de la League Two de 2026 en Wembley el 25 de mayo de 2026."
+    },
+    {
+      "theme": "Era moderna",
+      "level": 2,
+      "q": "¿Quién era el entrenador del Salford City en diciembre de 2026?",
+      "options": [
+        "Peter Cklamovski",
+        "Karl Robinson",
+        "Gary Bowyer",
+        "Richie Wellens"
+      ],
+      "answer": 0,
+      "fact": "Peter Cklamovski fue nombrado entrenador del Salford en 2026 tras dejar el cargo de seleccionador de Malasia."
+    },
+    {
+      "theme": "Era moderna",
+      "level": 2,
+      "q": "¿Qué entrenador llevó al Salford City a la final de los play-offs de la League Two de 2026?",
+      "options": [
+        "Karl Robinson",
+        "Peter Cklamovski",
+        "Neil Wood",
+        "Graham Alexander"
+      ],
+      "answer": 0,
+      "fact": "Karl Robinson dirigió al Salford hasta el 4.º puesto y la final de los play-offs de 2026; dejó el club el 2 de junio de 2026."
+    },
+    {
+      "theme": "Identidad del club",
+      "level": 2,
+      "q": "¿Cuál de estos NO formaba parte del grupo original de la Class of '92 que compró el Salford City en 2014?",
+      "options": [
+        "David Beckham",
+        "Paul Scholes",
+        "Ryan Giggs",
+        "Nicky Butt"
+      ],
+      "answer": 0,
+      "fact": "El grupo original de 2014 lo formaban Nicky Butt, Ryan Giggs, Gary Neville, Phil Neville y Paul Scholes; David Beckham entró como socio más tarde, en 2019."
+    },
+    {
+      "theme": "Leyendas",
+      "level": 2,
+      "q": "¿Qué entrenador llevó al Salford City a ascender de la National League en 2019?",
+      "options": [
+        "Graham Alexander",
+        "Richie Wellens",
+        "Anthony Johnson",
+        "Neil Wood"
+      ],
+      "answer": 0,
+      "fact": "Graham Alexander era el entrenador del Salford cuando ganó la final de los play-offs de la National League de 2019 y empezó la etapa en la EFL."
+    },
+    {
+      "theme": "Estadio y afición",
+      "level": 3,
+      "q": "¿Cuál es el récord de asistencia liguera del Salford City en Moor Lane?",
+      "options": [
+        "4.058 ante el FC United of Manchester en 2006",
+        "4.518 ante el Leeds United en 2019",
+        "5.108 ante el Notts County en 2015",
+        "3.500 ante el Stockport County en 2023"
+      ],
+      "answer": 0,
+      "fact": "El récord liguero de Moor Lane son 4.058 espectadores en el partido de la North West Counties League ante el FC United of Manchester el 3 de octubre de 2006."
+    },
+    {
+      "theme": "Estadio y afición",
+      "level": 3,
+      "q": "¿Cuál es el récord de asistencia copera del Salford City en Moor Lane?",
+      "options": [
+        "4.518 ante el Leeds United en 2019",
+        "4.058 ante el FC United of Manchester en 2006",
+        "5.108 ante el Stevenage en 2019",
+        "2.500 ante el Manchester City en 2024"
+      ],
+      "answer": 0,
+      "fact": "4.518 espectadores, récord del campo, vieron al Salford contra el Leeds United en la primera ronda de la EFL Cup el 13 de agosto de 2019."
+    },
+    {
+      "theme": "Historia del club",
+      "level": 3,
+      "q": "¿Con qué club se fusionó el Salford antes de entrar en la Cheshire County League en 1980?",
+      "options": [
+        "Anson Villa",
+        "Irlam Town",
+        "Curzon Ashton",
+        "Mossley"
+      ],
+      "answer": 0,
+      "fact": "Tras restaurar el campo y fusionarse con el Anson Villa, el Salford entró en la Cheshire County League en 1980."
+    },
+    {
+      "theme": "Palmarés",
+      "level": 3,
+      "q": "¿Cuántas Lancashire Amateur Cups ganó el Salford City entre 1971 y 1975?",
+      "options": [
+        "3",
+        "2",
+        "4",
+        "1"
+      ],
+      "answer": 0,
+      "fact": "El Salford levantó la Lancashire Amateur Cup en 1971, 1973 y 1975."
+    },
+    {
+      "theme": "Estadio y afición",
+      "level": 3,
+      "q": "¿Dónde se jugó la final de la Lancashire Amateur Cup de 1975, que el Salford ganó 2–1 al Waterloo Dock?",
+      "options": [
+        "Maine Road",
+        "Old Trafford",
+        "Moor Lane",
+        "Gigg Lane"
+      ],
+      "answer": 0,
+      "fact": "El Salford venció 2–1 al Waterloo Dock en Maine Road, el campo del Manchester City, en la final de la Lancashire Amateur Cup de 1975."
+    },
+    {
+      "theme": "Historia del club",
+      "level": 3,
+      "q": "El Salford llegó a la final de los play-offs de la National League de 2019 tras vencer en los penaltis en la semifinal a qué club?",
+      "options": [
+        "Eastleigh",
+        "AFC Fylde",
+        "Solihull Moors",
+        "FC Halifax Town"
+      ],
+      "answer": 0,
+      "fact": "El Salford empató 1–1 con el Eastleigh y ganó la tanda de penaltis para llegar a la final de los play-offs de la National League de 2019 en Wembley."
+    },
+    {
+      "theme": "Era moderna",
+      "level": 3,
+      "q": "¿Cuántas temporadas consecutivas llevaba el Salford City en la League Two en 2026–27?",
+      "options": [
+        "8",
+        "7",
+        "6",
+        "9"
+      ],
+      "answer": 0,
+      "fact": "La de 2026–27 es la octava temporada consecutiva del Salford en la League Two y solo su octava campaña en la EFL."
+    },
+    {
+      "theme": "Era moderna",
+      "level": 3,
+      "q": "¿Cuál fue la asistencia a la final de los play-offs de la League Two de 2026 entre el Notts County y el Salford City?",
+      "options": [
+        "30.851",
+        "17.470",
+        "40.000",
+        "25.000"
+      ],
+      "answer": 0,
+      "fact": "30.851 espectadores vieron al Notts County vencer 3–0 al Salford City en Wembley el 25 de mayo de 2026."
+    },
+    {
+      "theme": "Era moderna",
+      "level": 3,
+      "q": "¿Qué jugador del Notts County marcó el tercer gol en la final de los play-offs de la League Two de 2026?",
+      "options": [
+        "Jodi Jones",
+        "Alassana Jatta",
+        "Lucas Ness",
+        "James Belshaw"
+      ],
+      "answer": 0,
+      "fact": "Jodi Jones marcó el tercer gol del Notts County en el minuto 70, después de los goles de Alassana Jatta y Lucas Ness en la primera parte."
+    },
+    {
+      "theme": "Identidad del club",
+      "level": 3,
+      "q": "¿Qué porcentaje de aficionados del Salford City votó volver al naranja como color local?",
+      "options": [
+        "77,1%",
+        "50,1%",
+        "62,4%",
+        "88,8%"
+      ],
+      "answer": 0,
+      "fact": "En octubre de 2025, el 77,1% de los aficionados del Salford votó recuperar el naranja, el color tradicional del club, desde la temporada 2026–27."
+    },
+    {
+      "theme": "Identidad del club",
+      "level": 3,
+      "q": "El nuevo escudo del Salford City de 2026 muestra un león rampante y qué flor?",
+      "options": [
+        "Una rosa",
+        "Una amapola roja",
+        "Un lirio",
+        "Un cardo"
+      ],
+      "answer": 0,
+      "fact": "El escudo redondo estrenado en 2026 muestra un león y una rosa, un guiño al Salford Lads Club que hizo famosa la portada de un disco de The Smiths."
+    },
+    {
+      "theme": "Identidad del club",
+      "level": 3,
+      "q": "¿Qué álbum de The Smiths de 1986 muestra el Salford Lads Club en su portada e inspiró un símbolo del escudo del Salford de 2026?",
+      "options": [
+        "The Queen Is Dead",
+        "Meat Is Murder",
+        "The Smiths",
+        "Strangeways, Here We Come"
+      ],
+      "answer": 0,
+      "fact": "La portada de The Queen Is Dead (1986) de The Smiths muestra el Salford Lads Club de ladrillo rojo, y la rosa del nuevo escudo del Salford lo recuerda."
+    },
+    {
+      "theme": "Era moderna",
+      "level": 3,
+      "q": "¿Qué selección nacional dirigía Peter Cklamovski antes de entrenar al Salford City?",
+      "options": [
+        "Malasia",
+        "Singapur",
+        "Indonesia",
+        "Tailandia"
+      ],
+      "answer": 0,
+      "fact": "Peter Cklamovski era seleccionador de Malasia antes de fichar por el Salford City en 2026."
+    },
+    {
+      "theme": "Era moderna",
+      "level": 3,
+      "q": "¿En qué ronda terminó la mejor andadura del Salford City en la FA Cup, en 2025–26?",
+      "options": [
+        "La cuarta ronda",
+        "La tercera ronda",
+        "La quinta ronda",
+        "Los cuartos de final"
+      ],
+      "answer": 0,
+      "fact": "El Salford llegó a la cuarta ronda de la FA Cup en 2025–26, su mejor resultado en la competición."
+    },
+    {
+      "theme": "Gloria copera",
+      "level": 3,
+      "q": "La mejor andadura del Salford City en la EFL Cup fue la de 2023–24; ¿qué club de la Premier League lo eliminó en la tercera ronda?",
+      "options": [
+        "Burnley",
+        "Leeds United",
+        "Manchester United",
+        "Sheffield United"
+      ],
+      "answer": 0,
+      "fact": "El Salford llegó a la tercera ronda de la EFL Cup en 2023–24 y perdió ante el Burnley, su mejor trayectoria en la competición."
+    },
+    {
+      "theme": "Identidad del club",
+      "level": 3,
+      "q": "¿Qué lema del escudo de la ciudad de Salford aparece en la equipación del club?",
+      "options": [
+        "Integrity & Industry",
+        "Salus Populi Suprema Lex",
+        "Fortune Favours the Brave",
+        "Audere Est Facere"
+      ],
+      "answer": 0,
+      "fact": "El lema original de la ciudad, 'Integrity & Industry', aparece en la camiseta, mientras que 'Salus Populi Suprema Lex' luce en las paredes del estadio."
+    },
+    {
+      "theme": "Era moderna",
+      "level": 3,
+      "q": "¿Qué club eliminó al Salford City en la semifinal de los play-offs de la League Two de 2023?",
+      "options": [
+        "Stockport County",
+        "Notts County",
+        "AFC Fylde",
+        "Eastleigh"
+      ],
+      "answer": 0,
+      "fact": "El Stockport County, vecino del Salford, lo eliminó en la semifinal de los play-offs de la League Two de 2023."
+    },
+    {
+      "theme": "Historia del club",
+      "level": 3,
+      "q": "¿En qué año llegó el Salford City por primera vez a la Northern Premier League?",
+      "options": [
+        "2008",
+        "2006",
+        "2014",
+        "2016"
+      ],
+      "answer": 0,
+      "fact": "El Salford ascendió a la Northern Premier League en 2008 tras una gran recta final de la temporada 2007–08 en la North West Counties League."
+    }
+  ]
+}
