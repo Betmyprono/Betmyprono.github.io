@@ -2274,7 +2274,7 @@ export const quizzes = [
       { value: "1867", label: "Founded" },
     ],
     imageAlt:
-      "Retro poster of a football and a blue-and-white scarf in front of floodlit Hillsborough, with the towering Kop stand and Sheffield's hills behind",
+      "Retro poster of a smiling owl mascot in a blue-and-white striped scarf and a blue flag on the Hillsborough pitch, with the white SWFC seats, the South Stand roof, Sheffield Town Hall, the Winter Garden dome, Park Hill flats and a Supertram",
     colors: {
       primary: "#1b4f9e",
       deep: "#07142c",
