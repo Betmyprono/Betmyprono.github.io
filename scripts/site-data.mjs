@@ -2002,7 +2002,7 @@ export const quizzes = [
       { value: "1885", label: "Founded" },
     ],
     imageAlt:
-      "Retro poster of a football, an orange, white and navy scarf and a straw boater in front of Luton's floodlit Kenilworth Road ground, its stands squeezed among terraced houses with the Chiltern Hills behind",
+      "Retro poster of a cheerful chubby Hatter mascot in a straw boater hat and an orange-and-white scarf running with a football at Kenilworth Road, with the white-roofed stand and its LUTON lettering, the old grey-roofed main stand with blue and orange seats, brick terraced houses, the Luton Town shield badge with its straw hat, wheat and hive, the town hall clock tower, a plane taking off from Luton Airport, the Wardown Park lake and bandstand, an orange vintage car and the Chiltern Hills",
     colors: {
       primary: "#f26a1b",
       deep: "#2b1205",
