@@ -2308,7 +2308,7 @@ export const quizzes = [
       { value: "1976", label: "Founded" },
     ],
     imageAlt:
-      "Retro poster of a football and a red-and-white striped scarf in front of a compact floodlit stadium, with Stevenage's clock tower and New Town buildings behind",
+      "Retro poster of a smiling hart mascot in a red-and-white striped scarf, holding a red flag and a football on the Broadhall Way pitch, with the big red SFC seat letters, the Broadhall Way stand, Stevenage Clock Tower and its fountain, the New Town buildings, the Fairlands Valley lake with sailing dinghies and green hills",
     colors: {
       primary: "#d7262f",
       deep: "#2a0709",
