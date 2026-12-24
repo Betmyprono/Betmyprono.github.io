@@ -49,9 +49,10 @@
   });
   var sortButtons = Array.prototype.slice.call(document.querySelectorAll("[data-analytics-sort]"));
   var state = { known: [], quizzes: [], sort: "total", loaded: false, retryTimer: null, inFlight: false, failures: 0 };
-  var REQUEST_TIMEOUT_MS = 20000;
+  var REQUEST_TIMEOUT_MS = 25000;
   var REFRESH_MS = 60000;
   var ERROR_RETRY_MS = 5000;
+  var QUIET_RETRIES = 6;
 
   try {
     var parsed = JSON.parse(listEl ? listEl.textContent : "[]");
@@ -289,8 +290,8 @@
         // After that keep trying every 5 seconds so the page recovers fast.
         state.inFlight = false;
         state.failures += 1;
-        if (state.failures <= 4) {
-          scheduleRetry(Math.min(1000 * state.failures, 4000));
+        if (state.failures <= QUIET_RETRIES) {
+          scheduleRetry(Math.min(1000 * state.failures, 5000));
           return;
         }
         var retrySeconds = Math.round(ERROR_RETRY_MS / 1000);

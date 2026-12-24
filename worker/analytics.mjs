@@ -102,23 +102,24 @@ const SCHEMA = [
 export function createD1Store(db) {
   let schema = null;
   const runSchema = async () => {
-    // One failing statement (new table, concurrent DDL, ...) must not block the
-    // older tables that the visit counter already uses.
-    for (const sql of SCHEMA) {
-      try {
-        await db.prepare(sql).run();
-      } catch (error) {
-        // Ignored: the queries that need this table fall back below.
-      }
-    }
+    // Run all statements at once, and let one failure (new table, concurrent
+    // DDL, ...) pass without blocking the older tables the visit counter uses.
+    await Promise.allSettled(SCHEMA.map((sql) => db.prepare(sql).run()));
   };
-  // Extra stats (source, language) are optional: a query error must not hide
-  // the main quiz statistics.
+  // Stats are optional: a slow or failing query must not hide the rest, and
+  // the dashboard must still get an answer instead of a 500.
   const safeAll = async (sql, ...args) => {
     try {
       return (await db.prepare(sql).bind(...args).all()).results ?? [];
     } catch (error) {
       return [];
+    }
+  };
+  const safeFirst = async (sql, ...args) => {
+    try {
+      return (await db.prepare(sql).bind(...args).first()) ?? null;
+    } catch (error) {
+      return null;
     }
   };
   const ready = () => {
@@ -255,19 +256,20 @@ export function createD1Store(db) {
     },
 
     async report(day) {
-      await ready();
-      const daily = (await db.prepare("SELECT quiz_id, views, visitors FROM visits_daily WHERE day = ?").bind(day).all()).results ?? [];
-      const totals = (await db.prepare("SELECT quiz_id, views, visitors, last_visit FROM quiz_totals").all()).results ?? [];
-      const todayDistinct = await db
-        .prepare("SELECT COUNT(DISTINCT visitor) AS n FROM visits_seen WHERE day = ? AND quiz_id <> ''")
-        .bind(day)
-        .first();
-      const totalDistinct = await db.prepare("SELECT COUNT(DISTINCT visitor) AS n FROM quiz_seen").first();
-      const installsRow = await db.prepare("SELECT COUNT(*) AS n FROM app_installs").first();
-      const sourceDaily = await safeAll("SELECT source, visitors FROM source_daily WHERE day = ?", day);
-      const sourceTotals = await safeAll("SELECT source, COUNT(*) AS visitors FROM source_visitors GROUP BY source");
-      const langDaily = await safeAll("SELECT lang, views, visitors FROM lang_daily WHERE day = ?", day);
-      const langTotals = await safeAll("SELECT lang, views, visitors FROM lang_totals");
+      // Read-only path: no schema work here, every query runs in parallel and
+      // falls back to an empty result if D1 is slow or a table is missing.
+      const [daily, totals, todayDistinct, totalDistinct, installsRow, sourceDaily, sourceTotals, langDaily, langTotals] =
+        await Promise.all([
+          safeAll("SELECT quiz_id, views, visitors FROM visits_daily WHERE day = ?", day),
+          safeAll("SELECT quiz_id, views, visitors, last_visit FROM quiz_totals"),
+          safeFirst("SELECT COUNT(DISTINCT visitor) AS n FROM visits_seen WHERE day = ? AND quiz_id <> ''", day),
+          safeFirst("SELECT COUNT(DISTINCT visitor) AS n FROM quiz_seen"),
+          safeFirst("SELECT COUNT(*) AS n FROM app_installs"),
+          safeAll("SELECT source, visitors FROM source_daily WHERE day = ?", day),
+          safeAll("SELECT source, COUNT(*) AS visitors FROM source_visitors GROUP BY source"),
+          safeAll("SELECT lang, views, visitors FROM lang_daily WHERE day = ?", day),
+          safeAll("SELECT lang, views, visitors FROM lang_totals"),
+        ]);
 
       const byQuiz = new Map();
       const ensure = (id) => {
