@@ -284,13 +284,13 @@
         }
       })
       .catch(function () {
-        // A single network hiccup, a cold API start or a phone waking up must
-        // not show the error: retry quietly twice before telling the visitor.
+        // A network hiccup, a cold API start, a short deploy or a phone waking
+        // up must not show the error: retry quietly a few times first.
         // After that keep trying every 5 seconds so the page recovers fast.
         state.inFlight = false;
         state.failures += 1;
-        if (state.failures <= 2) {
-          scheduleRetry(1500 * state.failures);
+        if (state.failures <= 4) {
+          scheduleRetry(Math.min(1000 * state.failures, 4000));
           return;
         }
         var retrySeconds = Math.round(ERROR_RETRY_MS / 1000);
@@ -301,7 +301,14 @@
           updatedEl.classList.add("is-error");
         }
         if (!state.loaded) {
-          rowsEl.innerHTML = '<tr><td class="analytics__empty" colspan="7">Statistiques momentanément indisponibles. Nouvelle tentative dans ' + retrySeconds + " s.</td></tr>";
+          var errorText = "Statistiques momentanément indisponibles. Nouvelle tentative dans " + retrySeconds + " s.";
+          rowsEl.innerHTML = '<tr><td class="analytics__empty" colspan="7">' + errorText + "</td></tr>";
+          if (sourcesEl) {
+            sourcesEl.innerHTML = '<tr><td class="analytics__empty" colspan="3">' + errorText + "</td></tr>";
+          }
+          if (languagesEl) {
+            languagesEl.innerHTML = '<tr><td class="analytics__empty" colspan="5">' + errorText + "</td></tr>";
+          }
         }
         scheduleRetry(ERROR_RETRY_MS);
       });
