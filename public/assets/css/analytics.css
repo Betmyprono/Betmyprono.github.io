@@ -620,16 +620,25 @@ img {
   }
 }
 
-/* On tablets the quiz table headers wrap so the table fits without scrolling. */
-@media (min-width: 721px) and (max-width: 1100px) {
-  .analytics__table th {
+/* From tablet widths up, the quiz table fits its panel without scrolling:
+   headers wrap, quiz names can wrap, and the table can shrink below 780px. */
+@media (min-width: 721px) {
+  .analytics__table:not(.analytics__table--compact) {
+    min-width: 0;
+  }
+
+  .analytics__table:not(.analytics__table--compact) th {
     padding: 12px 10px;
     white-space: normal;
     vertical-align: bottom;
   }
 
-  .analytics__table td {
+  .analytics__table:not(.analytics__table--compact) td {
     padding: 12px 10px;
+  }
+
+  .analytics__table:not(.analytics__table--compact) td.analytics__quiz {
+    white-space: normal;
   }
 }
 
@@ -676,7 +685,8 @@ img {
   }
 }
 
-@media (max-width: 980px) {
+/* Sources and language panels stack until the two tables fit side by side. */
+@media (max-width: 1240px) {
   .analytics__split {
     grid-template-columns: minmax(0, 1fr);
   }
@@ -690,6 +700,8 @@ img {
 
 @media (max-width: 720px) {
   .topbar {
+    flex-wrap: wrap;
+    row-gap: 10px;
     width: calc(100% - 28px);
     padding-top: 16px;
   }
