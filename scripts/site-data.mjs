@@ -1968,7 +1968,7 @@ export const quizzes = [
       { value: "1", label: "Top-flight season" },
     ],
     imageAlt:
-      "Retro poster of a football and red-and-white scarf in front of Leyton Orient's floodlit Brisbane Road ground, its stands surrounded by East London terraced houses and a town hall tower",
+      "Retro poster of a cheerful red wyvern mascot in a red-and-white scarf kicking a football on the Brisbane Road pitch, with the grey-roofed East Stand and its LEYTON ORIENT name, the white stand with its E10 roof lettering, the round Leyton Orient badge with two wyverns and 1881, Leyton Town Hall, the Coronation Gardens fountain and bandstand, a red Central Line tube train on a brick viaduct, the ArcelorMittal Orbit tower, brick terraced houses and a warm sunset",
     colors: {
       primary: "#d6202c",
       deep: "#2b0709",
@@ -2342,7 +2342,7 @@ export const quizzes = [
       { value: "1883", label: "Founded" },
     ],
     imageAlt:
-      "Retro poster of a football and a blue-and-white striped scarf in front of an old-fashioned stadium with a tall main stand, with Stockport's brick viaduct and town hall behind",
+      "Retro poster of a smiling Hatter mascot in a top hat and a blue-and-white striped scarf kicking a football on the Edgeley Park pitch, with the big blue Cheadle End stand and its COUNTY roof lettering, the COUNTY seat letters on the old main stand, the round Stockport County badge, the Stockport railway viaduct, the town hall with its green dome, the Hat Works mill chimney, brick terraced houses and green hills",
     colors: {
       primary: "#1b3fa0",
       deep: "#071a3d",
