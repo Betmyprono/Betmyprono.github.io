@@ -2410,7 +2410,7 @@ export const quizzes = [
       { value: "1887", label: "Founded" },
     ],
     imageAlt:
-      "Retro poster of a football and a dark-and-light-blue striped scarf in front of a stadium in a wooded valley, with the Chiltern hills, a hilltop church and the entrance to the Hellfire Caves behind",
+      "Retro poster of a playful aerial view of Wycombe's Adams Park in a valley of tall green beech trees with the rolling Chiltern Hills and striped fields behind, the main stand with its white zig-zag lattice roof, blue panels and floodlights, a round blue club crest with a white swan, gold coronet and two gold trophies, grey-roofed and pale-blue-roofed stands, a striped green pitch with tiny players, a big cheerful Windsor chair mascot with a dark-and-light-blue scarf kicking a football, a football and a fringed dark-and-light-blue striped scarf, the octagonal domed market house (Pepper Pot), an old stone church tower, a red-brick manor house, a cave arch by the River Wye with two white swans, and a navy banner reading COME ON YOU CHAIRBOYS",
     colors: {
       primary: "#2447a8",
       deep: "#081233",
