@@ -1594,7 +1594,7 @@ export const quizzes = [
       { value: "1889", label: "FA Cup" },
     ],
     imageAlt:
-      "Retro aerial poster of Deepdale with a crown of white pointed steel masts around its ribbed roof, dark navy seats and big white P N E letters on the facade, a cheerful white lamb holding a white banner with a red cross and a striped scarf on the roof, golden trophies, the round lamb crest, a river with a stone bridge, red-brick terraced houses, a church spire, and a football, white-and-navy scarf and white lilies on the cream margin",
+      "Retro poster of a wide interior view of Deepdale with its sweeping curved white roof, white lattice trusses and masts, steep navy-blue stands, a mural of a smiling player in a white shirt on the far stand, big white PNE seat letters, a vivid green pitch with goals, a cheerful white lamb mascot in a navy-and-white scarf holding a white flag with a red cross and splashing in a puddle beside a sliding boy in a white shirt, a football, a fringed navy-and-white scarf and white lilies, the navy club shield with the lamb, a gold trophy, and through the open corner the city of Preston with the curved white bus station, the domed Harris Museum, a church spire, red-brick mill chimneys, a stone bridge over the River Ribble and red-brick houses, above a navy banner reading PROUD PRESTON",
     colors: {
       primary: "#f4efe2",
       deep: "#0b1730",
