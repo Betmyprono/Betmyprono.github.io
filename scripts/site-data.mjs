@@ -2546,7 +2546,7 @@ export const quizzes = [
       { value: "1887", label: "Founded" },
     ],
     imageAlt:
-      "Retro poster of a playful aerial view of Whaddon Road with red-and-white stands, a friendly robin mascot in a red scarf on the roof, Cheltenham's Georgian buildings and Cleeve Hill behind, with a football and a red-and-white scarf in the foreground",
+      "Retro poster of a playful aerial view of Cheltenham Town's Whaddon Road at golden hour, with red-seated stands, white roofs, red-and-white crush barriers, a small white dome tent in the corner, a smiling robin mascot with a red-and-white scarf on a stand roof, a red, white and black club crest with a robin flying upwards and a scroll reading CHELTENHAM TOWN, the domed Pittville Pump Room with white columns, the Neptune fountain statue, cream Regency terraces, a racehorse and jockey beside a racecourse rail, rolling Cleeve Hill, red-brick houses, a football, a red-and-white scarf and a red banner reading COME ON YOU ROBINS",
     colors: {
       primary: "#e2202f",
       deep: "#2a0709",
