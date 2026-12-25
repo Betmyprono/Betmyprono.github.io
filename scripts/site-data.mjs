@@ -2580,7 +2580,7 @@ export const quizzes = [
       { value: "4", label: "Fourth-tier titles" },
     ],
     imageAlt:
-      "Retro illustrated poster of an aerial view of Chesterfield's SMH Group Stadium with blue seats and bold white CHESTERFIELD lettering, a cheerful crooked-spire mascot in a blue-and-white scarf on the roof, the crooked spire of St Mary's church and Derbyshire hills behind, and a football and blue-and-white scarf in the foreground",
+      "Retro illustrated poster of a playful pitch-level view inside Chesterfield's SMH Group Stadium, with a striped green pitch, bright blue seats, white-roofed stands, curved roof trusses with oval holes, floodlights, a smiling spire mascot in a blue-and-white scarf waving on the stand roof, a blue club crest reading CHESTERFIELD FC with a twisted spire, the crooked spire of St Mary's church and its red-brick tower, striped market stalls, a classical town hall with columns, a narrowboat on the Chesterfield Canal, a little steam locomotive, green Derbyshire hills, a football, a blue-and-white scarf and a blue banner reading COME ON YOU SPIREITES",
     colors: {
       primary: "#1c4fa1",
       deep: "#0a1a3a",
