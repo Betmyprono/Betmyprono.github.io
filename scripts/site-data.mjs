@@ -2654,7 +2654,7 @@ export const quizzes = [
       { value: "2011", label: "Old Trafford FA Cup run" },
     ],
     imageAlt:
-      "Retro framed cartoon poster of Crawley's Broadfield Stadium seen from above, with light and dark green pitch stripes, a long terracotta-roofed stand, a white main stand with red lattice truss and white end stands, five-a-side pitches, trees and a road outside, a brick church with a spire, timber-framed houses, a water mill and a brick clock tower behind, a plane in a golden sky, a smiling red devil mascot with a red-and-white scarf and a football, red-and-white scarf and flags, a red CTFC crest with a devil and trident and 1896, over the banner COME ON YOU REDS",
+      "Retro framed cartoon poster of Crawley's Broadfield Stadium seen from above, with a green striped pitch and red-and-white stands with white roofs and red steel lattice, floodlights, a red-brick clock tower with a spire, timber-framed houses, a white water mill with a wooden wheel, a red-brick church with a spire, a plane crossing a golden sky with a big sun, a smiling red devil mascot with a red-and-white scarf waving and holding a red flag in the foreground, a red CRAWLEY TOWN crest with a devil, a trident and 1896, over the banner COME ON YOU REDS",
     colors: {
       primary: "#d71f2c",
       deep: "#2a0608",
@@ -2722,7 +2722,7 @@ export const quizzes = [
       { value: "8,720", label: "St James Park capacity" },
     ],
     imageAlt:
-      "Retro framed poster of Exeter's red-and-white stadium with EXETER on the stand, Exeter Cathedral's twin towers, old city walls and terraced houses behind, a football and a red-and-white scarf in the foreground, and an ECFC crest with 1901",
+      "Retro framed cartoon poster of Exeter City's St James Park seen from above, with a green striped pitch, red-and-white stands with white roofs and red steel lattice, corner floodlights and red-brick terraced houses all around, Exeter Cathedral with its twin towers on a green hill, a red-brick clock building and an old city wall, a cheerful Grecian mascot with a red-crested helmet and a red-and-white scarf waving in the foreground, a red shield crest, a red-and-white scarf, a vintage laced football and an old steamship with a Brazilian flag, over the banner COME ON YOU GRECIANS",
     colors: {
       primary: "#d7262f",
       deep: "#2a0709",
