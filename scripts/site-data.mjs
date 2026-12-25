@@ -6,7 +6,7 @@ export const site = {
   shortName: "Three Lions Quiz",
   tagline: "The England football quiz",
   description:
-    "One hundred and nineteen fan-made football quizzes: England, twenty Premier League clubs, twenty-four Championship clubs, twenty-four League One clubs, twenty-four League Two clubs, three amateur clubs and twenty-three European giants from seven countries. 6278 questions, four formats and four ways to play.",
+    "One hundred and twenty fan-made football quizzes: England, twenty Premier League clubs, twenty-four Championship clubs, twenty-four League One clubs, twenty-four League Two clubs, three amateur clubs, twenty-three European giants from seven countries and a Culture Foot quiz on Boxing Day. 6308 questions, four formats and four ways to play.",
   url: "https://betmyprono.github.io",
   // The Cloudflare Worker on Freebuff serves rooms, visits and analytics.
   apiBase: "https://football-quizz-threelions.freebuff.site",
@@ -54,6 +54,12 @@ export const categories = [
     label: "Three Lions",
     aria: "Three Lions and England",
     blurb: "The national team, the big tournaments and the nights that stop the country.",
+  },
+  {
+    id: "culture-foot",
+    label: "Culture Foot",
+    aria: "Football culture quiz",
+    blurb: "The stories, traditions and legends around the game. Start with Boxing Day, the day that belongs to football.",
   },
 ];
 
@@ -4143,6 +4149,40 @@ export const quizzes = [
     },
     footerName: "Rangers FC",
     song: "Follow Follow",
+  },
+  {
+    slug: "boxing-day",
+    category: "culture-foot",
+    navLabel: "Boxing Day",
+    badge: "Boxing Day",
+    cardTitle: "The ultimate Boxing Day quiz",
+    heroTop: "The ultimate quiz",
+    heroAccent: "for Boxing Day",
+    since: "1860",
+    kicker: "Since 1860 · 30 questions",
+    shortLead:
+      "From the first 1860 kickabout to the 10–1 thriller of 1963: 30 questions on football's favourite day.",
+    lead:
+      "From Sandygate Road in 1860 to the Boxing Day Massacre: <strong>30 questions</strong> on the matches, heroes, records and legends of 26 December. Play solo, in a duel, with 3 or 4 mates in Multi, or open an online room and play from your own phones.",
+    cta: "the Boxing Day quiz",
+    scribble: "Pass the turkey, it's football time!",
+    posterTag: "100% festive football",
+    posterStamp: "26 DECEMBER · FOOTBALL'S DAY",
+    heroStats: [
+      { value: "1860", label: "First Boxing Day match" },
+      { value: "66", label: "Goals on Boxing Day 1963" },
+    ],
+    imageAlt:
+      "Retro framed cartoon poster of a snowy English football stadium at dusk under floodlights, with fans in Santa hats, a glowing full moon, festive houses and Christmas trees, a laced leather ball, a red-and-white scarf, mince pies, a mug of tea, a snowman with a red-and-white scarf and a red crest with a football and holly, over the banner BOXING DAY",
+    colors: {
+      primary: "#0f7a4d",
+      deep: "#06170f",
+      accent: "#f2c14e",
+      hi: "#8fe3b4",
+      on: "#ffffff",
+    },
+    footerName: "Boxing Day football",
+    song: "Jingle Bells",
   },
 ];
 
