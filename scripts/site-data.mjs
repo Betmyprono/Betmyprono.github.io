@@ -2614,7 +2614,7 @@ export const quizzes = [
       { value: "1971", label: "Leeds giant-killing" },
     ],
     imageAlt:
-      "Retro illustrated poster of an aerial view of Colchester Community Stadium with blue and white seats and bold white COLCHESTER lettering, a cheerful letter-U mascot in a blue-and-white scarf on the roof, Colchester Castle, a church and red-brick town buildings behind, and a football and blue-and-white scarf in the foreground",
+      "Retro illustrated poster of an aerial view of Colchester United's JobServe Community Stadium, with four white-roofed stands, bright blue seats, JOBSERVE.COM written in blue on the roof of one stand, a white main building, car parks and a road, a cheerful letter-U mascot in a blue-and-white scarf waving on the roof, the blue club crest with a golden eagle over blue-and-white stripes reading COLCHESTER UNITED FC, Colchester Castle, the red-brick Jumbo water tower, a red-brick town hall, giraffes and an elephant from Colchester Zoo, a football, a blue-and-white scarf, a plate of oysters and a blue banner reading COME ON YOU U'S",
     colors: {
       primary: "#1d4fa8",
       deep: "#0a1638",
