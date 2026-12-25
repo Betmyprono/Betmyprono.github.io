@@ -15,6 +15,8 @@
 // is kept in source_daily and source_visitors. No referrer URL is stored.
 // Quiz language: a quiz page view also carries lang (en or es), counted per
 // day and since the start in lang_daily / lang_totals.
+// Visit country: the 2-letter country code given by the Cloudflare edge
+// (cf-ipcountry). The IP address itself is never read nor stored.
 
 const VISITOR_RE = /^[A-Za-z0-9_-]{8,64}$/;
 const QUIZ_RE = /^[a-z0-9-]{2,40}$/;
@@ -41,6 +43,16 @@ const SOURCE_LIST = [
 ];
 const SOURCE_SET = new Set(SOURCE_LIST);
 const LANGUAGES = ["en", "es"];
+const COUNTRY_RE = /^[A-Z]{2}$/;
+// "XX" (unknown) and "T1" (Tor) are not counted as a country.
+const UNKNOWN_COUNTRIES = new Set(["XX", "T1"]);
+
+/** Keep a 2-letter country code from the edge, or return "". */
+export function normalizeCountry(value) {
+  const code = String(value || "").trim().toUpperCase();
+  if (!COUNTRY_RE.test(code) || UNKNOWN_COUNTRIES.has(code)) return "";
+  return code;
+}
 // Le client envoie un ping toutes les 5 minutes : la fenêtre couvre un ping manqué.
 const LIVE_WINDOW_MS = 7 * 60 * 1000;
 const LIVE_MAX_ENTRIES = 4000;
@@ -95,6 +107,10 @@ const SCHEMA = [
   "CREATE TABLE IF NOT EXISTS lang_daily_seen (day TEXT NOT NULL, lang TEXT NOT NULL, visitor TEXT NOT NULL, PRIMARY KEY (day, lang, visitor))",
   "CREATE TABLE IF NOT EXISTS lang_totals (lang TEXT PRIMARY KEY, views INTEGER NOT NULL DEFAULT 0, visitors INTEGER NOT NULL DEFAULT 0, last_visit INTEGER NOT NULL DEFAULT 0)",
   "CREATE TABLE IF NOT EXISTS lang_seen_all (lang TEXT NOT NULL, visitor TEXT NOT NULL, PRIMARY KEY (lang, visitor))",
+  // Visit country (2-letter code from the edge, never the IP address).
+  "CREATE TABLE IF NOT EXISTS country_seen (day TEXT NOT NULL, visitor TEXT NOT NULL, country TEXT NOT NULL, PRIMARY KEY (day, visitor))",
+  "CREATE TABLE IF NOT EXISTS country_daily (day TEXT NOT NULL, country TEXT NOT NULL, visitors INTEGER NOT NULL DEFAULT 0, PRIMARY KEY (day, country))",
+  "CREATE TABLE IF NOT EXISTS country_visitors (country TEXT NOT NULL, visitor TEXT NOT NULL, PRIMARY KEY (country, visitor))",
   // Clean up the first simple counter used before this schema existed.
   "DROP TABLE IF EXISTS quiz_visits",
 ];
@@ -133,7 +149,7 @@ export function createD1Store(db) {
   };
 
   return {
-    async recordPing({ day, now, visitorId, quizId, view, app = false, source = "", lang = "" }) {
+    async recordPing({ day, now, visitorId, quizId, view, app = false, source = "", lang = "", country = "" }) {
       await ready();
 
       if (app) {
@@ -173,6 +189,27 @@ export function createD1Store(db) {
           await db
             .prepare("INSERT OR IGNORE INTO source_visitors (source, visitor) VALUES (?, ?)")
             .bind(source, visitorId)
+            .run();
+        }
+      }
+
+      // Visit country: only the first known country of the day counts for a visitor.
+      const countryCode = normalizeCountry(country);
+      if (countryCode) {
+        const firstCountry = await db
+          .prepare("INSERT OR IGNORE INTO country_seen (day, visitor, country) VALUES (?, ?, ?)")
+          .bind(day, visitorId, countryCode)
+          .run();
+        if ((firstCountry.meta?.changes ?? 0) > 0) {
+          await db
+            .prepare(
+              "INSERT INTO country_daily (day, country, visitors) VALUES (?, ?, 1) ON CONFLICT(day, country) DO UPDATE SET visitors = visitors + 1",
+            )
+            .bind(day, countryCode)
+            .run();
+          await db
+            .prepare("INSERT OR IGNORE INTO country_visitors (country, visitor) VALUES (?, ?)")
+            .bind(countryCode, visitorId)
             .run();
         }
       }
@@ -258,8 +295,19 @@ export function createD1Store(db) {
     async report(day) {
       // Read-only path: no schema work here, every query runs in parallel and
       // falls back to an empty result if D1 is slow or a table is missing.
-      const [daily, totals, todayDistinct, totalDistinct, installsRow, sourceDaily, sourceTotals, langDaily, langTotals] =
-        await Promise.all([
+      const [
+        daily,
+        totals,
+        todayDistinct,
+        totalDistinct,
+        installsRow,
+        sourceDaily,
+        sourceTotals,
+        langDaily,
+        langTotals,
+        countryDaily,
+        countryTotals,
+      ] = await Promise.all([
           safeAll("SELECT quiz_id, views, visitors FROM visits_daily WHERE day = ?", day),
           safeAll("SELECT quiz_id, views, visitors, last_visit FROM quiz_totals"),
           safeFirst("SELECT COUNT(DISTINCT visitor) AS n FROM visits_seen WHERE day = ? AND quiz_id <> ''", day),
@@ -269,6 +317,8 @@ export function createD1Store(db) {
           safeAll("SELECT source, COUNT(*) AS visitors FROM source_visitors GROUP BY source"),
           safeAll("SELECT lang, views, visitors FROM lang_daily WHERE day = ?", day),
           safeAll("SELECT lang, views, visitors FROM lang_totals"),
+          safeAll("SELECT country, visitors FROM country_daily WHERE day = ?", day),
+          safeAll("SELECT country, COUNT(*) AS visitors FROM country_visitors GROUP BY country"),
         ]);
 
       const byQuiz = new Map();
@@ -309,6 +359,7 @@ export function createD1Store(db) {
 
       const sources = buildSources(sourceDaily, sourceTotals);
       const languages = buildLanguages(langDaily, langTotals);
+      const countries = buildCountries(countryDaily, countryTotals);
 
       return {
         siteTodayVisitors,
@@ -324,9 +375,34 @@ export function createD1Store(db) {
         quizzes,
         sources,
         languages,
+        countries,
       };
     },
   };
+}
+
+/** Merge daily and all-time country rows into the API shape. */
+function buildCountries(dailyRows, totalRows) {
+  const byCountry = new Map();
+  const ensure = (id) => {
+    let row = byCountry.get(id);
+    if (!row) {
+      row = { id, todayVisitors: 0, totalVisitors: 0 };
+      byCountry.set(id, row);
+    }
+    return row;
+  };
+  for (const row of dailyRows) {
+    const id = normalizeCountry(row.country);
+    if (id) ensure(id).todayVisitors = row.visitors;
+  }
+  for (const row of totalRows) {
+    const id = normalizeCountry(row.country);
+    if (id) ensure(id).totalVisitors = row.visitors;
+  }
+  return Array.from(byCountry.values()).sort(
+    (a, b) => b.totalVisitors - a.totalVisitors || b.todayVisitors - a.todayVisitors || a.id.localeCompare(b.id),
+  );
 }
 
 /** Merge daily and all-time source rows into the API shape. */
@@ -386,6 +462,9 @@ export function createMemoryStore() {
   const langDaySeen = new Set();
   const langTotals = new Map();
   const langAllSeen = new Set();
+  const countryDay = new Map();
+  const countryDaySeen = new Set();
+  const countryVisitors = new Map();
 
   const dailyRow = (day, quizId) => {
     const key = `${day}${SEP}${quizId}`;
@@ -398,7 +477,7 @@ export function createMemoryStore() {
   };
 
   return {
-    async recordPing({ day, now, visitorId, quizId, view, app = false, source = "", lang = "" }) {
+    async recordPing({ day, now, visitorId, quizId, view, app = false, source = "", lang = "", country = "" }) {
       if (app) appInstalls.add(visitorId);
       const siteKey = `${day}${SEP}${SEP}${visitorId}`;
       if (!dailySeen.has(siteKey)) {
@@ -411,6 +490,20 @@ export function createMemoryStore() {
           sourceDaySeen.add(sDayKey);
           sourceDay.set(`${day}${SEP}${source}`, (sourceDay.get(`${day}${SEP}${source}`) || 0) + 1);
           sourceVisitors.set(source, (sourceVisitors.get(source) || 0) + 1);
+        }
+      }
+      const countryCode = normalizeCountry(country);
+      if (countryCode) {
+        const cDayKey = `${day}${SEP}${visitorId}`;
+        if (!countryDaySeen.has(cDayKey)) {
+          countryDaySeen.add(cDayKey);
+          countryDay.set(countryCode, (countryDay.get(countryCode) || 0) + 1);
+          let set = countryVisitors.get(countryCode);
+          if (!set) {
+            set = new Set();
+            countryVisitors.set(countryCode, set);
+          }
+          set.add(visitorId);
         }
       }
       if (!view || !quizId) return;
@@ -535,6 +628,15 @@ export function createMemoryStore() {
         langTotalRows.push({ lang: lg, views: total.views, visitors: total.visitors });
       }
 
+      const countryDailyRows = [];
+      const countryTotalRows = [];
+      for (const [code, visitors] of countryDay) {
+        countryDailyRows.push({ country: code, visitors });
+      }
+      for (const [code, set] of countryVisitors) {
+        countryTotalRows.push({ country: code, visitors: set.size });
+      }
+
       return {
         siteTodayVisitors,
         totals: {
@@ -549,12 +651,13 @@ export function createMemoryStore() {
         quizzes,
         sources: buildSources(sourceDaily, sourceTotals),
         languages: buildLanguages(langDailyRows, langTotalRows),
+        countries: buildCountries(countryDailyRows, countryTotalRows),
       };
     },
   };
 }
 
-export async function handleAnalyticsRequest({ method, pathname, body, store, live, quizExists, now = Date.now() }) {
+export async function handleAnalyticsRequest({ method, pathname, body, store, live, quizExists, country = "", now = Date.now() }) {
   const day = parisDay(new Date(now));
 
   if (pathname === "/api/visits/ping") {
@@ -579,7 +682,17 @@ export async function handleAnalyticsRequest({ method, pathname, body, store, li
     const lang = view && typeof body?.lang === "string" && LANG_RE.test(body.lang) ? body.lang : "";
 
     live.touch(visitorId, now);
-    await store.recordPing({ day, now, visitorId, quizId: view ? quizId : "", view, app, source, lang });
+    await store.recordPing({
+      day,
+      now,
+      visitorId,
+      quizId: view ? quizId : "",
+      view,
+      app,
+      source,
+      lang,
+      country: normalizeCountry(country),
+    });
     return {
       status: 200,
       data: { ok: true, live: live.count(now), today: await store.siteVisitorsToday(day) },
@@ -602,6 +715,7 @@ export async function handleAnalyticsRequest({ method, pathname, body, store, li
         quizzes: report.quizzes,
         sources: report.sources,
         languages: report.languages,
+        countries: report.countries,
       },
     };
   }

@@ -119,6 +119,8 @@ async function route(request, env, url) {
           store,
           live: liveTracker,
           quizExists: quizExistsFromAssets(request, env),
+          // Country code given by the Cloudflare edge; the IP address is not read.
+          country: request.headers.get("cf-ipcountry") || (request.cf && request.cf.country) || "",
         });
         return analyticsJson(result.data, result.status);
       } catch (error) {

@@ -9,6 +9,7 @@
   if (!rowsEl) return;
   var sourcesEl = document.querySelector("[data-analytics-sources]");
   var languagesEl = document.querySelector("[data-analytics-languages]");
+  var countriesEl = document.querySelector("[data-analytics-countries]");
   var SOURCE_LABELS = {
     direct: "Accès direct",
     google: "Google",
@@ -30,6 +31,30 @@
     other: "Autres sites"
   };
   var LANGUAGE_LABELS = { en: "Anglais", es: "Espagnol" };
+  var regionNames = null;
+  try {
+    if (typeof Intl.DisplayNames === "function") regionNames = new Intl.DisplayNames(["fr"], { type: "region" });
+  } catch (error) {
+    regionNames = null;
+  }
+  function countryName(code) {
+    var id = String(code || "").toUpperCase();
+    if (id === "unknown") return "Pays inconnu";
+    try {
+      if (regionNames) {
+        var name = regionNames.of(id);
+        if (name && name !== id) return name;
+      }
+    } catch (error) {
+      /* nom indisponible */
+    }
+    return id;
+  }
+  function countryFlag(code) {
+    var id = String(code || "").toUpperCase();
+    if (!/^[A-Z]{2}$/.test(id)) return "";
+    return String.fromCodePoint(0x1f1e6 + id.charCodeAt(0) - 65, 0x1f1e6 + id.charCodeAt(1) - 65);
+  }
   var LANGUAGE_HINTS = { en: "English", es: "Español" };
   var updatedEl = document.querySelector("[data-analytics-updated]");
   var listEl = document.getElementById("an-quizzes");
@@ -185,6 +210,35 @@
       .join("");
   }
 
+  function renderCountries(countries) {
+    if (!countriesEl) return;
+    var list = (countries || []).filter(function (item) {
+      return item && item.id && (Number(item.todayVisitors) > 0 || Number(item.totalVisitors) > 0);
+    });
+    if (!list.length) {
+      countriesEl.innerHTML = '<tr><td class="analytics__empty" colspan="3">Aucune donnée pour le moment. Le pays est compté à partir de la première visite de chaque personne.</td></tr>';
+      return;
+    }
+    var max = list.reduce(function (top, item) { return Math.max(top, Number(item.totalVisitors) || 0); }, 0) || 1;
+    countriesEl.innerHTML = list
+      .map(function (item) {
+        var total = Number(item.totalVisitors) || 0;
+        var share = Math.max(2, Math.round((total / max) * 100));
+        var flag = countryFlag(item.id);
+        return (
+          "<tr>" +
+          '<td class="analytics__source"><span class="analytics__source-name">' +
+          (flag ? '<span class="analytics__flag" aria-hidden="true">' + escapeHtml(flag) + "</span>" : "") +
+          escapeHtml(countryName(item.id)) +
+          '</span><span class="analytics__bar" aria-hidden="true"><span style="width:' + share + '%"></span></span></td>' +
+          '<td class="analytics__today" data-label="Visiteurs aujourd’hui">' + formatNumber(item.todayVisitors) + "</td>" +
+          '<td class="analytics__total" data-label="Visiteurs uniques">' + formatNumber(item.totalVisitors) + "</td>" +
+          "</tr>"
+        );
+      })
+      .join("");
+  }
+
   function renderLanguages(languages) {
     if (!languagesEl) return;
     var list = (languages || []).filter(function (item) { return item && item.id; });
@@ -277,6 +331,7 @@
         setStat("installs", data.installs && typeof data.installs.total === "number" ? data.installs.total : 0);
         renderRows();
         renderSources(data.sources);
+        renderCountries(data.countries);
         renderLanguages(data.languages);
         if (updatedEl) {
           updatedEl.textContent =
@@ -306,6 +361,9 @@
           rowsEl.innerHTML = '<tr><td class="analytics__empty" colspan="7">' + errorText + "</td></tr>";
           if (sourcesEl) {
             sourcesEl.innerHTML = '<tr><td class="analytics__empty" colspan="3">' + errorText + "</td></tr>";
+          }
+          if (countriesEl) {
+            countriesEl.innerHTML = '<tr><td class="analytics__empty" colspan="3">' + errorText + "</td></tr>";
           }
           if (languagesEl) {
             languagesEl.innerHTML = '<tr><td class="analytics__empty" colspan="5">' + errorText + "</td></tr>";

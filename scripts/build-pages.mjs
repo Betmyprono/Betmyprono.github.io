@@ -1127,7 +1127,7 @@ function buildAnalyticsPage() {
   <meta name="apple-mobile-web-app-title" content="Three Lions">
   <link rel="preload" href="/assets/fonts/anton-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/assets/fonts/outfit-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/assets/css/analytics.css?v=3">
+  <link rel="stylesheet" href="/assets/css/analytics.css?v=4">
 </head>
 <body data-view="analytics">
   <a class="skip-link" href="#main">Aller au contenu</a>
@@ -1156,7 +1156,7 @@ function buildAnalyticsPage() {
     <section class="analytics__hero" aria-labelledby="analytics-title">
       <p class="kicker">Stats du site</p>
       <h1 class="analytics__title" id="analytics-title">Analytics <span>des quiz</span></h1>
-      <p class="analytics__lead">Visites et visiteurs uniques pour chacun des ${total} quiz, aujourd’hui depuis minuit et depuis le début du comptage. La page montre aussi l’origine des visites (accès direct, moteur de recherche, réseau social…) et la langue des quiz (anglais ou espagnol). Le nombre de personnes qui ont installé l’appli est aussi compté. Comptage anonyme, journée calée sur l’heure de Paris.</p>
+      <p class="analytics__lead">Visites et visiteurs uniques pour chacun des ${total} quiz, aujourd’hui depuis minuit et depuis le début du comptage. La page montre aussi l’origine des visites (accès direct, moteur de recherche, réseau social…), le pays d’où viennent les visiteurs et la langue des quiz (anglais ou espagnol). Le nombre de personnes qui ont installé l’appli est aussi compté. Comptage anonyme, journée calée sur l’heure de Paris.</p>
       <p class="analytics__updated" data-analytics-updated>Chargement des statistiques…</p>
     </section>
 
@@ -1233,6 +1233,27 @@ function buildAnalyticsPage() {
       </article>
     </section>
 
+    <section class="analytics__panel analytics__panel--countries" aria-labelledby="analytics-countries-title">
+      <div class="analytics__panel-head">
+        <h2 class="analytics__panel-title" id="analytics-countries-title">Origine des visites par pays</h2>
+        <span class="analytics__panel-note">pays donné par le réseau, aucune adresse IP n’est stockée</span>
+      </div>
+      <div class="analytics__table-wrap">
+        <table class="analytics__table analytics__table--compact">
+          <thead>
+            <tr>
+              <th scope="col">Pays</th>
+              <th scope="col">Visiteurs aujourd’hui</th>
+              <th scope="col">Visiteurs uniques</th>
+            </tr>
+          </thead>
+          <tbody data-analytics-countries>
+            <tr><td class="analytics__empty" colspan="3">Chargement des statistiques…</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
     <section class="analytics__panel" aria-labelledby="analytics-table-title">
       <div class="analytics__panel-head">
         <h2 class="analytics__panel-title" id="analytics-table-title">Visites par quiz</h2>
@@ -1267,7 +1288,7 @@ function buildAnalyticsPage() {
     <p class="footer__hand"><a href="/">Retour à l’accueil</a></p>
   </footer>
   <script type="application/json" id="an-quizzes">${json}</script>
-  ${apiBaseScript()}<script src="/assets/js/analytics.js?v=5" defer></script>
+  ${apiBaseScript()}<script src="/assets/js/analytics.js?v=6" defer></script>
 </body>
 </html>
 `;
