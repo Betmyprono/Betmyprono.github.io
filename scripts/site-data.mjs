@@ -2444,7 +2444,7 @@ export const quizzes = [
       { value: "1968", label: "Founded" },
     ],
     imageAlt:
-      "Retro poster of a playful aerial view of the Crown Ground with red stands, a smiling milk-bottle mascot in a red scarf on the roof, factory chimneys and the hills of Accrington behind, with a football and a red scarf in the foreground",
+      "Retro poster of a playful aerial view of Accrington Stanley's Crown Ground at sunset, with red-roofed stands, a long grey corrugated stand roof, red-and-white striped panels, a smiling milk-bottle mascot in a red scarf on a stand roof, a round red ACCRINGTON STANLEY crest with the town shield of stag, lion and printed cloth, the Accrington Town Hall clock tower, the market hall, a red-brick manor with a glowing Tiffany stained-glass window, a tall mill chimney, a stack of Nori bricks, a soldier memorial, red-brick houses, a football, a red scarf and a banner reading COME ON YOU REDS",
     colors: {
       primary: "#e32636",
       deep: "#2a0709",
