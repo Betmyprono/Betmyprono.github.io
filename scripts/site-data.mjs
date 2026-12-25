@@ -2682,7 +2682,7 @@ export const quizzes = [
       { value: "2013", label: "Football League Trophy" },
     ],
     imageAlt:
-      "Retro framed poster of Crewe's red-and-white stadium with CREWE on the stand, a small steam train on the roof, factory chimneys and a brick mill behind, a football and a red-and-white scarf in the foreground, and a CAFC crest with 1877",
+      "Retro framed cartoon poster of Gresty Road: the pitch seen from behind the goal, a red stand with CREWE spelled in white seats, Gresty the Lion mascot with a red-and-white scarf and a football, the red-brick railway station and clock tower with a blue steam locomotive, red-brick terraced houses, a tall brown tower block and a brick chimney, a red-and-white scarf flying in a golden sky, and a CAFC crest with a golden lion and 1877, over the banner COME ON YOU ALEX",
     colors: {
       primary: "#d71f2c",
       deep: "#2a0608",
