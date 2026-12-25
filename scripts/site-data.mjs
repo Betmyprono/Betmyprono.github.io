@@ -2376,7 +2376,7 @@ export const quizzes = [
       { value: "1932", label: "Founded" },
     ],
     imageAlt:
-      "Retro poster of a football and a blue-and-white striped scarf in front of a modern stadium with a white roof, with Wigan Pier's canal crane and a brick mill chimney behind",
+      "Retro poster of an aerial view of Wigan Athletic's Brick Community Stadium with its curved white roof and white lattice trusses, blue seats spelling WIGAN in white with red seat blocks, SPRINGFIELD STAND fascias and BELIEVE banners, with a cheerful smiling pie mascot in a chef's hat and a blue-and-white striped scarf lifting a football on the pitch, the Wigan Athletic tree-and-crown roundel crest, a football and a fringed blue-and-white scarf, a cherry-red rugby ball, a vinyl record with cherries, Wigan Pier's canal crane and the red-brick Trencherfield Mill chimney, a railway viaduct, a clock tower, stone halls, red-brick houses and a blue banner reading WE LOVE YOU WIGAN",
     colors: {
       primary: "#1b4fd1",
       deep: "#06102e",
