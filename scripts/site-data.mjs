@@ -2648,7 +2648,7 @@ export const quizzes = [
       { value: "2011", label: "Old Trafford FA Cup run" },
     ],
     imageAlt:
-      "Retro framed poster of Crawley's Broadfield Stadium seen from above, with a striped green pitch, a terracotta-roofed stand, a white main stand with red lattice trusses and a white front stand reading CRAWLEY, red-brick office blocks, five-a-side pitches and a roundabout outside, an old-town church, timber-framed house and Ifield water mill behind, a cheeky red devil mascot holding a ball, a football, a red-and-white scarf, a CTFC crest with 1896 and a red banner reading COME ON YOU REDS",
+      "Retro framed cartoon poster of Crawley's Broadfield Stadium seen from above, with light and dark green pitch stripes, a long terracotta-roofed stand, a white main stand with red lattice truss and white end stands, five-a-side pitches, trees and a road outside, a brick church with a spire, timber-framed houses, a water mill and a brick clock tower behind, a plane in a golden sky, a smiling red devil mascot with a red-and-white scarf and a football, red-and-white scarf and flags, a red CTFC crest with a devil and trident and 1896, over the banner COME ON YOU REDS",
     colors: {
       primary: "#d71f2c",
       deep: "#2a0608",
