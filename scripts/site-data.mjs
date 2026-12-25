@@ -6,7 +6,7 @@ export const site = {
   shortName: "Three Lions Quiz",
   tagline: "The England football quiz",
   description:
-    "One hundred and twenty fan-made football quizzes: England, twenty Premier League clubs, twenty-four Championship clubs, twenty-four League One clubs, twenty-four League Two clubs, three amateur clubs, twenty-three European giants from seven countries and a Culture Foot quiz on Boxing Day. 6308 questions, four formats and four ways to play.",
+    "One hundred and twenty fan-made football quizzes: England, twenty Premier League clubs, twenty-four Championship clubs, twenty-four League One clubs, twenty-four League Two clubs, three amateur clubs, twenty-three European giants from seven countries and a Football culture quiz on Boxing Day. 6308 questions, four formats and four ways to play.",
   url: "https://betmyprono.github.io",
   // The Cloudflare Worker on Freebuff serves rooms, visits and analytics.
   apiBase: "https://football-quizz-threelions.freebuff.site",
@@ -57,7 +57,7 @@ export const categories = [
   },
   {
     id: "culture-foot",
-    label: "Culture Foot",
+    label: "Football culture",
     aria: "Football culture quiz",
     blurb: "The stories, traditions and legends around the game. Start with Boxing Day, the day that belongs to football.",
   },

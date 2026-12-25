@@ -92,7 +92,7 @@ const STR = {
     hubKicker: "English football · 100% fan-made",
     hubH1: "The beautiful game,<span>club by club.</span>",
     hubLead: (n, q) =>
-      `One hundred and twenty quizzes. ${q} questions. From Wembley to Anfield, from the Premier League and the Championship to League One, League Two, the amateur game, Europe's biggest clubs and the history of the game in Culture Foot. Pick your badge and prove you know your football.`,
+      `One hundred and twenty quizzes. ${q} questions. From Wembley to Anfield, from the Premier League and the Championship to League One, League Two, the amateur game, Europe's biggest clubs and the history of the game in Football culture. Pick your badge and prove you know your football.`,
     crestAlt: "Three Lions Quiz crest: three golden lions above a red cross shield and a football",
     tabsAria: "Choose a quiz category",
     statsAria: "The site in numbers",
@@ -203,7 +203,7 @@ const STR = {
     hubKicker: "Fútbol inglés · 100 % hecho por aficionados",
     hubH1: "El bello juego,<span>club a club.</span>",
     hubLead: (n, q) =>
-      `Ciento veinte quizzes. ${q} preguntas. De Wembley a Anfield, de la Premier League y la Championship a la League One, la League Two, el fútbol amateur, los grandes clubes de Europa y la historia del juego en Culture Foot. Elige tu escudo y demuestra cuánto sabes de fútbol.`,
+      `Ciento veinte quizzes. ${q} preguntas. De Wembley a Anfield, de la Premier League y la Championship a la League One, la League Two, el fútbol amateur, los grandes clubes de Europa y la historia del juego en Football culture. Elige tu escudo y demuestra cuánto sabes de fútbol.`,
     crestAlt: "Escudo de Three Lions Quiz: tres leones dorados sobre un escudo con cruz roja y un balón",
     tabsAria: "Elige una categoría de quiz",
     statsAria: "El sitio en cifras",

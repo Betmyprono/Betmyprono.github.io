@@ -7,7 +7,7 @@ export const siteEs = {
   shortName: "Three Lions Quiz",
   tagline: "El quiz de fútbol de Inglaterra",
   description:
-    "Ciento veinte quizzes de fútbol hechos por aficionados: Inglaterra, veinte clubes de la Premier League, veinticuatro de la Championship, veinticuatro de la League One, veinticuatro de la League Two, tres clubes amateur, veintitrés gigantes europeos de siete países y un quiz de Culture Foot sobre el Boxing Day. 6308 preguntas, cuatro formatos y cuatro modos de juego.",
+    "Ciento veinte quizzes de fútbol hechos por aficionados: Inglaterra, veinte clubes de la Premier League, veinticuatro de la Championship, veinticuatro de la League One, veinticuatro de la League Two, tres clubes amateur, veintitrés gigantes europeos de siete países y un quiz de Football culture sobre el Boxing Day. 6308 preguntas, cuatro formatos y cuatro modos de juego.",
 };
 
 export const categoriesEs = [
@@ -55,7 +55,7 @@ export const categoriesEs = [
   },
   {
     id: "culture-foot",
-    label: "Culture Foot",
+    label: "Football culture",
     aria: "Quiz de cultura futbolística",
     blurb: "Las historias, tradiciones y leyendas del fútbol. Empieza por el Boxing Day, el día que pertenece al fútbol.",
   },
