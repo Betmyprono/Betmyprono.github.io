@@ -92,7 +92,7 @@ const STR = {
     hubKicker: "English football · 100% fan-made",
     hubH1: "The beautiful game,<span>club by club.</span>",
     hubLead: (n, q) =>
-      `One hundred and twenty-two quizzes. ${q} questions. From Wembley to Anfield, from the Premier League and the Championship to League One, League Two, the amateur game, Europe's biggest clubs and the history of the game in Football culture. Pick your badge and prove you know your football.`,
+      `One hundred and twenty-three quizzes. ${q} questions. From Wembley to Anfield, from the Premier League and the Championship to League One, League Two, the amateur game, Europe's biggest clubs and the history of the game in Football culture. Pick your badge and prove you know your football.`,
     crestAlt: "Three Lions Quiz crest: three golden lions above a red cross shield and a football",
     tabsAria: "Choose a quiz category",
     statsAria: "The site in numbers",
@@ -128,7 +128,7 @@ const STR = {
     feature3Title: "A story with every answer",
     feature3Text:
       "Every question comes with a short, checked fact. Learn something new, settle an argument, and come back for a place in your club's local hall of fame.",
-    signoff: "One hundred and twenty-two quizzes. Seven countries. <span>Pick your quiz and sing your song.</span>",
+    signoff: "One hundred and twenty-three quizzes. Seven countries. <span>Pick your quiz and sing your song.</span>",
     footerHub:
       "Three Lions Quiz — an unofficial quiz made by fans. Not linked to the FA, the Premier League, the EFL or any club.",
     footerHand: "Made with love in England.",
@@ -203,7 +203,7 @@ const STR = {
     hubKicker: "Fútbol inglés · 100 % hecho por aficionados",
     hubH1: "El bello juego,<span>club a club.</span>",
     hubLead: (n, q) =>
-      `Ciento veintidós quizzes. ${q} preguntas. De Wembley a Anfield, de la Premier League y la Championship a la League One, la League Two, el fútbol amateur, los grandes clubes de Europa y la historia del juego en Football culture. Elige tu escudo y demuestra cuánto sabes de fútbol.`,
+      `Ciento veintitrés quizzes. ${q} preguntas. De Wembley a Anfield, de la Premier League y la Championship a la League One, la League Two, el fútbol amateur, los grandes clubes de Europa y la historia del juego en Football culture. Elige tu escudo y demuestra cuánto sabes de fútbol.`,
     crestAlt: "Escudo de Three Lions Quiz: tres leones dorados sobre un escudo con cruz roja y un balón",
     tabsAria: "Elige una categoría de quiz",
     statsAria: "El sitio en cifras",
@@ -239,7 +239,7 @@ const STR = {
     feature3Title: "Una historia en cada respuesta",
     feature3Text:
       "Cada pregunta incluye un dato breve y comprobado. Aprende algo nuevo, resuelve una discusión y vuelve a por un puesto en el salón de la fama de tu club.",
-    signoff: "Ciento veintidós quizzes. Siete países. <span>Elige tu quiz y canta tu canción.</span>",
+    signoff: "Ciento veintitrés quizzes. Siete países. <span>Elige tu quiz y canta tu canción.</span>",
     footerHub:
       "Three Lions Quiz — un quiz no oficial hecho por aficionados. Sin vínculo con la FA, la Premier League, la EFL ni ningún club.",
     footerHand: "Hecho con cariño en Inglaterra.",

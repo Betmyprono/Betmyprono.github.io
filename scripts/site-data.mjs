@@ -6,7 +6,7 @@ export const site = {
   shortName: "Three Lions Quiz",
   tagline: "The England football quiz",
   description:
-    "One hundred and twenty-two fan-made football quizzes: England, twenty Premier League clubs, twenty-four Championship clubs, twenty-four League One clubs, twenty-four League Two clubs, five amateur clubs, twenty-three European giants from seven countries and a Football culture quiz on Boxing Day. 6414 questions, four formats and four ways to play.",
+    "One hundred and twenty-three fan-made football quizzes: England, twenty Premier League clubs, twenty-four Championship clubs, twenty-four League One clubs, twenty-four League Two clubs, six amateur clubs, twenty-three European giants from seven countries and a Football culture quiz on Boxing Day. 6467 questions, four formats and four ways to play.",
   url: "https://betmyprono.github.io",
   // The Cloudflare Worker on Freebuff serves rooms, visits and analytics.
   apiBase: "https://football-quizz-threelions.freebuff.site",
@@ -3412,6 +3412,40 @@ export const quizzes = [
     },
     footerName: "Headingley AFC",
     song: "Blue and White Army",
+  },
+  {
+    slug: "maltby-main",
+    category: "amateur-club",
+    navLabel: "Maltby Main",
+    badge: "Maltby Main FC",
+    cardTitle: "The ultimate Maltby Main quiz",
+    heroTop: "The ultimate quiz",
+    heroAccent: "for Maltby Main",
+    since: "1916",
+    kicker: "Since 1916 · 53 questions",
+    shortLead:
+      "From the pit to Muglet Lane: 53 questions on the Miners' red and black stripes, their 1,500 record crowd, the Presidents Cup and the dog day that made national news.",
+    lead:
+      "From 1916 to today: <strong>53 questions</strong> to find out if you really know Maltby Main FC. Play solo, in a duel, with 3 or 4 mates in Multi, or open an online room and play from your own phones.",
+    cta: "the Maltby Main quiz",
+    scribble: "Up the Miners!",
+    posterTag: "100% red, black & white",
+    posterStamp: "EST. 1916 · MALTBY, ROTHERHAM",
+    heroStats: [
+      { value: "1916", label: "Founded" },
+      { value: "1,500", label: "Record crowd" },
+    ],
+    imageAlt:
+      "Retro poster of a football, a red-and-black scarf and a smiling miner mascot with a flat cap, a mug of tea, a canary on his shoulder and a little terrier dog at his feet, in front of the Muglet Lane pitch with two red-and-black stands and a tea bar, with the Maltby colliery pit headgear, coal tubs, red-brick houses, a church tower, cooling towers and the Rotherham skyline behind, under a banner that reads Up the Miners",
+    colors: {
+      primary: "#d9232e",
+      deep: "#140a08",
+      accent: "#f2c14e",
+      hi: "#ff9a9e",
+      on: "#ffffff",
+    },
+    footerName: "Maltby Main FC",
+    song: "Up the Miners",
   },
   {
     slug: "barcelona",
