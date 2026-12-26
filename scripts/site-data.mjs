@@ -2756,7 +2756,7 @@ export const quizzes = [
       { value: "5,327", label: "Highbury capacity" },
     ],
     imageAlt:
-      "Retro framed poster of Fleetwood's red-and-white stadium with FLEETWOOD on the stand, a red-and-white lighthouse, a seaside hotel, a trawler on the sea and Blackpool Tower in the distance, a football and a red-and-white scarf in the foreground, and a FTFC crest with 1908",
+      "Retro framed cartoon poster of Fleetwood Town's Highbury Stadium seen from above, with a big curved grey roof on the main stand, white-roofed terraces, a green striped pitch and red-brick terraced houses all around, the red-and-white Fleetwood lighthouse and the North Euston Hotel on the left, a fishing trawler and a red tram on the seafront, Blackpool Tower on the horizon, two cheerful cod mascots with a scarf and a red flag in the foreground, a FTFC 1908 shield crest, a vintage football and a red-and-white scarf, over the banner COME ON YOU CODS",
     colors: {
       primary: "#e2202c",
       deep: "#2a0608",
