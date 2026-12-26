@@ -3402,7 +3402,7 @@ export const quizzes = [
       { value: "5", label: "Levels climbed" },
     ],
     imageAlt:
-      "Retro poster of a football and a blue-and-white scarf in front of a floodlit 3G pitch with a modern pavilion, a scholarly owl with round glasses and a blue-and-white scarf, the Headingley stand, a clock tower, a pub and red-brick houses under a warm evening sky",
+      "Retro poster of a football, a blue-and-white scarf and a wise owl mascot with round glasses in front of a floodlit 3G pitch and a modern pavilion that reads Headingley AFC, with Headingley Stadium, a clock tower, a cathedral, red-brick terraces and the Leeds skyline behind, under a banner that reads Up the Boffins",
     colors: {
       primary: "#1e56c9",
       deep: "#08142e",
