@@ -6,7 +6,7 @@ export const site = {
   shortName: "Three Lions Quiz",
   tagline: "The England football quiz",
   description:
-    "One hundred and twenty-one fan-made football quizzes: England, twenty Premier League clubs, twenty-four Championship clubs, twenty-four League One clubs, twenty-four League Two clubs, four amateur clubs, twenty-three European giants from seven countries and a Football culture quiz on Boxing Day. 6361 questions, four formats and four ways to play.",
+    "One hundred and twenty-two fan-made football quizzes: England, twenty Premier League clubs, twenty-four Championship clubs, twenty-four League One clubs, twenty-four League Two clubs, five amateur clubs, twenty-three European giants from seven countries and a Football culture quiz on Boxing Day. 6414 questions, four formats and four ways to play.",
   url: "https://betmyprono.github.io",
   // The Cloudflare Worker on Freebuff serves rooms, visits and analytics.
   apiBase: "https://football-quizz-threelions.freebuff.site",
@@ -3378,6 +3378,40 @@ export const quizzes = [
     },
     footerName: "Abbey Hey FC",
     song: "Come On You Red Rebels",
+  },
+  {
+    slug: "headingley-afc",
+    category: "amateur-club",
+    navLabel: "Headingley",
+    badge: "Headingley AFC",
+    cardTitle: "The ultimate Headingley AFC quiz",
+    heroTop: "The ultimate quiz",
+    heroAccent: "for Headingley AFC",
+    since: "2001",
+    kicker: "Since 2001 · 53 questions",
+    shortLead:
+      "From Skyrack FC to the Bodington Football Hub: 53 questions on the Boffins' climb through five levels, their cup days and the shirt sponsor that made national news.",
+    lead:
+      "From 2001 to today: <strong>53 questions</strong> to find out if you really know Headingley AFC. Play solo, in a duel, with 3 or 4 mates in Multi, or open an online room and play from your own phones.",
+    cta: "the Headingley AFC quiz",
+    scribble: "Up the Boffins!",
+    posterTag: "100% blue & white",
+    posterStamp: "EST. 2001 · HEADINGLEY, LEEDS",
+    heroStats: [
+      { value: "2001", label: "Founded" },
+      { value: "5", label: "Levels climbed" },
+    ],
+    imageAlt:
+      "Retro poster of a football and a blue-and-white scarf in front of a floodlit 3G pitch with a modern pavilion, a scholarly owl with round glasses and a blue-and-white scarf, the Headingley stand, a clock tower, a pub and red-brick houses under a warm evening sky",
+    colors: {
+      primary: "#1e56c9",
+      deep: "#08142e",
+      accent: "#f2c14e",
+      hi: "#9ec1ff",
+      on: "#ffffff",
+    },
+    footerName: "Headingley AFC",
+    song: "Blue and White Army",
   },
   {
     slug: "barcelona",
