@@ -3436,7 +3436,7 @@ export const quizzes = [
       { value: "1,500", label: "Record crowd" },
     ],
     imageAlt:
-      "Retro poster of a football, a red-and-black scarf and a smiling miner mascot with a flat cap, a mug of tea, a canary on his shoulder and a little terrier dog at his feet, in front of the Muglet Lane pitch with two red-and-black stands and a tea bar, with the Maltby colliery pit headgear, coal tubs, red-brick houses, a church tower, cooling towers and the Rotherham skyline behind, under a banner that reads Up the Miners",
+      "Retro poster of a long green stand at Muglet Lane with a white sign that reads Welcome to Maltby Main F.C., red seats, white fence posts and a red dugout, with a smiling miner mascot in a flat cap holding a mug of tea, a canary on his shoulder and a terrier dog at his feet, a glowing miners' safety lamp, a football and a red-and-black scarf on the pitch, and the colliery pit headgear, a coal tub, red-brick houses, a church tower, cooling towers and the Rotherham skyline behind, under a banner that reads Up the Miners",
     colors: {
       primary: "#d9232e",
       deep: "#140a08",
