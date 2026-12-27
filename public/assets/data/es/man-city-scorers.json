@@ -1,0 +1,395 @@
+{
+ "id": "man-city-scorers",
+ "questions": [
+  {
+   "theme": "Los máximos goleadores",
+   "level": 1,
+   "q": "¿Quién es el máximo goleador histórico del Manchester City?",
+   "options": [
+    "Erling Haaland",
+    "Eric Brook",
+    "Tommy Johnson",
+    "Sergio Agüero"
+   ],
+   "answer": 3,
+   "fact": "Sergio Agüero marcó 260 goles en 390 partidos con el City entre 2011 y 2021."
+  },
+  {
+   "theme": "Los máximos goleadores",
+   "level": 2,
+   "q": "¿Cuántos goles marcó Sergio Agüero con el Manchester City?",
+   "options": [
+    "240",
+    "280",
+    "260",
+    "300"
+   ],
+   "answer": 2,
+   "fact": "Agüero marcó 260 goles en 390 partidos, récord del club."
+  },
+  {
+   "theme": "Los máximos goleadores",
+   "level": 1,
+   "q": "¿Qué extremo mantuvo el récord de goles del City durante décadas antes de que Agüero lo superara?",
+   "options": [
+    "Tommy Johnson",
+    "Eric Brook",
+    "Colin Bell",
+    "Billy Meredith"
+   ],
+   "answer": 1,
+   "fact": "Eric Brook marcó 177 goles en 493 partidos entre 1927 y 1939. Agüero lo superó en noviembre de 2017."
+  },
+  {
+   "theme": "Los máximos goleadores",
+   "level": 1,
+   "q": "¿Qué delantero del City marcó 38 goles en la temporada 1928-29, récord del club?",
+   "options": [
+    "Eric Brook",
+    "Tommy Johnson",
+    "Fred Tilson",
+    "Francis Lee"
+   ],
+   "answer": 1,
+   "fact": "Tommy Johnson marcó 38 goles en 1928-29, un récord que duró 94 años hasta que lo batió Erling Haaland."
+  },
+  {
+   "theme": "Los máximos goleadores",
+   "level": 2,
+   "q": "¿Cuántos goles marcó Colin Bell con el Manchester City?",
+   "options": [
+    "123",
+    "173",
+    "193",
+    "153"
+   ],
+   "answer": 3,
+   "fact": "Colin Bell marcó 153 goles en 501 partidos entre 1966 y 1979."
+  },
+  {
+   "theme": "Los máximos goleadores",
+   "level": 3,
+   "q": "¿Qué dos jugadores comparten el sexto puesto de máximos goleadores del City con 152 goles cada uno?",
+   "options": [
+    "Francis Lee y Tommy Browell",
+    "Colin Bell y Eric Brook",
+    "Tommy Johnson y Fred Tilson",
+    "Billy Meredith y Joe Hayes"
+   ],
+   "answer": 3,
+   "fact": "Billy Meredith y Joe Hayes marcaron 152 goles cada uno con el City."
+  },
+  {
+   "theme": "Primeros héroes",
+   "level": 1,
+   "q": "¿Qué extremo del City marcó el único gol de la final de la FA Cup de 1904?",
+   "options": [
+    "Billy Meredith",
+    "Sandy Turnbull",
+    "Tommy Browell",
+    "Billie Gillespie"
+   ],
+   "answer": 0,
+   "fact": "Billy Meredith marcó el gol de la victoria ante el Bolton (1-0) en 1904, el primer gran título del club."
+  },
+  {
+   "theme": "Primeros héroes",
+   "level": 3,
+   "q": "¿Quién fue el máximo goleador del City en la primera temporada como Manchester City, 1894-95, con 15 goles?",
+   "options": [
+    "Pat Finnerhan",
+    "Billy Meredith",
+    "Davie Weir",
+    "Sandy Turnbull"
+   ],
+   "answer": 0,
+   "fact": "Pat Finnerhan marcó 15 goles en 1894-95 y Billy Meredith, 12."
+  },
+  {
+   "theme": "Primeros héroes",
+   "level": 1,
+   "q": "¿Quién marcó dos veces para el City en la victoria de la final de la FA Cup de 1934 ante el Portsmouth?",
+   "options": [
+    "Tommy Johnson",
+    "Eric Brook",
+    "Fred Tilson",
+    "Peter Doherty"
+   ],
+   "answer": 2,
+   "fact": "Fred Tilson marcó en los minutos 74 y 88 en la victoria por 2-1 ante el Portsmouth en Wembley en 1934."
+  },
+  {
+   "theme": "Primeros héroes",
+   "level": 2,
+   "q": "¿Qué delantero del City marcó 32 goles de liga en la temporada del título de 1936-37?",
+   "options": [
+    "Fred Tilson",
+    "Eric Brook",
+    "Tommy Browell",
+    "Peter Doherty"
+   ],
+   "answer": 3,
+   "fact": "Peter Doherty marcó 32 goles en el título de liga de 1936-37, en el que el City marcó 107 goles de liga."
+  },
+  {
+   "theme": "Primeros héroes",
+   "level": 3,
+   "q": "¿Qué delantero del City marcó cinco goles en la victoria por 6-2 en Everton en septiembre de 1928?",
+   "options": [
+    "Tommy Browell",
+    "Frank Roberts",
+    "Tommy Johnson",
+    "Bobby Marshall"
+   ],
+   "answer": 2,
+   "fact": "Tommy Johnson marcó cinco goles en Everton en 1928, dentro de su temporada récord de 38 goles."
+  },
+  {
+   "theme": "Primeros héroes",
+   "level": 3,
+   "q": "¿Quién fue el máximo goleador del City en 1963-64, con 36 goles en 46 partidos?",
+   "options": [
+    "Jimmy Murray",
+    "Derek Kevan",
+    "Colin Barlow",
+    "Joe Hayes"
+   ],
+   "answer": 1,
+   "fact": "Derek Kevan marcó 36 goles en 1963-64, la segunda mejor cifra de una temporada en la historia del City."
+  },
+  {
+   "theme": "Goles en finales",
+   "level": 1,
+   "q": "¿Quién marcó el gol del City en la victoria por 1-0 ante el Leicester en la final de la FA Cup de 1969?",
+   "options": [
+    "Mike Summerbee",
+    "Neil Young",
+    "Colin Bell",
+    "Francis Lee"
+   ],
+   "answer": 1,
+   "fact": "Neil Young marcó el único gol de la final de la FA Cup de 1969 en Wembley."
+  },
+  {
+   "theme": "Goles en finales",
+   "level": 2,
+   "q": "¿Qué pareja del City marcó en la final de la Recopa de Europa de 1970 ante el Górnik Zabrze?",
+   "options": [
+    "Neil Young y Francis Lee",
+    "Colin Bell y Mike Summerbee",
+    "Francis Lee y Dennis Tueart",
+    "Neil Young y Colin Bell"
+   ],
+   "answer": 0,
+   "fact": "Neil Young y Francis Lee, de penalti, marcaron en la victoria por 2-1 en Viena en 1970."
+  },
+  {
+   "theme": "Goles en finales",
+   "level": 1,
+   "q": "¿Quién marcó el gol del City en la victoria de la final de la FA Cup de 2011 ante el Stoke?",
+   "options": [
+    "Carlos Tevez",
+    "Yaya Touré",
+    "David Silva",
+    "Mario Balotelli"
+   ],
+   "answer": 1,
+   "fact": "Yaya Touré marcó el único gol en Wembley en 2011, el primer gran título del City desde 1976."
+  },
+  {
+   "theme": "Goles en finales",
+   "level": 2,
+   "q": "¿Quién marcó el primer gol del City en la victoria por 6-0 ante el Watford en la final de la FA Cup de 2019?",
+   "options": [
+    "David Silva",
+    "Gabriel Jesus",
+    "Kevin De Bruyne",
+    "Raheem Sterling"
+   ],
+   "answer": 0,
+   "fact": "David Silva abrió el marcador en el minuto 26 y el City ganó 6-0."
+  },
+  {
+   "theme": "Goles en finales",
+   "level": 2,
+   "q": "¿Quién marcó los dos goles en la victoria por 2-1 ante el Manchester United en la final de la FA Cup de 2023?",
+   "options": [
+    "Ilkay Gündogan",
+    "Kevin De Bruyne",
+    "Erling Haaland",
+    "Phil Foden"
+   ],
+   "answer": 0,
+   "fact": "Ilkay Gündogan marcó a los 12 segundos y volvió a marcar en el minuto 51 en Wembley."
+  },
+  {
+   "theme": "Goles en finales",
+   "level": 2,
+   "q": "¿Quién marcó el único gol en la victoria del City ante el Inter en la final de la Champions League de 2023?",
+   "options": [
+    "Erling Haaland",
+    "Rodri",
+    "Kevin De Bruyne",
+    "İlkay Gündoğan"
+   ],
+   "answer": 1,
+   "fact": "Rodri marcó en el minuto 68 en Estambul y dio al City su primera Champions League."
+  },
+  {
+   "theme": "La era moderna",
+   "level": 1,
+   "q": "¿Qué jugador del City marcó el famoso gol del 93:20 ante el QPR para ganar el título de 2011-12?",
+   "options": [
+    "Edin Džeko",
+    "Carlos Tevez",
+    "Sergio Agüero",
+    "Mario Balotelli"
+   ],
+   "answer": 2,
+   "fact": "Agüero marcó en el tiempo añadido el 13 de mayo de 2012 en la victoria por 3-2 ante el QPR, el primer título de Premier League del City."
+  },
+  {
+   "theme": "La era moderna",
+   "level": 2,
+   "q": "¿Qué jugador del City ganó la Bota de Oro de la Premier League en 2010-11 con 20 goles?",
+   "options": [
+    "Sergio Agüero",
+    "Carlos Tevez",
+    "Edin Džeko",
+    "David Silva"
+   ],
+   "answer": 1,
+   "fact": "Carlos Tevez compartió la Bota de Oro de 2010-11 con Dimitar Berbatov, con 20 goles."
+  },
+  {
+   "theme": "La era moderna",
+   "level": 1,
+   "q": "¿Quién fue el máximo goleador del City en la temporada del título de 2020-21, con 17 goles?",
+   "options": [
+    "Raheem Sterling",
+    "Ilkay Gündogan",
+    "Kevin De Bruyne",
+    "Gabriel Jesus"
+   ],
+   "answer": 1,
+   "fact": "Ilkay Gündogan marcó 17 goles en todas las competiciones en 2020-21, 13 de ellos en liga."
+  },
+  {
+   "theme": "La era moderna",
+   "level": 3,
+   "q": "¿Quién fue el máximo goleador del City en todas las competiciones en la temporada del título de 2021-22?",
+   "options": [
+    "Riyad Mahrez",
+    "Kevin De Bruyne",
+    "Phil Foden",
+    "Gabriel Jesus"
+   ],
+   "answer": 0,
+   "fact": "Riyad Mahrez marcó 24 goles en 2021-22, mientras Kevin De Bruyne marcó 15 goles de liga."
+  },
+  {
+   "theme": "La era moderna",
+   "level": 3,
+   "q": "¿Qué jugador del City fue el máximo goleador del club en 2019-20, con 31 goles?",
+   "options": [
+    "Raheem Sterling",
+    "Sergio Agüero",
+    "Gabriel Jesus",
+    "Kevin De Bruyne"
+   ],
+   "answer": 0,
+   "fact": "Raheem Sterling marcó 31 goles en todas las competiciones en 2019-20, 20 de ellos en liga."
+  },
+  {
+   "theme": "La era moderna",
+   "level": 3,
+   "q": "¿Quién marcó el gol del City en la derrota ante el Manchester United en la final de la FA Cup de 2024?",
+   "options": [
+    "Erling Haaland",
+    "Phil Foden",
+    "Jérémy Doku",
+    "Kevin De Bruyne"
+   ],
+   "answer": 2,
+   "fact": "Jérémy Doku marcó en el minuto 87, pero el United ganó 2-1 en Wembley."
+  },
+  {
+   "theme": "La era moderna",
+   "level": 2,
+   "q": "¿Quién marcó el único gol en la victoria ante el Chelsea en la final de la FA Cup de 2026?",
+   "options": [
+    "Erling Haaland",
+    "Phil Foden",
+    "Jérémy Doku",
+    "Antoine Semenyo"
+   ],
+   "answer": 3,
+   "fact": "Antoine Semenyo marcó en el minuto 72 en Wembley el 16 de mayo de 2026, con asistencia de Erling Haaland."
+  },
+  {
+   "theme": "La era Haaland",
+   "level": 1,
+   "q": "¿Cuántos goles de Premier League marcó Erling Haaland en su primera temporada en el City, 2022-23?",
+   "options": [
+    "30",
+    "34",
+    "36",
+    "38"
+   ],
+   "answer": 2,
+   "fact": "Haaland marcó 36 goles de liga en 2022-23, récord de la Premier League en una temporada."
+  },
+  {
+   "theme": "La era Haaland",
+   "level": 2,
+   "q": "¿Cuántos goles marcó Erling Haaland en todas las competiciones en la temporada del triplete de 2022-23?",
+   "options": [
+    "52",
+    "42",
+    "47",
+    "57"
+   ],
+   "answer": 0,
+   "fact": "Haaland marcó 52 goles en 2022-23 y superó el récord del club de Tommy Johnson, 38."
+  },
+  {
+   "theme": "La era Haaland",
+   "level": 2,
+   "q": "¿A qué club marcó Erling Haaland cinco goles en la victoria por 7-0 en la Champions League en marzo de 2023?",
+   "options": [
+    "Al Real Madrid",
+    "Al Inter de Milán",
+    "Al RB Leipzig",
+    "Al Bayern de Múnich"
+   ],
+   "answer": 2,
+   "fact": "Haaland marcó cinco goles en el 7-0 ante el RB Leipzig el 14 de marzo de 2023."
+  },
+  {
+   "theme": "La era Haaland",
+   "level": 3,
+   "q": "¿En qué partido se convirtió Erling Haaland en el jugador más rápido en llegar a 100 goles en la Premier League?",
+   "options": [
+    "En casa ante el Arsenal, diciembre de 2025",
+    "En casa ante el Chelsea, enero de 2026",
+    "En Everton, mayo de 2025",
+    "En Fulham, diciembre de 2025"
+   ],
+   "answer": 3,
+   "fact": "Haaland llegó a 100 goles en la Premier League en solo 111 partidos, en Fulham el 2 de diciembre de 2025."
+  },
+  {
+   "theme": "La era Haaland",
+   "level": 3,
+   "q": "¿Qué logró el gol de Erling Haaland ante el Leeds el 2 de diciembre de 2026?",
+   "options": [
+    "Batió el récord de goles del club en una temporada",
+    "Fue su gol 200 con el City",
+    "Fue su gol más rápido con el City",
+    "Lo convirtió en el segundo máximo goleador histórico del City"
+   ],
+   "answer": 3,
+   "fact": "Su gol 178 con el City superó los 177 de Eric Brook. Solo quedan delante los 260 de Sergio Agüero."
+  }
+ ]
+}

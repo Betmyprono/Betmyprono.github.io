@@ -6,7 +6,7 @@ export const site = {
   shortName: "Three Lions Quiz",
   tagline: "The England football quiz",
   description:
-    "One hundred and twenty-five fan-made football quizzes: England, twenty Premier League clubs, twenty-four Championship clubs, twenty-four League One clubs, twenty-four League Two clubs, eight amateur clubs, twenty-three European giants from seven countries and a Football culture quiz on Boxing Day. 6573 questions, four formats and four ways to play.",
+    "One hundred and twenty-six fan-made football quizzes: England, twenty Premier League clubs, twenty-four Championship clubs, twenty-four League One clubs, twenty-four League Two clubs, eight amateur clubs, twenty-three European giants from seven countries and two Football culture quizzes. 6603 questions, four formats and four ways to play.",
   url: "https://betmyprono.github.io",
   // The Cloudflare Worker on Freebuff serves rooms, visits and analytics.
   apiBase: "https://football-quizz-threelions.freebuff.site",
@@ -59,7 +59,7 @@ export const categories = [
     id: "culture-foot",
     label: "Football culture",
     aria: "Football culture quiz",
-    blurb: "The stories, traditions and legends around the game. Start with Boxing Day, the day that belongs to football.",
+    blurb: "The stories, traditions and legends around the game. Start with Boxing Day, then meet the Manchester City goalscorers.",
   },
 ];
 
@@ -4353,6 +4353,40 @@ export const quizzes = [
     },
     footerName: "Boxing Day football",
     song: "Jingle Bells",
+  },
+  {
+    slug: "man-city-scorers",
+    category: "culture-foot",
+    navLabel: "City scorers",
+    badge: "City scorers",
+    cardTitle: "The ultimate Manchester City scorers quiz",
+    heroTop: "The ultimate quiz",
+    heroAccent: "for City goalscorers",
+    since: "1880",
+    kicker: "Since 1880 · 30 questions",
+    shortLead:
+      "From Billy Meredith to Erling Haaland: 30 questions on the men who scored Manchester City's goals, from the 1904 FA Cup final to the 2023 treble.",
+    lead:
+      "From St Mark's in 1880 to Erling Haaland: <strong>30 questions</strong> on the goalscorers who made Manchester City. Play solo, in a duel, with 3 or 4 mates in Multi, or open an online room and play from your own phones.",
+    cta: "the Manchester City scorers quiz",
+    scribble: "Goooal!",
+    posterTag: "100% sky blue goals",
+    posterStamp: "EST. 1880 · CITY GOALSCORERS",
+    heroStats: [
+      { value: "260", label: "Agüero's City goals" },
+      { value: "36", label: "Haaland's Premier League record" },
+    ],
+    imageAlt:
+      "Retro framed cartoon poster of Manchester City goalscorers: a sky blue shirt with the number 9 on a wooden hanger in front of a goal net full of footballs, a golden boot trophy, two old brown leather laced footballs and a sky blue and white scarf, with cheering fans in sky blue scarves, floodlights, a big stadium and the Manchester skyline with a town hall clock tower, a red-brick mill chimney and a tall glass tower behind, over the banner GOAL MACHINE!",
+    colors: {
+      primary: "#1c6fb8",
+      deep: "#08182e",
+      accent: "#f5c542",
+      hi: "#a9d8ff",
+      on: "#ffffff",
+    },
+    footerName: "Manchester City scorers",
+    song: "Blue Moon",
   },
 ];
 
