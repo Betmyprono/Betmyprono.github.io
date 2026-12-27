@@ -3504,7 +3504,7 @@ export const quizzes = [
       { value: "1990", label: "Wessex League champions" },
     ],
     imageAlt:
-      "Retro poster of a football ground with a low green-roofed stand that reads The Bypass Ground, navy and yellow bench seats, a white dugout and a tall floodlight, with a smiling lion mascot in a navy-and-yellow scarf holding a football, a giant football and a navy-and-yellow scarf in the corners, and Romsey Abbey, a thatched mill on the River Test with swans, the red-brick Broadlands house with a flag, a timbered house and a market-square statue behind, under a banner that reads Up the Town",
+      "Retro poster of the main stand at the Bypass Ground: a long low grey corrugated shelter with a black fascia board that reads Welcome to Romsey Town FC, a white camera gantry with green bunting on a scaffold above the roof, bare winter trees, a floodlight pylon, dark green railings with a red top rail and a door in the grey back wall, with a smiling lion mascot in a navy-and-yellow scarf holding a football beside a giant football and a rolled navy-and-yellow scarf in the corner, and Romsey Abbey, a thatched mill with swans and a fly-fisherman on the River Test, the red-brick Broadlands house with a flag, a timbered house and a market-square statue behind, under a banner that reads Up the Town",
     colors: {
       primary: "#1b2a6b",
       deep: "#0a1026",
