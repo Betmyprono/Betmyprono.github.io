@@ -1,10 +1,10 @@
 # Three Lions Quiz
 
-A football quiz site with an England-inspired look: 126 quizzes, 6603
+A football quiz site with an England-inspired look: 127 quizzes, 6656
 questions, four formats and four game modes. The site is available in English
-and in Spanish (all 126 quizzes and the whole interface are translated). All twenty Premier League clubs,
-all twenty-four Championship clubs, all twenty-four League One clubs, all twenty-four League Two clubs, the eight amateur clubs (South Liverpool,
-Moorside Rangers, Heaton Stannington, Abbey Hey, Headingley AFC, Maltby Main, AFC Totton and Romsey Town) and the twenty-three European clubs from
+and in Spanish (all 127 quizzes and the whole interface are translated). All twenty Premier League clubs,
+all twenty-four Championship clubs, all twenty-four League One clubs, all twenty-four League Two clubs, the nine amateur clubs (South Liverpool,
+Moorside Rangers, Heaton Stannington, Abbey Hey, Headingley AFC, Maltby Main, AFC Totton, Romsey Town and Fordingbridge Turks) and the twenty-three European clubs from
 seven countries have 53 questions; the Boxing Day quiz and the Manchester City scorers quiz (Football culture) have 30, and the England quiz has 24.
 
 ## What is inside

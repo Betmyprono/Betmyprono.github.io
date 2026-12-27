@@ -6,7 +6,7 @@ export const site = {
   shortName: "Three Lions Quiz",
   tagline: "The England football quiz",
   description:
-    "One hundred and twenty-six fan-made football quizzes: England, twenty Premier League clubs, twenty-four Championship clubs, twenty-four League One clubs, twenty-four League Two clubs, eight amateur clubs, twenty-three European giants from seven countries and two Football culture quizzes. 6603 questions, four formats and four ways to play.",
+    "One hundred and twenty-seven fan-made football quizzes: England, twenty Premier League clubs, twenty-four Championship clubs, twenty-four League One clubs, twenty-four League Two clubs, nine amateur clubs, twenty-three European giants from seven countries and two Football culture quizzes. 6656 questions, four formats and four ways to play.",
   url: "https://betmyprono.github.io",
   // The Cloudflare Worker on Freebuff serves rooms, visits and analytics.
   apiBase: "https://football-quizz-threelions.freebuff.site",
@@ -3514,6 +3514,40 @@ export const quizzes = [
     },
     footerName: "Romsey Town",
     song: "Up the Town",
+  },
+  {
+    slug: "fordingbridge-turks",
+    category: "amateur-club",
+    navLabel: "Fordingbridge Turks",
+    badge: "Fordingbridge Turks",
+    cardTitle: "The ultimate Fordingbridge Turks quiz",
+    heroTop: "The ultimate quiz",
+    heroAccent: "for Fordingbridge Turks",
+    since: "1868",
+    kicker: "Since 1868 · 53 questions",
+    shortLead:
+      "From the May Cup of 1880 to the Rec: 53 questions on England's 12th oldest club, the Turks' Boxing Day derby with Breamore, Frank Jefferis and the 2025 promotion.",
+    lead:
+      "From 1868 to today: <strong>53 questions</strong> to find out if you really know Fordingbridge Turks. Play solo, in a duel, with 3 or 4 mates in Multi, or open an online room and play from your own phones.",
+    cta: "the Fordingbridge Turks quiz",
+    scribble: "Come on you Turks!",
+    posterTag: "12th oldest in England",
+    posterStamp: "EST. 1868 · FORDINGBRIDGE, HAMPSHIRE",
+    heroStats: [
+      { value: "1868", label: "Founded" },
+      { value: "12th", label: "Oldest club in England" },
+    ],
+    imageAlt:
+      "Retro poster of a small floodlit ground with a low green railing, a covered terrace and a red sign that reads THE REC, a smiling Turkish mascot with a moustache, a red fez and a red crescent-and-star scarf holding a golden trophy, a big football and a red crescent-and-star scarf in the foreground, and a stone arched bridge over the River Avon with swans, a stone church tower, a water mill wheel, red-roofed cottages and a New Forest pony behind, under a banner that reads Come on you Turks!",
+    colors: {
+      primary: "#c8102e",
+      deep: "#1a0b0d",
+      accent: "#f2c14e",
+      hi: "#ffc2b0",
+      on: "#ffffff",
+    },
+    footerName: "Fordingbridge Turks FC",
+    song: "Come on you Turks",
   },
   {
     slug: "barcelona",
