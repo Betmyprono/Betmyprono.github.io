@@ -6,7 +6,7 @@ export const site = {
   shortName: "Three Lions Quiz",
   tagline: "The England football quiz",
   description:
-    "One hundred and twenty-seven fan-made football quizzes: England, twenty Premier League clubs, twenty-four Championship clubs, twenty-four League One clubs, twenty-four League Two clubs, nine amateur clubs, twenty-three European giants from seven countries and two Football culture quizzes. 6656 questions, four formats and four ways to play.",
+    "One hundred and twenty-eight fan-made football quizzes: England, twenty Premier League clubs, twenty-four Championship clubs, twenty-four League One clubs, twenty-four League Two clubs, ten amateur clubs, twenty-three European giants from seven countries and two Football culture quizzes. 6709 questions, four formats and four ways to play.",
   url: "https://betmyprono.github.io",
   // The Cloudflare Worker on Freebuff serves rooms, visits and analytics.
   apiBase: "https://football-quizz-threelions.freebuff.site",
@@ -3548,6 +3548,40 @@ export const quizzes = [
     },
     footerName: "Fordingbridge Turks FC",
     song: "Come on you Turks",
+  },
+  {
+    slug: "wareham-rangers",
+    category: "amateur-club",
+    navLabel: "Wareham Rangers",
+    badge: "Wareham Rangers",
+    cardTitle: "The ultimate Wareham Rangers quiz",
+    heroTop: "The ultimate quiz",
+    heroAccent: "for Wareham Rangers",
+    since: "1896",
+    kicker: "Since 1896 · 53 questions",
+    shortLead:
+      "From the wooden dugout at the Purbeck Sports Centre to Corfe Castle: 53 questions on the black and yellow, their cup days, David Best and the back-to-back promotions.",
+    lead:
+      "From 1896 to today: <strong>53 questions</strong> to find out if you really know Wareham Rangers. Play solo, in a duel, with 3 or 4 mates in Multi, or open an online room and play from your own phones.",
+    cta: "the Wareham Rangers quiz",
+    scribble: "Come on you Rangers!",
+    posterTag: "100% yellow & black",
+    posterStamp: "EST. 1896 · WAREHAM, DORSET",
+    heroStats: [
+      { value: "1896", label: "Founded" },
+      { value: "130", label: "Seasons in 2026" },
+    ],
+    imageAlt:
+      "Retro poster of a small summer ground with an open wooden dugout, a slatted timber back wall and a black fascia board that reads WAREHAM RANGERS F.C. with a small yellow-and-black shield, tall green mesh fencing and a floodlight mast, a smiling park ranger mascot with a wide-brim hat, a khaki shirt and a yellow-and-black scarf holding a football, a big football and a yellow-and-black scarf on the grass, and Wareham's grassy Saxon walls, a ruined castle on a green hill, a turquoise pool, a river with a boat and a swan, red-brick houses, pine trees and a pony behind, under a banner that reads Come on you Rangers!",
+    colors: {
+      primary: "#f2c214",
+      deep: "#111008",
+      accent: "#ffd633",
+      hi: "#ffe98a",
+      on: "#111111",
+    },
+    footerName: "Wareham Rangers FC",
+    song: "Come on you Rangers",
   },
   {
     slug: "barcelona",
