@@ -3606,7 +3606,7 @@ export const quizzes = [
       { value: "1,000", label: "Wellands Road capacity" },
     ],
     imageAlt:
-      "Retro poster of a small village ground on a winter day, with a big dark green sign on two white posts that reads Wellands Road, below it Home of and LYNDHURST FC, with a small green shield with a white cross at the top and a black strip that reads www.asapuk.com at the bottom, a cheerful New Forest pony mascot in a green-and-black scarf holding a football, a big football and a green-and-black scarf on the grass, and behind the muddy pitch with white goalposts, red training cones, a green fence, a wooden hut and two dugouts, bare trees, red-brick houses, a white rabbit with a pocket watch, the spire of St Michael's church, the brick Queen's House and a pony, under a banner that reads Come on Lyndhurst!",
+      "Retro poster of a small village ground on a winter day, with a big dark green sign on two white posts that reads Wellands Road, below it Home of and LYNDHURST FC, with a small green shield with a white cross at the top and a black strip that reads www.asapuk.com at the bottom, a cheerful New Forest pony mascot in a green-and-black scarf holding a football, a big football and a green-and-black scarf on the grass, and behind the green grass pitch with white goalposts, red training cones, a green fence, a wooden hut and two dugouts, bare trees, red-brick houses, a white rabbit with a pocket watch, the spire of St Michael's church, the brick Queen's House and a pony, under a banner that reads Come on Lyndhurst!",
     colors: {
       primary: "#177a45",
       deep: "#06160d",
