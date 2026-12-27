@@ -3028,7 +3028,7 @@ export const quizzes = [
       { value: "2", label: "EFL Trophies" },
     ],
     imageAlt:
-      "Retro framed poster of Rotherham's red-and-white stadium with MILLERS on the stand, a church spire, factory chimneys and a mill behind, a football and a red-and-white scarf in the foreground, and a RUFC crest with 1925",
+      "Retro framed poster of Rotherham United's New York Stadium at sunset with red seats, a white roof and RUFC in white seats, a tall floodlight pylon, a smiling miller mascot with a straw hat, a red-and-white scarf and a sack of flour, a football and a red-and-white scarf on the pitch, and Rotherham Minster, a stone bridge over the River Don, brick houses, a steelworks with tall smoking chimneys and a monument on a hill behind, under a banner that reads Come on you Millers!",
     colors: {
       primary: "#d5202c",
       deep: "#2a0709",
