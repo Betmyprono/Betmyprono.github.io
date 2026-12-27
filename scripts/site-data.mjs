@@ -6,7 +6,7 @@ export const site = {
   shortName: "Three Lions Quiz",
   tagline: "The England football quiz",
   description:
-    "One hundred and twenty-eight fan-made football quizzes: England, twenty Premier League clubs, twenty-four Championship clubs, twenty-four League One clubs, twenty-four League Two clubs, ten amateur clubs, twenty-three European giants from seven countries and two Football culture quizzes. 6709 questions, four formats and four ways to play.",
+    "One hundred and twenty-nine fan-made football quizzes: England, twenty Premier League clubs, twenty-four Championship clubs, twenty-four League One clubs, twenty-four League Two clubs, eleven amateur clubs, twenty-three European giants from seven countries and two Football culture quizzes. 6762 questions, four formats and four ways to play.",
   url: "https://betmyprono.github.io",
   // The Cloudflare Worker on Freebuff serves rooms, visits and analytics.
   apiBase: "https://football-quizz-threelions.freebuff.site",
@@ -3582,6 +3582,40 @@ export const quizzes = [
     },
     footerName: "Wareham Rangers FC",
     song: "Come on you Rangers",
+  },
+  {
+    slug: "lyndhurst",
+    category: "amateur-club",
+    navLabel: "Lyndhurst",
+    badge: "Lyndhurst",
+    cardTitle: "The ultimate Lyndhurst quiz",
+    heroTop: "The ultimate quiz",
+    heroAccent: "for Lyndhurst",
+    since: "1885",
+    kicker: "Since 1885 · 53 questions",
+    shortLead:
+      "From the Wellands Road sign to St Mary's: 53 questions on the green and black, the 1911 Perkins Charity Cup, the 2005 Senior Cup final, the 2025-26 title and the village of Lyndhurst.",
+    lead:
+      "From 1885 to today: <strong>53 questions</strong> to find out if you really know Lyndhurst FC. Play solo, in a duel, with 3 or 4 mates in Multi, or open an online room and play from your own phones.",
+    cta: "the Lyndhurst quiz",
+    scribble: "Come on Lyndhurst!",
+    posterTag: "100% green & black",
+    posterStamp: "EST. 1885 · LYNDHURST, HAMPSHIRE",
+    heroStats: [
+      { value: "1885", label: "Founded" },
+      { value: "1,000", label: "Wellands Road capacity" },
+    ],
+    imageAlt:
+      "Retro poster of a small village ground on a winter day, with a big dark green sign on two white posts that reads Wellands Road, below it Home of and LYNDHURST FC, with a small green shield with a white cross at the top and a black strip that reads www.asapuk.com at the bottom, a cheerful New Forest pony mascot in a green-and-black scarf holding a football, a big football and a green-and-black scarf on the grass, and behind the muddy pitch with white goalposts, red training cones, a green fence, a wooden hut and two dugouts, bare trees, red-brick houses, a white rabbit with a pocket watch, the spire of St Michael's church, the brick Queen's House and a pony, under a banner that reads Come on Lyndhurst!",
+    colors: {
+      primary: "#177a45",
+      deep: "#06160d",
+      accent: "#8ee06a",
+      hi: "#cdf7b0",
+      on: "#ffffff",
+    },
+    footerName: "Lyndhurst FC",
+    song: "Come on Lyndhurst",
   },
   {
     slug: "barcelona",
