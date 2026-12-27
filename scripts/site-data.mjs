@@ -6,7 +6,7 @@ export const site = {
   shortName: "Three Lions Quiz",
   tagline: "The England football quiz",
   description:
-    "One hundred and twenty-four fan-made football quizzes: England, twenty Premier League clubs, twenty-four Championship clubs, twenty-four League One clubs, twenty-four League Two clubs, seven amateur clubs, twenty-three European giants from seven countries and a Football culture quiz on Boxing Day. 6520 questions, four formats and four ways to play.",
+    "One hundred and twenty-five fan-made football quizzes: England, twenty Premier League clubs, twenty-four Championship clubs, twenty-four League One clubs, twenty-four League Two clubs, eight amateur clubs, twenty-three European giants from seven countries and a Football culture quiz on Boxing Day. 6573 questions, four formats and four ways to play.",
   url: "https://betmyprono.github.io",
   // The Cloudflare Worker on Freebuff serves rooms, visits and analytics.
   apiBase: "https://football-quizz-threelions.freebuff.site",
@@ -3480,6 +3480,40 @@ export const quizzes = [
     },
     footerName: "AFC Totton",
     song: "Up the Stags",
+  },
+  {
+    slug: "romsey-town",
+    category: "amateur-club",
+    navLabel: "Romsey Town",
+    badge: "Romsey Town",
+    cardTitle: "The ultimate Romsey Town quiz",
+    heroTop: "The ultimate quiz",
+    heroAccent: "for Romsey Town",
+    since: "1886",
+    kicker: "Since 1886 · 53 questions",
+    shortLead:
+      "From Romsey Abbey to the Bypass Ground: 53 questions on the Town, their 1989-90 Wessex League title, the FA Cup run of 1990-91 and the new navy-and-yellow era.",
+    lead:
+      "From 1886 to today: <strong>53 questions</strong> to find out if you really know Romsey Town. Play solo, in a duel, with 3 or 4 mates in Multi, or open an online room and play from your own phones.",
+    cta: "the Romsey Town quiz",
+    scribble: "Up the Town!",
+    posterTag: "100% navy & yellow",
+    posterStamp: "EST. 1886 · ROMSEY, HAMPSHIRE",
+    heroStats: [
+      { value: "1886", label: "Founded" },
+      { value: "1990", label: "Wessex League champions" },
+    ],
+    imageAlt:
+      "Retro poster of a football ground with a low green-roofed stand that reads The Bypass Ground, navy and yellow bench seats, a white dugout and a tall floodlight, with a smiling lion mascot in a navy-and-yellow scarf holding a football, a giant football and a navy-and-yellow scarf in the corners, and Romsey Abbey, a thatched mill on the River Test with swans, the red-brick Broadlands house with a flag, a timbered house and a market-square statue behind, under a banner that reads Up the Town",
+    colors: {
+      primary: "#1b2a6b",
+      deep: "#0a1026",
+      accent: "#facc15",
+      hi: "#fde68a",
+      on: "#ffffff",
+    },
+    footerName: "Romsey Town",
+    song: "Up the Town",
   },
   {
     slug: "barcelona",
