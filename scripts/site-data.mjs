@@ -3470,7 +3470,7 @@ export const quizzes = [
       { value: "36,232", label: "FA Vase final crowd" },
     ],
     imageAlt:
-      "Retro poster of a red deer stag mascot with big antlers and a royal blue-and-white scarf holding a football beside a New Forest pony with a blue scarf, on the pitch in front of the Snows Stadium stands with a royal blue roof that reads AFC Totton, with a giant football and a blue-and-white scarf, the New Forest oaks and ponies, Eling Tide Mill, the Bargate, a cathedral tower, port cranes and an ocean liner on Southampton Water behind, under a banner that reads Up the Stags",
+      "Retro poster of the big main stand at the Snows Stadium with a white roof sign that reads Welcome to the Snows Stadium, blue seats with yellow stairways, a brick lower wall, a white dugout and a tall floodlight, with a red deer stag mascot with antlers and a royal blue-and-white scarf holding a football beside a New Forest pony with a blue scarf, a giant football and a blue-and-white scarf in the corners, and New Forest oaks and ponies, Eling Tide Mill, a harbour crane and an ocean liner on Southampton Water behind, under a banner that reads Up the Stags",
     colors: {
       primary: "#1d4ed8",
       deep: "#08122e",
