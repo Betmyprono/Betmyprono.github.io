@@ -1,15 +1,15 @@
 # Three Lions Quiz
 
-A football quiz site with an England-inspired look: 134 quizzes, 7027
+A football quiz site with an England-inspired look: 135 quizzes, 7080
 questions, four formats and four game modes. The site is available in English,
-in Spanish, in Portuguese and in French (all 134 quizzes and the whole interface are translated). All twenty Premier League clubs,
+in Spanish, in Portuguese and in French (all 135 quizzes and the whole interface are translated). All twenty Premier League clubs,
 all twenty-four Championship clubs, all twenty-four League One clubs, all twenty-four League Two clubs, the eleven amateur clubs (South Liverpool,
-Moorside Rangers, Heaton Stannington, Abbey Hey, Headingley AFC, Maltby Main, AFC Totton, Romsey Town, Fordingbridge Turks, Wareham Rangers and Lyndhurst), Boca Juniors, River Plate, Flamengo and Palmeiras in South America, E.C. Maresia (Capão Redondo, in the Brazil Amateur sub-tab) and the twenty-three European clubs from
+Moorside Rangers, Heaton Stannington, Abbey Hey, Headingley AFC, Maltby Main, AFC Totton, Romsey Town, Fordingbridge Turks, Wareham Rangers and Lyndhurst), Boca Juniors, River Plate, Flamengo, Palmeiras and Corinthians in South America, E.C. Maresia (Capão Redondo, in the Brazil Amateur sub-tab) and the twenty-three European clubs from
 seven countries have 53 questions; the Boxing Day quiz and the Manchester City scorers quiz (Football culture) have 30, and the England quiz has 24.
 
 ## What is inside
 
-  - `/` — English hub page with tabs for Premier League, Championship, League One, League Two, Amateur Club, Europe, South America and Three Lions. The Europe tab has one sub-tab per country (Spain, Portugal, France, Italy, Germany, Netherlands, Scotland); the South America tab has two sub-tabs (Argentina: Boca Juniors and River Plate; Brazil: Pro — Flamengo and Palmeiras — and Amateur — E.C. Maresia).
+  - `/` — English hub page with tabs for Premier League, Championship, League One, League Two, Amateur Club, Europe, South America and Three Lions. The Europe tab has one sub-tab per country (Spain, Portugal, France, Italy, Germany, Netherlands, Scotland); the South America tab has two sub-tabs (Argentina: Boca Juniors and River Plate; Brazil: Pro — Flamengo, Palmeiras and Corinthians — and Amateur — E.C. Maresia).
 - `/es/` — Spanish hub page (same tabs and countries).
 - `/pt/` — Portuguese hub page (same tabs and countries).
 - `/fr/` — French hub page (same tabs and countries). Four flag buttons in the top bar (English, Español, Português, Français) switch language on the hub and on every quiz page.

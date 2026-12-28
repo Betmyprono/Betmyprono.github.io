@@ -6,7 +6,7 @@ export const site = {
   shortName: "Three Lions Quiz",
   tagline: "The England football quiz",
   description:
-    "One hundred and thirty-four fan-made football quizzes: England, twenty Premier League clubs, twenty-four Championship clubs, twenty-four League One clubs, twenty-four League Two clubs, eleven amateur clubs, twenty-three European giants from seven countries, Boca Juniors, River Plate, Flamengo and Palmeiras in South America, E.C. Maresia in the Amateur tab for Brazil and two Football culture quizzes. 7027 questions, four formats and four ways to play.",
+    "One hundred and thirty-five fan-made football quizzes: England, twenty Premier League clubs, twenty-four Championship clubs, twenty-four League One clubs, twenty-four League Two clubs, eleven amateur clubs, twenty-three European giants from seven countries, Boca Juniors, River Plate, Flamengo, Palmeiras and Corinthians in South America, E.C. Maresia in the Amateur tab for Brazil and two Football culture quizzes. 7080 questions, four formats and four ways to play.",
   url: "https://betmyprono.github.io",
   // The Cloudflare Worker on Freebuff serves rooms, visits and analytics.
   apiBase: "https://football-quizz-threelions.freebuff.site",
@@ -53,7 +53,7 @@ export const categories = [
     id: "south-america",
     label: "South America",
     aria: "South American clubs",
-    blurb: "The giants of South America. Pick a country: Argentina's Boca Juniors and River Plate, or Brazil's Flamengo and Palmeiras, plus E.C. Maresia from Capão Redondo in the Amateur tab.",
+    blurb: "The giants of South America. Pick a country: Argentina's Boca Juniors and River Plate, or Brazil's Flamengo, Palmeiras and Corinthians, plus E.C. Maresia from Capão Redondo in the Amateur tab.",
   },
   {
     id: "three-lions",
@@ -3774,6 +3774,41 @@ export const quizzes = [
     },
     footerName: "Palmeiras",
     song: "Avanti, Palestra!",
+  },
+  {
+    slug: "corinthians",
+    category: "south-america",
+    country: "brazil",
+    navLabel: "Corinthians",
+    badge: "Corinthians",
+    cardTitle: "The ultimate Corinthians quiz",
+    heroTop: "The ultimate quiz",
+    heroAccent: "for Corinthians",
+    since: "1910",
+    kicker: "Since 1910 · 53 questions",
+    shortLead:
+      "From a lamp in Bom Retiro to the white arena in Itaquera: 53 questions on Sócrates, the 2012 double, the Fiel Torcida and the 2025 cups.",
+    lead:
+      "From 1910 to today: <strong>53 questions</strong> to find out if you really know Corinthians. Play solo, in a duel, with 3 or 4 mates in Multi, or open an online room and play from your own phones.",
+    cta: "the Corinthians quiz",
+    scribble: "Salve, Corinthians!",
+    posterTag: "100% black & white",
+    posterStamp: "EST. 1910 · BOM RETIRO, SÃO PAULO",
+    heroStats: [
+      { value: "2", label: "Club World Cups" },
+      { value: "31", label: "Paulista titles" },
+    ],
+    imageAlt:
+      "Retro illustrated poster of the Neo Química Arena in Itaquera, São Paulo, seen from above: a big white rectangular stadium with a slanted white roof, open bowl with grey and white seats and a strip of green pitch, parking with tiny cars, palm trees and an avenue; behind, São Paulo's skyline at golden hour with the red MASP building, the Ibirapuera obelisk and Oca dome, the cable-stayed bridge, the Pacaembu stadium and a tall white skyscraper; in front, a cheerful Musketeer mascot in a white shirt, black shorts and a black-and-white scarf waves with a football, next to a round crest with a black anchor and two crossed red oars, a vintage leather football and a black-and-white scarf at the bottom left, a black, white and red flag, black and white stars and a ribbon that reads SALVE, CORINTHIANS!",
+    colors: {
+      primary: "#ededed",
+      deep: "#0b0b0b",
+      accent: "#c9c9c9",
+      hi: "#ffffff",
+      on: "#111111",
+    },
+    footerName: "Sport Club Corinthians Paulista",
+    song: "Salve o Corinthians",
   },
   {
     slug: "maresia",
