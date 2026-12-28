@@ -101,7 +101,6 @@ const STR = {
     formatsLabel: "formats",
     modesLabel: "game modes",
     scribble: "It's coming home!",
-    pickQuiz: "Pick your quiz",
     shareWhatsApp: "Share on WhatsApp",
     followInstagram: "Follow us on Instagram",
     shareSite: "Share the quiz",
@@ -212,7 +211,6 @@ const STR = {
     formatsLabel: "formatos",
     modesLabel: "modos de juego",
     scribble: "¡Vuelve a casa!",
-    pickQuiz: "Elige tu quiz",
     shareWhatsApp: "Compartir en WhatsApp",
     followInstagram: "Síguenos en Instagram",
     shareSite: "Compartir el quiz",
@@ -703,7 +701,6 @@ function buildHub(lang) {
 
         <p class="hub__scribble">${esc(T.scribble)}</p>
         <div class="hub__actions">
-          <a class="btn btn--primary btn--xl" href="#quiz-grid">${T.pickQuiz} ${arrowSvg()}</a>
           <a class="btn btn--ghost btn--whatsapp" id="share-whatsapp" href="${whatsappShareHref}" target="_blank" rel="noopener">${whatsappIcon} ${T.shareWhatsApp}</a>
           <a class="btn btn--ghost btn--instagram" href="https://www.instagram.com/threelionsquiz/" target="_blank" rel="noopener">${instagramIcon} ${T.followInstagram} <span class="btn__handle">@threelionsquiz</span></a>
           <button class="btn btn--ghost" id="share-site" type="button">${T.shareSite}</button>
