@@ -6,7 +6,7 @@ export const site = {
   shortName: "Three Lions Quiz",
   tagline: "The England football quiz",
   description:
-    "One hundred and twenty-nine fan-made football quizzes: England, twenty Premier League clubs, twenty-four Championship clubs, twenty-four League One clubs, twenty-four League Two clubs, eleven amateur clubs, twenty-three European giants from seven countries and two Football culture quizzes. 6762 questions, four formats and four ways to play.",
+    "One hundred and thirty fan-made football quizzes: England, twenty Premier League clubs, twenty-four Championship clubs, twenty-four League One clubs, twenty-four League Two clubs, eleven amateur clubs, twenty-three European giants from seven countries, Boca Juniors in South America and two Football culture quizzes. 6815 questions, four formats and four ways to play.",
   url: "https://betmyprono.github.io",
   // The Cloudflare Worker on Freebuff serves rooms, visits and analytics.
   apiBase: "https://football-quizz-threelions.freebuff.site",
@@ -48,6 +48,12 @@ export const categories = [
     label: "Europe",
     aria: "European clubs",
     blurb: "Twenty-three giants from seven countries. Pick a country, then pick your club and prove your knowledge.",
+  },
+  {
+    id: "south-america",
+    label: "South America",
+    aria: "South American clubs",
+    blurb: "The giants of South America. Start with Boca Juniors and the roar of La Bombonera.",
   },
   {
     id: "three-lions",
@@ -3616,6 +3622,40 @@ export const quizzes = [
     },
     footerName: "Lyndhurst FC",
     song: "Come on Lyndhurst",
+  },
+  {
+    slug: "boca-juniors",
+    category: "south-america",
+    navLabel: "Boca Juniors",
+    badge: "Boca Juniors",
+    cardTitle: "The ultimate Boca Juniors quiz",
+    heroTop: "The ultimate quiz",
+    heroAccent: "for Boca Juniors",
+    since: "1905",
+    kicker: "Since 1905 · 53 questions",
+    shortLead:
+      "From the La Boca docks to La Bombonera: 53 questions on the Xeneize, the Superclásico, Maradona, Riquelme and six Copa Libertadores.",
+    lead:
+      "From 1905 to today: <strong>53 questions</strong> to find out if you really know Boca Juniors. Play solo, in a duel, with 3 or 4 mates in Multi, or open an online room and play from your own phones.",
+    cta: "the Boca Juniors quiz",
+    scribble: "Dale Boca!",
+    posterTag: "100% blue & gold",
+    posterStamp: "EST. 1905 · LA BOMBONERA, BUENOS AIRES",
+    heroStats: [
+      { value: "6", label: "Copa Libertadores" },
+      { value: "1905", label: "Founded" },
+    ],
+    imageAlt:
+      "Retro poster of La Bombonera in Buenos Aires, its blue stands wrapped with a wide yellow band and a sign that reads LA BOMBONERA, the blue roof and the flat stacked-box stand, with the colourful houses of Caminito, a church dome, the Riachuelo river with its iron bridge and tango dancers behind, and a circular vintage brown football and a blue-and-yellow striped scarf on the cream margin, a cheerful Genoese sailor boy mascot in a striped shirt and blue-and-yellow scarf holding a football, blue and yellow stars and a small blue flag under a ribbon that reads DALE BOCA!",
+    colors: {
+      primary: "#1d5fc4",
+      deep: "#081a3d",
+      accent: "#ffd21e",
+      hi: "#ffe680",
+      on: "#ffffff",
+    },
+    footerName: "Boca Juniors",
+    song: "Dale Boca",
   },
   {
     slug: "barcelona",

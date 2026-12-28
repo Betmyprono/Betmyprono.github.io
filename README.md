@@ -1,15 +1,15 @@
 # Three Lions Quiz
 
-A football quiz site with an England-inspired look: 129 quizzes, 6762
+A football quiz site with an England-inspired look: 130 quizzes, 6815
 questions, four formats and four game modes. The site is available in English
-and in Spanish (all 129 quizzes and the whole interface are translated). All twenty Premier League clubs,
+and in Spanish (all 130 quizzes and the whole interface are translated). All twenty Premier League clubs,
 all twenty-four Championship clubs, all twenty-four League One clubs, all twenty-four League Two clubs, the eleven amateur clubs (South Liverpool,
-Moorside Rangers, Heaton Stannington, Abbey Hey, Headingley AFC, Maltby Main, AFC Totton, Romsey Town, Fordingbridge Turks, Wareham Rangers and Lyndhurst) and the twenty-three European clubs from
+Moorside Rangers, Heaton Stannington, Abbey Hey, Headingley AFC, Maltby Main, AFC Totton, Romsey Town, Fordingbridge Turks, Wareham Rangers and Lyndhurst), Boca Juniors in South America and the twenty-three European clubs from
 seven countries have 53 questions; the Boxing Day quiz and the Manchester City scorers quiz (Football culture) have 30, and the England quiz has 24.
 
 ## What is inside
 
-  - `/` — English hub page with tabs for Premier League, Championship, League One, League Two, Amateur Club, Europe and Three Lions. The Europe tab has one sub-tab per country (Spain, Portugal, France, Italy, Germany, Netherlands, Scotland).
+  - `/` — English hub page with tabs for Premier League, Championship, League One, League Two, Amateur Club, Europe, South America and Three Lions. The Europe tab has one sub-tab per country (Spain, Portugal, France, Italy, Germany, Netherlands, Scotland); the South America tab opens with Boca Juniors.
 - `/es/` — Spanish hub page (same tabs and countries). A flag button in the top bar switches between English and Spanish on the hub and on every quiz page.
 - `/quiz/<slug>/` — one playable quiz per club or competition (English).
 - `/es/quiz/<slug>/` — the Spanish version of each quiz.
