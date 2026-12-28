@@ -7,7 +7,7 @@ export const siteEs = {
   shortName: "Three Lions Quiz",
   tagline: "El quiz de fútbol de Inglaterra",
   description:
-    "Ciento treinta quizzes de fútbol hechos por aficionados: Inglaterra, veinte clubes de la Premier League, veinticuatro de la Championship, veinticuatro de la League One, veinticuatro de la League Two, once clubes amateur, veintitrés gigantes europeos de siete países, Boca Juniors en Sudamérica y dos quizzes de Football culture. 6815 preguntas, cuatro formatos y cuatro modos de juego.",
+    "Ciento treinta y uno quizzes de fútbol hechos por aficionados: Inglaterra, veinte clubes de la Premier League, veinticuatro de la Championship, veinticuatro de la League One, veinticuatro de la League Two, once clubes amateur, veintitrés gigantes europeos de siete países, Boca Juniors y River Plate en Sudamérica y dos quizzes de Football culture. 6868 preguntas, cuatro formatos y cuatro modos de juego.",
 };
 
 export const categoriesEs = [
@@ -51,7 +51,7 @@ export const categoriesEs = [
     id: "south-america",
     label: "Sudamérica",
     aria: "Clubes sudamericanos",
-    blurb: "Los gigantes de Sudamérica. Empieza por Boca Juniors y el rugido de La Bombonera.",
+    blurb: "Los gigantes de Sudamérica. Empieza por Boca Juniors, el rugido de La Bombonera y el River Plate de El Monumental.",
   },
   {
     id: "three-lions",

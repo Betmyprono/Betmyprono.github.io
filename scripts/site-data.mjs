@@ -6,7 +6,7 @@ export const site = {
   shortName: "Three Lions Quiz",
   tagline: "The England football quiz",
   description:
-    "One hundred and thirty fan-made football quizzes: England, twenty Premier League clubs, twenty-four Championship clubs, twenty-four League One clubs, twenty-four League Two clubs, eleven amateur clubs, twenty-three European giants from seven countries, Boca Juniors in South America and two Football culture quizzes. 6815 questions, four formats and four ways to play.",
+    "One hundred and thirty-one fan-made football quizzes: England, twenty Premier League clubs, twenty-four Championship clubs, twenty-four League One clubs, twenty-four League Two clubs, eleven amateur clubs, twenty-three European giants from seven countries, Boca Juniors and River Plate in South America and two Football culture quizzes. 6868 questions, four formats and four ways to play.",
   url: "https://betmyprono.github.io",
   // The Cloudflare Worker on Freebuff serves rooms, visits and analytics.
   apiBase: "https://football-quizz-threelions.freebuff.site",
@@ -53,7 +53,7 @@ export const categories = [
     id: "south-america",
     label: "South America",
     aria: "South American clubs",
-    blurb: "The giants of South America. Start with Boca Juniors and the roar of La Bombonera.",
+    blurb: "The giants of South America. Start with Boca Juniors, the roar of La Bombonera and River Plate's El Monumental.",
   },
   {
     id: "three-lions",
@@ -3656,6 +3656,40 @@ export const quizzes = [
     },
     footerName: "Boca Juniors",
     song: "Dale Boca",
+  },
+  {
+    slug: "river-plate",
+    category: "south-america",
+    navLabel: "River Plate",
+    badge: "River Plate",
+    cardTitle: "The ultimate River Plate quiz",
+    heroTop: "The ultimate quiz",
+    heroAccent: "for River Plate",
+    since: "1901",
+    kicker: "Since 1901 · 53 questions",
+    shortLead:
+      "From La Boca to Núñez: 53 questions on El Monumental, the Superclásico, Labruna, Francescoli, Gallardo and four Copa Libertadores.",
+    lead:
+      "From 1901 to today: <strong>53 questions</strong> to find out if you really know River Plate. Play solo, in a duel, with 3 or 4 mates in Multi, or open an online room and play from your own phones.",
+    cta: "the River Plate quiz",
+    scribble: "Vamos River!",
+    posterTag: "100% white & red",
+    posterStamp: "EST. 1901 · EL MONUMENTAL, BUENOS AIRES",
+    heroStats: [
+      { value: "4", label: "Copa Libertadores" },
+      { value: "38", label: "League titles" },
+    ],
+    imageAlt:
+      "Retro poster of El Monumental in Núñez, Buenos Aires, with its steep concrete stands and white roof, giant white banners with a red sash, a sign that reads EL MONUMENTAL, the Río de la Plata and the city behind, and on the cream margin a vintage brown football, a white scarf with a red band, red and white stars and a small flag under a ribbon that reads VAMOS RIVER!",
+    colors: {
+      primary: "#d81e2c",
+      deep: "#3a060c",
+      accent: "#f4ead2",
+      hi: "#fff6e0",
+      on: "#ffffff",
+    },
+    footerName: "River Plate",
+    song: "Vamos River",
   },
   {
     slug: "barcelona",

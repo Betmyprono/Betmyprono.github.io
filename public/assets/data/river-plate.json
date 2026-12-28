@@ -1,0 +1,694 @@
+{
+ "id": "river-plate",
+ "questions": [
+  {
+   "theme": "Origins in La Boca",
+   "level": 1,
+   "q": "In which year was River Plate founded?",
+   "options": [
+    "1905",
+    "1895",
+    "1901",
+    "1911"
+   ],
+   "answer": 2,
+   "fact": "River Plate was founded on 25 May 1901 in the La Boca barrio of Buenos Aires."
+  },
+  {
+   "theme": "Origins in La Boca",
+   "level": 1,
+   "q": "In which Buenos Aires barrio was River Plate founded?",
+   "options": [
+    "Núñez",
+    "La Boca",
+    "Palermo",
+    "Belgrano"
+   ],
+   "answer": 1,
+   "fact": "The club was born in La Boca; it later played in Recoleta before opening El Monumental in Núñez in 1938."
+  },
+  {
+   "theme": "Origins in La Boca",
+   "level": 1,
+   "q": "Which two clubs merged to form River Plate in 1901?",
+   "options": [
+    "Santa Rosa and La Rosales",
+    "Alumni and Belgrano",
+    "Racing and Independiente",
+    "Boca Juniors and Tigre"
+   ],
+   "answer": 0,
+   "fact": "Santa Rosa and La Rosales, two clubs from La Boca, joined to create River Plate on 25 May 1901."
+  },
+  {
+   "theme": "Origins in La Boca",
+   "level": 1,
+   "q": "What are River Plate's shirt colours?",
+   "options": [
+    "White with a red sash",
+    "Blue with a yellow band",
+    "Red and white stripes",
+    "Black and white stripes"
+   ],
+   "answer": 0,
+   "fact": "River wear a white shirt with a red diagonal sash, white shorts and white socks."
+  },
+  {
+   "theme": "Origins in La Boca",
+   "level": 2,
+   "q": "How did the red sash first appear on River's white shirt?",
+   "options": [
+    "A red ribbon was taken from a carnival cart and pinned on",
+    "It was added to honour the flag of England",
+    "A sponsor asked for it in 1901",
+    "The players voted for it in 1905"
+   ],
+   "answer": 0,
+   "fact": "The story goes that players took a red silk ribbon from a cart one carnival night and pinned it across their white shirt."
+  },
+  {
+   "theme": "Origins in La Boca",
+   "level": 2,
+   "q": "Who was River Plate's first president?",
+   "options": [
+    "Leopoldo Bard",
+    "Antonio Vespucio Liberti",
+    "José Bacigaluppi",
+    "Jorge Brito"
+   ],
+   "answer": 0,
+   "fact": "Leopoldo Bard, one of the founders and a player, was River's first president in 1901."
+  },
+  {
+   "theme": "Origins in La Boca",
+   "level": 3,
+   "q": "In which year did the red sash return after being left out in 1909?",
+   "options": [
+    "1920",
+    "1925",
+    "1932",
+    "1941"
+   ],
+   "answer": 2,
+   "fact": "The sash came back on 13 March 1932, the day Bernabé Ferreyra made his River debut against Chacarita."
+  },
+  {
+   "theme": "Origins in La Boca",
+   "level": 3,
+   "q": "Why are River Plate called 'Los Millonarios'?",
+   "options": [
+    "Because of their big-money signings in the early 1930s",
+    "Because of a rich president in 1901",
+    "Because they built El Monumental",
+    "Because they sold their best player in 1978"
+   ],
+   "answer": 0,
+   "fact": "The nickname was born after River paid 10,000 pesos for Carlos Peucelle in 1931 and a record 35,000 pesos for Bernabé Ferreyra in 1932."
+  },
+  {
+   "theme": "El Monumental",
+   "level": 1,
+   "q": "What is the name of River Plate's stadium?",
+   "options": [
+    "La Bombonera",
+    "El Monumental",
+    "El Cilindro",
+    "La Fortaleza"
+   ],
+   "answer": 1,
+   "fact": "River's ground in Núñez is known as El Monumental."
+  },
+  {
+   "theme": "El Monumental",
+   "level": 1,
+   "q": "In which Buenos Aires neighbourhood is El Monumental?",
+   "options": [
+    "La Boca",
+    "Belgrano",
+    "Núñez",
+    "Palermo"
+   ],
+   "answer": 2,
+   "fact": "El Monumental stands in Núñez, at Avenida Figueroa Alcorta 7597."
+  },
+  {
+   "theme": "El Monumental",
+   "level": 1,
+   "q": "In which year did El Monumental open?",
+   "options": [
+    "1925",
+    "1930",
+    "1938",
+    "1950"
+   ],
+   "answer": 2,
+   "fact": "El Monumental opened in May 1938 with a friendly against Peñarol."
+  },
+  {
+   "theme": "El Monumental",
+   "level": 2,
+   "q": "Which club did River beat 3-1 in the match that opened El Monumental?",
+   "options": [
+    "Peñarol",
+    "Nacional",
+    "Boca Juniors",
+    "Independiente"
+   ],
+   "answer": 0,
+   "fact": "About 70,000 fans saw River beat Peñarol 3-1 in May 1938; Carlos Peucelle scored the first goal there."
+  },
+  {
+   "theme": "El Monumental",
+   "level": 2,
+   "q": "After which River president was the stadium renamed in 1986?",
+   "options": [
+    "Antonio Vespucio Liberti",
+    "José Bacigaluppi",
+    "Rodolfo D'Onofrio",
+    "Jorge Brito"
+   ],
+   "answer": 0,
+   "fact": "On 29 November 1986 the ground was named after Antonio Vespucio Liberti, the president who launched its construction."
+  },
+  {
+   "theme": "El Monumental",
+   "level": 2,
+   "q": "Which stadium name did River add through a naming deal in April 2022?",
+   "options": [
+    "Mâs Monumental",
+    "La Caldera Arena",
+    "Estadio del Río",
+    "Libertadores Park"
+   ],
+   "answer": 0,
+   "fact": "In April 2022 the club agreed a naming deal and the ground became Mâs Monumental."
+  },
+  {
+   "theme": "El Monumental",
+   "level": 3,
+   "q": "Which World Cup final was played at El Monumental?",
+   "options": [
+    "1962",
+    "1974",
+    "1978",
+    "1986"
+   ],
+   "answer": 2,
+   "fact": "Argentina beat the Netherlands 3-1 after extra time at El Monumental on 25 June 1978 to win their first World Cup."
+  },
+  {
+   "theme": "The Superclásico",
+   "level": 1,
+   "q": "Which club is River Plate's biggest rival?",
+   "options": [
+    "Independiente",
+    "Racing Club",
+    "San Lorenzo",
+    "Boca Juniors"
+   ],
+   "answer": 3,
+   "fact": "River and Boca contest El Superclásico, the biggest derby in Argentine football."
+  },
+  {
+   "theme": "The Superclásico",
+   "level": 1,
+   "q": "What is the River Plate–Boca Juniors derby called?",
+   "options": [
+    "El Clásico Porteño",
+    "El Superclásico",
+    "El Derbi de Núñez",
+    "La Finalísima"
+   ],
+   "answer": 1,
+   "fact": "The meeting between the two clubs is known as El Superclásico."
+  },
+  {
+   "theme": "The Superclásico",
+   "level": 2,
+   "q": "In which year was the first official Superclásico played?",
+   "options": [
+    "1901",
+    "1908",
+    "1913",
+    "1925"
+   ],
+   "answer": 2,
+   "fact": "River beat Boca 2-1 at Racing's ground on 24 August 1913 in the first official Superclásico."
+  },
+  {
+   "theme": "The Superclásico",
+   "level": 2,
+   "q": "What was the score of the first leg of the 2018 Copa Libertadores final at La Bombonera?",
+   "options": [
+    "1-1",
+    "2-2",
+    "3-3",
+    "1-0"
+   ],
+   "answer": 1,
+   "fact": "The first leg on 11 November 2018 ended 2-2, with goals from Ábila and Benedetto for Boca and Pratto and Pity Martínez for River."
+  },
+  {
+   "theme": "The Superclásico",
+   "level": 3,
+   "q": "What is River's biggest win over Boca?",
+   "options": [
+    "5-1 in 1941",
+    "4-0 in 1942",
+    "3-1 in 2018",
+    "6-0 in 1928"
+   ],
+   "answer": 0,
+   "fact": "River, with Labruna, Moreno, Pedernera and Deambrosi, beat Boca 5-1 at El Monumental on 19 October 1941."
+  },
+  {
+   "theme": "The Superclásico",
+   "level": 3,
+   "q": "Where was the second leg of the 2018 Copa Libertadores final played?",
+   "options": [
+    "El Monumental in Buenos Aires",
+    "La Bombonera in Buenos Aires",
+    "Santiago Bernabéu in Madrid",
+    "Maracanã in Rio de Janeiro"
+   ],
+   "answer": 2,
+   "fact": "The second leg moved to Madrid after trouble at El Monumental; River won 3-1 after extra time on 9 December 2018."
+  },
+  {
+   "theme": "The Superclásico",
+   "level": 3,
+   "q": "Who scored River's third goal in the 2018 Copa Libertadores final at the Bernabéu?",
+   "options": [
+    "Lucas Pratto",
+    "Juan Fernando Quintero",
+    "Gonzalo 'Pity' Martínez",
+    "Rafael Santos Borré"
+   ],
+   "answer": 2,
+   "fact": "Pratto, Quintero and Pity Martínez scored for River in the 3-1 win; Darío Benedetto scored for Boca."
+  },
+  {
+   "theme": "Kings of the Libertadores",
+   "level": 1,
+   "q": "How many Copa Libertadores titles has River Plate won?",
+   "options": [
+    "2",
+    "3",
+    "4",
+    "5"
+   ],
+   "answer": 2,
+   "fact": "River won the Copa Libertadores in 1986, 1996, 2015 and 2018."
+  },
+  {
+   "theme": "Kings of the Libertadores",
+   "level": 1,
+   "q": "In which year did River win their first Copa Libertadores?",
+   "options": [
+    "1978",
+    "1986",
+    "1996",
+    "2000"
+   ],
+   "answer": 1,
+   "fact": "River won their first Copa Libertadores in 1986, beating América de Cali 3-1 on aggregate."
+  },
+  {
+   "theme": "Kings of the Libertadores",
+   "level": 2,
+   "q": "Which Colombian club did River beat in both the 1986 and 1996 Copa Libertadores finals?",
+   "options": [
+    "Atlético Nacional",
+    "América de Cali",
+    "Deportivo Cali",
+    "Millonarios"
+   ],
+   "answer": 1,
+   "fact": "River beat América de Cali in 1986 (3-1 on aggregate) and again in 1996 (2-1 on aggregate)."
+  },
+  {
+   "theme": "Kings of the Libertadores",
+   "level": 2,
+   "q": "Who scored both goals in River's 2-0 win over América de Cali in the 1996 final second leg?",
+   "options": [
+    "Hernán Crespo",
+    "Enzo Francescoli",
+    "Ariel Ortega",
+    "Julio Cruz"
+   ],
+   "answer": 0,
+   "fact": "Hernán Crespo scored twice at El Monumental as River came back from 1-0 down to win 2-1 on aggregate in 1996."
+  },
+  {
+   "theme": "Kings of the Libertadores",
+   "level": 2,
+   "q": "Which Mexican club did River beat 3-0 in the 2015 Copa Libertadores final?",
+   "options": [
+    "Club América",
+    "Tigres UANL",
+    "Cruz Azul",
+    "Pumas UNAM"
+   ],
+   "answer": 1,
+   "fact": "After a 0-0 draw in Monterrey, River won 3-0 in Buenos Aires with goals from Lucas Alario, Carlos Sánchez and Ramiro Funes Mori."
+  },
+  {
+   "theme": "Kings of the Libertadores",
+   "level": 3,
+   "q": "Which European club did River beat 1-0 in the 1986 Intercontinental Cup?",
+   "options": [
+    "Steaua București",
+    "Juventus",
+    "Barcelona",
+    "Milan"
+   ],
+   "answer": 0,
+   "fact": "Antonio Alzamendi scored the only goal in Tokyo on 14 December 1986 as River beat European champions Steaua București."
+  },
+  {
+   "theme": "Kings of the Libertadores",
+   "level": 3,
+   "q": "Which Italian club beat River 1-0 in the 1996 Intercontinental Cup?",
+   "options": [
+    "Milan",
+    "Juventus",
+    "Inter Milan",
+    "Napoli"
+   ],
+   "answer": 1,
+   "fact": "Alessandro Del Piero scored the only goal in Tokyo on 26 November 1996."
+  },
+  {
+   "theme": "Kings of the Libertadores",
+   "level": 3,
+   "q": "Who scored River's first goal in the 3-0 win over Tigres in the 2015 Copa Libertadores final?",
+   "options": [
+    "Carlos Sánchez",
+    "Lucas Alario",
+    "Ramiro Funes Mori",
+    "Leonardo Pisculichi"
+   ],
+   "answer": 1,
+   "fact": "Lucas Alario headed River in front in first-half stoppage time; Carlos Sánchez scored a penalty and Ramiro Funes Mori headed the third."
+  },
+  {
+   "theme": "Idols in white and red",
+   "level": 1,
+   "q": "Who is River Plate's all-time top scorer?",
+   "options": [
+    "Ángel Labruna",
+    "Bernabé Ferreyra",
+    "Enzo Francescoli",
+    "Óscar Más"
+   ],
+   "answer": 0,
+   "fact": "Ángel Labruna scored 317 goals in 546 matches for River between 1939 and 1959."
+  },
+  {
+   "theme": "Idols in white and red",
+   "level": 1,
+   "q": "What is the nickname of River's legendary 1940s forward line?",
+   "options": [
+    "La Máquina",
+    "La Naranja Mecánica",
+    "El Dream Team",
+    "Los Millonarios"
+   ],
+   "answer": 0,
+   "fact": "Muñoz, Moreno, Pedernera, Labruna and Loustau formed La Máquina, a name born in El Gráfico in 1942."
+  },
+  {
+   "theme": "Idols in white and red",
+   "level": 2,
+   "q": "Which Uruguayan playmaker is known as 'El Príncipe' and wore River's number 10 in two spells?",
+   "options": [
+    "Enzo Francescoli",
+    "Álvaro Recoba",
+    "Diego Forlán",
+    "Sebastián Abreu"
+   ],
+   "answer": 0,
+   "fact": "Enzo Francescoli played for River from 1983 to 1986 and from 1994 to 1997, scoring 137 goals."
+  },
+  {
+   "theme": "Idols in white and red",
+   "level": 2,
+   "q": "Which striker joined River from Tigre in 1932 for a record 35,000 pesos?",
+   "options": [
+    "Carlos Peucelle",
+    "Bernabé Ferreyra",
+    "José Manuel Moreno",
+    "Adolfo Pedernera"
+   ],
+   "answer": 1,
+   "fact": "Bernabé Ferreyra, 'El Mortero de Rufino', scored 201 goals in 195 games for River after his record move from Tigre."
+  },
+  {
+   "theme": "Idols in white and red",
+   "level": 2,
+   "q": "Which River goalkeeper played 520 matches in AFA tournaments over 23 seasons?",
+   "options": [
+    "Amadeo Carrizo",
+    "Ubaldo Fillol",
+    "Nery Pumpido",
+    "Franco Armani"
+   ],
+   "answer": 0,
+   "fact": "Amadeo Carrizo, in goal from 1945 to 1970, played 520 AFA matches and was a pioneer of the ball-playing goalkeeper."
+  },
+  {
+   "theme": "Idols in white and red",
+   "level": 2,
+   "q": "Which two players hold the record of 17 titles with River?",
+   "options": [
+    "Leonardo Ponzio and Jonatan Maidana",
+    "Ángel Labruna and Félix Loustau",
+    "Enzo Francescoli and Ariel Ortega",
+    "Marcelo Gallardo and Ramón Díaz"
+   ],
+   "answer": 0,
+   "fact": "Leonardo Ponzio and Jonatan Maidana each won 17 titles with River; Ángel Labruna won 16."
+  },
+  {
+   "theme": "Idols in white and red",
+   "level": 2,
+   "q": "Which River icon, nicknamed 'El Burrito', had three spells at the club between 1991 and 2010?",
+   "options": [
+    "Ariel Ortega",
+    "Andrés D'Alessandro",
+    "Pablo Aimar",
+    "Marcelo Gallardo"
+   ],
+   "answer": 0,
+   "fact": "Ariel Ortega played 360 games for River in three spells and scored 81 goals."
+  },
+  {
+   "theme": "Idols in white and red",
+   "level": 3,
+   "q": "Which River product, sold to Real Madrid in the 1950s, won the Ballon d'Or?",
+   "options": [
+    "Alfredo Di Stéfano",
+    "Gonzalo Higuaín",
+    "Hernán Crespo",
+    "Javier Saviola"
+   ],
+   "answer": 0,
+   "fact": "Alfredo Di Stéfano played for River in 1947-49 before starring for Real Madrid, where he won two Ballon d'Or awards."
+  },
+  {
+   "theme": "Coaches and presidents",
+   "level": 1,
+   "q": "Who has been River Plate's president since November 2025?",
+   "options": [
+    "Jorge Brito",
+    "Stefano Di Carlo",
+    "Rodolfo D'Onofrio",
+    "Daniel Passarella"
+   ],
+   "answer": 1,
+   "fact": "Stefano Di Carlo won the November 2025 election with 61.77% of the votes and took over from Jorge Brito."
+  },
+  {
+   "theme": "Coaches and presidents",
+   "level": 1,
+   "q": "Which coach led River to the 1986 Copa Libertadores and Intercontinental Cup?",
+   "options": [
+    "Héctor Veira",
+    "Ramón Díaz",
+    "Marcelo Gallardo",
+    "Alfio Basile"
+   ],
+   "answer": 0,
+   "fact": "Héctor 'El Bambino' Veira was in charge when River won their first Copa Libertadores in 1986."
+  },
+  {
+   "theme": "Coaches and presidents",
+   "level": 2,
+   "q": "Which coach led River to the 1996 Copa Libertadores?",
+   "options": [
+    "Ramón Díaz",
+    "Héctor Veira",
+    "Carlos Bianchi",
+    "Enzo Francescoli"
+   ],
+   "answer": 0,
+   "fact": "Ramón Díaz, a former River striker, coached the team to the 1996 Libertadores and the 1997 Supercopa Sudamericana."
+  },
+  {
+   "theme": "Coaches and presidents",
+   "level": 2,
+   "q": "Which coach won 14 titles in his first spell at River between 2014 and 2022?",
+   "options": [
+    "Marcelo Gallardo",
+    "Martín Demichelis",
+    "Eduardo Coudet",
+    "Leonardo Ponzio"
+   ],
+   "answer": 0,
+   "fact": "Marcelo Gallardo won 14 titles between 2014 and 2022, including the 2014 Copa Sudamericana, the 2015 and 2018 Libertadores and three Copa Argentina titles."
+  },
+  {
+   "theme": "Coaches and presidents",
+   "level": 2,
+   "q": "Which coach replaced Marcelo Gallardo in March 2026?",
+   "options": [
+    "Eduardo Coudet",
+    "Leonardo Ponzio",
+    "Martín Demichelis",
+    "Fernando Gago"
+   ],
+   "answer": 0,
+   "fact": "Eduardo Coudet arrived from Alavés on 3 March 2026, but left on 27 August 2026 after 27 matches."
+  },
+  {
+   "theme": "Coaches and presidents",
+   "level": 3,
+   "q": "Who was River's coach when they won the 2026 Clausura and Trofeo de Campeones?",
+   "options": [
+    "Marcelo Gallardo",
+    "Eduardo Coudet",
+    "Leonardo Ponzio",
+    "Martín Demichelis"
+   ],
+   "answer": 2,
+   "fact": "Leonardo Ponzio took over as interim coach on 27 August 2026 and led River to two titles in December; the club confirmed him until 2028."
+  },
+  {
+   "theme": "Coaches and presidents",
+   "level": 3,
+   "q": "Which coach led River to the 2023 Liga Profesional title?",
+   "options": [
+    "Martín Demichelis",
+    "Marcelo Gallardo",
+    "Eduardo Coudet",
+    "Jorge Sampaoli"
+   ],
+   "answer": 0,
+   "fact": "Martín Demichelis coached River to the 2023 Liga Profesional title, plus the Supercopa Argentina and the Trofeo de Campeones."
+  },
+  {
+   "theme": "Núñez, the fans and today",
+   "level": 1,
+   "q": "What is the name of River's famous fan group?",
+   "options": [
+    "La 12",
+    "La Guardia Imperial",
+    "Los Borrachos del Tablón",
+    "Los de Abajo"
+   ],
+   "answer": 2,
+   "fact": "Los Borrachos del Tablón are River's famous barra brava, whose roots go back to the organised fans of the 1920s."
+  },
+  {
+   "theme": "Núñez, the fans and today",
+   "level": 2,
+   "q": "Why are River Plate nicknamed 'Las Gallinas'?",
+   "options": [
+    "Rivals mocked them after the 1966 Libertadores final defeat",
+    "Because of their white shirts",
+    "Because of a mascot at El Monumental",
+    "Because of a 1932 sponsor"
+   ],
+   "answer": 0,
+   "fact": "After River led 2-0 against Peñarol in the 1966 final and lost 4-2, Banfield fans threw a chicken with a red band onto the pitch."
+  },
+  {
+   "theme": "Núñez, the fans and today",
+   "level": 2,
+   "q": "Which Brazilian club did River beat 3-1 on aggregate in the 2019 Recopa Sudamericana?",
+   "options": [
+    "Athletico Paranaense",
+    "Flamengo",
+    "Grêmio",
+    "São Paulo"
+   ],
+   "answer": 0,
+   "fact": "After losing 1-0 in Curitiba, River won 3-0 at El Monumental with goals from Nacho Fernández, Lucas Pratto and Matías Suárez."
+  },
+  {
+   "theme": "Núñez, the fans and today",
+   "level": 2,
+   "q": "Which team did River beat on penalties to win the 2026 Clausura?",
+   "options": [
+    "Rosario Central",
+    "Belgrano",
+    "Independiente",
+    "Lanús"
+   ],
+   "answer": 0,
+   "fact": "River beat Rosario Central 4-2 on penalties after a 0-0 draw in La Plata on 12 December 2026; keeper Santiago Beltrán saved two penalties."
+  },
+  {
+   "theme": "Núñez, the fans and today",
+   "level": 2,
+   "q": "How many years did River go without a title between 1957 and 1975?",
+   "options": [
+    "8",
+    "12",
+    "18",
+    "25"
+   ],
+   "answer": 2,
+   "fact": "River ended an 18-year title drought by winning the Metropolitano in 1975 under Ángel Labruna."
+  },
+  {
+   "theme": "Núñez, the fans and today",
+   "level": 3,
+   "q": "Which club did River beat 2-0 in the second leg of the 2014 Copa Sudamericana final?",
+   "options": [
+    "Atlético Nacional",
+    "Independiente Santa Fe",
+    "São Paulo",
+    "Boca Juniors"
+   ],
+   "answer": 0,
+   "fact": "After a 1-1 draw in Medellín, River won 2-0 in Buenos Aires with headed goals from Gabriel Mercado and Germán Pezzella."
+  },
+  {
+   "theme": "Núñez, the fans and today",
+   "level": 3,
+   "q": "Which European club beat River 3-0 in the 2015 FIFA Club World Cup final?",
+   "options": [
+    "Real Madrid",
+    "Barcelona",
+    "Bayern Munich",
+    "Chelsea"
+   ],
+   "answer": 1,
+   "fact": "Barcelona, led by Luis Suárez's two goals and one from Messi, beat River 3-0 in Yokohama on 20 December 2015."
+  },
+  {
+   "theme": "Núñez, the fans and today",
+   "level": 3,
+   "q": "How many league titles had River won after the 2026 Clausura?",
+   "options": [
+    "32",
+    "35",
+    "38",
+    "42"
+   ],
+   "answer": 2,
+   "fact": "The 2026 Clausura was River's 38th league title in the professional era, more than any other Argentine club."
+  }
+ ]
+}

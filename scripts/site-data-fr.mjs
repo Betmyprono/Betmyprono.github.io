@@ -7,7 +7,7 @@ export const siteFr = {
   shortName: "Three Lions Quiz",
   tagline: "Le quiz de foot anglais",
   description:
-    "Cent trente quiz de football faits par des passionnés : l'Angleterre, vingt clubs de Premier League, vingt-quatre de Championship, vingt-quatre de League One, vingt-quatre de League Two, onze clubs amateurs, vingt-trois géants européens de sept pays, Boca Juniors en Amérique du Sud et deux quiz de culture foot. 6839 questions, quatre formats et quatre modes de jeu.",
+    "Cent trente et un quiz de football faits par des passionnés : l'Angleterre, vingt clubs de Premier League, vingt-quatre de Championship, vingt-quatre de League One, vingt-quatre de League Two, onze clubs amateurs, vingt-trois géants européens de sept pays, Boca Juniors et River Plate en Amérique du Sud et deux quiz de culture foot. 6868 questions, quatre formats et quatre modes de jeu.",
 };
 
 export const categoriesFr = [
@@ -52,7 +52,7 @@ export const categoriesFr = [
     id: "south-america",
     label: "Amérique du Sud",
     aria: "Clubs sud-américains",
-    blurb: "Les géants de l'Amérique du Sud. Commence par Boca Juniors et le rugissement de la Bombonera.",
+    blurb: "Les géants de l'Amérique du Sud. Commence par Boca Juniors, le rugissement de la Bombonera et le River Plate d'El Monumental.",
   },
   {
     id: "three-lions",

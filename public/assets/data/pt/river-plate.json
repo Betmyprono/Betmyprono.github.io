@@ -1,0 +1,694 @@
+{
+ "id": "river-plate",
+ "questions": [
+  {
+   "theme": "As origens em La Boca",
+   "level": 1,
+   "q": "Em que ano foi fundado o River Plate?",
+   "options": [
+    "1905",
+    "1895",
+    "1901",
+    "1911"
+   ],
+   "answer": 2,
+   "fact": "O River Plate foi fundado a 25 de maio de 1901 no bairro de La Boca, em Buenos Aires."
+  },
+  {
+   "theme": "As origens em La Boca",
+   "level": 1,
+   "q": "Em que bairro de Buenos Aires foi fundado o River Plate?",
+   "options": [
+    "Núñez",
+    "La Boca",
+    "Palermo",
+    "Belgrano"
+   ],
+   "answer": 1,
+   "fact": "O clube nasceu em La Boca; mais tarde jogou em Recoleta antes de inaugurar o El Monumental em Núñez, em 1938."
+  },
+  {
+   "theme": "As origens em La Boca",
+   "level": 1,
+   "q": "Que dois clubes se juntaram para formar o River Plate em 1901?",
+   "options": [
+    "Santa Rosa e La Rosales",
+    "Alumni e Belgrano",
+    "Racing e Independiente",
+    "Boca Juniors e Tigre"
+   ],
+   "answer": 0,
+   "fact": "O Santa Rosa e o La Rosales, dois clubes de La Boca, uniram-se para criar o River Plate a 25 de maio de 1901."
+  },
+  {
+   "theme": "As origens em La Boca",
+   "level": 1,
+   "q": "Quais são as cores da camisola do River Plate?",
+   "options": [
+    "Branca com uma faixa vermelha",
+    "Azul com uma faixa amarela",
+    "Às riscas vermelhas e brancas",
+    "Às riscas pretas e brancas"
+   ],
+   "answer": 0,
+   "fact": "O River veste camisola branca com uma faixa vermelha na diagonal, calções brancos e meias brancas."
+  },
+  {
+   "theme": "As origens em La Boca",
+   "level": 2,
+   "q": "Como apareceu pela primeira vez a faixa vermelha na camisola branca do River?",
+   "options": [
+    "Foi pregada com alfinetes uma fita vermelha tirada de um carro de carnaval",
+    "Foi acrescentada em honra da bandeira de Inglaterra",
+    "Foi pedida por um patrocinador em 1901",
+    "Foi votada pelos jogadores em 1905"
+   ],
+   "answer": 0,
+   "fact": "Reza a história que uns jogadores tiraram uma fita de seda vermelha de um carro numa noite de carnaval e a prenderam na camisola branca."
+  },
+  {
+   "theme": "As origens em La Boca",
+   "level": 2,
+   "q": "Quem foi o primeiro presidente do River Plate?",
+   "options": [
+    "Leopoldo Bard",
+    "Antonio Vespucio Liberti",
+    "José Bacigaluppi",
+    "Jorge Brito"
+   ],
+   "answer": 0,
+   "fact": "Leopoldo Bard, um dos fundadores e jogador, foi o primeiro presidente do River em 1901."
+  },
+  {
+   "theme": "As origens em La Boca",
+   "level": 3,
+   "q": "Em que ano voltou a faixa vermelha depois de ter sido abandonada em 1909?",
+   "options": [
+    "1920",
+    "1925",
+    "1932",
+    "1941"
+   ],
+   "answer": 2,
+   "fact": "A faixa voltou a 13 de março de 1932, no dia da estreia de Bernabé Ferreyra pelo River frente ao Chacarita."
+  },
+  {
+   "theme": "As origens em La Boca",
+   "level": 3,
+   "q": "Porque é que o River Plate é chamado 'Los Millonarios'?",
+   "options": [
+    "Pelos contratações dispendiosas do início dos anos 1930",
+    "Por um presidente rico em 1901",
+    "Porque construíram o El Monumental",
+    "Porque venderam o melhor jogador em 1978"
+   ],
+   "answer": 0,
+   "fact": "A alcunha nasceu depois de o River pagar 10.000 pesos por Carlos Peucelle em 1931 e o recorde de 35.000 pesos por Bernabé Ferreyra em 1932."
+  },
+  {
+   "theme": "El Monumental",
+   "level": 1,
+   "q": "Como se chama o estádio do River Plate?",
+   "options": [
+    "La Bombonera",
+    "El Monumental",
+    "El Cilindro",
+    "La Fortaleza"
+   ],
+   "answer": 1,
+   "fact": "O estádio do River em Núñez é conhecido como El Monumental."
+  },
+  {
+   "theme": "El Monumental",
+   "level": 1,
+   "q": "Em que bairro de Buenos Aires fica o El Monumental?",
+   "options": [
+    "La Boca",
+    "Belgrano",
+    "Núñez",
+    "Palermo"
+   ],
+   "answer": 2,
+   "fact": "O El Monumental fica em Núñez, na Avenida Figueroa Alcorta 7597."
+  },
+  {
+   "theme": "El Monumental",
+   "level": 1,
+   "q": "Em que ano foi inaugurado o El Monumental?",
+   "options": [
+    "1925",
+    "1930",
+    "1938",
+    "1950"
+   ],
+   "answer": 2,
+   "fact": "O El Monumental foi inaugurado em maio de 1938 com um amigável frente ao Peñarol."
+  },
+  {
+   "theme": "El Monumental",
+   "level": 2,
+   "q": "Que clube venceu o River por 3-1 no jogo que inaugurou o El Monumental?",
+   "options": [
+    "Peñarol",
+    "Nacional",
+    "Boca Juniors",
+    "Independiente"
+   ],
+   "answer": 0,
+   "fact": "Cerca de 70.000 adeptos viram o River vencer o Peñarol por 3-1 em maio de 1938; Carlos Peucelle marcou o primeiro golo no estádio."
+  },
+  {
+   "theme": "El Monumental",
+   "level": 2,
+   "q": "Em honra de que presidente do River foi o estádio renomeado em 1986?",
+   "options": [
+    "Antonio Vespucio Liberti",
+    "José Bacigaluppi",
+    "Rodolfo D'Onofrio",
+    "Jorge Brito"
+   ],
+   "answer": 0,
+   "fact": "A 29 de novembro de 1986 o estádio recebeu o nome de Antonio Vespucio Liberti, o presidente que lançou a sua construção."
+  },
+  {
+   "theme": "El Monumental",
+   "level": 2,
+   "q": "Que nome acrescentou o River ao seu estádio com um acordo de naming em abril de 2022?",
+   "options": [
+    "Mâs Monumental",
+    "La Caldera Arena",
+    "Estadio del Río",
+    "Libertadores Park"
+   ],
+   "answer": 0,
+   "fact": "Em abril de 2022 o clube assinou um acordo de naming e o estádio passou a chamar-se Mâs Monumental."
+  },
+  {
+   "theme": "El Monumental",
+   "level": 3,
+   "q": "Que final do Campeonato do Mundo se jogou no El Monumental?",
+   "options": [
+    "1962",
+    "1974",
+    "1978",
+    "1986"
+   ],
+   "answer": 2,
+   "fact": "A Argentina venceu os Países Baixos por 3-1 após prolongamento no El Monumental a 25 de junho de 1978 e ganhou o seu primeiro Mundial."
+  },
+  {
+   "theme": "El Superclásico",
+   "level": 1,
+   "q": "Qual é o maior rival do River Plate?",
+   "options": [
+    "Independiente",
+    "Racing Club",
+    "San Lorenzo",
+    "Boca Juniors"
+   ],
+   "answer": 3,
+   "fact": "O River e o Boca disputam o Superclásico, o maior dérbi do futebol argentino."
+  },
+  {
+   "theme": "El Superclásico",
+   "level": 1,
+   "q": "Como se chama o dérbi entre o River Plate e o Boca Juniors?",
+   "options": [
+    "El Clásico Porteño",
+    "El Superclásico",
+    "El Derbi de Núñez",
+    "La Finalísima"
+   ],
+   "answer": 1,
+   "fact": "O duelo entre os dois clubes é conhecido como El Superclásico."
+  },
+  {
+   "theme": "El Superclásico",
+   "level": 2,
+   "q": "Em que ano se jogou o primeiro Superclásico oficial?",
+   "options": [
+    "1901",
+    "1908",
+    "1913",
+    "1925"
+   ],
+   "answer": 2,
+   "fact": "O River venceu o Boca por 2-1 no estádio do Racing a 24 de agosto de 1913, no primeiro Superclásico oficial."
+  },
+  {
+   "theme": "El Superclásico",
+   "level": 2,
+   "q": "Que resultado teve a primeira mão da final da Taça Libertadores de 2018 na Bombonera?",
+   "options": [
+    "1-1",
+    "2-2",
+    "3-3",
+    "1-0"
+   ],
+   "answer": 1,
+   "fact": "A primeira mão, a 11 de novembro de 2018, terminou 2-2, com golos de Ábila e Benedetto pelo Boca e de Pratto e Pity Martínez pelo River."
+  },
+  {
+   "theme": "El Superclásico",
+   "level": 3,
+   "q": "Qual é a maior vitória do River sobre o Boca?",
+   "options": [
+    "5-1 em 1941",
+    "4-0 em 1942",
+    "3-1 em 2018",
+    "6-0 em 1928"
+   ],
+   "answer": 0,
+   "fact": "O River, com Labruna, Moreno, Pedernera e Deambrosi, venceu o Boca por 5-1 no El Monumental a 19 de outubro de 1941."
+  },
+  {
+   "theme": "El Superclásico",
+   "level": 3,
+   "q": "Onde se jogou a segunda mão da final da Taça Libertadores de 2018?",
+   "options": [
+    "El Monumental, em Buenos Aires",
+    "La Bombonera, em Buenos Aires",
+    "Santiago Bernabéu, em Madrid",
+    "Maracanã, no Rio de Janeiro"
+   ],
+   "answer": 2,
+   "fact": "A segunda mão passou para Madrid depois dos incidentes no El Monumental; o River venceu 3-1 após prolongamento a 9 de dezembro de 2018."
+  },
+  {
+   "theme": "El Superclásico",
+   "level": 3,
+   "q": "Quem marcou o terceiro golo do River na final da Taça Libertadores de 2018 no Bernabéu?",
+   "options": [
+    "Lucas Pratto",
+    "Juan Fernando Quintero",
+    "Gonzalo 'Pity' Martínez",
+    "Rafael Santos Borré"
+   ],
+   "answer": 2,
+   "fact": "Pratto, Quintero e Pity Martínez marcaram pelo River no 3-1; Darío Benedetto marcou pelo Boca."
+  },
+  {
+   "theme": "Reis da Libertadores",
+   "level": 1,
+   "q": "Quantas Taças Libertadores ganhou o River Plate?",
+   "options": [
+    "2",
+    "3",
+    "4",
+    "5"
+   ],
+   "answer": 2,
+   "fact": "O River ganhou a Taça Libertadores em 1986, 1996, 2015 e 2018."
+  },
+  {
+   "theme": "Reis da Libertadores",
+   "level": 1,
+   "q": "Em que ano ganhou o River a sua primeira Taça Libertadores?",
+   "options": [
+    "1978",
+    "1986",
+    "1996",
+    "2000"
+   ],
+   "answer": 1,
+   "fact": "O River ganhou a sua primeira Taça Libertadores em 1986, ao vencer o América de Cali por 3-1 no total."
+  },
+  {
+   "theme": "Reis da Libertadores",
+   "level": 2,
+   "q": "Que clube colombiano venceu o River nas finais da Taça Libertadores de 1986 e 1996?",
+   "options": [
+    "Atlético Nacional",
+    "América de Cali",
+    "Deportivo Cali",
+    "Millonarios"
+   ],
+   "answer": 1,
+   "fact": "O River venceu o América de Cali em 1986 (3-1 no total) e outra vez em 1996 (2-1 no total)."
+  },
+  {
+   "theme": "Reis da Libertadores",
+   "level": 2,
+   "q": "Quem marcou os dois golos do River no 2-0 ao América de Cali na segunda mão da final de 1996?",
+   "options": [
+    "Hernán Crespo",
+    "Enzo Francescoli",
+    "Ariel Ortega",
+    "Julio Cruz"
+   ],
+   "answer": 0,
+   "fact": "Hernán Crespo marcou duas vezes no El Monumental e o River deu a volta ao 1-0 da primeira mão para ganhar 2-1 no total em 1996."
+  },
+  {
+   "theme": "Reis da Libertadores",
+   "level": 2,
+   "q": "Que clube mexicano venceu o River por 3-0 na final da Taça Libertadores de 2015?",
+   "options": [
+    "Club América",
+    "Tigres UANL",
+    "Cruz Azul",
+    "Pumas UNAM"
+   ],
+   "answer": 1,
+   "fact": "Depois do 0-0 em Monterrey, o River ganhou 3-0 em Buenos Aires com golos de Lucas Alario, Carlos Sánchez e Ramiro Funes Mori."
+  },
+  {
+   "theme": "Reis da Libertadores",
+   "level": 3,
+   "q": "Que clube europeu venceu o River por 1-0 na Taça Intercontinental de 1986?",
+   "options": [
+    "Steaua de Bucareste",
+    "Juventus",
+    "Barcelona",
+    "Milan"
+   ],
+   "answer": 0,
+   "fact": "Antonio Alzamendi marcou o único golo em Tóquio a 14 de dezembro de 1986 e o River venceu o campeão europeu Steaua de Bucareste."
+  },
+  {
+   "theme": "Reis da Libertadores",
+   "level": 3,
+   "q": "Que clube italiano venceu o River por 1-0 na Taça Intercontinental de 1996?",
+   "options": [
+    "Milan",
+    "Juventus",
+    "Inter de Milão",
+    "Napoli"
+   ],
+   "answer": 1,
+   "fact": "Alessandro Del Piero marcou o único golo em Tóquio a 26 de novembro de 1996."
+  },
+  {
+   "theme": "Reis da Libertadores",
+   "level": 3,
+   "q": "Quem marcou o primeiro golo do River no 3-0 ao Tigres na final da Taça Libertadores de 2015?",
+   "options": [
+    "Carlos Sánchez",
+    "Lucas Alario",
+    "Ramiro Funes Mori",
+    "Leonardo Pisculichi"
+   ],
+   "answer": 1,
+   "fact": "Lucas Alario adiantou o River de cabeça nos descontos da primeira parte; Carlos Sánchez marcou um penálti e Ramiro Funes Mori cabeceou o terceiro."
+  },
+  {
+   "theme": "Ídolos de branco e vermelho",
+   "level": 1,
+   "q": "Quem é o melhor marcador de sempre do River Plate?",
+   "options": [
+    "Ángel Labruna",
+    "Bernabé Ferreyra",
+    "Enzo Francescoli",
+    "Óscar Más"
+   ],
+   "answer": 0,
+   "fact": "Ángel Labruna marcou 317 golos em 546 jogos pelo River entre 1939 e 1959."
+  },
+  {
+   "theme": "Ídolos de branco e vermelho",
+   "level": 1,
+   "q": "Como era conhecida a lendária linha avançada do River dos anos 1940?",
+   "options": [
+    "La Máquina",
+    "La Naranja Mecánica",
+    "El Dream Team",
+    "Los Millonarios"
+   ],
+   "answer": 0,
+   "fact": "Muñoz, Moreno, Pedernera, Labruna e Loustau formaram La Máquina, um nome que nasceu na El Gráfico em 1942."
+  },
+  {
+   "theme": "Ídolos de branco e vermelho",
+   "level": 2,
+   "q": "Que médio ofensivo uruguaio é conhecido como 'El Príncipe' e vestiu o 10 do River em duas fases?",
+   "options": [
+    "Enzo Francescoli",
+    "Álvaro Recoba",
+    "Diego Forlán",
+    "Sebastián Abreu"
+   ],
+   "answer": 0,
+   "fact": "Enzo Francescoli jogou no River de 1983 a 1986 e de 1994 a 1997, e marcou 137 golos."
+  },
+  {
+   "theme": "Ídolos de branco e vermelho",
+   "level": 2,
+   "q": "Que avançado chegou ao River vindo do Tigre em 1932 pelo recorde de 35.000 pesos?",
+   "options": [
+    "Carlos Peucelle",
+    "Bernabé Ferreyra",
+    "José Manuel Moreno",
+    "Adolfo Pedernera"
+   ],
+   "answer": 1,
+   "fact": "Bernabé Ferreyra, 'El Mortero de Rufino', marcou 201 golos em 195 jogos pelo River depois da transferência recorde do Tigre."
+  },
+  {
+   "theme": "Ídolos de branco e vermelho",
+   "level": 2,
+   "q": "Que guarda-redes do River jogou 520 partidas em provas da AFA ao longo de 23 épocas?",
+   "options": [
+    "Amadeo Carrizo",
+    "Ubaldo Fillol",
+    "Nery Pumpido",
+    "Franco Armani"
+   ],
+   "answer": 0,
+   "fact": "Amadeo Carrizo, na baliza de 1945 a 1970, jogou 520 partidas da AFA e foi pioneiro do guarda-redes que joga com os pés."
+  },
+  {
+   "theme": "Ídolos de branco e vermelho",
+   "level": 2,
+   "q": "Que dois jogadores têm o recorde de 17 títulos com o River?",
+   "options": [
+    "Leonardo Ponzio e Jonatan Maidana",
+    "Ángel Labruna e Félix Loustau",
+    "Enzo Francescoli e Ariel Ortega",
+    "Marcelo Gallardo e Ramón Díaz"
+   ],
+   "answer": 0,
+   "fact": "Leonardo Ponzio e Jonatan Maidana ganharam 17 títulos cada um com o River; Ángel Labruna ganhou 16."
+  },
+  {
+   "theme": "Ídolos de branco e vermelho",
+   "level": 2,
+   "q": "Que ídolo do River, apelidado 'El Burrito', teve três passagens pelo clube entre 1991 e 2010?",
+   "options": [
+    "Ariel Ortega",
+    "Andrés D'Alessandro",
+    "Pablo Aimar",
+    "Marcelo Gallardo"
+   ],
+   "answer": 0,
+   "fact": "Ariel Ortega jogou 360 partidas pelo River em três passagens e marcou 81 golos."
+  },
+  {
+   "theme": "Ídolos de branco e vermelho",
+   "level": 3,
+   "q": "Que jogador formado no River, vendido ao Real Madrid nos anos 1950, ganhou a Bola de Ouro?",
+   "options": [
+    "Alfredo Di Stéfano",
+    "Gonzalo Higuaín",
+    "Hernán Crespo",
+    "Javier Saviola"
+   ],
+   "answer": 0,
+   "fact": "Alfredo Di Stéfano jogou no River em 1947-49 antes de brilhar no Real Madrid, onde ganhou duas Bolas de Ouro."
+  },
+  {
+   "theme": "Treinadores e presidentes",
+   "level": 1,
+   "q": "Quem é o presidente do River Plate desde novembro de 2025?",
+   "options": [
+    "Jorge Brito",
+    "Stefano Di Carlo",
+    "Rodolfo D'Onofrio",
+    "Daniel Passarella"
+   ],
+   "answer": 1,
+   "fact": "Stefano Di Carlo ganhou as eleições de novembro de 2025 com 61,77% dos votos e sucedeu a Jorge Brito."
+  },
+  {
+   "theme": "Treinadores e presidentes",
+   "level": 1,
+   "q": "Que treinador levou o River à Taça Libertadores e à Taça Intercontinental de 1986?",
+   "options": [
+    "Héctor Veira",
+    "Ramón Díaz",
+    "Marcelo Gallardo",
+    "Alfio Basile"
+   ],
+   "answer": 0,
+   "fact": "Héctor 'El Bambino' Veira orientava o River quando ganhou a sua primeira Taça Libertadores em 1986."
+  },
+  {
+   "theme": "Treinadores e presidentes",
+   "level": 2,
+   "q": "Que treinador levou o River à Taça Libertadores de 1996?",
+   "options": [
+    "Ramón Díaz",
+    "Héctor Veira",
+    "Carlos Bianchi",
+    "Enzo Francescoli"
+   ],
+   "answer": 0,
+   "fact": "Ramón Díaz, antigo avançado do River, treinou a equipa campeã da Libertadores de 1996 e da Supercopa Sul-Americana de 1997."
+  },
+  {
+   "theme": "Treinadores e presidentes",
+   "level": 2,
+   "q": "Que treinador ganhou 14 títulos na sua primeira passagem pelo River entre 2014 e 2022?",
+   "options": [
+    "Marcelo Gallardo",
+    "Martín Demichelis",
+    "Eduardo Coudet",
+    "Leonardo Ponzio"
+   ],
+   "answer": 0,
+   "fact": "Marcelo Gallardo ganhou 14 títulos entre 2014 e 2022, incluindo a Taça Sul-Americana de 2014, as Libertadores de 2015 e 2018 e três Taças Argentina."
+  },
+  {
+   "theme": "Treinadores e presidentes",
+   "level": 2,
+   "q": "Que treinador substituiu Marcelo Gallardo em março de 2026?",
+   "options": [
+    "Eduardo Coudet",
+    "Leonardo Ponzio",
+    "Martín Demichelis",
+    "Fernando Gago"
+   ],
+   "answer": 0,
+   "fact": "Eduardo Coudet chegou do Alavés a 3 de março de 2026, mas saiu a 27 de agosto de 2026 após 27 jogos."
+  },
+  {
+   "theme": "Treinadores e presidentes",
+   "level": 3,
+   "q": "Quem era o treinador do River quando ganhou o Clausura 2026 e o Troféu dos Campeões?",
+   "options": [
+    "Marcelo Gallardo",
+    "Eduardo Coudet",
+    "Leonardo Ponzio",
+    "Martín Demichelis"
+   ],
+   "answer": 2,
+   "fact": "Leonardo Ponzio assumiu como treinador interino a 27 de agosto de 2026 e levou o River a dois títulos em dezembro; o clube confirmou-o até 2028."
+  },
+  {
+   "theme": "Treinadores e presidentes",
+   "level": 3,
+   "q": "Que treinador levou o River ao título da Liga Profissional de 2023?",
+   "options": [
+    "Martín Demichelis",
+    "Marcelo Gallardo",
+    "Eduardo Coudet",
+    "Jorge Sampaoli"
+   ],
+   "answer": 0,
+   "fact": "Martín Demichelis treinou o River campeão da Liga Profissional de 2023, além da Supercopa Argentina e do Troféu dos Campeões."
+  },
+  {
+   "theme": "Núñez, a claque e hoje",
+   "level": 1,
+   "q": "Como se chama a famosa claque do River?",
+   "options": [
+    "La 12",
+    "La Guardia Imperial",
+    "Los Borrachos del Tablón",
+    "Los de Abajo"
+   ],
+   "answer": 2,
+   "fact": "Os Los Borrachos del Tablón são a famosa claque do River, com raízes nas claques organizadas dos anos 1920."
+  },
+  {
+   "theme": "Núñez, a claque e hoje",
+   "level": 2,
+   "q": "Porque é que o River Plate é apelidado 'Las Gallinas'?",
+   "options": [
+    "Os rivais troçaram após a derrota na final da Libertadores de 1966",
+    "Por causa da camisola branca",
+    "Por causa de uma mascote do El Monumental",
+    "Por causa de um patrocinador de 1932"
+   ],
+   "answer": 0,
+   "fact": "Depois de o River ter estado a ganhar 2-0 ao Peñarol na final de 1966 e ter perdido 4-2, adeptos do Banfield atiraram uma galinha com uma faixa vermelha para o relvado."
+  },
+  {
+   "theme": "Núñez, a claque e hoje",
+   "level": 2,
+   "q": "Que clube brasileiro venceu o River por 3-1 no total na Recopa Sul-Americana de 2019?",
+   "options": [
+    "Athletico Paranaense",
+    "Flamengo",
+    "Grêmio",
+    "São Paulo"
+   ],
+   "answer": 0,
+   "fact": "Depois de perder 1-0 em Curitiba, o River ganhou 3-0 no El Monumental com golos de Nacho Fernández, Lucas Pratto e Matías Suárez."
+  },
+  {
+   "theme": "Núñez, a claque e hoje",
+   "level": 2,
+   "q": "Que equipa venceu o River nos penáltis para ganhar o Clausura 2026?",
+   "options": [
+    "Rosario Central",
+    "Belgrano",
+    "Independiente",
+    "Lanús"
+   ],
+   "answer": 0,
+   "fact": "O River venceu o Rosario Central por 4-2 nos penáltis depois do 0-0 em La Plata a 12 de dezembro de 2026; o guarda-redes Santiago Beltrán defendeu dois penáltis."
+  },
+  {
+   "theme": "Núñez, a claque e hoje",
+   "level": 2,
+   "q": "Quantos anos esteve o River sem ganhar um título entre 1957 e 1975?",
+   "options": [
+    "8",
+    "12",
+    "18",
+    "25"
+   ],
+   "answer": 2,
+   "fact": "O River pôs fim a 18 anos sem títulos ao ganhar o Metropolitano de 1975 sob o comando de Ángel Labruna."
+  },
+  {
+   "theme": "Núñez, a claque e hoje",
+   "level": 3,
+   "q": "Que clube venceu o River por 2-0 na segunda mão da final da Taça Sul-Americana de 2014?",
+   "options": [
+    "Atlético Nacional",
+    "Independiente Santa Fe",
+    "São Paulo",
+    "Boca Juniors"
+   ],
+   "answer": 0,
+   "fact": "Depois do 1-1 em Medellín, o River ganhou 2-0 em Buenos Aires com golos de cabeça de Gabriel Mercado e Germán Pezzella."
+  },
+  {
+   "theme": "Núñez, a claque e hoje",
+   "level": 3,
+   "q": "Que clube europeu venceu o River por 3-0 na final do Mundial de Clubes da FIFA de 2015?",
+   "options": [
+    "Real Madrid",
+    "Barcelona",
+    "Bayern de Munique",
+    "Chelsea"
+   ],
+   "answer": 1,
+   "fact": "O Barcelona, com dois golos de Luis Suárez e um de Messi, venceu o River por 3-0 em Yokohama a 20 de dezembro de 2015."
+  },
+  {
+   "theme": "Núñez, a claque e hoje",
+   "level": 3,
+   "q": "Quantos títulos de liga tinha o River ganho depois do Clausura 2026?",
+   "options": [
+    "32",
+    "35",
+    "38",
+    "42"
+   ],
+   "answer": 2,
+   "fact": "O Clausura 2026 foi o 38.º título de liga do River na era profissional, mais do que qualquer outro clube argentino."
+  }
+ ]
+}
