@@ -1,0 +1,694 @@
+{
+  "id": "stevenage",
+  "questions": [
+    {
+      "theme": "Identité du club",
+      "level": 1,
+      "q": "Quel est le surnom de Stevenage ?",
+      "options": [
+        "The Hatters",
+        "The Boro",
+        "The Chairboys",
+        "The Latics"
+      ],
+      "answer": 1,
+      "fact": "Stevenage est surnommé les Boro, diminutif de Borough, le nom que le club a porté jusqu'en 2010."
+    },
+    {
+      "theme": "Identité du club",
+      "level": 1,
+      "q": "Quel stade est le terrain de Stevenage ?",
+      "options": [
+        "Edgeley Park",
+        "Adams Park",
+        "Springfield Park",
+        "Broadhall Way"
+      ],
+      "answer": 3,
+      "fact": "Stevenage joue à Broadhall Way, son terrain depuis 1980. Le stade s'est appelé Lamex Stadium de 2009 à 2025 et s'appelle SPORTA Arena depuis août 2026."
+    },
+    {
+      "theme": "Histoire du club",
+      "level": 1,
+      "q": "En quelle année Stevenage Borough a-t-il été fondé ?",
+      "options": [
+        "1968",
+        "1976",
+        "1932",
+        "1887"
+      ],
+      "answer": 1,
+      "fact": "Stevenage Borough a été créé en 1976 après la disparition de Stevenage Athletic."
+    },
+    {
+      "theme": "Histoire du club",
+      "level": 1,
+      "q": "Comment s'appelait le club avant de devenir Stevenage FC en 2010 ?",
+      "options": [
+        "Stevenage Town",
+        "Stevenage United",
+        "Stevenage Athletic",
+        "Stevenage Borough"
+      ],
+      "answer": 3,
+      "fact": "Le club a abandonné Borough de son nom en juin 2010, juste avant sa première saison en Football League."
+    },
+    {
+      "theme": "Identité du club",
+      "level": 1,
+      "q": "Dans quel comté se trouve Stevenage ?",
+      "options": [
+        "Essex",
+        "Hertfordshire",
+        "Kent",
+        "Bedfordshire"
+      ],
+      "answer": 1,
+      "fact": "Stevenage est une ville du Hertfordshire, désignée en 1946 comme la première New Town de Grande-Bretagne."
+    },
+    {
+      "theme": "Identité du club",
+      "level": 1,
+      "q": "Quelles sont les couleurs traditionnelles à domicile de Stevenage ?",
+      "options": [
+        "Bleu et blanc",
+        "Bordeaux et bleu",
+        "Rouge et blanc",
+        "Vert et blanc"
+      ],
+      "answer": 2,
+      "fact": "Stevenage a joué en rouge et blanc pendant toute son histoire. Avant de passer senior, le club portait des maillots à rayures rouge et blanc."
+    },
+    {
+      "theme": "Palmarès et records",
+      "level": 1,
+      "q": "Stevenage a terminé deuxième de quel championnat en 2022-23 pour obtenir la montée ?",
+      "options": [
+        "League Two",
+        "National League",
+        "League One",
+        "Championship"
+      ],
+      "answer": 0,
+      "fact": "Stevenage a terminé deuxième de League Two en 2022-23, derrière Leyton Orient, pour retrouver la League One."
+    },
+    {
+      "theme": "Palmarès et records",
+      "level": 1,
+      "q": "Quel trophée Stevenage a-t-il remporté en 2007 et 2009 ?",
+      "options": [
+        "FA Cup",
+        "EFL Trophy",
+        "League Cup",
+        "FA Trophy"
+      ],
+      "answer": 3,
+      "fact": "Stevenage a remporté la FA Trophy en 2007 et 2009. Le club a aussi été finaliste en 2002 et 2010."
+    },
+    {
+      "theme": "Stade et supporters",
+      "level": 1,
+      "q": "Quel est le nom du terrain de Stevenage depuis août 2026 ?",
+      "options": [
+        "Sixfields",
+        "The Lamex Stadium",
+        "Stevenage F.C. Stadium",
+        "SPORTA Arena"
+      ],
+      "answer": 3,
+      "fact": "En août 2026, le club a signé un contrat de nommage de 10 ans avec SPORTA et Broadhall Way est devenu la SPORTA Arena."
+    },
+    {
+      "theme": "Histoire du club",
+      "level": 1,
+      "q": "Quel stade a accueilli la finale des play-offs de League Two 2011 remportée par Stevenage ?",
+      "options": [
+        "Wembley Stadium",
+        "Etihad Stadium",
+        "Villa Park",
+        "Old Trafford"
+      ],
+      "answer": 3,
+      "fact": "Stevenage a battu Torquay United 1-0 en finale des play-offs de League Two à Old Trafford le 28 mai 2011."
+    },
+    {
+      "theme": "Histoire du club",
+      "level": 1,
+      "q": "Quel entraîneur a mené Stevenage à deux montées consécutives en 2010 et 2011 ?",
+      "options": [
+        "Paul Fairclough",
+        "Graham Westley",
+        "Steve Evans",
+        "Gary Smith"
+      ],
+      "answer": 1,
+      "fact": "Graham Westley a entraîné Stevenage de 2008 à 2012 et l'a fait monter deux fois avant de rejoindre Preston North End en janvier 2012."
+    },
+    {
+      "theme": "Ère moderne",
+      "level": 1,
+      "q": "Quel entraîneur a mené Stevenage à la montée en terminant deuxième de League Two en 2022-23 ?",
+      "options": [
+        "Steve Evans",
+        "Alex Revell",
+        "Teddy Sheringham",
+        "Dino Maamria"
+      ],
+      "answer": 0,
+      "fact": "Steve Evans a pris les rênes en mars 2022 et a conduit Stevenage à la montée comme deuxième de League Two en 2022-23."
+    },
+    {
+      "theme": "Ère moderne",
+      "level": 1,
+      "q": "Quel club Stevenage a-t-il battu 2-0 à domicile pour assurer la montée en avril 2023 ?",
+      "options": [
+        "Barnet",
+        "Grimsby Town",
+        "Woking",
+        "Kidderminster Harriers"
+      ],
+      "answer": 1,
+      "fact": "Une victoire 2-0 contre Grimsby Town à Broadhall Way le 29 avril 2023 a validé la montée en League One."
+    },
+    {
+      "theme": "Stade et supporters",
+      "level": 1,
+      "q": "Quel club de Premier League a attiré une affluence record de 8 040 spectateurs à Broadhall Way en 1998 ?",
+      "options": [
+        "Aston Villa",
+        "Newcastle United",
+        "Chelsea",
+        "Tottenham Hotspur"
+      ],
+      "answer": 1,
+      "fact": "L'affluence record à Broadhall Way est de 8 040 spectateurs, pour le match nul 1-1 contre Newcastle United au quatrième tour de la FA Cup en janvier 1998."
+    },
+    {
+      "theme": "Épopées de coupe",
+      "level": 1,
+      "q": "Quel club de Premier League Stevenage a-t-il battu 3-1 à Broadhall Way en FA Cup en janvier 2011 ?",
+      "options": [
+        "Reading",
+        "Aston Villa",
+        "Tottenham Hotspur",
+        "Newcastle United"
+      ],
+      "answer": 3,
+      "fact": "Stevenage a battu Newcastle United 3-1 au troisième tour en janvier 2011, sa première victoire contre une équipe de l'élite."
+    },
+    {
+      "theme": "Légendes",
+      "level": 2,
+      "q": "Qui a marqué l'unique but de la victoire 1-0 de Stevenage contre Torquay United en finale des play-offs 2011 ?",
+      "options": [
+        "John Mousinho",
+        "Mark Roberts",
+        "Darius Charles",
+        "Michael Bostwick"
+      ],
+      "answer": 0,
+      "fact": "John Mousinho a marqué à la 41e minute à Old Trafford en mai 2011. Il est ensuite devenu entraîneur de Portsmouth."
+    },
+    {
+      "theme": "Légendes",
+      "level": 2,
+      "q": "Qui a marqué l'égalisation de Stevenage lors du match nul 1-1 contre Newcastle United en FA Cup en janvier 1998 ?",
+      "options": [
+        "Giuliano Grazioli",
+        "Jamie Reid",
+        "Dean Campbell",
+        "Luther James-Wildin"
+      ],
+      "answer": 0,
+      "fact": "Giuliano Grazioli a égalisé après le but précoce d'Alan Shearer pour offrir à Stevenage un match nul 1-1 contre Newcastle en janvier 1998."
+    },
+    {
+      "theme": "Épopées de coupe",
+      "level": 2,
+      "q": "Après un match nul 0-0 à Broadhall Way en 2012, quel club a battu Stevenage 3-1 lors du match rejoué du cinquième tour de la FA Cup ?",
+      "options": [
+        "Tottenham Hotspur",
+        "Reading",
+        "Newcastle United",
+        "Leicester City"
+      ],
+      "answer": 0,
+      "fact": "Stevenage a perdu 3-1 contre Tottenham Hotspur à White Hart Lane lors du match rejoué du cinquième tour en mars 2012, après un 0-0 à domicile."
+    },
+    {
+      "theme": "Palmarès et records",
+      "level": 2,
+      "q": "Qui détient le record de matchs joués pour Stevenage, avec 502 rencontres ?",
+      "options": [
+        "Chris Day",
+        "Mark Smith",
+        "Ronnie Henry",
+        "John Mousinho"
+      ],
+      "answer": 2,
+      "fact": "Ronnie Henry a joué 502 matchs lors de deux passages, dépassant l'ancien record de Mark Smith, 466."
+    },
+    {
+      "theme": "Légendes",
+      "level": 2,
+      "q": "Quel gardien a joué plus de 350 matchs pour Stevenage entre 2008 et 2018 ?",
+      "options": [
+        "Jamie Young",
+        "Paul Farman",
+        "Chris Day",
+        "Paul Rachubka"
+      ],
+      "answer": 2,
+      "fact": "Chris Day a gardé 24 fois sa cage inviolée en 42 matchs de championnat lors de la saison du titre en Conference, en 2009-10."
+    },
+    {
+      "theme": "Légendes",
+      "level": 2,
+      "q": "Quel entraîneur a remporté quatre titres de champion en huit ans à Stevenage entre 1990 et 1998 ?",
+      "options": [
+        "Paul Fairclough",
+        "Brian Williams",
+        "Graham Westley",
+        "Peter Taylor"
+      ],
+      "answer": 0,
+      "fact": "Paul Fairclough a remporté quatre titres de champion en huit ans, dont l'Isthmian League Premier Division et la Conference 1995-96."
+    },
+    {
+      "theme": "Histoire du club",
+      "level": 2,
+      "q": "Pourquoi Stevenage s'est-il vu refuser la montée en Football League après son titre en Conference en 1995-96 ?",
+      "options": [
+        "Broadhall Way ne respectait pas les normes des stades",
+        "Le club a perdu une finale de play-offs",
+        "Le club a reçu une pénalité de points",
+        "Le club a refusé de monter"
+      ],
+      "answer": 0,
+      "fact": "Broadhall Way ne respectait pas les normes de stade de la Football League ; Stevenage est donc resté en bas et Torquay United a conservé sa place."
+    },
+    {
+      "theme": "Histoire du club",
+      "level": 2,
+      "q": "Stevenage a perdu la finale des play-offs de Conference 2005 1-0 contre Carlisle United dans quel stade ?",
+      "options": [
+        "Wembley Stadium",
+        "Britannia Stadium",
+        "Villa Park",
+        "Old Trafford"
+      ],
+      "answer": 1,
+      "fact": "Carlisle United a battu Stevenage 1-0 en finale des play-offs de Conference 2005 au Britannia Stadium de Stoke."
+    },
+    {
+      "theme": "Épopées de coupe",
+      "level": 2,
+      "q": "Quel club a battu Stevenage 2-0 en finale de la FA Trophy 2002 à Villa Park ?",
+      "options": [
+        "Barrow",
+        "Kidderminster Harriers",
+        "Yeovil Town",
+        "York City"
+      ],
+      "answer": 2,
+      "fact": "Yeovil Town a battu Stevenage 2-0 en finale de la FA Trophy 2002 à Villa Park."
+    },
+    {
+      "theme": "Épopées de coupe",
+      "level": 2,
+      "q": "Stevenage est revenu de deux buts de retard pour battre quel club 3-2 en finale de la FA Trophy 2007 ?",
+      "options": [
+        "Barrow",
+        "York City",
+        "Kidderminster Harriers",
+        "Yeovil Town"
+      ],
+      "answer": 2,
+      "fact": "Stevenage a gagné 3-2 devant une affluence record pour la FA Trophy de 53 262 spectateurs, devenant le premier club à remporter une finale officielle au nouveau Wembley."
+    },
+    {
+      "theme": "Épopées de coupe",
+      "level": 2,
+      "q": "Quel club a battu Stevenage 2-1 après prolongation en finale de la FA Trophy 2010 ?",
+      "options": [
+        "Yeovil Town",
+        "York City",
+        "Kidderminster Harriers",
+        "Barrow"
+      ],
+      "answer": 3,
+      "fact": "Barrow a remporté la finale de la FA Trophy 2010 2-1 après prolongation à Wembley, privant Stevenage d'un troisième trophée en quatre saisons."
+    },
+    {
+      "theme": "Palmarès et records",
+      "level": 2,
+      "q": "Combien de points Stevenage a-t-il obtenus lors de sa saison de champion de Conference Premier 2009-10 ?",
+      "options": [
+        "94",
+        "91",
+        "103",
+        "99"
+      ],
+      "answer": 3,
+      "fact": "Stevenage a remporté la Conference Premier 2009-10 avec 99 points en 44 matchs, dont 30 victoires."
+    },
+    {
+      "theme": "Ère moderne",
+      "level": 2,
+      "q": "Quel club a battu Stevenage en demi-finale des play-offs de League One 2011-12 ?",
+      "options": [
+        "Sheffield United",
+        "Huddersfield Town",
+        "MK Dons",
+        "Bournemouth"
+      ],
+      "answer": 0,
+      "fact": "Stevenage a terminé sixième de League One en 2011-12, perdu 1-0 au total contre Sheffield United en demi-finale des play-offs."
+    },
+    {
+      "theme": "Ère moderne",
+      "level": 2,
+      "q": "Quel ancien attaquant de l'Angleterre a pris son premier poste d'entraîneur à Stevenage en 2015 ?",
+      "options": [
+        "Darren Sarll",
+        "Dino Maamria",
+        "Teddy Sheringham",
+        "Alex Revell"
+      ],
+      "answer": 2,
+      "fact": "Teddy Sheringham a été nommé entraîneur de Stevenage en mai 2015 mais a été limogé en février 2016."
+    },
+    {
+      "theme": "Ère moderne",
+      "level": 2,
+      "q": "Quel ancien attaquant de Stevenage est devenu entraîneur en février 2020 puis est revenu pour un second passage ?",
+      "options": [
+        "Alex Revell",
+        "Steve Morison",
+        "Dino Maamria",
+        "Darren Sarll"
+      ],
+      "answer": 0,
+      "fact": "Alex Revell a pris les rênes une première fois en février 2020. Il a mené Stevenage à la sixième place de League One en 2025-26, égalant le meilleur classement du club en championnat."
+    },
+    {
+      "theme": "Ère moderne",
+      "level": 2,
+      "q": "Quel entraîneur a quitté Stevenage en janvier 2012 pour prendre les rênes de Preston North End ?",
+      "options": [
+        "Paul Fairclough",
+        "Gary Smith",
+        "Graham Westley",
+        "Steve Evans"
+      ],
+      "answer": 2,
+      "fact": "Graham Westley est parti pour Preston North End en janvier 2012 et a été remplacé par l'ancien entraîneur des Colorado Rapids Gary Smith."
+    },
+    {
+      "theme": "Ère moderne",
+      "level": 2,
+      "q": "Qui a remplacé Graham Westley comme entraîneur de Stevenage en janvier 2012 ?",
+      "options": [
+        "Gary Smith",
+        "Alex Revell",
+        "Dino Maamria",
+        "Darren Sarll"
+      ],
+      "answer": 0,
+      "fact": "L'ancien entraîneur des Colorado Rapids Gary Smith a pris les rênes en janvier 2012 et a mené Stevenage aux play-offs 2011-12."
+    },
+    {
+      "theme": "Histoire du club",
+      "level": 2,
+      "q": "Quel championnat Stevenage a-t-il atteint en 1994 après trois montées en quatre saisons ?",
+      "options": [
+        "Football Conference",
+        "Football League Third Division",
+        "Isthmian League Premier Division",
+        "Southern League"
+      ],
+      "answer": 0,
+      "fact": "Stevenage a rejoint la Football Conference en 1994 après avoir remporté l'Isthmian League Premier Division."
+    },
+    {
+      "theme": "Épopées de coupe",
+      "level": 2,
+      "q": "Le premier match du troisième tour de la FA Cup de Stevenage en 1996-97 contre Birmingham City a été déplacé dans quel stade ?",
+      "options": [
+        "St Andrew's",
+        "Villa Park",
+        "The Hawthorns",
+        "Molineux"
+      ],
+      "answer": 0,
+      "fact": "Des problèmes de terrain ont forcé le match à se jouer à St Andrew's, où Birmingham City a gagné 2-0."
+    },
+    {
+      "theme": "Histoire du club",
+      "level": 2,
+      "q": "Quel club a battu Stevenage 4-3 au total en demi-finale des play-offs de Conference 2009 ?",
+      "options": [
+        "Torquay United",
+        "Kidderminster Harriers",
+        "Cambridge United",
+        "York City"
+      ],
+      "answer": 2,
+      "fact": "Stevenage a perdu 4-3 au total contre Cambridge United en demi-finale des play-offs 2009, malgré une série de 27 matchs sans défaite de décembre à mars."
+    },
+    {
+      "theme": "Épopées de coupe",
+      "level": 3,
+      "q": "Quel record Stevenage a-t-il établi en remportant la finale de la FA Trophy 2007 à Wembley ?",
+      "options": [
+        "Premier club non professionnel à battre une équipe de Premier League à domicile",
+        "Premier club à remporter une finale officielle au nouveau Wembley",
+        "Premier club à gagner trois FA Trophies de suite",
+        "Premier club à marquer à chaque tour de la FA Cup"
+      ],
+      "answer": 1,
+      "fact": "La finale de la FA Trophy 2007 était la première finale officielle du nouveau Wembley, et Stevenage a battu Kidderminster Harriers 3-2."
+    },
+    {
+      "theme": "Épopées de coupe",
+      "level": 3,
+      "q": "Quelle était l'affluence de la finale de la FA Trophy 2007, un record de la compétition ?",
+      "options": [
+        "27 110",
+        "53 262",
+        "42 252",
+        "18 809"
+      ],
+      "answer": 1,
+      "fact": "Une affluence record de 53 262 spectateurs a vu Stevenage battre Kidderminster Harriers 3-2 au nouveau Wembley en mai 2007."
+    },
+    {
+      "theme": "Identité du club",
+      "level": 3,
+      "q": "Quelle couleur a été ajoutée à l'écusson de Stevenage lors de la refonte de 2019 ?",
+      "options": [
+        "Noir",
+        "Violet",
+        "Or",
+        "Orange"
+      ],
+      "answer": 2,
+      "fact": "L'écusson de 2019 arbore un cerf du Hertfordshire et six rayures rouges pour les Six Hills et les quartiers de la New Town, l'or remplaçant le jaune."
+    },
+    {
+      "theme": "Ère moderne",
+      "level": 3,
+      "q": "En quelle année Stevenage a-t-il été relégué de League One après avoir terminé dernier ?",
+      "options": [
+        "2012",
+        "2011",
+        "2014",
+        "2023"
+      ],
+      "answer": 2,
+      "fact": "Stevenage a été relégué en League Two en 2014 après trois saisons en League One, en terminant dernier."
+    },
+    {
+      "theme": "Épopées de coupe",
+      "level": 3,
+      "q": "Quel club Stevenage a-t-il battu 2-1 en finale de la Herts Senior Cup 2009 ?",
+      "options": [
+        "Boreham Wood",
+        "Hitchin Town",
+        "Barnet",
+        "Cheshunt"
+      ],
+      "answer": 3,
+      "fact": "Stevenage a remporté la Herts Senior Cup pour la première fois en 2008-09, en battant Cheshunt 2-1 en finale."
+    },
+    {
+      "theme": "Palmarès et records",
+      "level": 3,
+      "q": "Quel record du club Stevenage a-t-il établi au début de la saison 2007-08 ?",
+      "options": [
+        "Dix victoires de suite en championnat",
+        "Huit matchs de suite sans encaisser de but",
+        "100 buts en championnat",
+        "20 matchs sans défaite"
+      ],
+      "answer": 1,
+      "fact": "Stevenage a commencé la saison 2007-08 avec huit matchs consécutifs sans encaisser de but, un nouveau record du club."
+    },
+    {
+      "theme": "Ère moderne",
+      "level": 3,
+      "q": "Quel club a nommé Mark Stimson comme entraîneur en octobre 2007 ?",
+      "options": [
+        "Preston North End",
+        "Gillingham",
+        "Barnet",
+        "Cambridge United"
+      ],
+      "answer": 1,
+      "fact": "Mark Stimson a démissionné de Stevenage en octobre 2007 pour rejoindre Gillingham, le lendemain d'une proposition de nouveau contrat."
+    },
+    {
+      "theme": "Ère moderne",
+      "level": 3,
+      "q": "Quel club a battu Stevenage en demi-finale des play-offs de League Two 2014-15 ?",
+      "options": [
+        "Cambridge United",
+        "Wycombe Wanderers",
+        "Southend United",
+        "York City"
+      ],
+      "answer": 2,
+      "fact": "Southend United a battu Stevenage en demi-finale des play-offs de League Two 2014-15, lors de la première saison de Stevenage de retour en League Two."
+    },
+    {
+      "theme": "Ère moderne",
+      "level": 3,
+      "q": "Quel entraîneur de l'équipe première a pris les rênes après le limogeage de Teddy Sheringham en février 2016 ?",
+      "options": [
+        "Paul Tisdale",
+        "Dino Maamria",
+        "Alex Revell",
+        "Darren Sarll"
+      ],
+      "answer": 3,
+      "fact": "Darren Sarll a assuré l'intérim et maintenu Stevenage, puis a été nommé de façon permanente."
+    },
+    {
+      "theme": "Ère moderne",
+      "level": 3,
+      "q": "Quel entraîneur a été limogé par Stevenage en septembre 2019 après un début de saison sans victoire ?",
+      "options": [
+        "Alex Revell",
+        "Darren Sarll",
+        "Dino Maamria",
+        "Paul Tisdale"
+      ],
+      "answer": 2,
+      "fact": "Dino Maamria a été limogé en septembre 2019, et l'entraîneur de l'équipe première Mark Sampson a assuré l'intérim."
+    },
+    {
+      "theme": "Histoire du club",
+      "level": 3,
+      "q": "Le premier match de championnat senior de Stevenage Borough en 1980 a été une victoire 3-1 contre quel club ?",
+      "options": [
+        "ON Chenecks",
+        "Hitchin Town",
+        "Letchworth",
+        "Barton Rovers"
+      ],
+      "answer": 0,
+      "fact": "Le premier match officiel de championnat de Stevenage a été une victoire 3-1 contre ON Chenecks le 16 août 1980, devant 421 spectateurs."
+    },
+    {
+      "theme": "Palmarès et records",
+      "level": 3,
+      "q": "Combien de ses 44 matchs de Conference Stevenage a-t-il gagnés lors de la saison du titre 2009-10 ?",
+      "options": [
+        "27",
+        "24",
+        "30",
+        "33"
+      ],
+      "answer": 2,
+      "fact": "Stevenage a gagné 30, fait 9 nuls et perdu 5 de ses 44 matchs de championnat en 2009-10, avec 79 buts marqués et 24 encaissés."
+    },
+    {
+      "theme": "Histoire du club",
+      "level": 3,
+      "q": "Le nouveau Stevenage Borough a joué un match d'ouverture à Broadhall Way en novembre 1976 contre l'équipe de jeunes de quel club ?",
+      "options": [
+        "Cambridge United",
+        "Barnet",
+        "Watford",
+        "Hitchin Town"
+      ],
+      "answer": 3,
+      "fact": "Keith Berners a organisé un match contre Hitchin Town Youth à Broadhall Way en novembre 1976 pour lancer le nouveau club."
+    },
+    {
+      "theme": "Ère moderne",
+      "level": 3,
+      "q": "Quelle place de championnat Stevenage a-t-il égalée en 2025-26 pour son meilleur classement à égalité ?",
+      "options": [
+        "Troisième",
+        "Sixième",
+        "Dixième",
+        "Deuxième"
+      ],
+      "answer": 1,
+      "fact": "Stevenage a terminé sixième de League One en 2025-26, égalant sa place de 2011-12 en League One."
+    },
+    {
+      "theme": "Légendes",
+      "level": 3,
+      "q": "De quel club John Mousinho a-t-il rejoint Stevenage en 2010 ?",
+      "options": [
+        "Portsmouth",
+        "Watford",
+        "Brentford",
+        "Wycombe Wanderers"
+      ],
+      "answer": 3,
+      "fact": "John Mousinho a signé depuis Wycombe Wanderers en 2010 pour renforcer le milieu de Stevenage avant sa première saison en Football League."
+    },
+    {
+      "theme": "Palmarès et records",
+      "level": 3,
+      "q": "Avec combien de points d'avance Stevenage a-t-il terminé en tête de la Conference Premier en 2009-10 ?",
+      "options": [
+        "4",
+        "11",
+        "7",
+        "15"
+      ],
+      "answer": 1,
+      "fact": "Stevenage a terminé la saison 2009-10 avec 11 points d'avance en tête de la Conference Premier."
+    },
+    {
+      "theme": "Épopées de coupe",
+      "level": 3,
+      "q": "Quel club Stevenage a-t-il battu 2-0 en finale de la FA Trophy 2009 ?",
+      "options": [
+        "Yeovil Town",
+        "Kidderminster Harriers",
+        "Barrow",
+        "York City"
+      ],
+      "answer": 3,
+      "fact": "Stevenage a battu York City 2-0 à Wembley en mai 2009 pour remporter la FA Trophy pour la deuxième fois."
+    },
+    {
+      "theme": "Histoire du club",
+      "level": 3,
+      "q": "Quel entraîneur a mené Stevenage à la montée en Football League en 2010 ?",
+      "options": [
+        "Graham Westley",
+        "Paul Fairclough",
+        "Peter Taylor",
+        "Mark Stimson"
+      ],
+      "answer": 0,
+      "fact": "Le Stevenage de Graham Westley a validé la montée par une victoire 2-0 à Kidderminster Harriers en avril 2010."
+    }
+  ]
+}

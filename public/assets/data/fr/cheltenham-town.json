@@ -1,0 +1,429 @@
+{
+  "id": "cheltenham-town",
+  "questions": [
+    {
+      "theme": "Identité du club",
+      "level": 1,
+      "q": "Quel est le surnom de Cheltenham Town ?",
+      "options": ["The Robins", "The Bees", "The Brewers", "The Pirates"],
+      "answer": 0,
+      "fact": "Cheltenham Town est surnommé les Robins, et le club porte un emblème de rouge-gorge sur ses maillots depuis la fin des années 1930."
+    },
+    {
+      "theme": "Identité du club",
+      "level": 1,
+      "q": "Comment s'appelle le stade de Cheltenham Town ?",
+      "options": ["Whaddon Road", "Sixfields Stadium", "Memorial Stadium", "The Hive Stadium"],
+      "answer": 0,
+      "fact": "Cheltenham Town joue à Whaddon Road depuis 1932."
+    },
+    {
+      "theme": "Identité du club",
+      "level": 1,
+      "q": "En quelle année Cheltenham Town a-t-il été fondé ?",
+      "options": ["1878", "1887", "1892", "1905"],
+      "answer": 1,
+      "fact": "Cheltenham Town a été fondé en 1887 par l'instituteur local Albert Close White."
+    },
+    {
+      "theme": "Identité du club",
+      "level": 1,
+      "q": "Quelles sont les couleurs traditionnelles à domicile de Cheltenham Town ?",
+      "options": ["Rouge et blanc", "Bleu et blanc", "Ambre et noir", "Vert et blanc"],
+      "answer": 0,
+      "fact": "Cheltenham Town joue en rouge et blanc, les couleurs adoptées par le club lorsqu'il est devenu semi-professionnel dans les années 1930."
+    },
+    {
+      "theme": "Identité du club",
+      "level": 1,
+      "q": "Dans quel comté anglais se trouve Cheltenham ?",
+      "options": ["Somerset", "Gloucestershire", "Wiltshire", "Worcestershire"],
+      "answer": 1,
+      "fact": "Cheltenham est une ville du Gloucestershire, à la lisière des Cotswolds."
+    },
+    {
+      "theme": "Stade et supporters",
+      "level": 1,
+      "q": "Sous quel nom sponsorisé Whaddon Road est-il connu ?",
+      "options": ["EV Charger Points Stadium", "Wham Stadium", "Completely-Suzuki Stadium", "Jonny-Rocks Stadium"],
+      "answer": 0,
+      "fact": "Whaddon Road est connu sous le nom d'EV Charger Points Stadium pour des raisons de sponsoring. Il s'est aussi appelé Abbey Business Stadium, World of Smile Stadium, LCI Rail Stadium, Jonny-Rocks Stadium et Completely-Suzuki Stadium."
+    },
+    {
+      "theme": "Histoire du club",
+      "level": 1,
+      "q": "Quel trophée Cheltenham Town a-t-il remporté à Wembley en 1998 ?",
+      "options": ["FA Trophy", "FA Cup", "FA Vase", "EFL Trophy"],
+      "answer": 0,
+      "fact": "Cheltenham Town a remporté le FA Trophy 1997-98 en battant Southport 1-0 à Wembley devant 26 837 spectateurs."
+    },
+    {
+      "theme": "Palmarès",
+      "level": 1,
+      "q": "Lors de quelle saison Cheltenham Town a-t-il remporté le titre de League Two ?",
+      "options": ["2015-16", "2017-18", "2019-20", "2020-21"],
+      "answer": 3,
+      "fact": "Cheltenham Town a remporté le titre de League Two 2020-21 avec 82 points, le premier titre de Football League de son histoire."
+    },
+    {
+      "theme": "Palmarès",
+      "level": 1,
+      "q": "Combien de titres de Football League Cheltenham Town a-t-il remportés ?",
+      "options": ["0", "1", "2", "3"],
+      "answer": 1,
+      "fact": "Cheltenham Town a remporté un titre de Football League : la League Two en 2020-21."
+    },
+    {
+      "theme": "Épopées de coupe",
+      "level": 1,
+      "q": "Quel club Cheltenham Town a-t-il battu 1-0 en finale des play-offs de League Two 2006 ?",
+      "options": ["Grimsby Town", "Rushden & Diamonds", "Crewe Alexandra", "Torquay United"],
+      "answer": 0,
+      "fact": "Cheltenham Town a battu Grimsby Town 1-0 au Millennium Stadium de Cardiff le 28 mai 2006 pour atteindre la League One."
+    },
+    {
+      "theme": "Ère moderne",
+      "level": 1,
+      "q": "Qui était l'entraîneur de Cheltenham Town en décembre 2026 ?",
+      "options": ["Michael Flynn", "Michael Duff", "Steve Cotterill", "Gary Johnson"],
+      "answer": 2,
+      "fact": "Steve Cotterill était l'entraîneur de Cheltenham Town en décembre 2026, lors de son second passage au club."
+    },
+    {
+      "theme": "Ère moderne",
+      "level": 1,
+      "q": "Dans quelle ligue Cheltenham Town joue-t-il lors de la saison 2026-27 ?",
+      "options": ["League One", "League Two", "National League", "Championship"],
+      "answer": 1,
+      "fact": "Cheltenham Town joue en League Two en 2026-27, sa troisième saison consécutive en quatrième division."
+    },
+    {
+      "theme": "Légendes",
+      "level": 1,
+      "q": "Qui est le meilleur buteur de Cheltenham Town ?",
+      "options": ["Dave Lewis", "Roger Thorndale", "Julian Alsop", "Mo Eisa"],
+      "answer": 0,
+      "fact": "Dave Lewis a marqué 290 buts pour Cheltenham Town, un record du club."
+    },
+    {
+      "theme": "Stade et supporters",
+      "level": 1,
+      "q": "Quelle tribune est la tribune principale de Whaddon Road ?",
+      "options": ["Autovillage Stand", "Colin Farmer Stand", "Hazlewoods Stand", "Farrar and Tanner Stand"],
+      "answer": 0,
+      "fact": "L'Autovillage Stand est la tribune principale de Whaddon Road, construite en 1963. Elle abrite les vestiaires, la tribune présidentielle et la tribune de presse."
+    },
+    {
+      "theme": "Épopées de coupe",
+      "level": 1,
+      "q": "Quel club Cheltenham Town a-t-il battu 3-1 en finale des play-offs de Third Division 2002 ?",
+      "options": ["Rushden & Diamonds", "Hartlepool United", "Crewe Alexandra", "Grimsby Town"],
+      "answer": 0,
+      "fact": "Cheltenham Town a battu Rushden & Diamonds 3-1 au Millennium Stadium le 6 mai 2002 pour atteindre la troisième division pour la première fois."
+    },
+    {
+      "theme": "Identité du club",
+      "level": 2,
+      "q": "Qui a fondé Cheltenham Town en 1887 ?",
+      "options": ["Albert Close White", "George Blackburn", "Steve Cotterill", "David Bloxham"],
+      "answer": 0,
+      "fact": "Albert Close White, un instituteur local, a fondé Cheltenham Town en 1887."
+    },
+    {
+      "theme": "Histoire du club",
+      "level": 2,
+      "q": "En quelle année Cheltenham Town a-t-il emménagé à Whaddon Road ?",
+      "options": ["1927", "1932", "1935", "1939"],
+      "answer": 1,
+      "fact": "Cheltenham Town a emménagé à Whaddon Road en décembre 1931 et y joue depuis 1932."
+    },
+    {
+      "theme": "Histoire du club",
+      "level": 2,
+      "q": "En quelle année Cheltenham Town a-t-il rejoint la Southern League ?",
+      "options": ["1919", "1927", "1935", "1946"],
+      "answer": 2,
+      "fact": "Cheltenham Town a rejoint la Southern League en 1935 après avoir joué en Birmingham Combination."
+    },
+    {
+      "theme": "Palmarès",
+      "level": 2,
+      "q": "Lors de quelle saison Cheltenham Town a-t-il remporté la Southern League Premier Division ?",
+      "options": ["1976-77", "1982-83", "1984-85", "1992-93"],
+      "answer": 2,
+      "fact": "Cheltenham Town a remporté la Southern League Premier Division en 1984-85 et a été promu en Alliance Premier League."
+    },
+    {
+      "theme": "Palmarès",
+      "level": 2,
+      "q": "Quelle division de la Southern League Cheltenham Town a-t-il remportée en 1982-83 ?",
+      "options": ["Midland Division", "Southern Division", "Premier Division", "Division One North"],
+      "answer": 0,
+      "fact": "Cheltenham Town a remporté la Southern League Midland Division en 1982-83, un premier pas vers le retour au sommet du football non professionnel."
+    },
+    {
+      "theme": "Histoire du club",
+      "level": 2,
+      "q": "Lors de quelle saison Steve Cotterill a-t-il pris les rênes de Cheltenham Town pour la première fois ?",
+      "options": ["1994-95", "1996-97", "1998-99", "2001-02"],
+      "answer": 1,
+      "fact": "Steve Cotterill a été nommé entraîneur de Cheltenham Town pendant la saison 1996-97 et a ensuite remporté le FA Trophy, le titre de Conference et les play-offs 2002."
+    },
+    {
+      "theme": "Épopées de coupe",
+      "level": 2,
+      "q": "Quel club Cheltenham Town a-t-il battu 1-0 en finale du FA Trophy 1998 ?",
+      "options": ["Southport", "Halifax Town", "Kettering Town", "Yeovil Town"],
+      "answer": 0,
+      "fact": "Cheltenham Town a battu Southport 1-0 à Wembley en finale du FA Trophy 1998 devant 26 837 spectateurs."
+    },
+    {
+      "theme": "Épopées de coupe",
+      "level": 2,
+      "q": "Qui a marqué le premier but de Cheltenham Town en finale des play-offs 2002 ?",
+      "options": ["Martin Devaney", "Julian Alsop", "John Finnigan", "Tony Naylor"],
+      "answer": 0,
+      "fact": "Martin Devaney a marqué à la 27e minute de la finale des play-offs de Third Division 2002. Julian Alsop et John Finnigan ont aussi marqué dans la victoire 3-1 contre Rushden & Diamonds."
+    },
+    {
+      "theme": "Épopées de coupe",
+      "level": 2,
+      "q": "Quel club de Premier League a éliminé Cheltenham Town au cinquième tour de la FA Cup en 2002 ?",
+      "options": ["West Bromwich Albion", "Everton", "Fulham", "Southampton"],
+      "answer": 0,
+      "fact": "Cheltenham Town a atteint le cinquième tour de la FA Cup en 2001-02 et a perdu 1-0 à West Bromwich Albion."
+    },
+    {
+      "theme": "Histoire du club",
+      "level": 2,
+      "q": "Qui a mené Cheltenham Town à la promotion lors de la finale des play-offs 2006 ?",
+      "options": ["John Ward", "Steve Cotterill", "Bobby Gould", "Keith Downing"],
+      "answer": 0,
+      "fact": "John Ward a guidé Cheltenham Town vers une victoire 1-0 contre Grimsby Town en finale des play-offs de League Two 2006 au Millennium Stadium."
+    },
+    {
+      "theme": "Histoire du club",
+      "level": 2,
+      "q": "Quel club Cheltenham Town a-t-il battu deux fois en League One lors de la saison 2007-08 ?",
+      "options": ["Leeds United", "Nottingham Forest", "Swansea City", "Doncaster Rovers"],
+      "answer": 0,
+      "fact": "Cheltenham Town a battu Leeds United à domicile et à l'extérieur en League One en 2007-08, l'un des temps forts de ses trois saisons en troisième division."
+    },
+    {
+      "theme": "Épopées de coupe",
+      "level": 2,
+      "q": "Quel club a battu Cheltenham Town 2-0 en finale des play-offs de League Two 2012 à Wembley ?",
+      "options": ["Crewe Alexandra", "Torquay United", "Northampton Town", "Rotherham United"],
+      "answer": 0,
+      "fact": "Cheltenham Town a perdu 2-0 contre Crewe Alexandra en finale des play-offs de League Two 2012 à Wembley le 27 mai 2012."
+    },
+    {
+      "theme": "Épopées de coupe",
+      "level": 2,
+      "q": "Quel club de Premier League a battu Cheltenham Town 5-1 au troisième tour de la FA Cup en janvier 2013 ?",
+      "options": ["Everton", "Liverpool", "Tottenham Hotspur", "Chelsea"],
+      "answer": 0,
+      "fact": "Cheltenham Town a perdu 5-1 contre Everton à Whaddon Road au troisième tour de la FA Cup 2012-13."
+    },
+    {
+      "theme": "Histoire du club",
+      "level": 2,
+      "q": "Cheltenham Town a été relégué de la Football League en 2015. Combien d'années le club avait-il passées en EFL ?",
+      "options": ["12", "14", "16", "18"],
+      "answer": 2,
+      "fact": "Cheltenham Town a été relégué en National League le 25 avril 2015, mettant fin à 16 années en Football League depuis 1999."
+    },
+    {
+      "theme": "Histoire du club",
+      "level": 2,
+      "q": "Qui a mené Cheltenham Town au titre de National League 2015-16 avec 101 points ?",
+      "options": ["Gary Johnson", "Mark Yates", "Paul Buckle", "Michael Duff"],
+      "answer": 0,
+      "fact": "Gary Johnson a mené Cheltenham Town au titre de National League 2015-16 avec 101 points, ramenant le club en Football League dès sa première tentative."
+    },
+    {
+      "theme": "Ère moderne",
+      "level": 2,
+      "q": "Quel club Cheltenham Town a-t-il battu 4-1 lors de la dernière journée de 2020-21 pour remporter le titre de League Two ?",
+      "options": ["Harrogate Town", "Cambridge United", "Bolton Wanderers", "Tranmere Rovers"],
+      "answer": 0,
+      "fact": "Cheltenham Town a battu Harrogate Town 4-1 à Whaddon Road le 8 mai 2021 pour s'adjuger le titre de League Two."
+    },
+    {
+      "theme": "Ère moderne",
+      "level": 2,
+      "q": "Qui a mené Cheltenham Town au titre de League Two 2020-21 ?",
+      "options": ["Michael Duff", "Gary Johnson", "Wade Elliott", "Michael Flynn"],
+      "answer": 0,
+      "fact": "Michael Duff a mené Cheltenham Town au titre de League Two 2020-21 avant de partir pour Barnsley en 2022."
+    },
+    {
+      "theme": "Ère moderne",
+      "level": 2,
+      "q": "Quel joueur a été le meilleur buteur de Cheltenham Town en championnat en 2025-26 avec 15 buts ?",
+      "options": ["Isaac Hutchinson", "Alfie May", "Mo Eisa", "Danny Wright"],
+      "answer": 0,
+      "fact": "Isaac Hutchinson a marqué 15 buts en championnat et 18 toutes compétitions confondues pour Cheltenham Town en 2025-26, prêté par Bristol Rovers."
+    },
+    {
+      "theme": "Ère moderne",
+      "level": 2,
+      "q": "Quel entraîneur de Cheltenham Town a été limogé le 20 septembre 2025 ?",
+      "options": ["Michael Flynn", "Steve Cotterill", "Wade Elliott", "Michael Duff"],
+      "answer": 0,
+      "fact": "Michael Flynn a été démis de ses fonctions le 20 septembre 2025 après 68 matches à la tête de l'équipe. Steve Cotterill est revenu comme entraîneur dix jours plus tard."
+    },
+    {
+      "theme": "Histoire du club",
+      "level": 2,
+      "q": "Quel club Cheltenham Town a-t-il battu 3-2 à domicile le 22 avril 1999 pour remporter le titre de Conference ?",
+      "options": ["Yeovil Town", "Kettering Town", "Rushden & Diamonds", "Hayes"],
+      "answer": 0,
+      "fact": "Une victoire 3-2 à domicile contre Yeovil Town le 22 avril 1999 a offert à Cheltenham Town le titre de Conference et sa première promotion en Football League."
+    },
+    {
+      "theme": "Records et origines",
+      "level": 3,
+      "q": "Quelle est l'affluence record de Cheltenham Town ?",
+      "options": ["8 326", "10 389", "12 400", "7 066"],
+      "answer": 1,
+      "fact": "L'affluence record est de 10 389 spectateurs pour un match du troisième tour de la FA Cup contre Blackpool à l'Athletic Ground de Cheltenham le 13 janvier 1934."
+    },
+    {
+      "theme": "Records et origines",
+      "level": 3,
+      "q": "Quelle est l'affluence record à Whaddon Road ?",
+      "options": ["7 066", "8 326", "9 100", "10 389"],
+      "answer": 1,
+      "fact": "L'affluence record à Whaddon Road est de 8 326 spectateurs, contre Reading au premier tour de la FA Cup le 17 novembre 1956."
+    },
+    {
+      "theme": "Records et origines",
+      "level": 3,
+      "q": "Quelle est la plus large victoire de Cheltenham Town ?",
+      "options": ["9-0 contre Chippenham Rovers", "10-0 contre Chippenham Rovers", "12-0 contre Chippenham Rovers", "8-0 contre Chippenham Rovers"],
+      "answer": 2,
+      "fact": "Cheltenham Town a battu Chippenham Rovers 12-0 au troisième tour de qualification de la FA Cup le 2 novembre 1935."
+    },
+    {
+      "theme": "Records et origines",
+      "level": 3,
+      "q": "Quelle est la plus lourde défaite de Cheltenham Town ?",
+      "options": ["0-9 contre Merthyr Tydfil", "1-10 contre Merthyr Tydfil", "0-8 contre Merthyr Tydfil", "2-10 contre Merthyr Tydfil"],
+      "answer": 1,
+      "fact": "Cheltenham Town a perdu 1-10 contre Merthyr Tydfil en Southern League le 8 mars 1952."
+    },
+    {
+      "theme": "Légendes",
+      "level": 3,
+      "q": "Qui détient le record du plus grand nombre de matches joués pour Cheltenham Town ?",
+      "options": ["Roger Thorndale", "Dave Lewis", "Julian Alsop", "Michael Duff"],
+      "answer": 0,
+      "fact": "Roger Thorndale a disputé 703 matches pour Cheltenham Town entre 1958 et 1976."
+    },
+    {
+      "theme": "Records et origines",
+      "level": 3,
+      "q": "Combien de buts Dave Lewis a-t-il marqués toutes compétitions confondues lors de la saison 1974-75, un record du club ?",
+      "options": ["43", "48", "53", "58"],
+      "answer": 2,
+      "fact": "Dave Lewis a marqué 53 buts toutes compétitions confondues en 1974-75, le plus grand total d'un joueur de Cheltenham Town sur une saison."
+    },
+    {
+      "theme": "Records et origines",
+      "level": 3,
+      "q": "Quel joueur de Cheltenham Town a marqué après 11 secondes contre Hillingdon Borough en 1967, un record du club ?",
+      "options": ["Graham Green", "Dave Lewis", "Clive Walker", "Roger Thorndale"],
+      "answer": 0,
+      "fact": "Graham Green a marqué après 11 secondes contre Hillingdon Borough en Southern League le 11 février 1967, le but le plus rapide de l'histoire de Cheltenham Town."
+    },
+    {
+      "theme": "Records et origines",
+      "level": 3,
+      "q": "Quel club a versé un record de 1,5 million de livres à Cheltenham Town pour Mo Eisa en juillet 2018 ?",
+      "options": ["Bristol City", "Bristol Rovers", "Cardiff City", "West Bromwich Albion"],
+      "answer": 0,
+      "fact": "Mo Eisa a rejoint Bristol City depuis Cheltenham Town pour un record du club de 1,5 million de livres en juillet 2018, après 23 buts en championnat en 2017-18."
+    },
+    {
+      "theme": "Records et origines",
+      "level": 3,
+      "q": "Qui est devenu le plus jeune joueur de Football League de Cheltenham Town à 16 ans et 319 jours en août 2023 ?",
+      "options": ["Tom King", "Sopuruchukwu Obieri", "Mo Eisa", "Alfie May"],
+      "answer": 0,
+      "fact": "Le gardien Tom King a joué contre Shrewsbury Town le 5 août 2023 à 16 ans et 319 jours, devenant le plus jeune joueur de Football League de Cheltenham Town."
+    },
+    {
+      "theme": "Ère moderne",
+      "level": 3,
+      "q": "Combien de matches de championnat Cheltenham Town a-t-il commencé la saison 2023-24 sans marquer, égalant un record de Football League ?",
+      "options": ["8", "9", "11", "13"],
+      "answer": 2,
+      "fact": "Cheltenham Town n'a pas marqué lors de ses 11 premiers matches de championnat de 2023-24, égalant un record de Football League, une série qui a coûté sa place à l'entraîneur Wade Elliott."
+    },
+    {
+      "theme": "Épopées de coupe",
+      "level": 3,
+      "q": "Quelle était l'affluence lors de la finale des play-offs de League Two 2006 entre Cheltenham Town et Grimsby Town ?",
+      "options": ["24 368", "26 837", "29 196", "31 512"],
+      "answer": 2,
+      "fact": "29 196 spectateurs ont vu Cheltenham Town battre Grimsby Town 1-0 au Millennium Stadium le 28 mai 2006."
+    },
+    {
+      "theme": "Ère moderne",
+      "level": 3,
+      "q": "Quel club a battu Cheltenham Town 7-1 en septembre 2025, une semaine après le limogeage de Michael Flynn ?",
+      "options": ["Grimsby Town", "Swindon Town", "Crewe Alexandra", "Port Vale"],
+      "answer": 0,
+      "fact": "Grimsby Town a battu Cheltenham Town 7-1 le 27 septembre 2025. Steve Cotterill a été nommé trois jours plus tard."
+    },
+    {
+      "theme": "Ère moderne",
+      "level": 3,
+      "q": "À quelle place Cheltenham Town se trouvait-il en League Two en décembre 2026 après 20 matches ?",
+      "options": ["8e", "11e", "14e", "18e"],
+      "answer": 2,
+      "fact": "Cheltenham Town était 14e de League Two après 20 matches en décembre 2026, avec 27 points."
+    },
+    {
+      "theme": "Épopées de coupe",
+      "level": 3,
+      "q": "Quelle était l'affluence lors de la finale des play-offs de Third Division 2002 entre Cheltenham Town et Rushden & Diamonds ?",
+      "options": ["24 368", "26 837", "29 196", "20 114"],
+      "answer": 0,
+      "fact": "24 368 spectateurs ont vu Cheltenham Town battre Rushden & Diamonds 3-1 au Millennium Stadium le 6 mai 2002."
+    },
+    {
+      "theme": "Épopées de coupe",
+      "level": 3,
+      "q": "Quelle était l'affluence lors de la finale du FA Trophy 1998, remportée 1-0 par Cheltenham Town ?",
+      "options": ["24 368", "26 837", "29 196", "18 809"],
+      "answer": 1,
+      "fact": "26 837 spectateurs ont vu Cheltenham Town battre Southport 1-0 à Wembley en finale du FA Trophy 1998."
+    },
+    {
+      "theme": "Histoire du club",
+      "level": 3,
+      "q": "Quel club a terminé deuxième derrière Cheltenham Town en Conference en 1998-99 ?",
+      "options": ["Kettering Town", "Hayes", "Rushden & Diamonds", "Yeovil Town"],
+      "answer": 0,
+      "fact": "Kettering Town a terminé deuxième de la Conference 1998-99 avec 76 points, quatre de moins que le champion Cheltenham Town (80)."
+    },
+    {
+      "theme": "Ère moderne",
+      "level": 3,
+      "q": "Steve Cotterill a été réintégré comme entraîneur de Cheltenham Town en septembre 2025, combien d'années après avoir quitté le club ?",
+      "options": ["18", "20", "23", "26"],
+      "answer": 2,
+      "fact": "Steve Cotterill a quitté Cheltenham Town pour Stoke City en 2002 et est revenu comme entraîneur le 30 septembre 2025, 23 ans plus tard."
+    },
+    {
+      "theme": "Ère moderne",
+      "level": 3,
+      "q": "Quel attaquant expérimenté Cheltenham Town a-t-il recruté à l'été 2026 ?",
+      "options": ["Andreas Weimann", "Isaac Hutchinson", "Alfie May", "Mo Eisa"],
+      "answer": 0,
+      "fact": "Andreas Weimann a rejoint Cheltenham Town à l'été 2026, apportant une belle expérience du haut niveau à l'effectif de Steve Cotterill."
+    }
+  ]
+}

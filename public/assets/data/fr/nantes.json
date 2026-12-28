@@ -1,0 +1,694 @@
+{
+  "id": "nantes",
+  "questions": [
+    {
+      "theme": "Identité du club",
+      "level": 1,
+      "q": "En quelle année le FC Nantes a-t-il été fondé ?",
+      "options": [
+        "1943",
+        "1932",
+        "1950",
+        "1938"
+      ],
+      "answer": 0,
+      "fact": "Le FC Nantes a été fondé le 21 avril 1943, par la fusion de cinq clubs locaux."
+    },
+    {
+      "theme": "Identité du club",
+      "level": 1,
+      "q": "Quelles sont les couleurs traditionnelles du FC Nantes ?",
+      "options": [
+        "Rouge et noir",
+        "Bleu et blanc",
+        "Vert et blanc",
+        "Jaune et vert"
+      ],
+      "answer": 3,
+      "fact": "Nantes joue en jaune et vert, les couleurs choisies par le fondateur Jean Le Guillou."
+    },
+    {
+      "theme": "Identité du club",
+      "level": 2,
+      "q": "Que signifie le surnom « Les Canaris » ?",
+      "options": [
+        "Les Aigles",
+        "Les Rouges-gorges",
+        "Les Canaris",
+        "Les Hirondelles"
+      ],
+      "answer": 2,
+      "fact": "« Les Canaris » fait référence aux maillots jaunes du club."
+    },
+    {
+      "theme": "Identité du club",
+      "level": 1,
+      "q": "Dans quelle ville joue le FC Nantes ?",
+      "options": [
+        "Le Mans",
+        "Nantes",
+        "Rennes",
+        "Angers"
+      ],
+      "answer": 1,
+      "fact": "Le FC Nantes est basé à Nantes, dans l'ouest de la France, sur l'Erdre."
+    },
+    {
+      "theme": "Identité du club",
+      "level": 2,
+      "q": "Selon l'histoire du club, qu'est-ce qui a inspiré les couleurs jaune et vert du FC Nantes ?",
+      "options": [
+        "Un cheval de course appartenant au fondateur Jean Le Guillou",
+        "Les armoiries de la ville",
+        "L'enseigne d'un éleveur de canaris local",
+        "Le coucher de soleil sur la Loire"
+      ],
+      "answer": 0,
+      "fact": "Le fondateur Jean Le Guillou, passionné de courses, a donné au club les couleurs de son cheval de course."
+    },
+    {
+      "theme": "Identité du club",
+      "level": 3,
+      "q": "Quel est le nom du quartier où se trouve le centre d'entraînement du FC Nantes ?",
+      "options": [
+        "La Commanderie",
+        "Camp des Loges",
+        "La Turbie",
+        "La Jonelière"
+      ],
+      "answer": 3,
+      "fact": "Le centre d'entraînement du club, le Centre Sportif José Arribas, se trouve à La Jonelière et a ouvert en septembre 1978."
+    },
+    {
+      "theme": "La Beaujoire",
+      "level": 1,
+      "q": "Quel est le nom du stade du FC Nantes ?",
+      "options": [
+        "Roazhon Park",
+        "Stade de la Licorne",
+        "Stade de la Beaujoire",
+        "Stade Marcel-Saupin"
+      ],
+      "answer": 2,
+      "fact": "Nantes évolue au Stade de la Beaujoire–Louis Fonteneau depuis son ouverture en 1984."
+    },
+    {
+      "theme": "La Beaujoire",
+      "level": 1,
+      "q": "En quelle année le Stade de la Beaujoire a-t-il ouvert ?",
+      "options": [
+        "1988",
+        "1984",
+        "1979",
+        "1980"
+      ],
+      "answer": 1,
+      "fact": "La Beaujoire a été inauguré le 8 mai 1984, à l'approche de l'Euro 1984."
+    },
+    {
+      "theme": "La Beaujoire",
+      "level": 2,
+      "q": "Quel était le stade du FC Nantes avant La Beaujoire ?",
+      "options": [
+        "Stade Marcel-Saupin",
+        "Stade de la Licorne",
+        "Stade Francis-Le Blé",
+        "Stade Saint-Symphorien"
+      ],
+      "answer": 0,
+      "fact": "Nantes a joué au Stade Marcel-Saupin, appelé Stade Malakoff jusqu'en 1965, avant de rejoindre La Beaujoire en 1984."
+    },
+    {
+      "theme": "La Beaujoire",
+      "level": 2,
+      "q": "Quel est le nom officiel complet du stade de Nantes ?",
+      "options": [
+        "Stade de la Beaujoire–Marcel Saupin",
+        "Stade de la Beaujoire–José Arribas",
+        "Stade de la Beaujoire–Henri Michel",
+        "Stade de la Beaujoire–Louis Fonteneau"
+      ],
+      "answer": 3,
+      "fact": "Le stade a été nommé en hommage à Louis Fonteneau, président du club de 1959 à 1986, après sa mort en 1989."
+    },
+    {
+      "theme": "La Beaujoire",
+      "level": 3,
+      "q": "Quel grand tournoi de football La Beaujoire a-t-il accueilli en 1984 ?",
+      "options": [
+        "Les Jeux olympiques d'été",
+        "La Coupe des confédérations",
+        "Le Championnat d'Europe de l'UEFA",
+        "La Coupe du monde de la FIFA"
+      ],
+      "answer": 2,
+      "fact": "La Beaujoire a été construit pour l'Euro 1984 et a accueilli des matches du tournoi, dont France–Belgique."
+    },
+    {
+      "theme": "La Beaujoire",
+      "level": 3,
+      "q": "Quel est le record d'affluence de La Beaujoire ?",
+      "options": [
+        "35,322",
+        "51,359",
+        "44,297",
+        "37,473"
+      ],
+      "answer": 1,
+      "fact": "51 359 spectateurs ont vu la France battre la Belgique 5-0 à La Beaujoire le 16 juin 1984 ; le record pour un match de championnat de Nantes est de 44 297 contre Bordeaux en 1985."
+    },
+    {
+      "theme": "Trophées et titres",
+      "level": 1,
+      "q": "Combien de titres de champion de France le FC Nantes a-t-il remportés ?",
+      "options": [
+        "8",
+        "6",
+        "7",
+        "10"
+      ],
+      "answer": 0,
+      "fact": "Nantes a remporté huit titres de Ligue 1 : 1965, 1966, 1973, 1977, 1980, 1983, 1995 et 2001."
+    },
+    {
+      "theme": "Trophées et titres",
+      "level": 2,
+      "q": "En quelle année Nantes a-t-il remporté son premier titre de champion de France ?",
+      "options": [
+        "1963",
+        "1966",
+        "1970",
+        "1965"
+      ],
+      "answer": 3,
+      "fact": "Nantes a remporté son premier titre en 1965, deux ans après sa montée en première division."
+    },
+    {
+      "theme": "Trophées et titres",
+      "level": 1,
+      "q": "Combien de Coupes de France le FC Nantes a-t-il remportées ?",
+      "options": [
+        "3",
+        "5",
+        "4",
+        "2"
+      ],
+      "answer": 2,
+      "fact": "Nantes a remporté la Coupe de France en 1979, 1999, 2000 et 2022."
+    },
+    {
+      "theme": "Trophées et titres",
+      "level": 2,
+      "q": "En quelle année Nantes a-t-il remporté son dernier titre de Ligue 1 ?",
+      "options": [
+        "2004",
+        "2001",
+        "1995",
+        "2000"
+      ],
+      "answer": 1,
+      "fact": "Nantes a gagné son huitième et dernier titre en 2001 sous Raynald Denoueix."
+    },
+    {
+      "theme": "Trophées et titres",
+      "level": 2,
+      "q": "Combien de fois Nantes a-t-il remporté le Trophée des champions ?",
+      "options": [
+        "3",
+        "1",
+        "2",
+        "4"
+      ],
+      "answer": 0,
+      "fact": "Nantes a remporté le Trophée des champions en 1965, 1999 et 2001."
+    },
+    {
+      "theme": "Trophées et titres",
+      "level": 3,
+      "q": "Lors de quelles deux saisons consécutives Nantes a-t-il remporté deux titres de champion de suite ?",
+      "options": [
+        "1972-73 et 1973-74",
+        "1979-80 et 1980-81",
+        "1994-95 et 1995-96",
+        "1964-65 et 1965-66"
+      ],
+      "answer": 3,
+      "fact": "Nantes a conservé son titre en 1966, avec 36 buts en championnat de Philippe Gondet."
+    },
+    {
+      "theme": "Trophées et titres",
+      "level": 3,
+      "q": "Combien de saisons consécutives Nantes a-t-il passées en première division de 1963 à 2007 ?",
+      "options": [
+        "41",
+        "50",
+        "44",
+        "36"
+      ],
+      "answer": 2,
+      "fact": "Les 44 saisons consécutives de Nantes en première division de 1963 à 2007 constituent un record français."
+    },
+    {
+      "theme": "Soirées européennes",
+      "level": 1,
+      "q": "Dans quelle compétition européenne Nantes a-t-il atteint les demi-finales en 1996 ?",
+      "options": [
+        "Coupe Intertoto",
+        "Ligue des champions",
+        "Coupe UEFA",
+        "Coupe des coupes"
+      ],
+      "answer": 1,
+      "fact": "Nantes a atteint les demi-finales de la Ligue des champions 1995-96, où il a perdu 4-3 au cumulé face à la Juventus."
+    },
+    {
+      "theme": "Soirées européennes",
+      "level": 1,
+      "q": "Quel club italien a battu Nantes en demi-finale de la Ligue des champions 1996 ?",
+      "options": [
+        "Juventus",
+        "AC Milan",
+        "Inter Milan",
+        "Napoli"
+      ],
+      "answer": 0,
+      "fact": "La Juventus a gagné 2-0 à domicile et perdu 3-2 à Nantes, se qualifiant 4-3 au cumulé."
+    },
+    {
+      "theme": "Soirées européennes",
+      "level": 2,
+      "q": "Quel club Nantes a-t-il battu en quart de finale de la Ligue des champions 1995-96 ?",
+      "options": [
+        "Porto",
+        "Panathinaikos",
+        "Ajax",
+        "Spartak Moscou"
+      ],
+      "answer": 3,
+      "fact": "Nantes a battu le Spartak Moscou 2-0 à domicile et fait 2-2 à l'extérieur, s'imposant 4-2 au cumulé."
+    },
+    {
+      "theme": "Soirées européennes",
+      "level": 2,
+      "q": "Quel club espagnol a battu Nantes en demi-finale de la Coupe des coupes 1979-80 ?",
+      "options": [
+        "Atlético Madrid",
+        "Real Madrid",
+        "Valencia",
+        "Barcelona"
+      ],
+      "answer": 2,
+      "fact": "Nantes a battu Valencia 2-1 à domicile, puis perdu 4-0 en Espagne et a été éliminé 2-5 au cumulé."
+    },
+    {
+      "theme": "Soirées européennes",
+      "level": 2,
+      "q": "Quels trois clubs composaient le groupe de Nantes en Ligue des champions 1995-96 ?",
+      "options": [
+        "Porto, Real Madrid et Panathinaikos",
+        "Porto, Panathinaikos et Aalborg",
+        "Porto, Panathinaikos et Ajax",
+        "Porto, Benfica et Aalborg"
+      ],
+      "answer": 1,
+      "fact": "Nantes a terminé deuxième du groupe A derrière le Panathinaikos, devant Porto et Aalborg."
+    },
+    {
+      "theme": "Soirées européennes",
+      "level": 3,
+      "q": "Quel club Nantes a-t-il battu 7-0 à domicile en Coupe des coupes 1979-80 ?",
+      "options": [
+        "Cliftonville",
+        "Strømsgodset",
+        "Steaua Bucarest",
+        "Dynamo Moscou"
+      ],
+      "answer": 0,
+      "fact": "La victoire 7-0 de Nantes contre Cliftonville le 3 octobre 1979 est sa plus large victoire à domicile en compétition européenne."
+    },
+    {
+      "theme": "Soirées européennes",
+      "level": 3,
+      "q": "Lors de quelle saison Nantes a-t-il atteint la deuxième phase de groupes de la Ligue des champions ?",
+      "options": [
+        "1995-96",
+        "2000-01",
+        "2002-03",
+        "2001-02"
+      ],
+      "answer": 3,
+      "fact": "Nantes a atteint la deuxième phase de groupes de la Ligue des champions 2001-02, où il a perdu 5-1 à Manchester United."
+    },
+    {
+      "theme": "Légendes",
+      "level": 1,
+      "q": "Quel attaquant de Nantes a marqué 36 buts en championnat lors de la saison du titre 1965-66 ?",
+      "options": [
+        "Bernard Blanchet",
+        "Vahid Halilhodžić",
+        "Philippe Gondet",
+        "Jacky Simon"
+      ],
+      "answer": 2,
+      "fact": "Les 36 buts de Philippe Gondet ont porté Nantes vers le titre de 1966."
+    },
+    {
+      "theme": "Légendes",
+      "level": 1,
+      "q": "Quel milieu de Nantes a joué 532 matches de première division pour le club entre 1966 et 1982 ?",
+      "options": [
+        "Jean-Claude Suaudeau",
+        "Henri Michel",
+        "Maxime Bossis",
+        "Loïc Amisse"
+      ],
+      "answer": 1,
+      "fact": "Henri Michel détient le record de matches de première division du club avec 532 rencontres, à égalité avec le gardien Jean-Paul Bertrand-Demanes."
+    },
+    {
+      "theme": "Légendes",
+      "level": 2,
+      "q": "Quel capitaine vainqueur de la Coupe du monde avec la France est passé par le centre de formation de Nantes ?",
+      "options": [
+        "Didier Deschamps",
+        "Zinedine Zidane",
+        "Thierry Henry",
+        "Laurent Blanc"
+      ],
+      "answer": 0,
+      "fact": "Didier Deschamps est entré au centre de formation de Nantes en 1983 et a joué 131 matches de championnat pour le club avant de rejoindre Marseille en 1989."
+    },
+    {
+      "theme": "Légendes",
+      "level": 2,
+      "q": "Quel gardien de Nantes a joué 421 matches pour le club entre 1996 et 2006 ?",
+      "options": [
+        "Jean-Paul Bertrand-Demanes",
+        "Steve Mandanda",
+        "Hugo Lloris",
+        "Mickaël Landreau"
+      ],
+      "answer": 3,
+      "fact": "Mickaël Landreau est issu du centre de formation, est devenu capitaine à 19 ans et a remporté les Coupes de France 1999 et 2000 et le titre de 2001."
+    },
+    {
+      "theme": "Légendes",
+      "level": 2,
+      "q": "Quel milieu de Nantes a remporté le titre 1995, puis joué à Marseille, au Real Madrid et à Chelsea ?",
+      "options": [
+        "Marcel Desailly",
+        "Éric Carrière",
+        "Claude Makélélé",
+        "Christian Karembeu"
+      ],
+      "answer": 2,
+      "fact": "Claude Makélélé a joué 169 matches pour Nantes avant de rejoindre Marseille en 1997."
+    },
+    {
+      "theme": "Légendes",
+      "level": 3,
+      "q": "Quel attaquant de Nantes a été meilleur buteur de Ligue 1 en 1994-95 avec 22 buts ?",
+      "options": [
+        "Vahid Halilhodžić",
+        "Patrice Loko",
+        "Japhet N'Doram",
+        "Nicolas Ouédec"
+      ],
+      "answer": 1,
+      "fact": "Patrice Loko a marqué 22 buts en championnat lors de la saison du titre de Nantes en 1995."
+    },
+    {
+      "theme": "Légendes",
+      "level": 3,
+      "q": "Quel défenseur de Nantes a joué 178 matches pour le club avant de remporter la Coupe du monde 1998 avec la France ?",
+      "options": [
+        "Marcel Desailly",
+        "Laurent Blanc",
+        "Lilian Thuram",
+        "Basile Boli"
+      ],
+      "answer": 0,
+      "fact": "Marcel Desailly a joué à Nantes de 1986 à 1992, avant de remporter la Coupe du monde 1998 et l'Euro 2000 avec la France."
+    },
+    {
+      "theme": "Entraîneurs",
+      "level": 1,
+      "q": "Quel entraîneur a mené Nantes à son premier titre de champion en 1965 ?",
+      "options": [
+        "Jean Vincent",
+        "Jean-Claude Suaudeau",
+        "Raynald Denoueix",
+        "José Arribas"
+      ],
+      "answer": 3,
+      "fact": "José Arribas a entraîné Nantes de 1960 à 1976 et a bâti le style appelé « jeu à la nantaise »."
+    },
+    {
+      "theme": "Entraîneurs",
+      "level": 2,
+      "q": "Quel entraîneur a mené Nantes au titre de 2001 ?",
+      "options": [
+        "Sérgio Conceição",
+        "Loïc Amisse",
+        "Raynald Denoueix",
+        "Jean-Claude Suaudeau"
+      ],
+      "answer": 2,
+      "fact": "Raynald Denoueix a entraîné Nantes de 1997 à 2001, remportant les Coupes de France 1999 et 2000 et le titre 2001."
+    },
+    {
+      "theme": "Entraîneurs",
+      "level": 2,
+      "q": "Quel entraîneur a mené Nantes au titre en Coupe de France 2022 ?",
+      "options": [
+        "Christian Gourcuff",
+        "Antoine Kombouaré",
+        "Claudio Ranieri",
+        "Vahid Halilhodžić"
+      ],
+      "answer": 1,
+      "fact": "Antoine Kombouaré a entraîné Nantes de février 2021 à mai 2023 et est revenu au club en mars 2024."
+    },
+    {
+      "theme": "Entraîneurs",
+      "level": 3,
+      "q": "Quel entraîneur italien a dirigé Nantes lors de la saison 2017-18 ?",
+      "options": [
+        "Claudio Ranieri",
+        "Carlo Ancelotti",
+        "Roberto Mancini",
+        "Francesco Guidolin"
+      ],
+      "answer": 0,
+      "fact": "Claudio Ranieri a entraîné Nantes lors de la saison 2017-18 de Ligue 1."
+    },
+    {
+      "theme": "Entraîneurs",
+      "level": 3,
+      "q": "Qui était l'entraîneur de Nantes lors de son parcours en demi-finale de la Ligue des champions 1995-96 ?",
+      "options": [
+        "Raynald Denoueix",
+        "José Arribas",
+        "Jean Vincent",
+        "Jean-Claude Suaudeau"
+      ],
+      "answer": 3,
+      "fact": "Jean-Claude Suaudeau, dit « Coco », a entraîné Nantes de 1982 à 1988 et de 1991 à 1997."
+    },
+    {
+      "theme": "Culture du club",
+      "level": 1,
+      "q": "Quel club est le rival du FC Nantes dans le derby breton ?",
+      "options": [
+        "Angers SCO",
+        "Stade Lavallois",
+        "Stade Rennais",
+        "Girondins de Bordeaux"
+      ],
+      "answer": 2,
+      "fact": "Les matches entre Nantes et Rennes sont appelés le derby breton."
+    },
+    {
+      "theme": "Culture du club",
+      "level": 1,
+      "q": "Quel est le nom du principal groupe ultras de Nantes dans la Tribune Loire ?",
+      "options": [
+        "Supras Auteuil",
+        "Brigade Loire",
+        "Boulogne Boys",
+        "Commando Ultra"
+      ],
+      "answer": 1,
+      "fact": "La Brigade Loire a été créée en 1998-99 et soutient l'équipe depuis la Tribune Loire."
+    },
+    {
+      "theme": "Culture du club",
+      "level": 1,
+      "q": "Quel est le nom du derby entre Nantes et Bordeaux ?",
+      "options": [
+        "Derby de l'Atlantique",
+        "Derby du Nord",
+        "Derby de la Loire",
+        "Le Classique"
+      ],
+      "answer": 0,
+      "fact": "Les matches entre Nantes et Bordeaux sont appelés le Derby de l'Atlantique."
+    },
+    {
+      "theme": "Culture du club",
+      "level": 2,
+      "q": "Quel ancien défenseur de Nantes est devenu le premier directeur sportif du club en 1968 ?",
+      "options": [
+        "Jean-Claude Suaudeau",
+        "Marcel Saupin",
+        "Henri Michel",
+        "Robert Budzynski"
+      ],
+      "answer": 3,
+      "fact": "Nantes a été le premier club français à nommer un directeur sportif, Robert Budzynski en 1968."
+    },
+    {
+      "theme": "Culture du club",
+      "level": 2,
+      "q": "Quel est le nom du style offensif associé à Nantes ?",
+      "options": [
+        "Catenaccio",
+        "Gegenpressing",
+        "Jeu à la nantaise",
+        "Tiki-taka"
+      ],
+      "answer": 2,
+      "fact": "Le « jeu à la nantaise » est le nom donné au style offensif de Nantes, bâti par José Arribas et poursuivi par ses successeurs."
+    },
+    {
+      "theme": "Culture du club",
+      "level": 3,
+      "q": "Quel joueur de Nantes a disputé 503 matches de première division entre 1973 et 1990 ?",
+      "options": [
+        "Patrice Rio",
+        "Loïc Amisse",
+        "Bruno Baronchelli",
+        "Maxime Bossis"
+      ],
+      "answer": 1,
+      "fact": "Loïc Amisse a joué 503 matches de championnat pour Nantes et a ensuite entraîné l'équipe."
+    },
+    {
+      "theme": "Culture du club",
+      "level": 3,
+      "q": "Quel homme d'affaires est président du FC Nantes depuis 2007 ?",
+      "options": [
+        "Waldemar Kita",
+        "Frank McCourt",
+        "Jean-Michel Aulas",
+        "Louis Fonteneau"
+      ],
+      "answer": 0,
+      "fact": "Waldemar Kita est devenu président de Nantes en juillet 2007."
+    },
+    {
+      "theme": "Histoire",
+      "level": 2,
+      "q": "En quelle année Nantes a-t-il remporté la Coupe de France pour la première fois ?",
+      "options": [
+        "1965",
+        "1983",
+        "1999",
+        "1979"
+      ],
+      "answer": 3,
+      "fact": "Nantes a remporté sa première Coupe de France en 1979, en battant Auxerre 4-1 après prolongation."
+    },
+    {
+      "theme": "Histoire",
+      "level": 2,
+      "q": "Qui a marqué un triplé en finale de la Coupe de France 1979 ?",
+      "options": [
+        "Bernard Blanchet",
+        "Henri Michel",
+        "Éric Pécout",
+        "Philippe Gondet"
+      ],
+      "answer": 2,
+      "fact": "Éric Pécout a marqué trois fois en finale 1979, premier triplé en finale de Coupe de France."
+    },
+    {
+      "theme": "Histoire",
+      "level": 2,
+      "q": "Qui a marqué le seul but de la finale de la Coupe de France 1999 ?",
+      "options": [
+        "Frédéric Da Rocha",
+        "Olivier Monterrubio",
+        "Alain Cavéglia",
+        "Éric Carrière"
+      ],
+      "answer": 1,
+      "fact": "Olivier Monterrubio a marqué sur penalty lors de la victoire 1-0 de Nantes contre Sedan en finale 1999."
+    },
+    {
+      "theme": "Histoire",
+      "level": 3,
+      "q": "Quel club Nantes a-t-il battu 2-1 en finale de la Coupe de France 2000 ?",
+      "options": [
+        "Calais RUFC",
+        "Sedan",
+        "Auxerre",
+        "Rennes"
+      ],
+      "answer": 0,
+      "fact": "Nantes a battu le club amateur de Calais 2-1 en 2000, avec deux buts d'Antoine Sibierski."
+    },
+    {
+      "theme": "Histoire",
+      "level": 3,
+      "q": "Quel club a battu Nantes 5-1 en finale de la Coupe de France 2023 ?",
+      "options": [
+        "Lens",
+        "Lyon",
+        "Rennes",
+        "Toulouse"
+      ],
+      "answer": 3,
+      "fact": "Toulouse a battu Nantes 5-1 en finale 2023, un an après le titre de Nantes."
+    },
+    {
+      "theme": "Histoire",
+      "level": 3,
+      "q": "Quel club Nantes a-t-il battu 4-1 au Trophée des champions 2001 ?",
+      "options": [
+        "Monaco",
+        "Lyon",
+        "Strasbourg",
+        "Bordeaux"
+      ],
+      "answer": 2,
+      "fact": "Nantes a battu Strasbourg 4-1 au Trophée des champions 2001, après avoir battu Bordeaux 1-0 en 1999."
+    },
+    {
+      "theme": "Histoire",
+      "level": 3,
+      "q": "En 1965, Nantes a remporté le Challenge des champions 4-2 contre quel rival local ?",
+      "options": [
+        "Lorient",
+        "Stade Rennais",
+        "Bordeaux",
+        "Angers"
+      ],
+      "answer": 1,
+      "fact": "En 1965, Nantes a battu Rennes 4-2 à Lorient pour remporter le Challenge des champions, ancêtre du Trophée des champions."
+    },
+    {
+      "theme": "Histoire",
+      "level": 3,
+      "q": "En quelle année Nantes est-il remonté en Ligue 1 après quatre saisons en Ligue 2 ?",
+      "options": [
+        "2013",
+        "2008",
+        "2011",
+        "2015"
+      ],
+      "answer": 0,
+      "fact": "Nantes a passé quatre saisons en Ligue 2 de 2009 à 2013 et est remonté en Ligue 1 en 2013."
+    }
+  ]
+}

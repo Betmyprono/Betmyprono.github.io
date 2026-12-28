@@ -1,0 +1,694 @@
+{
+  "id": "afc-wimbledon",
+  "questions": [
+    {
+      "theme": "Identité du club",
+      "level": 1,
+      "q": "Quel est le surnom officiel de l'AFC Wimbledon ?",
+      "options": [
+        "The Dons",
+        "The Bantams",
+        "The Tykes",
+        "The Seasiders"
+      ],
+      "answer": 0,
+      "fact": "L'AFC Wimbledon est surnommé les Dons. Ses supporters sont aussi appelés les Wombles."
+    },
+    {
+      "theme": "Identité du club",
+      "level": 1,
+      "q": "Quelles sont les couleurs traditionnelles à domicile de l'AFC Wimbledon ?",
+      "options": [
+        "Orange et blanc",
+        "Bleu et jaune",
+        "Bordeaux et ambre",
+        "Rouge et blanc"
+      ],
+      "answer": 1,
+      "fact": "L'AFC Wimbledon porte des maillots bleus à liseré jaune, les couleurs du Wimbledon FC d'origine."
+    },
+    {
+      "theme": "Identité du club",
+      "level": 1,
+      "q": "Quel stade est le terrain de l'AFC Wimbledon ?",
+      "options": [
+        "Selhurst Park",
+        "Loftus Road",
+        "Plough Lane",
+        "Kingsmeadow"
+      ],
+      "answer": 2,
+      "fact": "L'AFC Wimbledon joue à Plough Lane depuis novembre 2020. Le stade a une capacité initiale de 9 215 places."
+    },
+    {
+      "theme": "Histoire du club",
+      "level": 1,
+      "q": "En quelle année l'AFC Wimbledon a-t-il été fondé ?",
+      "options": [
+        "1988",
+        "1992",
+        "2011",
+        "2002"
+      ],
+      "answer": 3,
+      "fact": "L'AFC Wimbledon a été fondé le 30 mai 2002, quelques semaines après que la FA a autorisé le Wimbledon FC à déménager à Milton Keynes."
+    },
+    {
+      "theme": "Histoire du club",
+      "level": 1,
+      "q": "Pourquoi l'AFC Wimbledon a-t-il été formé en 2002 ?",
+      "options": [
+        "Des anciens supporters du Wimbledon FC ont réagi après que la FA a autorisé leur club à déménager à Milton Keynes",
+        "Deux clubs locaux ont fusionné pour former une nouvelle équipe",
+        "Un groupe de joueurs a quitté Sutton United",
+        "Une équipe scolaire est devenue professionnelle"
+      ],
+      "answer": 0,
+      "fact": "Les supporters ont formé l'AFC Wimbledon le 30 mai 2002 après que la FA a approuvé le déménagement du Wimbledon FC à 60 miles au nord, à Milton Keynes."
+    },
+    {
+      "theme": "Records et origines",
+      "level": 1,
+      "q": "Dans quelle ligue l'AFC Wimbledon a-t-il joué sa première saison, 2002-03 ?",
+      "options": [
+        "Southern League Premier Division",
+        "Combined Counties League Premier Division",
+        "Isthmian League Premier Division",
+        "Conference South"
+      ],
+      "answer": 1,
+      "fact": "L'AFC Wimbledon a commencé en Combined Counties League Premier Division, le neuvième niveau du football anglais, et a terminé troisième."
+    },
+    {
+      "theme": "Identité du club",
+      "level": 1,
+      "q": "Qui est propriétaire de l'AFC Wimbledon ?",
+      "options": [
+        "Deux acteurs d'Hollywood",
+        "Le borough londonien de Merton",
+        "Le Dons Trust",
+        "Un homme d'affaires russe"
+      ],
+      "answer": 2,
+      "fact": "L'AFC Wimbledon appartient à ses supporters : le Dons Trust, la société des supporters, est l'actionnaire majoritaire du club."
+    },
+    {
+      "theme": "Records et origines",
+      "level": 1,
+      "q": "Combien de promotions l'AFC Wimbledon a-t-il remportées lors de ses neuf premières saisons, jusqu'en 2011 ?",
+      "options": [
+        "Trois",
+        "Quatre",
+        "Six",
+        "Cinq"
+      ],
+      "answer": 3,
+      "fact": "L'AFC Wimbledon a remporté cinq promotions en neuf saisons, passant du neuvième niveau à la Football League en 2011."
+    },
+    {
+      "theme": "Histoire du club",
+      "level": 1,
+      "q": "Quelle a été la première saison de l'AFC Wimbledon en Football League ?",
+      "options": [
+        "2011-12",
+        "2008-09",
+        "2016-17",
+        "2002-03"
+      ],
+      "answer": 0,
+      "fact": "L'AFC Wimbledon a joué sa première saison de Football League en League Two en 2011-12, terminant 16e."
+    },
+    {
+      "theme": "Palmarès",
+      "level": 1,
+      "q": "Quel club l'AFC Wimbledon a-t-il battu en finale des play-offs de League Two 2016 ?",
+      "options": [
+        "Accrington Stanley",
+        "Plymouth Argyle",
+        "Walsall",
+        "Luton Town"
+      ],
+      "answer": 1,
+      "fact": "L'AFC Wimbledon a battu Plymouth Argyle 2-0 à Wembley le 30 mai 2016 pour atteindre la League One pour la première fois."
+    },
+    {
+      "theme": "Palmarès",
+      "level": 1,
+      "q": "Quel club l'AFC Wimbledon a-t-il battu en finale des play-offs de League Two 2025 ?",
+      "options": [
+        "Chesterfield",
+        "Plymouth Argyle",
+        "Walsall",
+        "Notts County"
+      ],
+      "answer": 2,
+      "fact": "L'AFC Wimbledon a battu Walsall 1-0 à Wembley le 26 mai 2025 pour retrouver la League One après trois ans d'absence."
+    },
+    {
+      "theme": "Identité du club",
+      "level": 1,
+      "q": "Où l'AFC Wimbledon jouait-il ses matches à domicile avant de s'installer à Plough Lane ?",
+      "options": [
+        "Selhurst Park",
+        "Loftus Road",
+        "The Den",
+        "Kingsmeadow"
+      ],
+      "answer": 3,
+      "fact": "L'AFC Wimbledon a joué à Kingsmeadow, à Kingston upon Thames, de 2002 à mai 2020, en le partageant avec Kingstonian pendant de nombreuses années."
+    },
+    {
+      "theme": "Records et origines",
+      "level": 1,
+      "q": "Quel club les supporters de l'AFC Wimbledon considèrent-ils comme la continuité de l'histoire de leur club ?",
+      "options": [
+        "Wimbledon FC",
+        "Kingstonian",
+        "Milton Keynes Dons",
+        "Tooting & Mitcham United"
+      ],
+      "answer": 0,
+      "fact": "L'AFC Wimbledon a été formé par d'anciens supporters du Wimbledon FC et se considère comme l'héritier légitime du club qui a remporté la FA Cup 1988."
+    },
+    {
+      "theme": "Stade et supporters",
+      "level": 1,
+      "q": "À quelle distance le nouveau stade de Plough Lane se trouve-t-il de l'emplacement de l'ancien Plough Lane ?",
+      "options": [
+        "Environ 50 miles",
+        "Environ 250 yards",
+        "Environ 2 miles",
+        "Environ 10 miles"
+      ],
+      "answer": 1,
+      "fact": "Le nouveau stade a été construit sur le site du Wimbledon Greyhound Stadium, à environ 250 yards de l'ancien terrain de Plough Lane."
+    },
+    {
+      "theme": "Identité du club",
+      "level": 1,
+      "q": "Quels personnages de séries télévisées pour enfants des années 1970 font partie de la culture des supporters de l'AFC Wimbledon ?",
+      "options": [
+        "The Moomins",
+        "The Fraggles",
+        "The Wombles",
+        "The Teletubbies"
+      ],
+      "answer": 2,
+      "fact": "Les Wombles vivent sur Wimbledon Common dans les livres et la série télévisée, et la mascotte de l'AFC Wimbledon est un Womble appelé Haydon."
+    },
+    {
+      "theme": "Épopées de coupe",
+      "level": 2,
+      "q": "Qui a marqué le but vainqueur du Wimbledon FC lors de la finale de la FA Cup 1988 ?",
+      "options": [
+        "Dennis Wise",
+        "John Fashanu",
+        "Vinnie Jones",
+        "Lawrie Sanchez"
+      ],
+      "answer": 3,
+      "fact": "Lawrie Sanchez a inscrit le seul but de la tête et le Wimbledon FC a battu Liverpool 1-0 à Wembley en finale de la FA Cup 1988."
+    },
+    {
+      "theme": "Épopées de coupe",
+      "level": 2,
+      "q": "Quel gardien est devenu le premier à arrêter un penalty en finale de la FA Cup ?",
+      "options": [
+        "Dave Beasant",
+        "Ray Clemence",
+        "Peter Shilton",
+        "Chris Woods"
+      ],
+      "answer": 0,
+      "fact": "Dave Beasant a arrêté le penalty de John Aldridge lors de la finale 1988, aidant le Wimbledon FC à battre Liverpool 1-0."
+    },
+    {
+      "theme": "Histoire du club",
+      "level": 2,
+      "q": "Qui a été nommé premier entraîneur de l'AFC Wimbledon le 13 juin 2002 ?",
+      "options": [
+        "Neal Ardley",
+        "Terry Eames",
+        "Dave Anderson",
+        "Terry Brown"
+      ],
+      "answer": 1,
+      "fact": "L'ancien joueur de Wimbledon Terry Eames a été nommé le 13 juin 2002 et a remporté 69 de ses 82 matches à la tête de l'équipe."
+    },
+    {
+      "theme": "Records et origines",
+      "level": 3,
+      "q": "L'AFC Wimbledon détient le record de la plus longue série d'invincibilité en championnat dans le football anglais senior. Combien de matches ?",
+      "options": [
+        "64",
+        "92",
+        "78",
+        "58"
+      ],
+      "answer": 2,
+      "fact": "L'AFC Wimbledon est resté 78 matches de championnat sans défaite entre février 2003 et décembre 2004."
+    },
+    {
+      "theme": "Histoire du club",
+      "level": 2,
+      "q": "Combien de matches de championnat l'AFC Wimbledon a-t-il gagnés au début de 2003-04 avant de faire 2-2 avec Sandhurst Town ?",
+      "options": [
+        "11",
+        "15",
+        "32",
+        "21"
+      ],
+      "answer": 3,
+      "fact": "L'AFC Wimbledon a gagné ses 21 premiers matches de championnat de 2003-04 avant le match nul 2-2 contre Sandhurst Town le 10 janvier 2004."
+    },
+    {
+      "theme": "Histoire du club",
+      "level": 2,
+      "q": "Quel a été le score de la séance de tirs au but en finale des play-offs de Conference Premier 2011 contre Luton Town ?",
+      "options": [
+        "4-3 pour l'AFC Wimbledon",
+        "3-1 pour l'AFC Wimbledon",
+        "5-4 pour Luton Town",
+        "3-0 pour l'AFC Wimbledon"
+      ],
+      "answer": 0,
+      "fact": "L'AFC Wimbledon a battu Luton Town 4-3 aux tirs au but après un 0-0 au terme de la prolongation au City of Manchester Stadium le 21 mai 2011."
+    },
+    {
+      "theme": "Stade et supporters",
+      "level": 2,
+      "q": "Quel a été le résultat du premier match de l'AFC Wimbledon au nouveau Plough Lane le 3 novembre 2020 ?",
+      "options": [
+        "Une défaite 0-1 contre Bristol Rovers",
+        "Un nul 2-2 contre Doncaster Rovers",
+        "Une victoire 1-0 contre Doncaster Rovers",
+        "Un nul 2-2 contre Milton Keynes Dons"
+      ],
+      "answer": 1,
+      "fact": "L'AFC Wimbledon a fait 2-2 avec Doncaster Rovers lors du premier match à Plough Lane, le soir du 3 novembre 2020."
+    },
+    {
+      "theme": "Stade et supporters",
+      "level": 2,
+      "q": "Qui a marqué le premier but du nouveau stade de Plough Lane de l'AFC Wimbledon ?",
+      "options": [
+        "Lyle Taylor",
+        "Ronan Curtis",
+        "Joe Pigott",
+        "Jack Midson"
+      ],
+      "answer": 2,
+      "fact": "L'attaquant Joe Pigott a marqué le premier but à Plough Lane dans le nul 2-2 contre Doncaster Rovers en novembre 2020."
+    },
+    {
+      "theme": "Histoire du club",
+      "level": 2,
+      "q": "Que s'est-il passé lors du tout premier match de Football League de l'AFC Wimbledon le 6 août 2011 ?",
+      "options": [
+        "Ils gagnent 1-0 à domicile contre Plymouth Argyle",
+        "Ils perdent 2-1 à Grimsby Town",
+        "Ils font 0-0 avec Morecambe",
+        "Ils perdent 3-2 à domicile contre Bristol Rovers"
+      ],
+      "answer": 3,
+      "fact": "L'AFC Wimbledon a perdu 3-2 à Kingsmeadow contre Bristol Rovers lors de son premier match de Football League."
+    },
+    {
+      "theme": "Légendes",
+      "level": 2,
+      "q": "Quel entraîneur a dirigé l'AFC Wimbledon de 2012 à 2018, le plus long mandat du club ?",
+      "options": [
+        "Neal Ardley",
+        "Terry Brown",
+        "Johnnie Jackson",
+        "Mark Robinson"
+      ],
+      "answer": 0,
+      "fact": "Neal Ardley a dirigé 326 matches entre octobre 2012 et novembre 2018 et a obtenu la promotion en 2016."
+    },
+    {
+      "theme": "Légendes",
+      "level": 2,
+      "q": "Quel entraîneur a été nommé en mai 2022 et a mené l'AFC Wimbledon à la promotion en 2025 ?",
+      "options": [
+        "Glyn Hodges",
+        "Johnnie Jackson",
+        "Mark Bowen",
+        "Wally Downes"
+      ],
+      "answer": 1,
+      "fact": "L'ancien entraîneur de Charlton Athletic Johnnie Jackson a été nommé le 16 mai 2022 et a remporté la finale des play-offs de League Two 2025."
+    },
+    {
+      "theme": "Légendes",
+      "level": 2,
+      "q": "Qui est le meilleur buteur de tous les temps de l'AFC Wimbledon avec 107 buts ?",
+      "options": [
+        "Jon Main",
+        "Matt Tubbs",
+        "Kevin Cooper",
+        "Jack Midson"
+      ],
+      "answer": 2,
+      "fact": "Kevin Cooper a marqué 107 buts pour l'AFC Wimbledon entre août 2002 et mai 2004."
+    },
+    {
+      "theme": "Records et origines",
+      "level": 2,
+      "q": "Qui a marqué le tout premier but de l'AFC Wimbledon en 2002 ?",
+      "options": [
+        "Kevin Cooper",
+        "Joe Sheerin",
+        "Richard Butler",
+        "Glenn Mulcaire"
+      ],
+      "answer": 3,
+      "fact": "Glenn Mulcaire a marqué le premier but de l'AFC Wimbledon lors de sa première saison, 2002-03."
+    },
+    {
+      "theme": "Records et origines",
+      "level": 2,
+      "q": "L'AFC Wimbledon a été le premier club formé au XXIe siècle à réussir quoi ?",
+      "options": [
+        "Atteindre la Football League",
+        "Remporter la FA Cup",
+        "Jouer à Wembley",
+        "Atteindre la Premier League"
+      ],
+      "answer": 0,
+      "fact": "L'AFC Wimbledon est devenu le premier club du XXIe siècle à entrer en Football League lorsqu'il a été promu en 2011."
+    },
+    {
+      "theme": "Rivalités",
+      "level": 2,
+      "q": "Quel club est le principal rival de l'AFC Wimbledon ?",
+      "options": [
+        "Kingstonian",
+        "Milton Keynes Dons",
+        "Sutton United",
+        "Crawley Town"
+      ],
+      "answer": 1,
+      "fact": "La rivalité avec Milton Keynes Dons vient du déménagement du Wimbledon FC à Milton Keynes en 2003."
+    },
+    {
+      "theme": "Rivalités",
+      "level": 2,
+      "q": "Que s'est-il passé la première fois que l'AFC Wimbledon a joué contre Milton Keynes Dons, en FA Cup le 2 décembre 2012 ?",
+      "options": [
+        "Le match s'est terminé 1-1",
+        "L'AFC Wimbledon a gagné 3-0",
+        "L'AFC Wimbledon a perdu 2-1",
+        "L'AFC Wimbledon a gagné 2-1"
+      ],
+      "answer": 2,
+      "fact": "Milton Keynes Dons a gagné 2-1 au deuxième tour de la FA Cup le 2 décembre 2012, la première rencontre entre les clubs."
+    },
+    {
+      "theme": "Rivalités",
+      "level": 3,
+      "q": "Quand l'AFC Wimbledon a-t-il enregistré sa première victoire contre Milton Keynes Dons à Plough Lane ?",
+      "options": [
+        "12 août 2014, 3-1",
+        "5 janvier 2016, 2-0",
+        "21 novembre 2020, 1-0",
+        "2 mars 2024, 1-0"
+      ],
+      "answer": 3,
+      "fact": "L'AFC Wimbledon a battu Milton Keynes Dons 1-0 à Plough Lane le 2 mars 2024 grâce à un but de Ronan Curtis dans le temps additionnel."
+    },
+    {
+      "theme": "Épopées de coupe",
+      "level": 2,
+      "q": "Où s'est joué le match du troisième tour de la FA Cup 2017-18 de l'AFC Wimbledon contre Tottenham Hotspur ?",
+      "options": [
+        "Wembley Stadium",
+        "White Hart Lane",
+        "Tottenham Hotspur Stadium",
+        "Kingsmeadow"
+      ],
+      "answer": 0,
+      "fact": "L'AFC Wimbledon a été tiré à l'extérieur chez Tottenham Hotspur et le match a été joué à Wembley le 7 janvier 2018, car le nouveau stade des Spurs n'était pas terminé."
+    },
+    {
+      "theme": "Épopées de coupe",
+      "level": 2,
+      "q": "Quel a été le résultat du match du premier tour de League Cup de l'AFC Wimbledon contre Milton Keynes Dons le 12 août 2014 ?",
+      "options": [
+        "Une victoire 3-0",
+        "Une défaite 3-1",
+        "Une victoire 2-1",
+        "Un nul 1-1"
+      ],
+      "answer": 1,
+      "fact": "Milton Keynes Dons a gagné 3-1 au Stadium MK au premier tour de la League Cup le 12 août 2014."
+    },
+    {
+      "theme": "Stade et supporters",
+      "level": 2,
+      "q": "Quelle est la capacité du stade Plough Lane de l'AFC Wimbledon ?",
+      "options": [
+        "15 000",
+        "20 000",
+        "9 215",
+        "4 850"
+      ],
+      "answer": 2,
+      "fact": "Plough Lane a ouvert en novembre 2020 avec une capacité initiale de 9 215 places et est conçu pour être agrandi à l'avenir."
+    },
+    {
+      "theme": "Stade et supporters",
+      "level": 2,
+      "q": "Quel club a acheté l'ancien terrain de Kingsmeadow de l'AFC Wimbledon ?",
+      "options": [
+        "Fulham",
+        "Queens Park Rangers",
+        "Crystal Palace",
+        "Chelsea"
+      ],
+      "answer": 3,
+      "fact": "Chelsea a acheté Kingsmeadow pour ses équipes de jeunes et féminines. La vente a aidé à financer le déménagement à Plough Lane."
+    },
+    {
+      "theme": "Records et origines",
+      "level": 3,
+      "q": "À quelle place l'AFC Wimbledon a-t-il terminé en Conference Premier en 2010-11 ?",
+      "options": [
+        "Ils ont terminé deuxièmes",
+        "Ils ont terminé 8es",
+        "Ils ont été champions",
+        "Ils ont terminé 12es"
+      ],
+      "answer": 0,
+      "fact": "L'AFC Wimbledon a terminé deuxième de la Conference Premier en 2010-11, se qualifiant pour les play-offs, et a obtenu la promotion au City of Manchester Stadium."
+    },
+    {
+      "theme": "Palmarès",
+      "level": 3,
+      "q": "En quelle année l'AFC Wimbledon a-t-il remporté le titre de Conference South ?",
+      "options": [
+        "2010-11",
+        "2008-09",
+        "2004-05",
+        "2007-08"
+      ],
+      "answer": 1,
+      "fact": "L'AFC Wimbledon a remporté la Conference South en 2008-09 et a été promu en Conference Premier en battant St Albans City 3-0 le 25 avril 2009."
+    },
+    {
+      "theme": "Palmarès",
+      "level": 3,
+      "q": "Quelle ligue l'AFC Wimbledon a-t-il remportée en 2004-05, sa troisième saison ?",
+      "options": [
+        "Conference South",
+        "Isthmian League Premier Division",
+        "Isthmian League First Division",
+        "Combined Counties League Premier Division"
+      ],
+      "answer": 2,
+      "fact": "L'AFC Wimbledon a remporté l'Isthmian League First Division en 2004-05 et a réalisé le doublé avec la Surrey Senior Cup."
+    },
+    {
+      "theme": "Stade et supporters",
+      "level": 3,
+      "q": "Où l'AFC Wimbledon a-t-il joué ses quatre premiers matches de championnat à domicile de la saison 2020-21 pendant la fin des travaux de Plough Lane ?",
+      "options": [
+        "Selhurst Park",
+        "Kingsmeadow",
+        "Craven Cottage",
+        "Loftus Road"
+      ],
+      "answer": 3,
+      "fact": "L'AFC Wimbledon a partagé Loftus Road avec les Queens Park Rangers pour quatre matches de championnat en 2020, tous joués à huis clos."
+    },
+    {
+      "theme": "Ère moderne",
+      "level": 3,
+      "q": "Qu'est-ce qui a provoqué le report de plusieurs matches de l'AFC Wimbledon au début de la saison 2024-25 ?",
+      "options": [
+        "Un gouffre sur la pelouse de Plough Lane",
+        "Une inondation de la River Wandle",
+        "Une pelouse gelée",
+        "Des dégâts d'orage sur une tribune"
+      ],
+      "answer": 0,
+      "fact": "Un gouffre est apparu sur la pelouse de Plough Lane en 2024, forçant le report de plusieurs matches de l'AFC Wimbledon."
+    },
+    {
+      "theme": "Ère moderne",
+      "level": 3,
+      "q": "Quel a été le score cumulé de l'AFC Wimbledon contre Notts County en demi-finale des play-offs de League Two 2025 ?",
+      "options": [
+        "4-2",
+        "2-0",
+        "3-1",
+        "1-0"
+      ],
+      "answer": 1,
+      "fact": "L'AFC Wimbledon a battu Notts County 1-0 à domicile et à l'extérieur pour remporter la demi-finale 2-0 au score cumulé."
+    },
+    {
+      "theme": "Ère moderne",
+      "level": 3,
+      "q": "Qui a marqué le but de l'AFC Wimbledon en finale des play-offs de League Two 2025 ?",
+      "options": [
+        "Josh Neufville",
+        "Ronan Curtis",
+        "Myles Hippolyte",
+        "Matty Stevens"
+      ],
+      "answer": 2,
+      "fact": "Myles Hippolyte a marqué dans le temps additionnel de la première mi-temps pour donner à l'AFC Wimbledon une victoire 1-0 contre Walsall à Wembley."
+    },
+    {
+      "theme": "Ère moderne",
+      "level": 3,
+      "q": "Quelle était l'affluence lors de la finale des play-offs de League Two 2025 remportée par l'AFC Wimbledon ?",
+      "options": [
+        "57 956",
+        "18 195",
+        "82 244",
+        "50 947"
+      ],
+      "answer": 3,
+      "fact": "50 947 spectateurs ont vu l'AFC Wimbledon battre Walsall 1-0 à Wembley le 26 mai 2025."
+    },
+    {
+      "theme": "Identité du club",
+      "level": 3,
+      "q": "Quel est le nom du stade de l'AFC Wimbledon dans le cadre de son accord de naming ?",
+      "options": [
+        "Cherry Red Records Stadium",
+        "Cherry Blossom Arena",
+        "Cherry Lane",
+        "Kingsmeadow Stadium"
+      ],
+      "answer": 0,
+      "fact": "Plough Lane est connu sous le nom de Cherry Red Records Stadium dans le cadre d'un accord de naming avec le label indépendant."
+    },
+    {
+      "theme": "Identité du club",
+      "level": 3,
+      "q": "Quel équipementier a commencé un partenariat de trois ans avec l'AFC Wimbledon à partir de la saison 2025-26 ?",
+      "options": [
+        "Umbro",
+        "Lotto",
+        "Nike",
+        "Puma"
+      ],
+      "answer": 1,
+      "fact": "La marque italienne Lotto a signé un contrat de trois ans en avril 2025 pour fabriquer les maillots de l'AFC Wimbledon à partir de 2025-26."
+    },
+    {
+      "theme": "Légendes",
+      "level": 3,
+      "q": "Qui a été le meilleur buteur de l'AFC Wimbledon en championnat lors de sa première saison de Football League, 2011-12, avec 18 buts ?",
+      "options": [
+        "Lyle Taylor",
+        "Sammy Moore",
+        "Jack Midson",
+        "Kevin Cooper"
+      ],
+      "answer": 2,
+      "fact": "Jack Midson a marqué 18 buts en championnat en 2011-12 et a été élu joueur de l'année du club."
+    },
+    {
+      "theme": "Ère moderne",
+      "level": 3,
+      "q": "Lors de quelle saison l'AFC Wimbledon a-t-il été relégué de League One après six ans dans la division ?",
+      "options": [
+        "2018-19",
+        "2020-21",
+        "2022-23",
+        "2021-22"
+      ],
+      "answer": 3,
+      "fact": "L'AFC Wimbledon a été relégué de League One en 2021-22, terminant 23e après une longue série sans victoire."
+    },
+    {
+      "theme": "Ère moderne",
+      "level": 3,
+      "q": "Lors de quelle saison l'AFC Wimbledon a-t-il terminé 19e de League One lors de sa première année de retour après la promotion de 2025 ?",
+      "options": [
+        "2025-26",
+        "2024-25",
+        "2023-24",
+        "2022-23"
+      ],
+      "answer": 0,
+      "fact": "L'AFC Wimbledon a terminé 19e de League One en 2025-26, sa première saison de retour en troisième division."
+    },
+    {
+      "theme": "Légendes",
+      "level": 3,
+      "q": "Qui était l'entraîneur de l'AFC Wimbledon lors de la saison de promotion 2015-16 ?",
+      "options": [
+        "Wally Downes",
+        "Neal Ardley",
+        "Terry Brown",
+        "Johnnie Jackson"
+      ],
+      "answer": 1,
+      "fact": "Neal Ardley était en poste quand l'AFC Wimbledon a battu Plymouth Argyle 2-0 en finale des play-offs de League Two 2016."
+    },
+    {
+      "theme": "Histoire du club",
+      "level": 3,
+      "q": "Une tentative de match truqué dévoilée en 2013 tournait autour d'une défaite 1-0 de l'AFC Wimbledon contre quel club ?",
+      "options": [
+        "Morecambe",
+        "Wycombe Wanderers",
+        "Dagenham & Redbridge",
+        "Fleetwood Town"
+      ],
+      "answer": 2,
+      "fact": "En 2013, un projet de match truqué autour de la défaite 1-0 de l'AFC Wimbledon contre Dagenham & Redbridge a été découvert et a entraîné des condamnations."
+    },
+    {
+      "theme": "Épopées de coupe",
+      "level": 2,
+      "q": "Jusqu'à quel stade de l'EFL Trophy l'AFC Wimbledon est-il allé en 2020-21, 2023-24 et 2025-26, son meilleur résultat ?",
+      "options": [
+        "Demi-finales",
+        "Finale",
+        "Troisième tour",
+        "Quarts de finale"
+      ],
+      "answer": 3,
+      "fact": "L'AFC Wimbledon a atteint les quarts de finale de l'EFL Trophy en 2020-21, 2023-24 et 2025-26, sa meilleure campagne dans la compétition."
+    },
+    {
+      "theme": "Histoire du club",
+      "level": 3,
+      "q": "Quel club l'AFC Wimbledon a-t-il battu 2-1 en finale des play-offs de l'Isthmian League Premier Division 2008 ?",
+      "options": [
+        "Staines Town",
+        "Hornchurch",
+        "Bromley",
+        "Hendon"
+      ],
+      "answer": 0,
+      "fact": "L'AFC Wimbledon a battu Staines Town 2-1 le 3 mai 2008 pour être promu en Conference South."
+    }
+  ]
+}

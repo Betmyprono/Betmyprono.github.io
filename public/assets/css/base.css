@@ -450,7 +450,7 @@ figure {
   display: none;
 }
 
-/* Language switch: the three flags (English, Español, Português), always visible in the top bar. */
+/* Language switch: the four flags (English, Español, Português, Français), always visible in the top bar. */
 .lang-switches {
   display: inline-flex;
   align-items: center;
@@ -533,6 +533,31 @@ figure {
   .lang-switch__flag {
     width: 22px;
     height: 15px;
+  }
+}
+
+@media (max-width: 420px) {
+  .topbar {
+    flex-wrap: wrap;
+    row-gap: 6px;
+  }
+
+  .lang-switches {
+    gap: 3px;
+    margin-left: auto;
+  }
+
+  .lang-switch {
+    padding: 4px;
+  }
+
+  .lang-switch__flag {
+    width: 20px;
+    height: 14px;
+  }
+
+  .brand__name {
+    font-size: 1.05rem;
   }
 }
 

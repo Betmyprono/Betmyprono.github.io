@@ -1,0 +1,694 @@
+{
+  "id": "middlesbrough",
+  "questions": [
+    {
+      "theme": "Stade et supporters",
+      "level": 1,
+      "q": "Quel stade est le terrain de Middlesbrough ?",
+      "options": [
+        "Riverside Stadium",
+        "Ayresome Park",
+        "Victoria Park",
+        "Brunton Park"
+      ],
+      "answer": 0,
+      "fact": "Middlesbrough joue au Riverside Stadium depuis 1995, après avoir quitté Ayresome Park de l'autre côté de la ville."
+    },
+    {
+      "theme": "Identité du club",
+      "level": 1,
+      "q": "Quel est le surnom principal de Middlesbrough ?",
+      "options": [
+        "The Magpies",
+        "Boro",
+        "The Tigers",
+        "The Canaries"
+      ],
+      "answer": 1,
+      "fact": "Boro est l'abréviation de Middlesbrough et sert de nom courant au club pour les supporters."
+    },
+    {
+      "theme": "Identité du club",
+      "level": 1,
+      "q": "Quelles sont les couleurs traditionnelles de Middlesbrough à domicile ?",
+      "options": [
+        "Bordeaux et bleu",
+        "Bleu et blanc",
+        "Rouge et blanc",
+        "Jaune et vert"
+      ],
+      "answer": 2,
+      "fact": "Middlesbrough est connu pour ses maillots rouges à liserés blancs, et l'écusson du club est un lion rouge."
+    },
+    {
+      "theme": "Records et origines",
+      "level": 1,
+      "q": "En quelle année Middlesbrough a-t-il été formé ?",
+      "options": [
+        "1866",
+        "1876",
+        "1886",
+        "1896"
+      ],
+      "answer": 1,
+      "fact": "Middlesbrough a été formé en 1876 par des membres du club de cricket de la ville et est passé professionnel en 1899."
+    },
+    {
+      "theme": "Identité du club",
+      "level": 1,
+      "q": "Quel fleuve traverse Middlesbrough ?",
+      "options": [
+        "La Tyne",
+        "La Wear",
+        "La Tees",
+        "L'Humber"
+      ],
+      "answer": 2,
+      "fact": "Middlesbrough se situe sur la rive sud de la Tees, et le Tees Transporter Bridge est un symbole de la ville."
+    },
+    {
+      "theme": "Stade et supporters",
+      "level": 1,
+      "q": "En quelle année Middlesbrough a-t-il emménagé au Riverside Stadium ?",
+      "options": [
+        "1985",
+        "1991",
+        "1995",
+        "2000"
+      ],
+      "answer": 2,
+      "fact": "Le Riverside Stadium a ouvert en août 1995, quand Boro a battu Chelsea 2-0 pour son premier match."
+    },
+    {
+      "theme": "Coupes et Europe",
+      "level": 1,
+      "q": "Quel grand trophée Middlesbrough a-t-il remporté en 2004 ?",
+      "options": [
+        "FA Cup",
+        "League Cup",
+        "Coupe de l'UEFA",
+        "Full Members Cup"
+      ],
+      "answer": 1,
+      "fact": "Middlesbrough a battu Bolton Wanderers 2-1 à Cardiff en février 2004 pour remporter la League Cup, son premier grand trophée."
+    },
+    {
+      "theme": "Coupes et Europe",
+      "level": 1,
+      "q": "Quel club espagnol a battu Middlesbrough en finale de la Coupe de l'UEFA 2006 ?",
+      "options": [
+        "Séville",
+        "Valence",
+        "Real Betis",
+        "Villarreal"
+      ],
+      "answer": 0,
+      "fact": "Séville a battu Middlesbrough 4-0 en finale de la Coupe de l'UEFA 2006 à Eindhoven."
+    },
+    {
+      "theme": "Légendes",
+      "level": 2,
+      "q": "Quel meneur de jeu brésilien a rejoint Middlesbrough en 1995 et est devenu un héros culte du Teesside ?",
+      "options": [
+        "Rivaldo",
+        "Romário",
+        "Juninho",
+        "Kaká"
+      ],
+      "answer": 2,
+      "fact": "Juninho Paulista est arrivé de São Paulo en 1995 et est revenu à deux autres reprises, devenant l'un des joueurs les plus populaires de Middlesbrough."
+    },
+    {
+      "theme": "Légendes",
+      "level": 2,
+      "q": "Quel attaquant italien a signé à Middlesbrough en 1996, un an après avoir remporté la Ligue des champions avec la Juventus ?",
+      "options": [
+        "Fabrizio Ravanelli",
+        "Gianluca Vialli",
+        "Roberto Baggio",
+        "Christian Vieri"
+      ],
+      "answer": 0,
+      "fact": "Fabrizio Ravanelli a inscrit un triplé pour son premier match de championnat contre Liverpool en août 1996, après son arrivée de la Juventus."
+    },
+    {
+      "theme": "Coupes et Europe",
+      "level": 2,
+      "q": "Qui était l'entraîneur de Middlesbrough lors de la victoire en League Cup 2004 ?",
+      "options": [
+        "Bryan Robson",
+        "Gareth Southgate",
+        "Aitor Karanka",
+        "Steve McClaren"
+      ],
+      "answer": 3,
+      "fact": "Steve McClaren a mené Middlesbrough à son premier grand trophée en 2004, deux ans avant de l'emmener en finale de la Coupe de l'UEFA."
+    },
+    {
+      "theme": "Records et origines",
+      "level": 2,
+      "q": "Qui est le meilleur buteur de tous les temps de Middlesbrough ?",
+      "options": [
+        "Brian Clough",
+        "George Camsell",
+        "Juninho",
+        "John Hickton"
+      ],
+      "answer": 1,
+      "fact": "George Camsell a marqué 345 buts en 453 matches pour Middlesbrough entre 1925 et 1939, dont 59 buts en championnat lors de la saison 1926-27."
+    },
+    {
+      "theme": "Légendes",
+      "level": 2,
+      "q": "Quel futur entraîneur vainqueur de la Coupe d'Europe des clubs champions a marqué plus de 200 buts pour Middlesbrough comme joueur ?",
+      "options": [
+        "Brian Clough",
+        "Don Revie",
+        "Bobby Robson",
+        "Alf Ramsey"
+      ],
+      "answer": 0,
+      "fact": "Brian Clough, né à Middlesbrough, a marqué 204 buts en 222 matches pour Boro avant de rejoindre Sunderland en 1961, et a ensuite remporté deux Coupes d'Europe des clubs champions avec Nottingham Forest."
+    },
+    {
+      "theme": "Coupes et Europe",
+      "level": 2,
+      "q": "Quel club roumain Middlesbrough a-t-il battu en demi-finale de la Coupe de l'UEFA 2006 ?",
+      "options": [
+        "Rapid Bucarest",
+        "Dinamo Bucarest",
+        "Universitatea Craiova",
+        "Steaua Bucarest"
+      ],
+      "answer": 3,
+      "fact": "Middlesbrough a battu le Steaua Bucarest 4-3 sur l'ensemble des deux matches en demi-finale 2006, gagnant 4-2 le match retour au Riverside Stadium après avoir perdu 1-0 à l'aller."
+    },
+    {
+      "theme": "Coupes et Europe",
+      "level": 2,
+      "q": "Qui était le capitaine de Middlesbrough lors de la victoire en finale de la League Cup 2004 ?",
+      "options": [
+        "Paul Ince",
+        "Gareth Southgate",
+        "Nigel Pearson",
+        "Ugo Ehiogu"
+      ],
+      "answer": 1,
+      "fact": "Gareth Southgate était le capitaine de Middlesbrough en finale 2004 et a ensuite entraîné le club et l'équipe nationale d'Angleterre."
+    },
+    {
+      "theme": "Ère moderne",
+      "level": 2,
+      "q": "Quel joueur formé à Middlesbrough a été international anglais après avoir rejoint Liverpool en 2009 ?",
+      "options": [
+        "Adam Johnson",
+        "Lee Cattermole",
+        "Stewart Downing",
+        "David Wheater"
+      ],
+      "answer": 2,
+      "fact": "Stewart Downing est sorti du centre de formation de Middlesbrough et a rejoint Liverpool en 2009 après plus de 150 matches pour son club natal."
+    },
+    {
+      "theme": "Records et origines",
+      "level": 3,
+      "q": "Quel club Middlesbrough a-t-il battu en finale des play-offs de Second Division 1988 ?",
+      "options": [
+        "Leeds United",
+        "Newcastle United",
+        "Sunderland",
+        "Chelsea"
+      ],
+      "answer": 3,
+      "fact": "Boro a gagné 2-1 sur l'ensemble des deux matches sous Bruce Rioch, s'imposant 2-0 à l'aller à Ayresome Park et perdant 1-0 à Stamford Bridge, ce qui a relégué Chelsea."
+    },
+    {
+      "theme": "Coupes et Europe",
+      "level": 3,
+      "q": "Quel club a battu Middlesbrough lors du match à rejouer de la finale de la League Cup 1997 ?",
+      "options": [
+        "Chelsea",
+        "Liverpool",
+        "Aston Villa",
+        "Leicester City"
+      ],
+      "answer": 3,
+      "fact": "La première finale à Wembley s'est terminée 1-1 après prolongation, et Leicester City a remporté le match à rejouer 1-0 à Hillsborough."
+    },
+    {
+      "theme": "Coupes et Europe",
+      "level": 3,
+      "q": "Qui était l'entraîneur de Middlesbrough lorsqu'il a atteint la finale de la FA Cup 1997 ?",
+      "options": [
+        "Ron Atkinson",
+        "Steve McClaren",
+        "Jack Charlton",
+        "Bryan Robson"
+      ],
+      "answer": 3,
+      "fact": "Bryan Robson, entraîneur-joueur, a mené Boro en finale de la FA Cup 1997, perdue 2-0 contre Chelsea, et le club a aussi perdu la finale de la League Cup cette saison-là."
+    },
+    {
+      "theme": "Légendes",
+      "level": 3,
+      "q": "Quel milieu brésilien a rejoint Middlesbrough en 1996 et a ensuite joué pour la Juventus et le Real Madrid ?",
+      "options": [
+        "Gilberto Silva",
+        "Juninho Pernambucano",
+        "Denílson",
+        "Emerson"
+      ],
+      "answer": 3,
+      "fact": "Emerson a signé en provenance de Porto en 1996 dans le contingent étranger de Bryan Robson et a ensuite joué pour la Juventus et le Real Madrid."
+    },
+    {
+      "theme": "Records et origines",
+      "level": 3,
+      "q": "Quel attaquant Middlesbrough a-t-il recruté à Sunderland en 1905 pour 1 000 livres, le premier transfert à quatre chiffres du football ?",
+      "options": [
+        "Alf Common",
+        "Billy Meredith",
+        "Steve Bloomer",
+        "Charlie Roberts"
+      ],
+      "answer": 0,
+      "fact": "Les 1 000 livres versées pour l'attaquant anglais Alf Common en 1905 constituent le premier transfert à quatre chiffres du football anglais."
+    },
+    {
+      "theme": "Ère moderne",
+      "level": 3,
+      "q": "Quel entraîneur a fait sortir Middlesbrough de la Third Division en 1987 puis l'a mené en First Division un an plus tard ?",
+      "options": [
+        "Bruce Rioch",
+        "Jack Charlton",
+        "Bryan Robson",
+        "Lennie Lawrence"
+      ],
+      "answer": 0,
+      "fact": "Bruce Rioch a pris les rênes en 1986 après la crise de liquidation du club et a mené Boro à deux montées consécutives en 1986-87 et 1987-88."
+    },
+    {
+      "theme": "Records et origines",
+      "level": 3,
+      "q": "Quel titre Middlesbrough a-t-il remporté en 1994-95 pour revenir en Premier League ?",
+      "options": [
+        "FA Cup",
+        "Football League First Division",
+        "League Cup",
+        "Full Members Cup"
+      ],
+      "answer": 1,
+      "fact": "Le Middlesbrough de Bryan Robson a remporté le titre de deuxième division, la Division One, en 1994-95, puis a emménagé au Riverside Stadium pour son retour en Premier League."
+    },
+    {
+      "theme": "Stade et supporters",
+      "level": 3,
+      "q": "Quel attaquant norvégien a marqué le deuxième but de Middlesbrough lors de son premier match au Riverside Stadium ?",
+      "options": [
+        "Ole Gunnar Solskjær",
+        "Tore André Flo",
+        "Jan Åge Fjørtoft",
+        "John Carew"
+      ],
+      "answer": 2,
+      "fact": "Jan Åge Fjørtoft a marqué le deuxième but de Boro lors de la victoire 2-0 contre Chelsea le 26 août 1995, après Craig Hignett."
+    },
+    {
+      "theme": "Identité du club",
+      "level": 1,
+      "q": "Quel animal apparaît sur l'écusson de Middlesbrough ?",
+      "options": [
+        "Un lion",
+        "Un renard",
+        "Un tigre",
+        "Un canari"
+      ],
+      "answer": 0,
+      "fact": "L'écusson de Middlesbrough représente un lion rouge, issu des armoiries de la ville. Le lion est un symbole du Teesside."
+    },
+    {
+      "theme": "Ère moderne",
+      "level": 1,
+      "q": "Quel entraîneur de Middlesbrough a ensuite dirigé l'Angleterre ?",
+      "options": [
+        "Bryan Robson",
+        "Jack Charlton",
+        "Bruce Rioch",
+        "Steve McClaren"
+      ],
+      "answer": 3,
+      "fact": "Steve McClaren a entraîné Middlesbrough de 2001 à 2006, puis est devenu sélectionneur de l'Angleterre en août 2006. Il est revenu à Boro comme entraîneur principal en 2019."
+    },
+    {
+      "theme": "Coupes et Europe",
+      "level": 1,
+      "q": "Quel gardien australien gardait les buts de Middlesbrough en finale de la Coupe de l'UEFA 2006 ?",
+      "options": [
+        "Brad Jones",
+        "Mark Schwarzer",
+        "Mark Bosnich",
+        "Shay Given"
+      ],
+      "answer": 1,
+      "fact": "Mark Schwarzer a joué pour Middlesbrough de 1997 à 2008 et gardait les buts en finale de la Coupe de l'UEFA 2006. Il a ensuite remporté la Premier League avec Leicester City."
+    },
+    {
+      "theme": "Légendes",
+      "level": 1,
+      "q": "Quel ancien entraîneur de Middlesbrough faisait partie du groupe anglais champion du monde 1966 ?",
+      "options": [
+        "Jack Charlton",
+        "Brian Clough",
+        "Steve McClaren",
+        "Bryan Robson"
+      ],
+      "answer": 0,
+      "fact": "Jack Charlton faisait partie du groupe anglais de 1966 et a ensuite entraîné Middlesbrough de 1973 à 1977. Il a remporté le titre de Second Division avec Boro en 1973-74."
+    },
+    {
+      "theme": "Ère moderne",
+      "level": 1,
+      "q": "Quel attaquant Middlesbrough a-t-il recruté à Chelsea en 2004 ?",
+      "options": [
+        "Eidur Gudjohnsen",
+        "Hernán Crespo",
+        "Jimmy Floyd Hasselbaink",
+        "Mateja Kežman"
+      ],
+      "answer": 2,
+      "fact": "Jimmy Floyd Hasselbaink a rejoint Middlesbrough en provenance de Chelsea en juillet 2004. Il a été le meilleur buteur du club lors de la saison 2004-05."
+    },
+    {
+      "theme": "Coupes et Europe",
+      "level": 1,
+      "q": "Quel ailier néerlandais a rejoint Middlesbrough en provenance de Chelsea en 2003 ?",
+      "options": [
+        "Boudewijn Zenden",
+        "Arjen Robben",
+        "Marc Overmars",
+        "Dennis Bergkamp"
+      ],
+      "answer": 0,
+      "fact": "Boudewijn Zenden a rejoint Middlesbrough en provenance de Chelsea en 2003, d'abord en prêt puis définitivement. Il a marqué lors de la victoire en finale de la League Cup 2004."
+    },
+    {
+      "theme": "Ère moderne",
+      "level": 1,
+      "q": "Quel joueur formé à Middlesbrough faisait partie du groupe anglais de la Coupe du monde 2006 ?",
+      "options": [
+        "Adam Johnson",
+        "Lee Cattermole",
+        "David Wheater",
+        "Stewart Downing"
+      ],
+      "answer": 3,
+      "fact": "Stewart Downing est sorti du centre de formation de Middlesbrough et a joué pour l'Angleterre à la Coupe du monde 2006. Il a rejoint Liverpool en 2009."
+    },
+    {
+      "theme": "Coupes et Europe",
+      "level": 2,
+      "q": "Quels deux joueurs de Middlesbrough ont marqué lors de la victoire en finale de la League Cup 2004 contre Bolton ?",
+      "options": [
+        "Jimmy Floyd Hasselbaink et Juninho",
+        "Joseph-Désiré Job et Boudewijn Zenden",
+        "Fabrizio Ravanelli et Juninho",
+        "Stewart Downing et George Boateng"
+      ],
+      "answer": 1,
+      "fact": "Middlesbrough a battu Bolton Wanderers 2-1 en finale 2004 à Cardiff, avec des buts de Joseph-Désiré Job et Boudewijn Zenden."
+    },
+    {
+      "theme": "Légendes",
+      "level": 2,
+      "q": "Quel attaquant croate a rejoint Middlesbrough en provenance de la Lazio en 2000 ?",
+      "options": [
+        "Davor Šuker",
+        "Alen Bokšić",
+        "Mario Mandžukić",
+        "Goran Vlaović"
+      ],
+      "answer": 1,
+      "fact": "Alen Bokšić a rejoint Middlesbrough en provenance de la Lazio en août 2000. Il a marqué 22 buts lors de sa première saison, dont un triplé contre Aston Villa."
+    },
+    {
+      "theme": "Légendes",
+      "level": 2,
+      "q": "Quel milieu espagnol a rejoint Middlesbrough en prêt depuis la Lazio en 2004 ?",
+      "options": [
+        "Gaizka Mendieta",
+        "Luis Figo",
+        "Gaizka Laraín",
+        "Javier Manjarín"
+      ],
+      "answer": 0,
+      "fact": "Gaizka Mendieta a rejoint Middlesbrough en prêt depuis la Lazio en 2004 puis s'est engagé définitivement. Il faisait partie des équipes finalistes de la League Cup 2004 et de la Coupe de l'UEFA 2006."
+    },
+    {
+      "theme": "Légendes",
+      "level": 2,
+      "q": "Quel attaquant nigérian Middlesbrough a-t-il recruté à Portsmouth en 2005 ?",
+      "options": [
+        "Nwankwo Kanu",
+        "Obafemi Martins",
+        "Victor Anichebe",
+        "Yakubu"
+      ],
+      "answer": 3,
+      "fact": "Aiyegbeni Yakubu a rejoint Middlesbrough en provenance de Portsmouth en 2005 pour 7,5 millions de livres. Il a marqué 16 buts lors de la saison 2005-06."
+    },
+    {
+      "theme": "Records et origines",
+      "level": 2,
+      "q": "Quel club a été relégué de Premier League en 1996-97 après avoir atteint les deux finales de coupe ?",
+      "options": [
+        "Sunderland",
+        "Nottingham Forest",
+        "Middlesbrough",
+        "Coventry City"
+      ],
+      "answer": 2,
+      "fact": "Middlesbrough a atteint les finales de la FA Cup et de la League Cup en 1996-97 mais a terminé 19e et a été relégué. Un retrait de trois points pour un match non disputé lui a coûté cher."
+    },
+    {
+      "theme": "Records et origines",
+      "level": 2,
+      "q": "Pourquoi Middlesbrough a-t-il été pénalisé de trois points lors de la saison de Premier League 1996-97 ?",
+      "options": [
+        "Le club a aligné un joueur non qualifié",
+        "Son stade ne respectait pas les règles de sécurité",
+        "Le club a échoué à un contrôle du fair-play financier",
+        "Le club n'a pas disputé un match contre Blackburn Rovers"
+      ],
+      "answer": 3,
+      "fact": "Middlesbrough ne s'est pas présenté à un match de championnat à Blackburn en décembre 1996 à cause de maladies et de blessures dans l'effectif. La Premier League a retiré trois points au club et l'a condamné à une amende."
+    },
+    {
+      "theme": "Légendes",
+      "level": 2,
+      "q": "Quel attaquant italien a été le meilleur buteur de Middlesbrough en 1996-97, sa première saison en Premier League ?",
+      "options": [
+        "Fabrizio Ravanelli",
+        "Massimo Maccarone",
+        "Paolo Di Canio",
+        "Gianfranco Zola"
+      ],
+      "answer": 0,
+      "fact": "Fabrizio Ravanelli a marqué 31 buts toutes compétitions confondues en 1996-97 après son arrivée de la Juventus. Il avait inscrit un triplé pour son premier match de championnat contre Liverpool."
+    },
+    {
+      "theme": "Records et origines",
+      "level": 2,
+      "q": "Lors de quelle saison Middlesbrough a-t-il joué en Premier League pour la première fois ?",
+      "options": [
+        "1994-95",
+        "1992-93",
+        "1987-88",
+        "1995-96"
+      ],
+      "answer": 1,
+      "fact": "Middlesbrough a été membre fondateur de la Premier League en 1992-93 après avoir remporté la Second Division en 1991-92. Le club a été relégué à la fin de cette première saison."
+    },
+    {
+      "theme": "Ère moderne",
+      "level": 2,
+      "q": "Quel entraîneur a mené Middlesbrough à la montée en Premier League en 2016 ?",
+      "options": [
+        "Tony Mowbray",
+        "Michael Carrick",
+        "Gordon Strachan",
+        "Aitor Karanka"
+      ],
+      "answer": 3,
+      "fact": "Aitor Karanka, ancien adjoint de José Mourinho au Real Madrid, a mené Middlesbrough à la deuxième place de Championship en 2015-16."
+    },
+    {
+      "theme": "Ère moderne",
+      "level": 2,
+      "q": "Quel club a battu Middlesbrough en finale des play-offs de Championship 2015 ?",
+      "options": [
+        "Norwich City",
+        "Watford",
+        "Brentford",
+        "Ipswich Town"
+      ],
+      "answer": 0,
+      "fact": "Norwich City a battu Middlesbrough 2-0 à Wembley en finale des play-offs de Championship 2015. Boro est monté automatiquement un an plus tard."
+    },
+    {
+      "theme": "Ère moderne",
+      "level": 2,
+      "q": "Quel attaquant a été élu joueur de la saison de Championship en 2022-23 après 28 buts en championnat pour Middlesbrough ?",
+      "options": [
+        "Cameron Archer",
+        "Marcus Forss",
+        "Chuba Akpom",
+        "Matt Crooks"
+      ],
+      "answer": 2,
+      "fact": "Chuba Akpom a marqué 28 buts en Championship lors de la saison 2022-23 et a été élu joueur de la saison. Middlesbrough a atteint les play-offs mais s'est incliné contre Coventry City."
+    },
+    {
+      "theme": "Ère moderne",
+      "level": 2,
+      "q": "Quel entraîneur a mené Middlesbrough en demi-finale de la League Cup 2023-24 ?",
+      "options": [
+        "Chris Wilder",
+        "Michael Carrick",
+        "Neil Warnock",
+        "Jonathan Woodgate"
+      ],
+      "answer": 1,
+      "fact": "Michael Carrick a pris les rênes en octobre 2022 et a mené Middlesbrough en demi-finale de la League Cup 2023-24, perdue 6-2 sur l'ensemble des deux matches contre Chelsea."
+    },
+    {
+      "theme": "Records et origines",
+      "level": 3,
+      "q": "À quel club Middlesbrough a-t-il vendu Adam Johnson en 2010 ?",
+      "options": [
+        "Manchester City",
+        "Sunderland",
+        "Aston Villa",
+        "Everton"
+      ],
+      "answer": 0,
+      "fact": "Adam Johnson a rejoint Manchester City en provenance de Middlesbrough en janvier 2010 pour environ 7 millions de livres. Il était sorti du centre de formation de Boro."
+    },
+    {
+      "theme": "Records et origines",
+      "level": 3,
+      "q": "À quel club Middlesbrough a-t-il vendu Ben Gibson en 2018 ?",
+      "options": [
+        "Norwich City",
+        "Aston Villa",
+        "Bournemouth",
+        "Burnley"
+      ],
+      "answer": 3,
+      "fact": "Ben Gibson a rejoint Burnley en provenance de Middlesbrough en août 2018 pour environ 15 millions de livres, un record de vente pour le club. Il était sorti du centre de formation de Boro."
+    },
+    {
+      "theme": "Légendes",
+      "level": 3,
+      "q": "À quel club Middlesbrough a-t-il acheté Nigel Pearson en 1994 ?",
+      "options": [
+        "Derby County",
+        "Leicester City",
+        "Sheffield Wednesday",
+        "Shrewsbury Town"
+      ],
+      "answer": 2,
+      "fact": "Nigel Pearson a rejoint Middlesbrough en provenance de Sheffield Wednesday en 1994. Il a été capitaine de Boro lors du titre de First Division en 1994-95 et a ensuite entraîné Leicester City."
+    },
+    {
+      "theme": "Légendes",
+      "level": 3,
+      "q": "À quel club Middlesbrough a-t-il acheté Massimo Maccarone en 2002 ?",
+      "options": [
+        "Lazio",
+        "Empoli",
+        "Sienne",
+        "Parme"
+      ],
+      "answer": 1,
+      "fact": "Massimo Maccarone a rejoint Middlesbrough en provenance d'Empoli en 2002 pour 8,15 millions de livres, un record du club. Il est devenu un héros de Boro grâce à ses buts tardifs lors du parcours en Coupe de l'UEFA 2006."
+    },
+    {
+      "theme": "Coupes et Europe",
+      "level": 3,
+      "q": "Quelle place en Premier League en 2004-05 a valu à Middlesbrough une qualification en Coupe de l'UEFA ?",
+      "options": [
+        "Cinquième",
+        "Sixième",
+        "Huitième",
+        "Septième"
+      ],
+      "answer": 3,
+      "fact": "Middlesbrough a terminé septième de Premier League en 2004-05 sous Steve McClaren. Cela lui a valu une place en Coupe de l'UEFA la saison suivante."
+    },
+    {
+      "theme": "Légendes",
+      "level": 3,
+      "q": "À quel club Middlesbrough a-t-il acheté Ugo Ehiogu en 2000 ?",
+      "options": [
+        "Aston Villa",
+        "Chelsea",
+        "Derby County",
+        "West Bromwich Albion"
+      ],
+      "answer": 0,
+      "fact": "Ugo Ehiogu a rejoint Middlesbrough en provenance d'Aston Villa en décembre 2000 pour 8 millions de livres, alors un record britannique pour un défenseur."
+    },
+    {
+      "theme": "Légendes",
+      "level": 3,
+      "q": "À quel club Middlesbrough a-t-il acheté Gareth Southgate en 2001 ?",
+      "options": [
+        "Crystal Palace",
+        "Chelsea",
+        "Aston Villa",
+        "Tottenham Hotspur"
+      ],
+      "answer": 2,
+      "fact": "Gareth Southgate a rejoint Middlesbrough en provenance d'Aston Villa en juillet 2001 pour 6,5 millions de livres. Il a été capitaine du club puis est devenu son entraîneur."
+    },
+    {
+      "theme": "Légendes",
+      "level": 3,
+      "q": "À quel club Middlesbrough a-t-il acheté Paul Ince en 1999 ?",
+      "options": [
+        "Inter Milan",
+        "Liverpool",
+        "Manchester United",
+        "Wolverhampton Wanderers"
+      ],
+      "answer": 1,
+      "fact": "Paul Ince a rejoint Middlesbrough en provenance de Liverpool en juillet 1999. Il est ensuite devenu entraîneur-joueur à Swindon Town, Macclesfield, MK Dons et Blackburn Rovers."
+    },
+    {
+      "theme": "Records et origines",
+      "level": 3,
+      "q": "À quel club Middlesbrough a-t-il vendu Gary Pallister en 1989 ?",
+      "options": [
+        "Aston Villa",
+        "Liverpool",
+        "Manchester United",
+        "Leeds United"
+      ],
+      "answer": 2,
+      "fact": "Gary Pallister a rejoint Manchester United en provenance de Middlesbrough en 1989 pour 2,3 millions de livres. Il a ensuite remporté quatre titres de Premier League à Old Trafford."
+    },
+    {
+      "theme": "Âge d'or",
+      "level": 3,
+      "q": "Quel entraîneur a mené Middlesbrough à la montée en tant que champion de Second Division en 1973-74 ?",
+      "options": [
+        "Stan Anderson",
+        "Raich Carter",
+        "Malcolm Allison",
+        "Jack Charlton"
+      ],
+      "answer": 3,
+      "fact": "Jack Charlton a pris les rênes en 1973 et a remporté le titre de Second Division en 1973-74. Boro a ensuite terminé septième de First Division pour sa première saison de retour dans l'élite."
+    }
+  ]
+}

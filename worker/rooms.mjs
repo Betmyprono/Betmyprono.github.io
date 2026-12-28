@@ -365,7 +365,7 @@ export async function handleRoomRequest({ method, pathname, searchParams, body, 
     if (action === "create") {
       const quizId = String((body && body.quizId) || "").trim();
       const formulaId = String((body && body.formulaId) || "warmup");
-      const lang = body && body.lang === "pt" ? "pt" : body && body.lang === "es" ? "es" : "en";
+      const lang = body && body.lang === "fr" ? "fr" : body && body.lang === "pt" ? "pt" : body && body.lang === "es" ? "es" : "en";
       if (!/^[a-z0-9-]+$/.test(quizId)) return fail(400, "Unknown quiz.");
       let bank;
       try {

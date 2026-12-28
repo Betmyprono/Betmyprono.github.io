@@ -1,0 +1,694 @@
+{
+  "id": "liverpool",
+  "questions": [
+    {
+      "theme": "Fondation et origines",
+      "level": 1,
+      "q": "En quelle année le Liverpool FC a-t-il été officiellement fondé ?",
+      "options": [
+        "1892",
+        "1886",
+        "1889",
+        "1901"
+      ],
+      "answer": 0,
+      "fact": "Le Liverpool FC a été officiellement créé le 3 juin 1892, quand le Board of Trade a approuvé la fondation du club par John Houlding."
+    },
+    {
+      "theme": "Anfield",
+      "level": 1,
+      "q": "Quel est le nom du stade historique de Liverpool ?",
+      "options": [
+        "Goodison Park",
+        "Anfield",
+        "Old Trafford",
+        "Etihad Stadium"
+      ],
+      "answer": 1,
+      "fact": "Liverpool joue à Anfield depuis la fondation du club en 1892, après le départ d'Everton du stade."
+    },
+    {
+      "theme": "Anfield",
+      "level": 1,
+      "q": "Dans quelle ville anglaise se situe Anfield ?",
+      "options": [
+        "Manchester",
+        "Londres",
+        "Liverpool",
+        "Birmingham"
+      ],
+      "answer": 2,
+      "fact": "Anfield se trouve dans le quartier d'Anfield à Liverpool, dans le nord-ouest de l'Angleterre."
+    },
+    {
+      "theme": "Couleurs et hymne",
+      "level": 1,
+      "q": "Quel surnom donne-t-on aux joueurs de Liverpool à cause de la couleur de leur maillot ?",
+      "options": [
+        "The Blues",
+        "The Gunners",
+        "The Red Devils",
+        "The Reds"
+      ],
+      "answer": 3,
+      "fact": "Liverpool est surnommé « The Reds », en référence au rouge de son maillot et de ses couleurs."
+    },
+    {
+      "theme": "Couleurs et hymne",
+      "level": 1,
+      "q": "Quel hymne, joué avant chaque match à Anfield, est devenu le symbole des supporters des Reds ?",
+      "options": [
+        "You'll Never Walk Alone",
+        "Blue Moon",
+        "Hey Jude",
+        "Abide With Me"
+      ],
+      "answer": 0,
+      "fact": "La version de Gerry and the Pacemakers a atteint la première place des charts britanniques en octobre 1963 et est devenue l'hymne du Kop."
+    },
+    {
+      "theme": "Palmarès",
+      "level": 1,
+      "q": "Combien de titres de champion d'Angleterre Liverpool avait-il remportés après son sacre de 2025 ?",
+      "options": [
+        "18",
+        "20",
+        "19",
+        "21"
+      ],
+      "answer": 1,
+      "fact": "Avec le titre de Premier League 2024-25, Liverpool a atteint 20 championnats d'Angleterre et égalé Manchester United."
+    },
+    {
+      "theme": "Europe et finales",
+      "level": 1,
+      "q": "Combien de Coupes d'Europe / Ligues des champions Liverpool a-t-il remportées ?",
+      "options": [
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "answer": 2,
+      "fact": "Liverpool a remporté la Coupe d'Europe en 1977, 1978, 1981, 1984, 2005 et 2019, un record pour un club anglais."
+    },
+    {
+      "theme": "Europe et finales",
+      "level": 1,
+      "q": "En quelle année Liverpool a-t-il remporté la Ligue des champions en battant Tottenham 2-0 à Madrid ?",
+      "options": [
+        "2018",
+        "2020",
+        "2005",
+        "2019"
+      ],
+      "answer": 3,
+      "fact": "Le 1er juin 2019, au Metropolitano Stadium de Madrid, Liverpool a battu Tottenham 2-0 grâce à Mohamed Salah et Divock Origi."
+    },
+    {
+      "theme": "Entraîneurs",
+      "level": 1,
+      "q": "Quel entraîneur écossais est arrivé à Liverpool en décembre 1959 et a bâti l'équipe des années 1960 et 1970 ?",
+      "options": [
+        "Bill Shankly",
+        "Bob Paisley",
+        "Joe Fagan",
+        "Kenny Dalglish"
+      ],
+      "answer": 0,
+      "fact": "Bill Shankly a été nommé le 1er décembre 1959. Il a dirigé 784 matchs et remporté trois titres de champion, deux FA Cups et une Coupe UEFA."
+    },
+    {
+      "theme": "Entraîneurs",
+      "level": 1,
+      "q": "Quel entraîneur a remporté la Ligue des champions 2019 et le titre de Premier League 2020 avec Liverpool ?",
+      "options": [
+        "Arne Slot",
+        "Jürgen Klopp",
+        "Rafael Benítez",
+        "Brendan Rodgers"
+      ],
+      "answer": 1,
+      "fact": "Jürgen Klopp, en poste d'octobre 2015 à 2024, a offert à Liverpool la Ligue des champions 2019, la Coupe du monde des clubs 2019 et le titre de champion 2020."
+    },
+    {
+      "theme": "Saison 2024-25",
+      "level": 1,
+      "q": "Lors de quelle saison Liverpool a-t-il remporté son 20e titre de champion d'Angleterre ?",
+      "options": [
+        "2019-20",
+        "2023-24",
+        "2024-25",
+        "2025-26"
+      ],
+      "answer": 2,
+      "fact": "Pour sa première saison à la tête des Reds, Arne Slot a mené Liverpool au titre de Premier League 2024-25."
+    },
+    {
+      "theme": "Saison 2024-25",
+      "level": 1,
+      "q": "Contre quel club Liverpool a-t-il validé son titre 2024-25 par une victoire 5-1 à Anfield le 27 avril 2025 ?",
+      "options": [
+        "Manchester United",
+        "Arsenal",
+        "Chelsea",
+        "Tottenham Hotspur"
+      ],
+      "answer": 3,
+      "fact": "Le 27 avril 2025, Liverpool a écrasé Tottenham 5-1 à Anfield pour s'assurer le titre avec quatre matchs à jouer."
+    },
+    {
+      "theme": "Saison 2025-26",
+      "level": 1,
+      "q": "À quelle place Liverpool a-t-il terminé en Premier League 2025-26 ?",
+      "options": [
+        "5e",
+        "2e",
+        "3e",
+        "6e"
+      ],
+      "answer": 0,
+      "fact": "Liverpool a terminé 5e de la Premier League 2025-26 avec 60 points et s'est qualifié pour la Ligue des champions 2026-27."
+    },
+    {
+      "theme": "Saison 2026-27",
+      "level": 1,
+      "q": "Quel entraîneur est à la tête de Liverpool depuis le 4 juin 2026 ?",
+      "options": [
+        "Arne Slot",
+        "Andoni Iraola",
+        "Xabi Alonso",
+        "Rafael Benítez"
+      ],
+      "answer": 1,
+      "fact": "Andoni Iraola, ancien entraîneur de Bournemouth, a été nommé le 4 juin 2026 pour deux saisons en remplacement d'Arne Slot."
+    },
+    {
+      "theme": "Transferts",
+      "level": 1,
+      "q": "À quel club Liverpool a-t-il acheté l'attaquant suédois Alexander Isak à l'été 2025 ?",
+      "options": [
+        "Arsenal",
+        "Chelsea",
+        "Newcastle United",
+        "Brighton"
+      ],
+      "answer": 2,
+      "fact": "Liverpool a recruté Alexander Isak en provenance de Newcastle United le 1er septembre 2025 pour 125 millions de livres, un record britannique à l'époque."
+    },
+    {
+      "theme": "Fondation et origines",
+      "level": 2,
+      "q": "De quel club Liverpool est-il né après la scission d'Anfield en 1892 ?",
+      "options": [
+        "Manchester United",
+        "Preston North End",
+        "Blackburn Rovers",
+        "Everton"
+      ],
+      "answer": 3,
+      "fact": "Le 15 mars 1892, Everton a quitté Anfield après un différend avec le propriétaire du terrain John Houlding, qui a ensuite fondé Liverpool."
+    },
+    {
+      "theme": "Fondation et origines",
+      "level": 2,
+      "q": "Quel était le score du premier match officiel de Liverpool, gagné contre Higher Walton en septembre 1892 ?",
+      "options": [
+        "8-0",
+        "3-0",
+        "5-1",
+        "7-2"
+      ],
+      "answer": 0,
+      "fact": "Lors de leur premier match de Lancashire League en septembre 1892, Liverpool a écrasé Higher Walton 8-0."
+    },
+    {
+      "theme": "Anfield",
+      "level": 2,
+      "q": "Quel est le nom de la tribune la plus célèbre d'Anfield, inspirée d'une colline de la guerre des Boers ?",
+      "options": [
+        "The Stretford End",
+        "The Spion Kop",
+        "The Holte End",
+        "The Shed End"
+      ],
+      "answer": 1,
+      "fact": "En 1906, la grande terrasse d'Anfield a été baptisée Spion Kop d'après une colline d'Afrique du Sud ; ses occupants sont devenus les Kopites."
+    },
+    {
+      "theme": "Couleurs et hymne",
+      "level": 2,
+      "q": "Contre quelle équipe Liverpool a-t-il porté pour la première fois son maillot entièrement rouge, en novembre 1964 ?",
+      "options": [
+        "Inter Milan",
+        "Real Madrid",
+        "Anderlecht",
+        "Cologne"
+      ],
+      "answer": 2,
+      "fact": "En novembre 1964, pour un match à domicile de Coupe d'Europe contre Anderlecht, Bill Shankly a fait porter à ses joueurs un maillot entièrement rouge."
+    },
+    {
+      "theme": "Palmarès",
+      "level": 2,
+      "q": "Combien de FA Cups Liverpool a-t-il remportées ?",
+      "options": [
+        "6",
+        "7",
+        "9",
+        "8"
+      ],
+      "answer": 3,
+      "fact": "Liverpool a remporté 8 FA Cups, en 1965, 1974, 1986, 1989, 1992, 2001, 2006 et 2022."
+    },
+    {
+      "theme": "Palmarès",
+      "level": 2,
+      "q": "Combien de League Cups / EFL Cups Liverpool a-t-il remportées, un record anglais ?",
+      "options": [
+        "10",
+        "8",
+        "9",
+        "11"
+      ],
+      "answer": 0,
+      "fact": "Liverpool est le club le plus titré de la League Cup avec 10 victoires, la dernière contre Chelsea en 2024 (1-0 après prolongation)."
+    },
+    {
+      "theme": "Europe et finales",
+      "level": 2,
+      "q": "En quelle année Liverpool a-t-il remporté la Ligue des champions contre l'AC Milan après avoir été mené 3-0 à la mi-temps ?",
+      "options": [
+        "2004",
+        "2005",
+        "2006",
+        "2007"
+      ],
+      "answer": 1,
+      "fact": "Le 25 mai 2005 à Istanbul, Liverpool est revenu de 0-3 à 3-3 puis a gagné 3-2 aux tirs au but contre l'AC Milan."
+    },
+    {
+      "theme": "Légendes des Reds",
+      "level": 2,
+      "q": "Quel joueur est le meilleur buteur de tous les temps de Liverpool avec 346 buts ?",
+      "options": [
+        "Roger Hunt",
+        "Mohamed Salah",
+        "Ian Rush",
+        "Steven Gerrard"
+      ],
+      "answer": 2,
+      "fact": "Ian Rush a marqué 346 buts en 660 matchs pour Liverpool entre 1980 et 1996, dont 39 en FA Cup et 48 en League Cup."
+    },
+    {
+      "theme": "Légendes des Reds",
+      "level": 2,
+      "q": "Quel capitaine légendaire de Liverpool a lancé la remontée d'Istanbul en marquant le premier but des Reds en finale 2005 ?",
+      "options": [
+        "Jamie Carragher",
+        "Xabi Alonso",
+        "Dietmar Hamann",
+        "Steven Gerrard"
+      ],
+      "answer": 3,
+      "fact": "Le capitaine des Reds Steven Gerrard a relancé Liverpool face à l'AC Milan à la 54e minute ; Xabi Alonso a égalisé à 3-3 peu après."
+    },
+    {
+      "theme": "Entraîneurs",
+      "level": 2,
+      "q": "Quel entraîneur a succédé à Bill Shankly en 1974 et a remporté trois Coupes d'Europe avec Liverpool ?",
+      "options": [
+        "Bob Paisley",
+        "Joe Fagan",
+        "Kenny Dalglish",
+        "Roy Evans"
+      ],
+      "answer": 0,
+      "fact": "Bob Paisley a entraîné Liverpool de 1974 à 1983 et a remporté 14 grands trophées, dont les Coupes d'Europe 1977, 1978 et 1981."
+    },
+    {
+      "theme": "Records et statistiques",
+      "level": 2,
+      "q": "Quel joueur détient le record de 857 matchs officiels avec Liverpool ?",
+      "options": [
+        "Steven Gerrard",
+        "Ian Callaghan",
+        "Jamie Carragher",
+        "Phil Neal"
+      ],
+      "answer": 1,
+      "fact": "Ian Callaghan a disputé 857 matchs pour Liverpool entre 1958 et 1978, devant Jamie Carragher (737) et Steven Gerrard (710)."
+    },
+    {
+      "theme": "Records et statistiques",
+      "level": 2,
+      "q": "Combien de points Liverpool a-t-il pris lors de sa saison de titre en Premier League 2019-20, un record du club ?",
+      "options": [
+        "95",
+        "97",
+        "99",
+        "100"
+      ],
+      "answer": 2,
+      "fact": "Liverpool a remporté le titre 2019-20 avec 99 points et 32 victoires, deux records du club sur une saison de championnat."
+    },
+    {
+      "theme": "Saison 2024-25",
+      "level": 2,
+      "q": "Combien de buts en Premier League Mohamed Salah a-t-il marqués lors de la saison 2024-25 ?",
+      "options": [
+        "27",
+        "31",
+        "32",
+        "29"
+      ],
+      "answer": 3,
+      "fact": "Mohamed Salah a marqué 29 buts en 38 matchs de Premier League en 2024-25 et a remporté son quatrième Soulier d'or."
+    },
+    {
+      "theme": "Saison 2026-27",
+      "level": 2,
+      "q": "Quelle est la place et le total de points de Liverpool après 15 matchs de Premier League de la saison 2026-27 ?",
+      "options": [
+        "4e avec 26 points",
+        "2e avec 28 points",
+        "3e avec 27 points",
+        "5e avec 25 points"
+      ],
+      "answer": 0,
+      "fact": "Au 19 décembre 2026, avant de recevoir Tottenham, Liverpool est 4e avec 26 points en 15 matchs (7 victoires, 5 nuls, 3 défaites)."
+    },
+    {
+      "theme": "Saison 2026-27",
+      "level": 2,
+      "q": "Sur quel score Liverpool a-t-il battu Manchester United à Anfield le 22 novembre 2026 ?",
+      "options": [
+        "3-0",
+        "4-0",
+        "4-1",
+        "2-0"
+      ],
+      "answer": 1,
+      "fact": "Le 22 novembre 2026, Liverpool a écrasé Manchester United 4-0 à Anfield grâce à des buts de Szoboszlai, Wirtz, Ngumoha et Muñoz."
+    },
+    {
+      "theme": "Transferts",
+      "level": 2,
+      "q": "Quel milieu offensif allemand Liverpool a-t-il recruté au Bayer Leverkusen à l'été 2025 ?",
+      "options": [
+        "Jamal Musiala",
+        "Kai Havertz",
+        "Florian Wirtz",
+        "Leon Goretzka"
+      ],
+      "answer": 2,
+      "fact": "Liverpool a recruté Florian Wirtz au Bayer Leverkusen en juin 2025 pour 100 millions de livres initialement, pouvant monter à 116 millions."
+    },
+    {
+      "theme": "Rivalités et supporters",
+      "level": 2,
+      "q": "Quel club voisin dispute le derby de la Mersey avec Liverpool ?",
+      "options": [
+        "Manchester United",
+        "Manchester City",
+        "Tranmere Rovers",
+        "Everton"
+      ],
+      "answer": 3,
+      "fact": "Liverpool et Everton, tous deux basés à Liverpool, disputent le derby de la Mersey, l'un des plus anciens du football anglais."
+    },
+    {
+      "theme": "Rivalités et supporters",
+      "level": 2,
+      "q": "Quel surnom donne-t-on aux supporters de Liverpool ?",
+      "options": [
+        "Kopites",
+        "Toffees",
+        "Mancunians",
+        "Geordies"
+      ],
+      "answer": 0,
+      "fact": "Les supporters de Liverpool sont surnommés les Kopites, en référence au Spion Kop, la célèbre terrasse d'Anfield."
+    },
+    {
+      "theme": "Rivalités et supporters",
+      "level": 2,
+      "q": "Quel club partage le record de 20 titres de champion d'Angleterre de Liverpool après 2025 ?",
+      "options": [
+        "Arsenal",
+        "Manchester United",
+        "Manchester City",
+        "Everton"
+      ],
+      "answer": 1,
+      "fact": "En remportant leur 20e titre en 2024-25, Liverpool a égalé Manchester United, qui compte aussi 20 championnats d'Angleterre."
+    },
+    {
+      "theme": "Culture et mémoire",
+      "level": 2,
+      "q": "En quelle année la catastrophe de Hillsborough a-t-elle eu lieu lors de la demi-finale de FA Cup de Liverpool contre Nottingham Forest ?",
+      "options": [
+        "1985",
+        "1988",
+        "1989",
+        "1990"
+      ],
+      "answer": 2,
+      "fact": "Le 15 avril 1989, une bousculade mortelle au stade d'Hillsborough à Sheffield a coûté la vie à 97 supporters de Liverpool."
+    },
+    {
+      "theme": "Fondation et origines",
+      "level": 3,
+      "q": "Quel secrétaire-entraîneur, arrivé de Sunderland en 1896, a mené Liverpool à son premier titre de champion en 1901 ?",
+      "options": [
+        "John McKenna",
+        "George Kay",
+        "William E. Barclay",
+        "Tom Watson"
+      ],
+      "answer": 3,
+      "fact": "Tom Watson est arrivé de Sunderland en août 1896 et a mené Liverpool au premier titre de champion d'Angleterre de son histoire en 1900-01."
+    },
+    {
+      "theme": "Europe et finales",
+      "level": 3,
+      "q": "Quel joueur de Liverpool a marqué le penalty décisif lors de la séance de tirs au but contre l'AS Roma en finale de la Coupe d'Europe 1984 ?",
+      "options": [
+        "Alan Kennedy",
+        "Phil Neal",
+        "Graeme Souness",
+        "Ian Rush"
+      ],
+      "answer": 0,
+      "fact": "À Rome, après un match nul 1-1, Alan Kennedy a marqué le tir décisif qui a offert à Liverpool sa quatrième Coupe d'Europe."
+    },
+    {
+      "theme": "Légendes des Reds",
+      "level": 3,
+      "q": "Quel défenseur néerlandais a marqué de la tête le but de la victoire à la 118e minute de la finale de League Cup 2024 contre Chelsea ?",
+      "options": [
+        "Ibrahima Konaté",
+        "Virgil van Dijk",
+        "Joe Gomez",
+        "Andy Robertson"
+      ],
+      "answer": 1,
+      "fact": "Le 25 février 2024 à Wembley, le capitaine Virgil van Dijk a repris de la tête le corner de Kostas Tsimikas pour offrir à Liverpool sa 10e League Cup (1-0)."
+    },
+    {
+      "theme": "Légendes des Reds",
+      "level": 3,
+      "q": "À quelle place Mohamed Salah se situe-t-il parmi les meilleurs buteurs de l'histoire de Liverpool avec 257 buts ?",
+      "options": [
+        "2e",
+        "4e",
+        "3e",
+        "5e"
+      ],
+      "answer": 2,
+      "fact": "Mohamed Salah a quitté Liverpool en 2026 avec 257 buts en 442 matchs, derrière Ian Rush (346) et Roger Hunt (285)."
+    },
+    {
+      "theme": "Entraîneurs",
+      "level": 3,
+      "q": "Quel joueur-entraîneur de Liverpool a remporté le doublé championnat et FA Cup en 1986 ?",
+      "options": [
+        "Joe Fagan",
+        "Graeme Souness",
+        "Roy Evans",
+        "Kenny Dalglish"
+      ],
+      "answer": 3,
+      "fact": "Kenny Dalglish a succédé à Joe Fagan en 1985 comme joueur-entraîneur et a mené Liverpool au doublé championnat et FA Cup dès sa première saison, en 1986."
+    },
+    {
+      "theme": "Records et statistiques",
+      "level": 3,
+      "q": "Quelle est la plus large victoire de Liverpool en première division, obtenue deux fois contre Crystal Palace (1989) et Bournemouth (2022) ?",
+      "options": [
+        "9-0",
+        "8-0",
+        "10-0",
+        "7-0"
+      ],
+      "answer": 0,
+      "fact": "Liverpool a battu Crystal Palace 9-0 le 12 septembre 1989 et Bournemouth 9-0 le 27 août 2022, sa plus large victoire en première division."
+    },
+    {
+      "theme": "Records et statistiques",
+      "level": 3,
+      "q": "Quelle était l'affluence record à Anfield le 2 février 1952 pour le match de FA Cup contre Wolverhampton ?",
+      "options": [
+        "59 450",
+        "61 905",
+        "60 725",
+        "63 200"
+      ],
+      "answer": 1,
+      "fact": "Le 2 février 1952, 61 905 spectateurs ont assisté au match de FA Cup contre Wolverhampton à Anfield, un record toujours valable."
+    },
+    {
+      "theme": "Saison 2024-25",
+      "level": 3,
+      "q": "Combien de points Liverpool a-t-il récoltés pour remporter le titre de Premier League 2024-25 ?",
+      "options": [
+        "82",
+        "86",
+        "84",
+        "88"
+      ],
+      "answer": 2,
+      "fact": "Avec 25 victoires, 9 nuls et 4 défaites, Liverpool a terminé la saison 2024-25 avec 84 points, dix de plus qu'Arsenal."
+    },
+    {
+      "theme": "Saison 2025-26",
+      "level": 3,
+      "q": "Combien de points Liverpool a-t-il pris en Premier League lors de la saison 2025-26 ?",
+      "options": [
+        "57",
+        "63",
+        "65",
+        "60"
+      ],
+      "answer": 3,
+      "fact": "Liverpool a terminé 5e de la Premier League 2025-26 avec 60 points (17 victoires, 9 nuls, 12 défaites)."
+    },
+    {
+      "theme": "Saison 2025-26",
+      "level": 3,
+      "q": "Quel joueur a été le meilleur buteur de Liverpool toutes compétitions confondues en 2025-26 avec 16 buts ?",
+      "options": [
+        "Hugo Ekitike",
+        "Mohamed Salah",
+        "Alexander Isak",
+        "Cody Gakpo"
+      ],
+      "answer": 0,
+      "fact": "Pour sa première saison, Hugo Ekitike a marqué 16 buts toutes compétitions confondues (11 en Premier League), le meilleur total du club."
+    },
+    {
+      "theme": "Saison 2025-26",
+      "level": 3,
+      "q": "Quel club a éliminé Liverpool en quarts de finale de la Ligue des champions 2025-26, avec 4-0 au total ?",
+      "options": [
+        "Real Madrid",
+        "Paris Saint-Germain",
+        "Bayern Munich",
+        "Arsenal"
+      ],
+      "answer": 1,
+      "fact": "Liverpool a perdu 0-2 à Paris puis 0-2 à Anfield les 8 et 14 avril 2026 ; le PSG a ensuite remporté la compétition."
+    },
+    {
+      "theme": "Saison 2026-27",
+      "level": 3,
+      "q": "Qui a marqué à la 90+5e minute pour donner à Liverpool une victoire 2-1 contre Sunderland à Anfield le 2 décembre 2026 ?",
+      "options": [
+        "Alexander Isak",
+        "Florian Wirtz",
+        "Bradley Barcola",
+        "Dominik Szoboszlai"
+      ],
+      "answer": 2,
+      "fact": "Après l'ouverture du score de Florian Wirtz et l'égalisation d'Isidor, Bradley Barcola a offert la victoire à Liverpool dans le temps additionnel devant 60 417 spectateurs."
+    },
+    {
+      "theme": "Transferts",
+      "level": 3,
+      "q": "Combien Liverpool a-t-il payé initialement au Paris Saint-Germain pour recruter Bradley Barcola le 31 août 2026 ?",
+      "options": [
+        "80 M£",
+        "90 M£",
+        "125 M£",
+        "106 M£"
+      ],
+      "answer": 3,
+      "fact": "Liverpool a payé 106 millions de livres au PSG, plus jusqu'à 17 millions de bonus, pour un total potentiel de 123 millions de livres."
+    },
+    {
+      "theme": "Grands matchs",
+      "level": 3,
+      "q": "Quelle équipe Liverpool a-t-il battue 2-1 à Wembley en finale de la FA Cup 1965 pour remporter son premier titre dans la compétition ?",
+      "options": [
+        "Leeds United",
+        "Manchester United",
+        "Everton",
+        "Arsenal"
+      ],
+      "answer": 0,
+      "fact": "Le 1er mai 1965, Liverpool a battu Leeds United 2-1 à Wembley grâce à Roger Hunt et Ian St John, son premier sacre en FA Cup sous Bill Shankly."
+    },
+    {
+      "theme": "Grands matchs",
+      "level": 3,
+      "q": "Quel capitaine de Liverpool a égalisé à la 90+1e minute pour arracher la prolongation en finale de la FA Cup 2006 contre West Ham (3-3) ?",
+      "options": [
+        "Xabi Alonso",
+        "Steven Gerrard",
+        "Sami Hyypiä",
+        "Djibril Cissé"
+      ],
+      "answer": 1,
+      "fact": "Le 13 mai 2006 à Cardiff, Steven Gerrard a marqué son deuxième but du match dans le temps additionnel pour faire 3-3 ; Liverpool a ensuite gagné la séance de tirs au but 3-1."
+    },
+    {
+      "theme": "Grands matchs",
+      "level": 3,
+      "q": "Sur quel score Liverpool a-t-il perdu contre Sevilla en finale de la Ligue Europa 2016 à Bâle ?",
+      "options": [
+        "0-2",
+        "1-2",
+        "1-3",
+        "2-3"
+      ],
+      "answer": 2,
+      "fact": "Le 18 mai 2016, Liverpool a ouvert le score par Daniel Sturridge mais s'est incliné 1-3 face à Sevilla, avec un doublé de Coke."
+    },
+    {
+      "theme": "Culture et mémoire",
+      "level": 3,
+      "q": "Dans quel stade s'est jouée la finale de la Coupe d'Europe 1985, perdue 0-1 par Liverpool contre la Juventus ?",
+      "options": [
+        "Wembley",
+        "Stadio Olimpico de Rome",
+        "Parc des Princes",
+        "Heysel"
+      ],
+      "answer": 3,
+      "fact": "Le 29 mai 1985, la finale Liverpool-Juventus (0-1) s'est jouée au stade du Heysel à Bruxelles, où 39 supporters ont perdu la vie avant le match."
+    },
+    {
+      "theme": "Culture et mémoire",
+      "level": 3,
+      "q": "En quelle année les supporters se sont-ils tenus pour la dernière fois debout sur l'ancien Kop avant sa démolition et sa reconstruction en tribune assise ?",
+      "options": [
+        "1994",
+        "1989",
+        "1990",
+        "1997"
+      ],
+      "answer": 0,
+      "fact": "En avril 1994, les supporters se sont tenus une dernière fois debout sur le Kop avant sa démolition et sa reconstruction en tribune entièrement assise."
+    }
+  ]
+}

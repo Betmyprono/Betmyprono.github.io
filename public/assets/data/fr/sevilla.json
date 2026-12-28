@@ -1,0 +1,694 @@
+{
+  "id": "sevilla",
+  "questions": [
+    {
+      "theme": "Identité du club",
+      "level": 1,
+      "q": "En quelle année le Sevilla FC a-t-il été fondé ?",
+      "options": [
+        "1890",
+        "1889",
+        "1902",
+        "1907"
+      ],
+      "answer": 0,
+      "fact": "Le Sevilla FC a été fondé le 25 janvier 1890 sous le nom de Sevilla Foot-ball Club par des résidents britanniques et espagnols de Séville."
+    },
+    {
+      "theme": "Identité du club",
+      "level": 1,
+      "q": "Dans quelle ville joue le Sevilla FC ?",
+      "options": [
+        "Valence",
+        "Madrid",
+        "Málaga",
+        "Séville"
+      ],
+      "answer": 3,
+      "fact": "Le Sevilla FC est basé à Séville, la capitale de l'Andalousie, dans le sud de l'Espagne."
+    },
+    {
+      "theme": "Identité du club",
+      "level": 1,
+      "q": "Quelles sont les couleurs traditionnelles du Sevilla FC ?",
+      "options": [
+        "Vert et blanc",
+        "Jaune et rouge",
+        "Blanc et rouge",
+        "Bleu et blanc"
+      ],
+      "answer": 2,
+      "fact": "Le Séville joue en maillots blancs à liserés rouges, short blanc et chaussettes noires."
+    },
+    {
+      "theme": "Identité du club",
+      "level": 1,
+      "q": "Que signifie le surnom « Blanquirrojos » du Sevilla FC ?",
+      "options": [
+        "Les bleus et grenat",
+        "Les blancs et rouges",
+        "Les verts et blancs",
+        "Les jaunes et verts"
+      ],
+      "answer": 1,
+      "fact": "Les surnoms du Séville incluent Blanquirrojos et Rojiblancos, qui font tous deux référence au maillot blanc et rouge du club."
+    },
+    {
+      "theme": "Identité du club",
+      "level": 1,
+      "q": "Dans quel championnat joue le Sevilla FC ?",
+      "options": [
+        "La Liga",
+        "Segunda División",
+        "Premier League",
+        "Serie A"
+      ],
+      "answer": 0,
+      "fact": "Le Séville joue en Liga chaque saison depuis sa montée en 2001."
+    },
+    {
+      "theme": "Stade",
+      "level": 1,
+      "q": "Comment s'appelle le stade du Sevilla FC ?",
+      "options": [
+        "Benito Villamarín",
+        "Estadio de La Cartuja",
+        "Santiago Bernabéu",
+        "Ramón Sánchez-Pizjuán"
+      ],
+      "answer": 3,
+      "fact": "Le Séville joue au Ramón Sánchez-Pizjuán, dans le quartier de Nervión, depuis 1958."
+    },
+    {
+      "theme": "Stade",
+      "level": 1,
+      "q": "Dans quel quartier de Séville se trouve le Ramón Sánchez-Pizjuán ?",
+      "options": [
+        "Macarena",
+        "Los Remedios",
+        "Nervión",
+        "Triana"
+      ],
+      "answer": 2,
+      "fact": "Le stade est à Nervión et est souvent appelé « el Coliseo de Nervión »."
+    },
+    {
+      "theme": "Culture du club",
+      "level": 1,
+      "q": "Quel club est le rival de ville du Sevilla FC ?",
+      "options": [
+        "Málaga",
+        "Real Betis",
+        "Cádiz",
+        "Granada"
+      ],
+      "answer": 1,
+      "fact": "Les matchs entre le Séville et le Real Betis s'appellent El Gran Derbi et divisent la ville de Séville."
+    },
+    {
+      "theme": "Culture du club",
+      "level": 1,
+      "q": "Comment s'appelle le derby entre le Séville et le Real Betis ?",
+      "options": [
+        "El Gran Derbi",
+        "El Clásico",
+        "El Derbi Madrileño",
+        "El Derbi de la Plástica"
+      ],
+      "answer": 0,
+      "fact": "Le Séville et le Real Betis disputent El Gran Derbi depuis le début du XXe siècle."
+    },
+    {
+      "theme": "Trophées et titres",
+      "level": 1,
+      "q": "Combien de Coupes UEFA ou de Ligues Europa le Séville a-t-il remportées ?",
+      "options": [
+        "5",
+        "6",
+        "8",
+        "7"
+      ],
+      "answer": 3,
+      "fact": "Le Séville a remporté le trophée en 2006, 2007, 2014, 2015, 2016, 2020 et 2023, un record pour la compétition."
+    },
+    {
+      "theme": "Trophées et titres",
+      "level": 1,
+      "q": "En quelle année le Séville a-t-il remporté son unique titre de Liga ?",
+      "options": [
+        "1948",
+        "2007",
+        "1946",
+        "1935"
+      ],
+      "answer": 2,
+      "fact": "Le Séville a remporté la Liga 1945-46, son unique titre de champion à ce jour."
+    },
+    {
+      "theme": "Trophées et titres",
+      "level": 1,
+      "q": "Combien de Coupes du Roi le Séville a-t-il remportées ?",
+      "options": [
+        "7",
+        "5",
+        "3",
+        "4"
+      ],
+      "answer": 1,
+      "fact": "Le Séville a remporté la Copa del Rey en 1935, 1939, 1948, 2007 et 2010."
+    },
+    {
+      "theme": "Trophées et titres",
+      "level": 1,
+      "q": "Quel trophée le Séville a-t-il remporté en 2006 en battant Middlesbrough 4-0 ?",
+      "options": [
+        "La Coupe UEFA",
+        "La Ligue des champions de l'UEFA",
+        "La Copa del Rey",
+        "La Supercoupe de l'UEFA"
+      ],
+      "answer": 0,
+      "fact": "Le Séville a battu Middlesbrough 4-0 en finale de la Coupe UEFA 2006 à Eindhoven, son premier grand trophée depuis 1948."
+    },
+    {
+      "theme": "Légendes",
+      "level": 1,
+      "q": "Quelle légende du Séville détient le record du club avec 705 matchs officiels ?",
+      "options": [
+        "Sergio Ramos",
+        "José Antonio Reyes",
+        "Ivan Rakitić",
+        "Jesús Navas"
+      ],
+      "answer": 3,
+      "fact": "Jesús Navas a joué 705 matchs officiels pour le Séville en deux périodes entre 2003 et 2024 et a remporté la Coupe du monde 2010 avec l'Espagne."
+    },
+    {
+      "theme": "Entraîneurs",
+      "level": 1,
+      "q": "Quel entraîneur a mené le Séville à trois titres de Ligue Europa consécutifs de 2014 à 2016 ?",
+      "options": [
+        "Jorge Sampaoli",
+        "Julen Lopetegui",
+        "Unai Emery",
+        "Juande Ramos"
+      ],
+      "answer": 2,
+      "fact": "Unai Emery a entraîné le Séville de 2013 à 2016 et a remporté la Ligue Europa en 2014, 2015 et 2016."
+    },
+    {
+      "theme": "Histoire",
+      "level": 2,
+      "q": "Contre quel club le Séville a-t-il joué son premier match connu le 8 mars 1890 ?",
+      "options": [
+        "Athletic Club",
+        "Huelva Recreation Club",
+        "Real Betis",
+        "Real Madrid"
+      ],
+      "answer": 1,
+      "fact": "Le premier match connu du Séville a été contre le Huelva Recreation Club, le club aujourd'hui appelé Recreativo de Huelva."
+    },
+    {
+      "theme": "Identité du club",
+      "level": 2,
+      "q": "Qui a été le premier président du Sevilla FC ?",
+      "options": [
+        "Edward Farquharson Johnston",
+        "Hugo MacColl",
+        "Isaías White",
+        "Ramón Sánchez-Pizjuán"
+      ],
+      "answer": 0,
+      "fact": "L'ingénieur écossais Edward Farquharson Johnston était le premier président, Hugo MacColl le capitaine et Isaías White le secrétaire."
+    },
+    {
+      "theme": "Histoire",
+      "level": 2,
+      "q": "En quelle année le Sevilla FC a-t-il été officiellement enregistré selon la réglementation espagnole ?",
+      "options": [
+        "1890",
+        "1914",
+        "1929",
+        "1905"
+      ],
+      "answer": 3,
+      "fact": "Le club a été fondé en 1890 mais officiellement enregistré le 14 octobre 1905."
+    },
+    {
+      "theme": "Stade",
+      "level": 2,
+      "q": "En quelle année le Ramón Sánchez-Pizjuán a-t-il été inauguré ?",
+      "options": [
+        "1954",
+        "1982",
+        "1958",
+        "1929"
+      ],
+      "answer": 2,
+      "fact": "Le stade a ouvert le 7 septembre 1958 lors d'un match amical 3-3 contre le Real Jaén."
+    },
+    {
+      "theme": "Stade",
+      "level": 2,
+      "q": "Quel architecte a conçu le Ramón Sánchez-Pizjuán ?",
+      "options": [
+        "Luis Gutiérrez Soto",
+        "Manuel Muñoz Monasterio",
+        "Santiago Calatrava",
+        "Rafael Moneo"
+      ],
+      "answer": 1,
+      "fact": "Manuel Muñoz Monasterio a aussi conçu le Santiago Bernabéu et Mestalla."
+    },
+    {
+      "theme": "Stade",
+      "level": 2,
+      "q": "Quelle équipe a battu le Séville 4-2 lors du premier match officiel au Ramón Sánchez-Pizjuán en 1958 ?",
+      "options": [
+        "Real Betis",
+        "Real Jaén",
+        "Barcelone",
+        "Atlético Madrid"
+      ],
+      "answer": 0,
+      "fact": "Le Real Betis a gagné 4-2 lors d'un derby de championnat le 21 septembre 1958, deux semaines après le match amical d'inauguration."
+    },
+    {
+      "theme": "Trophées et titres",
+      "level": 2,
+      "q": "En quelle année le Séville a-t-il remporté la Supercoupe de l'UEFA en battant Barcelone 3-0 ?",
+      "options": [
+        "2007",
+        "2014",
+        "2015",
+        "2006"
+      ],
+      "answer": 3,
+      "fact": "Le Séville a battu Barcelone 3-0 à Monaco en août 2006 pour remporter son unique Supercoupe de l'UEFA à ce jour."
+    },
+    {
+      "theme": "Trophées et titres",
+      "level": 2,
+      "q": "Quel club le Séville a-t-il battu 2-0 en finale de la Copa del Rey 2010 ?",
+      "options": [
+        "Barcelone",
+        "Real Madrid",
+        "Atlético Madrid",
+        "Getafe"
+      ],
+      "answer": 2,
+      "fact": "Le Séville a battu l'Atlético Madrid 2-0 au Camp Nou en 2010, avec des buts de Diego Capel et Jesús Navas."
+    },
+    {
+      "theme": "Trophées et titres",
+      "level": 2,
+      "q": "Quel club le Séville a-t-il battu 1-0 en finale de la Copa del Rey 2007 ?",
+      "options": [
+        "Valence",
+        "Getafe",
+        "Atlético Madrid",
+        "Real Betis"
+      ],
+      "answer": 1,
+      "fact": "Frédéric Kanouté a marqué l'unique but après 11 minutes alors que le Séville battait Getafe au Santiago Bernabéu."
+    },
+    {
+      "theme": "Trophées et titres",
+      "level": 2,
+      "q": "Combien de finales de Coupe UEFA ou de Ligue Europa le Séville a-t-il perdues ?",
+      "options": [
+        "Aucune",
+        "1",
+        "2",
+        "3"
+      ],
+      "answer": 0,
+      "fact": "Le Séville a remporté ses sept finales de Coupe UEFA/Ligue Europa, un bilan parfait dans la compétition."
+    },
+    {
+      "theme": "Nuits européennes",
+      "level": 2,
+      "q": "Quel club italien le Séville a-t-il battu aux tirs au but en finale de la Ligue Europa 2023 ?",
+      "options": [
+        "Lazio",
+        "Juventus",
+        "Inter Milan",
+        "Roma"
+      ],
+      "answer": 3,
+      "fact": "La finale à Budapest s'est terminée 1-1 après prolongation et le Séville a gagné la séance de tirs au but 4-1."
+    },
+    {
+      "theme": "Nuits européennes",
+      "level": 2,
+      "q": "Quel gardien du Séville a arrêté deux tirs au but lors de la séance de la finale de la Ligue Europa 2023 ?",
+      "options": [
+        "Beto",
+        "Marko Dmitrović",
+        "Yassine Bounou",
+        "Andrés Palop"
+      ],
+      "answer": 2,
+      "fact": "Bounou, connu sous le nom de Bono, a arrêté les tirs de Gianluca Mancini et Roger Ibañez lors de la séance."
+    },
+    {
+      "theme": "Nuits européennes",
+      "level": 2,
+      "q": "Quel attaquant brésilien a donné l'avantage au Séville de la tête à la 27e minute de la finale de la Coupe UEFA 2006 ?",
+      "options": [
+        "Carlos Bacca",
+        "Luís Fabiano",
+        "Frédéric Kanouté",
+        "Enzo Maresca"
+      ],
+      "answer": 1,
+      "fact": "Luís Fabiano a ouvert le score à Eindhoven, Enzo Maresca a marqué deux fois et Kanouté a ajouté un quatrième but."
+    },
+    {
+      "theme": "Nuits européennes",
+      "level": 2,
+      "q": "Quel attaquant malien a marqué lors des finales de la Coupe UEFA 2006 et 2007 ?",
+      "options": [
+        "Frédéric Kanouté",
+        "Luís Fabiano",
+        "Carlos Bacca",
+        "Kevin Gameiro"
+      ],
+      "answer": 0,
+      "fact": "Kanouté a marqué un quatrième but tardif en 2006 et un but en prolongation en finale 2007, et a aussi inscrit le but victorieux en finale de la Copa del Rey 2007."
+    },
+    {
+      "theme": "Légendes",
+      "level": 2,
+      "q": "Quel gardien a marqué de la tête dans le temps additionnel contre le Shakhtar Donetsk en Coupe UEFA 2007 et arrêté trois tirs au but en finale ?",
+      "options": [
+        "Beto",
+        "Yassine Bounou",
+        "Sergio Rico",
+        "Andrés Palop"
+      ],
+      "answer": 3,
+      "fact": "Le célèbre coup de tête de Palop en mars 2007 a aidé le Séville à éliminer le Shakhtar ; en finale à Glasgow, il a arrêté les tirs de Luis García, Jônatas et Marc Torrejón."
+    },
+    {
+      "theme": "Entraîneurs",
+      "level": 2,
+      "q": "Quel entraîneur a mené le Séville aux victoires en Coupe UEFA 2006 et 2007 ?",
+      "options": [
+        "Joaquín Caparrós",
+        "Jorge Sampaoli",
+        "Juande Ramos",
+        "Unai Emery"
+      ],
+      "answer": 2,
+      "fact": "Juande Ramos a entraîné le Séville de 2005 à 2007 et a aussi remporté la Supercoupe de l'UEFA 2006 et la Copa del Rey 2007."
+    },
+    {
+      "theme": "Entraîneurs",
+      "level": 2,
+      "q": "Quel entraîneur a pris l'équipe en mars 2023 et a mené le Séville au titre en Ligue Europa quelques mois plus tard ?",
+      "options": [
+        "Quique Sánchez Flores",
+        "José Luis Mendilibar",
+        "Jorge Sampaoli",
+        "Julen Lopetegui"
+      ],
+      "answer": 1,
+      "fact": "José Luis Mendilibar a remplacé Jorge Sampaoli en mars 2023, a remporté la Ligue Europa en mai et a quitté le club en octobre 2023."
+    },
+    {
+      "theme": "Culture du club",
+      "level": 2,
+      "q": "Comment s'appelle le plus ancien groupe ultras du Séville, qui soutient l'équipe depuis le Gol Norte ?",
+      "options": [
+        "Biris Norte",
+        "Supporters Gol Sur",
+        "Ultras Sur",
+        "Frente Atlético"
+      ],
+      "answer": 0,
+      "fact": "Biris Norte a été fondé en 1975 et porte le nom de l'attaquant gambien Biri Biri."
+    },
+    {
+      "theme": "Culture du club",
+      "level": 2,
+      "q": "Quel artiste espagnol a composé l'hymne du centenaire du Séville en 2005 ?",
+      "options": [
+        "Manuel Carrasco",
+        "El Barrio",
+        "Camarón de la Isla",
+        "El Arrebato"
+      ],
+      "answer": 3,
+      "fact": "Javier Labandón, connu sous le nom d'El Arrebato, a écrit l'hymne du centenaire, tandis que l'hymne officiel du club date de 1983."
+    },
+    {
+      "theme": "Culture du club",
+      "level": 2,
+      "q": "Pourquoi les supporters adverses ont-ils commencé à appeler les supporters du Séville « Palanganas » ?",
+      "options": [
+        "Le premier président du club vendait des cuvettes",
+        "Les joueurs du Séville portaient des casquettes en forme de cuvette",
+        "Les maillots blancs à liserés rouges ressemblaient à des cuvettes blanches à bord rouge",
+        "Le premier stade du club avait la forme d'une cuvette"
+      ],
+      "answer": 2,
+      "fact": "Les rivaux plaisantaient en disant que le maillot blanc à ligne rouge au col et aux manches ressemblait aux cuvettes blanches à bord rouge courantes à l'époque."
+    },
+    {
+      "theme": "Histoire",
+      "level": 3,
+      "q": "Quel artiste a dessiné l'écusson actuel du Séville en 1921 ?",
+      "options": [
+        "Antonio Susillo",
+        "Pablo Rodríguez Blanco",
+        "Juan Lafita",
+        "Santiago del Campo"
+      ],
+      "answer": 1,
+      "fact": "Pablo Rodríguez Blanco a dessiné l'écusson actuel, qui a remplacé un écusson rond de Juan Lafita et a fêté son centenaire en 2021."
+    },
+    {
+      "theme": "Histoire",
+      "level": 3,
+      "q": "Quel club le Séville a-t-il battu 11-1 en Liga en 1940-41, sa plus large victoire en championnat ?",
+      "options": [
+        "Barcelone",
+        "Real Madrid",
+        "Valence",
+        "Real Oviedo"
+      ],
+      "answer": 0,
+      "fact": "Le Séville a battu Barcelone 11-1 en 1940-41 et le Real Oviedo 10-0 une saison plus tard."
+    },
+    {
+      "theme": "Histoire",
+      "level": 3,
+      "q": "Le Séville a assuré son titre de Liga 1945-46 par un match nul 1-1 sur le terrain de quel club ?",
+      "options": [
+        "Real Madrid",
+        "Atlético Madrid",
+        "Athletic Bilbao",
+        "Barcelone"
+      ],
+      "answer": 3,
+      "fact": "Le Séville est arrivé aux Corts avec 35 points contre 34 pour Barcelone ; le match nul 1-1 lors de la dernière journée a donné le titre au Séville."
+    },
+    {
+      "theme": "Trophées et titres",
+      "level": 3,
+      "q": "Lors de quelle saison le Séville a-t-il remporté la Copa del Rey pour la première fois ?",
+      "options": [
+        "1947-48",
+        "2006-07",
+        "1934-35",
+        "1938-39"
+      ],
+      "answer": 2,
+      "fact": "Le Séville a remporté sa première Copa del Rey en 1935, en battant Sabadell 3-0 en finale."
+    },
+    {
+      "theme": "Trophées et titres",
+      "level": 3,
+      "q": "Quel club le Séville a-t-il battu 5-3 au Santiago Bernabéu pour remporter la Supercoupe d'Espagne 2007 ?",
+      "options": [
+        "Valence",
+        "Real Madrid",
+        "Barcelone",
+        "Atlético Madrid"
+      ],
+      "answer": 1,
+      "fact": "Après une victoire 1-0 à domicile, le Séville a gagné 5-3 au Bernabéu, soit 6-3 au total, avec un triplé de Frédéric Kanouté."
+    },
+    {
+      "theme": "Stade",
+      "level": 3,
+      "q": "Quelle demi-finale de la Coupe du monde 1982 a été jouée au Ramón Sánchez-Pizjuán ?",
+      "options": [
+        "France contre Allemagne de l'Ouest",
+        "Italie contre Brésil",
+        "Pologne contre Italie",
+        "Espagne contre Angleterre"
+      ],
+      "answer": 0,
+      "fact": "Le match s'est terminé 3-3 après prolongation et l'Allemagne de l'Ouest a gagné 5-4 aux tirs au but, première séance de tirs au but en Coupe du monde."
+    },
+    {
+      "theme": "Stade",
+      "level": 3,
+      "q": "Quels deux clubs ont disputé la finale de la Coupe d'Europe 1986 au Ramón Sánchez-Pizjuán ?",
+      "options": [
+        "Real Madrid et Liverpool",
+        "Juventus et Porto",
+        "AC Milan et Benfica",
+        "Barcelone et Steaua București"
+      ],
+      "answer": 3,
+      "fact": "Le Steaua București a battu Barcelone aux tirs au but après un match nul 0-0, le gardien Helmuth Duckadam arrêtant les quatre tirs barcelonais."
+    },
+    {
+      "theme": "Stade",
+      "level": 3,
+      "q": "Quel artiste a créé la mosaïque de la façade de la tribune principale du Sánchez-Pizjuán pour la Coupe du monde 1982 ?",
+      "options": [
+        "Juan Lafita",
+        "Antonio Susillo",
+        "Santiago del Campo",
+        "Pablo Rodríguez Blanco"
+      ],
+      "answer": 2,
+      "fact": "Santiago del Campo a créé la mosaïque monumentale lors des travaux de rénovation de 1982, qui ont aussi ajouté un toit sur la tribune principale."
+    },
+    {
+      "theme": "Nuits européennes",
+      "level": 3,
+      "q": "Quel club le Séville a-t-il battu 3-2 en finale de la Ligue Europa 2015 à Varsovie ?",
+      "options": [
+        "Metalist Kharkiv",
+        "Dnipro Dnipropetrovsk",
+        "Shakhtar Donetsk",
+        "Dynamo Kyiv"
+      ],
+      "answer": 1,
+      "fact": "Carlos Bacca a marqué deux fois (31e, 73e) et Grzegorz Krychowiak une fois lors de la victoire 3-2 du Séville contre Dnipro à Varsovie."
+    },
+    {
+      "theme": "Nuits européennes",
+      "level": 3,
+      "q": "Quel joueur de Liverpool a marqué le premier but de la finale de la Ligue Europa 2016 ?",
+      "options": [
+        "Daniel Sturridge",
+        "Philippe Coutinho",
+        "Roberto Firmino",
+        "Adam Lallana"
+      ],
+      "answer": 0,
+      "fact": "Daniel Sturridge a marqué à la 35e minute, mais le Séville a répondu par Kevin Gameiro et un doublé de Coke pour gagner 3-1 à Bâle."
+    },
+    {
+      "theme": "Nuits européennes",
+      "level": 3,
+      "q": "Quel capitaine du Séville a marqué deux fois en finale de la Ligue Europa 2016 ?",
+      "options": [
+        "Jesús Navas",
+        "Ivan Rakitić",
+        "Éver Banega",
+        "Coke"
+      ],
+      "answer": 3,
+      "fact": "Jorge Andújar Moreno, connu sous le nom de Coke, a marqué aux 64e et 70e minutes alors que le Séville revenait de l'arrière pour battre Liverpool 3-1."
+    },
+    {
+      "theme": "Nuits européennes",
+      "level": 3,
+      "q": "Dans quelle ville la finale de la Ligue Europa 2020 contre l'Inter Milan s'est-elle jouée à huis clos ?",
+      "options": [
+        "Bâle",
+        "Turin",
+        "Cologne",
+        "Gdańsk"
+      ],
+      "answer": 2,
+      "fact": "Le Séville a battu l'Inter 3-2 à Cologne le 21 août 2020, Luuk de Jong marquant deux fois et Romelu Lukaku inscrivant un but contre son camp."
+    },
+    {
+      "theme": "Nuits européennes",
+      "level": 3,
+      "q": "Qui a marqué le tir au but décisif lors de la séance de la finale de la Ligue Europa 2023 contre la Roma ?",
+      "options": [
+        "Youssef En-Nesyri",
+        "Gonzalo Montiel",
+        "Ivan Rakitić",
+        "Lucas Ocampos"
+      ],
+      "answer": 1,
+      "fact": "Gonzalo Montiel a transformé le tir décisif à Budapest, comme il avait marqué le penalty victorieux de l'Argentine en finale de la Coupe du monde 2022."
+    },
+    {
+      "theme": "Légendes",
+      "level": 3,
+      "q": "Quel gardien du Séville a arrêté deux tirs au but lors de la séance de la finale de la Ligue Europa 2014 contre le Benfica ?",
+      "options": [
+        "Beto",
+        "Andrés Palop",
+        "Yassine Bounou",
+        "Sergio Rico"
+      ],
+      "answer": 0,
+      "fact": "Beto a arrêté les tirs d'Óscar Cardozo et de Rodrigo à Turin, et Kevin Gameiro a marqué le tir au but décisif."
+    },
+    {
+      "theme": "Légendes",
+      "level": 3,
+      "q": "Quel milieu croate a remporté trois fois la Ligue Europa avec le Séville en deux périodes ?",
+      "options": [
+        "Luka Modrić",
+        "Mateo Kovačić",
+        "Marcelo Brozović",
+        "Ivan Rakitić"
+      ],
+      "answer": 3,
+      "fact": "Ivan Rakitić a joué au Séville de 2011 à 2014 puis de 2020 à 2024, remportant les Ligues Europa 2014, 2020 et 2023."
+    },
+    {
+      "theme": "Légendes",
+      "level": 3,
+      "q": "Quel ailier du Séville a marqué le but en prolongation contre Schalke qui a envoyé le Séville en finale de la Coupe UEFA 2006 ?",
+      "options": [
+        "Jesús Navas",
+        "Diego Capel",
+        "Antonio Puerta",
+        "José Antonio Reyes"
+      ],
+      "answer": 2,
+      "fact": "Antonio Puerta a marqué l'unique but du match retour de la demi-finale 2006 contre Schalke ; il est décédé en août 2007 à l'âge de 22 ans."
+    },
+    {
+      "theme": "Légendes",
+      "level": 3,
+      "q": "Quel attaquant du Séville est le meilleur buteur de l'histoire du club avec 269 buts officiels entre 1929 et 1946 ?",
+      "options": [
+        "Jesús Navas",
+        "Guillermo Campanal",
+        "Juan Arza",
+        "Luís Fabiano"
+      ],
+      "answer": 1,
+      "fact": "Guillermo Campanal, connu sous le nom de Campanal I, a remporté les Copas del Rey 1935 et 1939 et la Liga 1946 comme joueur du Séville."
+    },
+    {
+      "theme": "Entraîneurs",
+      "level": 3,
+      "q": "Quel entraîneur a été nommé en mars 2026 et a mené le Séville à la cinquième place de Liga à la trêve de 2026-27 ?",
+      "options": [
+        "Luis García Plaza",
+        "Matías Almeyda",
+        "Quique Sánchez Flores",
+        "José Luis Mendilibar"
+      ],
+      "answer": 0,
+      "fact": "Luis García Plaza a remplacé Matías Almeyda le 24 mars 2026 et avait le Séville cinquième avec 29 points en 17 matchs en décembre 2026."
+    }
+  ]
+}

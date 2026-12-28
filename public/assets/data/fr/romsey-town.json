@@ -1,0 +1,694 @@
+{
+  "id": "romsey-town",
+  "questions": [
+    {
+      "theme": "Premières années",
+      "level": 1,
+      "q": "En quelle année le Romsey Town Football Club a-t-il été fondé ?",
+      "options": [
+        "1876",
+        "1886",
+        "1896",
+        "1906"
+      ],
+      "answer": 1,
+      "fact": "Le Romsey Town a été fondé en 1886 et c'est l'un des plus anciens clubs du Hampshire."
+    },
+    {
+      "theme": "Premières années",
+      "level": 1,
+      "q": "Quelle ville du Hampshire le Romsey Town représente-t-il ?",
+      "options": [
+        "Andover",
+        "Salisbury",
+        "Winchester",
+        "Romsey"
+      ],
+      "answer": 3,
+      "fact": "Romsey est une ville de marché de la Test Valley, sur la River Test."
+    },
+    {
+      "theme": "Premières années",
+      "level": 2,
+      "q": "Où s'est tenue la réunion qui a créé le club en octobre 1886 ?",
+      "options": [
+        "Romsey Abbey",
+        "L'hôtel The White Horse",
+        "Romsey School",
+        "Romsey Town Hall"
+      ],
+      "answer": 3,
+      "fact": "La réunion de fondation s'est tenue au Town Hall le 12 octobre 1886 et a été rapportée dans le Hampshire Advertiser."
+    },
+    {
+      "theme": "Premières années",
+      "level": 2,
+      "q": "Quelle ville le Romsey a-t-il visitée pour son premier match documenté le 27 octobre 1886 ?",
+      "options": [
+        "Eastleigh",
+        "Salisbury",
+        "Winchester",
+        "Southampton"
+      ],
+      "answer": 2,
+      "fact": "Le Romsey jouait à l'extérieur à Winchester. Le résultat a été enregistré comme un but et deux essais contre deux essais pour Romsey, car Winchester jouait à la balle ovale."
+    },
+    {
+      "theme": "Premières années",
+      "level": 3,
+      "q": "Qui a été choisi comme premier capitaine du Romsey Town en 1886 ?",
+      "options": [
+        "R Randell",
+        "H. C. Gerrish",
+        "R. Godfrey",
+        "Mr Hellyer"
+      ],
+      "answer": 0,
+      "fact": "R Randell était capitaine, H. C. Gerrish et R. Godfrey étaient secrétaires conjoints et Mr Hellyer était trésorier."
+    },
+    {
+      "theme": "Premières années",
+      "level": 2,
+      "q": "De quelle ligue le Romsey Town a-t-il été membre fondateur en 1908 ?",
+      "options": [
+        "The Wessex League",
+        "The Hampshire League",
+        "The Southampton League",
+        "The Salisbury & District League"
+      ],
+      "answer": 2,
+      "fact": "Le Romsey Town a été membre fondateur de la Southampton League en 1908."
+    },
+    {
+      "theme": "Premières années",
+      "level": 2,
+      "q": "Quelle coupe le Romsey Town a-t-il remportée pour la première fois en 1900-01 ?",
+      "options": [
+        "Hampshire Senior Cup",
+        "Hampshire Junior Cup",
+        "FA Vase",
+        "Southampton Senior Cup"
+      ],
+      "answer": 1,
+      "fact": "Le Romsey a remporté pour la première fois la Hampshire Junior Cup en 1900-01, puis l'a soulevée de nouveau en 1909-10 et 1923-24."
+    },
+    {
+      "theme": "Premières années",
+      "level": 3,
+      "q": "Où le Romsey Town jouait-il dans ses premières années, avant de s'installer à Priestlands en 1930 ?",
+      "options": [
+        "The Bypass Ground",
+        "South Front",
+        "Alma Road",
+        "Testwood Park"
+      ],
+      "answer": 2,
+      "fact": "Les premiers terrains du club se trouvaient à Alma Road, depuis construit. Priestlands était son domicile à partir de 1930."
+    },
+    {
+      "theme": "L'après-guerre",
+      "level": 1,
+      "q": "Quelle ligue le Romsey Town a-t-il rejointe en 1946 après sa reformation suivant la Seconde Guerre mondiale ?",
+      "options": [
+        "The Wessex League",
+        "The Southampton League",
+        "The Southern League",
+        "The Hampshire League"
+      ],
+      "answer": 3,
+      "fact": "Le Romsey s'est reformé après la guerre, a rejoint la Hampshire League en 1946 et est monté comme dauphin de Division 3."
+    },
+    {
+      "theme": "L'après-guerre",
+      "level": 3,
+      "q": "Quel terrain a été le domicile du Romsey Town de 1930 jusqu'aux années 1950 ?",
+      "options": [
+        "Alma Road",
+        "The Bypass Ground",
+        "Broadlands Park",
+        "Priestlands"
+      ],
+      "answer": 3,
+      "fact": "Priestlands était son domicile depuis 1930 et le site accueille aujourd'hui l'école de Romsey."
+    },
+    {
+      "theme": "L'après-guerre",
+      "level": 2,
+      "q": "Quelle division le Romsey Town a-t-il remportée du premier coup en 1975-76 ?",
+      "options": [
+        "Hampshire League Division 4",
+        "Hampshire League Division 1",
+        "Hampshire League Division 2",
+        "Hampshire League Premier Division"
+      ],
+      "answer": 0,
+      "fact": "Le Romsey a remporté le titre de Hampshire League Division 4 en 1975-76 du premier coup."
+    },
+    {
+      "theme": "L'après-guerre",
+      "level": 3,
+      "q": "Quel club le Romsey Town a-t-il battu 1-0 à The Dell pour remporter la Hampshire Senior Cup ?",
+      "options": [
+        "Farnborough Town",
+        "Eastleigh",
+        "Totton",
+        "Andover"
+      ],
+      "answer": 0,
+      "fact": "Le Romsey a battu Farnborough Town 1-0 à The Dell, le stade de Southampton, pour soulever la Hampshire Senior Cup."
+    },
+    {
+      "theme": "L'après-guerre",
+      "level": 2,
+      "q": "Quelle division de Hampshire League le Romsey Town a-t-il remportée en 1978-79 ?",
+      "options": [
+        "Division 2",
+        "Division 1",
+        "Division 3",
+        "Division 4"
+      ],
+      "answer": 0,
+      "fact": "Le Romsey a été champion de Division 2 en 1978-79."
+    },
+    {
+      "theme": "L'après-guerre",
+      "level": 3,
+      "q": "Qui le Romsey Town a-t-il battu 2-1 à The Dell en finale de la Southampton Senior Cup 1974 ?",
+      "options": [
+        "Esso (Fawley)",
+        "Totton Youth",
+        "Eastleigh",
+        "Fawley AFC"
+      ],
+      "answer": 1,
+      "fact": "Le Romsey a battu Totton Youth 2-1 à The Dell en 1974 et a de nouveau remporté la coupe en 1995, en battant Esso (Fawley) 2-1."
+    },
+    {
+      "theme": "L'après-guerre",
+      "level": 3,
+      "q": "Quel titre de champion le Romsey Town a-t-il remporté à la fois en 1980-81 et 1983-84 ?",
+      "options": [
+        "Hampshire League Premier Division",
+        "Southampton League Premier Division",
+        "Wessex League",
+        "Salisbury & District League"
+      ],
+      "answer": 1,
+      "fact": "Le Romsey a remporté la Premier Division de la Southampton League en 1980-81 et 1983-84."
+    },
+    {
+      "theme": "L'après-guerre",
+      "level": 2,
+      "q": "Quelle coupe le Romsey Town a-t-il remportée en 1977-78, la saison où il a été dauphin de Division 3 ?",
+      "options": [
+        "Hampshire Senior Cup",
+        "FA Vase",
+        "Southampton Senior Cup",
+        "Hampshire Intermediate Cup"
+      ],
+      "answer": 3,
+      "fact": "Le Romsey a remporté la Hampshire Intermediate Cup en 1977-78, après l'avoir déjà gagnée en 1925-26 et 1930-31."
+    },
+    {
+      "theme": "La gloire en Wessex",
+      "level": 1,
+      "q": "En quelle année le Romsey Town a-t-il été membre fondateur de la Wessex League ?",
+      "options": [
+        "1976",
+        "1996",
+        "1986",
+        "2004"
+      ],
+      "answer": 2,
+      "fact": "Le Romsey a été l'un des 17 membres fondateurs de la Wessex League en 1986-87."
+    },
+    {
+      "theme": "La gloire en Wessex",
+      "level": 1,
+      "q": "En quelle saison le Romsey Town a-t-il remporté le titre de Wessex League ?",
+      "options": [
+        "1989-90",
+        "1986-87",
+        "1996-97",
+        "2006-07"
+      ],
+      "answer": 0,
+      "fact": "Le Romsey a remporté la Wessex League en 1989-90 avec 25 victoires, 6 nuls et 5 défaites en 36 matches."
+    },
+    {
+      "theme": "La gloire en Wessex",
+      "level": 2,
+      "q": "Combien de points le Romsey Town a-t-il pris lors de sa saison du titre 1989-90 ?",
+      "options": [
+        "71",
+        "81",
+        "76",
+        "86"
+      ],
+      "answer": 1,
+      "fact": "Le Romsey a pris 81 points, avec 84 buts marqués et 31 encaissés."
+    },
+    {
+      "theme": "La gloire en Wessex",
+      "level": 3,
+      "q": "Quel club a terminé dauphin du Romsey Town dans la Wessex League 1989-90 ?",
+      "options": [
+        "Newport IOW",
+        "AFC Totton",
+        "Eastleigh",
+        "Lymington Town"
+      ],
+      "answer": 0,
+      "fact": "Newport (île de Wight) a terminé deuxième avec 79 points, deux derrière le Romsey."
+    },
+    {
+      "theme": "La gloire en Wessex",
+      "level": 2,
+      "q": "En quelle saison le Romsey Town a-t-il terminé dernier de la Wessex League et été relégué ?",
+      "options": [
+        "1989-90",
+        "1992-93",
+        "1996-97",
+        "2001-02"
+      ],
+      "answer": 1,
+      "fact": "Le Romsey a terminé 21e sur 21 en 1992-93 et a de nouveau été relégué la saison suivante."
+    },
+    {
+      "theme": "La gloire en Wessex",
+      "level": 3,
+      "q": "Combien de buts le Romsey Town a-t-il encaissés lors de la saison 1997-98 de Wessex League, terminée à la dernière place ?",
+      "options": [
+        "134",
+        "104",
+        "114",
+        "124"
+      ],
+      "answer": 0,
+      "fact": "Le Romsey a encaissé 134 buts en 38 matches de championnat en 1997-98 et a été relégué."
+    },
+    {
+      "theme": "La gloire en Wessex",
+      "level": 2,
+      "q": "En quelle saison le Romsey Town a-t-il rejoint la Wessex League dans la nouvelle Division Two ?",
+      "options": [
+        "1996-97",
+        "2006-07",
+        "2013-14",
+        "2004-05"
+      ],
+      "answer": 3,
+      "fact": "Le Romsey est membre de la Wessex League sans interruption depuis 2004-05."
+    },
+    {
+      "theme": "La gloire en Wessex",
+      "level": 3,
+      "q": "En quelle saison le Romsey Town a-t-il été promu en Premier Division de la Wessex League ?",
+      "options": [
+        "2004-05",
+        "2006-07",
+        "2010-11",
+        "2013-14"
+      ],
+      "answer": 1,
+      "fact": "Le Romsey a terminé troisième de Division One en 2006-07 pour obtenir la montée."
+    },
+    {
+      "theme": "La gloire en Wessex",
+      "level": 2,
+      "q": "En quelle saison le Romsey Town est-il redescendu en Division One de la Wessex League ?",
+      "options": [
+        "2006-07",
+        "2013-14",
+        "2017-18",
+        "2022-23"
+      ],
+      "answer": 1,
+      "fact": "Le Romsey a terminé dernier de Premier Division en 2013-14, avec un point de pénalité."
+    },
+    {
+      "theme": "Le Bypass Ground",
+      "level": 1,
+      "q": "Quel est le nom officiel du stade du Romsey Town ?",
+      "options": [
+        "The Snows Stadium",
+        "Testwood Stadium",
+        "The AEC Protection Ground",
+        "Mansfield Park"
+      ],
+      "answer": 2,
+      "fact": "Son nom officiel est AEC Protection Ground, mais tout le monde l'appelle le Bypass Ground. Il se trouve à South Front, à Romsey."
+    },
+    {
+      "theme": "Le Bypass Ground",
+      "level": 1,
+      "q": "Le long de quelle route se trouve le Bypass Ground ?",
+      "options": [
+        "La M27",
+        "La A36",
+        "La A27",
+        "La A3057"
+      ],
+      "answer": 2,
+      "fact": "Le stade est au bord de la déviation A27 de Romsey, à environ un kilomètre au sud de la gare de Romsey."
+    },
+    {
+      "theme": "Le Bypass Ground",
+      "level": 2,
+      "q": "En quelle année le Romsey Town s'est-il installé au Bypass Ground ?",
+      "options": [
+        "1930",
+        "1946",
+        "1956",
+        "1966"
+      ],
+      "answer": 2,
+      "fact": "Le club s'est installé en 1956 après avoir pris un bail de 99 ans sur un terrain du domaine de Broadlands."
+    },
+    {
+      "theme": "Le Bypass Ground",
+      "level": 3,
+      "q": "Qui a loué le terrain du Bypass Ground au Romsey Town ?",
+      "options": [
+        "Romsey Town Council",
+        "Le domaine de Broadlands",
+        "Test Valley Borough Council",
+        "Romsey Abbey"
+      ],
+      "answer": 1,
+      "fact": "Le club a pris un bail de 99 ans auprès du domaine de Broadlands."
+    },
+    {
+      "theme": "Le Bypass Ground",
+      "level": 2,
+      "q": "Quelle est la capacité du Bypass Ground ?",
+      "options": [
+        "1 500",
+        "500",
+        "5 000",
+        "12 000"
+      ],
+      "answer": 0,
+      "fact": "Le stade accueille environ 1 500 spectateurs, avec une tribune assise et des toits sur deux côtés."
+    },
+    {
+      "theme": "Le Bypass Ground",
+      "level": 3,
+      "q": "Quel club féminin partage le Bypass Ground pour ses matches à domicile ?",
+      "options": [
+        "Southampton Women's FC",
+        "Eastleigh Women",
+        "Winchester City Women",
+        "AFC Totton Ladies"
+      ],
+      "answer": 0,
+      "fact": "Southampton Women's FC a disputé des matches à domicile au Bypass Ground."
+    },
+    {
+      "theme": "Le Bypass Ground",
+      "level": 2,
+      "q": "Pourquoi le match à domicile du Romsey contre New Milton Town le 1er septembre 2026 a-t-il été déplacé à New Milton ?",
+      "options": [
+        "Terrain gelé",
+        "Problèmes d'éclairage",
+        "Terrain détrempé",
+        "Match à rejouer en coupe"
+      ],
+      "answer": 1,
+      "fact": "Des problèmes d'éclairage ont obligé à déplacer le match au GD Print Stadium de New Milton."
+    },
+    {
+      "theme": "Le Bypass Ground",
+      "level": 1,
+      "q": "Quel type de terrain y a-t-il au Bypass Ground ?",
+      "options": [
+        "Synthétique 3G",
+        "Gazon hybride",
+        "Gravier",
+        "Gazon naturel"
+      ],
+      "answer": 3,
+      "fact": "Le Bypass Ground dispose d'un terrain en gazon naturel de taille réglementaire avec des projecteurs."
+    },
+    {
+      "theme": "Jours de coupe",
+      "level": 1,
+      "q": "Quel est le tour le plus lointain atteint par le Romsey Town en FA Cup ?",
+      "options": [
+        "Quatrième tour de qualification",
+        "Premier tour principal",
+        "Deuxième tour principal",
+        "Quart de finale"
+      ],
+      "answer": 0,
+      "fact": "Le Romsey a atteint le quatrième tour de qualification en 1990-91, à un tour du premier tour principal."
+    },
+    {
+      "theme": "Jours de coupe",
+      "level": 3,
+      "q": "En quelle saison le Romsey Town a-t-il atteint le quatrième tour de qualification de la FA Cup ?",
+      "options": [
+        "1988-89",
+        "1992-93",
+        "1990-91",
+        "2006-07"
+      ],
+      "answer": 2,
+      "fact": "Le Romsey a battu Frome Town, Chard Town, Stroud et Newport IOW pour atteindre le quatrième tour de qualification en 1990-91."
+    },
+    {
+      "theme": "Jours de coupe",
+      "level": 3,
+      "q": "Quel club a battu le Romsey Town 2-1 au quatrième tour de qualification de la FA Cup 1990-91 ?",
+      "options": [
+        "Bognor Regis Town",
+        "Northampton Town",
+        "Newport IOW",
+        "Littlehampton Town"
+      ],
+      "answer": 3,
+      "fact": "Littlehampton Town s'est imposé 2-1 à Romsey le 27 octobre 1990, puis a perdu 0-4 à Northampton Town au premier tour."
+    },
+    {
+      "theme": "Jours de coupe",
+      "level": 2,
+      "q": "Quel club a battu le Romsey Town 9-2 en FA Cup en 1992-93, la plus lourde défaite du club dans la compétition ?",
+      "options": [
+        "Littlehampton Town",
+        "Chard Town",
+        "Bognor Regis Town",
+        "Stroud"
+      ],
+      "answer": 2,
+      "fact": "Le Romsey a perdu 9-2 à Bognor Regis Town en FA Cup 1992-93."
+    },
+    {
+      "theme": "Jours de coupe",
+      "level": 2,
+      "q": "Jusqu'où le Romsey Town est-il allé en FA Vase ?",
+      "options": [
+        "Premier tour principal",
+        "Troisième tour principal",
+        "Quatrième tour principal",
+        "Finale"
+      ],
+      "answer": 1,
+      "fact": "Le Romsey a atteint le troisième tour de la FA Vase en 1982-83 et de nouveau en 1988-89."
+    },
+    {
+      "theme": "Jours de coupe",
+      "level": 3,
+      "q": "Quel club a mis fin au parcours du Romsey en FA Vase 1988-89 au troisième tour ?",
+      "options": [
+        "Three Bridges",
+        "AFC Totton",
+        "Bridport",
+        "Newbury"
+      ],
+      "answer": 2,
+      "fact": "Le Romsey a battu Newbury, l'AFC Totton après un match à rejouer et Hythe Town, puis a perdu 1-2 à domicile contre Bridport."
+    },
+    {
+      "theme": "Jours de coupe",
+      "level": 3,
+      "q": "Quel club a battu le Romsey 3-2 au troisième tour de la FA Vase en 1982-83 ?",
+      "options": [
+        "Hungerford Town",
+        "Burgess Hill Town",
+        "Three Bridges",
+        "Bridport"
+      ],
+      "answer": 2,
+      "fact": "Le Romsey a battu Pirelli General, Burgess Hill Town et Hungerford Town avant de perdre 3-2 à Three Bridges."
+    },
+    {
+      "theme": "Monuments de Romsey",
+      "level": 1,
+      "q": "Quelle grande église médiévale se dresse au centre de Romsey ?",
+      "options": [
+        "Salisbury Cathedral",
+        "Romsey Abbey",
+        "Winchester Cathedral",
+        "Christchurch Priory"
+      ],
+      "answer": 1,
+      "fact": "Romsey Abbey est la plus grande église paroissiale du Hampshire."
+    },
+    {
+      "theme": "Monuments de Romsey",
+      "level": 1,
+      "q": "Quelle rivière traverse Romsey ?",
+      "options": [
+        "La River Itchen",
+        "La River Test",
+        "La River Avon",
+        "La River Hamble"
+      ],
+      "answer": 1,
+      "fact": "La River Test est une rivière crayeuse célèbre pour la pêche à la mouche, surtout à la truite."
+    },
+    {
+      "theme": "Monuments de Romsey",
+      "level": 3,
+      "q": "En quelle année la première église a-t-elle été fondée à Romsey Abbey ?",
+      "options": [
+        "1066",
+        "1120",
+        "907",
+        "1215"
+      ],
+      "answer": 2,
+      "fact": "Édouard l'Ancien l'a fondée en 907 pour sa fille Aelflaed. L'édifice normand actuel a été commencé vers 1120."
+    },
+    {
+      "theme": "Monuments de Romsey",
+      "level": 2,
+      "q": "Environ combien d'habitants vivaient à Romsey au recensement de 2021 ?",
+      "options": [
+        "Environ 5 000",
+        "Environ 50 000",
+        "Environ 100 000",
+        "Environ 20 700"
+      ],
+      "answer": 3,
+      "fact": "Romsey comptait 20 746 habitants au recensement de 2021."
+    },
+    {
+      "theme": "Monuments de Romsey",
+      "level": 1,
+      "q": "Quelle grande demeure de campagne près de Romsey était le foyer de Lord Mountbatten of Burma ?",
+      "options": [
+        "Broadlands",
+        "Highclere Castle",
+        "Wilton House",
+        "Blenheim Palace"
+      ],
+      "answer": 0,
+      "fact": "Broadlands a été remanié par Capability Brown à partir de 1767 et a été le foyer de Lord Palmerston et du comte Mountbatten."
+    },
+    {
+      "theme": "Monuments de Romsey",
+      "level": 1,
+      "q": "Quel couple royal a passé les premiers jours de sa lune de miel à Broadlands en 1981 ?",
+      "options": [
+        "William et Kate",
+        "Harry et Meghan",
+        "Andrew et Sarah",
+        "Charles et Diana"
+      ],
+      "answer": 3,
+      "fact": "Charles et Diana ont passé les trois premiers jours de leur lune de miel à Broadlands en 1981."
+    },
+    {
+      "theme": "Monuments de Romsey",
+      "level": 2,
+      "q": "Quel bâtiment du XIIIe siècle à Romsey a été endommagé par un incendie en février 2025 ?",
+      "options": [
+        "Romsey Abbey",
+        "Broadlands",
+        "Sadler's Mill",
+        "King John's House"
+      ],
+      "answer": 3,
+      "fact": "King John's House a été construit en 1256 et a été endommagé par un incendie en février 2025."
+    },
+    {
+      "theme": "Le club aujourd'hui",
+      "level": 1,
+      "q": "Avec quel club le Romsey Town a-t-il fusionné en mai 2026 ?",
+      "options": [
+        "Romsey Town Youth FC",
+        "Totton & Eling",
+        "Folland Sports",
+        "New Milton Town"
+      ],
+      "answer": 0,
+      "fact": "La fusion avec Romsey Town Youth FC a été annoncée le 4 mai 2026."
+    },
+    {
+      "theme": "Le club aujourd'hui",
+      "level": 1,
+      "q": "Quelles sont les couleurs à domicile du Romsey Town depuis la fusion de 2026 ?",
+      "options": [
+        "Rouge et noir",
+        "Bleu et blanc",
+        "Vert et blanc",
+        "Marine et jaune"
+      ],
+      "answer": 3,
+      "fact": "L'équipe masculine a repris les couleurs marine et jaune du club de jeunes, à la place du rouge et noir, et un nouvel écusson avec les monuments de la ville."
+    },
+    {
+      "theme": "Le club aujourd'hui",
+      "level": 2,
+      "q": "Comment s'appelait le Romsey Town Youth FC à sa création en 1972 ?",
+      "options": [
+        "Testwood",
+        "Tadburn",
+        "Broadlands",
+        "Abbey United"
+      ],
+      "answer": 1,
+      "fact": "Il a été créé en 1972 sous le nom de Tadburn, est devenu Tadburn Youth FC en 2000 puis Romsey Town Youth FC en 2011."
+    },
+    {
+      "theme": "Le club aujourd'hui",
+      "level": 2,
+      "q": "Dans quelle ligue le Romsey Town joue-t-il pendant la saison 2026-27 ?",
+      "options": [
+        "Wessex League Premier Division",
+        "Hampshire League Premier Division",
+        "Wessex League Division One",
+        "Southern League Division One South"
+      ],
+      "answer": 2,
+      "fact": "Le Romsey joue au niveau 6 (palier 10). Il a terminé 8e sur 22 en 2025-26."
+    },
+    {
+      "theme": "Le club aujourd'hui",
+      "level": 3,
+      "q": "Qui a été nommé entraîneur de l'équipe première du Romsey Town en décembre 2026 ?",
+      "options": [
+        "Andy Samuels",
+        "Neil Langridge",
+        "Francis Benali",
+        "Matt Maybury"
+      ],
+      "answer": 3,
+      "fact": "Andy Samuels a été démis le 8 décembre 2026 et Matt Maybury a pris la tête de l'équipe première."
+    },
+    {
+      "theme": "Le club aujourd'hui",
+      "level": 3,
+      "q": "Quel ancien défenseur de Southampton a entraîné l'équipe réserve du Romsey Town jusqu'en 2012 ?",
+      "options": [
+        "Francis Benali",
+        "Matt Le Tissier",
+        "Jason Dodd",
+        "Claus Lundekvam"
+      ],
+      "answer": 0,
+      "fact": "L'ancien arrière des Saints Francis Benali a été entraîneur de l'équipe réserve et a démissionné en 2012."
+    }
+  ]
+}

@@ -1,0 +1,429 @@
+{
+  "id": "swindon-town",
+  "questions": [
+    {
+      "theme": "Identité du club",
+      "level": 1,
+      "q": "Quel est le principal surnom de Swindon Town ?",
+      "options": ["The Robins", "The Owls", "The Bantams", "The Saddlers"],
+      "answer": 0,
+      "fact": "Swindon est surnommé les Robins, en référence à ses maillots rouges et au rouge-gorge, le petit oiseau au poitrail rouge."
+    },
+    {
+      "theme": "Identité du club",
+      "level": 1,
+      "q": "En quelle année Swindon Town a-t-il été fondé ?",
+      "options": ["1869", "1879", "1888", "1894"],
+      "answer": 1,
+      "fact": "Le club a été fondé en 1879 par le révérend William Pitt de Liddington."
+    },
+    {
+      "theme": "Identité du club",
+      "level": 1,
+      "q": "Quel était le nom du club à sa création en 1879 ?",
+      "options": ["Swindon Sparta", "Swindon Town", "Swindon AFC", "Swindon Rovers"],
+      "answer": 2,
+      "fact": "Le club a débuté sous le nom de Swindon AFC, est devenu les Spartans en 1880 et a finalement adopté Swindon Town en 1883."
+    },
+    {
+      "theme": "Identité du club",
+      "level": 1,
+      "q": "Quel stade est le terrain de Swindon Town ?",
+      "options": ["The County Ground", "Kingsmeadow", "Meadow Lane", "Vale Park"],
+      "answer": 0,
+      "fact": "Swindon joue au County Ground depuis 1896. Le stade compte 15 728 places."
+    },
+    {
+      "theme": "Identité du club",
+      "level": 2,
+      "q": "En quelle année Swindon est-il passé à ses fameux maillots rouges ?",
+      "options": ["1886", "1894", "1901", "1910"],
+      "answer": 2,
+      "fact": "Swindon est passé au rouge en 1901 après des problèmes d'approvisionnement en teinture verte. La presse locale l'a surnommé les Robins peu après."
+    },
+    {
+      "theme": "Identité du club",
+      "level": 2,
+      "q": "Swindon Town est devenu professionnel en 1894 comme membre fondateur de quelle ligue ?",
+      "options": ["La Football League", "La Southern League", "La Western League", "La Isthmian League"],
+      "answer": 1,
+      "fact": "Swindon est devenu professionnel en 1894 et a été membre fondateur de la Southern League, la principale ligue des clubs du sud à l'époque."
+    },
+    {
+      "theme": "Stade et supporters",
+      "level": 1,
+      "q": "Quel virage du County Ground accueille un noyau de supporters de Swindon depuis les années 1980 ?",
+      "options": ["The Kop", "The Holte End", "The Town End", "The Stretford End"],
+      "answer": 2,
+      "fact": "Les supporters les plus fervents de Swindon se rassemblent au Town End depuis les années 1980, où plusieurs fanzines du club sont nés."
+    },
+    {
+      "theme": "Stade et supporters",
+      "level": 1,
+      "q": "En quelle année Swindon est-il devenu le premier club de la Football League à installer des projecteurs ?",
+      "options": ["1935", "1951", "1963", "1978"],
+      "answer": 1,
+      "fact": "Swindon a installé des projecteurs en 1951 pour 350 £ et les a utilisés pour la première fois lors d'un match contre Bristol City le 2 avril 1951."
+    },
+    {
+      "theme": "Stade et supporters",
+      "level": 2,
+      "q": "En quelle année Swindon s'est-il installé au County Ground ?",
+      "options": ["1886", "1896", "1906", "1920"],
+      "answer": 1,
+      "fact": "Swindon joue sur le site du County Ground depuis 1896, après avoir évolué auparavant près d'Okus Quarry, à Lansdown Road et à The Croft."
+    },
+    {
+      "theme": "Stade et supporters",
+      "level": 2,
+      "q": "Quelle est l'affluence record du County Ground ?",
+      "options": ["24 424", "28 123", "32 000", "40 000"],
+      "answer": 2,
+      "fact": "32 000 spectateurs ont assisté au match de Swindon contre Arsenal au troisième tour de la FA Cup le 15 janvier 1972."
+    },
+    {
+      "theme": "Stade et supporters",
+      "level": 2,
+      "q": "Quelle tribune du County Ground porte le nom d'un héros de finale de coupe de Swindon ?",
+      "options": ["The Don Rogers Stand", "The John Trollope Stand", "The Glenn Hoddle Stand", "The Harry Morris Stand"],
+      "answer": 0,
+      "fact": "La Don Rogers Stand porte le nom de l'ailier qui a marqué deux fois lors de la victoire en finale de la League Cup 1969 contre Arsenal."
+    },
+    {
+      "theme": "Stade et supporters",
+      "level": 3,
+      "q": "Où Swindon jouait-il juste avant de s'installer au County Ground en 1896 ?",
+      "options": ["Lansdown Road", "Un terrain près de The Croft", "Okus Quarry", "Bradford Road"],
+      "answer": 1,
+      "fact": "Avant le County Ground, Swindon a joué pendant onze ans sur un terrain près de The Croft, après avoir quitté Lansdown Road."
+    },
+    {
+      "theme": "Stade et supporters",
+      "level": 3,
+      "q": "En 2023, Swindon a racheté le County Ground dans une coentreprise avec quel groupe de supporters ?",
+      "options": ["TrustSTFC", "Supporters Direct", "The Robins Trust", "The Town End Trust"],
+      "answer": 0,
+      "fact": "Le 24 mars 2023, Swindon a racheté le County Ground pour 2,3 millions de livres avec TrustSTFC, donnant aux supporters la possibilité d'être copropriétaires du stade."
+    },
+    {
+      "theme": "Histoire du club",
+      "level": 1,
+      "q": "En quelle année Swindon Town est-il entré pour la première fois en Football League ?",
+      "options": ["1905", "1920", "1930", "1947"],
+      "answer": 1,
+      "fact": "Swindon a rejoint la Football League en 1920 comme membre fondateur de la Third Division."
+    },
+    {
+      "theme": "Histoire du club",
+      "level": 1,
+      "q": "Swindon a gagné son premier match de Football League 9-1 en 1920 contre quel club ?",
+      "options": ["Luton Town", "Plymouth Argyle", "Bristol Rovers", "Northampton Town"],
+      "answer": 0,
+      "fact": "Swindon a battu Luton Town 9-1 lors de la première journée de la saison 1920-21, un record de victoire en championnat toujours en vigueur."
+    },
+    {
+      "theme": "Histoire du club",
+      "level": 1,
+      "q": "Swindon Town a remporté la finale de la League Cup 1969 3-1 contre quel club ?",
+      "options": ["Arsenal", "Leeds United", "Liverpool", "West Bromwich Albion"],
+      "answer": 0,
+      "fact": "Swindon a battu Arsenal 3-1 à Wembley en 1969 pour remporter la League Cup, la seule fois de son histoire."
+    },
+    {
+      "theme": "Histoire du club",
+      "level": 3,
+      "q": "Combien de saisons Swindon Town a-t-il passées en Premier League ?",
+      "options": ["Une", "Deux", "Trois", "Cinq"],
+      "answer": 0,
+      "fact": "Swindon a joué une saison en Premier League, 1993-94, et a été relégué à la fin de celle-ci."
+    },
+    {
+      "theme": "Histoire du club",
+      "level": 2,
+      "q": "Swindon a atteint la Premier League en 1993 en battant quel club 4-3 en finale des play-offs ?",
+      "options": ["Leicester City", "Newcastle United", "Sheffield United", "Sunderland"],
+      "answer": 0,
+      "fact": "Swindon a battu Leicester City 4-3 en finale des play-offs de First Division 1993 à Wembley, après avoir mené 3-0."
+    },
+    {
+      "theme": "Histoire du club",
+      "level": 2,
+      "q": "Quel entraîneur a mené Swindon au titre de League Two en 2011-12 ?",
+      "options": ["Paolo Di Canio", "Danny Wilson", "Kevin MacDonald", "Mark Cooper"],
+      "answer": 0,
+      "fact": "Paolo Di Canio est devenu entraîneur de Swindon en 2011 et a remporté le titre de League Two dès sa première saison."
+    },
+    {
+      "theme": "Histoire du club",
+      "level": 2,
+      "q": "Quel record Swindon a-t-il établi lors de sa seule saison en Premier League, 1993-94 ?",
+      "options": ["Le moins de points", "Le plus de buts encaissés", "Le plus de cartons rouges", "Le plus de défaites à domicile"],
+      "answer": 1,
+      "fact": "Swindon a encaissé 100 buts en 1993-94, un record de Premier League sur une saison de 38 matchs."
+    },
+    {
+      "theme": "Histoire du club",
+      "level": 2,
+      "q": "En 2006, Swindon est devenu le premier ancien club de Premier League à être relégué dans quelle division ?",
+      "options": ["League One", "La Conference", "League Two", "La Southern League"],
+      "answer": 2,
+      "fact": "Swindon a été relégué en League Two en 2006, devenant le premier ancien club de Premier League à descendre en quatrième division."
+    },
+    {
+      "theme": "Histoire du club",
+      "level": 2,
+      "q": "Quel club de Premier League Swindon a-t-il éliminé de la FA Cup en 2011-12 ?",
+      "options": ["Wigan Athletic", "Bolton Wanderers", "Blackburn Rovers", "Wolverhampton Wanderers"],
+      "answer": 0,
+      "fact": "Swindon a battu Wigan Athletic au troisième tour de la FA Cup 2011-12 avant de perdre contre Leicester City au quatrième tour."
+    },
+    {
+      "theme": "Histoire du club",
+      "level": 3,
+      "q": "Combien de points Swindon a-t-il obtenus en remportant le titre de Fourth Division en 1985-86 ?",
+      "options": ["96", "100", "102", "106"],
+      "answer": 2,
+      "fact": "Swindon a remporté la Fourth Division en 1985-86 avec 102 points sous Lou Macari, le deuxième club à dépasser 100 points sur une saison."
+    },
+    {
+      "theme": "Histoire du club",
+      "level": 3,
+      "q": "Qui a marqué le but vainqueur de Swindon en finale des play-offs de Second Division 1990 contre Sunderland ?",
+      "options": ["Alan McLoughlin", "Don Rogers", "Steve White", "Paul Bodin"],
+      "answer": 0,
+      "fact": "Alan McLoughlin a marqué à la 25e minute et Swindon a battu Sunderland 1-0 à Wembley en finale des play-offs 1990."
+    },
+    {
+      "theme": "Histoire du club",
+      "level": 3,
+      "q": "Que s'est-il passé pour Swindon dix jours après sa victoire en finale des play-offs 1990 ?",
+      "options": ["Le club a été condamné à une amende pour troubles des supporters", "Le club a été rétrogradé pour paiements illégaux", "Le club a été déchu du trophée", "Le club a reçu l'ordre de rejouer la finale"],
+      "answer": 1,
+      "fact": "Swindon a été reconnu coupable de 35 chefs de paiements illégaux aux joueurs et rétrogradé de deux divisions, réduit à une en appel, si bien que Sunderland est monté."
+    },
+    {
+      "theme": "Palmarès et coupes",
+      "level": 1,
+      "q": "Combien de fois Swindon Town a-t-il remporté la League Cup ?",
+      "options": ["Aucune fois", "Une fois", "Deux fois", "Trois fois"],
+      "answer": 1,
+      "fact": "Swindon a remporté la League Cup une fois, en battant Arsenal 3-1 en finale 1969."
+    },
+    {
+      "theme": "Palmarès et coupes",
+      "level": 1,
+      "q": "Quel grand trophée Swindon Town a-t-il remporté en 1969 ?",
+      "options": ["La FA Cup", "La League Cup", "Le Football League Trophy", "La coupe du pays de Galles"],
+      "answer": 1,
+      "fact": "Swindon a remporté la League Cup 1968-69, le seul grand trophée du club."
+    },
+    {
+      "theme": "Palmarès et coupes",
+      "level": 1,
+      "q": "Swindon a atteint les demi-finales de la FA Cup en 1909-10 et lors de quelle autre saison ?",
+      "options": ["1911-12", "1920-21", "1937-38", "1968-69"],
+      "answer": 0,
+      "fact": "Swindon a atteint les demi-finales de la FA Cup en 1909-10, perdues contre Newcastle United, et en 1911-12, perdues contre Barnsley après un match d'appui."
+    },
+    {
+      "theme": "Palmarès et coupes",
+      "level": 2,
+      "q": "Quel club a battu Swindon 2-0 en finale du Football League Trophy 2012 ?",
+      "options": ["Chesterfield", "Carlisle United", "Crewe Alexandra", "Southend United"],
+      "answer": 0,
+      "fact": "Chesterfield a battu Swindon 2-0 à Wembley en finale du Football League Trophy 2012, avec un but contre son camp et un but de Craig Westcarr."
+    },
+    {
+      "theme": "Palmarès et coupes",
+      "level": 3,
+      "q": "Lors de quelle saison Swindon a-t-il remporté le championnat de Southern League ?",
+      "options": ["1894-95", "1901-02", "1910-11", "1920-21"],
+      "answer": 2,
+      "fact": "Swindon a remporté la Southern League en 1910-11 puis a disputé le FA Charity Shield contre Manchester United."
+    },
+    {
+      "theme": "Palmarès et coupes",
+      "level": 2,
+      "q": "Quelle compétition européenne Swindon a-t-il découverte en 1969 comme vainqueur de la League Cup ?",
+      "options": ["La Coupe des villes de foires", "La Coupe d'Europe des clubs champions", "La Coupe des coupes", "La Coupe UEFA"],
+      "answer": 0,
+      "fact": "Vainqueur de la League Cup, Swindon a participé à la Coupe des villes de foires 1969-70, sa première campagne européenne."
+    },
+    {
+      "theme": "Palmarès et coupes",
+      "level": 3,
+      "q": "Quel titre Swindon a-t-il remporté en 1986 sous Lou Macari ?",
+      "options": ["La Fourth Division", "La Third Division", "Le FA Trophy", "La League Cup"],
+      "answer": 0,
+      "fact": "Swindon a remporté la Fourth Division en 1985-86 avec 102 points, puis les play-offs de Third Division un an plus tard."
+    },
+    {
+      "theme": "Palmarès et coupes",
+      "level": 3,
+      "q": "Quel club a battu Swindon 1-0 à Wembley en finale des play-offs de League One 2010 ?",
+      "options": ["Millwall", "Leeds United", "Charlton Athletic", "Huddersfield Town"],
+      "answer": 0,
+      "fact": "Millwall a battu Swindon 1-0 à Wembley en 2010, la première défaite de Swindon dans ce stade."
+    },
+    {
+      "theme": "Palmarès et coupes",
+      "level": 2,
+      "q": "Quel club Swindon a-t-il battu 5-0 pour remporter le titre de League Two 2011-12 ?",
+      "options": ["Port Vale", "Oxford United", "Crawley Town", "Shrewsbury Town"],
+      "answer": 0,
+      "fact": "Swindon a battu Port Vale 5-0 au County Ground en avril 2012 pour s'assurer le titre de League Two sous Paolo Di Canio."
+    },
+    {
+      "theme": "Palmarès et coupes",
+      "level": 3,
+      "q": "Quel trophée anglo-italien Swindon a-t-il remporté en 1969 après avoir battu Arsenal à Wembley ?",
+      "options": ["L'Anglo-Italian League Cup", "L'Anglo-Italian Cup", "La Texaco Cup", "La Watney Cup"],
+      "answer": 0,
+      "fact": "Swindon a remporté l'Anglo-Italian League Cup 1969, puis a ajouté l'Anglo-Italian Cup en 1970."
+    },
+    {
+      "theme": "Palmarès et coupes",
+      "level": 3,
+      "q": "Quel trophée Swindon a-t-il remporté en 1910 en battant Barnsley 2-1 à Paris ?",
+      "options": ["La Dubonnet Cup", "Le Charity Shield", "La Southern League", "La Western League"],
+      "answer": 0,
+      "fact": "Swindon a battu Barnsley 2-1 au Parc des Princes à Paris en 1910 pour remporter la Dubonnet Cup."
+    },
+    {
+      "theme": "Records",
+      "level": 1,
+      "q": "Qui détient le record de matchs avec l'équipe première de Swindon Town ?",
+      "options": ["John Trollope", "Don Rogers", "Harry Morris", "Paul Bodin"],
+      "answer": 0,
+      "fact": "John Trollope a disputé 889 matchs avec l'équipe première de Swindon entre 1960 et 1980."
+    },
+    {
+      "theme": "Records",
+      "level": 2,
+      "q": "Qui est le meilleur buteur de l'histoire de Swindon Town ?",
+      "options": ["Harry Morris", "Don Rogers", "Harold Fleming", "John Trollope"],
+      "answer": 0,
+      "fact": "Harry Morris a marqué 229 buts pour Swindon entre 1926 et 1933, un record du club."
+    },
+    {
+      "theme": "Records",
+      "level": 2,
+      "q": "Quel est le record de buts de Swindon sur une saison, établi par Harry Morris en 1926-27 ?",
+      "options": ["38", "41", "48", "52"],
+      "answer": 2,
+      "fact": "Harry Morris a marqué 48 buts en 1926-27, dont 47 en championnat, deux records du club."
+    },
+    {
+      "theme": "Records",
+      "level": 2,
+      "q": "Qui est deuxième du classement historique des buteurs de Swindon avec 203 buts ?",
+      "options": ["Harold Fleming", "Don Rogers", "Harry Morris", "Keith East"],
+      "answer": 0,
+      "fact": "Harold Fleming a marqué 203 buts pour Swindon et a connu 11 sélections avec l'Angleterre en jouant hors de la Football League."
+    },
+    {
+      "theme": "Records",
+      "level": 2,
+      "q": "Quel joueur a battu en 2023 le record de John Trollope de matchs de championnat anglais dans un même club ?",
+      "options": ["Dean Lewington", "Matt Ritchie", "Charlie Austin", "Alan McLoughlin"],
+      "answer": 0,
+      "fact": "John Trollope a disputé 770 matchs de championnat pour Swindon, un record battu plus tard par Dean Lewington, de Milton Keynes Dons, en 2023."
+    },
+    {
+      "theme": "Records",
+      "level": 3,
+      "q": "Avant que Swindon n'atteigne 102 points en 1985-86, quel club avait été le premier à dépasser 100 points en championnat sur une saison ?",
+      "options": ["York City", "Sunderland", "Leeds United", "Wolverhampton Wanderers"],
+      "answer": 0,
+      "fact": "York City a remporté la Fourth Division en 1983-84 avec 101 points, devenant le premier club de la Football League à dépasser les 100 points."
+    },
+    {
+      "theme": "Records",
+      "level": 3,
+      "q": "Quel joueur de Swindon partage avec Harry Morris le record de cinq buts dans un match de championnat ?",
+      "options": ["Keith East", "Don Rogers", "Harold Fleming", "Steve White"],
+      "answer": 0,
+      "fact": "Harry Morris et Keith East ont tous deux marqué cinq buts dans un même match contre une équipe de la Football League pour Swindon."
+    },
+    {
+      "theme": "Records",
+      "level": 3,
+      "q": "Combien de matchs avec l'équipe première John Trollope a-t-il joués pour Swindon Town ?",
+      "options": ["770", "889", "742", "905"],
+      "answer": 1,
+      "fact": "John Trollope a disputé 889 matchs avec l'équipe première de Swindon, dont 770 en championnat, entre 1960 et 1980."
+    },
+    {
+      "theme": "Légendes",
+      "level": 1,
+      "q": "Quel joueur-entraîneur a marqué lors de la victoire 4-3 de Swindon en finale des play-offs contre Leicester en 1993 ?",
+      "options": ["Glenn Hoddle", "Ossie Ardiles", "Steve McMahon", "Lou Macari"],
+      "answer": 0,
+      "fact": "Glenn Hoddle a marqué le premier but de Swindon à Wembley comme joueur-entraîneur lors de la finale des play-offs 1993."
+    },
+    {
+      "theme": "Légendes",
+      "level": 1,
+      "q": "Qui était le capitaine de Swindon Town en décembre 2026 ?",
+      "options": ["Ollie Clarke", "Paul Glatzel", "Harry Smith", "Anthony Munda"],
+      "answer": 0,
+      "fact": "Le milieu Ollie Clarke était le capitaine de Swindon en décembre 2026 et a fait son retour dans l'équipe pour le premier match à domicile d'Andy Woodman."
+    },
+    {
+      "theme": "Légendes",
+      "level": 2,
+      "q": "Quel entraîneur a mené Swindon au titre de Fourth Division en 1986 ?",
+      "options": ["Lou Macari", "Ossie Ardiles", "Glenn Hoddle", "Danny Williams"],
+      "answer": 0,
+      "fact": "Lou Macari a entraîné Swindon de 1984 à 1989 et l'a mené au titre de Fourth Division et à la montée par les play-offs en 1987."
+    },
+    {
+      "theme": "Légendes",
+      "level": 3,
+      "q": "Quel ancien milieu de Tottenham et de l'Argentine a mené Swindon en finale des play-offs 1990 ?",
+      "options": ["Ossie Ardiles", "Glenn Hoddle", "Paolo Di Canio", "Steve McMahon"],
+      "answer": 0,
+      "fact": "Ossie Ardiles a été l'entraîneur de Swindon de 1989 à 1991 et l'a conduit à Wembley en finale des play-offs de Second Division 1990."
+    },
+    {
+      "theme": "Légendes",
+      "level": 2,
+      "q": "Qui a marqué les deux buts lors de la victoire 2-0 de Swindon face à Gillingham dans le match d'appui des play-offs 1987 ?",
+      "options": ["Steve White", "Don Rogers", "Alan McLoughlin", "Paul Bodin"],
+      "answer": 0,
+      "fact": "Steve White a marqué à la 2e et à la 65e minute à Selhurst Park lors de la victoire 2-0 de Swindon dans le match d'appui des play-offs 1987."
+    },
+    {
+      "theme": "Légendes",
+      "level": 2,
+      "q": "Quel attaquant a été le meilleur buteur de Swindon lors de la saison 2024-25 ?",
+      "options": ["Harry Smith", "Charlie Austin", "Paul Glatzel", "Jake Young"],
+      "answer": 0,
+      "fact": "Harry Smith a mené l'attaque de Swindon en 2024-25, saison où le club a terminé 12e et marqué 71 buts en championnat."
+    },
+    {
+      "theme": "Légendes",
+      "level": 3,
+      "q": "Qui étaient les trois premiers intronisés au Hall of Fame de Swindon Town en 2011 ?",
+      "options": ["Don Rogers, John Trollope et Paul Bodin", "Glenn Hoddle, Ossie Ardiles et Lou Macari", "Harry Morris, Harold Fleming et Steve White", "Don Rogers, Alan McLoughlin et Glenn Hoddle"],
+      "answer": 0,
+      "fact": "Le Swindon Advertiser a annoncé Don Rogers, John Trollope et Paul Bodin comme les trois premiers membres du Hall of Fame du club."
+    },
+    {
+      "theme": "Légendes",
+      "level": 3,
+      "q": "Quel entraîneur a été licencié par Swindon le 23 novembre 2026 ?",
+      "options": ["Ian Holloway", "Mark Kennedy", "Scott Lindsey", "Ben Garner"],
+      "answer": 0,
+      "fact": "Ian Holloway a été licencié le 23 novembre 2026 après un mauvais début de saison qui avait laissé Swindon près du bas du classement de League Two."
+    },
+    {
+      "theme": "Légendes",
+      "level": 3,
+      "q": "Quel ancien entraîneur de Bromley a été nommé entraîneur de Swindon le 8 décembre 2026 ?",
+      "options": ["Andy Woodman", "Darrell Clarke", "Karl Robinson", "Scott Lindsey"],
+      "answer": 0,
+      "fact": "Andy Woodman, qui avait remporté la League Two avec Bromley en 2025-26, a été nommé entraîneur de Swindon le 8 décembre 2026."
+    }
+  ]
+}

@@ -1,0 +1,429 @@
+{
+  "id": "juventus",
+  "questions": [
+    {
+      "theme": "Identité du club",
+      "level": 1,
+      "q": "Dans quelle ville la Juventus est-elle basée ?",
+      "options": ["Turin", "Milan", "Gênes", "Rome"],
+      "answer": 0,
+      "fact": "La Juventus est basée à Turin, capitale du Piémont, dans le nord-ouest de l'Italie."
+    },
+    {
+      "theme": "Identité du club",
+      "level": 1,
+      "q": "Quelles sont les couleurs traditionnelles du maillot de la Juventus ?",
+      "options": ["Rouge et bleu", "Rayures noires et blanches", "Bordeaux et bleu", "Jaune et vert"],
+      "answer": 1,
+      "fact": "La Juventus porte des rayures noires et blanches, c'est pourquoi l'équipe est surnommée la Bianconera."
+    },
+    {
+      "theme": "Identité du club",
+      "level": 1,
+      "q": "Quel est le surnom de la Juventus en anglais ?",
+      "options": ["The Red Devils", "The Rossoneri", "The Old Lady", "The Nerazzurri"],
+      "answer": 2,
+      "fact": "En Italie, on l'appelle La Vecchia Signora, ce qui se traduit par la Vieille Dame."
+    },
+    {
+      "theme": "Identité du club",
+      "level": 1,
+      "q": "En quelle année la Juventus a-t-elle été fondée ?",
+      "options": ["1897", "1889", "1908", "1905"],
+      "answer": 0,
+      "fact": "La Juventus a été fondée le 1er novembre 1897 par un groupe d'étudiants à Turin."
+    },
+    {
+      "theme": "Identité du club",
+      "level": 2,
+      "q": "D'où vient le nom Juventus ?",
+      "options": ["Le nom d'un fondateur", "Le mot latin pour « jeunesse »", "Un quartier de Turin", "Un fleuve romain"],
+      "answer": 1,
+      "fact": "Juventus signifie « jeunesse » en latin, un clin d'œil aux étudiants qui ont fondé le club en 1897."
+    },
+    {
+      "theme": "Identité du club",
+      "level": 2,
+      "q": "Comment s'appelle l'équipe réserve de la Juventus qui joue en Serie C ?",
+      "options": ["Juventus Primavera", "Juventus B", "Juventus Next Gen", "Juventus U19"],
+      "answer": 2,
+      "fact": "La Juventus Next Gen, renommée Juventus U23 en 2022, joue en Serie C et offre du temps de jeu compétitif aux jeunes joueurs."
+    },
+    {
+      "theme": "Identité du club",
+      "level": 2,
+      "q": "Quel symbole figure sur l'écusson de la Juventus introduit en 2017 ?",
+      "options": ["Un taureau", "Un zèbre", "Un aigle couronné", "Un J stylisé"],
+      "answer": 3,
+      "fact": "La Juventus a remplacé son ancien écusson en 2017 par un J noir et blanc moderne et minimaliste."
+    },
+    {
+      "theme": "Le stade",
+      "level": 1,
+      "q": "Comment s'appelle le stade de la Juventus ?",
+      "options": ["San Siro", "Allianz Stadium", "Stadio Olimpico", "Stadio Artemio Franchi"],
+      "answer": 1,
+      "fact": "La Juventus joue à l'Allianz Stadium de Turin, son domicile depuis 2011."
+    },
+    {
+      "theme": "Le stade",
+      "level": 1,
+      "q": "Quel autre club joue dans la même ville que la Juventus ?",
+      "options": ["Genoa", "Novara", "Alessandria", "Torino"],
+      "answer": 3,
+      "fact": "Le Torino partage Turin avec la Juventus, et les deux clubs disputent le Derby della Mole."
+    },
+    {
+      "theme": "Le stade",
+      "level": 2,
+      "q": "Quel stade la Juventus a-t-elle partagé avec le Torino dans les années 1990 ?",
+      "options": ["Stadio delle Alpi", "Stadio Comunale", "Stadio Filadelfia", "Velodromo Umberto I"],
+      "answer": 0,
+      "fact": "Le Stadio delle Alpi a ouvert en 1990 et accueilli des matchs de la Coupe du monde 1990 ; la Juventus l'a quitté en 2006."
+    },
+    {
+      "theme": "Le stade",
+      "level": 2,
+      "q": "En quelle année la Juventus a-t-elle ouvert son nouveau stade sur le site du Stadio delle Alpi ?",
+      "options": ["2006", "2009", "2011", "2017"],
+      "answer": 2,
+      "fact": "La Juventus a ouvert le nouveau stade en 2011 ; il a été renommé Allianz Stadium en 2017."
+    },
+    {
+      "theme": "Le stade",
+      "level": 2,
+      "q": "Quel était le domicile historique de la Juventus avant le Stadio delle Alpi ?",
+      "options": ["Stadio delle Alpi", "Stadio Comunale", "Stadio Olimpico", "Stadio Filadelfia"],
+      "answer": 2,
+      "fact": "Le Stadio Comunale, renommé plus tard en hommage à Vittorio Pozzo, a été le domicile de la Juventus pendant des décennies avant le Delle Alpi."
+    },
+    {
+      "theme": "Le stade",
+      "level": 3,
+      "q": "Quelle capacité est la plus proche de celle de l'Allianz Stadium de la Juventus ?",
+      "options": ["Environ 41 500", "Environ 60 000", "Environ 75 000", "Environ 25 000"],
+      "answer": 0,
+      "fact": "L'Allianz Stadium accueille environ 41 500 spectateurs, ce qui en fait l'un des plus grands stades d'Italie détenus par un club."
+    },
+    {
+      "theme": "Gloire des Scudetti",
+      "level": 1,
+      "q": "Combien de titres officiels de Serie A la Juventus avait-elle remportés en 2026 ?",
+      "options": ["30", "34", "36", "38"],
+      "answer": 2,
+      "fact": "La Juventus compte 36 titres officiels de Serie A. Elle a terminé première 38 fois, mais les titres 2004-05 et 2005-06 ont été retirés après Calciopoli."
+    },
+    {
+      "theme": "Gloire des Scudetti",
+      "level": 1,
+      "q": "Que signifie « Scudetto » en anglais ?",
+      "options": ["Coupe dorée", "Étoile de champion", "Drapeau de champion", "Petit bouclier"],
+      "answer": 3,
+      "fact": "Le Scudetto est le petit bouclier porté sur le maillot des champions d'Italie en titre de Serie A."
+    },
+    {
+      "theme": "Gloire des Scudetti",
+      "level": 2,
+      "q": "La Juventus a remporté neuf titres consécutifs de Serie A de 2011-12 jusqu'à quelle saison ?",
+      "options": ["2017-18", "2019-20", "2020-21", "2018-19"],
+      "answer": 1,
+      "fact": "La Juventus a remporté tous les Scudetti de 2011-12 à 2019-20, la plus longue série de l'histoire du championnat italien."
+    },
+    {
+      "theme": "Gloire des Scudetti",
+      "level": 2,
+      "q": "Quel club a remporté le titre de Serie A 2025-26 ?",
+      "options": ["Inter", "Napoli", "Milan", "Roma"],
+      "answer": 0,
+      "fact": "L'Inter a remporté le titre de Serie A 2025-26 avec 87 points, son 21e Scudetto ; Napoli a terminé deuxième avec 76 points."
+    },
+    {
+      "theme": "Gloire des Scudetti",
+      "level": 3,
+      "q": "Qui était l'entraîneur de la Juventus lors du titre 2019-20, le neuvième d'affilée ?",
+      "options": ["Antonio Conte", "Massimiliano Allegri", "Maurizio Sarri", "Andrea Pirlo"],
+      "answer": 2,
+      "fact": "Maurizio Sarri a remplacé Massimiliano Allegri en 2019 et remporté le titre 2019-20, mais il a été licencié après une élimination en Ligue des champions contre Lyon."
+    },
+    {
+      "theme": "Gloire des Scudetti",
+      "level": 3,
+      "q": "Lors de quelle saison la Juventus a-t-elle remporté son premier titre de champion d'Italie ?",
+      "options": ["1900-01", "1904-05", "1905-06", "1925-26"],
+      "answer": 1,
+      "fact": "La Juventus a remporté son premier championnat d'Italie en 1904-05, seulement huit ans après la création du club."
+    },
+    {
+      "theme": "Gloire des Scudetti",
+      "level": 3,
+      "q": "Lors de la dernière journée de la saison 2001-02, la Juventus a remporté le titre en battant quel club 2-0 ?",
+      "options": ["Inter", "Roma", "Lazio", "Udinese"],
+      "answer": 3,
+      "fact": "La Juventus s'est imposée 2-0 à Udinese lors de la dernière journée et a terminé un point devant Roma pour remporter le Scudetto 2001-02."
+    },
+    {
+      "theme": "Nuits européennes",
+      "level": 1,
+      "q": "En quelle année la Juventus a-t-elle remporté la Coupe d'Europe pour la première fois ?",
+      "options": ["1985", "1996", "1977", "1983"],
+      "answer": 0,
+      "fact": "La Juventus a battu Liverpool 1-0 à Bruxelles en 1985 pour remporter sa première Coupe d'Europe."
+    },
+    {
+      "theme": "Nuits européennes",
+      "level": 1,
+      "q": "Quel club la Juventus a-t-elle battu en finale de la Ligue des champions 1996 ?",
+      "options": ["Liverpool", "Ajax", "Real Madrid", "Borussia Dortmund"],
+      "answer": 1,
+      "fact": "La Juventus a fait 1-1 avec l'Ajax à Rome et gagné 4-2 aux tirs au but pour soulever la Ligue des champions 1996."
+    },
+    {
+      "theme": "Nuits européennes",
+      "level": 2,
+      "q": "Contre quel club la Juventus a-t-elle perdu la finale de la Ligue des champions 2015 ?",
+      "options": ["Real Madrid", "Bayern Munich", "Barcelone", "Borussia Dortmund"],
+      "answer": 2,
+      "fact": "Barcelone a battu la Juventus 3-1 à Berlin en finale 2015, avec des buts de Luis Suárez et Neymar après l'égalisation d'Álvaro Morata."
+    },
+    {
+      "theme": "Nuits européennes",
+      "level": 2,
+      "q": "Dans quelle ville s'est jouée la finale de la Ligue des champions 2017 perdue par la Juventus contre le Real Madrid ?",
+      "options": ["Berlin", "Milan", "Lisbonne", "Cardiff"],
+      "answer": 3,
+      "fact": "Le Real Madrid a battu la Juventus 4-1 à Cardiff en 2017, infligeant à la Juve sa septième défaite en finale de Coupe d'Europe."
+    },
+    {
+      "theme": "Nuits européennes",
+      "level": 3,
+      "q": "Qui a marqué le but de la Juventus en finale de la Ligue des champions 2015 ?",
+      "options": ["Álvaro Morata", "Carlos Tévez", "Arturo Vidal", "Andrea Pirlo"],
+      "answer": 0,
+      "fact": "Álvaro Morata a égalisé pour la Juventus en finale 2015 à Berlin, avant que Barcelone ne s'envole vers une victoire 3-1."
+    },
+    {
+      "theme": "Nuits européennes",
+      "level": 3,
+      "q": "Combien de fois la Juventus a-t-elle été finaliste de la Coupe d'Europe ou de la Ligue des champions ?",
+      "options": ["5", "7", "9", "4"],
+      "answer": 1,
+      "fact": "La Juventus a perdu sept finales de Coupe d'Europe ou de Ligue des champions (1973, 1983, 1997, 1998, 2003, 2015 et 2017), un record."
+    },
+    {
+      "theme": "Nuits européennes",
+      "level": 3,
+      "q": "Quel club la Juventus a-t-elle battu 2-1 en finale de la Coupe des vainqueurs de coupe 1984 à Bâle ?",
+      "options": ["Benfica", "Sporting CP", "Porto", "Boavista"],
+      "answer": 2,
+      "fact": "La Juventus a battu Porto 2-1 à Bâle en 1984 pour remporter la Coupe des vainqueurs de coupe, l'un de ses premiers trophées européens."
+    },
+    {
+      "theme": "Légendes en rayures",
+      "level": 1,
+      "q": "Quel attaquant est le meilleur buteur de l'histoire de la Juventus avec 290 buts ?",
+      "options": ["Roberto Baggio", "Michel Platini", "David Trezeguet", "Alessandro Del Piero"],
+      "answer": 3,
+      "fact": "Alessandro Del Piero a marqué 290 buts en 705 matchs pour la Juventus, deux records du club."
+    },
+    {
+      "theme": "Légendes en rayures",
+      "level": 1,
+      "q": "Quel milieu de terrain français a remporté trois Ballons d'or consécutifs à la Juventus ?",
+      "options": ["Michel Platini", "Zinedine Zidane", "Didier Deschamps", "David Trezeguet"],
+      "answer": 0,
+      "fact": "Michel Platini a remporté le Ballon d'or en 1983, 1984 et 1985 sous les couleurs de la Juventus."
+    },
+    {
+      "theme": "Légendes en rayures",
+      "level": 2,
+      "q": "Quel gardien a joué un record de 685 matchs pour la Juventus ?",
+      "options": ["Dino Zoff", "Gianluigi Buffon", "Angelo Peruzzi", "Stefano Tacconi"],
+      "answer": 1,
+      "fact": "Gianluigi Buffon a joué 685 matchs pour la Juventus entre 2001 et 2021, derrière Del Piero seulement."
+    },
+    {
+      "theme": "Légendes en rayures",
+      "level": 2,
+      "q": "Qui était le capitaine de la Juventus en finale de la Ligue des champions 1996 ?",
+      "options": ["Alessandro Del Piero", "Fabrizio Ravanelli", "Gianluca Vialli", "Angelo Peruzzi"],
+      "answer": 2,
+      "fact": "Gianluca Vialli a soulevé le trophée de la Ligue des champions 1996 à Rome avant de rejoindre Chelsea cet été-là."
+    },
+    {
+      "theme": "Légendes en rayures",
+      "level": 2,
+      "q": "Quel attaquant de la Juventus a marqué un retourné acrobatique en finale de la Ligue des champions 2017 ?",
+      "options": ["Gonzalo Higuaín", "Paulo Dybala", "Juan Cuadrado", "Mario Mandžukić"],
+      "answer": 3,
+      "fact": "Le spectaculaire retourné de Mario Mandžukić a été le but de la Juventus lors de la défaite 4-1 contre le Real Madrid à Cardiff."
+    },
+    {
+      "theme": "Légendes en rayures",
+      "level": 3,
+      "q": "Quel attaquant de la Juventus, surnommé « Il Divino Codino » (la Divine Queue de cheval), a remporté le Ballon d'or 1993 ?",
+      "options": ["Roberto Baggio", "Alessandro Del Piero", "Gianluca Vialli", "Fabrizio Ravanelli"],
+      "answer": 0,
+      "fact": "Roberto Baggio a remporté le Ballon d'or 1993 à la Juventus, avant de rejoindre Milan en 1995."
+    },
+    {
+      "theme": "Légendes en rayures",
+      "level": 3,
+      "q": "Quel attaquant argentin, recruté en 2016 pour un record du club, a marqué 24 buts en Serie A lors de sa première saison à la Juventus ?",
+      "options": ["Paulo Dybala", "Gonzalo Higuaín", "Carlos Tévez", "Mario Mandžukić"],
+      "answer": 1,
+      "fact": "Gonzalo Higuaín est arrivé de Napoli pour environ 90 millions d'euros en 2016 et a marqué 24 buts en championnat lors de la saison 2016-17."
+    },
+    {
+      "theme": "Entraîneurs",
+      "level": 2,
+      "q": "Quel entraîneur a mené la Juventus à la Ligue des champions 1996 et l'Italie à la Coupe du monde 2006 ?",
+      "options": ["Giovanni Trapattoni", "Fabio Capello", "Marcello Lippi", "Carlo Ancelotti"],
+      "answer": 2,
+      "fact": "Marcello Lippi a mené la Juventus à la Ligue des champions 1996 puis l'Italie au sacre mondial en 2006."
+    },
+    {
+      "theme": "Entraîneurs",
+      "level": 2,
+      "q": "Quel entraîneur a mené la Juventus à des victoires en Coupe UEFA en 1977, 1990 et 1993 ?",
+      "options": ["Marcello Lippi", "Fabio Capello", "Dino Zoff", "Giovanni Trapattoni"],
+      "answer": 3,
+      "fact": "Giovanni Trapattoni a remporté la Coupe UEFA trois fois avec la Juventus, en 1977, 1990 et 1993."
+    },
+    {
+      "theme": "Entraîneurs",
+      "level": 2,
+      "q": "Quel entraîneur a remporté cinq titres consécutifs de Serie A avec la Juventus entre 2015 et 2019 ?",
+      "options": ["Massimiliano Allegri", "Antonio Conte", "Maurizio Sarri", "Andrea Pirlo"],
+      "answer": 0,
+      "fact": "Massimiliano Allegri a remporté cinq Scudetti d'affilée entre 2014-15 et 2018-19, plus quatre Coppa Italia."
+    },
+    {
+      "theme": "Entraîneurs",
+      "level": 3,
+      "q": "Quel entraîneur a remporté la Supercoppa Italiana et la Coppa Italia lors de sa seule saison en poste, 2020-21 ?",
+      "options": ["Maurizio Sarri", "Andrea Pirlo", "Igor Tudor", "Thiago Motta"],
+      "answer": 1,
+      "fact": "Andrea Pirlo a remporté la Supercoppa Italiana et la Coppa Italia en 2020-21 avant d'être remplacé par Allegri."
+    },
+    {
+      "theme": "Entraîneurs",
+      "level": 3,
+      "q": "Quel entraîneur a remporté deux titres de Serie A avec la Juventus en 2005 et 2006 qui ont ensuite été retirés ?",
+      "options": ["Marcello Lippi", "Carlo Ancelotti", "Fabio Capello", "Didier Deschamps"],
+      "answer": 2,
+      "fact": "Les titres 2004-05 et 2005-06 de Fabio Capello ont été retirés dans le scandale Calciopoli ; il est parti au Real Madrid en 2006."
+    },
+    {
+      "theme": "Entraîneurs",
+      "level": 3,
+      "q": "Quel entraîneur a mené la Juventus au titre de Serie B en 2006-07 après sa relégation ?",
+      "options": ["Claudio Ranieri", "Ciro Ferrara", "Antonio Conte", "Didier Deschamps"],
+      "answer": 3,
+      "fact": "Didier Deschamps a ramené la Juventus en Serie A en tant que champion de Serie B en 2006-07, puis a démissionné."
+    },
+    {
+      "theme": "Rivalités et culture",
+      "level": 1,
+      "q": "Comment s'appelle le derby entre la Juventus et le Torino ?",
+      "options": ["Derby d'Italia", "Derby della Mole", "Derby della Madonnina", "Derby della Capitale"],
+      "answer": 1,
+      "fact": "Le Derby della Mole doit son nom à la Mole Antonelliana, la célèbre tour qui domine Turin."
+    },
+    {
+      "theme": "Rivalités et culture",
+      "level": 1,
+      "q": "Quel est le surnom de la rivalité entre la Juventus et l'Inter ?",
+      "options": ["Derby della Mole", "Derby di Roma", "Derby d'Italia", "Derby della Lanterna"],
+      "answer": 2,
+      "fact": "Le choc entre la Juventus et l'Inter s'appelle le Derby d'Italia, le derby de l'Italie."
+    },
+    {
+      "theme": "Rivalités et culture",
+      "level": 1,
+      "q": "Quel hymne est associé à la Juventus et joué lors de ses matchs à domicile ?",
+      "options": ["« Storia di un grande amore »", "« C'è solo l'Inter »", "« Grazie Roma »", "« Milan, Milan »"],
+      "answer": 0,
+      "fact": "« Storia di un grande amore » est un hymne célèbre de la Juventus, chanté par les supporters au stade."
+    },
+    {
+      "theme": "Rivalités et culture",
+      "level": 2,
+      "q": "Quel constructeur automobile italien, détenu par la famille Agnelli, a pris le contrôle de la Juventus en 1923 ?",
+      "options": ["Ferrari", "Lancia", "Alfa Romeo", "Fiat"],
+      "answer": 3,
+      "fact": "Fiat, détenu par la famille Agnelli, a pris le contrôle de la Juventus en 1923 ; la holding de la famille possède encore le club."
+    },
+    {
+      "theme": "Rivalités et culture",
+      "level": 2,
+      "q": "Que signifie la devise de la Juventus « Fino alla fine » ?",
+      "options": ["Toujours en avant", "Jusqu'à la fin", "La victoire ou la mort", "Forza Juventus"],
+      "answer": 1,
+      "fact": "Fino alla fine signifie « jusqu'à la fin » et est la devise du club de la Juventus."
+    },
+    {
+      "theme": "Rivalités et culture",
+      "level": 3,
+      "q": "Quel journaliste sportif italien est crédité de l'invention du nom « Derby d'Italia » pour Juventus-Inter ?",
+      "options": ["Indro Montanelli", "Gianni Agnelli", "Gianni Brera", "Candido Cannavò"],
+      "answer": 2,
+      "fact": "Gianni Brera, l'un des journalistes sportifs italiens les plus célèbres, a inventé l'expression Derby d'Italia."
+    },
+    {
+      "theme": "Records et chiffres",
+      "level": 2,
+      "q": "Quel joueur de la Juventus a été meilleur buteur de Serie A en 2020-21 ?",
+      "options": ["Cristiano Ronaldo", "Paulo Dybala", "Álvaro Morata", "Federico Chiesa"],
+      "answer": 0,
+      "fact": "Cristiano Ronaldo a marqué 29 buts en Serie A en 2020-21 pour remporter le Capocannoniere ; Del Piero avait été le précédent lauréat de la Juventus en 2007-08."
+    },
+    {
+      "theme": "Records et chiffres",
+      "level": 2,
+      "q": "Combien de titres de Coppa Italia la Juventus avait-elle remportés en 2026, un record ?",
+      "options": ["12", "15", "10", "18"],
+      "answer": 1,
+      "fact": "La Juventus a remporté la Coppa Italia 15 fois, plus que tout autre club, la dernière fois en 2023-24."
+    },
+    {
+      "theme": "Records et chiffres",
+      "level": 3,
+      "q": "Qui détient le record du nombre de matchs joués pour la Juventus ?",
+      "options": ["Gianluigi Buffon", "Gaetano Scirea", "Alessandro Del Piero", "Giorgio Chiellini"],
+      "answer": 2,
+      "fact": "Alessandro Del Piero a joué 705 matchs pour la Juventus, Gianluigi Buffon étant deuxième avec 685."
+    },
+    {
+      "theme": "Records et chiffres",
+      "level": 3,
+      "q": "Combien de points la Juventus a-t-elle obtenus lors de sa saison 2011-12 invaincue en Serie A ?",
+      "options": ["78", "90", "87", "84"],
+      "answer": 3,
+      "fact": "La Juventus a gagné 23 et fait 15 nuls sur ses 38 matchs de championnat en 2011-12, terminant invaincue avec 84 points."
+    },
+    {
+      "theme": "Records et chiffres",
+      "level": 3,
+      "q": "Quel résultat est la plus large victoire de la Juventus en Serie A, établie en 1961 ?",
+      "options": ["9-1 contre l'Inter", "7-0 contre Parme", "8-0 contre la Fiorentina", "6-0 contre Milan"],
+      "answer": 0,
+      "fact": "La Juventus a battu l'Inter 9-1 en juin 1961 lors d'un match tristement célèbre où l'Inter a aligné son équipe de jeunes en signe de protestation."
+    },
+    {
+      "theme": "Records et chiffres",
+      "level": 3,
+      "q": "Combien de buts Cristiano Ronaldo a-t-il marqués pour la Juventus toutes compétitions confondues ?",
+      "options": ["85", "101", "117", "94"],
+      "answer": 1,
+      "fact": "Cristiano Ronaldo a marqué 101 buts en 134 matchs pour la Juventus entre 2018 et 2021."
+    },
+    {
+      "theme": "Records et chiffres",
+      "level": 3,
+      "q": "Combien de buts en Serie A Alessandro Del Piero a-t-il marqués pour la Juventus ?",
+      "options": ["210", "165", "188", "290"],
+      "answer": 2,
+      "fact": "Del Piero a marqué 188 buts en Serie A pour la Juventus, record du club, sur 290 buts toutes compétitions confondues."
+    }
+  ]
+}

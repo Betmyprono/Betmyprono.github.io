@@ -1,0 +1,694 @@
+{
+  "id": "sunderland",
+  "questions": [
+    {
+      "theme": "Identité du club",
+      "level": 1,
+      "q": "Quel est le surnom de Sunderland ?",
+      "options": [
+        "Black Cats",
+        "Magpies",
+        "Tigers",
+        "Canaries"
+      ],
+      "answer": 0,
+      "fact": "Sunderland est connu comme les Black Cats depuis des générations, et un chat noir est depuis longtemps associé à l'écusson et à l'identité du club les jours de match."
+    },
+    {
+      "theme": "Stade et supporters",
+      "level": 1,
+      "q": "Quel stade est le terrain de Sunderland depuis 1997 ?",
+      "options": [
+        "Roker Park",
+        "Stadium of Light",
+        "St James' Park",
+        "Riverside Stadium"
+      ],
+      "answer": 1,
+      "fact": "Le Stadium of Light a ouvert en 1997 sur le site de l'ancienne mine de Wearmouth Colliery, remplaçant Roker Park comme terrain de Sunderland."
+    },
+    {
+      "theme": "Identité du club",
+      "level": 1,
+      "q": "Quelles sont les couleurs traditionnelles du maillot à domicile de Sunderland ?",
+      "options": [
+        "Bordeaux et bleu",
+        "Rayures noir et blanc",
+        "Rayures rouge et blanc",
+        "Tout bleu"
+      ],
+      "answer": 2,
+      "fact": "Sunderland a porté des maillots à rayures rouge et blanc avec un short noir pendant la majeure partie de son histoire, un look devenu l'un des plus reconnaissables du football anglais."
+    },
+    {
+      "theme": "Rivalités",
+      "level": 1,
+      "q": "Quel club est le principal rival local de Sunderland dans le derby Wear-Tyne ?",
+      "options": [
+        "Middlesbrough",
+        "Leeds United",
+        "Hull City",
+        "Newcastle United"
+      ],
+      "answer": 3,
+      "fact": "Sunderland et Newcastle United disputent le derby Wear-Tyne, l'une des rivalités locales les plus passionnées du football anglais."
+    },
+    {
+      "theme": "Records et origines",
+      "level": 1,
+      "q": "En quelle année Sunderland AFC a-t-il été fondé ?",
+      "options": [
+        "1875",
+        "1879",
+        "1883",
+        "1892"
+      ],
+      "answer": 1,
+      "fact": "Le club a été créé en 1879 par un groupe d'enseignants sous le nom de Sunderland and District Teachers Association Football Club, et il a adopté le nom Sunderland AFC peu après."
+    },
+    {
+      "theme": "Stade et supporters",
+      "level": 1,
+      "q": "Quelle pièce de musique classique est jouée au Stadium of Light avant les matchs à domicile de Sunderland ?",
+      "options": [
+        "Dance of the Knights",
+        "Z-Cars",
+        "The Entertainer",
+        "William Tell Overture"
+      ],
+      "answer": 0,
+      "fact": "Sunderland entre sur le terrain au son de « Dance of the Knights » du ballet Roméo et Juliette de Prokofiev, une tradition née dans les années 1990."
+    },
+    {
+      "theme": "Identité du club",
+      "level": 1,
+      "q": "Dans quelle partie du nord-est de l'Angleterre Sunderland se trouve-t-il ?",
+      "options": [
+        "Tyneside",
+        "Teesside",
+        "Wearside",
+        "Humberside"
+      ],
+      "answer": 2,
+      "fact": "Sunderland se situe sur la rivière Wear, dans le nord-est de l'Angleterre, et les habitants de la ville et de ses environs sont appelés les Wearsiders."
+    },
+    {
+      "theme": "Stade et supporters",
+      "level": 1,
+      "q": "Quel pont traverse la rivière Wear près du Stadium of Light de Sunderland ?",
+      "options": [
+        "Humber Bridge",
+        "Tyne Bridge",
+        "Tower Bridge",
+        "Wearmouth Bridge"
+      ],
+      "answer": 3,
+      "fact": "Le Wearmouth Bridge enjambe la rivière Wear à quelques minutes de marche du Stadium of Light et est l'un des monuments les plus connus de Sunderland."
+    },
+    {
+      "theme": "Épopées de coupe",
+      "level": 2,
+      "q": "Sunderland a remporté sa première FA Cup en 1937 en battant quel club 3-1 à Wembley ?",
+      "options": [
+        "Arsenal",
+        "Huddersfield Town",
+        "Derby County",
+        "Preston North End"
+      ],
+      "answer": 3,
+      "fact": "Sunderland a battu Preston North End 3-1 en finale de la FA Cup 1937, avec des buts en seconde période de Bobby Gurney, Raich Carter et Eddie Burbanks."
+    },
+    {
+      "theme": "Records et origines",
+      "level": 2,
+      "q": "Combien de titres de champion Sunderland a-t-il remportés ?",
+      "options": [
+        "2",
+        "4",
+        "6",
+        "8"
+      ],
+      "answer": 2,
+      "fact": "Sunderland a remporté six titres de First Division. Le premier en 1891-92 et le plus récent en 1935-36."
+    },
+    {
+      "theme": "Épopées de coupe",
+      "level": 2,
+      "q": "Quel club Sunderland a-t-il battu 1-0 lors de la célèbre finale de la FA Cup 1973 ?",
+      "options": [
+        "Leeds United",
+        "Liverpool",
+        "Arsenal",
+        "Manchester United"
+      ],
+      "answer": 0,
+      "fact": "Le but d'Ian Porterfield a offert à Sunderland, alors en deuxième division, une victoire surprise 1-0 contre Leeds United à Wembley en finale de la FA Cup 1973."
+    },
+    {
+      "theme": "Épopées de coupe",
+      "level": 2,
+      "q": "Qui a marqué le but de Sunderland en finale de la FA Cup 1973 ?",
+      "options": [
+        "Bobby Kerr",
+        "Ian Porterfield",
+        "Billy Hughes",
+        "Jimmy Montgomery"
+      ],
+      "answer": 1,
+      "fact": "Ian Porterfield a marqué l'unique but de la finale de la FA Cup 1973, en trompant en première période le gardien de Leeds David Harvey."
+    },
+    {
+      "theme": "Épopées de coupe",
+      "level": 2,
+      "q": "Quel gardien de Sunderland a réalisé un célèbre double arrêt en finale de la FA Cup 1973 ?",
+      "options": [
+        "Gordon Banks",
+        "Peter Shilton",
+        "Jimmy Montgomery",
+        "Pat Jennings"
+      ],
+      "answer": 2,
+      "fact": "Jimmy Montgomery a maintenu Sunderland devant grâce à un double arrêt resté célèbre devant Trevor Cherry et Peter Lorimer à Wembley en 1973."
+    },
+    {
+      "theme": "Stade et supporters",
+      "level": 2,
+      "q": "Sunderland a quitté Roker Park pour le Stadium of Light en quelle année ?",
+      "options": [
+        "1987",
+        "1992",
+        "1995",
+        "1997"
+      ],
+      "answer": 3,
+      "fact": "Sunderland a joué son premier match au Stadium of Light en juillet 1997, mettant fin à 99 ans à Roker Park."
+    },
+    {
+      "theme": "Ère moderne",
+      "level": 2,
+      "q": "Qui était l'entraîneur de Sunderland lorsqu'il a remporté la finale des play-offs de Championship 2025 ?",
+      "options": [
+        "Alex Neil",
+        "Tony Mowbray",
+        "Régis Le Bris",
+        "Michael Beale"
+      ],
+      "answer": 2,
+      "fact": "Régis Le Bris a pris les rênes en 2024 et a mené Sunderland à la montée lors de sa première saison, en battant Sheffield United 2-1 en finale des play-offs de Championship 2025."
+    },
+    {
+      "theme": "Ère moderne",
+      "level": 2,
+      "q": "Qui a marqué le but vainqueur de Sunderland dans le temps additionnel de la finale des play-offs de Championship 2025 contre Sheffield United ?",
+      "options": [
+        "Eliezer Mayenda",
+        "Tom Watson",
+        "Wilson Isidor",
+        "Patrick Roberts"
+      ],
+      "answer": 1,
+      "fact": "Eliezer Mayenda a égalisé après l'ouverture du score de Tyrese Campbell, avant que Tom Watson, entré en seconde période, ne marque à la cinquième minute du temps additionnel pour donner à Sunderland une victoire 2-1 à Wembley."
+    },
+    {
+      "theme": "Records et origines",
+      "level": 3,
+      "q": "Qui détient le record de matchs officiels joués pour Sunderland ?",
+      "options": [
+        "Jimmy Montgomery",
+        "Len Ashurst",
+        "Ned Doig",
+        "Stan Anderson"
+      ],
+      "answer": 0,
+      "fact": "Le gardien Jimmy Montgomery a joué 627 matchs pour Sunderland entre 1960 et 1977, plus qu'aucun autre joueur dans l'histoire du club."
+    },
+    {
+      "theme": "Records et origines",
+      "level": 3,
+      "q": "Qui est le meilleur buteur de l'histoire de Sunderland ?",
+      "options": [
+        "Bobby Gurney",
+        "Charlie Buchan",
+        "Dave Halliday",
+        "Kevin Phillips"
+      ],
+      "answer": 0,
+      "fact": "Bobby Gurney a marqué 228 buts toutes compétitions confondues pour Sunderland entre 1925 et 1950, dont l'égalisation en finale de la FA Cup 1937."
+    },
+    {
+      "theme": "Légendes",
+      "level": 3,
+      "q": "Quel attaquant de Sunderland a remporté le Soulier d'or européen après avoir marqué 30 buts en Premier League en 1999-2000 ?",
+      "options": [
+        "Kevin Phillips",
+        "Niall Quinn",
+        "Darius Henderson",
+        "Darren Bent"
+      ],
+      "answer": 0,
+      "fact": "Kevin Phillips a marqué 30 buts en championnat en 1999-2000 pour remporter le Soulier d'or européen, et son duo avec Niall Quinn a aidé Sunderland à finir septième."
+    },
+    {
+      "theme": "Légendes",
+      "level": 3,
+      "q": "Qui a mené Sunderland à sa célèbre victoire en finale de la FA Cup 1973 contre Leeds United ?",
+      "options": [
+        "Bob Kyle",
+        "Bob Stokoe",
+        "Alan Brown",
+        "Jimmy Adamson"
+      ],
+      "answer": 1,
+      "fact": "Bob Stokoe était l'entraîneur de Sunderland lors du succès en FA Cup 1973 et reste célèbre pour avoir traversé la pelouse de Wembley en survêtement et en chapeau pour fêter la victoire."
+    },
+    {
+      "theme": "Légendes",
+      "level": 3,
+      "q": "Sunderland a recruté Kevin Phillips à quel club en 1997 ?",
+      "options": [
+        "Leicester City",
+        "Watford",
+        "Southampton",
+        "Blackpool"
+      ],
+      "answer": 1,
+      "fact": "Sunderland a recruté Kevin Phillips à Watford en 1997, et il est devenu le meilleur buteur du club à l'ère de la Premier League."
+    },
+    {
+      "theme": "Ère moderne",
+      "level": 3,
+      "q": "À quelle place Sunderland a-t-il terminé la saison 2025-26 de Premier League ?",
+      "options": [
+        "4e",
+        "5e",
+        "6e",
+        "7e"
+      ],
+      "answer": 3,
+      "fact": "Sunderland a terminé septième avec 54 points sous Régis Le Bris en 2025-26, obtenant une qualification européenne pour la première fois depuis 1973-74."
+    },
+    {
+      "theme": "Épopées de coupe",
+      "level": 3,
+      "q": "Sunderland a perdu la finale de la League Cup 1985 contre quel club ?",
+      "options": [
+        "Liverpool",
+        "Everton",
+        "Norwich City",
+        "Arsenal"
+      ],
+      "answer": 2,
+      "fact": "Norwich City a battu Sunderland 1-0 à Wembley en finale de la League Cup 1985, l'une des trois finales de League Cup perdues par Sunderland."
+    },
+    {
+      "theme": "Records et origines",
+      "level": 3,
+      "q": "Avant son retour en 2025, lors de quelle saison Sunderland était-il monté pour la dernière fois en Premier League ?",
+      "options": [
+        "2003-04",
+        "2005-06",
+        "2008-09",
+        "2006-07"
+      ],
+      "answer": 3,
+      "fact": "Sunderland a remporté la Championship en 2006-07 sous Roy Keane pour retrouver la Premier League, et le club est remonté par les play-offs en 2025 après huit ans d'absence."
+    },
+    {
+      "theme": "Stade et supporters",
+      "level": 1,
+      "q": "Dans quelle ville se trouve le Stadium of Light de Sunderland ?",
+      "options": [
+        "Newcastle upon Tyne",
+        "Sunderland",
+        "Durham",
+        "Middlesbrough"
+      ],
+      "answer": 1,
+      "fact": "Le Stadium of Light se dresse sur les rives de la rivière Wear à Sunderland, sur le site de l'ancienne mine de Monkwearmouth Colliery."
+    },
+    {
+      "theme": "Stade et supporters",
+      "level": 1,
+      "q": "Quelle rivière passe devant le Stadium of Light de Sunderland ?",
+      "options": [
+        "River Tyne",
+        "River Tees",
+        "River Wear",
+        "River Humber"
+      ],
+      "answer": 2,
+      "fact": "Le Stadium of Light se trouve au bord de la rivière Wear, à quelques minutes de marche du Wearmouth Bridge."
+    },
+    {
+      "theme": "Identité du club",
+      "level": 1,
+      "q": "Quel joueur formé à Sunderland est devenu gardien titulaire de l'Angleterre ?",
+      "options": [
+        "Nick Pope",
+        "Aaron Ramsdale",
+        "Sam Johnstone",
+        "Jordan Pickford"
+      ],
+      "answer": 3,
+      "fact": "Jordan Pickford est passé par le centre de formation de Sunderland avant de rejoindre Everton en 2017, et il était le numéro un de l'Angleterre à l'Euro 2020 et à l'Euro 2024."
+    },
+    {
+      "theme": "Palmarès",
+      "level": 1,
+      "q": "Combien de fois Sunderland a-t-il remporté la FA Cup ?",
+      "options": [
+        "Une fois",
+        "Deux fois",
+        "Trois fois",
+        "Quatre fois"
+      ],
+      "answer": 1,
+      "fact": "Sunderland a remporté la FA Cup en 1937 et 1973. Le club n'a jamais gagné la League Cup."
+    },
+    {
+      "theme": "Stade et supporters",
+      "level": 1,
+      "q": "Comment s'appelle le centre d'entraînement de Sunderland ?",
+      "options": [
+        "Carrington",
+        "Finch Farm",
+        "Academy of Light",
+        "Cobham"
+      ],
+      "answer": 2,
+      "fact": "L'Academy of Light à Cleadon, dans le South Tyneside, a ouvert en 2003 et accueille l'équipe première et le centre de formation de Sunderland."
+    },
+    {
+      "theme": "Épopées de coupe",
+      "level": 1,
+      "q": "Quel club Sunderland a-t-il battu en finale des play-offs de Championship 2025 ?",
+      "options": [
+        "Coventry City",
+        "Sheffield United",
+        "Middlesbrough",
+        "Bristol City"
+      ],
+      "answer": 1,
+      "fact": "Sunderland a battu Sheffield United 2-1 à Wembley le 24 mai 2025 pour retrouver la Premier League après huit ans d'absence."
+    },
+    {
+      "theme": "Stade et supporters",
+      "level": 1,
+      "q": "Quelle est la capacité approximative du Stadium of Light ?",
+      "options": [
+        "Environ 32 000",
+        "Environ 38 000",
+        "Environ 49 000",
+        "Environ 60 000"
+      ],
+      "answer": 2,
+      "fact": "Le Stadium of Light a ouvert avec environ 42 000 places en 1997 et a été agrandi à environ 49 000 en 2000."
+    },
+    {
+      "theme": "Records et origines",
+      "level": 2,
+      "q": "Lors de quelle saison Sunderland a-t-il remporté son premier titre de champion ?",
+      "options": [
+        "1889-90",
+        "1891-92",
+        "1894-95",
+        "1901-02"
+      ],
+      "answer": 1,
+      "fact": "Sunderland a rejoint la Football League en 1890 et a remporté le titre de First Division en 1891-92, en gagnant tous ses matchs de championnat à domicile cette saison-là."
+    },
+    {
+      "theme": "Records et origines",
+      "level": 2,
+      "q": "Quel surnom a été donné à l'équipe dominante de Sunderland des années 1890 ?",
+      "options": [
+        "The Invincibles",
+        "The Busby Babes",
+        "The Team of All Talents",
+        "The Crazy Gang"
+      ],
+      "answer": 2,
+      "fact": "Le fondateur de la League, William McGregor, a appelé Sunderland la « Team of All Talents » après ses succès du début des années 1890."
+    },
+    {
+      "theme": "Records et origines",
+      "level": 2,
+      "q": "Combien de titres de champion Sunderland a-t-il remportés dans les années 1890 ?",
+      "options": [
+        "Un",
+        "Deux",
+        "Trois",
+        "Quatre"
+      ],
+      "answer": 2,
+      "fact": "Sunderland a été champion en 1891-92, 1892-93 et 1894-95. Son quatrième titre de champion est venu en 1901-02."
+    },
+    {
+      "theme": "Légendes",
+      "level": 2,
+      "q": "De quel club Sunderland a-t-il recruté Niall Quinn en 1996 ?",
+      "options": [
+        "Arsenal",
+        "Celtic",
+        "Manchester City",
+        "Liverpool"
+      ],
+      "answer": 2,
+      "fact": "Sunderland a recruté Niall Quinn à Manchester City pour 1,3 million de livres en août 1996, et il est devenu une légende du club aux côtés de Kevin Phillips."
+    },
+    {
+      "theme": "Légendes",
+      "level": 2,
+      "q": "À quel club Sunderland a-t-il vendu le gardien Jordan Pickford en 2017 ?",
+      "options": [
+        "Liverpool",
+        "Manchester United",
+        "Tottenham Hotspur",
+        "Everton"
+      ],
+      "answer": 3,
+      "fact": "Jordan Pickford a rejoint Everton en juillet 2017 après être passé par le centre de formation de Sunderland."
+    },
+    {
+      "theme": "Épopées de coupe",
+      "level": 2,
+      "q": "Quel club a battu Sunderland 2-0 en finale de la FA Cup 1992 ?",
+      "options": [
+        "Liverpool",
+        "Everton",
+        "Arsenal",
+        "Manchester United"
+      ],
+      "answer": 0,
+      "fact": "Liverpool a remporté la finale de la FA Cup 1992 à Wembley avec des buts en seconde période de Michael Thomas et Ian Rush."
+    },
+    {
+      "theme": "Épopées de coupe",
+      "level": 2,
+      "q": "Qui était le capitaine de Sunderland lors de la victoire en FA Cup 1973 ?",
+      "options": [
+        "Ian Porterfield",
+        "Bobby Kerr",
+        "Jimmy Montgomery",
+        "Billy Hughes"
+      ],
+      "answer": 1,
+      "fact": "Bobby Kerr était le capitaine de Sunderland en finale de la FA Cup 1973 et a soulevé le trophée après la victoire 1-0 contre Leeds United."
+    },
+    {
+      "theme": "Épopées de coupe",
+      "level": 2,
+      "q": "Quel club Sunderland a-t-il battu aux tirs au but en demi-finale de la League Cup 2014 ?",
+      "options": [
+        "Manchester City",
+        "Manchester United",
+        "Chelsea",
+        "Arsenal"
+      ],
+      "answer": 1,
+      "fact": "Sunderland a fait 3-3 au total avec Manchester United et a gagné la séance de tirs au but 2-1 à Old Trafford pour atteindre la finale de la League Cup 2014."
+    },
+    {
+      "theme": "Légendes",
+      "level": 2,
+      "q": "Quel futur entraîneur légendaire a marqué 63 buts en 74 matchs pour Sunderland au début des années 1960 ?",
+      "options": [
+        "Don Revie",
+        "Bill Shankly",
+        "Brian Clough",
+        "Matt Busby"
+      ],
+      "answer": 2,
+      "fact": "Brian Clough a marqué 63 buts en 74 matchs pour Sunderland avant qu'une blessure au genou ne mette fin à sa carrière de joueur en 1964, à l'âge de 29 ans."
+    },
+    {
+      "theme": "Ère moderne",
+      "level": 2,
+      "q": "Quel ancien capitaine de Manchester United a mené Sunderland au titre de Championship en 2006-07 ?",
+      "options": [
+        "Roy Keane",
+        "Steve Bruce",
+        "Mick McCarthy",
+        "Niall Quinn"
+      ],
+      "answer": 0,
+      "fact": "Roy Keane a mené Sunderland au titre de Championship en 2006-07 pour sa première saison en poste, ramenant le club en Premier League."
+    },
+    {
+      "theme": "Épopées de coupe",
+      "level": 2,
+      "q": "Qui entraînait Sunderland en finale de la League Cup 2014 ?",
+      "options": [
+        "Martin O'Neill",
+        "Gus Poyet",
+        "Steve Bruce",
+        "Paolo Di Canio"
+      ],
+      "answer": 1,
+      "fact": "Gus Poyet a pris les rênes en octobre 2013 et a mené Sunderland en finale de la League Cup 2014, perdue 3-1 contre Manchester City."
+    },
+    {
+      "theme": "Stade et supporters",
+      "level": 2,
+      "q": "Quel club Sunderland a-t-il affronté lors du match d'ouverture du Stadium of Light en 1997 ?",
+      "options": [
+        "Ajax",
+        "Barcelone",
+        "Real Madrid",
+        "Bayern Munich"
+      ],
+      "answer": 0,
+      "fact": "Le Stadium of Light a ouvert avec un match amical contre l'Ajax en juillet 1997."
+    },
+    {
+      "theme": "Records et origines",
+      "level": 3,
+      "q": "Quel terrain était le domicile de Sunderland de 1886 à 1898, avant Roker Park ?",
+      "options": [
+        "Blue House Field",
+        "Newcastle Road",
+        "Ashbrooke",
+        "Abbs Field"
+      ],
+      "answer": 1,
+      "fact": "Sunderland a joué à Newcastle Road, à Monkwearmouth, de 1886 à 1898, avant de déménager à Roker Park."
+    },
+    {
+      "theme": "Légendes",
+      "level": 3,
+      "q": "Qui a mené Sunderland au titre de First Division en 1935-36 ?",
+      "options": [
+        "Johnny Cochrane",
+        "Bob Kyle",
+        "James Allan",
+        "Bill Murray"
+      ],
+      "answer": 0,
+      "fact": "Johnny Cochrane a entraîné Sunderland de 1919 à 1939 et l'a mené au titre de champion 1935-36, avec Raich Carter et Bobby Gurney marquant chacun 31 buts en championnat."
+    },
+    {
+      "theme": "Épopées de coupe",
+      "level": 3,
+      "q": "Qui était l'entraîneur de Sunderland lors de la finale de la FA Cup 1992 ?",
+      "options": [
+        "Denis Smith",
+        "Malcolm Crosby",
+        "Terry Butcher",
+        "Bob Stokoe"
+      ],
+      "answer": 1,
+      "fact": "Malcolm Crosby a assuré l'intérim à partir de décembre 1991 et a mené Sunderland, alors en deuxième division, jusqu'à la finale de la FA Cup 1992, perdue 2-0 contre Liverpool."
+    },
+    {
+      "theme": "Épopées de coupe",
+      "level": 3,
+      "q": "Qui a marqué l'égalisation de Sunderland en finale des play-offs de Championship 2025 ?",
+      "options": [
+        "Wilson Isidor",
+        "Tom Watson",
+        "Eliezer Mayenda",
+        "Patrick Roberts"
+      ],
+      "answer": 2,
+      "fact": "Eliezer Mayenda a égalisé après l'ouverture du score de Tyrese Campbell, avant le but vainqueur dans le temps additionnel de Tom Watson, qui a donné à Sunderland une victoire 2-1 contre Sheffield United."
+    },
+    {
+      "theme": "Entraîneurs",
+      "level": 3,
+      "q": "Qui était l'entraîneur de Sunderland lors de la défaite en finale de la League Cup 1985 contre Norwich City ?",
+      "options": [
+        "Len Ashurst",
+        "Alan Durban",
+        "Lawrie McMenemy",
+        "Denis Smith"
+      ],
+      "answer": 0,
+      "fact": "Len Ashurst a entraîné Sunderland de 1984 à 1985 et l'a mené en finale de la League Cup 1985, où Norwich City a gagné 1-0."
+    },
+    {
+      "theme": "Stade et supporters",
+      "level": 3,
+      "q": "Quelle est l'affluence record pour un match de football au Stadium of Light ?",
+      "options": [
+        "48 353",
+        "44 120",
+        "49 000",
+        "41 872"
+      ],
+      "answer": 0,
+      "fact": "48 353 spectateurs ont vu Sunderland affronter Liverpool au Stadium of Light le 13 avril 2002."
+    },
+    {
+      "theme": "Légendes",
+      "level": 3,
+      "q": "Quel attaquant de Sunderland a marqué le premier but au Stadium of Light, contre Manchester City en 1997 ?",
+      "options": [
+        "Kevin Phillips",
+        "Niall Quinn",
+        "Marco Gabbiadini",
+        "Darius Henderson"
+      ],
+      "answer": 1,
+      "fact": "Niall Quinn, arrivé à Sunderland depuis Manchester City en 1996, a marqué le premier but du nouveau stade contre son ancien club en 1997."
+    },
+    {
+      "theme": "Entraîneurs",
+      "level": 3,
+      "q": "Quel entraîneur a fait signer Niall Quinn à Sunderland en 1996 ?",
+      "options": [
+        "Peter Reid",
+        "Mick Buxton",
+        "Terry Butcher",
+        "Denis Smith"
+      ],
+      "answer": 0,
+      "fact": "Peter Reid a fait venir Niall Quinn à Sunderland depuis Manchester City pour 1,3 million de livres en 1996 et a bâti son équipe autour de l'attaquant irlandais."
+    },
+    {
+      "theme": "Palmarès",
+      "level": 3,
+      "q": "Sunderland a remporté le FA Charity Shield 1936 en battant quel club ?",
+      "options": [
+        "Arsenal",
+        "Aston Villa",
+        "Derby County",
+        "Huddersfield Town"
+      ],
+      "answer": 0,
+      "fact": "En tant que champions d'Angleterre, Sunderland a battu Arsenal, vainqueur de la FA Cup, lors du Charity Shield 1936."
+    },
+    {
+      "theme": "Records et origines",
+      "level": 3,
+      "q": "Sunderland a signé sa victoire record, 9-1 contre Newcastle United à St James' Park, en quelle année ?",
+      "options": [
+        "1898",
+        "1902",
+        "1908",
+        "1913"
+      ],
+      "answer": 2,
+      "fact": "Sunderland a battu son rival local Newcastle United 9-1 à St James' Park en 1908, toujours la plus large victoire du club en championnat."
+    }
+  ]
+}

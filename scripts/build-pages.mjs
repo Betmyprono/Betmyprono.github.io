@@ -1,6 +1,7 @@
-// Generates the English, Spanish and Portuguese hub pages and every quiz page
-// from scripts/site-data.mjs, scripts/site-data-es.mjs, scripts/site-data-pt.mjs,
-// scripts/es-meta/*.json, scripts/pt-meta/*.json and the validated question
+// Generates the English, Spanish, Portuguese and French hub pages and every
+// quiz page from scripts/site-data.mjs, scripts/site-data-es.mjs,
+// scripts/site-data-pt.mjs, scripts/site-data-fr.mjs, scripts/es-meta/*.json,
+// scripts/pt-meta/*.json, scripts/fr-meta/*.json and the validated question
 // banks in public/assets/data/.
 import { existsSync, mkdirSync, readFileSync, readdirSync, rmSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
@@ -8,12 +9,14 @@ import { fileURLToPath } from "node:url";
 import { categories, europeCountries, formats, site, quizzes } from "./site-data.mjs";
 import { categoriesEs, europeCountriesEs, formatsEs, siteEs } from "./site-data-es.mjs";
 import { categoriesPt, europeCountriesPt, formatsPt, sitePt } from "./site-data-pt.mjs";
+import { categoriesFr, europeCountriesFr, formatsFr, siteFr } from "./site-data-fr.mjs";
 
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
 const dataDir = join(root, "public", "assets", "data");
 const quizOutDir = join(root, "public", "quiz");
 const quizOutDirEs = join(root, "public", "es", "quiz");
 const quizOutDirPt = join(root, "public", "pt", "quiz");
+const quizOutDirFr = join(root, "public", "fr", "quiz");
 
 /* ------------------------------------------------------------------ */
 /* Helpers                                                             */
@@ -42,6 +45,7 @@ const instagramIcon = `<svg class="btn__icon" viewBox="0 0 24 24" width="18" hei
 const flagEs = `<svg class="lang-switch__flag" viewBox="0 0 24 16" aria-hidden="true" focusable="false"><rect width="24" height="16" fill="#aa151b"/><rect y="4" width="24" height="8" fill="#f1bf00"/><path d="M6.4 5.3h2.2v5.4H6.4z" fill="#aa151b"/><path d="M4.5 6.3h6v1.5h-6zM4.5 8.2h6v1.5h-6z" fill="#aa151b"/></svg>`;
 const flagEn = `<svg class="lang-switch__flag" viewBox="0 0 24 16" aria-hidden="true" focusable="false"><rect width="24" height="16" fill="#fff"/><path d="M10 0h4v16h-4zM0 6h24v4H0z" fill="#ce1124"/></svg>`;
 const flagPt = `<svg class="lang-switch__flag" viewBox="0 0 24 16" aria-hidden="true" focusable="false"><rect width="24" height="16" fill="#da291c"/><rect width="9.6" height="16" fill="#046a38"/><circle cx="9.6" cy="8" r="4.4" fill="none" stroke="#ffd100" stroke-width="1.1"/><rect x="7.9" y="5.7" width="3.4" height="4.6" rx="0.7" fill="#fff" stroke="#046a38" stroke-width="0.7"/><circle cx="9.6" cy="7" r="1" fill="#da291c"/></svg>`;
+const flagFr = `<svg class="lang-switch__flag" viewBox="0 0 24 16" aria-hidden="true" focusable="false"><rect width="8" height="16" fill="#002395"/><rect x="8" width="8" height="16" fill="#fff"/><rect x="16" width="8" height="16" fill="#ed2939"/></svg>`;
 
 const apiBaseScript = () => `  <script>window.TL_API_BASE=${JSON.stringify(site.apiBase || "")};</script>\n`;
 
@@ -419,6 +423,118 @@ const STR = {
     nextQuestion: "Pergunta seguinte",
     keyboardHint: "Dica: carrega em 1–4 (ou A–D) para responder e em Enter para continuar.",
   },
+  fr: {
+    skip: "Aller au contenu",
+    homeAria: "accueil",
+    navQuizAria: "Navigation des quizzes",
+    allQuizzes: "Tous les quizzes",
+    pill: "Quiz non officiel",
+    hubPill: "Quiz non officiel · Angleterre",
+    hubTitle: "Three Lions Quiz — Le beau jeu, club par club.",
+    hubDescription: siteFr.description,
+    hubTagline: "Le quiz de foot anglais",
+    hubKicker: "Football anglais · 100 % fait par des passionnés",
+    hubH1: "Le beau jeu,<span>club par club.</span>",
+    hubLead: (n, q) =>
+      `Cent trente quizzes. ${q} questions. De Wembley à Anfield, de la Premier League et de la Championship à la League One, à la League Two, au football amateur, aux plus grands clubs d'Europe, à Boca Juniors en Amérique du Sud et à l'histoire du jeu dans Culture foot. Choisis ton écusson et montre que tu connais ton football.`,
+    crestAlt: "Écusson de Three Lions Quiz : trois lions dorés au-dessus d'un écusson à croix rouge et d'un ballon",
+    tabsAria: "Choisis une catégorie de quiz",
+    statsAria: "Le site en chiffres",
+    quizzesLabel: "quizzes",
+    questionsLabel: "questions",
+    formatsLabel: "formats",
+    modesLabel: "modes de jeu",
+    scribble: "It's coming home !",
+    languageAria: "Choisis une langue",
+    shareWhatsApp: "Partager sur WhatsApp",
+    followInstagram: "Suis-nous sur Instagram",
+    shareSite: "Partager le quiz",
+    ticker: [
+      "1966 et on compte",
+      "Trois lions sur un maillot",
+      "It's coming home",
+      "Les soirées de Wembley",
+      "Jusqu'à 53 questions par quiz",
+      "4 formats · 4 modes",
+      "Les grandes soirées d'Europe",
+    ],
+    featuresKicker: "Jour de match, réglé",
+    featuresTitle: "Simple, rapide,<br><em>fait pour les passionnés.</em>",
+    featuresLead:
+      "Sans compte. Sans pub. Sans tableur de transferts. Juste toi, tes amis et les clubs pour qui tu cries chaque week-end.",
+    flagSmall: "Depuis 2026 · Par amour du jeu",
+    feature1Title: "Quatre formats, quatre rythmes",
+    feature1Text:
+      "Commence par un Échauffement (8 questions, 25 secondes chacune). Passe à Départ, Légende ou au Marathon complet de 30 questions sur nos plus grands quizzes. Chaque bonne réponse vaut 100 points, plus jusqu'à 50 points de bonus pour la rapidité.",
+    feature2Title: "Solo, duel, multi ou en ligne",
+    feature2Text:
+      "Joue seul. Défie un ami en duel. Passe le téléphone à trois ou quatre amis en mode Multi. Ou ouvre une salle en ligne et affronte jusqu'à trois amis, chacun sur son téléphone.",
+    feature3Title: "Une histoire dans chaque réponse",
+    feature3Text:
+      "Chaque question vient avec un fait court et vérifié. Apprends quelque chose de nouveau, tranche un débat et reviens conquérir une place dans le panthéon de ton club.",
+    signoff: "Cent trente quizzes. Huit pays. <span>Choisis ton quiz et chante ton hymne.</span>",
+    footerHub:
+      "Three Lions Quiz — un quiz non officiel fait par des passionnés. Sans lien avec la FA, la Premier League, l'EFL ni aucun club.",
+    footerHand: "Fait avec amour en Angleterre.",
+    footerClub: (name) => `Three Lions Quiz — un quiz non officiel fait par des passionnés, sans lien avec ${name}.`,
+    startAria: (title) => `Jouer : ${title}`,
+    cardQuestions: (n) => `${n} questions`,
+    cardFormats: "4 formats",
+    cardModes: "4 modes",
+    cardCta: (cta) => `Jouer ${cta}`,
+    quizWord: "quiz",
+    quizzesWord: "quizzes",
+    jumpAria: (aria) => `Aller à un quiz : ${aria}`,
+    chooseCountry: "Choisis un pays",
+    panelCount: (num, total, n) => `${num} / ${total} · ${n} ${n === 1 ? "quiz" : "quizzes"}`,
+    whatsappText: (url) =>
+      `Three Lions Quiz — 130 quizzes de foot gratuits. Choisis ton écusson et montre ce que tu sais de foot : ${url}`,
+    metaDescSuffix: (n) => `${n} questions, quatre formats et quatre modes de jeu.`,
+    heroStatsAria: "Le quiz en chiffres",
+    matchSheet: "Feuille de match",
+    chooseFormat: "Choisis ton format",
+    modeLegend: "Mode de jeu",
+    modeNames: { solo: "Solo", duel: "Duel", multi: "Multi", online: "En ligne" },
+    modeHintSolo: "Partie en solo. Ton score peut entrer dans le panthéon du club.",
+    formatLegend: "Format du quiz",
+    formatMeta: (n, time) => `${n} questions · ${time} s`,
+    onlineLegend: "Partie en ligne",
+    createRoom: "Créer une salle",
+    joinRoom: "Rejoindre une salle",
+    roomCode: "Code de la salle",
+    roomCodePlaceholder: "p. ex. K7M2",
+    playerCount: "Nombre de joueurs",
+    yourNickname: "Ton pseudo",
+    playerN: (n) => `Joueur ${n}`,
+    rules:
+      "<strong>100 pts</strong> par bonne réponse, plus jusqu'à <strong>+50 pts</strong> de bonus pour la rapidité. Les cinq meilleurs scores en solo entrent dans le panthéon.",
+    startButton: "Coup d'envoi",
+    consoleFoot: (badge) => `Sans compte, sans pub. Juste ${badge}.`,
+    hallKicker: "Panthéon",
+    hallTitle: (badge) => `Le panthéon de <em>${esc(badge)}</em>`,
+    hallIntro:
+      "Les cinq meilleurs scores en solo, gardés sur cet appareil. Entre ton nom, puis défie tes amis.",
+    clearList: "Vider la liste",
+    moreKicker: "Plus de quizzes",
+    moreTitle: "Que le ballon continue de rouler",
+    seeAll: (n) => `Voir les ${n} quizzes`,
+    play: "Jouer",
+    passPhone: "Passe le téléphone",
+    yourTurn: "À toi",
+    copyCode: "Copier le code",
+    shareLink: "Partager le lien",
+    imReady: "Je suis prêt",
+    startGame: "Lancer la partie",
+    backSheet: "Retour à la feuille de match",
+    quizBrand: (badge) => `Quiz ${badge}`,
+    progressAria: "Progression du quiz",
+    timeLeftAria: "Temps restant",
+    questionAria: "Question",
+    questionCounter: (current, total) => `Question ${current} / ${total}`,
+    qBadge: (n) => `${n} quest.`,
+    nextQuestion: "Question suivante",
+    keyboardHint: "Astuce : appuie sur 1–4 (ou A–D) pour répondre, sur Entrée pour continuer.",
+  },
 };
 
 /* ------------------------------------------------------------------ */
@@ -443,15 +559,16 @@ const loadMeta = (dirName, label) => {
 };
 const esMeta = loadMeta("es-meta", "Spanish");
 const ptMeta = loadMeta("pt-meta", "Portuguese");
-const langMeta = { es: esMeta, pt: ptMeta };
+const frMeta = loadMeta("fr-meta", "French");
+const langMeta = { es: esMeta, pt: ptMeta, fr: frMeta };
 
-const banks = { en: new Map(), es: new Map(), pt: new Map() };
+const banks = { en: new Map(), es: new Map(), pt: new Map(), fr: new Map() };
 const errors = [];
 let totalQuestions = 0;
 const listedQuizzes = quizzes.filter((q) => !q.unlisted);
 
 function validateBank(bank, slug, lang) {
-  const whereLang = lang === "es" ? " (ES)" : lang === "pt" ? " (PT)" : "";
+  const whereLang = lang === "es" ? " (ES)" : lang === "pt" ? " (PT)" : lang === "fr" ? " (FR)" : "";
   if (bank.id !== slug) errors.push(`${slug}${whereLang}: id mismatch (${bank.id})`);
   if (!Array.isArray(bank.questions) || bank.questions.length < 20) {
     errors.push(`${slug}${whereLang}: needs at least 20 questions`);
@@ -504,7 +621,7 @@ function validateBank(bank, slug, lang) {
 }
 
 for (const meta of quizzes) {
-  for (const lang of ["en", "es", "pt"]) {
+  for (const lang of ["en", "es", "pt", "fr"]) {
     const file = join(dataDir, ...(lang === "en" ? [] : [lang]), `${meta.slug}.json`);
     const tag = lang === "en" ? "" : ` (${lang.toUpperCase()})`;
     if (!existsSync(file)) {
@@ -523,7 +640,7 @@ for (const meta of quizzes) {
       if (lang === "en") totalQuestions += bank.questions.length;
     }
   }
-  for (const lang of ["es", "pt"]) {
+  for (const lang of ["es", "pt", "fr"]) {
     if (banks.en.has(meta.slug) && banks[lang].has(meta.slug)) {
       if (banks.en.get(meta.slug).questions.length !== banks[lang].get(meta.slug).questions.length) {
         errors.push(`${meta.slug} (${lang.toUpperCase()}): question count differs from English`);
@@ -585,6 +702,17 @@ const CONFIG = {
     quizDir: quizOutDirPt,
     T: STR.pt,
   },
+  fr: {
+    lang: "fr",
+    prefix: "/fr",
+    dataSub: "fr/",
+    site: { ...site, ...siteFr, url: `${site.url}/fr` },
+    categories: categoriesFr,
+    countries: europeCountriesFr,
+    formats: formatsFr,
+    quizDir: quizOutDirFr,
+    T: STR.fr,
+  },
 };
 
 const quizHref = (lang, slug) => `${CONFIG[lang].prefix}/quiz/${slug}/`;
@@ -602,6 +730,12 @@ const LOC_BITS = {
     kicker: (since, count) => `Desde ${since} · ${count} perguntas`,
     lead: (since, count, badge) =>
       `Desde ${since} até hoje: <strong>${count} perguntas</strong> para descobrir se realmente sabes tudo sobre ${badge}. Joga sozinho, num duelo, com 3 ou 4 amigos em Multi, ou abre uma sala online e joga com os amigos nos vossos próprios telemóveis.`,
+  },
+  fr: {
+    heroTop: "Le grand quiz",
+    kicker: (since, count) => `Depuis ${since} · ${count} questions`,
+    lead: (since, count, badge) =>
+      `De ${since} à aujourd'hui : <strong>${count} questions</strong> pour savoir si tu connais vraiment tout sur ${badge}. Joue en solo, en duel, à 3 ou 4 amis en Multi, ou ouvre une salle en ligne et joue avec tes amis sur leurs propres téléphones.`,
   },
 };
 
@@ -638,6 +772,7 @@ function languageSwitch(lang, slug = null) {
     { code: "en", label: "English", flag: flagEn },
     { code: "es", label: "Español", flag: flagEs },
     { code: "pt", label: "Português", flag: flagPt },
+    { code: "fr", label: "Français", flag: flagFr },
   ].map(({ code, label, flag }) => {
     const href = `${code === "en" ? "" : `/${code}`}${slug ? `/quiz/${slug}/` : "/"}`;
     const current = code === lang;
@@ -990,7 +1125,7 @@ function buildQuizPage(lang, baseMeta) {
   const c = meta.colors;
   const description = `${stripHtml(meta.lead)} ${T.metaDescSuffix(count)}`;
   const examples = ["Alex", "Sam", "Jordan", "Casey"];
-  const placeholderPrefix = lang === "es" ? "p. ej." : lang === "pt" ? "p. ex." : "e.g.";
+  const placeholderPrefix = lang === "es" ? "p. ej." : lang === "pt" ? "p. ex." : lang === "fr" ? "p. ex." : "e.g.";
   const fields = [1, 2, 3, 4]
     .map(
       (n) => `
@@ -1307,7 +1442,7 @@ function buildAnalyticsPage() {
     <section class="analytics__hero" aria-labelledby="analytics-title">
       <p class="kicker">Stats du site</p>
       <h1 class="analytics__title" id="analytics-title">Analytics <span>des quiz</span></h1>
-      <p class="analytics__lead">Visites et visiteurs uniques pour chacun des ${total} quiz, aujourd’hui depuis minuit et depuis le début du comptage. La page montre aussi l’origine des visites (accès direct, moteur de recherche, réseau social…), le pays d’où viennent les visiteurs et la langue des quiz (anglais, espagnol ou portugais). Le nombre de personnes qui ont installé l’appli est aussi compté. Comptage anonyme, journée calée sur l’heure de Paris.</p>
+      <p class="analytics__lead">Visites et visiteurs uniques pour chacun des ${total} quiz, aujourd’hui depuis minuit et depuis le début du comptage. La page montre aussi l’origine des visites (accès direct, moteur de recherche, réseau social…), le pays d’où viennent les visiteurs et la langue des quiz (anglais, espagnol, portugais ou français). Le nombre de personnes qui ont installé l’appli est aussi compté. Comptage anonyme, journée calée sur l’heure de Paris.</p>
       <p class="analytics__updated" data-analytics-updated>Chargement des statistiques…</p>
     </section>
 
@@ -1439,7 +1574,7 @@ function buildAnalyticsPage() {
     <p class="footer__hand"><a href="/">Retour à l’accueil</a></p>
   </footer>
   <script type="application/json" id="an-quizzes">${json}</script>
-  ${apiBaseScript()}<script src="/assets/js/analytics.js?v=6" defer></script>
+  ${apiBaseScript()}<script src="/assets/js/analytics.js?v=7" defer></script>
 </body>
 </html>
 `;
@@ -1453,19 +1588,20 @@ let changed = 0;
 if (writeIfChanged(join(root, "index.html"), buildHub("en"))) changed += 1;
 if (writeIfChanged(join(root, "public", "es", "index.html"), buildHub("es"))) changed += 1;
 if (writeIfChanged(join(root, "public", "pt", "index.html"), buildHub("pt"))) changed += 1;
+if (writeIfChanged(join(root, "public", "fr", "index.html"), buildHub("fr"))) changed += 1;
 if (writeIfChanged(join(root, "public", "analytics", "index.html"), buildAnalyticsPage())) changed += 1;
 
 // Keep unchanged files untouched so a running dev server does not reload or
 // cache stale pages when only one quiz bank changes.
 const wantedSlugs = new Set(quizzes.map((meta) => meta.slug));
-for (const dir of [quizOutDir, quizOutDirEs, quizOutDirPt]) {
+for (const dir of [quizOutDir, quizOutDirEs, quizOutDirPt, quizOutDirFr]) {
   mkdirSync(dir, { recursive: true });
   for (const entry of readdirSync(dir)) {
     if (!wantedSlugs.has(entry)) rmSync(join(dir, entry), { recursive: true, force: true });
   }
 }
 
-for (const lang of ["en", "es", "pt"]) {
+for (const lang of ["en", "es", "pt", "fr"]) {
   const cfg = CONFIG[lang];
   for (const meta of quizzes) {
     const file = join(cfg.quizDir, meta.slug, "index.html");
@@ -1478,11 +1614,12 @@ const sitemap = `<?xml version="1.0" encoding="UTF-8"?>
   <url><loc>${site.url}/</loc></url>
   <url><loc>${site.url}/es/</loc></url>
   <url><loc>${site.url}/pt/</loc></url>
-${listedQuizzes.map((q) => `  <url><loc>${site.url}/quiz/${q.slug}/</loc></url>\n  <url><loc>${site.url}/es/quiz/${q.slug}/</loc></url>\n  <url><loc>${site.url}/pt/quiz/${q.slug}/</loc></url>`).join("\n")}
+  <url><loc>${site.url}/fr/</loc></url>
+${listedQuizzes.map((q) => `  <url><loc>${site.url}/quiz/${q.slug}/</loc></url>\n  <url><loc>${site.url}/es/quiz/${q.slug}/</loc></url>\n  <url><loc>${site.url}/pt/quiz/${q.slug}/</loc></url>\n  <url><loc>${site.url}/fr/quiz/${q.slug}/</loc></url>`).join("\n")}
 </urlset>
 `;
 if (writeIfChanged(join(root, "public", "sitemap.xml"), sitemap)) changed += 1;
 
 console.log(
-  `Built 3 hubs + ${quizzes.length * 3} quiz pages (EN + ES + PT) · ${totalQuestions} questions per language · ${categories.length} categories · ${changed} file${changed === 1 ? "" : "s"} updated.`,
+  `Built 4 hubs + ${quizzes.length * 4} quiz pages (EN + ES + PT + FR) · ${totalQuestions} questions per language · ${categories.length} categories · ${changed} file${changed === 1 ? "" : "s"} updated.`,
 );

@@ -1,0 +1,694 @@
+{
+  "id": "marseille",
+  "questions": [
+    {
+      "theme": "Identité du club",
+      "level": 1,
+      "q": "Dans quelle ville joue l'Olympique de Marseille ?",
+      "options": [
+        "Marseille",
+        "Lyon",
+        "Nice",
+        "Bordeaux"
+      ],
+      "answer": 0,
+      "fact": "L'Olympique de Marseille a été fondé à Marseille en 1899 et joue au Stade Vélodrome depuis son ouverture en 1937."
+    },
+    {
+      "theme": "Identité du club",
+      "level": 1,
+      "q": "Quelles sont les couleurs à domicile traditionnelles de l'Olympique de Marseille ?",
+      "options": [
+        "Rouge et noir",
+        "Blanc et bleu ciel",
+        "Bleu et blanc",
+        "Jaune et vert"
+      ],
+      "answer": 1,
+      "fact": "L'OM joue en blanc avec des liserés bleu ciel, c'est pourquoi l'équipe est souvent appelée les Blancs et Bleus."
+    },
+    {
+      "theme": "Identité du club",
+      "level": 1,
+      "q": "Quel surnom français désigne l'Olympique de Marseille ?",
+      "options": [
+        "Les Canaris",
+        "Les Dogues",
+        "Les Phocéens",
+        "Les Sang et Or"
+      ],
+      "answer": 2,
+      "fact": "Les Phocéens renvoie à Phocée, en Asie Mineure, la cité grecque dont les marins ont fondé Marseille vers 600 av. J.-C."
+    },
+    {
+      "theme": "Identité du club",
+      "level": 1,
+      "q": "En quelle année l'Olympique de Marseille a-t-il été fondé ?",
+      "options": [
+        "1889",
+        "1905",
+        "1901",
+        "1899"
+      ],
+      "answer": 3,
+      "fact": "Le club a été fondé en 1899 sous la direction de René Dufaure de Montmirail."
+    },
+    {
+      "theme": "Identité du club",
+      "level": 2,
+      "q": "Que signifie la devise de l'OM « Droit au but » ?",
+      "options": [
+        "Droit vers le but",
+        "Toujours en avant",
+        "La victoire à tout prix",
+        "Ensemble nous gagnons"
+      ],
+      "answer": 0,
+      "fact": "« Droit au but » signifie aller directement vers le but et figure sur l'écusson de l'OM depuis des décennies."
+    },
+    {
+      "theme": "Identité du club",
+      "level": 3,
+      "q": "Quel groupe de supporters marseillais a été fondé en 1984 et est basé dans la tribune sud, le Virage Sud ?",
+      "options": [
+        "Boulogne Boys",
+        "Commando Ultra 84",
+        "Supras Auteuil",
+        "North Side"
+      ],
+      "answer": 1,
+      "fact": "Le Commando Ultra 84 (CU84) a été fondé en 1984 et est l'un des plus anciens groupes ultras de l'OM, basé dans le Virage Sud du Stade Vélodrome."
+    },
+    {
+      "theme": "Le Vélodrome",
+      "level": 1,
+      "q": "Quel est le nom du stade de Marseille ?",
+      "options": [
+        "Stade de France",
+        "Stade Geoffroy-Guichard",
+        "Stade Vélodrome",
+        "Parc Olympique Lyonnais"
+      ],
+      "answer": 2,
+      "fact": "Le Stade Vélodrome a ouvert en 1937 et est le terrain de l'OM depuis lors."
+    },
+    {
+      "theme": "Le Vélodrome",
+      "level": 1,
+      "q": "Quel sport a donné son nom au Stade Vélodrome ?",
+      "options": [
+        "Le rugby",
+        "L'athlétisme",
+        "Le tennis",
+        "Le cyclisme"
+      ],
+      "answer": 3,
+      "fact": "Un vélodrome est une piste cycliste, et une piste cycliste faisait partie du projet initial du stade de 1937."
+    },
+    {
+      "theme": "Le Vélodrome",
+      "level": 2,
+      "q": "En quelle année le Stade Vélodrome a-t-il ouvert ?",
+      "options": [
+        "1937",
+        "1933",
+        "1940",
+        "1929"
+      ],
+      "answer": 0,
+      "fact": "Le Stade Vélodrome a été inauguré en 1937, et l'OM a commencé à y jouer cette année-là."
+    },
+    {
+      "theme": "Le Vélodrome",
+      "level": 3,
+      "q": "Quelle est la capacité approximative du Stade Vélodrome après sa rénovation de 2014 ?",
+      "options": [
+        "55 000",
+        "67 000",
+        "80 000",
+        "45 000"
+      ],
+      "answer": 1,
+      "fact": "La rénovation achevée en 2014 a porté la capacité à environ 67 000 places, faisant du Vélodrome l'un des plus grands stades de France."
+    },
+    {
+      "theme": "Le Vélodrome",
+      "level": 2,
+      "q": "Quelle compétition le Stade Vélodrome a-t-il accueillie en 2016, avec une demi-finale ?",
+      "options": [
+        "Coupe du monde 2018",
+        "Jeux olympiques 2012",
+        "UEFA Euro 2016",
+        "Coupe du monde de rugby 2023"
+      ],
+      "answer": 2,
+      "fact": "Le Vélodrome a accueilli six matches de l'Euro 2016, dont la demi-finale où la France a battu l'Allemagne 2-0."
+    },
+    {
+      "theme": "Le Vélodrome",
+      "level": 3,
+      "q": "Quelle était la capacité approximative du Stade Vélodrome avant sa rénovation de 2014 ?",
+      "options": [
+        "42 000",
+        "48 000",
+        "75 000",
+        "60 000"
+      ],
+      "answer": 3,
+      "fact": "Avant la rénovation, le Vélodrome accueillait environ 60 000 supporters ; la reconstruction l'a porté à environ 67 000."
+    },
+    {
+      "theme": "Trophées et titres",
+      "level": 1,
+      "q": "Combien de titres de champion de France l'Olympique de Marseille a-t-il remportés ?",
+      "options": [
+        "9",
+        "10",
+        "8",
+        "11"
+      ],
+      "answer": 0,
+      "fact": "L'OM a remporté neuf titres de Ligue 1 : 1937, 1948, 1971, 1972, 1989, 1990, 1991, 1992 et 2010."
+    },
+    {
+      "theme": "Trophées et titres",
+      "level": 1,
+      "q": "En quelle année Marseille a-t-il remporté son dernier titre de champion de France ?",
+      "options": [
+        "1993",
+        "2010",
+        "2004",
+        "2013"
+      ],
+      "answer": 1,
+      "fact": "L'OM a remporté le titre de Ligue 1 2009-10 sous les ordres de Didier Deschamps, le premier depuis 1992."
+    },
+    {
+      "theme": "Trophées et titres",
+      "level": 2,
+      "q": "Quelle compétition l'Olympique de Marseille a-t-il remportée dix fois ?",
+      "options": [
+        "Coupe de la Ligue",
+        "Trophée des Champions",
+        "Coupe de France",
+        "UEFA Europa League"
+      ],
+      "answer": 2,
+      "fact": "L'OM a remporté dix Coupes de France : 1924, 1926, 1927, 1935, 1938, 1943, 1969, 1972, 1976 et 1989."
+    },
+    {
+      "theme": "Trophées et titres",
+      "level": 2,
+      "q": "Combien de Coupes de la Ligue Marseille a-t-il remportées entre 2010 et 2012 ?",
+      "options": [
+        "1",
+        "2",
+        "5",
+        "3"
+      ],
+      "answer": 3,
+      "fact": "L'OM a remporté trois Coupes de la Ligue de suite, en 2010, 2011 et 2012."
+    },
+    {
+      "theme": "Trophées et titres",
+      "level": 2,
+      "q": "En quelle année Marseille a-t-il remporté sa première Coupe de France ?",
+      "options": [
+        "1924",
+        "1926",
+        "1918",
+        "1932"
+      ],
+      "answer": 0,
+      "fact": "La Coupe de France 1924 a été le premier grand trophée de l'OM."
+    },
+    {
+      "theme": "Trophées et titres",
+      "level": 3,
+      "q": "Quel titre de champion de France n'a pas été attribué après l'affaire VA-OM ?",
+      "options": [
+        "1991",
+        "1993",
+        "1992",
+        "2010"
+      ],
+      "answer": 1,
+      "fact": "Après l'affaire VA-OM, le championnat de France 1992-93 n'a pas été attribué et l'OM a été relégué en Division 2 pour 1994-95."
+    },
+    {
+      "theme": "Soirées européennes",
+      "level": 1,
+      "q": "En quelle année Marseille a-t-il remporté la Ligue des champions ?",
+      "options": [
+        "1991",
+        "1996",
+        "1993",
+        "2004"
+      ],
+      "answer": 2,
+      "fact": "L'OM a battu l'AC Milan 1-0 à Munich le 26 mai 1993 pour remporter son unique Coupe d'Europe."
+    },
+    {
+      "theme": "Soirées européennes",
+      "level": 1,
+      "q": "Quel club Marseille a-t-il battu en finale de la Ligue des champions 1993 ?",
+      "options": [
+        "Juventus",
+        "Bayern Munich",
+        "Ajax",
+        "AC Milan"
+      ],
+      "answer": 3,
+      "fact": "Marseille a battu le tenant du titre, l'AC Milan, 1-0 à l'Olympiastadion de Munich et est devenu le premier club français à gagner la Coupe d'Europe."
+    },
+    {
+      "theme": "Soirées européennes",
+      "level": 3,
+      "q": "Où s'est jouée la finale de la Ligue des champions 1993 ?",
+      "options": [
+        "Munich",
+        "Wembley",
+        "Rome",
+        "Vienne"
+      ],
+      "answer": 0,
+      "fact": "La finale 1993 s'est disputée à l'Olympiastadion de Munich."
+    },
+    {
+      "theme": "Soirées européennes",
+      "level": 2,
+      "q": "Qui a marqué le but de la victoire de Marseille en finale de la Ligue des champions 1993 ?",
+      "options": [
+        "Jean-Pierre Papin",
+        "Basile Boli",
+        "Abedi Pelé",
+        "Rudi Völler"
+      ],
+      "answer": 1,
+      "fact": "Basile Boli a marqué de la tête sur un corner à la 43e minute face à l'AC Milan."
+    },
+    {
+      "theme": "Soirées européennes",
+      "level": 3,
+      "q": "Quel club Marseille a-t-il affronté en finale de la Coupe d'Europe 1991 ?",
+      "options": [
+        "Partizan Belgrade",
+        "Benfica",
+        "Red Star Belgrade",
+        "Sampdoria"
+      ],
+      "answer": 2,
+      "fact": "La finale 1991 à Bari s'est terminée 0-0 après prolongation, et l'Étoile rouge de Belgrade s'est imposée 5-3 aux tirs au but."
+    },
+    {
+      "theme": "Soirées européennes",
+      "level": 3,
+      "q": "Quel entraîneur a mené Marseille au titre de la Ligue des champions 1993 ?",
+      "options": [
+        "Michel Hidalgo",
+        "Franz Beckenbauer",
+        "Didier Deschamps",
+        "Raymond Goethals"
+      ],
+      "answer": 3,
+      "fact": "Le Belge Raymond Goethals, âgé de 71 ans, entraînait Marseille lors de la finale 1993."
+    },
+    {
+      "theme": "Soirées européennes",
+      "level": 3,
+      "q": "Quel club a battu Marseille 3-0 en finale de l'Europa League 2018 ?",
+      "options": [
+        "Atlético Madrid",
+        "Sevilla",
+        "Valence",
+        "Lyon"
+      ],
+      "answer": 0,
+      "fact": "L'Atlético Madrid a gagné la finale 2018 à Lyon 3-0, avec deux buts d'Antoine Griezmann."
+    },
+    {
+      "theme": "Légendes",
+      "level": 1,
+      "q": "Quel attaquant de Marseille a remporté le Ballon d'or en 1991 ?",
+      "options": [
+        "Rudi Völler",
+        "Jean-Pierre Papin",
+        "Didier Deschamps",
+        "Éric Cantona"
+      ],
+      "answer": 1,
+      "fact": "Jean-Pierre Papin a remporté le Ballon d'or 1991 après une période prolifique sous les couleurs de Marseille."
+    },
+    {
+      "theme": "Légendes",
+      "level": 1,
+      "q": "Quel ailier ghanéen, élu Footballeur africain de l'année en 1991, 1992 et 1993, a brillé à Marseille ?",
+      "options": [
+        "Tony Yeboah",
+        "Nii Lamptey",
+        "Abedi Pelé",
+        "Anthony Annan"
+      ],
+      "answer": 2,
+      "fact": "Abedi Pelé (Abedi Ayew) a été une star de l'OM au début des années 1990 et a remporté trois années de suite le titre de Footballeur africain de l'année."
+    },
+    {
+      "theme": "Légendes",
+      "level": 1,
+      "q": "Quel futur capitaine de l'équipe de France championne du monde a joué pour Marseille en finale 1993 ?",
+      "options": [
+        "Laurent Blanc",
+        "Marcel Desailly",
+        "Youri Djorkaeff",
+        "Didier Deschamps"
+      ],
+      "answer": 3,
+      "fact": "Didier Deschamps, né à Bayonne, était le capitaine de l'OM en 1993 et a ensuite soulevé la Coupe du monde 1998 comme capitaine de la France."
+    },
+    {
+      "theme": "Légendes",
+      "level": 2,
+      "q": "Quel attaquant ivoirien a porté Marseille jusqu'en finale de la Coupe UEFA 2004 avant de rejoindre Chelsea ?",
+      "options": [
+        "Didier Drogba",
+        "Salomon Kalou",
+        "Samuel Eto'o",
+        "Nicolas Anelka"
+      ],
+      "answer": 0,
+      "fact": "Les buts de Didier Drogba en 2003-04 ont aidé l'OM à atteindre la finale de la Coupe UEFA, et il est parti à Chelsea cet été-là."
+    },
+    {
+      "theme": "Légendes",
+      "level": 2,
+      "q": "Quel meneur de jeu français est revenu à Marseille en 2013 et est ensuite devenu capitaine du club ?",
+      "options": [
+        "Mathieu Valbuena",
+        "Dimitri Payet",
+        "Samir Nasri",
+        "Florian Thauvin"
+      ],
+      "answer": 1,
+      "fact": "Dimitri Payet a rejoint l'OM en provenance de Lille en 2013, a connu un passage à West Ham, puis est revenu en 2017 et est devenu capitaine."
+    },
+    {
+      "theme": "Légendes",
+      "level": 3,
+      "q": "Quel ailier anglais, recruté à Tottenham en 1989, a joué la finale de la Coupe d'Europe 1991 de Marseille ?",
+      "options": [
+        "Steve McManaman",
+        "David Beckham",
+        "Chris Waddle",
+        "John Barnes"
+      ],
+      "answer": 2,
+      "fact": "Chris Waddle a rejoint l'OM en provenance de Tottenham Hotspur en 1989 et était titulaire en finale de la Coupe d'Europe 1991 contre l'Étoile rouge de Belgrade."
+    },
+    {
+      "theme": "Entraîneurs",
+      "level": 1,
+      "q": "Quel entraîneur a mené Marseille au titre de champion de France 2009-10 ?",
+      "options": [
+        "Éric Gerets",
+        "Marcelino",
+        "Rudi Garcia",
+        "Didier Deschamps"
+      ],
+      "answer": 3,
+      "fact": "Didier Deschamps a entraîné l'OM de 2009 à 2012 et a remporté la Ligue 1 en 2010."
+    },
+    {
+      "theme": "Entraîneurs",
+      "level": 2,
+      "q": "Quel entraîneur a mené Marseille en finale de l'Europa League 2018 ?",
+      "options": [
+        "Rudi Garcia",
+        "Jorge Sampaoli",
+        "Michel",
+        "André Villas-Boas"
+      ],
+      "answer": 0,
+      "fact": "Rudi Garcia était l'entraîneur de l'OM de 2016 à 2019 et a mené le club en finale de l'Europa League 2018."
+    },
+    {
+      "theme": "Entraîneurs",
+      "level": 2,
+      "q": "Quel entraîneur était en poste quand Marseille a atteint la finale de la Coupe UEFA 2004 ?",
+      "options": [
+        "Didier Deschamps",
+        "José Anigo",
+        "Jean Fernandez",
+        "Éric Gerets"
+      ],
+      "answer": 1,
+      "fact": "José Anigo a pris les rênes pendant la saison 2003-04 et a mené l'OM en finale de la Coupe UEFA contre Valence."
+    },
+    {
+      "theme": "Entraîneurs",
+      "level": 3,
+      "q": "Quel entraîneur a mené Marseille en finale de la Coupe UEFA 1999 ?",
+      "options": [
+        "Gérard Houllier",
+        "Bernard Tapie",
+        "Rolland Courbis",
+        "Jean Tigana"
+      ],
+      "answer": 2,
+      "fact": "Rolland Courbis a entraîné l'OM de 1997 à 1999, année où le club a perdu 3-0 en finale de la Coupe UEFA contre Parme."
+    },
+    {
+      "theme": "Entraîneurs",
+      "level": 2,
+      "q": "Quel entraîneur portugais, ancien technicien de Porto et de Chelsea, a pris les commandes de Marseille en 2019 ?",
+      "options": [
+        "Leonardo Jardim",
+        "Marco Silva",
+        "Paulo Fonseca",
+        "André Villas-Boas"
+      ],
+      "answer": 3,
+      "fact": "André Villas-Boas a entraîné l'OM de mai 2019 à février 2021."
+    },
+    {
+      "theme": "Entraîneurs",
+      "level": 2,
+      "q": "Quel entraîneur argentin, vainqueur de la Copa América avec le Chili, a pris en main Marseille en 2021 ?",
+      "options": [
+        "Jorge Sampaoli",
+        "Marcelo Bielsa",
+        "Mauricio Pochettino",
+        "Diego Simeone"
+      ],
+      "answer": 0,
+      "fact": "Jorge Sampaoli a pris les commandes en mars 2021 et a mené l'OM à la deuxième place de Ligue 1 en 2021-22."
+    },
+    {
+      "theme": "Entraîneurs",
+      "level": 3,
+      "q": "Qui a été nommé entraîneur d'Marseille en février 2026 ?",
+      "options": [
+        "Jacques Abardonado",
+        "Habib Beye",
+        "Marcelo Bielsa",
+        "Jean-Pierre Papin"
+      ],
+      "answer": 1,
+      "fact": "Après le départ de Roberto De Zerbi en février 2026, Habib Beye a été nommé nouvel entraîneur de l'OM."
+    },
+    {
+      "theme": "Culture du club",
+      "level": 1,
+      "q": "Quel club est le plus grand rival de l'Olympique de Marseille ?",
+      "options": [
+        "Paris FC",
+        "Red Star",
+        "Paris Saint-Germain",
+        "Créteil"
+      ],
+      "answer": 2,
+      "fact": "Les matches entre l'OM et le Paris Saint-Germain sont appelés Le Classique, la plus grande rivalité du football français."
+    },
+    {
+      "theme": "Culture du club",
+      "level": 2,
+      "q": "Quel club de la Côte d'Azur est le rival méditerranéen historique de Marseille ?",
+      "options": [
+        "Montpellier",
+        "Nîmes",
+        "Toulon",
+        "OGC Nice"
+      ],
+      "answer": 3,
+      "fact": "Nice et Marseille disputent le derby de la Méditerranée depuis des décennies."
+    },
+    {
+      "theme": "Culture du club",
+      "level": 2,
+      "q": "Quel attaquant a quitté Marseille pour l'AC Milan en 1992 ?",
+      "options": [
+        "Jean-Pierre Papin",
+        "Abedi Pelé",
+        "Basile Boli",
+        "Chris Waddle"
+      ],
+      "answer": 0,
+      "fact": "Jean-Pierre Papin a rejoint l'AC Milan en 1992 après six saisons comme attaquant vedette de l'OM."
+    },
+    {
+      "theme": "Culture du club",
+      "level": 2,
+      "q": "Quel champion du monde 1998 est né à Marseille sans jamais avoir joué pour l'OM ?",
+      "options": [
+        "Thierry Henry",
+        "Zinedine Zidane",
+        "Patrick Vieira",
+        "Laurent Blanc"
+      ],
+      "answer": 1,
+      "fact": "Zinedine Zidane est né en juin 1972 dans le quartier de La Castellane, à Marseille."
+    },
+    {
+      "theme": "Culture du club",
+      "level": 3,
+      "q": "Quel est le nom du centre d'entraînement de Marseille ?",
+      "options": [
+        "Le Château",
+        "La Turbie",
+        "La Commanderie",
+        "Camp des Loges"
+      ],
+      "answer": 2,
+      "fact": "L'OM s'entraîne à La Commanderie, dans le 12e arrondissement de Marseille ; La Turbie est le centre d'entraînement de Monaco."
+    },
+    {
+      "theme": "Culture du club",
+      "level": 3,
+      "q": "Quel club Marseille a-t-il battu 1-0 en finale de la Coupe de la Ligue 2012 ?",
+      "options": [
+        "Montpellier",
+        "Lorient",
+        "Bordeaux",
+        "Lyon"
+      ],
+      "answer": 3,
+      "fact": "L'OM a battu Lyon 1-0 au Stade de France en avril 2012 pour gagner une troisième Coupe de la Ligue de suite."
+    },
+    {
+      "theme": "Culture du club",
+      "level": 2,
+      "q": "Quel homme d'affaires américain a racheté l'Olympique de Marseille en 2016 ?",
+      "options": [
+        "Frank McCourt",
+        "Todd Boehly",
+        "John W. Henry",
+        "Stan Kroenke"
+      ],
+      "answer": 0,
+      "fact": "Frank McCourt a finalisé le rachat de l'OM en octobre 2016 ; Pablo Longoria est ensuite devenu président du club."
+    },
+    {
+      "theme": "Histoire",
+      "level": 2,
+      "q": "En quelle année Marseille s'est-il installé au Stade Vélodrome ?",
+      "options": [
+        "1929",
+        "1937",
+        "1948",
+        "1955"
+      ],
+      "answer": 1,
+      "fact": "L'OM a quitté le Stade de l'Huveaune et s'est installé dans le nouveau Stade Vélodrome en 1937."
+    },
+    {
+      "theme": "Histoire",
+      "level": 3,
+      "q": "Quel stade était le terrain de Marseille avant le Stade Vélodrome ?",
+      "options": [
+        "Stade Gaston-Gérard",
+        "Stade Pierre-Dubois",
+        "Stade de l'Huveaune",
+        "Stade de la Beaujoire"
+      ],
+      "answer": 2,
+      "fact": "L'OM a joué au Stade de l'Huveaune dans les années 1920 et au début des années 1930, avant l'ouverture du Vélodrome en 1937."
+    },
+    {
+      "theme": "Histoire",
+      "level": 2,
+      "q": "Marseille a été relégué en Division 2 en 1994 pour quelle affaire ?",
+      "options": [
+        "Calciopoli",
+        "L'affaire du Heysel",
+        "L'affaire de la Coupe des villes de foires",
+        "L'affaire de corruption VA-OM"
+      ],
+      "answer": 3,
+      "fact": "L'OM a été relégué en Division 2 pour 1994-95 après l'affaire de corruption VA-OM."
+    },
+    {
+      "theme": "Histoire",
+      "level": 2,
+      "q": "En quelle année Marseille a-t-il remporté le titre de Division 2 après cette relégation ?",
+      "options": [
+        "1995",
+        "1994",
+        "1996",
+        "1997"
+      ],
+      "answer": 0,
+      "fact": "L'OM a remporté la Division 2 en 1995 et retrouvé l'élite."
+    },
+    {
+      "theme": "Histoire",
+      "level": 3,
+      "q": "Quel club italien a battu Marseille 3-0 en finale de la Coupe UEFA 1999 ?",
+      "options": [
+        "Juventus",
+        "Parme",
+        "Lazio",
+        "Roma"
+      ],
+      "answer": 1,
+      "fact": "Parme a battu l'OM 3-0 en finale de la Coupe UEFA 1999 à Moscou."
+    },
+    {
+      "theme": "Histoire",
+      "level": 3,
+      "q": "Quel club espagnol a battu Marseille 2-0 en finale de la Coupe UEFA 2004 ?",
+      "options": [
+        "Sevilla",
+        "Newcastle United",
+        "Valence",
+        "Liverpool"
+      ],
+      "answer": 2,
+      "fact": "Valence a battu l'OM 2-0 à Göteborg en finale de la Coupe UEFA 2004."
+    },
+    {
+      "theme": "Trophées et titres",
+      "level": 3,
+      "q": "Quel trophée européen Marseille a-t-il remporté en 2005 pour gagner sa place en Coupe UEFA ?",
+      "options": [
+        "Supercoupe de l'UEFA",
+        "Coupe de la Ligue",
+        "Trophée des Champions",
+        "Coupe Intertoto de l'UEFA"
+      ],
+      "answer": 3,
+      "fact": "L'OM a remporté la Coupe Intertoto 2005, qui lui a offert une place en Coupe UEFA 2005-06."
+    },
+    {
+      "theme": "Soirées européennes",
+      "level": 3,
+      "q": "Lors de quelle saison Marseille a-t-il atteint sa première finale de Coupe d'Europe ?",
+      "options": [
+        "1989-90",
+        "1990-91",
+        "1991-92",
+        "1992-93"
+      ],
+      "answer": 1,
+      "fact": "L'OM a atteint la finale de la Coupe d'Europe 1991 lors de la saison 1990-91, perdue aux tirs au but contre l'Étoile rouge de Belgrade."
+    }
+  ]
+}

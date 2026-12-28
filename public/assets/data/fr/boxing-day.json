@@ -1,0 +1,245 @@
+{
+  "id": "boxing-day",
+  "questions": [
+    {
+      "theme": "Origines",
+      "level": 1,
+      "q": "À quelle date célèbre-t-on le Boxing Day chaque année ?",
+      "options": ["27 décembre", "26 décembre", "25 décembre", "1er janvier"],
+      "answer": 1,
+      "fact": "Le Boxing Day tombe le 26 décembre, le lendemain de Noël."
+    },
+    {
+      "theme": "Le nom",
+      "level": 1,
+      "q": "D'où vient le plus probablement le nom « Boxing Day » ?",
+      "options": ["Un tournoi de boxe de l'époque victorienne", "Les restes du repas de Noël emballés dans des boîtes", "Des cadeaux ou de l'argent dans des boîtes donnés aux domestiques et aux pauvres", "L'ouverture des cadeaux le 26 décembre"],
+      "answer": 2,
+      "fact": "La plupart des historiens rattachent le nom à la « Christmas box » : un cadeau ou de l'argent donné aux domestiques, aux artisans et aux pauvres le lendemain de Noël. Cela n'a rien à voir avec le sport de la boxe."
+    },
+    {
+      "theme": "Autour du monde",
+      "level": 1,
+      "q": "Comment appelle-t-on le 26 décembre en Irlande ?",
+      "options": ["St Stephen's Day", "St Andrew's Day", "St George's Day", "St David's Day"],
+      "answer": 0,
+      "fact": "En Irlande, le 26 décembre est le St Stephen's Day (Lá Fhéile Stiofáin), un jour férié. Dans certaines régions du pays, c'est aussi le Wren Day."
+    },
+    {
+      "theme": "Autour du monde",
+      "level": 2,
+      "q": "En Écosse, quelle date de janvier est un jour férié traditionnel et un grand jour de matchs de football ?",
+      "options": ["3 janvier", "2 janvier", "6 janvier", "1er janvier"],
+      "answer": 1,
+      "fact": "En Écosse, le 2 janvier est un jour férié et traditionnellement l'un des jours les plus chargés de la saison de football, avec le 1er janvier."
+    },
+    {
+      "theme": "Origines",
+      "level": 2,
+      "q": "En quelle année le Boxing Day est-il devenu jour férié en Angleterre et au pays de Galles ?",
+      "options": ["1871", "1837", "1901", "1926"],
+      "answer": 0,
+      "fact": "La loi de 1871 sur les jours fériés (Bank Holidays Act) a fait du 26 décembre un jour férié en Angleterre et au pays de Galles, et le public du football en a vite profité."
+    },
+    {
+      "theme": "Autour du monde",
+      "level": 1,
+      "q": "Dans quel sport se joue le célèbre « Boxing Day Test » au Melbourne Cricket Ground ?",
+      "options": ["Rugby", "Cricket", "Tennis", "Football australien"],
+      "answer": 1,
+      "fact": "Le Boxing Day Test de cricket au Melbourne Cricket Ground est l'un des plus grands événements sportifs d'Australie, organisé chaque année à partir du 26 décembre."
+    },
+    {
+      "theme": "Les débuts du football",
+      "level": 1,
+      "q": "Quels deux clubs ont disputé le premier match de Boxing Day attesté de l'histoire du football, à Sandygate Road en 1860 ?",
+      "options": ["Sheffield FC et Hallam", "Preston North End et Aston Villa", "Blackburn Rovers et Burnley", "Bolton Wanderers et Derby County"],
+      "answer": 0,
+      "fact": "Le 26 décembre 1860, Sheffield FC et Hallam se sont affrontés à Sandygate Road, à Sheffield, l'un des premiers matchs entre deux clubs."
+    },
+    {
+      "theme": "Les débuts du football",
+      "level": 1,
+      "q": "Lors de quelle saison la Football League a-t-elle organisé des matchs le Boxing Day pour la première fois ?",
+      "options": ["1892–93", "1888–89", "1901–02", "1878–79"],
+      "answer": 1,
+      "fact": "La Football League a été créée en 1888, et sa toute première saison comprenait deux matchs de championnat le Boxing Day 1888."
+    },
+    {
+      "theme": "Les débuts du football",
+      "level": 2,
+      "q": "Combien de matchs de Football League ont été joués le Boxing Day 1888 ?",
+      "options": ["8", "6", "4", "2"],
+      "answer": 3,
+      "fact": "Seuls deux matchs de championnat ont eu lieu le 26 décembre 1888 : Bolton Wanderers a battu Derby County 3–2, et Preston North End s'est imposé 5–0 à West Bromwich Albion."
+    },
+    {
+      "theme": "Les débuts du football",
+      "level": 3,
+      "q": "Quel club a remporté le premier match de Football League joué le jour de Noël, en 1889 ?",
+      "options": ["Aston Villa", "Everton", "Preston North End", "Blackburn Rovers"],
+      "answer": 2,
+      "fact": "Preston North End, tenant du titre, a battu Aston Villa 3–2 à Deepdale le 25 décembre 1889 devant environ 9 000 spectateurs."
+    },
+    {
+      "theme": "Les débuts du football",
+      "level": 3,
+      "q": "Quel club a remporté le dernier match de championnat anglais jamais joué le jour de Noël, en 1965 ?",
+      "options": ["Blackburn Rovers", "Blackpool", "Preston North End", "Burnley"],
+      "answer": 1,
+      "fact": "Blackpool a battu Blackburn Rovers 4–2 à Bloomfield Road le 25 décembre 1965. Aucun match de championnat anglais n'a été joué le jour de Noël depuis."
+    },
+    {
+      "theme": "Records",
+      "level": 2,
+      "q": "À quel Boxing Day les clubs anglais de championnat ont-ils établi un record d'affluence sur une journée avec plus de 1,2 million de spectateurs ?",
+      "options": ["1936", "1949", "1953", "1958"],
+      "answer": 1,
+      "fact": "Le 26 décembre 1949, 44 matchs de championnat ont attiré 1 235 318 spectateurs. Noël tombait un dimanche cette année-là, le Boxing Day était donc le grand jour du football."
+    },
+    {
+      "theme": "Records",
+      "level": 3,
+      "q": "En quelle année les affluences de la Football League le Boxing Day ont-elles dépassé le million pour la première fois ?",
+      "options": ["1924", "1930", "1936", "1949"],
+      "answer": 2,
+      "fact": "En 1936, le Boxing Day a attiré plus d'un million de spectateurs dans les championnats anglais pour la première fois."
+    },
+    {
+      "theme": "Boxing Day 1963",
+      "level": 1,
+      "q": "Combien de buts ont été marqués lors des dix matchs de First Division du Boxing Day 1963 ?",
+      "options": ["52", "66", "44", "72"],
+      "answer": 1,
+      "fact": "Dix matchs de First Division le 26 décembre 1963 ont produit 66 buts : le Boxing Day le plus fou de l'histoire de l'élite anglaise."
+    },
+    {
+      "theme": "Boxing Day 1963",
+      "level": 2,
+      "q": "Quel club a battu Ipswich Town 10–1 le Boxing Day 1963 ?",
+      "options": ["Fulham", "Liverpool", "Burnley", "Blackburn Rovers"],
+      "answer": 0,
+      "fact": "Fulham a gagné 10–1 à domicile contre Ipswich Town le 26 décembre 1963, sa plus large victoire. Deux jours plus tard, Ipswich a remporté le match retour 4–2."
+    },
+    {
+      "theme": "Boxing Day 1963",
+      "level": 2,
+      "q": "Quel club a battu Manchester United 6–1 le Boxing Day 1963 ?",
+      "options": ["Liverpool", "West Bromwich Albion", "Burnley", "Sheffield Wednesday"],
+      "answer": 2,
+      "fact": "Burnley a écrasé Manchester United 6–1 à Turf Moor le 26 décembre 1963. Le même jour, Liverpool a battu Stoke 6–1."
+    },
+    {
+      "theme": "Boxing Day 1963",
+      "level": 3,
+      "q": "Blackburn Rovers a marqué huit buts le Boxing Day 1963. Contre qui s'est-il imposé 8–2 à l'extérieur ?",
+      "options": ["West Ham United", "Chelsea", "Everton", "Stoke City"],
+      "answer": 0,
+      "fact": "Blackburn Rovers a gagné 8–2 à West Ham United le 26 décembre 1963, l'un des dix matchs de First Division pleins de buts."
+    },
+    {
+      "theme": "Jours de derby",
+      "level": 1,
+      "q": "Quel match est connu sous le nom de « Boxing Day Massacre » ?",
+      "options": ["Sheffield Wednesday 4–0 Sheffield United, 1979", "Sheffield United 4–0 Sheffield Wednesday, 1979", "Liverpool 4–0 Everton, 1982", "Manchester City 5–1 Manchester United, 1989"],
+      "answer": 0,
+      "fact": "Le 26 décembre 1979, Sheffield Wednesday a battu son rival de la ville Sheffield United 4–0 à Hillsborough, dans un match de l'ancienne Third Division."
+    },
+    {
+      "theme": "Jours de derby",
+      "level": 3,
+      "q": "Combien de supporters se sont massés à Hillsborough pour le Boxing Day Massacre de 1979 ?",
+      "options": ["39 504", "58 000", "49 309", "32 148"],
+      "answer": 2,
+      "fact": "Un record d'affluence de 49 309 spectateurs en Third Division a vu Sheffield Wednesday battre Sheffield United 4–0 le 26 décembre 1979."
+    },
+    {
+      "theme": "L'ère de la Premier League",
+      "level": 1,
+      "q": "Quel Français a marqué l'égalisation tardive lors du 3–3 de Manchester United à Sheffield Wednesday le Boxing Day 1992 ?",
+      "options": ["Thierry Henry", "Eric Cantona", "David Ginola", "Robert Pires"],
+      "answer": 1,
+      "fact": "United menait 0–3 à Hillsborough le 26 décembre 1992, pour la première journée de Boxing Day de la Premier League, et Eric Cantona a marqué l'égalisation dans un 3–3."
+    },
+    {
+      "theme": "L'ère de la Premier League",
+      "level": 2,
+      "q": "Qui a marqué le but de la victoire à la 90e minute lors du succès 4–3 de Manchester United contre Newcastle le Boxing Day 2012 ?",
+      "options": ["Robin van Persie", "Wayne Rooney", "Shinji Kagawa", "Javier Hernandez"],
+      "answer": 3,
+      "fact": "Javier « Chicharito » Hernandez a marqué le but tardif d'un thriller 4–3 à Old Trafford le 26 décembre 2012, lors du dernier Boxing Day de Sir Alex Ferguson. Newcastle a mené trois fois."
+    },
+    {
+      "theme": "L'ère de la Premier League",
+      "level": 2,
+      "q": "Qui a illuminé la victoire 3–1 de Manchester United contre Sunderland le Boxing Day 2016 avec un but en coup de scorpion ?",
+      "options": ["Henrikh Mkhitaryan", "Zlatan Ibrahimovic", "Paul Pogba", "Anthony Martial"],
+      "answer": 0,
+      "fact": "Henrikh Mkhitaryan a repris le centre de Zlatan Ibrahimovic d'un talonnade en coup de scorpion alors qu'il tombait vers l'avant à Old Trafford le 26 décembre 2016."
+    },
+    {
+      "theme": "L'ère de la Premier League",
+      "level": 3,
+      "q": "Quel match à Stamford Bridge le Boxing Day 2007 s'est terminé 4–4 ?",
+      "options": ["Chelsea–Arsenal", "Chelsea–Aston Villa", "Chelsea–Liverpool", "Chelsea–Tottenham Hotspur"],
+      "answer": 1,
+      "fact": "Chelsea et Aston Villa se sont partagé huit buts à Stamford Bridge le 26 décembre 2007."
+    },
+    {
+      "theme": "L'ère de la Premier League",
+      "level": 3,
+      "q": "Quel entraîneur a fait son discours de mi-temps sur le terrain devant les supporters adverses lors du 5–1 de Manchester City contre Hull le Boxing Day 2008 ?",
+      "options": ["Sam Allardyce", "Steve Bruce", "Phil Brown", "Iain Dowie"],
+      "answer": 2,
+      "fact": "Alors que Hull était mené 4–0 à Manchester City le 26 décembre 2008, l'entraîneur Phil Brown a fait asseoir ses joueurs dans la surface de réparation pour leur parler. City s'est finalement imposé 5–1."
+    },
+    {
+      "theme": "Légendes",
+      "level": 2,
+      "q": "Qui a marqué le plus de buts en Premier League le Boxing Day ?",
+      "options": ["Robbie Fowler", "Alan Shearer", "Harry Kane", "Thierry Henry"],
+      "answer": 2,
+      "fact": "Harry Kane a marqué 10 buts en Premier League le 26 décembre, le record, un de plus que les neuf de Robbie Fowler."
+    },
+    {
+      "theme": "Légendes",
+      "level": 3,
+      "q": "Qui a inscrit un triplé lors de la victoire 6–1 d'Arsenal contre Leicester City le Boxing Day 2000 ?",
+      "options": ["Dennis Bergkamp", "Sylvain Wiltord", "Robert Pires", "Thierry Henry"],
+      "answer": 3,
+      "fact": "Thierry Henry a signé un superbe triplé à Highbury le 26 décembre 2000 lors de la victoire 6–1 contre Leicester City. Il a marqué en tout sept buts en Premier League le Boxing Day."
+    },
+    {
+      "theme": "Légendes",
+      "level": 2,
+      "q": "Quel attaquant de 19 ans a marqué lors de la victoire 3–2 de Coventry City contre Arsenal le Boxing Day 1999 ?",
+      "options": ["Robbie Keane", "Michael Owen", "Emile Heskey", "Nicolas Anelka"],
+      "answer": 0,
+      "fact": "Robbie Keane a marqué lors du succès 3–2 de Coventry contre Arsenal à Highfield Road le 26 décembre 1999. Il a inscrit en tout huit buts en Premier League le Boxing Day."
+    },
+    {
+      "theme": "Le Boxing Day moderne",
+      "level": 2,
+      "q": "Quelle équipe a battu Leicester City 6–3 le Boxing Day 2021 ?",
+      "options": ["Liverpool", "Tottenham Hotspur", "Manchester United", "Manchester City"],
+      "answer": 3,
+      "fact": "Manchester City menait 4–0 après 25 minutes et a battu Leicester City 6–3 à l'Etihad Stadium le 26 décembre 2021."
+    },
+    {
+      "theme": "Le Boxing Day moderne",
+      "level": 2,
+      "q": "Qui a marqué une superbe frappe du pied extérieur pour Southampton lors de la victoire 4–0 contre Arsenal le Boxing Day 2015 ?",
+      "options": ["Virgil van Dijk", "José Fonte", "Cuco Martina", "Ryan Bertrand"],
+      "answer": 2,
+      "fact": "La frappe enroulée de Cuco Martina a ouvert le score à St Mary's le 26 décembre 2015, et Southampton s'est imposé 4–0."
+    },
+    {
+      "theme": "La trêve de Noël",
+      "level": 1,
+      "q": "Quel jour ont eu lieu les fameux matchs de football entre soldats britanniques et allemands dans le no man's land ?",
+      "options": ["Boxing Day 1914", "Noël 1914", "Nouvel An 1915", "Armistice 1918"],
+      "answer": 1,
+      "fact": "Pendant la trêve de Noël de 1914, les soldats sont sortis de leurs tranchées le jour de Noël et ont joué au football dans le no man's land. Cette histoire reste l'une des légendes les plus émouvantes du football."
+    }
+  ]
+}

@@ -1,0 +1,694 @@
+{
+  "id": "boca-juniors",
+  "questions": [
+    {
+      "theme": "Origines bleu et or",
+      "level": 1,
+      "q": "En quelle année le Boca Juniors a-t-il été fondé ?",
+      "options": [
+        "1905",
+        "1895",
+        "1901",
+        "1911"
+      ],
+      "answer": 0,
+      "fact": "Le Boca Juniors a été fondé le 3 avril 1905 dans le quartier de La Boca, à Buenos Aires."
+    },
+    {
+      "theme": "Origines bleu et or",
+      "level": 1,
+      "q": "Dans quel quartier de Buenos Aires le Boca Juniors a-t-il été fondé ?",
+      "options": [
+        "Palermo",
+        "La Boca",
+        "Belgrano",
+        "Núñez"
+      ],
+      "answer": 1,
+      "fact": "Le club est né à La Boca, le quartier portuaire à l'embouchure du Riachuelo, et lui doit son nom."
+    },
+    {
+      "theme": "Origines bleu et or",
+      "level": 1,
+      "q": "Quelles sont les célèbres couleurs du maillot du Boca Juniors ?",
+      "options": [
+        "Bleu avec une bande jaune",
+        "Rayures rouge et blanc",
+        "Rayures noir et blanc",
+        "Rayures vert et blanc"
+      ],
+      "answer": 0,
+      "fact": "Le Boca joue avec un maillot bleu et une bande jaune, un short bleu et des chaussettes bleues."
+    },
+    {
+      "theme": "Origines bleu et or",
+      "level": 1,
+      "q": "Que signifie le surnom du Boca, « Xeneize » ?",
+      "options": [
+        "Lion",
+        "Génois",
+        "Marin",
+        "Brave"
+      ],
+      "answer": 1,
+      "fact": "« Xeneize » vient des immigrants génois installés à La Boca ; c'est le mot ligure pour dire « Génois »."
+    },
+    {
+      "theme": "Origines bleu et or",
+      "level": 2,
+      "q": "En quelle année le club a-t-il voté pour porter le bleu et le jaune ?",
+      "options": [
+        "1905",
+        "1913",
+        "1907",
+        "1920"
+      ],
+      "answer": 2,
+      "fact": "Les couleurs bleu et jaune ont été approuvées en assemblée le 5 avril 1907 ; la bande a été portée en diagonale jusqu'en 1912, puis à l'horizontale à partir de 1913."
+    },
+    {
+      "theme": "Origines bleu et or",
+      "level": 2,
+      "q": "Comment la bande jaune du Boca était-elle portée au début, avant de devenir horizontale en 1913 ?",
+      "options": [
+        "En fines rayures",
+        "À la verticale au milieu",
+        "En forme d'étoile",
+        "En diagonale sur la poitrine"
+      ],
+      "answer": 3,
+      "fact": "De 1907 à 1912, la bande jaune traversait le maillot bleu en diagonale, comme un baudrier."
+    },
+    {
+      "theme": "Origines bleu et or",
+      "level": 2,
+      "q": "Qui a été le premier président du Boca Juniors ?",
+      "options": [
+        "Alfredo Scarpatti",
+        "Esteban Baglietto",
+        "Camilo Cichero",
+        "Alberto J. Armando"
+      ],
+      "answer": 1,
+      "fact": "Esteban Baglietto, l'un des cinq fondateurs, a été le premier président du Boca en 1905."
+    },
+    {
+      "theme": "Origines bleu et or",
+      "level": 3,
+      "q": "Pourquoi les fondateurs ont-ils ajouté le mot « Juniors » au nom « Boca » ?",
+      "options": [
+        "Pour rendre hommage à une équipe de jeunes",
+        "Pour faire plaisir à la fédération argentine",
+        "Pour rendre hommage au fils d'un fondateur",
+        "Pour donner une touche de football anglais au nom"
+      ],
+      "answer": 3,
+      "fact": "En 1905, beaucoup de clubs argentins portaient des noms anglais ; « Boca » a donc reçu le mot « Juniors »."
+    },
+    {
+      "theme": "La Bombonera",
+      "level": 1,
+      "q": "Quel est le surnom du stade du Boca Juniors ?",
+      "options": [
+        "El Monumental",
+        "La Bombonera",
+        "El Cilindro",
+        "La Fortaleza"
+      ],
+      "answer": 1,
+      "fact": "Le stade du Boca est connu dans le monde entier sous le nom de La Bombonera, la boîte à bonbons."
+    },
+    {
+      "theme": "La Bombonera",
+      "level": 1,
+      "q": "En quelle année La Bombonera a-t-elle ouvert ?",
+      "options": [
+        "1920",
+        "1940",
+        "1930",
+        "1950"
+      ],
+      "answer": 1,
+      "fact": "La Bombonera a ouvert le 25 mai 1940 à l'occasion d'un match amical contre San Lorenzo."
+    },
+    {
+      "theme": "La Bombonera",
+      "level": 1,
+      "q": "Quel est le nom officiel de La Bombonera depuis 2000 ?",
+      "options": [
+        "Estadio Camilo Cichero",
+        "Estadio Alberto J. Armando",
+        "Estadio Brandsen",
+        "Estadio La Boca"
+      ],
+      "answer": 1,
+      "fact": "Le 27 décembre 2000, le stade a été rebaptisé Estadio Alberto J. Armando, du nom de l'ancien président ; auparavant, il s'appelait Estadio Camilo Cichero."
+    },
+    {
+      "theme": "La Bombonera",
+      "level": 2,
+      "q": "Quel architecte, né en Croatie, a co-conçu La Bombonera ?",
+      "options": [
+        "Alejandro Bustillo",
+        "Clorindo Testa",
+        "Mario Roberto Álvarez",
+        "Viktor Sulčič"
+      ],
+      "answer": 3,
+      "fact": "Viktor Sulčič, avec José Luis Delpini et Raúl Bes, a dessiné La Bombonera, ouverte en 1940."
+    },
+    {
+      "theme": "La Bombonera",
+      "level": 2,
+      "q": "D'où vient le surnom de « boîte à bonbons » de La Bombonera ?",
+      "options": [
+        "L'architecte Sulčič a dit qu'elle ressemblait à une boîte à bonbons",
+        "À cause des sièges jaunes",
+        "À cause d'une confiserie à côté du stade",
+        "Parce que les supporters lançaient des bonbons sur le terrain"
+      ],
+      "answer": 0,
+      "fact": "Viktor Sulčič a comparé la forme du stade à une boîte à bonbons, et le nom est resté."
+    },
+    {
+      "theme": "La Bombonera",
+      "level": 2,
+      "q": "Quelle capacité est habituellement indiquée pour La Bombonera ?",
+      "options": [
+        "Environ 30 000",
+        "Environ 40 000",
+        "Environ 80 000",
+        "Environ 54 000"
+      ],
+      "answer": 3,
+      "fact": "La Bombonera est indiquée pour environ 54 000 spectateurs, l'un des grands stades les plus compacts du football mondial."
+    },
+    {
+      "theme": "La Bombonera",
+      "level": 3,
+      "q": "Quelle équipe le Boca a-t-il battue 2-0 lors de l'amical d'inauguration de La Bombonera le 25 mai 1940 ?",
+      "options": [
+        "San Lorenzo",
+        "River Plate",
+        "Independiente",
+        "Racing Club"
+      ],
+      "answer": 0,
+      "fact": "Le Boca a battu San Lorenzo 2-0 le 25 mai 1940, avec des buts de Ricardo Alarcón et Aníbal Tenorio."
+    },
+    {
+      "theme": "La Bombonera",
+      "level": 3,
+      "q": "Dans quelle rue se trouve La Bombonera ?",
+      "options": [
+        "Caminito",
+        "Rocha",
+        "Brandsen",
+        "Almirante Brown"
+      ],
+      "answer": 2,
+      "fact": "La Bombonera se dresse au Brandsen 805, au cœur de La Boca."
+    },
+    {
+      "theme": "Le Superclásico",
+      "level": 1,
+      "q": "Quel club est le plus grand rival du Boca Juniors ?",
+      "options": [
+        "Racing Club",
+        "Independiente",
+        "San Lorenzo",
+        "River Plate"
+      ],
+      "answer": 3,
+      "fact": "Le Boca Juniors et le River Plate se disputent le Superclásico, le plus grand derby du football argentin."
+    },
+    {
+      "theme": "Le Superclásico",
+      "level": 1,
+      "q": "Comment s'appelle le derby entre Boca Juniors et River Plate ?",
+      "options": [
+        "El Clásico Porteño",
+        "El Derbi de La Boca",
+        "El Superclásico",
+        "La Finalísima"
+      ],
+      "answer": 2,
+      "fact": "Le match entre Boca et River s'appelle El Superclásico."
+    },
+    {
+      "theme": "Le Superclásico",
+      "level": 2,
+      "q": "Dans quel stade le match retour de la finale de la Copa Libertadores 2018 a-t-il été joué ?",
+      "options": [
+        "La Bombonera à Buenos Aires",
+        "El Monumental à Buenos Aires",
+        "Santiago Bernabéu à Madrid",
+        "Maracanã à Rio de Janeiro"
+      ],
+      "answer": 2,
+      "fact": "Le match retour a été déplacé à Madrid après des incidents à El Monumental ; River a gagné 3-1 après prolongation."
+    },
+    {
+      "theme": "Le Superclásico",
+      "level": 2,
+      "q": "Quel était le score après prolongation du match retour de la finale de la Copa Libertadores 2018 au Bernabéu ?",
+      "options": [
+        "River Plate 2-0 Boca Juniors",
+        "River Plate 2-1 Boca Juniors",
+        "River Plate 3-1 Boca Juniors",
+        "River Plate 4-2 Boca Juniors"
+      ],
+      "answer": 2,
+      "fact": "River a gagné 3-1 après prolongation (5-3 au total), avec des buts de Pratto, Quintero et Pity Martínez ; Benedetto a marqué pour Boca."
+    },
+    {
+      "theme": "Le Superclásico",
+      "level": 3,
+      "q": "En quelle année le Boca a-t-il battu River 6-0, sa plus large victoire dans le Superclásico ?",
+      "options": [
+        "1918",
+        "1938",
+        "1948",
+        "1928"
+      ],
+      "answer": 3,
+      "fact": "Le Boca a battu River 6-0 le 23 décembre 1928 dans son ancien stade en bois ; c'est encore la plus large victoire du Superclásico."
+    },
+    {
+      "theme": "Le Superclásico",
+      "level": 3,
+      "q": "Qui a marqué les deux buts du Boca lors du match aller 2-2 de la finale de la Copa Libertadores 2018 ?",
+      "options": [
+        "Carlos Tevez et Cristian Pavón",
+        "Ramón Ábila et Darío Benedetto",
+        "Martín Palermo et Juan Román Riquelme",
+        "Eduardo Salvio et Pablo Pérez"
+      ],
+      "answer": 1,
+      "fact": "Ramón Ábila et Darío Benedetto ont marqué pour Boca lors du match aller 2-2 à La Bombonera le 11 novembre 2018."
+    },
+    {
+      "theme": "Le Superclásico",
+      "level": 3,
+      "q": "Quelle est la plus large victoire du Boca à domicile contre River à La Bombonera ?",
+      "options": [
+        "3-0 en 1940",
+        "4-1 en 1972",
+        "5-1 en 1959",
+        "6-0 en 1928"
+      ],
+      "answer": 2,
+      "fact": "Le Boca a battu River 5-1 à La Bombonera en 1959 ; le 6-0 de 1928 avait eu lieu dans l'ancien stade."
+    },
+    {
+      "theme": "Rois de la Libertadores",
+      "level": 1,
+      "q": "Combien de Copa Libertadores le Boca Juniors a-t-il remportées ?",
+      "options": [
+        "3",
+        "4",
+        "6",
+        "5"
+      ],
+      "answer": 2,
+      "fact": "Le Boca a remporté la Copa Libertadores en 1977, 1978, 2000, 2001, 2003 et 2007."
+    },
+    {
+      "theme": "Rois de la Libertadores",
+      "level": 1,
+      "q": "En quelle année le Boca Juniors a-t-il remporté sa première Copa Libertadores ?",
+      "options": [
+        "1978",
+        "1989",
+        "1977",
+        "2000"
+      ],
+      "answer": 2,
+      "fact": "Le Boca a remporté sa première Copa Libertadores en 1977 en battant Cruzeiro aux tirs au but, et a conservé le titre en 1978."
+    },
+    {
+      "theme": "Rois de la Libertadores",
+      "level": 2,
+      "q": "Quel club brésilien le Boca a-t-il battu 5-4 aux tirs au but lors du match d'appui de la finale de la Copa Libertadores 1977 ?",
+      "options": [
+        "Cruzeiro",
+        "Atlético Mineiro",
+        "Palmeiras",
+        "Grêmio"
+      ],
+      "answer": 0,
+      "fact": "Après une victoire 1-0 et une défaite 0-1, le Boca a fait 0-0 avec Cruzeiro lors du match d'appui à Montevideo et s'est imposé 5-4 aux tirs au but."
+    },
+    {
+      "theme": "Rois de la Libertadores",
+      "level": 2,
+      "q": "Quelle équipe le Boca a-t-il battue 4-0 lors du match retour de la finale de la Copa Libertadores 1978 ?",
+      "options": [
+        "Atlético Nacional",
+        "Deportivo Cali",
+        "Bolívar",
+        "Universitario"
+      ],
+      "answer": 1,
+      "fact": "Après un match nul 0-0 à Cali, le Boca a gagné 4-0 à Buenos Aires pour conserver son titre en Libertadores."
+    },
+    {
+      "theme": "Rois de la Libertadores",
+      "level": 2,
+      "q": "Quel club brésilien le Boca a-t-il battu aux tirs au but en finale de la Copa Libertadores 2000 ?",
+      "options": [
+        "Santos",
+        "Palmeiras",
+        "Grêmio",
+        "Flamengo"
+      ],
+      "answer": 1,
+      "fact": "Boca et Palmeiras ont fait 2-2 puis 0-0 ; le Boca a gagné la séance de tirs au but 4-2."
+    },
+    {
+      "theme": "Rois de la Libertadores",
+      "level": 3,
+      "q": "Quel club mexicain le Boca a-t-il battu aux tirs au but en finale de la Copa Libertadores 2001 ?",
+      "options": [
+        "Cruz Azul",
+        "Pumas UNAM",
+        "Club América",
+        "Chivas Guadalajara"
+      ],
+      "answer": 0,
+      "fact": "Le Boca a gagné 1-0 puis perdu 0-1, avant de remporter la séance de tirs au but 3-1, avec le gardien Óscar Córdoba en héros."
+    },
+    {
+      "theme": "Rois de la Libertadores",
+      "level": 3,
+      "q": "Qui a marqué les deux buts de la victoire 2-1 du Boca contre le Real Madrid en Coupe intercontinentale 2000 ?",
+      "options": [
+        "Juan Román Riquelme",
+        "Carlos Tevez",
+        "Claudio Caniggia",
+        "Martín Palermo"
+      ],
+      "answer": 3,
+      "fact": "Martín Palermo a marqué deux fois dans les cinq premières minutes à Tokyo, où le Boca a battu le Real Madrid 2-1."
+    },
+    {
+      "theme": "Rois de la Libertadores",
+      "level": 3,
+      "q": "Quel gardien a arrêté les penaltys lors de la victoire du Boca contre Milan en Coupe intercontinentale 2003 ?",
+      "options": [
+        "Óscar Córdoba",
+        "Esteban Andrada",
+        "Roberto Abbondanzieri",
+        "Agustín Orión"
+      ],
+      "answer": 2,
+      "fact": "Après un match nul 1-1 (but de Donnet pour Boca), Roberto « El Pato » Abbondanzieri a arrêté deux tirs lors de la séance gagnée 3-1."
+    },
+    {
+      "theme": "Idoles en bleu et or",
+      "level": 1,
+      "q": "Qui est le meilleur buteur de l'histoire du Boca Juniors ?",
+      "options": [
+        "Martín Palermo",
+        "Carlos Tevez",
+        "Roberto Cherro",
+        "Juan Román Riquelme"
+      ],
+      "answer": 0,
+      "fact": "Martín Palermo a marqué 236 buts en 404 matchs pour Boca, plus qu'aucun autre joueur."
+    },
+    {
+      "theme": "Idoles en bleu et or",
+      "level": 1,
+      "q": "Quel meneur de jeu a porté le numéro 10 du Boca de 1996 à 2002 puis de 2007 à 2014 ?",
+      "options": [
+        "Carlos Tevez",
+        "Juan Román Riquelme",
+        "Ariel Ortega",
+        "Diego Maradona"
+      ],
+      "answer": 1,
+      "fact": "Juan Román Riquelme a connu deux passages à Boca et a remporté 11 titres comme joueur, dont les Libertadores 2000 et 2007."
+    },
+    {
+      "theme": "Idoles en bleu et or",
+      "level": 2,
+      "q": "Combien de buts Martín Palermo a-t-il marqués pour le Boca Juniors ?",
+      "options": [
+        "186",
+        "206",
+        "236",
+        "256"
+      ],
+      "answer": 2,
+      "fact": "Les 236 buts de Palermo sont inscrits en 404 matchs lors de deux passages, 1997-2000 et 2004-2011."
+    },
+    {
+      "theme": "Idoles en bleu et or",
+      "level": 2,
+      "q": "Lors de quelles deux périodes Diego Maradona a-t-il joué pour le Boca Juniors ?",
+      "options": [
+        "1981-82 et 1995-97",
+        "1976-80 et 1990-92",
+        "1984-86 et 1993-95",
+        "1988-90 et 1998-2000"
+      ],
+      "answer": 0,
+      "fact": "Maradona est arrivé à Boca en 1981, est revenu en 1995 et a pris sa retraite au club en 1997."
+    },
+    {
+      "theme": "Idoles en bleu et or",
+      "level": 2,
+      "q": "Quel joueur du Boca a remporté 17 titres, plus qu'aucun autre joueur dans l'histoire du club ?",
+      "options": [
+        "Carlos Tevez",
+        "Sebastián Battaglia",
+        "Martín Palermo",
+        "Hugo Ibarra"
+      ],
+      "answer": 1,
+      "fact": "Le milieu de terrain Sebastián Battaglia a remporté 17 titres avec Boca, le plus grand nombre pour un joueur."
+    },
+    {
+      "theme": "Idoles en bleu et or",
+      "level": 2,
+      "q": "Quel attaquant du Boca a été meilleur buteur du championnat argentin en 1990-91 avec 23 buts ?",
+      "options": [
+        "Claudio Caniggia",
+        "Martín Palermo",
+        "Hernán Crespo",
+        "Gabriel Batistuta"
+      ],
+      "answer": 3,
+      "fact": "Gabriel Batistuta a marqué 23 buts en 29 matchs de championnat pour Boca en 1990-91 avant de rejoindre la Fiorentina."
+    },
+    {
+      "theme": "Idoles en bleu et or",
+      "level": 3,
+      "q": "Quel finaliste de la Coupe du monde 1990 a rejoint Boca en 1995 et y a joué jusqu'en 1998 ?",
+      "options": [
+        "Claudio Caniggia",
+        "Fernando Redondo",
+        "Diego Simeone",
+        "Jorge Valdano"
+      ],
+      "answer": 0,
+      "fact": "Claudio Caniggia, finaliste avec l'Argentine en 1990, a joué pour Boca de 1995 à 1998."
+    },
+    {
+      "theme": "Idoles en bleu et or",
+      "level": 3,
+      "q": "Combien de titres majeurs Carlos Tevez a-t-il remportés avec le Boca Juniors ?",
+      "options": [
+        "5",
+        "7",
+        "9",
+        "11"
+      ],
+      "answer": 3,
+      "fact": "Carlos Tevez a marqué 94 buts lors de ses trois passages à Boca (2001-04, 2015-16, 2018-21) et a remporté 11 titres."
+    },
+    {
+      "theme": "Entraîneurs et présidents",
+      "level": 1,
+      "q": "Qui est président du Boca Juniors depuis décembre 2023 ?",
+      "options": [
+        "Mauricio Macri",
+        "Juan Román Riquelme",
+        "Daniel Angelici",
+        "Jorge Amor Ameal"
+      ],
+      "answer": 1,
+      "fact": "Juan Román Riquelme, l'ancien numéro 10 du club, a été élu président en décembre 2023."
+    },
+    {
+      "theme": "Entraîneurs et présidents",
+      "level": 2,
+      "q": "Quel entraîneur a mené Boca à neuf titres en deux passages, dont les Coupes intercontinentales 2000 et 2003 ?",
+      "options": [
+        "Alfio Basile",
+        "Carlos Bianchi",
+        "Miguel Ángel Russo",
+        "Carlos Bilardo"
+      ],
+      "answer": 1,
+      "fact": "Carlos Bianchi a remporté neuf titres comme entraîneur de Boca entre 1998 et 2004, puis est revenu en 2013-14."
+    },
+    {
+      "theme": "Entraîneurs et présidents",
+      "level": 2,
+      "q": "Quel entraîneur a remporté la Copa Sudamericana 2005 avec le Boca Juniors ?",
+      "options": [
+        "Carlos Bianchi",
+        "Miguel Ángel Russo",
+        "Alfio Basile",
+        "Guillermo Barros Schelotto"
+      ],
+      "answer": 2,
+      "fact": "Alfio Basile a mené Boca à la Copa Sudamericana 2005, ainsi qu'aux titres d'Apertura 2005 et de Clausura 2006."
+    },
+    {
+      "theme": "Entraîneurs et présidents",
+      "level": 2,
+      "q": "Quel entraîneur a mené Boca en finale de la Copa Libertadores 2023, perdue 2-1 contre Fluminense ?",
+      "options": [
+        "Jorge Almirón",
+        "Fernando Gago",
+        "Diego Martínez",
+        "Sebastián Battaglia"
+      ],
+      "answer": 0,
+      "fact": "Jorge Almirón était aux commandes quand Boca a perdu la finale 2023 contre Fluminense 2-1 après prolongation à Rio."
+    },
+    {
+      "theme": "Entraîneurs et présidents",
+      "level": 3,
+      "q": "Quel entraîneur a remporté deux titres de champion d'Argentine consécutifs avec Boca en 2016-17 et 2017-18 ?",
+      "options": [
+        "Gustavo Alfaro",
+        "Rodolfo Arruabarrena",
+        "Guillermo Barros Schelotto",
+        "Carlos Bianchi"
+      ],
+      "answer": 2,
+      "fact": "Guillermo Barros Schelotto, ancien ailier de Boca, a remporté les titres de champion 2016-17 et 2017-18 comme entraîneur."
+    },
+    {
+      "theme": "Entraîneurs et présidents",
+      "level": 3,
+      "q": "Quelle légende de Boca a pris les rênes en juin 2026 et a mené le club à trois titres cette année-là ?",
+      "options": [
+        "Fernando Gago",
+        "Claudio Úbeda",
+        "Rodolfo Arruabarrena",
+        "Miguel Ángel Russo"
+      ],
+      "answer": 2,
+      "fact": "Rodolfo « El Vasco » Arruabarrena, ancien latéral gauche de Boca, a signé le 18 juin 2026 et a remporté le titre de champion 2026, la Copa Sudamericana et la Copa Argentina."
+    },
+    {
+      "theme": "Entraîneurs et présidents",
+      "level": 3,
+      "q": "Quel entraîneur a mené Boca au titre en Copa Libertadores 2007, en battant Grêmio 5-0 au total ?",
+      "options": [
+        "Miguel Ángel Russo",
+        "Carlos Bianchi",
+        "Alfio Basile",
+        "Ricardo La Volpe"
+      ],
+      "answer": 0,
+      "fact": "Miguel Ángel Russo a entraîné Boca jusqu'au titre en Copa Libertadores 2007, gagné 3-0 et 2-0 contre Grêmio."
+    },
+    {
+      "theme": "La Boca, la 12 et aujourd'hui",
+      "level": 1,
+      "q": "Quelle rue colorée de La Boca, nommée d'après un tango, est peinte par des artistes ?",
+      "options": [
+        "Pasaje Lanín",
+        "Caminito",
+        "Calle Rocha",
+        "Avenida de Mayo"
+      ],
+      "answer": 1,
+      "fact": "Caminito est une petite rue-musée de La Boca, nommée d'après le tango de 1926 de Juan de Dios Filiberto et Gabino Coria Peñaloza."
+    },
+    {
+      "theme": "La Boca, la 12 et aujourd'hui",
+      "level": 2,
+      "q": "Comment s'appelle le célèbre groupe de supporters du Boca fondé en 1969 ?",
+      "options": [
+        "Los Borrachos del Tablón",
+        "La Guardia Imperial",
+        "La Barra del 69",
+        "La 12"
+      ],
+      "answer": 3,
+      "fact": "La 12 a été fondée en 1969, et son nom rappelle le supporter du Boca surnommé « Jugador Número 12 » en 1925."
+    },
+    {
+      "theme": "La Boca, la 12 et aujourd'hui",
+      "level": 2,
+      "q": "Quel peintre de La Boca a contribué à faire de Caminito un musée à ciel ouvert ?",
+      "options": [
+        "Benito Quinquela Martín",
+        "Antonio Berni",
+        "Xul Solar",
+        "Cándido López"
+      ],
+      "answer": 0,
+      "fact": "Benito Quinquela Martín, fils d'immigrants génois, a peint le port et contribué à créer les maisons colorées de Caminito à partir des années 1950."
+    },
+    {
+      "theme": "La Boca, la 12 et aujourd'hui",
+      "level": 3,
+      "q": "Quel club brésilien le Boca a-t-il battu 2-0 en finale de la Copa Sudamericana 2026 à Barranquilla ?",
+      "options": [
+        "Flamengo",
+        "Palmeiras",
+        "São Paulo",
+        "Atlético Mineiro"
+      ],
+      "answer": 3,
+      "fact": "Le Boca a battu l'Atlético Mineiro 2-0 le 21 novembre 2026, avec des buts de Santiago Ascacíbar et Miguel Merentiel, pour remporter une troisième Copa Sudamericana."
+    },
+    {
+      "theme": "La Boca, la 12 et aujourd'hui",
+      "level": 3,
+      "q": "En quelle année le Boca a-t-il remporté la Copa Argentina pour la cinquième fois, en battant Platense 3-0 ?",
+      "options": [
+        "2019",
+        "2022",
+        "2024",
+        "2026"
+      ],
+      "answer": 3,
+      "fact": "Le Boca a battu Platense 3-0 à Santiago del Estero le 2 décembre 2026 pour une cinquième Copa Argentina, après les éditions 1969, 2012, 2015 et 2020."
+    },
+    {
+      "theme": "La Boca, la 12 et aujourd'hui",
+      "level": 3,
+      "q": "Combien de titres officiels au total le Boca Juniors avait-il remportés après sa victoire en Copa Argentina 2026 ?",
+      "options": [
+        "65",
+        "69",
+        "73",
+        "77"
+      ],
+      "answer": 3,
+      "fact": "La Copa Argentina 2026 était le 77e titre officiel du Boca, le plus grand nombre pour un club argentin."
+    },
+    {
+      "theme": "La Boca, la 12 et aujourd'hui",
+      "level": 3,
+      "q": "Quelle marque est le sponsor principal du maillot du Boca en 2026 ?",
+      "options": [
+        "Betsson",
+        "Quilmes",
+        "Pepsi",
+        "BBVA"
+      ],
+      "answer": 0,
+      "fact": "Betsson figure sur le maillot du Boca en 2026 ; parmi les anciens sponsors principaux, on trouve Quilmes, Pepsi, BBVA et Qatar Airways."
+    }
+  ]
+}

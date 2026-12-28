@@ -1,0 +1,694 @@
+{
+ "id": "atletico-madrid",
+ "questions": [
+  {
+   "theme": "Identité du club",
+   "level": 1,
+   "q": "En quelle année l'Atlético Madrid a-t-il été fondé ?",
+   "options": [
+    "1903",
+    "1901",
+    "1899",
+    "1907"
+   ],
+   "answer": 0,
+   "fact": "L'Atlético Madrid a été fondé le 26 avril 1903 sous le nom d'Athletic Club Sucursal de Madrid, une section de l'Athletic Club Bilbao créée par des étudiants basques à Madrid."
+  },
+  {
+   "theme": "Identité du club",
+   "level": 1,
+   "q": "Quelles sont les couleurs traditionnelles du maillot de l'Atlético Madrid ?",
+   "options": [
+    "Rayures bleues et blanches",
+    "Rayures rouges et noires",
+    "Rayures jaunes et vertes",
+    "Rayures rouges et blanches"
+   ],
+   "answer": 3,
+   "fact": "L'Atlético joue avec un maillot à rayures rouges et blanches et un short bleu marine."
+  },
+  {
+   "theme": "Identité du club",
+   "level": 1,
+   "q": "Dans quelle ville évolue l'Atlético Madrid ?",
+   "options": [
+    "Valence",
+    "Bilbao",
+    "Madrid",
+    "Séville"
+   ],
+   "answer": 2,
+   "fact": "L'Atlético est basé à Madrid et son stade se trouve dans le nord-est de la ville, près de l'aéroport de Barajas."
+  },
+  {
+   "theme": "Identité du club",
+   "level": 2,
+   "q": "Pourquoi l'Atlético Madrid est-il surnommé « Los Colchoneros » ?",
+   "options": [
+    "Ils ont joué leurs premiers matchs dans une usine de matelas",
+    "Leurs rayures rouges et blanches ressemblaient au tissu des vieux matelas",
+    "Le club a été fondé par des fabricants de matelas",
+    "Une entreprise de matelas a été le premier sponsor"
+   ],
+   "answer": 1,
+   "fact": "Les vieux matelas étaient recouverts d'un tissu à rayures rouges et blanches ; les supporters ont donc associé le maillot aux fabricants de matelas, les colchoneros."
+  },
+  {
+   "theme": "Identité du club",
+   "level": 2,
+   "q": "Quel club de l'armée de l'air a fusionné avec l'Athletic Club de Madrid en 1939 pour former l'Atlético Aviación ?",
+   "options": [
+    "Aviación Nacional",
+    "Real Aviación",
+    "Aviación Española",
+    "Deportivo Militar"
+   ],
+   "answer": 0,
+   "fact": "L'Athletic Club de Madrid a fusionné avec l'Aviación Nacional le 4 octobre 1939 ; le club a pris le nom de Club Atlético de Madrid le 1er janvier 1947."
+  },
+  {
+   "theme": "Identité du club",
+   "level": 3,
+   "q": "En quelle année le club a-t-il officiellement pris le nom de Club Atlético de Madrid ?",
+   "options": [
+    "1939",
+    "1941",
+    "1950",
+    "1947"
+   ],
+   "answer": 3,
+   "fact": "Le 1er janvier 1947, le club est devenu le Club Atlético de Madrid ; les ailes et la couronne ont quitté l'écusson et le maillot a adopté quatre rayures rouges et quatre blanches."
+  },
+  {
+   "theme": "Identité du club",
+   "level": 3,
+   "q": "Quel symbole de Madrid figure dans le coin supérieur gauche de l'écusson de l'Atlético ?",
+   "options": [
+    "La fontaine de Neptune",
+    "Le Palais royal",
+    "L'ours et l'arbousier",
+    "La Puerta de Alcalá"
+   ],
+   "answer": 2,
+   "fact": "L'ours qui grimpe à l'arbousier (el oso y el madroño) est le symbole de Madrid et figure sur l'écusson de l'Atlético."
+  },
+  {
+   "theme": "Stade",
+   "level": 1,
+   "q": "Quel est le nom actuel du stade de l'Atlético Madrid ?",
+   "options": [
+    "Estadio de La Cartuja",
+    "Riyadh Air Metropolitano",
+    "Estadio Santiago Bernabéu",
+    "Estadio Vicente Calderón"
+   ],
+   "answer": 1,
+   "fact": "L'Atlético joue au Riyadh Air Metropolitano depuis le 16 septembre 2017 ; le contrat de naming avec Riyadh Air a débuté en octobre 2024."
+  },
+  {
+   "theme": "Stade",
+   "level": 2,
+   "q": "En quelle année l'Atlético a-t-il joué son premier match au Metropolitano ?",
+   "options": [
+    "2017",
+    "1994",
+    "2007",
+    "2014"
+   ],
+   "answer": 0,
+   "fact": "Le stade reconstruit a été inauguré le 16 septembre 2017 par une victoire 1-0 en Liga contre Málaga ; Antoine Griezmann a inscrit le premier but."
+  },
+  {
+   "theme": "Stade",
+   "level": 1,
+   "q": "Quel stade a été le domicile de l'Atlético de 1966 à 2017 ?",
+   "options": [
+    "Estadio Metropolitano",
+    "Estadio de La Peineta",
+    "Campo de Vallecas",
+    "Vicente Calderón"
+   ],
+   "answer": 3,
+   "fact": "Le Vicente Calderón a ouvert en 1966 sous le nom d'Estadio del Manzanares et a été renommé en 1971 en hommage au président du club Vicente Calderón."
+  },
+  {
+   "theme": "Stade",
+   "level": 2,
+   "q": "Quelle est la capacité approximative du Riyadh Air Metropolitano ?",
+   "options": [
+    "55 000",
+    "85 000",
+    "70 460",
+    "40 000"
+   ],
+   "answer": 2,
+   "fact": "Après les travaux achevés en 2023, le stade accueille environ 70 460 spectateurs."
+  },
+  {
+   "theme": "Stade",
+   "level": 2,
+   "q": "Quelle finale le Metropolitano a-t-il accueillie le 1er juin 2019 ?",
+   "options": [
+    "La finale de la Coupe du monde des clubs de la FIFA",
+    "La finale de la Ligue des champions",
+    "La finale de la Ligue Europa",
+    "La finale de la Copa del Rey"
+   ],
+   "answer": 1,
+   "fact": "Liverpool a battu Tottenham Hotspur 2-0 en finale de la Ligue des champions 2019 au Metropolitano."
+  },
+  {
+   "theme": "Stade",
+   "level": 2,
+   "q": "Quelle grande compétition le Vicente Calderón a-t-il accueillie en 1982 ?",
+   "options": [
+    "La Coupe du monde de la FIFA",
+    "L'Euro 1984",
+    "Les Jeux olympiques d'été de 1992",
+    "La Coupe du monde 1990"
+   ],
+   "answer": 0,
+   "fact": "Le Vicente Calderón était l'un des stades de la Coupe du monde 1982 en Espagne."
+  },
+  {
+   "theme": "Stade",
+   "level": 3,
+   "q": "Comment s'appelait le Metropolitano juste avant que Riyadh Air donne son nom au stade en 2024 ?",
+   "options": [
+    "Wanda Metropolitano",
+    "Estadio de La Peineta",
+    "Estadio Olímpico de Madrid",
+    "Cívitas Metropolitano"
+   ],
+   "answer": 3,
+   "fact": "Le stade a été le Wanda Metropolitano de 2017 à 2022, le Cívitas Metropolitano de 2022 à 2024 et le Riyadh Air Metropolitano depuis octobre 2024."
+  },
+  {
+   "theme": "Stade",
+   "level": 3,
+   "q": "Quel surnom portait l'ancien stade d'athlétisme construit sur le site du Metropolitano ?",
+   "options": [
+    "El Manzanares",
+    "El Coliseo",
+    "La Peineta",
+    "El Calderón"
+   ],
+   "answer": 2,
+   "fact": "Le stade d'athlétisme a ouvert en 1994 avec une capacité de 20 000 places et était surnommé La Peineta avant sa reconstruction pour devenir le domicile de l'Atlético."
+  },
+  {
+   "theme": "Palmarès",
+   "level": 1,
+   "q": "Combien de titres de Liga l'Atlético Madrid a-t-il remportés ?",
+   "options": [
+    "13",
+    "11",
+    "9",
+    "10"
+   ],
+   "answer": 1,
+   "fact": "L'Atlético a remporté 11 titres de Liga, le premier en 1940 et le plus récent en 2021 ; seuls le Real Madrid et le FC Barcelone en ont gagné davantage."
+  },
+  {
+   "theme": "Palmarès",
+   "level": 1,
+   "q": "Combien de titres de la Copa del Rey l'Atlético Madrid a-t-il remportés ?",
+   "options": [
+    "10",
+    "8",
+    "9",
+    "12"
+   ],
+   "answer": 0,
+   "fact": "L'Atlético a remporté 10 Coupes du Roi, du premier titre en 1960 au dixième en 2013."
+  },
+  {
+   "theme": "Palmarès",
+   "level": 1,
+   "q": "Combien de Ligues Europa l'Atlético Madrid a-t-il remportées ?",
+   "options": [
+    "1",
+    "2",
+    "4",
+    "3"
+   ],
+   "answer": 3,
+   "fact": "L'Atlético a remporté la Ligue Europa en 2010, 2012 et 2018."
+  },
+  {
+   "theme": "Palmarès",
+   "level": 2,
+   "q": "En quelle année l'Atlético a-t-il remporté son premier titre de Liga ?",
+   "options": [
+    "1946",
+    "1950",
+    "1940",
+    "1936"
+   ],
+   "answer": 2,
+   "fact": "L'Atlético (sous le nom d'Atlético Aviación) a remporté le titre de Liga 1939-40 lors de la dernière journée et l'a conservé en 1940-41."
+  },
+  {
+   "theme": "Palmarès",
+   "level": 2,
+   "q": "Combien de Supercoupes d'Europe l'Atlético Madrid a-t-il remportées ?",
+   "options": [
+    "4",
+    "3",
+    "1",
+    "2"
+   ],
+   "answer": 1,
+   "fact": "L'Atlético a remporté la Supercoupe de l'UEFA en 2010 contre l'Inter, en 2012 contre Chelsea et en 2018 contre le Real Madrid."
+  },
+  {
+   "theme": "Palmarès",
+   "level": 2,
+   "q": "En quelle année l'Atlético a-t-il remporté son titre de Liga le plus récent ?",
+   "options": [
+    "2021",
+    "2014",
+    "2018",
+    "2023"
+   ],
+   "answer": 0,
+   "fact": "L'Atlético a remporté le titre de Liga 2020-21 grâce à une victoire 2-1 à Valladolid lors de la dernière journée, le 22 mai 2021."
+  },
+  {
+   "theme": "Palmarès",
+   "level": 2,
+   "q": "Quel trophée européen l'Atlético a-t-il remporté en 1962 en battant la Fiorentina lors d'un match d'appui ?",
+   "options": [
+    "Ligue des champions",
+    "Coupe UEFA",
+    "Coupe Intertoto",
+    "Coupe des vainqueurs de coupe"
+   ],
+   "answer": 3,
+   "fact": "La finale de la Coupe des vainqueurs de coupe 1962 s'est terminée 1-1 à Glasgow ; l'Atlético a gagné le match d'appui 3-0 à Stuttgart pour son premier trophée européen."
+  },
+  {
+   "theme": "Palmarès",
+   "level": 3,
+   "q": "Combien de Coupes intercontinentales l'Atlético Madrid a-t-il remportées ?",
+   "options": [
+    "2",
+    "3",
+    "1",
+    "0"
+   ],
+   "answer": 2,
+   "fact": "L'Atlético a remporté la Coupe intercontinentale 1974 contre l'Independiente, en perdant 1-0 à l'extérieur et en gagnant 2-0 au Vicente Calderón en avril 1975 ; le Bayern Munich avait refusé de participer."
+  },
+  {
+   "theme": "Palmarès",
+   "level": 3,
+   "q": "Lors de quelle saison l'Atlético a-t-il réalisé son premier doublé Liga et Copa del Rey ?",
+   "options": [
+    "1973-74",
+    "1995-96",
+    "1985-86",
+    "2013-14"
+   ],
+   "answer": 1,
+   "fact": "Entraîné par Radomir Antić, l'Atlético a battu le FC Barcelone 1-0 en finale de la Coupe et a validé le titre en Liga grâce à une victoire 2-0 contre Albacete lors de la dernière journée."
+  },
+  {
+   "theme": "Palmarès",
+   "level": 3,
+   "q": "Quel club a battu l'Atlético aux tirs au but en finale de la Copa del Rey 2026 ?",
+   "options": [
+    "Real Sociedad",
+    "Athletic Club",
+    "FC Barcelone",
+    "Real Madrid"
+   ],
+   "answer": 0,
+   "fact": "La finale à Séville s'est terminée 2-2 après prolongation et la Real Sociedad a gagné la séance de tirs au but 4-3 le 18 avril 2026."
+  },
+  {
+   "theme": "Soirées européennes",
+   "level": 1,
+   "q": "Dans quelle compétition l'Atlético a-t-il atteint la finale en 2014 et en 2016 ?",
+   "options": [
+    "Ligue Europa",
+    "Coupe des vainqueurs de coupe",
+    "Coupe Intertoto",
+    "Ligue des champions"
+   ],
+   "answer": 3,
+   "fact": "L'Atlético a perdu ses deux finales de Ligue des champions face au Real Madrid : 1-4 après prolongation à Lisbonne en 2014 et aux tirs au but à Milan en 2016."
+  },
+  {
+   "theme": "Soirées européennes",
+   "level": 1,
+   "q": "Quel club a battu l'Atlético en finale de la Ligue des champions 2014 ?",
+   "options": [
+    "Bayern Munich",
+    "Chelsea",
+    "Real Madrid",
+    "FC Barcelone"
+   ],
+   "answer": 2,
+   "fact": "Le Real Madrid s'est imposé 4-1 après prolongation à Lisbonne le 24 mai 2014 ; Diego Godín avait ouvert le score pour l'Atlético."
+  },
+  {
+   "theme": "Soirées européennes",
+   "level": 2,
+   "q": "Quel club français l'Atlético a-t-il battu 3-0 en finale de la Ligue Europa 2018 ?",
+   "options": [
+    "Paris Saint-Germain",
+    "Marseille",
+    "Lyon",
+    "Monaco"
+   ],
+   "answer": 1,
+   "fact": "Antoine Griezmann a inscrit un doublé et Gabi un but lors de la victoire de l'Atlético à Lyon le 16 mai 2018."
+  },
+  {
+   "theme": "Soirées européennes",
+   "level": 2,
+   "q": "Quel club anglais l'Atlético a-t-il battu 2-1 après prolongation en finale de la Ligue Europa 2010 ?",
+   "options": [
+    "Fulham",
+    "Liverpool",
+    "Chelsea",
+    "Middlesbrough"
+   ],
+   "answer": 0,
+   "fact": "Diego Forlán a marqué les deux buts, le second à la 116e minute, à Hambourg le 12 mai 2010."
+  },
+  {
+   "theme": "Soirées européennes",
+   "level": 2,
+   "q": "Quel club espagnol l'Atlético a-t-il battu 3-0 en finale de la Ligue Europa 2012 ?",
+   "options": [
+    "Valence",
+    "Séville",
+    "Real Sociedad",
+    "Athletic Bilbao"
+   ],
+   "answer": 3,
+   "fact": "Radamel Falcao a inscrit un doublé et Diego Ribas un but à Bucarest le 9 mai 2012, lors de la première saison de Diego Simeone comme entraîneur."
+  },
+  {
+   "theme": "Soirées européennes",
+   "level": 3,
+   "q": "Quel club anglais l'Atlético a-t-il battu 3-1 à Stamford Bridge en demi-finale de la Ligue des champions 2014 ?",
+   "options": [
+    "Manchester City",
+    "Liverpool",
+    "Chelsea",
+    "Arsenal"
+   ],
+   "answer": 2,
+   "fact": "L'Atlético a remporté le match retour 3-1 le 30 avril 2014 après un 0-0 à Madrid pour atteindre la finale."
+  },
+  {
+   "theme": "Soirées européennes",
+   "level": 3,
+   "q": "Quel club anglais l'Atlético a-t-il battu 3-2 après prolongation à Anfield en mars 2020 ?",
+   "options": [
+    "Tottenham Hotspur",
+    "Liverpool",
+    "Manchester United",
+    "Arsenal"
+   ],
+   "answer": 1,
+   "fact": "Marcos Llorente, entré en jeu, a marqué deux fois, et Álvaro Morata a ajouté un troisième but tardif : l'Atlético a remporté son huitième de finale 4-2 au total."
+  },
+  {
+   "theme": "Soirées européennes",
+   "level": 3,
+   "q": "Quel club a éliminé l'Atlético en demi-finale de la Ligue des champions 2025-26 ?",
+   "options": [
+    "Arsenal",
+    "Real Madrid",
+    "Liverpool",
+    "Paris Saint-Germain"
+   ],
+   "answer": 0,
+   "fact": "L'aller s'est terminé 1-1 à Madrid et Arsenal a gagné le match retour 1-0 à Londres pour se qualifier 2-1 au total."
+  },
+  {
+   "theme": "Soirées européennes",
+   "level": 3,
+   "q": "Quel club l'Atlético a-t-il éliminé grâce aux buts à l'extérieur en demi-finale de la Ligue des champions 2016 ?",
+   "options": [
+    "FC Barcelone",
+    "Real Madrid",
+    "Manchester City",
+    "Bayern Munich"
+   ],
+   "answer": 3,
+   "fact": "L'Atlético a gagné 1-0 à domicile et perdu 2-1 à Munich ; le total de 2-2 l'a qualifié grâce aux buts à l'extérieur."
+  },
+  {
+   "theme": "Légendes",
+   "level": 1,
+   "q": "Qui est le meilleur buteur de l'histoire de l'Atlético Madrid ?",
+   "options": [
+    "Diego Forlán",
+    "Fernando Torres",
+    "Antoine Griezmann",
+    "Luis Aragonés"
+   ],
+   "answer": 2,
+   "fact": "Griezmann a marqué 212 buts en 501 matchs lors de deux passages et est parti à l'Orlando City en mai 2026, devant Luis Aragonés et ses 173 buts."
+  },
+  {
+   "theme": "Légendes",
+   "level": 1,
+   "q": "Qui est le capitaine et le joueur le plus capé de l'Atlético Madrid ?",
+   "options": [
+    "Fernando Torres",
+    "Koke",
+    "Adelardo Rodríguez",
+    "Jan Oblak"
+   ],
+   "answer": 1,
+   "fact": "Koke a disputé son 750e match avec l'Atlético en novembre 2026, tous pour le club qu'il a rejoint enfant."
+  },
+  {
+   "theme": "Légendes",
+   "level": 2,
+   "q": "Quel « Sabio de Hortaleza » a marqué 173 buts pour l'Atlético avant de mener l'Espagne à l'Euro 2008 ?",
+   "options": [
+    "Luis Aragonés",
+    "Fernando Torres",
+    "José Antonio Reyes",
+    "Joaquín Peiró"
+   ],
+   "answer": 0,
+   "fact": "Luis Aragonés a joué 370 matchs pour l'Atlético entre 1964 et 1974 ; il a aussi entraîné le club à plusieurs reprises et l'Espagne de 2004 à 2008."
+  },
+  {
+   "theme": "Légendes",
+   "level": 2,
+   "q": "Quel gardien de l'Atlético détient le record de six trophées Zamora ?",
+   "options": [
+    "Thibaut Courtois",
+    "Abel Resino",
+    "José Francisco Molina",
+    "Jan Oblak"
+   ],
+   "answer": 3,
+   "fact": "Oblak a remporté le trophée Zamora en 2015-16, 2016-17, 2017-18, 2018-19, 2020-21 et 2024-25, plus qu'aucun autre gardien de Liga."
+  },
+  {
+   "theme": "Légendes",
+   "level": 2,
+   "q": "Quel attaquant uruguayen a marqué deux fois en finale de la Ligue Europa 2010 et remporté le Ballon d'or du Mondial 2010 ?",
+   "options": [
+    "Diego Godín",
+    "Edinson Cavani",
+    "Diego Forlán",
+    "Luis Suárez"
+   ],
+   "answer": 2,
+   "fact": "Forlán a remporté le Pichichi et le Soulier d'or européen en 2008-09 et a été élu meilleur joueur de la Coupe du monde 2010."
+  },
+  {
+   "theme": "Légendes",
+   "level": 3,
+   "q": "Qui a marqué le but vainqueur de l'Atlético après prolongation en finale de la Copa del Rey 1996 contre le FC Barcelone ?",
+   "options": [
+    "José Caminero",
+    "Milinko Pantić",
+    "Kiko",
+    "Lyuboslav Penev"
+   ],
+   "answer": 1,
+   "fact": "Pantić a marqué à la 102e minute à La Romareda pour une victoire 1-0 ; il a terminé meilleur buteur de la Coupe avec sept buts."
+  },
+  {
+   "theme": "Légendes",
+   "level": 3,
+   "q": "Quel attaquant de l'Atlético a inscrit un triplé lors de la victoire 4-1 contre Chelsea en Supercoupe de l'UEFA 2012 ?",
+   "options": [
+    "Radamel Falcao",
+    "Diego Costa",
+    "Sergio Agüero",
+    "Diego Forlán"
+   ],
+   "answer": 0,
+   "fact": "Falcao a inscrit trois buts en première période à Monaco le 31 août 2012 ; Miranda a ajouté le quatrième."
+  },
+  {
+   "theme": "Entraîneurs",
+   "level": 1,
+   "q": "Quel Argentin est l'entraîneur principal de l'Atlético Madrid depuis décembre 2011 ?",
+   "options": [
+    "Marcelo Bielsa",
+    "Mauricio Pochettino",
+    "Jorge Sampaoli",
+    "Diego Simeone"
+   ],
+   "answer": 3,
+   "fact": "Simeone a remporté huit trophées avec l'Atlético, dont la Liga en 2014 et 2021, et a atteint les 800 matchs sur le banc en mai 2026."
+  },
+  {
+   "theme": "Entraîneurs",
+   "level": 2,
+   "q": "Qui a mené l'Atlético au doublé Liga et Copa del Rey en 1995-96 ?",
+   "options": [
+    "Javier Irureta",
+    "Vicente del Bosque",
+    "Radomir Antić",
+    "Luis Aragonés"
+   ],
+   "answer": 2,
+   "fact": "Radomir Antić a conduit l'Atlético à son premier doublé en 1995-96 ; le club attendait un nouveau titre de champion depuis 19 ans."
+  },
+  {
+   "theme": "Entraîneurs",
+   "level": 2,
+   "q": "Qui entraînait l'Atlético lors de la victoire en Ligue Europa 2010 ?",
+   "options": [
+    "Unai Emery",
+    "Quique Sánchez Flores",
+    "Abel Resino",
+    "Javier Aguirre"
+   ],
+   "answer": 1,
+   "fact": "Quique Sánchez Flores a pris les rênes en octobre 2009 et a remporté la Ligue Europa en mai 2010 puis la Supercoupe de l'UEFA trois mois plus tard."
+  },
+  {
+   "theme": "Entraîneurs",
+   "level": 3,
+   "q": "Quel entraîneur a remporté la Coupe intercontinentale 1974 avec l'Atlético et l'Euro 2008 avec l'Espagne ?",
+   "options": [
+    "Luis Aragonés",
+    "José Villalonga",
+    "Miguel Muñoz",
+    "Vicente del Bosque"
+   ],
+   "answer": 0,
+   "fact": "Luis Aragonés a entraîné l'Atlético en quatre périodes ; la Coupe intercontinentale 1974 s'est jouée en mars et avril 1975."
+  },
+  {
+   "theme": "Entraîneurs",
+   "level": 3,
+   "q": "Quel ancien gardien, qui donne son nom au trophée du meilleur gardien de Liga, a mené l'Atlético à son premier titre de Liga en 1940 ?",
+   "options": [
+    "Fernando Tabales",
+    "Miguel Reina",
+    "Abel Resino",
+    "Ricardo Zamora"
+   ],
+   "answer": 3,
+   "fact": "Ricardo Zamora a entraîné l'Atlético Aviación vers les titres de Liga 1939-40 et 1940-41."
+  },
+  {
+   "theme": "Culture du club",
+   "level": 1,
+   "q": "Quel club est le principal rival de l'Atlético dans le derby madrilène ?",
+   "options": [
+    "Getafe",
+    "Leganés",
+    "Real Madrid",
+    "Rayo Vallecano"
+   ],
+   "answer": 2,
+   "fact": "L'Atlético et le Real Madrid disputent le derby de Madrid ; ils se sont affrontés en finale de la Ligue des champions 2014 et 2016."
+  },
+  {
+   "theme": "Culture du club",
+   "level": 1,
+   "q": "De quelle couleur est le short traditionnel de l'Atlético Madrid ?",
+   "options": [
+    "Rouge",
+    "Bleu marine",
+    "Blanc",
+    "Noir"
+   ],
+   "answer": 1,
+   "fact": "Le maillot à rayures rouges et blanches se porte avec un short bleu marine et des chaussettes bleues."
+  },
+  {
+   "theme": "Culture du club",
+   "level": 2,
+   "q": "Qui était président de l'Atlético lors du doublé de 1995-96 ?",
+   "options": [
+    "Jesús Gil",
+    "Enrique Cerezo",
+    "Vicente Calderón",
+    "Ramón Mendoza"
+   ],
+   "answer": 0,
+   "fact": "Jesús Gil a été président de 1987 à 2003 ; Enrique Cerezo est président depuis 2003."
+  },
+  {
+   "theme": "Culture du club",
+   "level": 3,
+   "q": "Quel président de l'Atlético a donné son nom à l'ancien stade du club ?",
+   "options": [
+    "Jesús Gil",
+    "Enrique Cerezo",
+    "Luis Aragonés",
+    "Vicente Calderón"
+   ],
+   "answer": 3,
+   "fact": "Vicente Calderón a été président du club de 1964 à 1980 et de 1982 à 1987 ; le stade a été renommé en son honneur en 1971."
+  },
+  {
+   "theme": "Histoire",
+   "level": 2,
+   "q": "En quelle année l'Atlético a-t-il remporté sa première Copa del Rey ?",
+   "options": [
+    "1950",
+    "1965",
+    "1960",
+    "1935"
+   ],
+   "answer": 2,
+   "fact": "L'Atlético a battu le Real Madrid 3-1 au Santiago Bernabéu le 26 juin 1960 pour gagner sa première Copa del Rey."
+  },
+  {
+   "theme": "Histoire",
+   "level": 3,
+   "q": "Qui a marqué le but vainqueur de l'Atlético en finale de la Copa del Rey 2013 contre le Real Madrid ?",
+   "options": [
+    "Koke",
+    "Miranda",
+    "Diego Godín",
+    "Gabi"
+   ],
+   "answer": 1,
+   "fact": "Miranda a placé une tête victorieuse en prolongation lors de la victoire 2-1 de l'Atlético au Bernabéu ; Diego Costa avait égalisé."
+  },
+  {
+   "theme": "Histoire",
+   "level": 3,
+   "q": "En quelle année l'Atlético est-il remonté en Liga, champion de Segunda División sous Luis Aragonés ?",
+   "options": [
+    "2002",
+    "1999",
+    "2000",
+    "2004"
+   ],
+   "answer": 0,
+   "fact": "L'Atlético a été relégué en mai 2000 et a remporté la Segunda División 2001-02 sous Luis Aragonés pour retrouver l'élite."
+  }
+ ]
+}

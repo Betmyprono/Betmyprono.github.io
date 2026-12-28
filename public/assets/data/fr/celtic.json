@@ -1,0 +1,694 @@
+{
+  "id": "celtic",
+  "questions": [
+    {
+      "theme": "Identité du club",
+      "level": 1,
+      "q": "Dans quelle ville le Celtic est-il basé ?",
+      "options": [
+        "Glasgow",
+        "Édimbourg",
+        "Aberdeen",
+        "Dundee"
+      ],
+      "answer": 0,
+      "fact": "Le Celtic est basé dans le quartier de Parkhead, dans l'est de Glasgow. Son terrain est Celtic Park, le plus grand stade de football d'Écosse."
+    },
+    {
+      "theme": "Identité du club",
+      "level": 1,
+      "q": "En quelle année le Celtic a-t-il été fondé ?",
+      "options": [
+        "1872",
+        "1887",
+        "1888",
+        "1892"
+      ],
+      "answer": 1,
+      "fact": "Le Celtic a été officiellement constitué le 6 novembre 1887. Son premier match officiel a eu lieu en mai 1888."
+    },
+    {
+      "theme": "Identité du club",
+      "level": 1,
+      "q": "Quelles sont les couleurs à domicile traditionnelles du Celtic ?",
+      "options": [
+        "Rayures rouges et blanches",
+        "Rayures noires et blanches",
+        "Cercles verts et blancs",
+        "Rayures bleues et blanches"
+      ],
+      "answer": 2,
+      "fact": "Le Celtic porte des maillots à cercles verts et blancs depuis 1903. Avant cela, le club jouait en maillot blanc avec un col vert."
+    },
+    {
+      "theme": "Identité du club",
+      "level": 1,
+      "q": "Quel surnom désigne le Celtic ?",
+      "options": [
+        "The Gers",
+        "The Jambos",
+        "The Dons",
+        "The Bhoys"
+      ],
+      "answer": 3,
+      "fact": "Le Celtic est surnommé les Bhoys, les Celts ou les Hoops. Les autres surnoms appartiennent à Rangers, Hearts et Aberdeen."
+    },
+    {
+      "theme": "Identité du club",
+      "level": 2,
+      "q": "Qui a fondé le Celtic pour recueillir de l'argent pour les pauvres de l'est de Glasgow ?",
+      "options": [
+        "Jock Stein",
+        "Willie Maley",
+        "Frère Ignatius",
+        "Frère Walfrid"
+      ],
+      "answer": 3,
+      "fact": "Le frère Walfrid, un frère mariste né Andrew Kerins, a fondé le Celtic en 1887 pour financer l'aide aux pauvres de l'East End. La tradition caritative du club se poursuit aujourd'hui."
+    },
+    {
+      "theme": "Identité du club",
+      "level": 2,
+      "q": "Contre quel club le Celtic a-t-il disputé son premier match officiel le 28 mai 1888, gagné 5-2 ?",
+      "options": [
+        "Rangers",
+        "Hibernian",
+        "Queen's Park",
+        "Third Lanark"
+      ],
+      "answer": 0,
+      "fact": "Le Celtic a battu Rangers 5-2 lors de son premier match officiel le 28 mai 1888, alors présenté comme un amical. Neil McCallum a marqué le premier but du Celtic."
+    },
+    {
+      "theme": "Identité du club",
+      "level": 3,
+      "q": "Quel club a battu le Celtic 2-1 en finale de la Scottish Cup 1889, la première finale de coupe du club ?",
+      "options": [
+        "Vale of Leven",
+        "Third Lanark",
+        "Queen's Park",
+        "Rangers"
+      ],
+      "answer": 1,
+      "fact": "Le Celtic a perdu sa première finale de Scottish Cup 2-1 contre Third Lanark en 1889. Il a remporté le trophée pour la première fois en 1892, en battant Queen's Park 5-1."
+    },
+    {
+      "theme": "Celtic Park",
+      "level": 1,
+      "q": "Quel est le nom du stade du Celtic ?",
+      "options": [
+        "Hampden Park",
+        "Firhill Stadium",
+        "Celtic Park",
+        "Ibrox Stadium"
+      ],
+      "answer": 2,
+      "fact": "Le Celtic joue à Celtic Park, à Parkhead, depuis 1892. Le stade est aussi surnommé Paradise."
+    },
+    {
+      "theme": "Celtic Park",
+      "level": 2,
+      "q": "Dans quel quartier de Glasgow se trouve Celtic Park ?",
+      "options": [
+        "Gorgie",
+        "Mount Florida",
+        "Parkhead",
+        "Govan"
+      ],
+      "answer": 2,
+      "fact": "Celtic Park se trouve à Parkhead, dans l'est de Glasgow. Sa capacité est de 60 411 places, la plus grande de tous les stades de football d'Écosse."
+    },
+    {
+      "theme": "Celtic Park",
+      "level": 2,
+      "q": "Quelle est la capacité de Celtic Park ?",
+      "options": [
+        "50 817",
+        "52 000",
+        "67 000",
+        "60 411"
+      ],
+      "answer": 3,
+      "fact": "Celtic Park accueille 60 411 spectateurs, ce qui en fait le plus grand stade de football d'Écosse. Il a été reconstruit avec des places assises dans les années 1990."
+    },
+    {
+      "theme": "Celtic Park",
+      "level": 2,
+      "q": "Sur quel terrain le Celtic a-t-il joué ses matches à domicile en 1994-95 pendant la reconstruction de Celtic Park ?",
+      "options": [
+        "Hampden Park",
+        "Ibrox Stadium",
+        "Firhill Stadium",
+        "Cappielow Park"
+      ],
+      "answer": 0,
+      "fact": "Le Celtic a joué la saison 1994-95 à Hampden Park, en payant 500 000 livres de loyer. Celtic Park reconstruit a coûté environ 40 millions de livres et a ouvert en 1995."
+    },
+    {
+      "theme": "Celtic Park",
+      "level": 3,
+      "q": "Quelle est l'affluence record de Celtic Park, établie le 1er janvier 1938 contre Rangers ?",
+      "options": [
+        "60 411",
+        "83 500",
+        "75 000",
+        "92 000"
+      ],
+      "answer": 1,
+      "fact": "83 500 spectateurs ont vu le Celtic battre Rangers 3-0 le 1er janvier 1938. C'est toujours l'affluence record à domicile du Celtic."
+    },
+    {
+      "theme": "Celtic Park",
+      "level": 3,
+      "q": "Pourquoi le Celtic a-t-il déménagé vers un nouveau terrain en 1892, seulement quatre ans après l'ouverture de son premier Celtic Park ?",
+      "options": [
+        "Le club a fusionné avec un autre club",
+        "Le loyer a été fortement augmenté",
+        "Le terrain a été endommagé par un incendie",
+        "La mairie a fermé l'ancien terrain"
+      ],
+      "answer": 1,
+      "fact": "Le loyer du premier Celtic Park a été fortement augmenté, si bien que le club a déménagé vers un nouveau site en 1892. Ce site est devenu le Celtic Park actuel."
+    },
+    {
+      "theme": "Les Lisbon Lions et Jock Stein",
+      "level": 1,
+      "q": "En quelle année le Celtic a-t-il remporté la Coupe d'Europe ?",
+      "options": [
+        "1970",
+        "1972",
+        "1967",
+        "1965"
+      ],
+      "answer": 2,
+      "fact": "Le Celtic a remporté la Coupe d'Europe 1967 en battant l'Inter Milan 2-1 à Lisbonne. C'était le premier club britannique à soulever le trophée."
+    },
+    {
+      "theme": "Les Lisbon Lions et Jock Stein",
+      "level": 1,
+      "q": "Quel club italien le Celtic a-t-il battu 2-1 en finale de la Coupe d'Europe 1967 ?",
+      "options": [
+        "AC Milan",
+        "Juventus",
+        "Napoli",
+        "Inter Milan"
+      ],
+      "answer": 3,
+      "fact": "Le Celtic a battu l'Inter Milan d'Helenio Herrera 2-1 en finale 1967 à Lisbonne. L'Inter avait ouvert le score sur penalty par Sandro Mazzola."
+    },
+    {
+      "theme": "Les Lisbon Lions et Jock Stein",
+      "level": 1,
+      "q": "Dans quelle ville s'est jouée la finale de la Coupe d'Europe 1967 ?",
+      "options": [
+        "Lisbonne",
+        "Milan",
+        "Glasgow",
+        "Bruxelles"
+      ],
+      "answer": 0,
+      "fact": "La finale a été jouée à l'Estádio Nacional, près de Lisbonne, le 25 mai 1967. L'équipe du Celtic est devenue les Lisbon Lions."
+    },
+    {
+      "theme": "Les Lisbon Lions et Jock Stein",
+      "level": 2,
+      "q": "Qui était l'entraîneur du Celtic lors de la victoire en Coupe d'Europe 1967 ?",
+      "options": [
+        "Jock Stein",
+        "Billy McNeill",
+        "Willie Maley",
+        "Jimmy McGrory"
+      ],
+      "answer": 0,
+      "fact": "Jock Stein a pris les commandes du Celtic en 1965 et l'a mené à la Coupe d'Europe en 1967. Il a ensuite gagné neuf titres de champion consécutifs avec le club."
+    },
+    {
+      "theme": "Les Lisbon Lions et Jock Stein",
+      "level": 2,
+      "q": "Qui était le capitaine des Lisbon Lions en finale de la Coupe d'Europe 1967 ?",
+      "options": [
+        "Tommy Gemmell",
+        "Billy McNeill",
+        "Jimmy Johnstone",
+        "Bobby Lennox"
+      ],
+      "answer": 1,
+      "fact": "Billy McNeill, surnommé « Cesar », était le capitaine du Celtic en finale 1967. Il a joué un record de 822 matches pour le club."
+    },
+    {
+      "theme": "Les Lisbon Lions et Jock Stein",
+      "level": 2,
+      "q": "Que signifie le nom « Lisbon Lions » ?",
+      "options": [
+        "Un club de supporters fondé à Lisbonne",
+        "Le conseil d'administration du Celtic en 1967",
+        "Les 11 joueurs du Celtic vainqueurs de la Coupe d'Europe 1967, tous nés à moins de 30 miles de Glasgow",
+        "Les supporters du Celtic qui ont fait le voyage à Lisbonne en 1967"
+      ],
+      "answer": 2,
+      "fact": "Chaque membre de l'équipe du Celtic vainqueur de la Coupe d'Europe 1967 est né à moins de 30 miles de Glasgow. Cette équipe est restée célèbre sous le nom des Lisbon Lions."
+    },
+    {
+      "theme": "Les Lisbon Lions et Jock Stein",
+      "level": 3,
+      "q": "Quel joueur du Celtic a marqué le but de la victoire à la 84e minute en finale de la Coupe d'Europe 1967 ?",
+      "options": [
+        "Tommy Gemmell",
+        "Bobby Lennox",
+        "Willie Wallace",
+        "Stevie Chalmers"
+      ],
+      "answer": 3,
+      "fact": "Stevie Chalmers a marqué le but tardif de la victoire du Celtic contre l'Inter Milan à Lisbonne. Tommy Gemmell avait auparavant égalisé pour le Celtic."
+    },
+    {
+      "theme": "Les Lisbon Lions et Jock Stein",
+      "level": 3,
+      "q": "En quelle année Jock Stein est-il devenu entraîneur du Celtic pour la première fois ?",
+      "options": [
+        "1957",
+        "1967",
+        "1971",
+        "1965"
+      ],
+      "answer": 3,
+      "fact": "Jock Stein est devenu entraîneur du Celtic en 1965 et a gagné la Scottish Cup en quelques mois. Il a dirigé le club jusqu'en 1978."
+    },
+    {
+      "theme": "Soirées européennes",
+      "level": 1,
+      "q": "Quel club portugais a battu le Celtic 3-2 après prolongation en finale de la Coupe UEFA 2003 ?",
+      "options": [
+        "Porto",
+        "Benfica",
+        "Sporting CP",
+        "Braga"
+      ],
+      "answer": 0,
+      "fact": "Le Porto de José Mourinho a battu le Celtic 3-2 après prolongation à Séville en mai 2003. Environ 80 000 supporters du Celtic ont fait le déplacement pour la finale."
+    },
+    {
+      "theme": "Soirées européennes",
+      "level": 3,
+      "q": "En quelle année le Celtic a-t-il perdu 2-1 contre Feyenoord en finale de la Coupe d'Europe ?",
+      "options": [
+        "1978",
+        "1970",
+        "1967",
+        "1974"
+      ],
+      "answer": 1,
+      "fact": "Le Celtic a perdu 2-1 contre Feyenoord en finale de la Coupe d'Europe 1970 au San Siro de Milan. C'était sa deuxième finale de Coupe d'Europe en quatre ans."
+    },
+    {
+      "theme": "Soirées européennes",
+      "level": 2,
+      "q": "Qui était l'entraîneur du Celtic quand le club a atteint la finale de la Coupe UEFA 2003 ?",
+      "options": [
+        "Jock Stein",
+        "Billy McNeill",
+        "Martin O'Neill",
+        "Gordon Strachan"
+      ],
+      "answer": 2,
+      "fact": "Martin O'Neill a entraîné le Celtic de 2000 à 2005 et l'a mené en finale de la Coupe UEFA 2003. Il a gagné trois titres de champion, trois Scottish Cups et une League Cup."
+    },
+    {
+      "theme": "Soirées européennes",
+      "level": 2,
+      "q": "Quel club italien le Celtic a-t-il battu 2-1 à Celtic Park en Ligue des champions en novembre 2012 ?",
+      "options": [
+        "Juventus",
+        "Lazio",
+        "Barcelone",
+        "AC Milan"
+      ],
+      "answer": 2,
+      "fact": "Le Celtic a battu Barcelone 2-1 à Celtic Park en novembre 2012, la semaine du 125e anniversaire du club. Victor Wanyama et Tony Watt ont marqué."
+    },
+    {
+      "theme": "Soirées européennes",
+      "level": 3,
+      "q": "Quel club anglais le Celtic a-t-il battu en demi-finale de la Coupe d'Europe 1969-70, devant 136 505 spectateurs à Hampden Park ?",
+      "options": [
+        "Liverpool",
+        "Manchester United",
+        "Arsenal",
+        "Leeds United"
+      ],
+      "answer": 3,
+      "fact": "Le Celtic a battu Leeds United en demi-finale de la Coupe d'Europe 1969-70, avec 136 505 spectateurs à Hampden Park pour le match aller. C'est toujours un record d'affluence pour un match de club européen."
+    },
+    {
+      "theme": "Soirées européennes",
+      "level": 3,
+      "q": "Quel club portugais le Celtic a-t-il battu en demi-finale de la Coupe UEFA 2002-03 pour atteindre la finale ?",
+      "options": [
+        "Boavista",
+        "Porto",
+        "Benfica",
+        "Sporting CP"
+      ],
+      "answer": 0,
+      "fact": "Le Celtic a battu Boavista 2-1 au total en demi-finale de la Coupe UEFA 2002-03. Il a ensuite perdu la finale contre Porto à Séville."
+    },
+    {
+      "theme": "Légendes en vert et blanc",
+      "level": 1,
+      "q": "Quel attaquant suédois a marqué 242 buts pour le Celtic entre 1997 et 2004 ?",
+      "options": [
+        "Gunnar Nordahl",
+        "Henrik Larsson",
+        "Zlatan Ibrahimović",
+        "Freddie Ljungberg"
+      ],
+      "answer": 1,
+      "fact": "Henrik Larsson a marqué 242 buts en 315 matches pour le Celtic. Il a gagné quatre titres de champion et le Soulier d'or européen 2000-01."
+    },
+    {
+      "theme": "Légendes en vert et blanc",
+      "level": 3,
+      "q": "Quel attaquant du Celtic est le meilleur buteur de tous les temps du club, avec 522 buts ?",
+      "options": [
+        "Bobby Lennox",
+        "Jimmy McGrory",
+        "Kenny Dalglish",
+        "Henrik Larsson"
+      ],
+      "answer": 1,
+      "fact": "Jimmy McGrory a marqué 522 buts pour le Celtic entre 1922 et 1938, dont 396 en championnat. Il a ensuite entraîné le club."
+    },
+    {
+      "theme": "Légendes en vert et blanc",
+      "level": 2,
+      "q": "Quel Lisbon Lion était surnommé « Jinky » ?",
+      "options": [
+        "Bertie Auld",
+        "Willie Wallace",
+        "Jimmy Johnstone",
+        "Bobby Lennox"
+      ],
+      "answer": 2,
+      "fact": "Jimmy Johnstone, un ailier habile originaire de Viewpark, était l'un des Lisbon Lions les plus populaires. Il a joué pour le Celtic de 1963 à 1975."
+    },
+    {
+      "theme": "Légendes en vert et blanc",
+      "level": 2,
+      "q": "Quel capitaine et défenseur du Celtic a établi un record de 822 matches pour le club entre 1957 et 1975 ?",
+      "options": [
+        "Alec McNair",
+        "Danny McGrain",
+        "Paul McStay",
+        "Billy McNeill"
+      ],
+      "answer": 3,
+      "fact": "Billy McNeill a joué 822 matches pour le Celtic et était le capitaine des Lisbon Lions. Il a ensuite mené le club au doublé du centenaire en 1987-88."
+    },
+    {
+      "theme": "Légendes en vert et blanc",
+      "level": 2,
+      "q": "Quel Écossais a quitté le Celtic pour Liverpool en 1977 et est devenu une légende de Liverpool ?",
+      "options": [
+        "Kenny Dalglish",
+        "Graeme Souness",
+        "Ian Rush",
+        "Alan Hansen"
+      ],
+      "answer": 0,
+      "fact": "Kenny Dalglish a rejoint Liverpool en provenance du Celtic en 1977 pour un record britannique de 440 000 livres. Il est devenu l'un des plus grands joueurs de l'histoire de Liverpool."
+    },
+    {
+      "theme": "Légendes en vert et blanc",
+      "level": 2,
+      "q": "Quel capitaine du Celtic a mené le club au « treble treble » en 2019 avant de partir à Aberdeen en 2021 ?",
+      "options": [
+        "Scott Brown",
+        "Callum McGregor",
+        "Mikael Lustig",
+        "Nir Bitton"
+      ],
+      "answer": 0,
+      "fact": "Scott Brown était le capitaine du Celtic pour neuf trophées nationaux consécutifs entre 2016 et 2019, dont le treble treble de 2019. Il a rejoint Aberdeen en 2021."
+    },
+    {
+      "theme": "Légendes en vert et blanc",
+      "level": 3,
+      "q": "Quel joueur est devenu le premier originaire du sous-continent indien à représenter un club européen, en jouant pour le Celtic en 1936 ?",
+      "options": [
+        "Mohammed Ali",
+        "Mohammed Salim",
+        "Abdul Rahman",
+        "Ahmed Khan"
+      ],
+      "answer": 1,
+      "fact": "Mohammed Salim, originaire de Calcutta, a joué pour le Celtic en 1936 et est considéré comme le premier joueur du sous-continent indien dans un club européen. Il a ouvert la voie aux joueurs d'Asie du Sud en Europe."
+    },
+    {
+      "theme": "Légendes en vert et blanc",
+      "level": 3,
+      "q": "Quel attaquant du Celtic a marqué huit buts dans un seul match de championnat d'Écosse, lors d'une victoire 9-0 contre Dunfermline le 14 janvier 1928 ?",
+      "options": [
+        "Dixie Deans",
+        "Stevie Chalmers",
+        "Jimmy McGrory",
+        "Bobby Lennox"
+      ],
+      "answer": 2,
+      "fact": "Jimmy McGrory a marqué huit buts lors de la victoire 9-0 du Celtic en championnat contre Dunfermline en janvier 1928. C'est toujours un record pour un match de première division écossaise."
+    },
+    {
+      "theme": "Entraîneurs et ères modernes",
+      "level": 1,
+      "q": "Quel entraîneur a mené le Celtic au triplé national dès sa première saison, en 2000-01 ?",
+      "options": [
+        "Brendan Rodgers",
+        "Gordon Strachan",
+        "Neil Lennon",
+        "Martin O'Neill"
+      ],
+      "answer": 3,
+      "fact": "Martin O'Neill a gagné le triplé pour sa première saison au Celtic en 2000-01, le premier du club depuis 1968-69. Son premier Old Firm s'est soldé par une victoire 6-2 contre Rangers."
+    },
+    {
+      "theme": "Entraîneurs et ères modernes",
+      "level": 1,
+      "q": "Quel entraîneur nord-irlandais a guidé le Celtic vers le « triplé des invaincus » en 2016-17 ?",
+      "options": [
+        "Martin O'Neill",
+        "Neil Lennon",
+        "Ronny Deila",
+        "Brendan Rodgers"
+      ],
+      "answer": 3,
+      "fact": "Brendan Rodgers a mené le Celtic invaincu sur toute la saison nationale 2016-17, remportant le championnat, la Scottish Cup et la League Cup. Le Celtic a terminé avec 106 points en championnat."
+    },
+    {
+      "theme": "Entraîneurs et ères modernes",
+      "level": 2,
+      "q": "Quel entraîneur dirigeait le Celtic lors de ses neuf titres de champion consécutifs de 1966 à 1974 ?",
+      "options": [
+        "Jock Stein",
+        "Billy McNeill",
+        "Jimmy McGrory",
+        "Davie Hay"
+      ],
+      "answer": 0,
+      "fact": "Le Celtic de Jock Stein a gagné neuf titres de champion de suite de 1965-66 à 1973-74. Cette série égalait alors un record mondial."
+    },
+    {
+      "theme": "Entraîneurs et ères modernes",
+      "level": 3,
+      "q": "Qui était l'entraîneur du Celtic quand le club a empêché Rangers de gagner dix titres de suite en remportant le titre 1997-98 ?",
+      "options": [
+        "Józef Vengloš",
+        "Wim Jansen",
+        "Tommy Burns",
+        "Liam Brady"
+      ],
+      "answer": 1,
+      "fact": "Wim Jansen a mené le Celtic au titre de Scottish Premier Division 1997-98 dès sa première saison comme entraîneur. Il a empêché Rangers d'enchaîner dix titres consécutifs."
+    },
+    {
+      "theme": "Entraîneurs et ères modernes",
+      "level": 2,
+      "q": "Quel entraîneur australien a mené le Celtic au triplé en 2022-23 avant de partir pour Tottenham Hotspur ?",
+      "options": [
+        "Ronny Deila",
+        "Neil Lennon",
+        "Ange Postecoglou",
+        "Brendan Rodgers"
+      ],
+      "answer": 2,
+      "fact": "Ange Postecoglou a remporté le championnat, la Scottish Cup et la League Cup en 2022-23. Il a quitté le Celtic pour Tottenham Hotspur en juin 2023."
+    },
+    {
+      "theme": "Entraîneurs et ères modernes",
+      "level": 3,
+      "q": "Qui était l'entraîneur du Celtic lors du doublé du centenaire en 1987-88 ?",
+      "options": [
+        "Jock Stein",
+        "Liam Brady",
+        "Billy McNeill",
+        "Davie Hay"
+      ],
+      "answer": 2,
+      "fact": "Billy McNeill, le capitaine des Lisbon Lions, est revenu comme entraîneur et a remporté le championnat et la Scottish Cup lors de la saison du centenaire du club. C'était son deuxième passage en charge."
+    },
+    {
+      "theme": "Entraîneurs et ères modernes",
+      "level": 3,
+      "q": "Quel entraîneur est revenu en octobre 2025 et a mené le Celtic au doublé championnat et Scottish Cup en 2025-26, avant d'être nommé définitivement en juin 2026 ?",
+      "options": [
+        "Brendan Rodgers",
+        "Gordon Strachan",
+        "Neil Lennon",
+        "Martin O'Neill"
+      ],
+      "answer": 3,
+      "fact": "Martin O'Neill a repris l'équipe comme entraîneur intérimaire en octobre 2025 après le départ de Brendan Rodgers, avec Wilfried Nancy brièvement en poste entre-temps. Le Celtic a gagné le Premiership 2025-26 lors de la dernière journée ainsi que la Scottish Cup, et O'Neill a été confirmé comme entraîneur permanent le 11 juin 2026."
+    },
+    {
+      "theme": "Trophées et records",
+      "level": 1,
+      "q": "Combien de titres de champion d'Écosse le Celtic avait-il remportés après son sacre de 2025-26 ?",
+      "options": [
+        "56",
+        "55",
+        "54",
+        "57"
+      ],
+      "answer": 0,
+      "fact": "La victoire 3-1 du Celtic contre Hearts lors de la dernière journée de 2025-26 lui a offert un 56e titre de champion, un record. C'était son cinquième titre de suite."
+    },
+    {
+      "theme": "Trophées et records",
+      "level": 2,
+      "q": "Combien de fois le Celtic avait-il remporté la Coupe d'Europe / Ligue des champions ?",
+      "options": [
+        "Jamais",
+        "Une fois",
+        "Deux fois",
+        "Trois fois"
+      ],
+      "answer": 1,
+      "fact": "Le Celtic a remporté une fois la Coupe d'Europe, en 1967. Il a été finaliste en 1970."
+    },
+    {
+      "theme": "Trophées et records",
+      "level": 2,
+      "q": "Combien de fois le Celtic avait-il remporté la Scottish Cup après sa victoire en finale 2026 ?",
+      "options": [
+        "46",
+        "43",
+        "41",
+        "38"
+      ],
+      "answer": 1,
+      "fact": "Le Celtic a battu Dunfermline Athletic 3-1 en finale 2026 pour gagner sa 43e Scottish Cup. Il l'avait aussi gagnée en 2024 et perdue aux tirs au but en 2025."
+    },
+    {
+      "theme": "Trophées et records",
+      "level": 3,
+      "q": "Combien de triplés nationaux le Celtic avait-il réalisés jusqu'en 2025-26, un record écossais ?",
+      "options": [
+        "6",
+        "9",
+        "8",
+        "7"
+      ],
+      "answer": 2,
+      "fact": "Le Celtic avait réalisé huit triplés championnat, Scottish Cup et League Cup, le plus récent en 2022-23. Quatre d'entre eux consécutifs, de 2016-17 à 2019-20."
+    },
+    {
+      "theme": "Trophées et records",
+      "level": 3,
+      "q": "Outre la Coupe d'Europe, le championnat, la Scottish Cup et la League Cup, quel trophée le Celtic a-t-il aussi remporté en 1966-67 ?",
+      "options": [
+        "Drybrough Cup",
+        "Summer Cup",
+        "Coronation Cup",
+        "Glasgow Cup"
+      ],
+      "answer": 3,
+      "fact": "Le Celtic a remporté toutes les compétitions qu'il a disputées en 1966-67, y compris la Glasgow Cup. Il a marqué 196 buts toutes compétitions confondues, un record mondial sur une saison."
+    },
+    {
+      "theme": "Trophées et records",
+      "level": 3,
+      "q": "Quel gardien du Celtic est resté 1 256 minutes sans encaisser de but en championnat lors de la saison 2013-14 ?",
+      "options": [
+        "Fraser Forster",
+        "Pat Bonner",
+        "Artur Boruc",
+        "Kasper Schmeichel"
+      ],
+      "answer": 0,
+      "fact": "La série de 1 256 minutes sans encaisser de Fraser Forster a aidé le Celtic à gagner le titre 2013-14. Il a ensuite joué pour l'Angleterre."
+    },
+    {
+      "theme": "Le Old Firm et les supporters",
+      "level": 1,
+      "q": "Quel est le nom traditionnel des matches entre le Celtic et Rangers ?",
+      "options": [
+        "The Old Firm",
+        "Le derby de Manchester",
+        "Le derby de Merseyside",
+        "Le derby d'Édimbourg"
+      ],
+      "answer": 0,
+      "fact": "Les matches entre le Celtic et Rangers sont appelés le Old Firm, ou le derby de Glasgow. C'est l'une des rivalités les plus anciennes et les plus ardentes du football mondial."
+    },
+    {
+      "theme": "Le Old Firm et les supporters",
+      "level": 1,
+      "q": "Quelle chanson, popularisée par Gerry and the Pacemakers, les supporters du Celtic chantent-ils avant le coup d'envoi ?",
+      "options": [
+        "Hey Jude",
+        "You'll Never Walk Alone",
+        "I'm Forever Blowing Bubbles",
+        "Blue Moon"
+      ],
+      "answer": 1,
+      "fact": "Les supporters du Celtic chantent « You'll Never Walk Alone » avant le coup d'envoi, surtout lors des soirées européennes. Ce chant est aussi célèbre à Liverpool."
+    },
+    {
+      "theme": "Le Old Firm et les supporters",
+      "level": 2,
+      "q": "Qui était le capitaine du Celtic lors du titre de Premiership 2025-26 ?",
+      "options": [
+        "James Forrest",
+        "Daizen Maeda",
+        "Callum McGregor",
+        "Scott Brown"
+      ],
+      "answer": 2,
+      "fact": "Callum McGregor, formé au centre de formation du Celtic, était le capitaine lors du titre 2025-26. Il avait repris le brassard de Scott Brown en 2021."
+    },
+    {
+      "theme": "Le Old Firm et les supporters",
+      "level": 2,
+      "q": "Quelle équipe menait le Scottish Premiership avant la dernière journée de 2025-26, avant que le Celtic ne la batte 3-1 pour gagner le titre ?",
+      "options": [
+        "Rangers",
+        "Aberdeen",
+        "Hibernian",
+        "Heart of Midlothian"
+      ],
+      "answer": 3,
+      "fact": "Hearts n'avait besoin que d'un nul à Celtic Park mais s'est incliné 3-1, sur des buts tardifs de Daizen Maeda et Callum Osmand. Le Celtic a terminé avec 82 points, deux devant Hearts."
+    },
+    {
+      "theme": "Le Old Firm et les supporters",
+      "level": 3,
+      "q": "Quelle chanson écrite par Pete St John est devenue un hymne célèbre des supporters du Celtic ?",
+      "options": [
+        "The Celtic Song",
+        "Hail Hail",
+        "The Wild Rover",
+        "The Fields of Athenry"
+      ],
+      "answer": 3,
+      "fact": "The Fields of Athenry, écrite par Pete St John sur la famine irlandaise, est chantée par les supporters du Celtic. « The Celtic Song » et « Hail Hail » sont aussi des favoris des tribunes."
+    }
+  ]
+}

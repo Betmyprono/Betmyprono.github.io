@@ -1,0 +1,694 @@
+{
+ "id": "manchester-city",
+ "questions": [
+  {
+   "theme": "Origines et identité",
+   "level": 1,
+   "q": "En quelle année Manchester City a-t-il été fondé ?",
+   "options": [
+    "1878",
+    "1880",
+    "1885",
+    "1894"
+   ],
+   "answer": 1,
+   "fact": "Manchester City a été fondé en 1880 sous le nom de St. Mark's (West Gorton). Le club est devenu Ardwick AFC en 1887, puis Manchester City le 16 avril 1894."
+  },
+  {
+   "theme": "Origines et identité",
+   "level": 1,
+   "q": "Sous quel nom le club a-t-il été fondé en 1880 ?",
+   "options": [
+    "St. Mark's (West Gorton)",
+    "Ardwick AFC",
+    "Manchester City",
+    "Newton Heath"
+   ],
+   "answer": 0,
+   "fact": "Le club a été fondé en 1880 dans le quartier de West Gorton à Manchester sous le nom de St. Mark's (West Gorton), avant de devenir Ardwick AFC en 1887."
+  },
+  {
+   "theme": "Origines et identité",
+   "level": 1,
+   "q": "En quelle année le club a-t-il adopté le nom Manchester City ?",
+   "options": [
+    "1880",
+    "1887",
+    "1894",
+    "1902"
+   ],
+   "answer": 2,
+   "fact": "Le 16 avril 1894, Ardwick AFC a été renommé Manchester City. Le club a aussi adopté le maillot bleu ciel, devenu sa marque."
+  },
+  {
+   "theme": "Maine Road et Etihad Stadium",
+   "level": 1,
+   "q": "À quel stade Manchester City joue-t-il ses matchs à domicile ?",
+   "options": [
+    "Old Trafford",
+    "Maine Road",
+    "Etihad Stadium",
+    "Anfield"
+   ],
+   "answer": 2,
+   "fact": "L'Etihad Stadium, dans l'est de Manchester, est le domicile de City depuis 2003. Il s'appelait auparavant City of Manchester Stadium et porte le nom Etihad depuis 2011."
+  },
+  {
+   "theme": "Maine Road et Etihad Stadium",
+   "level": 1,
+   "q": "Quel stade Manchester City a-t-il occupé de 1923 à 2003 ?",
+   "options": [
+    "Highbury",
+    "Maine Road",
+    "Villa Park",
+    "Goodison Park"
+   ],
+   "answer": 1,
+   "fact": "Maine Road, à Moss Side, a ouvert en 1923. City y a joué 80 ans avant de déménager au City of Manchester Stadium en 2003."
+  },
+  {
+   "theme": "Premier League et palmarès",
+   "level": 1,
+   "q": "Combien de titres de champion d'Angleterre Manchester City avait-il remportés après la saison 2025-26 ?",
+   "options": [
+    "8",
+    "9",
+    "10",
+    "11"
+   ],
+   "answer": 2,
+   "fact": "City a remporté dix titres de champion d'Angleterre : 1937, 1968, 2012, 2014, 2018, 2019, 2021, 2022, 2023 et 2024. Son dernier titre de Premier League date de 2023-24."
+  },
+  {
+   "theme": "Coupes nationales",
+   "level": 1,
+   "q": "Combien de FA Cups Manchester City avait-il remportées après sa victoire de 2026 ?",
+   "options": [
+    "6",
+    "7",
+    "8",
+    "9"
+   ],
+   "answer": 2,
+   "fact": "City a remporté huit FA Cups : en 1904, 1934, 1956, 1969, 2011, 2019, 2023 et 2026. La dernière grâce à une victoire 1-0 contre Chelsea le 16 mai 2026."
+  },
+  {
+   "theme": "Coupes nationales",
+   "level": 1,
+   "q": "Quel était le score lorsque Manchester City a battu Watford en finale de la FA Cup 2019 ?",
+   "options": [
+    "3-0",
+    "4-0",
+    "6-0",
+    "5-0"
+   ],
+   "answer": 2,
+   "fact": "Le 18 mai 2019 à Wembley, City a écrasé Watford 6-0. C'est la plus large victoire en finale de la FA Cup, à égalité avec le 6-0 de Bury en 1903, et City a signé le triplé national."
+  },
+  {
+   "theme": "Europe et Ligue des champions",
+   "level": 1,
+   "q": "En quelle année Manchester City a-t-il remporté sa première Ligue des champions ?",
+   "options": [
+    "2019",
+    "2021",
+    "2023",
+    "2024"
+   ],
+   "answer": 2,
+   "fact": "Le 10 juin 2023 à Istanbul, City a battu l'Inter Milan 1-0 en finale pour remporter sa première Ligue des champions. Le club a aussi réalisé le triplé Premier League, FA Cup et Ligue des champions cette saison-là."
+  },
+  {
+   "theme": "Les années 1930-1970",
+   "level": 1,
+   "q": "Quel gardien allemand a joué les 17 dernières minutes de la finale de la FA Cup 1956 avec une nuque cassée ?",
+   "options": [
+    "Frank Swift",
+    "Bert Trautmann",
+    "Joe Corrigan",
+    "Peter Shilton"
+   ],
+   "answer": 1,
+   "fact": "Le 5 mai 1956 à Wembley, Bert Trautmann s'est blessé à la nuque mais est resté sur le terrain. City a battu Birmingham 3-1 pour gagner sa troisième FA Cup."
+  },
+  {
+   "theme": "Légendes du club",
+   "level": 1,
+   "q": "Quel attaquant argentin a marqué le but décisif à la 93e minute qui a offert le titre 2012 à Manchester City contre QPR ?",
+   "options": [
+    "Carlos Tevez",
+    "Pablo Zabaleta",
+    "David Silva",
+    "Sergio Agüero"
+   ],
+   "answer": 3,
+   "fact": "Le 13 mai 2012, Sergio Agüero a marqué à la 93e minute pour offrir à City une victoire 3-2 contre QPR lors de la dernière journée. City était champion d'Angleterre pour la première fois depuis 1968."
+  },
+  {
+   "theme": "Entraîneurs et direction",
+   "level": 1,
+   "q": "Qui est l'entraîneur de Manchester City depuis le 29 juin 2026 ?",
+   "options": [
+    "Pep Guardiola",
+    "Enzo Maresca",
+    "Mikel Arteta",
+    "Roberto Mancini"
+   ],
+   "answer": 1,
+   "fact": "Enzo Maresca a succédé à Pep Guardiola le 29 juin 2026, avec un contrat de trois ans. Ancien adjoint de Guardiola lors du triplé 2022-23, il avait auparavant entraîné Chelsea."
+  },
+  {
+   "theme": "La saison 2026-27",
+   "level": 1,
+   "q": "Quel était le score lorsque Manchester City a affronté Arsenal au Community Shield 2026 ?",
+   "options": [
+    "0-1",
+    "0-3",
+    "1-2",
+    "0-2"
+   ],
+   "answer": 1,
+   "fact": "Le 16 août 2026 au Principality Stadium de Cardiff, Arsenal a battu City 3-0 grâce à des buts de Calafiori, Havertz et Ødegaard. C'était le premier match officiel d'Enzo Maresca comme entraîneur de City."
+  },
+  {
+   "theme": "Supporters et culture",
+   "level": 1,
+   "q": "Quel surnom donne-t-on aux joueurs et aux supporters de Manchester City ?",
+   "options": [
+    "The Red Devils",
+    "The Citizens (ou Sky Blues)",
+    "The Gunners",
+    "The Toffees"
+   ],
+   "answer": 1,
+   "fact": "Les joueurs et supporters de City sont appelés les Citizens, ou Cityzens, et les Sky Blues en raison de leur maillot bleu ciel."
+  },
+  {
+   "theme": "Rivalités",
+   "level": 1,
+   "q": "Quel club Manchester City affronte-t-il dans le derby de Manchester ?",
+   "options": [
+    "Liverpool",
+    "Manchester United",
+    "Everton",
+    "Leeds United"
+   ],
+   "answer": 1,
+   "fact": "Le derby de Manchester oppose City à Manchester United, les deux grands clubs de la ville. City s'est notamment imposé 6-1 à Old Trafford le 23 octobre 2011."
+  },
+  {
+   "theme": "Maine Road et Etihad Stadium",
+   "level": 2,
+   "q": "Pour quel grand événement le City of Manchester Stadium a-t-il été construit ?",
+   "options": [
+    "Les Jeux olympiques de 2012",
+    "Les Jeux du Commonwealth 2002",
+    "La Coupe du monde 1966",
+    "L'Euro 1996"
+   ],
+   "answer": 1,
+   "fact": "Le stade a été construit pour les Jeux du Commonwealth 2002 à Manchester. Il a ensuite été adapté au football et est devenu le domicile de City en 2003."
+  },
+  {
+   "theme": "Maine Road et Etihad Stadium",
+   "level": 2,
+   "q": "Comment s'appelle la tribune nord de l'Etihad Stadium à partir de mai 2026 ?",
+   "options": [
+    "The Sir Alex Ferguson Stand",
+    "The Sir Bobby Charlton Stand",
+    "The Pep Guardiola Stand",
+    "The Bill Shankly Stand"
+   ],
+   "answer": 2,
+   "fact": "En mai 2026, City a annoncé que la tribune nord agrandie porterait le nom de Pep Guardiola. L'extension a ajouté plus de 7 000 places et porté la capacité du stade à plus de 61 000."
+  },
+  {
+   "theme": "Premier League et palmarès",
+   "level": 2,
+   "q": "En quelle année Manchester City a-t-il remporté son premier titre de Premier League ?",
+   "options": [
+    "2008",
+    "2010",
+    "2012",
+    "2014"
+   ],
+   "answer": 2,
+   "fact": "Le 13 mai 2012, City a remporté la Premier League 2011-12 grâce au but de Sergio Agüero à la 93e minute contre QPR (3-2). C'était son premier titre de champion depuis 1968."
+  },
+  {
+   "theme": "Premier League et palmarès",
+   "level": 2,
+   "q": "Combien de points Manchester City a-t-il récoltés lors de sa saison record 2017-18 en Premier League ?",
+   "options": [
+    "95 points",
+    "98 points",
+    "100 points",
+    "102 points"
+   ],
+   "answer": 2,
+   "fact": "Avec 32 victoires, 4 nuls et 2 défaites, City a atteint 100 points en 2017-18, un record de Premier League. L'équipe a aussi marqué 106 buts, autre record de la compétition."
+  },
+  {
+   "theme": "Premier League et palmarès",
+   "level": 2,
+   "q": "Lors de quelle saison Manchester City a-t-il remporté un quatrième titre de champion d'Angleterre consécutif ?",
+   "options": [
+    "2018-19",
+    "2020-21",
+    "2023-24",
+    "2024-25"
+   ],
+   "answer": 2,
+   "fact": "En 2023-24, City est devenu le premier club masculin de l'histoire du championnat anglais à remporter quatre titres consécutifs (2021, 2022, 2023, 2024), avec 91 points."
+  },
+  {
+   "theme": "Coupes nationales",
+   "level": 2,
+   "q": "Quelle équipe Manchester City a-t-il battue 2-0 en finale de la League Cup 2026 ?",
+   "options": [
+    "Chelsea",
+    "Arsenal",
+    "Newcastle United",
+    "Tottenham Hotspur"
+   ],
+   "answer": 1,
+   "fact": "Le 22 mars 2026 à Wembley, City a battu Arsenal 2-0 grâce à un doublé de Nico O'Reilly et a remporté sa neuvième League Cup. Pep Guardiola est devenu le premier entraîneur à remporter la compétition cinq fois."
+  },
+  {
+   "theme": "Coupes nationales",
+   "level": 2,
+   "q": "Quel joueur a marqué le seul but de la finale de la FA Cup 2026, remportée 1-0 contre Chelsea ?",
+   "options": [
+    "Erling Haaland",
+    "Phil Foden",
+    "Antoine Semenyo",
+    "Rayan Cherki"
+   ],
+   "answer": 2,
+   "fact": "Le 16 mai 2026 à Wembley, Antoine Semenyo, recruté à Bournemouth en janvier, a marqué d'une belle finition à la 72e minute pour offrir à City sa huitième FA Cup (1-0). C'était le 20e trophée majeur de Guardiola au club."
+  },
+  {
+   "theme": "Europe et Ligue des champions",
+   "level": 2,
+   "q": "Qui a marqué le seul but de la finale de la Ligue des champions 2023 contre l'Inter Milan ?",
+   "options": [
+    "Kevin De Bruyne",
+    "Rodri",
+    "Erling Haaland",
+    "İlkay Gündoğan"
+   ],
+   "answer": 1,
+   "fact": "Rodri a marqué à la 68e minute pour gagner 1-0 contre l'Inter le 10 juin 2023 à Istanbul. City a remporté le premier triplé de son histoire."
+  },
+  {
+   "theme": "Europe et Ligue des champions",
+   "level": 2,
+   "q": "Quel club a battu Manchester City 1-0 en finale de la Ligue des champions 2021 ?",
+   "options": [
+    "Liverpool",
+    "Real Madrid",
+    "Chelsea",
+    "Bayern Munich"
+   ],
+   "answer": 2,
+   "fact": "Le 29 mai 2021 à Porto, Chelsea s'est imposé 1-0 grâce à Kai Havertz. C'était la première finale de Ligue des champions de l'histoire de City."
+  },
+  {
+   "theme": "Records et statistiques",
+   "level": 2,
+   "q": "Qui est le meilleur buteur de l'histoire de Manchester City ?",
+   "options": [
+    "Eric Brook",
+    "Tommy Johnson",
+    "Colin Bell",
+    "Sergio Agüero"
+   ],
+   "answer": 3,
+   "fact": "Sergio Agüero a marqué 260 buts en 390 matchs pour City entre 2011 et 2021. En décembre 2026, Erling Haaland est deuxième avec 178 buts en 216 matchs, devant Eric Brook (177)."
+  },
+  {
+   "theme": "Records et statistiques",
+   "level": 2,
+   "q": "Combien de buts Erling Haaland a-t-il marqués en Premier League lors de la saison 2022-23 ?",
+   "options": [
+    "30",
+    "32",
+    "36",
+    "38"
+   ],
+   "answer": 2,
+   "fact": "Pour sa première saison en Angleterre, Erling Haaland a marqué 36 buts en 35 matchs de Premier League, un record pour une saison à 38 journées. Il a inscrit 52 buts toutes compétitions confondues."
+  },
+  {
+   "theme": "Entraîneurs et direction",
+   "level": 2,
+   "q": "Quel groupe a racheté Manchester City en 2008 ?",
+   "options": [
+    "Un consortium américain dirigé par Todd Boehly",
+    "L'Abu Dhabi United Group (cheikh Mansour)",
+    "Le groupe INEOS de Jim Ratcliffe",
+    "Le fonds souverain qatari (QSI)"
+   ],
+   "answer": 1,
+   "fact": "En septembre 2008, l'Abu Dhabi United Group, dirigé par le cheikh Mansour, a racheté City. Le club appartient aujourd'hui au City Football Group, présidé par Khaldoon Al Mubarak."
+  },
+  {
+   "theme": "La saison 2025-26",
+   "level": 2,
+   "q": "Quelle place Manchester City a-t-il obtenue dans le classement final de la Premier League 2025-26 ?",
+   "options": [
+    "2e",
+    "1er",
+    "3e",
+    "4e"
+   ],
+   "answer": 0,
+   "fact": "City a terminé deuxième avec 78 points (23 victoires, 9 nuls, 6 défaites), à sept points des champions Arsenal (85 points)."
+  },
+  {
+   "theme": "La saison 2025-26",
+   "level": 2,
+   "q": "Quels deux trophées Manchester City a-t-il remportés lors de la saison 2025-26 ?",
+   "options": [
+    "La Premier League et la FA Cup",
+    "La Ligue des champions et la League Cup",
+    "La League Cup et la FA Cup",
+    "La FA Cup et le Community Shield"
+   ],
+   "answer": 2,
+   "fact": "City a signé un doublé national en coupes en 2025-26 : une victoire 2-0 contre Arsenal en finale de la League Cup le 22 mars, puis une victoire 1-0 contre Chelsea en finale de la FA Cup le 16 mai. C'était le 20e trophée majeur de Guardiola à City."
+  },
+  {
+   "theme": "La saison 2025-26",
+   "level": 2,
+   "q": "Quel joueur de Manchester City a remporté le Soulier d'or 2025-26 de Premier League ?",
+   "options": [
+    "Antoine Semenyo",
+    "Igor Thiago",
+    "Cole Palmer",
+    "Erling Haaland"
+   ],
+   "answer": 3,
+   "fact": "Erling Haaland a terminé meilleur buteur de la Premier League 2025-26 avec 27 buts, son troisième Soulier d'or en quatre saisons. Igor Thiago (Brentford) a fini deuxième avec 22 buts et Antoine Semenyo troisième avec 17."
+  },
+  {
+   "theme": "La saison 2026-27",
+   "level": 2,
+   "q": "Quel était le score du match de Manchester City contre Chelsea le 12 décembre 2026 à l'Etihad Stadium ?",
+   "options": [
+    "2-2",
+    "3-3",
+    "3-2",
+    "1-1"
+   ],
+   "answer": 1,
+   "fact": "City et Chelsea ont fait 3-3 : Haaland (52e minute) et Iliman Ndiaye (62e) avaient renversé le match avant des buts de Morgan Rogers et Cole Palmer coup sur coup, puis un but contre son camp de Levi Colwill à la 84e minute. City restait deuxième avec 28 points en 15 matchs."
+  },
+  {
+   "theme": "Supporters et culture",
+   "level": 2,
+   "q": "Quelle chanson est l'hymne officieux de Manchester City, chanté par les supporters à l'Etihad Stadium ?",
+   "options": [
+    "Blue Moon",
+    "You'll Never Walk Alone",
+    "Glory Glory Man United",
+    "Abide With Me"
+   ],
+   "answer": 0,
+   "fact": "Au fil des décennies, « Blue Moon » est devenu l'hymne officieux des supporters de City. La chanson est régulièrement chantée avant les grands matchs à l'Etihad Stadium."
+  },
+  {
+   "theme": "Rivalités",
+   "level": 2,
+   "q": "Quel était le score lorsque Manchester City a battu Manchester United à Old Trafford le 23 octobre 2011 ?",
+   "options": [
+    "3-0",
+    "4-1",
+    "6-1",
+    "5-0"
+   ],
+   "answer": 2,
+   "fact": "Le 23 octobre 2011, City a écrasé Manchester United 6-1 à Old Trafford, avec un doublé de Mario Balotelli et un doublé d'Edin Džeko. Le « Why Always Me? » de Balotelli reste célèbre."
+  },
+  {
+   "theme": "Transferts et ère moderne",
+   "level": 2,
+   "q": "Quel attaquant argentin Manchester City a-t-il recruté à l'Atlético Madrid en 2011 ?",
+   "options": [
+    "Carlos Tevez",
+    "Gonzalo Higuaín",
+    "Sergio Agüero",
+    "Ezequiel Lavezzi"
+   ],
+   "answer": 2,
+   "fact": "À l'été 2011, Sergio Agüero est arrivé de l'Atlético Madrid. Dès sa première saison, il a marqué le but décisif contre QPR lors de la dernière journée pour offrir le titre de Premier League à City."
+  },
+  {
+   "theme": "Transferts et ère moderne",
+   "level": 2,
+   "q": "Quel gardien italien Manchester City a-t-il recruté au Paris Saint-Germain le 2 septembre 2025 ?",
+   "options": [
+    "Ederson",
+    "Gianluigi Donnarumma",
+    "Marco Carnesecchi",
+    "Guglielmo Vicario"
+   ],
+   "answer": 1,
+   "fact": "Donnarumma a signé un contrat de cinq ans le 2 septembre 2025, le jour même où Ederson partait à Fenerbahçe. Pour sa première saison, il a joué 43 matchs et gardé 15 clean sheets en Premier League, derrière David Raya (19) au classement du Gant d'or."
+  },
+  {
+   "theme": "Origines et identité",
+   "level": 3,
+   "q": "Comment s'appelait le club entre 1887 et 1894 ?",
+   "options": [
+    "St. Mark's (West Gorton)",
+    "Ardwick AFC",
+    "Manchester United",
+    "Newton Heath LYR"
+   ],
+   "answer": 1,
+   "fact": "En 1887, St. Mark's est devenu Ardwick AFC. Le 16 avril 1894, le club a été renommé Manchester City."
+  },
+  {
+   "theme": "Europe et Ligue des champions",
+   "level": 3,
+   "q": "Quelle compétition européenne Manchester City a-t-il remportée en 1970 en battant Górnik Zabrze 2-1 à Vienne ?",
+   "options": [
+    "La Coupe UEFA",
+    "La Coupe des vainqueurs de coupe",
+    "La Ligue des champions",
+    "La Supercoupe de l'UEFA"
+   ],
+   "answer": 1,
+   "fact": "Le 29 avril 1970, City a battu le club polonais Górnik Zabrze 2-1 à Vienne grâce à Neil Young et Francis Lee. C'était le premier trophée européen du club, la même saison que la League Cup."
+  },
+  {
+   "theme": "Les années 1930-1970",
+   "level": 3,
+   "q": "En quelle année Manchester City a-t-il remporté son premier titre de champion d'Angleterre ?",
+   "options": [
+    "1904",
+    "1956",
+    "1937",
+    "1968"
+   ],
+   "answer": 2,
+   "fact": "City a été champion de First Division en 1936-37. C'était le premier des dix titres de champion d'Angleterre du club."
+  },
+  {
+   "theme": "Les années 1930-1970",
+   "level": 3,
+   "q": "Quel entraîneur a mené Manchester City au titre 1967-68 ?",
+   "options": [
+    "Malcolm Allison",
+    "Matt Busby",
+    "Joe Mercer",
+    "Brian Clough"
+   ],
+   "answer": 2,
+   "fact": "Joe Mercer a entraîné City de 1965 à 1971, assisté de Malcolm Allison. City a été sacré champion en 1968 après une victoire 4-3 à Newcastle lors de la dernière journée."
+  },
+  {
+   "theme": "Les années 1930-1970",
+   "level": 3,
+   "q": "Qui était le capitaine emblématique de Manchester City lors de ses succès de 1968, 1969 et 1970 ?",
+   "options": [
+    "Colin Bell",
+    "Mike Summerbee",
+    "Francis Lee",
+    "Tony Book"
+   ],
+   "answer": 3,
+   "fact": "Tony Book, arrivé de Bath City en 1966, a porté le brassard de City lors du titre 1968, de la FA Cup 1969 et de la League Cup et de la Coupe des vainqueurs de coupe 1970. Il est devenu ensuite entraîneur du club."
+  },
+  {
+   "theme": "Légendes du club",
+   "level": 3,
+   "q": "Quel capitaine de Manchester City a marqué le but décisif contre Leicester le 6 mai 2019 ?",
+   "options": [
+    "Nicolas Otamendi",
+    "Vincent Kompany",
+    "Aymeric Laporte",
+    "Kyle Walker"
+   ],
+   "answer": 1,
+   "fact": "Le 6 mai 2019, Vincent Kompany a décoché une frappe de 25 mètres à la 70e minute pour offrir à City une victoire 1-0 contre Leicester, un résultat essentiel dans son titre 2018-19."
+  },
+  {
+   "theme": "Légendes du club",
+   "level": 3,
+   "q": "Quel légendaire milieu de Manchester City est surnommé « King Colin » ?",
+   "options": [
+    "Mike Summerbee",
+    "Francis Lee",
+    "Colin Bell",
+    "Tony Book"
+   ],
+   "answer": 2,
+   "fact": "Colin Bell, milieu de City de 1966 à 1979, était surnommé « King Colin » par les supporters. Une tribune de l'Etihad Stadium porte son nom."
+  },
+  {
+   "theme": "Records et statistiques",
+   "level": 3,
+   "q": "Quel joueur détient le record de matchs de Manchester City toutes compétitions confondues ?",
+   "options": [
+    "Alan Oakes",
+    "Mike Doyle",
+    "Joe Corrigan",
+    "David Silva"
+   ],
+   "answer": 0,
+   "fact": "Alan Oakes a joué 680 matchs pour City entre 1959 et 1976, dont 565 en championnat, record du club."
+  },
+  {
+   "theme": "Records et statistiques",
+   "level": 3,
+   "q": "Combien de passes décisives Kevin De Bruyne a-t-il délivrées en Premier League lors de la saison 2019-20 ?",
+   "options": [
+    "16",
+    "18",
+    "20",
+    "22"
+   ],
+   "answer": 2,
+   "fact": "Avec 20 passes décisives en 2019-20, Kevin De Bruyne a égalé le record de Thierry Henry sur une saison de Premier League (20, en 2002-03)."
+  },
+  {
+   "theme": "Entraîneurs et direction",
+   "level": 3,
+   "q": "Combien de trophées majeurs Pep Guardiola a-t-il remportés en dix ans comme entraîneur de Manchester City ?",
+   "options": [
+    "14",
+    "16",
+    "20",
+    "24"
+   ],
+   "answer": 2,
+   "fact": "Entre 2016 et 2026, Pep Guardiola a remporté 20 trophées majeurs avec City, dont six titres de Premier League, la Ligue des champions 2023 et le triplé 2022-23. Il a quitté le club en mai 2026."
+  },
+  {
+   "theme": "La saison 2025-26",
+   "level": 3,
+   "q": "Quel club a éliminé Manchester City en huitième de finale de la Ligue des champions 2025-26 ?",
+   "options": [
+    "Bayern Munich",
+    "Real Madrid",
+    "Inter Milan",
+    "FC Barcelone"
+   ],
+   "answer": 1,
+   "fact": "En mars 2026, le Real Madrid a éliminé City 5-1 au total en huitième de finale de la Ligue des champions."
+  },
+  {
+   "theme": "La saison 2026-27",
+   "level": 3,
+   "q": "Combien de victoires consécutives Manchester City a-t-il enchaînées en début de saison 2026-27 de Premier League ?",
+   "options": [
+    "4",
+    "7",
+    "5",
+    "9"
+   ],
+   "answer": 1,
+   "fact": "D'août à octobre 2026, City a remporté ses sept premiers matchs de Premier League sous Enzo Maresca, dont à Manchester United et à Liverpool. Maresca est devenu le premier entraîneur à gagner ses sept premiers matchs de Premier League à la tête d'un club."
+  },
+  {
+   "theme": "Supporters et culture",
+   "level": 3,
+   "q": "Quelle célébration les supporters de Manchester City ont-ils adoptée après le match de Ligue Europa contre Lech Poznań le 21 octobre 2010 ?",
+   "options": [
+    "Le clap des Vikings",
+    "La vague",
+    "Le Poznań",
+    "Le haka"
+   ],
+   "answer": 2,
+   "fact": "Ce soir-là, les 6 000 supporters de Lech Poznań ont lancé leur célébration en tournant le dos au terrain et en sautant ensemble. Les supporters de City l'ont adoptée après le triplé d'Emmanuel Adebayor (3-1)."
+  },
+  {
+   "theme": "Rivalités",
+   "level": 3,
+   "q": "Quel joueur a marqué le seul but de la demi-finale de la FA Cup 2011, gagnée 1-0 contre Manchester United à Wembley ?",
+   "options": [
+    "Sergio Agüero",
+    "Carlos Tevez",
+    "Yaya Touré",
+    "David Silva"
+   ],
+   "answer": 2,
+   "fact": "Le 16 avril 2011, Yaya Touré a marqué à la 52e minute contre Manchester United pour envoyer City en finale de la FA Cup. City a ensuite battu Stoke 1-0 et gagné son premier trophée depuis 1976."
+  },
+  {
+   "theme": "Transferts et ère moderne",
+   "level": 3,
+   "q": "Quel défenseur anglais Manchester City a-t-il recruté à Crystal Palace en janvier 2026 ?",
+   "options": [
+    "Levi Colwill",
+    "Jarrad Branthwaite",
+    "Fikayo Tomori",
+    "Marc Guéhi"
+   ],
+   "answer": 3,
+   "fact": "Le 19 janvier 2026, Marc Guéhi, capitaine de Crystal Palace et vainqueur de la FA Cup 2025, a rejoint City. Il a notamment marqué de la tête le but égalisateur lors de la victoire 2-1 contre Bournemouth le 23 août 2026."
+  },
+  {
+   "theme": "Chiffres et curiosités",
+   "level": 3,
+   "q": "Quelle est la capacité de l'Etihad Stadium après l'ouverture de la tribune Pep Guardiola en mai 2026 ?",
+   "options": [
+    "52 900 places",
+    "61 038 places",
+    "55 000 places",
+    "68 000 places"
+   ],
+   "answer": 1,
+   "fact": "L'extension de l'ancienne tribune nord, en travaux depuis fin 2023, a ajouté plus de 7 000 places et porté la capacité de l'Etihad Stadium à 61 038. Elle a été inaugurée le 24 mai 2026 lors du dernier match de Guardiola."
+  },
+  {
+   "theme": "Chiffres et curiosités",
+   "level": 3,
+   "q": "Le 10 janvier 2026, quel était le score de la victoire de Manchester City contre Exeter City en FA Cup ?",
+   "options": [
+    "8-0",
+    "9-0",
+    "10-1",
+    "11-0"
+   ],
+   "answer": 2,
+   "fact": "Au troisième tour de la FA Cup 2025-26, City a battu Exeter City 10-1 à domicile, sa plus large victoire de la saison."
+  },
+  {
+   "theme": "Chiffres et curiosités",
+   "level": 3,
+   "q": "Quel club brésilien Manchester City a-t-il battu 4-0 en finale de la Coupe du monde des clubs de la FIFA en décembre 2023 ?",
+   "options": [
+    "Palmeiras",
+    "Fluminense",
+    "Flamengo",
+    "Botafogo"
+   ],
+   "answer": 1,
+   "fact": "Le 22 décembre 2023 à Djeddah, City a battu Fluminense 4-0 (un doublé de Julián Álvarez, un but de Phil Foden et un but contre son camp de Nino) pour remporter sa première Coupe du monde des clubs. City est devenu le premier club anglais à détenir en même temps la Ligue des champions, la Premier League, la FA Cup, la Supercoupe et la Coupe du monde des clubs."
+  }
+ ]
+}

@@ -1,0 +1,694 @@
+{
+  "id": "sheffield-united",
+  "questions": [
+    {
+      "theme": "Identité du club",
+      "level": 1,
+      "q": "Quel stade est le terrain de Sheffield United ?",
+      "options": [
+        "Hillsborough",
+        "Bramall Lane",
+        "Elland Road",
+        "Oakwell"
+      ],
+      "answer": 1,
+      "fact": "Sheffield United évolue à Bramall Lane depuis la création du club en 1889, ce qui en fait l'un des plus anciens stades professionnels du monde."
+    },
+    {
+      "theme": "Identité du club",
+      "level": 1,
+      "q": "Quel est le surnom de Sheffield United ?",
+      "options": [
+        "The Blades",
+        "The Owls",
+        "The Tigers",
+        "The Bantams"
+      ],
+      "answer": 0,
+      "fact": "Le surnom The Blades vient de la célèbre industrie de la coutellerie de Sheffield, qui s'est développée autour de Bramall Lane."
+    },
+    {
+      "theme": "Identité du club",
+      "level": 1,
+      "q": "En quelle année Sheffield United a-t-il été fondé ?",
+      "options": [
+        "1878",
+        "1889",
+        "1899",
+        "1905"
+      ],
+      "answer": 1,
+      "fact": "Sheffield United a été fondé en mars 1889 par des membres du Sheffield United Cricket Club, qui voulaient une équipe de football pour utiliser Bramall Lane en hiver."
+    },
+    {
+      "theme": "Identité du club",
+      "level": 1,
+      "q": "Quelles sont les couleurs traditionnelles à domicile de Sheffield United ?",
+      "options": [
+        "Grenat et bleu",
+        "Jaune uni",
+        "Rayures noires et blanches",
+        "Rayures rouges et blanches"
+      ],
+      "answer": 3,
+      "fact": "United a adopté ses célèbres rayures rouges et blanches en 1894. Le short noir a suivi en 1910."
+    },
+    {
+      "theme": "Rivalités",
+      "level": 1,
+      "q": "Quel club est le principal rival de Sheffield United dans le derby de la Steel City ?",
+      "options": [
+        "Leeds United",
+        "Nottingham Forest",
+        "Barnsley",
+        "Sheffield Wednesday"
+      ],
+      "answer": 3,
+      "fact": "Le derby de la Steel City entre Sheffield United et Sheffield Wednesday est l'une des rivalités locales les plus féroces du football anglais."
+    },
+    {
+      "theme": "Palmarès et origines",
+      "level": 1,
+      "q": "Quel trophée Sheffield United a-t-il remporté en 1897-98 ?",
+      "options": [
+        "FA Cup",
+        "EFL Cup",
+        "Titre de First Division",
+        "FA Trophy"
+      ],
+      "answer": 2,
+      "fact": "United a remporté son unique titre de champion en 1897-98, devant Sunderland, et est devenu le premier détenteur du Charity Shield en 1898."
+    },
+    {
+      "theme": "Supporters et culture",
+      "level": 1,
+      "q": "Quel est le nom du célèbre chant des supporters de Sheffield United sur un sandwich aux frites ?",
+      "options": [
+        "The Greasy Chip Butty Song",
+        "Mull of Kintyre",
+        "Delilah",
+        "Hi Ho Silver Lining"
+      ],
+      "answer": 0,
+      "fact": "The Greasy Chip Butty Song se chante sur l'air d'« Annie's Song » de John Denver et célèbre Sheffield United qui s'anime lors d'une sortie en ville."
+    },
+    {
+      "theme": "Stade et supporters",
+      "level": 1,
+      "q": "Bramall Lane était à l'origine un terrain pour quel sport avant de devenir le domicile de Sheffield United ?",
+      "options": [
+        "Cricket",
+        "Rugby à XV",
+        "Tennis",
+        "Hockey sur glace"
+      ],
+      "answer": 0,
+      "fact": "Bramall Lane a commencé comme terrain de cricket. C'est l'un des deux seuls endroits à avoir accueilli un match international de l'Angleterre de football, un test de cricket et une finale de la FA Cup."
+    },
+    {
+      "theme": "Records et origines",
+      "level": 2,
+      "q": "Qui détient le record de matches de championnat de Sheffield United, avec 631 rencontres ?",
+      "options": [
+        "Joe Shaw",
+        "Alan Woodward",
+        "Tony Currie",
+        "Ernest Needham"
+      ],
+      "answer": 0,
+      "fact": "Joe Shaw a disputé 631 matches de championnat pour Sheffield United entre 1948 et 1966, record du club."
+    },
+    {
+      "theme": "Gloire en coupe",
+      "level": 2,
+      "q": "Quel gardien de Sheffield United, surnommé « Fatty », a joué les finales de la FA Cup victorieuses de 1899 et 1902 ?",
+      "options": [
+        "William Foulke",
+        "Alan Hodgkinson",
+        "Ted Burgin",
+        "Keith Edwards"
+      ],
+      "answer": 0,
+      "fact": "William « Fatty » Foulke était un gardien géant qui a brillé lors des premières victoires de United en FA Cup et a aussi joué pour l'Angleterre."
+    },
+    {
+      "theme": "Gloire en coupe",
+      "level": 2,
+      "q": "Combien de FA Cups Sheffield United a-t-il remportées ?",
+      "options": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "answer": 2,
+      "fact": "Sheffield United a remporté la FA Cup quatre fois : en 1899, 1902, 1915 et 1925. Le sacre de 1925 reste leur dernier trophée majeur."
+    },
+    {
+      "theme": "Ère moderne",
+      "level": 2,
+      "q": "Quel supporter de toujours des Blades a mené Sheffield United à la montée en 2018-19 et à une neuvième place en Premier League en 2019-20 ?",
+      "options": [
+        "Chris Wilder",
+        "Nigel Clough",
+        "Danny Wilson",
+        "Paul Heckingbottom"
+      ],
+      "answer": 0,
+      "fact": "Chris Wilder a remporté le titre de League One en 2016-17, fait monter United du Championship en 2018-19 et l'a mené à la neuvième place de Premier League en 2019-20."
+    },
+    {
+      "theme": "Ère moderne",
+      "level": 2,
+      "q": "Quel attaquant de Sheffield United a marqué 30 buts en championnat lors de la saison du titre de League One 2016-17 ?",
+      "options": [
+        "Leon Clarke",
+        "Billy Sharp",
+        "Ched Evans",
+        "James Beattie"
+      ],
+      "answer": 1,
+      "fact": "Billy Sharp, issu du centre de formation, a marqué 30 buts en championnat lors du titre de United en League One avec 100 points en 2016-17."
+    },
+    {
+      "theme": "Records et origines",
+      "level": 2,
+      "q": "Quel joueur de Sheffield United a disputé 618 matches pour le club entre 1964 et 1979 ?",
+      "options": [
+        "Joe Shaw",
+        "Tony Currie",
+        "Len Badger",
+        "Alan Woodward"
+      ],
+      "answer": 3,
+      "fact": "Alan Woodward a disputé 618 matches pour Sheffield United et marqué 183 buts depuis le milieu et l'attaque."
+    },
+    {
+      "theme": "Légendes",
+      "level": 2,
+      "q": "Quel milieu créatif a brillé pour Sheffield United dans les années 1970 avant de rejoindre Leeds United en 1976 ?",
+      "options": [
+        "Trevor Hockey",
+        "Alan Ball",
+        "Keith Edwards",
+        "Tony Currie"
+      ],
+      "answer": 3,
+      "fact": "Tony Currie a rejoint United depuis Watford en 1968 et est devenu le cœur créatif de l'équipe avant de partir à Leeds United en 1976."
+    },
+    {
+      "theme": "Parcours en coupe",
+      "level": 2,
+      "q": "Quel entraîneur a mené Sheffield United en demi-finale de la FA Cup en 2014 et en demi-finale de la League Cup en 2015 ?",
+      "options": [
+        "David Weir",
+        "Kevin Blackwell",
+        "Nigel Clough",
+        "Micky Adams"
+      ],
+      "answer": 2,
+      "fact": "Nigel Clough a pris le club en 2013 et a mené United en demi-finale de la FA Cup en 2014, perdue contre Hull City, puis en demi-finale de la League Cup en 2015."
+    },
+    {
+      "theme": "Gloire en coupe",
+      "level": 3,
+      "q": "Quel club Sheffield United a-t-il battu 4-1 à Crystal Palace en finale de la FA Cup 1899 ?",
+      "options": [
+        "Liverpool",
+        "Sunderland",
+        "Preston North End",
+        "Derby County"
+      ],
+      "answer": 3,
+      "fact": "Sheffield United a battu Derby County 4-1 à Crystal Palace en 1899 pour remporter la FA Cup pour la première fois."
+    },
+    {
+      "theme": "Gloire en coupe",
+      "level": 3,
+      "q": "Quel club Sheffield United a-t-il battu 3-0 à Old Trafford en finale de la FA Cup 1915 ?",
+      "options": [
+        "Burnley",
+        "Chelsea",
+        "West Bromwich Albion",
+        "Aston Villa"
+      ],
+      "answer": 1,
+      "fact": "United a battu Chelsea 3-0 à Old Trafford en 1915, puis a remporté la première finale de la FA Cup à Wembley en 1925 en battant Cardiff City 1-0."
+    },
+    {
+      "theme": "Records et origines",
+      "level": 3,
+      "q": "Quel attaquant de Sheffield United a marqué 201 buts en championnat, record du club, dans les années 1920 ?",
+      "options": [
+        "Billy Gillespie",
+        "Jock Dodds",
+        "Harry Johnson",
+        "Derek Dooley"
+      ],
+      "answer": 2,
+      "fact": "Harry Johnson a marqué 201 buts en championnat pour Sheffield United dans les années 1920, record du club."
+    },
+    {
+      "theme": "Stade et supporters",
+      "level": 3,
+      "q": "Bramall Lane partage son histoire sportive unique avec quel stade londonien ?",
+      "options": [
+        "Wembley Stadium",
+        "Highbury",
+        "The Oval",
+        "White Hart Lane"
+      ],
+      "answer": 2,
+      "fact": "Bramall Lane et The Oval sont les deux seuls stades à avoir accueilli un match international de l'Angleterre de football, un test de cricket et une finale de la FA Cup."
+    },
+    {
+      "theme": "Records et origines",
+      "level": 3,
+      "q": "Quel gardien a disputé 654 matches pour Sheffield United, record du club, entre 1954 et 1971 ?",
+      "options": [
+        "Joe Shaw",
+        "Bill Foulke",
+        "Michael Cooper",
+        "Alan Hodgkinson"
+      ],
+      "answer": 3,
+      "fact": "Alan Hodgkinson a disputé 654 matches pour Sheffield United toutes compétitions confondues entre 1954 et 1971."
+    },
+    {
+      "theme": "Ère moderne",
+      "level": 3,
+      "q": "Lors de quelle saison Sheffield United a-t-il terminé neuvième de Premier League pour sa première saison dans l'élite depuis 2006-07 ?",
+      "options": [
+        "2018-19",
+        "2019-20",
+        "2020-21",
+        "2022-23"
+      ],
+      "answer": 1,
+      "fact": "United a terminé neuvième de Premier League en 2019-20 avec 54 points sous Chris Wilder, sa première saison dans l'élite depuis 2006-07."
+    },
+    {
+      "theme": "Ère moderne",
+      "level": 3,
+      "q": "Qui a marqué le but de Sheffield United en finale des play-offs de Championship 2025 contre Sunderland à Wembley ?",
+      "options": [
+        "Iliman Ndiaye",
+        "Oli McBurnie",
+        "Tyrese Campbell",
+        "Billy Sharp"
+      ],
+      "answer": 2,
+      "fact": "Tyrese Campbell a donné l'avantage à United à la 25e minute, mais Sunderland a gagné 2-1 grâce à Eliezer Mayenda et Tom Watson. United avait terminé troisième avec 90 points après une pénalité de deux points."
+    },
+    {
+      "theme": "Ère moderne",
+      "level": 3,
+      "q": "Qui est revenu comme entraîneur de Sheffield United en septembre 2025 après le limogeage de Ruben Selles ?",
+      "options": [
+        "Paul Heckingbottom",
+        "Chris Wilder",
+        "Slavisa Jokanovic",
+        "David Weir"
+      ],
+      "answer": 1,
+      "fact": "Chris Wilder est revenu pour un second passage le 15 septembre 2025 après cinq défaites de Ruben Selles en championnat. United a terminé 13e du Championship en 2025-26 avec 60 points."
+    },
+    {
+      "theme": "Identité du club",
+      "level": 1,
+      "q": "Dans quel comté anglais Sheffield United est-il basé ?",
+      "options": [
+        "South Yorkshire",
+        "West Yorkshire",
+        "Derbyshire",
+        "Nottinghamshire"
+      ],
+      "answer": 0,
+      "fact": "Sheffield se trouve dans le South Yorkshire. Bramall Lane est le domicile de Sheffield United depuis 1889."
+    },
+    {
+      "theme": "Gloire en coupe",
+      "level": 1,
+      "q": "Quel club Sheffield United a-t-il battu en finale de la FA Cup 1925 ?",
+      "options": [
+        "Chelsea",
+        "Burnley",
+        "Aston Villa",
+        "Cardiff City"
+      ],
+      "answer": 3,
+      "fact": "Sheffield United a battu Cardiff City 1-0 en 1925 lors de la première finale de la FA Cup à Wembley. C'est le dernier trophée majeur d'United."
+    },
+    {
+      "theme": "Ère moderne",
+      "level": 1,
+      "q": "Quel titre de champion Sheffield United a-t-il remporté en 2016-17 ?",
+      "options": [
+        "League Two",
+        "National League",
+        "League One",
+        "Championship"
+      ],
+      "answer": 2,
+      "fact": "Le Sheffield United de Chris Wilder a remporté le titre de League One 2016-17 avec 100 points. C'était la première montée du club depuis 2011."
+    },
+    {
+      "theme": "Palmarès et origines",
+      "level": 1,
+      "q": "En quelle année Sheffield United a-t-il remporté son dernier trophée majeur ?",
+      "options": [
+        "1936",
+        "1925",
+        "1898",
+        "1902"
+      ],
+      "answer": 1,
+      "fact": "United a remporté la FA Cup en 1925. Ses autres titres majeurs sont le championnat 1897-98 et les FA Cups 1899, 1902 et 1915."
+    },
+    {
+      "theme": "Stade et supporters",
+      "level": 1,
+      "q": "Quelle est la capacité approximative de Bramall Lane ?",
+      "options": [
+        "Environ 32 000",
+        "Environ 42 000",
+        "Environ 22 000",
+        "Environ 52 000"
+      ],
+      "answer": 0,
+      "fact": "Bramall Lane accueille environ 32 000 supporters. Le stade a été agrandi plusieurs fois, dont la construction de la tribune Kop en 2006."
+    },
+    {
+      "theme": "Stade et supporters",
+      "level": 1,
+      "q": "Quel est le nom de la mascotte de Sheffield United ?",
+      "options": [
+        "Harry the Hornet",
+        "Deepdale Duck",
+        "Captain Canary",
+        "Captain Blade"
+      ],
+      "answer": 3,
+      "fact": "Captain Blade est la mascotte de Sheffield United, vêtue de rayures rouges et blanches. Le personnage apparaît lors des matches à domicile à Bramall Lane."
+    },
+    {
+      "theme": "Ère moderne",
+      "level": 1,
+      "q": "Dans quelle division Sheffield United a-t-il joué en 2019-20 ?",
+      "options": [
+        "League One",
+        "League Two",
+        "Premier League",
+        "Championship"
+      ],
+      "answer": 2,
+      "fact": "Sheffield United a passé la saison 2019-20 en Premier League après avoir terminé deuxième du Championship en 2018-19."
+    },
+    {
+      "theme": "Légendes",
+      "level": 2,
+      "q": "Quel attaquant de Sheffield United a marqué le tout premier but de l'histoire de la Premier League en août 1992 ?",
+      "options": [
+        "Tony Cottee",
+        "Brian Deane",
+        "Alan Shearer",
+        "Teddy Sheringham"
+      ],
+      "answer": 1,
+      "fact": "Brian Deane a marqué pour United contre Manchester United à Bramall Lane le 15 août 1992, le premier but de la nouvelle Premier League."
+    },
+    {
+      "theme": "Ère moderne",
+      "level": 2,
+      "q": "Quel gardien prêté par Manchester United a gardé 13 fois sa cage inviolée pour Sheffield United en 2019-20 ?",
+      "options": [
+        "Dean Henderson",
+        "Aaron Ramsdale",
+        "Jordan Pickford",
+        "Simon Moore"
+      ],
+      "answer": 0,
+      "fact": "Dean Henderson a gardé 13 fois sa cage inviolée en Premier League en 2019-20 alors qu'United terminait neuvième. Il a été élu joueur de l'année du club."
+    },
+    {
+      "theme": "Parcours en coupe",
+      "level": 2,
+      "q": "Quel entraîneur a mené Sheffield United en demi-finale de la FA Cup et de la League Cup en 2003 ?",
+      "options": [
+        "Chris Wilder",
+        "Bryan Robson",
+        "Micky Adams",
+        "Neil Warnock"
+      ],
+      "answer": 3,
+      "fact": "Neil Warnock a entraîné United de 1999 à 2007. Son équipe a atteint les deux demi-finales de coupe lors de la saison 2002-03."
+    },
+    {
+      "theme": "Légendes",
+      "level": 2,
+      "q": "Quel produit du centre de formation de Sheffield United a rejoint Everton en 2007 ?",
+      "options": [
+        "Harry Maguire",
+        "Matthew Lowton",
+        "Phil Jagielka",
+        "Kyle Walker"
+      ],
+      "answer": 2,
+      "fact": "Phil Jagielka est issu du centre de formation d'United et a joué plus de 250 matches. Il a signé à Everton en juillet 2007."
+    },
+    {
+      "theme": "Légendes",
+      "level": 2,
+      "q": "Quel défenseur a rejoint Tottenham Hotspur depuis Sheffield United en 2009 ?",
+      "options": [
+        "David Brooks",
+        "Kyle Walker",
+        "Phil Jagielka",
+        "Harry Maguire"
+      ],
+      "answer": 1,
+      "fact": "Kyle Walker, produit du centre de formation d'United, a rejoint Tottenham en 2009. Il est ensuite devenu l'un des meilleurs latéraux droits d'Angleterre."
+    },
+    {
+      "theme": "Légendes",
+      "level": 2,
+      "q": "Quel produit du centre de formation de Sheffield United est devenu plus tard capitaine de Manchester United ?",
+      "options": [
+        "Harry Maguire",
+        "Kyle Walker",
+        "Dominic Calvert-Lewin",
+        "David Brooks"
+      ],
+      "answer": 0,
+      "fact": "Harry Maguire est issu du centre de formation d'United et a rejoint Hull City en 2014. Il a ensuite joué à Leicester City puis à Manchester United, où il est devenu capitaine."
+    },
+    {
+      "theme": "Légendes",
+      "level": 2,
+      "q": "Quel produit du centre de formation de Sheffield United a rejoint Bournemouth en 2018 ?",
+      "options": [
+        "Harry Maguire",
+        "Kyle Walker",
+        "Aaron Ramsdale",
+        "David Brooks"
+      ],
+      "answer": 3,
+      "fact": "L'ailier gallois David Brooks a rejoint Bournemouth depuis Sheffield United en juillet 2018. Il s'était imposé à Bramall Lane en 2016-17."
+    },
+    {
+      "theme": "Ère moderne",
+      "level": 2,
+      "q": "Quel gardien a rejoint Arsenal depuis Sheffield United en 2021 ?",
+      "options": [
+        "Jordan Pickford",
+        "Wes Foderingham",
+        "Aaron Ramsdale",
+        "Dean Henderson"
+      ],
+      "answer": 2,
+      "fact": "Aaron Ramsdale a signé à Arsenal en août 2021 après une saison à Bramall Lane. Il avait rejoint United depuis Bournemouth en 2020."
+    },
+    {
+      "theme": "Ère moderne",
+      "level": 2,
+      "q": "De quel club Sheffield United a-t-il recruté l'attaquant Oli McBurnie en 2019 ?",
+      "options": [
+        "Stoke City",
+        "Swansea City",
+        "Hull City",
+        "Leeds United"
+      ],
+      "answer": 1,
+      "fact": "Oli McBurnie a rejoint United depuis Swansea City en août 2019 pour 20 millions de livres selon les médias, record du club à l'époque."
+    },
+    {
+      "theme": "Ère moderne",
+      "level": 2,
+      "q": "De quel club Sheffield United a-t-il recruté le milieu Sander Berge en janvier 2020 ?",
+      "options": [
+        "Genk",
+        "Molde",
+        "Rosenborg",
+        "Club Brugge"
+      ],
+      "answer": 0,
+      "fact": "L'international norvégien Sander Berge a rejoint United depuis Genk en janvier 2020 pour un montant record du club selon les médias."
+    },
+    {
+      "theme": "Légendes",
+      "level": 2,
+      "q": "De quel club Sheffield United a-t-il recruté le milieu John Fleck en 2016 ?",
+      "options": [
+        "Rangers",
+        "St Mirren",
+        "Huddersfield Town",
+        "Coventry City"
+      ],
+      "answer": 3,
+      "fact": "John Fleck a rejoint United depuis Coventry City en 2016. Il a joué plus de 200 matches et obtenu trois montées avec le club."
+    },
+    {
+      "theme": "Histoire du club",
+      "level": 2,
+      "q": "Quel club a battu Sheffield United en finale des play-offs de Division One 1997 ?",
+      "options": [
+        "Watford",
+        "Ipswich Town",
+        "Crystal Palace",
+        "Middlesbrough"
+      ],
+      "answer": 2,
+      "fact": "Crystal Palace a gagné 1-0 à Wembley en finale des play-offs de First Division 1997. David Hopkin a marqué le seul but à la dernière minute."
+    },
+    {
+      "theme": "Ère moderne",
+      "level": 3,
+      "q": "Quel club a battu Sheffield United 2-1 à Bramall Lane lors de la dernière journée de la saison 2006-07, les envoyant en descente ?",
+      "options": [
+        "Watford",
+        "Wigan Athletic",
+        "West Ham United",
+        "Charlton Athletic"
+      ],
+      "answer": 1,
+      "fact": "Wigan a gagné 2-1 à Bramall Lane le 13 mai 2007 pour se maintenir en Premier League. Sheffield United descendait à la différence de buts."
+    },
+    {
+      "theme": "Gloire en coupe",
+      "level": 3,
+      "q": "Quel club Sheffield United a-t-il battu lors du match à rejouer pour remporter la finale de la FA Cup 1902 ?",
+      "options": [
+        "Southampton",
+        "Derby County",
+        "Liverpool",
+        "Sheffield Wednesday"
+      ],
+      "answer": 0,
+      "fact": "La finale 1902 contre Southampton s'est terminée 1-1 à Crystal Palace. United a gagné le match à rejouer 2-1 au même endroit."
+    },
+    {
+      "theme": "Ère moderne",
+      "level": 3,
+      "q": "À quel club Sheffield United a-t-il vendu l'attaquant Iliman Ndiaye en 2023 ?",
+      "options": [
+        "Lyon",
+        "Monaco",
+        "Lille",
+        "Marseille"
+      ],
+      "answer": 3,
+      "fact": "Iliman Ndiaye a rejoint Marseille en août 2023 après avoir brillé pour United lors de la saison de la montée. Le montant était un record de vente pour le club."
+    },
+    {
+      "theme": "Histoire du club",
+      "level": 3,
+      "q": "Quel entraîneur a mené Sheffield United à la montée depuis la Division Two en 1989-90 ?",
+      "options": [
+        "Ian Porterfield",
+        "Billy McEwan",
+        "Dave Bassett",
+        "Neil Warnock"
+      ],
+      "answer": 2,
+      "fact": "Dave Bassett a été l'entraîneur d'United de 1988 à 1995. Son équipe est montée en First Division en 1989-90."
+    },
+    {
+      "theme": "Histoire du club",
+      "level": 3,
+      "q": "Quel entraîneur était en poste lorsque Sheffield United a perdu la finale des play-offs de League One 2012 aux tirs au but contre Huddersfield Town ?",
+      "options": [
+        "Micky Adams",
+        "Danny Wilson",
+        "Nigel Clough",
+        "Chris Wilder"
+      ],
+      "answer": 1,
+      "fact": "Le United de Danny Wilson a fait 0-0 avec Huddersfield à Wembley et perdu la séance de tirs au but. United est resté en League One jusqu'au titre de Chris Wilder en 2016-17."
+    },
+    {
+      "theme": "Légendes",
+      "level": 3,
+      "q": "Quel club Billy Sharp a-t-il rejoint après la fin de son troisième passage à Sheffield United en 2023 ?",
+      "options": [
+        "LA Galaxy",
+        "Derby County",
+        "Hull City",
+        "Notts County"
+      ],
+      "answer": 0,
+      "fact": "Billy Sharp a quitté Bramall Lane en 2023 en tant que meilleur buteur du club de l'après-guerre. Il a rejoint le club de Major League Soccer LA Galaxy."
+    },
+    {
+      "theme": "Légendes",
+      "level": 3,
+      "q": "Quel demi-centre de Sheffield United des années 1900 a été capitaine du club et de l'Angleterre ?",
+      "options": [
+        "William Foulke",
+        "Joe Shaw",
+        "Alan Woodward",
+        "Ernest Needham"
+      ],
+      "answer": 3,
+      "fact": "Ernest Needham était le capitaine de Sheffield United lors des années de victoire en FA Cup. Il a aussi été capitaine de l'Angleterre et a travaillé ensuite comme secrétaire du club."
+    },
+    {
+      "theme": "Ère moderne",
+      "level": 3,
+      "q": "De quel club Sheffield United a-t-il recruté l'attaquant Lys Mousset en 2019 ?",
+      "options": [
+        "Aston Villa",
+        "Fulham",
+        "Bournemouth",
+        "Le Havre"
+      ],
+      "answer": 2,
+      "fact": "Lys Mousset a rejoint United depuis Bournemouth en juillet 2019. L'attaquant français a marqué pour ses débuts à domicile contre Crystal Palace."
+    },
+    {
+      "theme": "Ère moderne",
+      "level": 3,
+      "q": "De quel club Sheffield United a-t-il recruté l'attaquant David McGoldrick en 2018 ?",
+      "options": [
+        "Coventry City",
+        "Ipswich Town",
+        "Nottingham Forest",
+        "Leeds United"
+      ],
+      "answer": 1,
+      "fact": "David McGoldrick a rejoint United depuis Ipswich Town en 2018. Il a marqué 15 buts lors de la saison de la montée en Championship 2018-19."
+    },
+    {
+      "theme": "Légendes",
+      "level": 3,
+      "q": "Quel attaquant de Sheffield United a marqué 169 buts pour le club entre 1975 et 1988 ?",
+      "options": [
+        "Keith Edwards",
+        "Tony Currie",
+        "Alan Woodward",
+        "Billy Sharp"
+      ],
+      "answer": 0,
+      "fact": "Keith Edwards a marqué 169 buts en deux passages à Bramall Lane. Il est l'un des meilleurs buteurs de l'histoire du club."
+    }
+  ]
+}

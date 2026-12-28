@@ -1,0 +1,694 @@
+{
+  "id": "watford",
+  "questions": [
+    {
+      "theme": "Identité du club",
+      "level": 1,
+      "q": "Quel stade est le terrain de Watford ?",
+      "options": [
+        "Vicarage Road",
+        "The Valley",
+        "Loftus Road",
+        "Selhurst Park"
+      ],
+      "answer": 0,
+      "fact": "Watford joue à Vicarage Road depuis 1922, et le stade a été progressivement reconstruit en un stade moderne entièrement assis."
+    },
+    {
+      "theme": "Identité du club",
+      "level": 1,
+      "q": "Quel est le surnom de Watford ?",
+      "options": [
+        "Bees",
+        "Hornets",
+        "Canaries",
+        "Robins"
+      ],
+      "answer": 1,
+      "fact": "Watford est connu sous le nom des Hornets, un surnom qui se reflète dans les couleurs jaune et noir du club et dans sa mascotte frelon."
+    },
+    {
+      "theme": "Identité du club",
+      "level": 1,
+      "q": "Quelles couleurs Watford porte-t-il traditionnellement à domicile ?",
+      "options": [
+        "Rouge et blanc",
+        "Bleu et blanc",
+        "Jaune et noir",
+        "Bordeaux et bleu"
+      ],
+      "answer": 2,
+      "fact": "Le maillot jaune et le short noir, devenus emblématiques de Watford, sont les couleurs à domicile du club depuis une grande partie de son histoire."
+    },
+    {
+      "theme": "Identité du club",
+      "level": 1,
+      "q": "Quel chanteur célèbre a été président de Watford à partir de 1976 et en est le président d'honneur à vie ?",
+      "options": [
+        "Elton John",
+        "Rod Stewart",
+        "Sting",
+        "David Bowie"
+      ],
+      "answer": 0,
+      "fact": "Elton John est devenu président de Watford en 1976, et la tribune Sir Elton John de Vicarage Road a été nommée en son honneur en 2014."
+    },
+    {
+      "theme": "Gloire en coupe",
+      "level": 1,
+      "q": "Dans quelle compétition Watford a-t-il atteint la finale en 1984 et en 2019 ?",
+      "options": [
+        "League Cup",
+        "FA Cup",
+        "UEFA Cup",
+        "FA Trophy"
+      ],
+      "answer": 1,
+      "fact": "Watford a perdu la finale de la FA Cup 1984 2-0 contre Everton et la finale 2019 6-0 contre Manchester City."
+    },
+    {
+      "theme": "Stade et supporters",
+      "level": 1,
+      "q": "Dans quel comté se trouve Watford ?",
+      "options": [
+        "Essex",
+        "Kent",
+        "Surrey",
+        "Hertfordshire"
+      ],
+      "answer": 3,
+      "fact": "Watford se situe dans le Hertfordshire, juste au nord-ouest de Londres, et le nom de la ville figure dans le Domesday Book."
+    },
+    {
+      "theme": "Légendes",
+      "level": 1,
+      "q": "Quel entraîneur a mené Watford de la Fourth Division à la First Division entre 1977 et 1987 ?",
+      "options": [
+        "Aidy Boothroyd",
+        "Graham Taylor",
+        "Malky Mackay",
+        "Sean Dyche"
+      ],
+      "answer": 1,
+      "fact": "Graham Taylor a entraîné Watford de 1977 à 1987, avec trois promotions et une deuxième place en First Division en 1982-83."
+    },
+    {
+      "theme": "Stade et supporters",
+      "level": 1,
+      "q": "Comment s'appelle la mascotte de Watford ?",
+      "options": [
+        "Harry the Hornet",
+        "Billy the Bee",
+        "Chirpy the Canary",
+        "Fred the Red"
+      ],
+      "answer": 0,
+      "fact": "Harry the Hornet est la mascotte de Watford et apparaît à Vicarage Road les jours de match."
+    },
+    {
+      "theme": "Records et origines",
+      "level": 2,
+      "q": "Qui détient le record de matchs joués pour Watford, avec 503 rencontres entre 1976 et 1992 ?",
+      "options": [
+        "John Barnes",
+        "Luther Blissett",
+        "Troy Deeney",
+        "Nigel Callaghan"
+      ],
+      "answer": 1,
+      "fact": "Luther Blissett a joué 503 matchs et marqué 186 buts pour Watford, ce qui en fait le recordman de matchs et le meilleur buteur du club."
+    },
+    {
+      "theme": "Records et origines",
+      "level": 2,
+      "q": "Qui détient le record de buts en championnat de Watford sur une saison, avec 42 buts en 1959-60 ?",
+      "options": [
+        "Luther Blissett",
+        "Mo Johnston",
+        "Troy Deeney",
+        "Cliff Holton"
+      ],
+      "answer": 3,
+      "fact": "Cliff Holton a marqué 42 buts en championnat lors de la saison 1959-60, un record du club toujours d'actualité."
+    },
+    {
+      "theme": "Gloire en coupe",
+      "level": 2,
+      "q": "Quel club Watford a-t-il battu 3-2 après prolongation en demi-finale de la FA Cup 2019 ?",
+      "options": [
+        "Everton",
+        "Leicester City",
+        "Wolverhampton Wanderers",
+        "Brighton & Hove Albion"
+      ],
+      "answer": 2,
+      "fact": "Gerard Deulofeu a marqué deux fois et Troy Deeney a ajouté un penalty tardif lors de la victoire 3-2 de Watford contre Wolves à Wembley, qui a envoyé le club en finale de FA Cup pour la première fois depuis 1984."
+    },
+    {
+      "theme": "Époque moderne",
+      "level": 2,
+      "q": "Quel entraîneur a mené Watford à la remontée en Premier League en 2020-21 ?",
+      "options": [
+        "Nigel Pearson",
+        "Vladimir Ivić",
+        "Quique Sánchez Flores",
+        "Xisco Muñoz"
+      ],
+      "answer": 3,
+      "fact": "Xisco Muñoz a pris les rênes en décembre 2020 et a mené Watford à la deuxième place du Championship, pour un retour immédiat en Premier League."
+    },
+    {
+      "theme": "Gloire en coupe",
+      "level": 2,
+      "q": "Quel club a battu Watford 6-0 en finale de la FA Cup 2019 ?",
+      "options": [
+        "Liverpool",
+        "Chelsea",
+        "Manchester City",
+        "Arsenal"
+      ],
+      "answer": 2,
+      "fact": "Manchester City a remporté la finale 2019 6-0 à Wembley, avec des buts de Gabriel Jesus, Kevin De Bruyne, David Silva, Sergio Agüero et Raheem Sterling."
+    },
+    {
+      "theme": "Époque moderne",
+      "level": 2,
+      "q": "Quel capitaine de Watford a marqué à la 97e minute contre Leicester City en demi-finale des barrages de Championship 2013 ?",
+      "options": [
+        "Almen Abdi",
+        "Matej Vydra",
+        "John Eustace",
+        "Troy Deeney"
+      ],
+      "answer": 3,
+      "fact": "Le but spectaculaire et tardif de Troy Deeney a envoyé Watford en finale des barrages de Championship 2013, où le club a perdu 1-0 contre Crystal Palace."
+    },
+    {
+      "theme": "Légendes",
+      "level": 2,
+      "q": "Quel ailier de Watford s'est imposé en équipe première sous Graham Taylor au début des années 1980 puis a rejoint Liverpool ?",
+      "options": [
+        "Ashley Young",
+        "John Barnes",
+        "Nigel Callaghan",
+        "Richard Johnson"
+      ],
+      "answer": 1,
+      "fact": "John Barnes est passé par Watford sous Graham Taylor avant de rejoindre Liverpool en 1987 et de devenir international anglais."
+    },
+    {
+      "theme": "Époque moderne",
+      "level": 2,
+      "q": "Quel club Watford a-t-il battu 3-0 en finale des barrages de Championship 2006 ?",
+      "options": [
+        "Sheffield United",
+        "Crystal Palace",
+        "Leeds United",
+        "Preston North End"
+      ],
+      "answer": 2,
+      "fact": "Le Watford d'Aidy Boothroyd a battu Leeds United 3-0 au Millennium Stadium pour monter en Premier League."
+    },
+    {
+      "theme": "Gloire en coupe",
+      "level": 3,
+      "q": "Watford a atteint sa première finale de FA Cup en 1984 en battant quel club 1-0 en demi-finale à Villa Park ?",
+      "options": [
+        "Plymouth Argyle",
+        "Southampton",
+        "Birmingham City",
+        "Nottingham Forest"
+      ],
+      "answer": 0,
+      "fact": "Watford a battu Plymouth Argyle 1-0 à Villa Park en demi-finale 1984 avant de perdre 2-0 contre Everton à Wembley."
+    },
+    {
+      "theme": "Gloire en coupe et Europe",
+      "level": 3,
+      "q": "Lors de la Coupe UEFA 1983-84, Watford a atteint le troisième tour après avoir battu Kaiserslautern et quel club bulgare à l'extérieur ?",
+      "options": [
+        "CSKA Sofia",
+        "Slavia Sofia",
+        "Levski Sofia",
+        "Ludogorets Razgrad"
+      ],
+      "answer": 2,
+      "fact": "Watford a battu Kaiserslautern et gagné à l'extérieur contre Levski Spartak Sofia pour atteindre le troisième tour de la Coupe UEFA 1983-84, sa seule grande campagne européenne."
+    },
+    {
+      "theme": "Époque moderne",
+      "level": 3,
+      "q": "Quel club Watford a-t-il battu 2-0 en finale des barrages de First Division 1999 à Wembley ?",
+      "options": [
+        "Birmingham City",
+        "Ipswich Town",
+        "Crystal Palace",
+        "Bolton Wanderers"
+      ],
+      "answer": 3,
+      "fact": "Le Watford de Graham Taylor a battu Bolton Wanderers 2-0 à Wembley en 1999 pour atteindre la Premier League pour la première fois."
+    },
+    {
+      "theme": "Gloire en coupe",
+      "level": 3,
+      "q": "Quel entraîneur a mené Watford en finale de la FA Cup 2019 ?",
+      "options": [
+        "Quique Sánchez Flores",
+        "Walter Mazzarri",
+        "Javi Gracia",
+        "Marco Silva"
+      ],
+      "answer": 2,
+      "fact": "Javi Gracia a pris les rênes en janvier 2018 et a mené Watford en finale de la FA Cup 2019, où le club a perdu 6-0 contre Manchester City."
+    },
+    {
+      "theme": "Records et origines",
+      "level": 3,
+      "q": "Lors de quelle saison Watford a-t-il terminé deuxième de First Division, son meilleur classement en championnat ?",
+      "options": [
+        "1982-83",
+        "1980-81",
+        "1981-82",
+        "1983-84"
+      ],
+      "answer": 0,
+      "fact": "Watford a terminé deuxième derrière Liverpool en 1982-83, et cela reste le meilleur classement de l'histoire du club."
+    },
+    {
+      "theme": "Époque moderne",
+      "level": 3,
+      "q": "De quel club Watford a-t-il recruté Troy Deeney en 2010 ?",
+      "options": [
+        "Cheltenham Town",
+        "Walsall",
+        "Northampton Town",
+        "Swindon Town"
+      ],
+      "answer": 1,
+      "fact": "Troy Deeney a rejoint Watford en provenance de Walsall en 2010 et est ensuite devenu capitaine du club et l'un des principaux buteurs modernes des Hornets."
+    },
+    {
+      "theme": "Records et origines",
+      "level": 3,
+      "q": "Quel joueur de Watford a marqué six buts en un seul match contre Wycombe Wanderers en septembre 1903 ?",
+      "options": [
+        "Harry Barton",
+        "Cliff Holton",
+        "Tommy Mooney",
+        "Heiðar Helguson"
+      ],
+      "answer": 0,
+      "fact": "Harry Barton a marqué six buts contre Wycombe Wanderers en septembre 1903, un record du club pour un seul match au niveau professionnel."
+    },
+    {
+      "theme": "Époque moderne",
+      "level": 3,
+      "q": "Quel entraîneur a mené Watford à la promotion depuis le Championship en 2014-15 ?",
+      "options": [
+        "Quique Sánchez Flores",
+        "Beppe Sannino",
+        "Oscar García",
+        "Slaviša Jokanović"
+      ],
+      "answer": 3,
+      "fact": "Slaviša Jokanović a pris les rênes en octobre 2014 et a mené Watford à la deuxième place du Championship et à la promotion en Premier League."
+    },
+    {
+      "theme": "Rivalités",
+      "level": 1,
+      "q": "Quel club est le principal rival local de Watford ?",
+      "options": [
+        "Wycombe Wanderers",
+        "Luton Town",
+        "Stevenage",
+        "Barnet"
+      ],
+      "answer": 1,
+      "fact": "Watford et Luton Town partagent l'une des plus anciennes rivalités locales du football anglais."
+    },
+    {
+      "theme": "Légendes",
+      "level": 1,
+      "q": "Quel attaquant de Watford détient le record de buts du club, avec 186 ?",
+      "options": [
+        "John Barnes",
+        "Cliff Holton",
+        "Luther Blissett",
+        "Troy Deeney"
+      ],
+      "answer": 2,
+      "fact": "Luther Blissett a marqué 186 buts pour Watford entre 1976 et 1992, dont 148 en championnat."
+    },
+    {
+      "theme": "Stade et supporters",
+      "level": 1,
+      "q": "Quelle tribune de Vicarage Road porte le nom du président le plus célèbre du club ?",
+      "options": [
+        "Graham Taylor Stand",
+        "Luther Blissett Stand",
+        "Hornets End",
+        "Sir Elton John Stand"
+      ],
+      "answer": 3,
+      "fact": "La tribune Sir Elton John de Vicarage Road a été nommée en 2014 en hommage à l'ancien président du club."
+    },
+    {
+      "theme": "Gloire en coupe",
+      "level": 1,
+      "q": "En quelle année Watford a-t-il atteint la demi-finale de la FA Cup pour la première fois ?",
+      "options": [
+        "1970",
+        "1954",
+        "1984",
+        "2003"
+      ],
+      "answer": 0,
+      "fact": "Le Watford de Ken Furphy a atteint la demi-finale de la FA Cup pour la première fois en 1970."
+    },
+    {
+      "theme": "Époque moderne",
+      "level": 1,
+      "q": "Quel entraîneur italien a pris les rênes de Watford en 2001 après la retraite de Graham Taylor ?",
+      "options": [
+        "Fabio Capello",
+        "Gianluca Vialli",
+        "Claudio Ranieri",
+        "Gianfranco Zola"
+      ],
+      "answer": 1,
+      "fact": "Gianluca Vialli a entraîné Watford de 2001 à 2002 après la retraite de Graham Taylor."
+    },
+    {
+      "theme": "Époque moderne",
+      "level": 1,
+      "q": "Quel ancien sélectionneur de l'Angleterre a pris les rênes de Watford en février 2022 ?",
+      "options": [
+        "Sam Allardyce",
+        "Steve McClaren",
+        "Roy Hodgson",
+        "Claudio Ranieri"
+      ],
+      "answer": 2,
+      "fact": "Roy Hodgson a entraîné Watford de février 2022 à la fin de la saison, marquée par la relégation du club."
+    },
+    {
+      "theme": "Identité du club",
+      "level": 1,
+      "q": "Watford a été créé à l'origine en 1881 sous quel nom ?",
+      "options": [
+        "Watford Athletic",
+        "West Herts",
+        "Watford United",
+        "Watford Rovers"
+      ],
+      "answer": 3,
+      "fact": "Watford a été créé sous le nom de Watford Rovers en 1881."
+    },
+    {
+      "theme": "Origines",
+      "level": 2,
+      "q": "En quelle année Watford a-t-il rejoint la Football League ?",
+      "options": [
+        "1920",
+        "1888",
+        "1900",
+        "1950"
+      ],
+      "answer": 0,
+      "fact": "Watford a rejoint la Football League en 1920 en tant que membre de la nouvelle Third Division."
+    },
+    {
+      "theme": "Origines",
+      "level": 2,
+      "q": "Quel ancien international anglais a été le premier entraîneur de Watford, nommé en 1903 ?",
+      "options": [
+        "Bill McGarry",
+        "John Goodall",
+        "Harry Kent",
+        "Ron Burgess"
+      ],
+      "answer": 1,
+      "fact": "John Goodall est devenu le premier entraîneur de Watford en 1903 et l'a mené à la promotion depuis la Southern League Second Division."
+    },
+    {
+      "theme": "Records et origines",
+      "level": 2,
+      "q": "Watford a remporté le titre de Southern League lors de quelle saison ?",
+      "options": [
+        "1905-06",
+        "1919-20",
+        "1914-15",
+        "1899-1900"
+      ],
+      "answer": 2,
+      "fact": "Watford a remporté la Southern League en 1914-15 sous Harry Kent."
+    },
+    {
+      "theme": "Époque moderne",
+      "level": 2,
+      "q": "Quel ancien joueur de Tottenham a mené Watford à la promotion depuis la Fourth Division en 1959-60 ?",
+      "options": [
+        "Bill McGarry",
+        "Ken Furphy",
+        "Graham Taylor",
+        "Ron Burgess"
+      ],
+      "answer": 3,
+      "fact": "Ron Burgess, ancien joueur de Tottenham, a mené Watford à la promotion depuis la Fourth Division en 1959-60."
+    },
+    {
+      "theme": "Époque moderne",
+      "level": 2,
+      "q": "Quel entraîneur a mené Watford au titre de Third Division en 1969 et à sa première demi-finale de FA Cup en 1970 ?",
+      "options": [
+        "Ken Furphy",
+        "Bill McGarry",
+        "Ron Burgess",
+        "George Kirby"
+      ],
+      "answer": 0,
+      "fact": "Le Watford de Ken Furphy a remporté la Third Division en 1969 et atteint la demi-finale de la FA Cup en 1970."
+    },
+    {
+      "theme": "Époque moderne",
+      "level": 2,
+      "q": "Lors de quelle saison Graham Taylor a-t-il remporté son premier titre de Fourth Division avec Watford ?",
+      "options": [
+        "1982-83",
+        "1977-78",
+        "1978-79",
+        "1981-82"
+      ],
+      "answer": 1,
+      "fact": "La première saison de Graham Taylor à Watford, 1977-78, s'est terminée par le titre de Fourth Division."
+    },
+    {
+      "theme": "Époque moderne",
+      "level": 2,
+      "q": "Lors de quelle saison Graham Taylor a-t-il mené Watford au titre de Second Division ?",
+      "options": [
+        "1998-99",
+        "2000-01",
+        "1997-98",
+        "1995-96"
+      ],
+      "answer": 2,
+      "fact": "Taylor est revenu en 1997 et a remporté le titre de Second Division en 1997-98, puis la promotion par les barrages en 1999."
+    },
+    {
+      "theme": "Époque moderne",
+      "level": 2,
+      "q": "Quel entraîneur a été licencié en juillet 2012 et remplacé par Gianfranco Zola ?",
+      "options": [
+        "Malky Mackay",
+        "Brendan Rodgers",
+        "Aidy Boothroyd",
+        "Sean Dyche"
+      ],
+      "answer": 3,
+      "fact": "Sean Dyche a été licencié en juillet 2012 et remplacé par Gianfranco Zola après la reprise de Watford par la famille Pozzo."
+    },
+    {
+      "theme": "Gloire en coupe",
+      "level": 2,
+      "q": "Quel club de Premier League Watford a-t-il battu en quart de finale de la FA Cup 2016 avant de perdre contre Crystal Palace en demi-finale ?",
+      "options": [
+        "Arsenal",
+        "West Ham United",
+        "Everton",
+        "Liverpool"
+      ],
+      "answer": 0,
+      "fact": "Watford a battu Arsenal 2-1 à l'Emirates en quart de finale 2016, puis a perdu 2-1 contre Crystal Palace à Wembley."
+    },
+    {
+      "theme": "Époque moderne",
+      "level": 2,
+      "q": "Quel club a battu Watford 6-1 sur l'ensemble des deux matchs en demi-finale des barrages de Championship 2008 ?",
+      "options": [
+        "Ipswich Town",
+        "Hull City",
+        "Bristol City",
+        "Crystal Palace"
+      ],
+      "answer": 1,
+      "fact": "Hull City a battu Watford 6-1 sur les deux matchs en demi-finale des barrages de Championship 2008."
+    },
+    {
+      "theme": "Records et origines",
+      "level": 2,
+      "q": "À quel club Watford a-t-il vendu Ashley Young pour 9,65 millions de livres, un record du club, en janvier 2007 ?",
+      "options": [
+        "Tottenham Hotspur",
+        "Everton",
+        "Aston Villa",
+        "Manchester United"
+      ],
+      "answer": 2,
+      "fact": "Ashley Young a rejoint Aston Villa en provenance de Watford en janvier 2007 pour 9,65 millions de livres, un record du club."
+    },
+    {
+      "theme": "Époque moderne",
+      "level": 2,
+      "q": "Quel ancien milieu de terrain de Watford est devenu entraîneur du club en 2024 ?",
+      "options": [
+        "Troy Deeney",
+        "Ben Foster",
+        "Heurelho Gomes",
+        "Tom Cleverley"
+      ],
+      "answer": 3,
+      "fact": "Tom Cleverley, qui a joué pour Watford de 2015 à 2017, est revenu comme entraîneur en 2024."
+    },
+    {
+      "theme": "Records et origines",
+      "level": 3,
+      "q": "La plus large victoire de Watford en championnat est un 8-0, obtenu pour la première fois contre quel club en Third Division South ?",
+      "options": [
+        "Newport County",
+        "Torquay United",
+        "Swindon Town",
+        "Burnley"
+      ],
+      "answer": 0,
+      "fact": "Watford a battu Newport County 8-0 en Third Division South, la première de ses trois victoires 8-0 en championnat."
+    },
+    {
+      "theme": "Records et origines",
+      "level": 3,
+      "q": "Watford a remporté un match de championnat record 7-4 contre Burnley en quelle année ?",
+      "options": [
+        "2013",
+        "2003",
+        "1998",
+        "2006"
+      ],
+      "answer": 1,
+      "fact": "Watford a battu Burnley 7-4 lors d'un match de Division One en 2003, l'une des trois victoires 7-4 de l'histoire du club en championnat."
+    },
+    {
+      "theme": "Gloire en coupe",
+      "level": 3,
+      "q": "Quel club a battu Watford 2-1 en demi-finale de la FA Cup 2003 ?",
+      "options": [
+        "Aston Villa",
+        "Chelsea",
+        "Southampton",
+        "Arsenal"
+      ],
+      "answer": 2,
+      "fact": "Le Watford de Ray Lewington a perdu 2-1 contre Southampton en demi-finale de la FA Cup 2003."
+    },
+    {
+      "theme": "Gloire en coupe",
+      "level": 3,
+      "q": "Quel club a battu Watford 4-1 en demi-finale de la FA Cup 2007 ?",
+      "options": [
+        "Chelsea",
+        "Liverpool",
+        "Blackburn Rovers",
+        "Manchester United"
+      ],
+      "answer": 3,
+      "fact": "Manchester United a battu Watford 4-1 en demi-finale de la FA Cup 2007."
+    },
+    {
+      "theme": "Époque moderne",
+      "level": 3,
+      "q": "Quel ailier de Watford a marqué deux fois lors de la victoire 3-0 contre Liverpool en février 2020 ?",
+      "options": [
+        "Ismaïla Sarr",
+        "Gerard Deulofeu",
+        "Roberto Pereyra",
+        "Troy Deeney"
+      ],
+      "answer": 0,
+      "fact": "Ismaïla Sarr a marqué deux fois et Troy Deeney une fois lors de la victoire 3-0 de Watford contre Liverpool en février 2020, mettant fin à la série de 44 matchs sans défaite des Reds en championnat."
+    },
+    {
+      "theme": "Époque moderne",
+      "level": 3,
+      "q": "Quel entraîneur a été licencié par Watford en septembre 2022 après 11 matchs de championnat ?",
+      "options": [
+        "Vladimir Ivić",
+        "Rob Edwards",
+        "Slaven Bilić",
+        "Valérien Ismaël"
+      ],
+      "answer": 1,
+      "fact": "Rob Edwards a été licencié en septembre 2022 après 11 matchs, et Slaven Bilić a pris le relais."
+    },
+    {
+      "theme": "Records et origines",
+      "level": 3,
+      "q": "De quel club Watford a-t-il recruté Nathan Ellington pour 3,25 millions de livres, alors un record du club, en 2007 ?",
+      "options": [
+        "Preston North End",
+        "Reading",
+        "West Bromwich Albion",
+        "Wigan Athletic"
+      ],
+      "answer": 2,
+      "fact": "Watford a recruté l'attaquant Nathan Ellington à West Bromwich Albion en 2007 pour 3,25 millions de livres, alors un record du club."
+    },
+    {
+      "theme": "Records et origines",
+      "level": 3,
+      "q": "Le record d'affluence à domicile de Watford en championnat, 27 968 spectateurs, a été établi contre quel club en août 1969 ?",
+      "options": [
+        "Luton Town",
+        "Manchester United",
+        "Arsenal",
+        "Queens Park Rangers"
+      ],
+      "answer": 3,
+      "fact": "Le record d'affluence à domicile de Watford en championnat est de 27 968 spectateurs, contre Queens Park Rangers en août 1969."
+    },
+    {
+      "theme": "Époque moderne",
+      "level": 3,
+      "q": "Quel entraîneur a commencé la saison 2020-21 à Watford avant d'être remplacé par Xisco Muñoz ?",
+      "options": [
+        "Vladimir Ivić",
+        "Slaven Bilić",
+        "Xisco Muñoz",
+        "Quique Sánchez Flores"
+      ],
+      "answer": 0,
+      "fact": "Vladimir Ivić a été licencié en décembre 2020 et remplacé par Xisco Muñoz, qui a mené Watford à la promotion."
+    },
+    {
+      "theme": "Records et origines",
+      "level": 3,
+      "q": "Quel club Watford a-t-il battu 11-0 en Southern League Second Division en 1900 pour sa plus large victoire ?",
+      "options": [
+        "Swindon Town",
+        "Maidenhead",
+        "Wycombe Wanderers",
+        "Newport County"
+      ],
+      "answer": 1,
+      "fact": "Watford a battu Maidenhead 11-0 en 1900, toujours la plus large victoire officielle du club."
+    }
+  ]
+}

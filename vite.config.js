@@ -9,10 +9,11 @@ const dataDir = fileURLToPath(new URL("./public/assets/data/", import.meta.url))
 const quizDir = fileURLToPath(new URL("./public/quiz/", import.meta.url));
 const quizEsDir = fileURLToPath(new URL("./public/es/quiz/", import.meta.url));
 const quizPtDir = fileURLToPath(new URL("./public/pt/quiz/", import.meta.url));
+const quizFrDir = fileURLToPath(new URL("./public/fr/quiz/", import.meta.url));
 
 async function loadBank(quizId, lang = "en") {
   if (!/^[a-z0-9-]+$/.test(quizId)) throw new Error("Bad quiz id");
-  const langDir = lang === "es" ? "es/" : lang === "pt" ? "pt/" : "";
+  const langDir = lang === "es" ? "es/" : lang === "pt" ? "pt/" : lang === "fr" ? "fr/" : "";
   return JSON.parse(readFileSync(`${dataDir}${langDir}${quizId}.json`, "utf8"));
 }
 
@@ -111,18 +112,19 @@ function cleanQuizUrls() {
       req.url = `/analytics/index.html${query}`;
       return true;
     }
-    const match = req.url.match(/^(\/(?:es|pt))?\/quiz\/([a-z0-9-]+)\/?(?:\?.*)?$/);
+    const match = req.url.match(/^(\/(?:es|pt|fr))?\/quiz\/([a-z0-9-]+)\/?(?:\?.*)?$/);
     if (!match) return true;
     const prefix = match[1] ? match[1].slice(1) : "";
     const lang = prefix || "en";
     const slug = match[2];
-    const baseDir = lang === "es" ? quizEsDir : lang === "pt" ? quizPtDir : quizDir;
+    const baseDir = lang === "es" ? quizEsDir : lang === "pt" ? quizPtDir : lang === "fr" ? quizFrDir : quizDir;
     const homeHref = lang === "en" ? "/" : `/${lang}/`;
     if (!existsSync(join(baseDir, slug, "index.html"))) {
       const notFound = {
         en: { title: "Quiz not found", body: "This quiz is no longer on the site.", link: "See all quizzes" },
         es: { title: "Quiz no encontrado", body: "Este quiz ya no está en el sitio.", link: "Ver todos los quizzes" },
         pt: { title: "Quiz não encontrado", body: "Este quiz já não está no site.", link: "Ver todos os quizzes" },
+        fr: { title: "Quiz introuvable", body: "Ce quiz n'est plus sur le site.", link: "Voir tous les quizzes" },
       }[lang];
       res.statusCode = 404;
       res.setHeader("Content-Type", "text/html; charset=utf-8");

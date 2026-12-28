@@ -1,0 +1,694 @@
+{
+  "id": "wareham-rangers",
+  "questions": [
+    {
+      "theme": "Le noir et jaune",
+      "level": 1,
+      "q": "En quelle année le Wareham Rangers Football Club a-t-il été fondé ?",
+      "options": [
+        "1896",
+        "1886",
+        "1906",
+        "1916"
+      ],
+      "answer": 0,
+      "fact": "Wareham Rangers a été fondé en 1896 et a fêté 130 saisons en 2026."
+    },
+    {
+      "theme": "Le noir et jaune",
+      "level": 3,
+      "q": "Comment le club s'appelait-il avant de devenir Wareham Rangers ?",
+      "options": [
+        "Wareham United",
+        "Wareham Athletic",
+        "Purbeck Rangers",
+        "Wareham Town"
+      ],
+      "answer": 3,
+      "fact": "Le club a débuté sous le nom de Wareham Town, puis a joué sous le simple nom de Wareham, avant de devenir Wareham Rangers."
+    },
+    {
+      "theme": "Le noir et jaune",
+      "level": 1,
+      "q": "Quelles sont les couleurs à domicile de Wareham Rangers ?",
+      "options": [
+        "Maillots rouge et blanc avec short blanc",
+        "Maillots bleu et blanc avec short bleu",
+        "Maillots vert et jaune avec short blanc",
+        "Maillots jaune et noir avec short noir"
+      ],
+      "answer": 3,
+      "fact": "Le club est enregistré auprès de la Dorset FA avec des maillots jaune et noir, un short noir et des chaussettes jaune et noir."
+    },
+    {
+      "theme": "Le noir et jaune",
+      "level": 2,
+      "q": "Où l'équipe première joue-t-elle ses matches à domicile ?",
+      "options": [
+        "Wareham Recreation Ground",
+        "Poole Stadium",
+        "Purbeck Sports Centre, Worgret Road",
+        "The Avenue Stadium"
+      ],
+      "answer": 2,
+      "fact": "Le terrain du Purbeck Sports Centre, sur Worgret Road, dispose d'un grand parking et d'un pavillon."
+    },
+    {
+      "theme": "Le noir et jaune",
+      "level": 1,
+      "q": "À quelle fédération de comté Wareham Rangers est-il affilié ?",
+      "options": [
+        "Hampshire",
+        "Dorset",
+        "Wiltshire",
+        "Somerset"
+      ],
+      "answer": 1,
+      "fact": "Le club est affilié à la Dorset County Football Association."
+    },
+    {
+      "theme": "Le noir et jaune",
+      "level": 3,
+      "q": "En quelle année le club a-t-il célébré ses « 130 saisons » ?",
+      "options": [
+        "2026",
+        "2016",
+        "1996",
+        "2020"
+      ],
+      "answer": 0,
+      "fact": "Fondé en 1896, le club a fêté 130 saisons en 2026."
+    },
+    {
+      "theme": "Le noir et jaune",
+      "level": 3,
+      "q": "Qui est propriétaire du terrain où joue Wareham Rangers ?",
+      "options": [
+        "Wareham Rangers FC",
+        "Poole Borough Council",
+        "Dorset Council",
+        "The Football Association"
+      ],
+      "answer": 2,
+      "fact": "Le terrain appartient au Dorset Council, anciennement Dorset County Council."
+    },
+    {
+      "theme": "Le noir et jaune",
+      "level": 2,
+      "q": "Quelles équipes le club alignait-il en 2026 ?",
+      "options": [
+        "Une équipe première, une équipe réserve et une section jeunes relancée",
+        "Seulement une équipe première",
+        "Une équipe première et une équipe féminine seulement",
+        "Aucune équipe de jeunes"
+      ],
+      "answer": 0,
+      "fact": "Wareham Rangers a deux équipes adultes et a relancé sa section jeunes en 2025, avec une nouvelle équipe U17 en 2026."
+    },
+    {
+      "theme": "Les débuts et la FA Cup",
+      "level": 2,
+      "q": "Que s'est-il passé lors du premier match de FA Cup de Wareham, au tour préliminaire extra de 1913-14 ?",
+      "options": [
+        "Victoire 2-0 à domicile",
+        "Défaite 4-1 à Weymouth",
+        "Défaite 6-2 à Christchurch",
+        "Match nul 2-2"
+      ],
+      "answer": 2,
+      "fact": "Christchurch a battu Wareham 6-2 lors du premier match de FA Cup du club en 1913-14."
+    },
+    {
+      "theme": "Les débuts et la FA Cup",
+      "level": 3,
+      "q": "Qui a éliminé Wareham en FA Amateur Cup au deuxième tour de qualification de 1913-14 ?",
+      "options": [
+        "Westham",
+        "RGA Weymouth",
+        "Christchurch",
+        "Parley Sports"
+      ],
+      "answer": 1,
+      "fact": "RGA Weymouth a battu Wareham 4-1 à l'extérieur au deuxième tour de qualification."
+    },
+    {
+      "theme": "Les débuts et la FA Cup",
+      "level": 3,
+      "q": "Qui a battu Wareham 5-2 au tour préliminaire de la FA Amateur Cup 1921-22 ?",
+      "options": [
+        "RGA Weymouth",
+        "Weymouth",
+        "Westham",
+        "Hamworthy United"
+      ],
+      "answer": 2,
+      "fact": "Westham s'est imposé 5-2 à Wareham au tour préliminaire de 1921-22."
+    },
+    {
+      "theme": "Les débuts et la FA Cup",
+      "level": 1,
+      "q": "Lors de quelle saison Wareham Rangers a-t-il été membre fondateur de la Dorset Combination ?",
+      "options": [
+        "1947-48",
+        "1967-68",
+        "1957-58",
+        "1977-78"
+      ],
+      "answer": 2,
+      "fact": "Wareham Rangers était l'un des 12 clubs fondateurs de la Dorset Combination en 1957-58."
+    },
+    {
+      "theme": "Les débuts et la FA Cup",
+      "level": 2,
+      "q": "Qu'est devenue la Dorset Combination en 2002-03 ?",
+      "options": [
+        "La Dorset League",
+        "La Wessex League",
+        "La Dorset Premier League",
+        "La South West Peninsula League"
+      ],
+      "answer": 2,
+      "fact": "La Dorset Combination a été renommée Dorset Premier League en 2002-03."
+    },
+    {
+      "theme": "Les débuts et la FA Cup",
+      "level": 3,
+      "q": "En quelle année le club a-t-il quitté la Dorset Combination avant d'y revenir pour 1971-72 ?",
+      "options": [
+        "1960",
+        "1975",
+        "1982",
+        "1968"
+      ],
+      "answer": 3,
+      "fact": "Wareham a quitté la Dorset Combination en 1968 et y est revenu pour la saison 1971-72."
+    },
+    {
+      "theme": "Les débuts et la FA Cup",
+      "level": 2,
+      "q": "Lors de quelle saison Wareham a-t-il retrouvé la Dorset Premier League après l'avoir quittée en 2006-07 ?",
+      "options": [
+        "2009-10",
+        "2015-16",
+        "2018-19",
+        "2012-13"
+      ],
+      "answer": 3,
+      "fact": "Le club est revenu en Dorset Premier League pour la saison 2012-13."
+    },
+    {
+      "theme": "Les débuts et la FA Cup",
+      "level": 3,
+      "q": "Combien des 12 clubs fondateurs de 1957-58 étaient encore dans la ligue quand l'histoire de celle-ci a été écrite ?",
+      "options": [
+        "Deux",
+        "Cinq",
+        "Huit",
+        "Les douze"
+      ],
+      "answer": 1,
+      "fact": "Blandford United, Hamworthy United, Sturminster Newton, Swanage Town & Herston et Wareham Rangers étaient ces cinq clubs."
+    },
+    {
+      "theme": "Les jours de coupe",
+      "level": 2,
+      "q": "Qui Wareham Rangers a-t-il battu 4-3 pour remporter la Dorset Combination League Cup ?",
+      "options": [
+        "Portland United Reserves",
+        "Parley Sports",
+        "Hamworthy United",
+        "Bridport"
+      ],
+      "answer": 0,
+      "fact": "Le tableau officiel de la ligue date la victoire 4-3 contre Portland United Reserves de la saison 1961-62."
+    },
+    {
+      "theme": "Les jours de coupe",
+      "level": 3,
+      "q": "Qui Wareham a-t-il battu 2-0 pour remporter la Haxel Cup en août 2026 ?",
+      "options": [
+        "Corfe Castle",
+        "Mere Town",
+        "Westover Bournemouth",
+        "Swanage Town & Herston"
+      ],
+      "answer": 3,
+      "fact": "Wareham a battu son rival local Swanage Town & Herston 2-0 en août 2026 pour conserver la Haxel Cup."
+    },
+    {
+      "theme": "Les jours de coupe",
+      "level": 2,
+      "q": "En mai 2025, Wareham a battu Westover Bournemouth 3-1 pour gagner quelle coupe ?",
+      "options": [
+        "La Dorset Senior Cup",
+        "La FA Vase",
+        "La Haxel Cup",
+        "La League Cup de Division One de la Dorset League"
+      ],
+      "answer": 3,
+      "fact": "La finale de la League Cup de Division One s'est jouée le 3 mai 2025 et Wareham s'est imposé 3-1."
+    },
+    {
+      "theme": "Les jours de coupe",
+      "level": 3,
+      "q": "Lors de quelle saison les Rangers ont-ils été finalistes de la Dorset Senior Cup, battus 2-0 par Wimborne Town ?",
+      "options": [
+        "1977-78",
+        "1996-97",
+        "1989-90",
+        "1963-64"
+      ],
+      "answer": 1,
+      "fact": "Wimborne Town a battu Wareham Rangers 2-0 en finale de la Dorset Senior Cup 1996-97."
+    },
+    {
+      "theme": "Les jours de coupe",
+      "level": 2,
+      "q": "Qui a battu Wareham en finale de la Dorset Senior Cup 1977-78 ?",
+      "options": [
+        "Wimborne Town",
+        "Parley Sports",
+        "Weymouth",
+        "Hamworthy United"
+      ],
+      "answer": 2,
+      "fact": "Une solide équipe de Weymouth a battu Wareham en finale de la Dorset Senior Cup 1977-78."
+    },
+    {
+      "theme": "Les jours de coupe",
+      "level": 3,
+      "q": "En 1989-90, les Rangers ont perdu une finale de League Cup après un match nul 2-2 contre quel club ?",
+      "options": [
+        "Parley Sports",
+        "Hamworthy United",
+        "Portland United",
+        "Bridport"
+      ],
+      "answer": 1,
+      "fact": "Hamworthy United était le finaliste de la League Cup face à Wareham en 1989-90."
+    },
+    {
+      "theme": "Les jours de coupe",
+      "level": 1,
+      "q": "Qu'a remporté l'équipe des vétérans du club en 2018-19 ?",
+      "options": [
+        "Le titre de la Veterans League",
+        "La Dorset Senior Cup",
+        "La FA Vase",
+        "La Dorset Premier League"
+      ],
+      "answer": 0,
+      "fact": "Les Wareham Veterans ont été champions de leur ligue en 2018-19."
+    },
+    {
+      "theme": "Le Purbeck Sports Centre",
+      "level": 1,
+      "q": "Sur quelle route se trouve le Purbeck Sports Centre, le terrain du club ?",
+      "options": [
+        "South Street",
+        "Worgret Road",
+        "East Street",
+        "West Walls"
+      ],
+      "answer": 1,
+      "fact": "Le Purbeck Sports Centre est situé sur Worgret Road, à Wareham."
+    },
+    {
+      "theme": "Le Purbeck Sports Centre",
+      "level": 2,
+      "q": "Quels travaux les bénévoles ont-ils réalisés sur les bancs de touche à l'été 2026 ?",
+      "options": [
+        "Construit un nouveau terrain en 3G",
+        "Les ont démolis",
+        "Les ont peints en rouge et blanc",
+        "Les ont rénovés et posé une nouvelle base en gazon synthétique"
+      ],
+      "answer": 3,
+      "fact": "Les travaux 2026 sur les bancs de touche ont été soutenus par Wareham Lions, Andrews Plant Hire & Haulage et le Purbeck Sports Centre."
+    },
+    {
+      "theme": "Le Purbeck Sports Centre",
+      "level": 1,
+      "q": "Quel club local a aidé à financer la rénovation des bancs de touche en 2026 ?",
+      "options": [
+        "Swanage Lions",
+        "Poole Lions",
+        "Wareham Lions",
+        "Dorset Lions"
+      ],
+      "answer": 2,
+      "fact": "Wareham Lions, Andrews Plant Hire & Haulage et le Purbeck Sports Centre ont soutenu les travaux."
+    },
+    {
+      "theme": "Le Purbeck Sports Centre",
+      "level": 1,
+      "q": "Qu'y a-t-il sur le terrain en plus du terrain principal ?",
+      "options": [
+        "Un pavillon et un grand parking",
+        "Une piste de lévriers",
+        "Un cinéma",
+        "Une piste de ski indoor"
+      ],
+      "answer": 0,
+      "fact": "Le terrain du Purbeck Sports Centre dispose d'un grand parking et d'un pavillon."
+    },
+    {
+      "theme": "Le Purbeck Sports Centre",
+      "level": 3,
+      "q": "Où la section jeunes relancée a-t-elle organisé sa matinée portes ouvertes le 5 avril 2025 ?",
+      "options": [
+        "Purbeck Sports Centre",
+        "Wareham Recreation Ground",
+        "Wareham Quay",
+        "Corfe Castle"
+      ],
+      "answer": 1,
+      "fact": "La matinée portes ouvertes au Wareham Recreation Ground s'adressait aux garçons et aux filles de 6 à 16 ans."
+    },
+    {
+      "theme": "Le Purbeck Sports Centre",
+      "level": 2,
+      "q": "De quoi le terrain principal est-il entouré ?",
+      "options": [
+        "Une petite tribune en bois pour les spectateurs",
+        "Un dôme métallique",
+        "Un mur de briques",
+        "Une rangée de boutiques"
+      ],
+      "answer": 0,
+      "fact": "Le club décrit son terrain principal comme entouré d'une petite tribune en bois pour les spectateurs."
+    },
+    {
+      "theme": "Le Purbeck Sports Centre",
+      "level": 1,
+      "q": "Dans quelle ligue Wareham Rangers joue-t-il pour 2026-27 ?",
+      "options": [
+        "Dorset League Division One",
+        "La Dorset Premier League",
+        "La Wessex League",
+        "La Hampshire Premier League"
+      ],
+      "answer": 1,
+      "fact": "Wareham Rangers est revenu en Dorset Premier League pour la saison 2026-27."
+    },
+    {
+      "theme": "Légendes des Rangers",
+      "level": 1,
+      "q": "Quel gardien de Wareham a ensuite joué 230 matches de championnat pour Bournemouth ?",
+      "options": [
+        "Simon Lander",
+        "Rob Braid",
+        "David Best",
+        "Gareth Taylor"
+      ],
+      "answer": 2,
+      "fact": "David Best est né à Wareham et a rejoint Bournemouth comme professionnel en octobre 1960."
+    },
+    {
+      "theme": "Légendes des Rangers",
+      "level": 2,
+      "q": "Quand David Best a-t-il signé professionnel à Bournemouth, à Dean Court ?",
+      "options": [
+        "Octobre 1960",
+        "Mai 1955",
+        "Janvier 1966",
+        "Juillet 1975"
+      ],
+      "answer": 0,
+      "fact": "David Best a signé à Bournemouth en octobre 1960 et a fait ses débuts en championnat à Watford six mois plus tard."
+    },
+    {
+      "theme": "Légendes des Rangers",
+      "level": 3,
+      "q": "À quel club Bournemouth a-t-il vendu David Best en septembre 1966 ?",
+      "options": [
+        "Ipswich Town",
+        "Oldham Athletic",
+        "Portsmouth",
+        "Dorchester Town"
+      ],
+      "answer": 1,
+      "fact": "David Best est passé à Oldham Athletic en septembre 1966, puis a joué pour Ipswich Town et Portsmouth."
+    },
+    {
+      "theme": "Légendes des Rangers",
+      "level": 2,
+      "q": "Quel club David Best a-t-il entraîné comme entraîneur-joueur à partir de février 1976 ?",
+      "options": [
+        "Dorchester Town",
+        "Poole Town",
+        "Portesham",
+        "Ipswich Town"
+      ],
+      "answer": 0,
+      "fact": "David Best est devenu entraîneur-joueur de Dorchester Town, et a aussi dirigé Portesham, Poole Town, Cranborne et Parley Sports."
+    },
+    {
+      "theme": "Légendes des Rangers",
+      "level": 1,
+      "q": "Qui est l'entraîneur de l'équipe première de Wareham Rangers en 2026-27 ?",
+      "options": [
+        "David Best",
+        "Simon Lander",
+        "Chris White",
+        "Johnny Powell"
+      ],
+      "answer": 1,
+      "fact": "Simon Lander est assisté par Matt Ellwood."
+    },
+    {
+      "theme": "Légendes des Rangers",
+      "level": 3,
+      "q": "Qu'a fait le club le 25 novembre 2022, après la mort de l'entraîneur de l'équipe première Rob Braid ?",
+      "options": [
+        "Il a remporté la Dorset Senior Cup",
+        "Il a déménagé sur un nouveau terrain",
+        "Il s'est retiré de la Dorset Premier League",
+        "Il a changé de nom"
+      ],
+      "answer": 2,
+      "fact": "La Dorset Premier League a annoncé le 25 novembre 2022 que Wareham Rangers s'était retiré de la ligue."
+    },
+    {
+      "theme": "Légendes des Rangers",
+      "level": 2,
+      "q": "Quels deux anciens joueurs ont mené la relance de la section jeunes du club en 2025 ?",
+      "options": [
+        "Simon Lander et Matt Ellwood",
+        "David Best et Rob Braid",
+        "Gareth Taylor et Brian Collins",
+        "Chris White et Fran Lewis"
+      ],
+      "answer": 2,
+      "fact": "Gareth Taylor, comme trésorier, et Brian Collins, tous deux anciens joueurs, ont porté la relance des jeunes en 2025."
+    },
+    {
+      "theme": "Rivaux et saisons récentes",
+      "level": 1,
+      "q": "Quels deux clubs sont cités comme les principaux rivaux locaux de Wareham Rangers ?",
+      "options": [
+        "Poole Town et Wimborne Town",
+        "Weymouth et Dorchester Town",
+        "Swanage Town & Herston et Corfe Castle",
+        "Bournemouth et Christchurch"
+      ],
+      "answer": 2,
+      "fact": "Les rencontres avec Swanage Town & Herston et Corfe Castle suscitent beaucoup d'intérêt et attirent de nombreux spectateurs."
+    },
+    {
+      "theme": "Rivaux et saisons récentes",
+      "level": 2,
+      "q": "À quelle place les Rangers ont-ils terminé en Dorset League Division One en 2024-25 ?",
+      "options": [
+        "Champions",
+        "5e",
+        "10e",
+        "Deuxièmes"
+      ],
+      "answer": 3,
+      "fact": "Wareham a terminé deuxième en 2024-25 et est monté."
+    },
+    {
+      "theme": "Rivaux et saisons récentes",
+      "level": 2,
+      "q": "Combien de défaites en championnat Wareham a-t-il subies lors de la saison de Division One 2024-25 ?",
+      "options": [
+        "Trois",
+        "Cinq",
+        "Aucune",
+        "Une"
+      ],
+      "answer": 3,
+      "fact": "Wareham a terminé avec 10 victoires, 5 nuls et une seule défaite : 35 points, un de moins que les champions Westover Bournemouth."
+    },
+    {
+      "theme": "Rivaux et saisons récentes",
+      "level": 2,
+      "q": "Combien de buts Wareham a-t-il marqués lors de la saison de Senior Division 2025-26 ?",
+      "options": [
+        "49",
+        "79",
+        "54",
+        "29"
+      ],
+      "answer": 1,
+      "fact": "Wareham a marqué 79 buts et en a encaissé 29 en 22 matches, terminant avec 49 points."
+    },
+    {
+      "theme": "Rivaux et saisons récentes",
+      "level": 3,
+      "q": "Quel club a remporté le titre de Senior Division devant Wareham en 2025-26 ?",
+      "options": [
+        "Westover Bournemouth",
+        "Swanage Town & Herston",
+        "Wincanton Town Reserves",
+        "Mere Town"
+      ],
+      "answer": 3,
+      "fact": "Mere Town a remporté le titre avec 55 points ; Wareham Rangers a terminé deuxième avec 49."
+    },
+    {
+      "theme": "Rivaux et saisons récentes",
+      "level": 2,
+      "q": "Quel était le score quand Wareham a reçu Portland United Reserves lors de la première journée de 2026-27 ?",
+      "options": [
+        "1-2",
+        "0-0",
+        "4-1",
+        "3-0"
+      ],
+      "answer": 3,
+      "fact": "Le 8 août 2026, Johnny Powell a marqué deux fois et Finley Girdles a inscrit le troisième but d'une victoire 3-0."
+    },
+    {
+      "theme": "Rivaux et saisons récentes",
+      "level": 3,
+      "q": "Quel club a devancé Wareham dans la course au titre de Dorset League Division One 2024-25 ?",
+      "options": [
+        "Westover Bournemouth",
+        "Mere Town",
+        "Swanage Town & Herston",
+        "Milborne Port"
+      ],
+      "answer": 0,
+      "fact": "Westover Bournemouth a remporté le titre avec 39 points ; Wareham a terminé deuxième avec 35."
+    },
+    {
+      "theme": "Rivaux et saisons récentes",
+      "level": 3,
+      "q": "Qu'est-il arrivé au bilan de Wareham en Dorset Premier League pour 2022-23 ?",
+      "options": [
+        "Le titre lui a été attribué",
+        "Il a été annulé après le retrait du club",
+        "Il a été conservé normalement",
+        "Il a été transféré à l'équipe réserve"
+      ],
+      "answer": 1,
+      "fact": "Le club s'est retiré de la Dorset Premier League en novembre 2022 et son bilan a été annulé."
+    },
+    {
+      "theme": "La ville de Wareham",
+      "level": 1,
+      "q": "Entre quels deux fleuves Wareham est-elle construite ?",
+      "options": [
+        "L'Avon et la Stour",
+        "La Frome et la Piddle",
+        "La Tamise et la Cherwell",
+        "L'Exe et la Tamar"
+      ],
+      "answer": 1,
+      "fact": "Wareham se dresse sur un promontoire sec entre la River Frome et la River Piddle, à l'entrée de Poole Harbour."
+    },
+    {
+      "theme": "La ville de Wareham",
+      "level": 2,
+      "q": "Selon la tradition, quel roi aurait fait construire les anciens remparts de terre de Wareham ?",
+      "options": [
+        "Canute",
+        "Henri VIII",
+        "Alfred le Grand",
+        "Guillaume le Conquérant"
+      ],
+      "answer": 2,
+      "fact": "Les remparts sont un monument historique classé et sont présentés comme les défenses urbaines saxonnes les mieux conservées d'Angleterre."
+    },
+    {
+      "theme": "La ville de Wareham",
+      "level": 2,
+      "q": "Quelle église saxonne de Wareham, construite vers 1030, abrite un gisant de T. E. Lawrence ?",
+      "options": [
+        "St Martin's on the Walls",
+        "Lady St Mary",
+        "Holy Trinity",
+        "Wareham Abbey"
+      ],
+      "answer": 0,
+      "fact": "St Martin's on the Walls date d'environ 1030 et est dédiée à Martin de Tours."
+    },
+    {
+      "theme": "La ville de Wareham",
+      "level": 1,
+      "q": "Où T. E. Lawrence, qui vivait tout près à Clouds Hill, est-il enterré ?",
+      "options": [
+        "Wareham",
+        "Moreton",
+        "Corfe Castle",
+        "Poole"
+      ],
+      "answer": 1,
+      "fact": "Lawrence d'Arabie vivait à Clouds Hill et est enterré à Moreton, où des roses rouges sont déposées chaque année."
+    },
+    {
+      "theme": "La ville de Wareham",
+      "level": 2,
+      "q": "Que s'est-il passé à Wareham en 1762 ?",
+      "options": [
+        "Le château a été construit",
+        "Le chemin de fer est arrivé",
+        "Les remparts ont été construits",
+        "Un incendie a détruit les deux tiers de la ville"
+      ],
+      "answer": 3,
+      "fact": "Wareham a été reconstruite dans le style géorgien en brique rouge et en pierre de Purbeck après l'incendie de 1762."
+    },
+    {
+      "theme": "La ville de Wareham",
+      "level": 3,
+      "q": "Quel écrivain a appelé Wareham « Anglebury » dans ses romans ?",
+      "options": [
+        "Thomas Hardy",
+        "Charles Dickens",
+        "Rudyard Kipling",
+        "Robert Louis Stevenson"
+      ],
+      "answer": 0,
+      "fact": "Thomas Hardy a appelé Wareham « Anglebury ». Dinah Craik l'a appelée « Kingcombe » dans Agatha's Husband."
+    },
+    {
+      "theme": "La ville de Wareham",
+      "level": 1,
+      "q": "Quel célèbre bassin turquoise près de Wareham, ancienne carrière d'argile désaffectée, a été ouvert au public en 1935 ?",
+      "options": [
+        "The Blue Pool",
+        "The Blue Lagoon",
+        "The Blue Lake",
+        "The Turquoise Pit"
+      ],
+      "answer": 0,
+      "fact": "The Blue Pool, à Furzebrook, est une ancienne carrière d'argile célèbre pour son eau turquoise."
+    },
+    {
+      "theme": "La ville de Wareham",
+      "level": 3,
+      "q": "Wareham est mentionnée pour la première fois dans la Chronique anglo-saxonne en 784 sous quel nom ?",
+      "options": [
+        "Wareham",
+        "Weare",
+        "Worgret",
+        "Werham"
+      ],
+      "answer": 3,
+      "fact": "Le nom « Werham » vient du vieil anglais « wer » (un barrage ou une nasse à poissons) et « ham »."
+    }
+  ]
+}

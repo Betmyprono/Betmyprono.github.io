@@ -1,0 +1,429 @@
+{
+  "id": "lincoln-city",
+  "questions": [
+    {
+      "theme": "Identité du club",
+      "level": 1,
+      "q": "Quel stade est le terrain de Lincoln City ?",
+      "options": ["Blundell Park", "Sincil Bank", "Meadow Lane", "London Road"],
+      "answer": 1,
+      "fact": "Lincoln City joue à Sincil Bank depuis 1895. Le stade est aussi appelé LNER Stadium dans le cadre d'un accord de nommage."
+    },
+    {
+      "theme": "Identité du club",
+      "level": 1,
+      "q": "Quel surnom désigne Lincoln City et ses supporters ?",
+      "options": ["The Magpies", "The Cobblers", "The Imps", "The Brewers"],
+      "answer": 2,
+      "fact": "Le nom des Imps vient du Lincoln Imp, une sculpture en pierre de la cathédrale de Lincoln qui figure aussi sur l'écusson du club."
+    },
+    {
+      "theme": "Identité du club",
+      "level": 1,
+      "q": "Quelles sont les couleurs traditionnelles de Lincoln City à domicile ?",
+      "options": ["Rayures rouges et blanches", "Grenat et bleu", "Jaune et vert", "Rayures noires et blanches"],
+      "answer": 0,
+      "fact": "Lincoln a porté des maillots à rayures rouges et blanches pendant la majeure partie de son histoire, un look associé à son surnom d'Imp."
+    },
+    {
+      "theme": "Identité du club",
+      "level": 1,
+      "q": "Dans quel comté Lincoln City est-il basé ?",
+      "options": ["Yorkshire", "Norfolk", "Derbyshire", "Lincolnshire"],
+      "answer": 3,
+      "fact": "Lincoln est le chef-lieu du Lincolnshire, et le club attire des supporters de tout le comté."
+    },
+    {
+      "theme": "Records et origines",
+      "level": 1,
+      "q": "En quelle année Lincoln City a-t-il été fondé ?",
+      "options": ["1879", "1884", "1892", "1905"],
+      "answer": 1,
+      "fact": "Le club a été créé en 1884 par des joueurs locaux et est devenu professionnel en 1891."
+    },
+    {
+      "theme": "Identité du club",
+      "level": 1,
+      "q": "Sous quel nom sponsorisé Sincil Bank est-il connu ?",
+      "options": ["bet365 Stadium", "The Hawthorns", "LNER Stadium", "Fratton Park"],
+      "answer": 2,
+      "fact": "Sincil Bank porte le nom de LNER Stadium depuis que le club a conclu un partenariat de nommage avec l'opérateur ferroviaire."
+    },
+    {
+      "theme": "Records et origines",
+      "level": 1,
+      "q": "Qui est le meilleur buteur de tous les temps de Lincoln City ?",
+      "options": ["Andy Graver", "Matt Rhead", "John Ward", "Gordon Hobson"],
+      "answer": 0,
+      "fact": "Andy Graver a marqué 150 buts toutes compétitions confondues pour Lincoln en deux passages entre 1950 et 1961."
+    },
+    {
+      "theme": "Records et origines",
+      "level": 1,
+      "q": "Qui détient le record de matchs de Lincoln City ?",
+      "options": ["Tony Emery", "Gordon Hobson", "Paul Farman", "Grant Brown"],
+      "answer": 3,
+      "fact": "Le défenseur Grant Brown a disputé 469 matchs pour Lincoln entre 1989 et 2002."
+    },
+    {
+      "theme": "Ère moderne",
+      "level": 2,
+      "q": "Lors de quelle saison Lincoln City a-t-il remporté le titre de National League et retrouvé la Football League ?",
+      "options": ["2013-14", "2014-15", "2016-17", "2018-19"],
+      "answer": 2,
+      "fact": "Le Lincoln de Danny Cowley a remporté la National League 2016-17 avec 99 points, mettant fin à six saisons hors de la Football League."
+    },
+    {
+      "theme": "Parcours en coupe",
+      "level": 2,
+      "q": "Quel club de Premier League Lincoln City a-t-il battu au cinquième tour de la FA Cup 2016-17 ?",
+      "options": ["Arsenal", "Burnley", "Leicester City", "Swansea City"],
+      "answer": 1,
+      "fact": "Sean Raggett a marqué l'unique but de la victoire 1-0 de Lincoln à Burnley le 18 février 2017, devenant le premier club non professionnel depuis 103 ans à atteindre les quarts de finale de la FA Cup."
+    },
+    {
+      "theme": "Parcours en coupe",
+      "level": 2,
+      "q": "Quel club a éliminé Lincoln City en quart de finale de la FA Cup 2016-17 ?",
+      "options": ["Arsenal", "Manchester United", "Tottenham Hotspur", "Chelsea"],
+      "answer": 0,
+      "fact": "Arsenal a battu Lincoln 5-0 à l'Emirates Stadium le 11 mars 2017, mettant fin au parcours historique des Imps en coupe."
+    },
+    {
+      "theme": "Ère moderne",
+      "level": 2,
+      "q": "Lors de quelle saison Lincoln City a-t-il remporté le titre de League Two ?",
+      "options": ["2016-17", "2017-18", "2019-20", "2018-19"],
+      "answer": 3,
+      "fact": "Lincoln a remporté la League Two en 2018-19 avec 85 points sous Danny Cowley et a été promu en League One."
+    },
+    {
+      "theme": "Parcours en coupe",
+      "level": 2,
+      "q": "Quel club Lincoln City a-t-il battu en finale de l'EFL Trophy 2018 ?",
+      "options": ["Yeovil Town", "Shrewsbury Town", "Blackpool", "Sunderland"],
+      "answer": 1,
+      "fact": "Lincoln a battu Shrewsbury Town 1-0 à Wembley en finale de l'EFL Trophy 2018 pour remporter la compétition pour la première fois."
+    },
+    {
+      "theme": "Ère moderne",
+      "level": 2,
+      "q": "Quel club a battu Lincoln City en finale des play-offs de League One 2021 ?",
+      "options": ["Sunderland", "Oxford United", "Blackpool", "Wycombe Wanderers"],
+      "answer": 2,
+      "fact": "Blackpool s'est imposé 2-1 à Wembley en mai 2021 après que Lincoln avait battu Sunderland en demi-finale."
+    },
+    {
+      "theme": "Ère moderne",
+      "level": 2,
+      "q": "Qui a mené Lincoln City au titre de League One en 2025-26 ?",
+      "options": ["Michael Skubala", "Danny Cowley", "Michael Appleton", "Keith Alexander"],
+      "answer": 0,
+      "fact": "Michael Skubala a mené Lincoln au titre de League One 2025-26 avec un record du club de 103 points."
+    },
+    {
+      "theme": "Légendes",
+      "level": 2,
+      "q": "Quel futur sélectionneur de l'Angleterre a mené Lincoln City au titre de Fourth Division en 1975-76 ?",
+      "options": ["Bobby Robson", "Terry Venables", "Ron Greenwood", "Graham Taylor"],
+      "answer": 3,
+      "fact": "Le Lincoln de Graham Taylor a marqué 111 buts en championnat et remporté la Fourth Division 1975-76 avec 74 points sous le système de deux points par victoire."
+    },
+    {
+      "theme": "Ère moderne",
+      "level": 3,
+      "q": "Quel club Lincoln City a-t-il battu en avril 2026 pour valider sa montée en Championship ?",
+      "options": ["Doncaster Rovers", "Reading", "Cardiff City", "Stockport County"],
+      "answer": 1,
+      "fact": "Lincoln s'est imposé 2-1 à Reading le 6 avril 2026 pour assurer sa montée et revenir au deuxième échelon après 65 ans d'absence."
+    },
+    {
+      "theme": "Ère moderne",
+      "level": 3,
+      "q": "Quel club Lincoln City a-t-il battu 2-0 pour décrocher le titre de League One 2025-26 ?",
+      "options": ["Reading", "Cardiff City", "Bolton Wanderers", "Doncaster Rovers"],
+      "answer": 3,
+      "fact": "Ben House a marqué deux fois lors de la victoire 2-0 à Doncaster Rovers le 21 avril 2026, Lincoln validant le titre à deux journées de la fin."
+    },
+    {
+      "theme": "Records et origines",
+      "level": 3,
+      "q": "Combien de points Lincoln City a-t-il récoltés lors de la saison de League One 2025-26 ?",
+      "options": ["103", "99", "95", "100"],
+      "answer": 0,
+      "fact": "Lincoln a gagné 31 matchs, fait 10 nuls et perdu 5 de ses 46 rencontres de championnat pour terminer avec un record du club de 103 points."
+    },
+    {
+      "theme": "Records et origines",
+      "level": 3,
+      "q": "Lors de quelle saison Lincoln City a-t-il remporté pour la première fois un titre de division de la Football League ?",
+      "options": ["1947-48", "1951-52", "1931-32", "1975-76"],
+      "answer": 2,
+      "fact": "Lincoln a remporté la Third Division North en 1931-32, obtenant pour la première fois la promotion en Second Division."
+    },
+    {
+      "theme": "Records et origines",
+      "level": 3,
+      "q": "La plus large victoire de Lincoln City en championnat a été 11-1 contre quel club en 1951 ?",
+      "options": ["Doncaster Rovers", "Crewe Alexandra", "Grimsby Town", "Mansfield Town"],
+      "answer": 1,
+      "fact": "Lincoln a battu Crewe Alexandra 11-1 à Sincil Bank le 29 septembre 1951."
+    },
+    {
+      "theme": "Records et origines",
+      "level": 3,
+      "q": "Quel est le meilleur classement de Lincoln City en championnat ?",
+      "options": ["1er de Second Division (1931-32)", "3e de Second Division (1951-52)", "7e de First Division (1905-06)", "5e de Second Division (1901-02)"],
+      "answer": 3,
+      "fact": "Lincoln a terminé cinquième de Second Division en 1901-02, son meilleur classement dans la pyramide du football anglais."
+    },
+    {
+      "theme": "Records et origines",
+      "level": 3,
+      "q": "En quelle année Lincoln City est-il devenu le premier club à subir une relégation automatique de la Football League ?",
+      "options": ["1987", "1986", "1988", "1985"],
+      "answer": 0,
+      "fact": "Après être descendu en Fourth Division en 1986, Lincoln a terminé dernier en 1986-87 et est devenu le premier club relégué automatiquement en Conference."
+    },
+    {
+      "theme": "Ère moderne",
+      "level": 3,
+      "q": "Quel joueur de Lincoln City a rejoint Cardiff City pour un montant record du club de 3 millions de livres en 2026 ?",
+      "options": ["Ben House", "Reeco Hackett-Fairchild", "Jack Moylan", "Sean Raggett"],
+      "answer": 2,
+      "fact": "Jack Moylan a rejoint Cardiff City en août 2026 après avoir marqué 11 buts en championnat lors de la saison du titre de League One 2025-26 de Lincoln."
+    },
+    {
+      "theme": "Identité du club",
+      "level": 1,
+      "q": "Sur quel terrain Lincoln City jouait-il avant de s'installer à Sincil Bank en 1895 ?",
+      "options": ["London Road", "John O'Gaunts", "Ashby Avenue", "The Mayflower"],
+      "answer": 1,
+      "fact": "Lincoln City a joué à John O'Gaunts de 1884 jusqu'à son déménagement à Sincil Bank en 1895."
+    },
+    {
+      "theme": "Identité du club",
+      "level": 1,
+      "q": "Selon la légende, où se trouve la pierre du Lincoln Imp qui donne son surnom au club ?",
+      "options": ["Lincoln Guildhall", "Ellis Mill", "Lincoln Cathedral", "Lincoln Castle"],
+      "answer": 2,
+      "fact": "Le Lincoln Imp est une sculpture en pierre à l'intérieur de la cathédrale de Lincoln. La légende raconte qu'un ange a changé en pierre un diablotin espiègle."
+    },
+    {
+      "theme": "Rivalités",
+      "level": 1,
+      "q": "Quels deux clubs sont les principaux rivaux locaux de Lincoln City dans le derby du Lincolnshire ?",
+      "options": ["Hull City et York City", "Notts County et Mansfield Town", "Boston United et Grantham Town", "Grimsby Town et Scunthorpe United"],
+      "answer": 3,
+      "fact": "Lincoln City partage le derby du Lincolnshire avec Grimsby Town et Scunthorpe United."
+    },
+    {
+      "theme": "Stade et supporters",
+      "level": 1,
+      "q": "Quelle est aujourd'hui la capacité de Sincil Bank ?",
+      "options": ["Environ 11 400", "Environ 5 000", "Environ 8 000", "Environ 20 000"],
+      "answer": 0,
+      "fact": "Sincil Bank accueille environ 11 400 spectateurs après sa rénovation."
+    },
+    {
+      "theme": "Parcours en coupe",
+      "level": 1,
+      "q": "Quel club de Championship Lincoln City a-t-il battu lors d'un match à rejouer du troisième tour de la FA Cup 2016-17 ?",
+      "options": ["Derby County", "Ipswich Town", "Norwich City", "Leeds United"],
+      "answer": 1,
+      "fact": "Après un match nul 2-2 à Portman Road, Lincoln a remporté le match à rejouer 1-0 à Sincil Bank en janvier 2017."
+    },
+    {
+      "theme": "Parcours en coupe",
+      "level": 1,
+      "q": "Quelle équipe de Championship Lincoln City a-t-il battue 3-1 à Sincil Bank au quatrième tour de la FA Cup 2016-17 ?",
+      "options": ["Sheffield Wednesday", "Fulham", "Brighton & Hove Albion", "Reading"],
+      "answer": 2,
+      "fact": "Lincoln a battu Brighton & Hove Albion 3-1 à domicile au quatrième tour pour se qualifier pour le déplacement à Burnley."
+    },
+    {
+      "theme": "Légendes",
+      "level": 1,
+      "q": "Quel frère était l'adjoint de Danny Cowley lors du parcours en coupe et du titre de 2016-17 de Lincoln City ?",
+      "options": ["Tommy Cowley", "Gary Cowley", "Steve Cowley", "Nicky Cowley"],
+      "answer": 3,
+      "fact": "Nicky Cowley a travaillé aux côtés de son frère Danny à Lincoln de 2016 à 2019."
+    },
+    {
+      "theme": "Records et origines",
+      "level": 2,
+      "q": "Lincoln City a remporté la Midland League en 1889-90. Qu'avait de particulier cette saison ?",
+      "options": ["C'était sa première saison complète en championnat", "C'était sa première saison à Sincil Bank", "C'était sa première saison en tant que club professionnel", "C'était sa première saison dans la Football League"],
+      "answer": 0,
+      "fact": "1889-90 a été la première saison complète de Lincoln en championnat, et le club a remporté la Midland League."
+    },
+    {
+      "theme": "Records et origines",
+      "level": 2,
+      "q": "Lincoln City était membre fondateur de quelle division de la Football League en 1892 ?",
+      "options": ["The Fourth Division", "The Second Division", "The First Division", "The Third Division"],
+      "answer": 1,
+      "fact": "Lincoln a rejoint la nouvelle Second Division de la Football League comme membre fondateur en 1892 après avoir quitté la Football Alliance."
+    },
+    {
+      "theme": "Records et origines",
+      "level": 2,
+      "q": "En quelle année Lincoln City a-t-il été membre fondateur de la Third Division North ?",
+      "options": ["1931", "1948", "1921", "1908"],
+      "answer": 2,
+      "fact": "Lincoln a été membre fondateur de la Third Division North de la Football League en 1921 et l'a remportée en 1931-32."
+    },
+    {
+      "theme": "Records et origines",
+      "level": 2,
+      "q": "Lincoln City a remporté trois fois le titre de Third Division North. Quelle série de saisons est correcte ?",
+      "options": ["1927-28, 1936-37 et 1947-48", "1931-32, 1938-39 et 1950-51", "1947-48, 1951-52 et 1961-62", "1931-32, 1947-48 et 1951-52"],
+      "answer": 3,
+      "fact": "Lincoln a remporté la Third Division North en 1931-32, 1947-48 et 1951-52."
+    },
+    {
+      "theme": "Ère moderne",
+      "level": 2,
+      "q": "En quelle année Lincoln City a-t-il remporté le titre de Conference et retrouvé la Football League dès sa première tentative ?",
+      "options": ["1988", "1986", "1987", "1990"],
+      "answer": 0,
+      "fact": "Après sa relégation automatique en 1987, Lincoln a remporté le titre de Conference 1987-88 pour revenir immédiatement dans la Football League."
+    },
+    {
+      "theme": "Ère moderne",
+      "level": 2,
+      "q": "Quel entraîneur dirigeait Lincoln City lors de sa relégation en Conference en 2011 ?",
+      "options": ["Michael Appleton", "Steve Tilson", "Chris Sutton", "Keith Alexander"],
+      "answer": 1,
+      "fact": "Steve Tilson a dirigé Lincoln en 2010-11 lors de la dernière place de League Two et de la descente en Conference."
+    },
+    {
+      "theme": "Ère moderne",
+      "level": 2,
+      "q": "Quel club Danny Cowley a-t-il rejoint en quittant Lincoln City en septembre 2019 ?",
+      "options": ["Sheffield Wednesday", "Barnsley", "Huddersfield Town", "Leeds United"],
+      "answer": 2,
+      "fact": "Danny Cowley a quitté Lincoln pour Huddersfield Town en septembre 2019 après deux promotions en trois saisons."
+    },
+    {
+      "theme": "Ère moderne",
+      "level": 2,
+      "q": "Quel entraîneur a mené Lincoln City en finale des play-offs de League One 2021 ?",
+      "options": ["Michael Skubala", "Mark Kennedy", "Danny Cowley", "Michael Appleton"],
+      "answer": 3,
+      "fact": "Michael Appleton a pris les rênes en septembre 2019 et a mené Lincoln en finale des play-offs 2021, perdue 2-1 contre Blackpool."
+    },
+    {
+      "theme": "Ère moderne",
+      "level": 2,
+      "q": "Quel club Lincoln City a-t-il battu en demi-finale des play-offs de League One 2021 ?",
+      "options": ["Sunderland", "Oxford United", "Charlton Athletic", "Ipswich Town"],
+      "answer": 0,
+      "fact": "Lincoln a battu Sunderland en demi-finale 2021 pour atteindre Wembley, où il s'est incliné contre Blackpool."
+    },
+    {
+      "theme": "Parcours en coupe",
+      "level": 2,
+      "q": "Quel club a battu Lincoln City 5-2 en finale des play-offs de Third Division 2003 ?",
+      "options": ["Rushden & Diamonds", "Bournemouth", "Southend United", "Northampton Town"],
+      "answer": 1,
+      "fact": "Bournemouth s'est imposé 5-2 au Millennium Stadium de Cardiff pour priver Lincoln de la montée en 2003."
+    },
+    {
+      "theme": "Parcours en coupe",
+      "level": 2,
+      "q": "Quel club a battu Lincoln City 2-0 en finale des play-offs de League Two 2005 ?",
+      "options": ["Cheltenham Town", "Macclesfield Town", "Southend United", "Bristol Rovers"],
+      "answer": 2,
+      "fact": "Southend United a gagné 2-0 au Millennium Stadium lors de la finale 2005. Lincoln a perdu les finales des play-offs en 2003 et 2005."
+    },
+    {
+      "theme": "Records et origines",
+      "level": 2,
+      "q": "Combien de finales des play-offs Lincoln City a-t-il perdues lors de ses cinq saisons consécutives de play-offs de 2002 à 2007 ?",
+      "options": ["Une", "Trois", "Quatre", "Deux"],
+      "answer": 3,
+      "fact": "Lincoln a perdu les finales 2003 et 2005 et s'est incliné en demi-finales en 2004, 2006 et 2007, un record dans la compétition."
+    },
+    {
+      "theme": "Records et origines",
+      "level": 3,
+      "q": "Qui a marqué un record du club de 45 buts pour Lincoln City lors de la saison 1931-32 ?",
+      "options": ["Allan Hall", "Andy Graver", "Albert Iremonger", "Shane Nicholson"],
+      "answer": 0,
+      "fact": "Allan Hall a marqué 45 buts en 1931-32 lors du sacre de Lincoln en Third Division North."
+    },
+    {
+      "theme": "Records et origines",
+      "level": 3,
+      "q": "Quel joueur de Lincoln City est devenu le plus jeune débutant de l'histoire du club, à 16 ans et 112 jours, en 1986 ?",
+      "options": ["Albert Iremonger", "Shane Nicholson", "Grant Brown", "Andy Graver"],
+      "answer": 1,
+      "fact": "Shane Nicholson a joué contre Charlton Athletic en League Cup le 23 septembre 1986, à 16 ans et 112 jours."
+    },
+    {
+      "theme": "Records et origines",
+      "level": 3,
+      "q": "Quel gardien a joué pour Lincoln City à l'âge de 42 ans et 312 jours en avril 1927 ?",
+      "options": ["Shane Nicholson", "Bill Anderson", "Albert Iremonger", "Alan Kelly"],
+      "answer": 2,
+      "fact": "Albert Iremonger est le joueur le plus âgé de l'histoire de Lincoln, apparu contre Doncaster Rovers en avril 1927."
+    },
+    {
+      "theme": "Légendes",
+      "level": 3,
+      "q": "Quel entraîneur a dirigé Lincoln City pendant 855 matchs entre 1946 et 1965 ?",
+      "options": ["Harry Parkes", "David Calderhead", "Colin Murphy", "Bill Anderson"],
+      "answer": 3,
+      "fact": "Bill Anderson est l'entraîneur le plus ancien de Lincoln, avec 855 matchs dirigés."
+    },
+    {
+      "theme": "Légendes",
+      "level": 3,
+      "q": "Quel entraîneur de Lincoln City de 1900 à 1909 a ensuite dirigé Chelsea pendant plus de 25 ans ?",
+      "options": ["David Calderhead", "Harry Parkes", "Bill Anderson", "Colin Murphy"],
+      "answer": 0,
+      "fact": "David Calderhead a dirigé Lincoln de 1900 à 1909, puis Chelsea de 1907 à 1933."
+    },
+    {
+      "theme": "Légendes",
+      "level": 3,
+      "q": "Quel entraîneur a mené Lincoln City en play-offs lors de ses quatre saisons entre 2002 et 2006 ?",
+      "options": ["Peter Jackson", "Keith Alexander", "Colin Murphy", "John Schofield"],
+      "answer": 1,
+      "fact": "Keith Alexander a dirigé Lincoln de 2002 à 2006, atteignant les play-offs lors de chacune de ses quatre saisons."
+    },
+    {
+      "theme": "Ère moderne",
+      "level": 3,
+      "q": "Quel club a éliminé Lincoln City lors des play-offs de League Two 2018 ?",
+      "options": ["Notts County", "Wycombe Wanderers", "Exeter City", "Coventry City"],
+      "answer": 2,
+      "fact": "Exeter City a battu Lincoln en demi-finale des play-offs 2018, puis a perdu la finale contre Coventry City."
+    },
+    {
+      "theme": "Parcours en coupe",
+      "level": 3,
+      "q": "Quel club a recruté le héros de la FA Cup de Lincoln City, Sean Raggett, en août 2017 ?",
+      "options": ["Hull City", "Ipswich Town", "Brighton & Hove Albion", "Norwich City"],
+      "answer": 3,
+      "fact": "Raggett a marqué le but vainqueur à Burnley en février 2017 et a rejoint Norwich City en août de la même année."
+    },
+    {
+      "theme": "Ère moderne",
+      "level": 3,
+      "q": "Quel club Lincoln City a-t-il battu en demi-finale de l'EFL Trophy 2017-18 pour atteindre Wembley ?",
+      "options": ["Chelsea Under-21", "Peterborough United", "Rochdale", "Oldham Athletic"],
+      "answer": 0,
+      "fact": "Lincoln a battu les moins de 21 ans de Chelsea en demi-finale 2018 pour atteindre pour la première fois la finale de l'EFL Trophy à Wembley."
+    },
+    {
+      "theme": "Ère moderne",
+      "level": 3,
+      "q": "Dans quelle compétition Lincoln City a-t-il atteint le quatrième tour en 1967-68 et en 2022-23, son meilleur parcours ?",
+      "options": ["FA Trophy", "League Cup", "FA Cup", "EFL Trophy"],
+      "answer": 1,
+      "fact": "Les meilleurs parcours de Lincoln en League Cup ont eu lieu en 1967-68 et 2022-23, avec un quatrième tour à chaque fois."
+    }
+  ]
+}

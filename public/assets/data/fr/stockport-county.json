@@ -1,0 +1,694 @@
+{
+  "id": "stockport-county",
+  "questions": [
+    {
+      "theme": "Identité du club",
+      "level": 1,
+      "q": "Quel est le surnom du Stockport County ?",
+      "options": [
+        "The Hatters",
+        "The Boro",
+        "The Latics",
+        "The Chairboys"
+      ],
+      "answer": 0,
+      "fact": "Stockport County est surnommé les Hatters (les Chapeliers) en référence à l'ancienne industrie chapelière de la ville."
+    },
+    {
+      "theme": "Identité du club",
+      "level": 1,
+      "q": "Quel stade est le terrain de Stockport County ?",
+      "options": [
+        "Broadhall Way",
+        "Edgeley Park",
+        "Adams Park",
+        "Springfield Park"
+      ],
+      "answer": 1,
+      "fact": "Stockport joue à Edgeley Park, dans le quartier d'Edgeley, depuis 1902. Le stade compte environ 10 850 places."
+    },
+    {
+      "theme": "Histoire du club",
+      "level": 1,
+      "q": "En quelle année le Stockport County a-t-il été fondé ?",
+      "options": [
+        "1890",
+        "1883",
+        "1902",
+        "1905"
+      ],
+      "answer": 1,
+      "fact": "Le club a été formé en 1883 sous le nom de Heaton Norris Rovers par des élèves de l'école du dimanche de Stockport."
+    },
+    {
+      "theme": "Histoire du club",
+      "level": 1,
+      "q": "Quel était le nom d'origine du club ?",
+      "options": [
+        "Heaton Norris Rovers",
+        "Stockport FC",
+        "Edgeley Rovers",
+        "Stockport Town"
+      ],
+      "answer": 0,
+      "fact": "Le club a joué sous le nom de Heaton Norris Rovers jusqu'en 1890, année où il a pris le nom de Stockport County."
+    },
+    {
+      "theme": "Histoire du club",
+      "level": 1,
+      "q": "En quelle année Stockport s'est-il installé à Edgeley Park ?",
+      "options": [
+        "1889",
+        "1914",
+        "1921",
+        "1902"
+      ],
+      "answer": 3,
+      "fact": "Stockport a quitté Green Lane pour s'installer à Edgeley Park en 1902."
+    },
+    {
+      "theme": "Identité du club",
+      "level": 1,
+      "q": "D'où vient le surnom « The Hatters » ?",
+      "options": [
+        "Un personnage de dessin animé",
+        "Les filatures de coton de la ville",
+        "Une brasserie locale",
+        "L'industrie chapelière de la ville"
+      ],
+      "answer": 3,
+      "fact": "Le surnom les Hatters vient de l'ancienne industrie chapelière de Stockport."
+    },
+    {
+      "theme": "Identité du club",
+      "level": 1,
+      "q": "Quelles sont les couleurs de Stockport, portées depuis 1914 ?",
+      "options": [
+        "Rouge et blanc",
+        "Bordeaux et bleu",
+        "Bleu et blanc",
+        "Noir et blanc"
+      ],
+      "answer": 2,
+      "fact": "Stockport porte le bleu et blanc depuis 1914 ; ses couleurs d'origine étaient le rouge et blanc."
+    },
+    {
+      "theme": "Identité du club",
+      "level": 1,
+      "q": "Dans quelle division joue le Stockport County en 2026-27 ?",
+      "options": [
+        "League Two",
+        "League One",
+        "Championship",
+        "National League"
+      ],
+      "answer": 1,
+      "fact": "Stockport joue en EFL League One, la troisième division, en 2026-27."
+    },
+    {
+      "theme": "Identité du club",
+      "level": 1,
+      "q": "Dans quelle ville se trouve Edgeley Park ?",
+      "options": [
+        "Stockport",
+        "Bolton",
+        "Manchester",
+        "Macclesfield"
+      ],
+      "answer": 0,
+      "fact": "Edgeley Park se trouve à Edgeley, Stockport, dans le Grand Manchester."
+    },
+    {
+      "theme": "Palmarès et records",
+      "level": 1,
+      "q": "Quel titre de champion Stockport a-t-il remporté en 2023-24 ?",
+      "options": [
+        "League One",
+        "National League",
+        "League Two",
+        "Championship"
+      ],
+      "answer": 2,
+      "fact": "Stockport a remporté le titre de League Two en 2023-24, son premier titre en EFL depuis 57 ans."
+    },
+    {
+      "theme": "Ère moderne",
+      "level": 1,
+      "q": "Quel club Stockport a-t-il battu 5-2 à l'extérieur le 16 avril 2024 pour décrocher le titre de League Two ?",
+      "options": [
+        "Bradford City",
+        "Mansfield Town",
+        "Wrexham",
+        "Notts County"
+      ],
+      "answer": 3,
+      "fact": "Un triplé du capitaine Paddy Madden a aidé Stockport à gagner 5-2 à Notts County le 16 avril 2024 pour décrocher le titre de League Two 2023-24."
+    },
+    {
+      "theme": "Histoire du club",
+      "level": 1,
+      "q": "En quelle année Stockport est-il revenu en Football League après 11 ans d'absence ?",
+      "options": [
+        "2018",
+        "2019",
+        "2024",
+        "2022"
+      ],
+      "answer": 3,
+      "fact": "Stockport est revenu en EFL en 2022 après avoir remporté le titre de National League."
+    },
+    {
+      "theme": "Ère moderne",
+      "level": 1,
+      "q": "Quel club a battu Stockport en finale de l'EFL Trophy 2026 à Wembley ?",
+      "options": [
+        "Peterborough United",
+        "Bolton Wanderers",
+        "Luton Town",
+        "Leyton Orient"
+      ],
+      "answer": 2,
+      "fact": "Luton Town a battu Stockport 3-1 en finale de l'EFL Trophy 2026 à Wembley le 12 avril 2026."
+    },
+    {
+      "theme": "Stade et supporters",
+      "level": 1,
+      "q": "Quel est le nom de la grande tribune à deux niveaux derrière le but à Edgeley Park ?",
+      "options": [
+        "Cheadle End",
+        "Railway End",
+        "Popular Side",
+        "Danny Bergara Stand"
+      ],
+      "answer": 0,
+      "fact": "Le Cheadle End, ouvert en 1995, est la grande tribune à deux niveaux derrière le but à Edgeley Park."
+    },
+    {
+      "theme": "Stade et supporters",
+      "level": 1,
+      "q": "Quel chant de supporters parle d'hériter d'une écharpe bleue et blanche et d'aller à Edgeley Park ?",
+      "options": [
+        "On the Ball City",
+        "Yma o Hyd",
+        "Blue Moon",
+        "The Scarf My Father Wore"
+      ],
+      "answer": 3,
+      "fact": "The Scarf My Father Wore est un chant des supporters de Stockport sur l'héritage d'une écharpe bleue et blanche et sur Edgeley Park."
+    },
+    {
+      "theme": "Palmarès et records",
+      "level": 2,
+      "q": "Quelle compétition Stockport a-t-il remportée en 1921-22, son premier titre de Football League ?",
+      "options": [
+        "Third Division North",
+        "Fourth Division",
+        "Second Division",
+        "Lancashire League"
+      ],
+      "answer": 0,
+      "fact": "Stockport a remporté son premier titre de Football League en 1921-22, la première saison de la Third Division North."
+    },
+    {
+      "theme": "Histoire du club",
+      "level": 2,
+      "q": "En quelle année Heaton Norris Rovers a-t-il changé de nom pour devenir Stockport County ?",
+      "options": [
+        "1883",
+        "1900",
+        "1890",
+        "1914"
+      ],
+      "answer": 2,
+      "fact": "Le club a pris le nom de Stockport County en 1890, l'année suivant l'obtention du statut de county borough par Stockport."
+    },
+    {
+      "theme": "Légendes",
+      "level": 2,
+      "q": "Quel ancien joueur et entraîneur de Stockport a connu trois passages distincts à la tête du club ?",
+      "options": [
+        "Dave Jones",
+        "Jim Gannon",
+        "Carlton Palmer",
+        "Dietmar Hamann"
+      ],
+      "answer": 1,
+      "fact": "Jim Gannon a connu trois passages comme entraîneur de Stockport : 2005-09, 2011-13 et 2016-19."
+    },
+    {
+      "theme": "Histoire du club",
+      "level": 2,
+      "q": "Quel ancien gardien de Manchester City a été directeur général de Stockport dans les années 1960 ?",
+      "options": [
+        "Alex Stepney",
+        "Frank Swift",
+        "Joe Corrigan",
+        "Bert Trautmann"
+      ],
+      "answer": 3,
+      "fact": "Bert Trautmann a été directeur général de Stockport à partir de 1964-65, et le club a déplacé ses matches au vendredi soir pour attirer du public."
+    },
+    {
+      "theme": "Épopées de coupe",
+      "level": 2,
+      "q": "Quel club a battu Stockport 2-1 au total en demi-finales de la League Cup 1996-97 ?",
+      "options": [
+        "Arsenal",
+        "Liverpool",
+        "Middlesbrough",
+        "Aston Villa"
+      ],
+      "answer": 2,
+      "fact": "Stockport s'est incliné 2-1 au total face à Middlesbrough en demi-finales de la League Cup 1996-97, après avoir perdu 2-0 à domicile à l'aller."
+    },
+    {
+      "theme": "Épopées de coupe",
+      "level": 2,
+      "q": "Quel club de Premier League Stockport a-t-il battu 1-0 à Ewood Park au troisième tour de la League Cup 1996-97 ?",
+      "options": [
+        "Burnley",
+        "Bolton Wanderers",
+        "Wigan Athletic",
+        "Blackburn Rovers"
+      ],
+      "answer": 3,
+      "fact": "Stockport a gagné 1-0 chez les Blackburn Rovers au troisième tour de la League Cup 1996-97."
+    },
+    {
+      "theme": "Épopées de coupe",
+      "level": 2,
+      "q": "En quart de finale de la League Cup 1996-97, Stockport a fait 2-2 à domicile puis gagné le match à rejouer 2-1 à l'extérieur chez quel club ?",
+      "options": [
+        "West Ham United",
+        "Southampton",
+        "Wimbledon",
+        "Sheffield Wednesday"
+      ],
+      "answer": 1,
+      "fact": "Stockport a fait 2-2 avec Southampton à Edgeley Park puis a gagné 2-1 à The Dell pour atteindre les demi-finales."
+    },
+    {
+      "theme": "Légendes",
+      "level": 2,
+      "q": "Qui était le capitaine de Stockport lors de la saison 1996-97, la plus réussie de l'histoire du club ?",
+      "options": [
+        "Paul Jones",
+        "Kevin Francis",
+        "Chris Marsden",
+        "Mike Flynn"
+      ],
+      "answer": 3,
+      "fact": "Mike Flynn était le capitaine de Stockport lors de la saison 1996-97, lorsque le club a atteint les demi-finales de la League Cup et obtenu la montée."
+    },
+    {
+      "theme": "Palmarès et records",
+      "level": 2,
+      "q": "Quel est le meilleur classement de Stockport en championnat ?",
+      "options": [
+        "1er de Second Division",
+        "3e de League One",
+        "8e de First Division",
+        "6e de Premier League"
+      ],
+      "answer": 2,
+      "fact": "Stockport a terminé 8e de First Division en 1997-98, sa première saison en deuxième division, à deux places des play-offs."
+    },
+    {
+      "theme": "Palmarès et records",
+      "level": 2,
+      "q": "Combien de fois Stockport a-t-il atteint une finale à Wembley dans les années 1990 sans la gagner ?",
+      "options": [
+        "Quatre",
+        "Deux",
+        "Six",
+        "Trois"
+      ],
+      "answer": 0,
+      "fact": "Stockport a atteint quatre finales à Wembley dans les années 1990 (deux finales du Football League Trophy et deux finales de play-offs) et les a toutes perdues."
+    },
+    {
+      "theme": "Épopées de coupe",
+      "level": 2,
+      "q": "Quel club a battu Stockport 1-0 en finale de l'Associate Members' Cup 1992 à Wembley ?",
+      "options": [
+        "Stoke City",
+        "Port Vale",
+        "Bolton Wanderers",
+        "Middlesbrough"
+      ],
+      "answer": 0,
+      "fact": "Stoke City a battu Stockport 1-0 en finale de l'Associate Members' Cup 1992 à Wembley."
+    },
+    {
+      "theme": "Légendes",
+      "level": 2,
+      "q": "Quel entraîneur uruguayen a mené Stockport à quatre visites à Wembley entre 1989 et 1995 ?",
+      "options": [
+        "Dave Jones",
+        "Gustavo Poyet",
+        "Danny Bergara",
+        "Gary Megson"
+      ],
+      "answer": 2,
+      "fact": "Danny Bergara a entraîné Stockport de 1989 à 1995 et a mené le club quatre fois à Wembley."
+    },
+    {
+      "theme": "Histoire du club",
+      "level": 2,
+      "q": "Pendant combien d'années Stockport a-t-il joué sans interruption en Football League avant sa relégation en 2011 ?",
+      "options": [
+        "106",
+        "90",
+        "115",
+        "75"
+      ],
+      "answer": 0,
+      "fact": "Stockport a joué en Football League sans interruption de 1905 jusqu'à sa relégation en 2011, soit 106 ans."
+    },
+    {
+      "theme": "Ère moderne",
+      "level": 2,
+      "q": "Quel ancien milieu de Liverpool et d'Allemagne a été nommé entraîneur de Stockport en 2011 ?",
+      "options": [
+        "Karl-Heinz Riedle",
+        "Dietmar Hamann",
+        "Christian Ziege",
+        "Markus Babbel"
+      ],
+      "answer": 1,
+      "fact": "Dietmar Hamann a été nommé entraîneur de Stockport en juillet 2011 mais a démissionné en novembre 2011 après seulement trois victoires en 19 matches."
+    },
+    {
+      "theme": "Palmarès et records",
+      "level": 2,
+      "q": "Combien de points Stockport a-t-il obtenus lors de sa saison de titre en National League 2021-22 ?",
+      "options": [
+        "87",
+        "94",
+        "88",
+        "99"
+      ],
+      "answer": 1,
+      "fact": "Stockport a remporté la National League en 2021-22 avec 94 points en 44 matches, en marquant 87 buts."
+    },
+    {
+      "theme": "Ère moderne",
+      "level": 2,
+      "q": "Quel entraîneur a été nommé en novembre 2021 et a mené Stockport au titre de National League ?",
+      "options": [
+        "Simon Rusk",
+        "Jim Gannon",
+        "Jimmy McNulty",
+        "Dave Challinor"
+      ],
+      "answer": 3,
+      "fact": "Dave Challinor a été nommé entraîneur de Stockport en novembre 2021 et a mené le club au titre de National League."
+    },
+    {
+      "theme": "Ère moderne",
+      "level": 2,
+      "q": "Quel club a battu Stockport aux tirs au but en finale des play-offs de League Two 2023 ?",
+      "options": [
+        "Salford City",
+        "Carlisle United",
+        "Leyton Orient",
+        "Mansfield Town"
+      ],
+      "answer": 1,
+      "fact": "Carlisle United a battu Stockport en finale des play-offs de League Two 2023, gagnant 5-4 aux tirs au but après un 1-1."
+    },
+    {
+      "theme": "Ère moderne",
+      "level": 2,
+      "q": "Quel homme d'affaires local a racheté le Stockport County en janvier 2020 et effacé les dettes du club ?",
+      "options": [
+        "Brendan Elwood",
+        "Brian Kennedy",
+        "Mark Stott",
+        "Vic Bernard"
+      ],
+      "answer": 2,
+      "fact": "L'homme d'affaires local Mark Stott a racheté le Stockport County en janvier 2020 et effacé les dettes du club."
+    },
+    {
+      "theme": "Stade et supporters",
+      "level": 2,
+      "q": "L'affluence record de Stockport, 27 833 spectateurs à Edgeley Park, a été réalisée lors d'un match de FA Cup contre quel club en 1950 ?",
+      "options": [
+        "Newcastle United",
+        "Manchester United",
+        "Liverpool",
+        "Everton"
+      ],
+      "answer": 2,
+      "fact": "L'affluence record à Edgeley Park est de 27 833 spectateurs, pour un cinquième tour de FA Cup contre Liverpool le 11 février 1950."
+    },
+    {
+      "theme": "Ère moderne",
+      "level": 2,
+      "q": "Quel club a battu Stockport en finale des play-offs de League One 2025-26 à Wembley ?",
+      "options": [
+        "Leyton Orient",
+        "Bolton Wanderers",
+        "Luton Town",
+        "Bradford City"
+      ],
+      "answer": 1,
+      "fact": "Bolton Wanderers a battu Stockport en finale des play-offs de League One 2025-26 à Wembley, après que Stockport a terminé troisième du championnat."
+    },
+    {
+      "theme": "Histoire du club",
+      "level": 3,
+      "q": "Que s'est-il passé avec la tribune principale en bois d'Edgeley Park le 23 juillet 1935 ?",
+      "options": [
+        "Elle a été démolie",
+        "Elle a brûlé",
+        "Elle a été déplacée",
+        "Elle a été reconstruite pour devenir le Cheadle End"
+      ],
+      "answer": 1,
+      "fact": "La tribune principale en bois d'Edgeley Park a brûlé le 23 juillet 1935, détruisant les archives du club."
+    },
+    {
+      "theme": "Palmarès et records",
+      "level": 3,
+      "q": "Stockport a accueilli Doncaster Rovers lors d'un match de League Three North Cup en 1946 qui a duré combien de minutes ?",
+      "options": [
+        "203",
+        "150",
+        "120",
+        "180"
+      ],
+      "answer": 0,
+      "fact": "Le match de mars 1946 a duré 203 minutes et est considéré comme le plus long match de football professionnel."
+    },
+    {
+      "theme": "Légendes",
+      "level": 3,
+      "q": "Quel gardien de Stockport a été appelé par l'Angleterre en 1924 et a gardé sa cage inviolée lors d'une victoire 4-0 contre la Belgique ?",
+      "options": [
+        "Paul Jones",
+        "Bert Trautmann",
+        "Harry Hardy",
+        "Ben Hinchliffe"
+      ],
+      "answer": 2,
+      "fact": "Le gardien Harry Hardy a été sélectionné avec l'Angleterre en 1924 et a gardé sa cage inviolée lors d'une victoire 4-0 contre la Belgique."
+    },
+    {
+      "theme": "Palmarès et records",
+      "level": 3,
+      "q": "Stockport a battu quel club devant 18 500 spectateurs à Edgeley Park pour remporter le titre de Third Division North 1921-22 ?",
+      "options": [
+        "Lincoln City",
+        "Darlington",
+        "Wrexham",
+        "Rochdale"
+      ],
+      "answer": 1,
+      "fact": "Stockport a battu Darlington devant 18 500 spectateurs à Edgeley Park pour remporter le titre de Third Division North 1921-22."
+    },
+    {
+      "theme": "Histoire du club",
+      "level": 3,
+      "q": "Quel club Stockport a-t-il battu lors de la dernière journée de la saison 1936-37 pour remporter le titre de Third Division North ?",
+      "options": [
+        "Walsall",
+        "Darlington",
+        "Chesterfield",
+        "Lincoln City"
+      ],
+      "answer": 3,
+      "fact": "Stockport a remporté le titre de Third Division North 1936-37 lors de la dernière journée contre Lincoln City, devant plus de 27 000 spectateurs."
+    },
+    {
+      "theme": "Palmarès et records",
+      "level": 3,
+      "q": "Quel titre de division Stockport a-t-il remporté en 1966-67 ?",
+      "options": [
+        "Third Division",
+        "Fourth Division",
+        "Second Division",
+        "Third Division North"
+      ],
+      "answer": 1,
+      "fact": "Stockport a remporté le titre de Fourth Division en 1966-67, retrouvant la Third Division."
+    },
+    {
+      "theme": "Histoire du club",
+      "level": 3,
+      "q": "Quel président de Stockport a réintroduit le maillot bleu roi en 1964-65 et déplacé les matches au vendredi soir ?",
+      "options": [
+        "Brian Kennedy",
+        "Brendan Elwood",
+        "Vic Bernard",
+        "Mark Stott"
+      ],
+      "answer": 2,
+      "fact": "Le président Vic Bernard a réintroduit le maillot bleu roi en 1964-65 et déplacé les matches au vendredi soir pour augmenter les recettes."
+    },
+    {
+      "theme": "Ère moderne",
+      "level": 3,
+      "q": "En quelle année Stockport a-t-il été placé en administration pour des dettes d'environ 300 000 livres ?",
+      "options": [
+        "2011",
+        "2005",
+        "2009",
+        "2003"
+      ],
+      "answer": 2,
+      "fact": "Stockport a été placé en administration en avril 2009 pour un prêt d'environ 300 000 livres et une dette fiscale de 250 000 livres."
+    },
+    {
+      "theme": "Ère moderne",
+      "level": 3,
+      "q": "En quelle année Stockport a-t-il été relégué hors de la Football League pour la première fois de son histoire ?",
+      "options": [
+        "2011",
+        "2013",
+        "2009",
+        "2002"
+      ],
+      "answer": 0,
+      "fact": "Stockport a été relégué de League Two en 2011 pour la première fois de son histoire."
+    },
+    {
+      "theme": "Ère moderne",
+      "level": 3,
+      "q": "En quelle année Stockport est-il descendu en sixième division, la Conference North ?",
+      "options": [
+        "2013",
+        "2011",
+        "2015",
+        "2019"
+      ],
+      "answer": 0,
+      "fact": "Stockport est descendu en Conference North lors de la dernière journée de la saison 2012-13."
+    },
+    {
+      "theme": "Palmarès et records",
+      "level": 3,
+      "q": "Quel titre Stockport a-t-il remporté en 2018-19 sous Jim Gannon, son premier titre en championnat depuis 52 ans ?",
+      "options": [
+        "National League North",
+        "National League",
+        "League Two",
+        "Conference Premier"
+      ],
+      "answer": 0,
+      "fact": "Stockport a remporté la National League North en 2018-19 sous Jim Gannon, son premier titre en championnat depuis 52 ans."
+    },
+    {
+      "theme": "Stade et supporters",
+      "level": 3,
+      "q": "Quel club de rugby à XIII a partagé Edgeley Park avec Stockport de 2003 à 2012 ?",
+      "options": [
+        "Warrington Wolves",
+        "Wigan Warriors",
+        "Salford City Reds",
+        "Sale Sharks"
+      ],
+      "answer": 3,
+      "fact": "Les Sale Sharks ont partagé Edgeley Park avec Stockport de 2003 jusqu'au départ du club de rugby en 2012."
+    },
+    {
+      "theme": "Épopées de coupe",
+      "level": 3,
+      "q": "Après un 1-1 à Upton Park, quel club de Premier League Stockport a-t-il battu 2-1 lors du match à rejouer à Edgeley Park en League Cup 1996-97 ?",
+      "options": [
+        "Sheffield Wednesday",
+        "Southampton",
+        "Wimbledon",
+        "West Ham United"
+      ],
+      "answer": 3,
+      "fact": "Stockport a fait 1-1 à West Ham United, puis a gagné le match à rejouer du quatrième tour 2-1 à Edgeley Park."
+    },
+    {
+      "theme": "Légendes",
+      "level": 3,
+      "q": "Quel club Dave Jones a-t-il rejoint après avoir quitté Stockport en juin 1997 ?",
+      "options": [
+        "Southampton",
+        "Cardiff City",
+        "Wolverhampton Wanderers",
+        "Leeds United"
+      ],
+      "answer": 0,
+      "fact": "Dave Jones a quitté Stockport pour Southampton en juin 1997 après deux ans à la tête du club à Edgeley Park."
+    },
+    {
+      "theme": "Légendes",
+      "level": 3,
+      "q": "Quel entraîneur de Stockport est devenu le premier Sud-Américain à mener une équipe anglaise à Wembley ?",
+      "options": [
+        "Gary Megson",
+        "Dave Jones",
+        "Danny Bergara",
+        "Jim Gannon"
+      ],
+      "answer": 2,
+      "fact": "Danny Bergara a été le premier Sud-Américain à entraîner une équipe anglaise à Wembley, en finale 1992."
+    },
+    {
+      "theme": "Ère moderne",
+      "level": 3,
+      "q": "Quel ancien défenseur de l'Angleterre a été nommé entraîneur de Stockport en novembre 2001 ?",
+      "options": [
+        "Brian Laws",
+        "Des Walker",
+        "Nigel Pearson",
+        "Carlton Palmer"
+      ],
+      "answer": 3,
+      "fact": "L'ancien défenseur de l'Angleterre Carlton Palmer a été nommé entraîneur de Stockport en novembre 2001 mais n'a pas pu éviter la relégation."
+    },
+    {
+      "theme": "Épopées de coupe",
+      "level": 3,
+      "q": "Stockport est revenu au score pour battre quel club 3-2 en finale des play-offs de League Two 2008 à Wembley ?",
+      "options": [
+        "Hereford United",
+        "Rochdale",
+        "Wycombe Wanderers",
+        "Darlington"
+      ],
+      "answer": 1,
+      "fact": "Stockport est revenu au score pour battre Rochdale 3-2 en finale des play-offs de League Two 2008 à Wembley et monter en League One."
+    },
+    {
+      "theme": "Palmarès et records",
+      "level": 3,
+      "q": "La série de 12 victoires consécutives de Stockport en 2023-24 a égalé le record de quelle division ?",
+      "options": [
+        "League Two",
+        "League One",
+        "National League",
+        "Championship"
+      ],
+      "answer": 0,
+      "fact": "La série de 12 victoires consécutives de Stockport en 2023-24 a égalé le record de League Two."
+    }
+  ]
+}

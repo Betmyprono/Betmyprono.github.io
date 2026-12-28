@@ -1,0 +1,694 @@
+{
+  "id": "benfica",
+  "questions": [
+    {
+      "theme": "Identité du club",
+      "level": 1,
+      "q": "Dans quelle ville le Benfica est-il basé ?",
+      "options": [
+        "Lisbonne",
+        "Porto",
+        "Braga",
+        "Setúbal"
+      ],
+      "answer": 0,
+      "fact": "Le Sport Lisboa e Benfica est basé à Lisbonne, où il partage la ville avec son rival du Sporting CP."
+    },
+    {
+      "theme": "Identité du club",
+      "level": 1,
+      "q": "Quel est le surnom du Benfica ?",
+      "options": [
+        "Os Leões",
+        "Os Dragões",
+        "Os Tripeiros",
+        "As Águias"
+      ],
+      "answer": 3,
+      "fact": "Le Benfica est surnommé As Águias (les Aigles) d'après l'aigle qui surmonte son écusson. Ses supporters l'appellent aussi O Glorioso (le Glorieux)."
+    },
+    {
+      "theme": "Identité du club",
+      "level": 1,
+      "q": "À quelle date le Benfica a-t-il été fondé ?",
+      "options": [
+        "28 février 1904",
+        "1er juillet 1906",
+        "2 octobre 1893",
+        "1er juillet 1899"
+      ],
+      "answer": 0,
+      "fact": "Le Benfica a été fondé le 28 février 1904 sous le nom de Sport Lisboa. Le club a pris son nom actuel en 1908 après sa fusion avec le Grupo Sport Benfica."
+    },
+    {
+      "theme": "Identité du club",
+      "level": 1,
+      "q": "Quelles sont les principales couleurs du maillot du Benfica ?",
+      "options": [
+        "Rouge et blanc",
+        "Vert et blanc",
+        "Bleu et blanc",
+        "Noir et blanc"
+      ],
+      "answer": 0,
+      "fact": "Le Benfica porte des maillots rouges et est connu sous le nom d'Os Encarnados (les Rouges)."
+    },
+    {
+      "theme": "Identité du club",
+      "level": 2,
+      "q": "Quelle est la devise du Benfica, inscrite sur l'écusson du club ?",
+      "options": [
+        "E pluribus unum",
+        "Esforço, Dedicação, Devoção e Glória",
+        "Més que un club",
+        "Plus ultra"
+      ],
+      "answer": 0,
+      "fact": "E pluribus unum signifie en latin « De plusieurs, un seul ». L'écusson porte aussi une roue de bicyclette, car le cyclisme fut l'un des premiers sports du Benfica."
+    },
+    {
+      "theme": "Identité du club",
+      "level": 2,
+      "q": "Quel est le titre de l'hymne officiel du Benfica ?",
+      "options": [
+        "A Marcha do Sporting",
+        "Hino dos Campeões",
+        "Glorioso SLB",
+        "Ser Benfiquista"
+      ],
+      "answer": 3,
+      "fact": "Ser Benfiquista est chanté au début de chaque match à domicile du Benfica. Glorioso SLB est un célèbre chant des tribunes, pas l'hymne."
+    },
+    {
+      "theme": "Identité du club",
+      "level": 2,
+      "q": "Comment s'appelle l'aigle qui survole l'Estádio da Luz avant les matchs à domicile du Benfica ?",
+      "options": [
+        "Vitória",
+        "Jubas",
+        "Faro",
+        "Rabito"
+      ],
+      "answer": 0,
+      "fact": "L'aigle du Benfica s'appelle Vitória, ce qui signifie « Victoire » en portugais. Jubas est le lion mascotte du Sporting."
+    },
+    {
+      "theme": "Estádio da Luz",
+      "level": 1,
+      "q": "Comment s'appelle le stade du Benfica ?",
+      "options": [
+        "Estádio José Alvalade",
+        "Estádio do Restelo",
+        "Estádio do Dragão",
+        "Estádio da Luz"
+      ],
+      "answer": 3,
+      "fact": "Le Benfica joue à l'Estádio da Luz, à Lisbonne. L'Estádio José Alvalade appartient au Sporting et l'Estádio do Dragão au FC Porto."
+    },
+    {
+      "theme": "Estádio da Luz",
+      "level": 1,
+      "q": "Que signifie « Luz » en français ?",
+      "options": [
+        "Aigle",
+        "Gloire",
+        "Rouge",
+        "Lumière"
+      ],
+      "answer": 3,
+      "fact": "Luz signifie « Lumière ». Le stade tire son nom du quartier de Luz, à Lisbonne."
+    },
+    {
+      "theme": "Estádio da Luz",
+      "level": 1,
+      "q": "En quelle année l'actuel Estádio da Luz a-t-il été inauguré ?",
+      "options": [
+        "1954",
+        "1999",
+        "2014",
+        "2003"
+      ],
+      "answer": 3,
+      "fact": "L'actuel Estádio da Luz a ouvert en 2003, en remplacement de l'ancien stade du même nom. Il a été construit pour l'Euro 2004."
+    },
+    {
+      "theme": "Estádio da Luz",
+      "level": 3,
+      "q": "L'Estádio da Luz a accueilli la finale de quelle compétition de l'UEFA en 2014 et en 2020 ?",
+      "options": [
+        "Finale de la Ligue Europa",
+        "Finale de la Ligue des champions",
+        "Finale de la Coupe des vainqueurs de coupe",
+        "Supercoupe de l'UEFA"
+      ],
+      "answer": 1,
+      "fact": "L'Estádio da Luz a accueilli la finale de la Ligue des champions 2014, où le Real Madrid a battu l'Atlético Madrid 4-3 après prolongation, et la finale 2020, où le Bayern Munich a battu le Paris Saint-Germain 1-0."
+    },
+    {
+      "theme": "Estádio da Luz",
+      "level": 3,
+      "q": "Quelle était la capacité maximale de l'ancien Estádio da Luz, quand il était le plus grand stade d'Europe ?",
+      "options": [
+        "80 000",
+        "95 000",
+        "150 000",
+        "120 000"
+      ],
+      "answer": 3,
+      "fact": "L'ancien Estádio da Luz accueillait 120 000 spectateurs au milieu des années 1980, ce qui en faisait alors le plus grand stade d'Europe. Il a été démoli en 2002-03."
+    },
+    {
+      "theme": "Estádio da Luz",
+      "level": 2,
+      "q": "En quelle année le Benfica s'est-il installé dans l'Estádio da Luz d'origine ?",
+      "options": [
+        "1944",
+        "1954",
+        "1960",
+        "1972"
+      ],
+      "answer": 1,
+      "fact": "L'Estádio da Luz d'origine a ouvert en 1954 avec 40 000 places et a été agrandi à 70 000 en 1960."
+    },
+    {
+      "theme": "Gloire européenne",
+      "level": 1,
+      "q": "Combien de Coupes d'Europe le Benfica a-t-il remportées ?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "5"
+      ],
+      "answer": 1,
+      "fact": "Le Benfica a remporté la Coupe d'Europe en 1961 et 1962, deux fois de suite, et ne l'a plus gagnée depuis."
+    },
+    {
+      "theme": "Gloire européenne",
+      "level": 1,
+      "q": "En quelles années le Benfica a-t-il remporté la Coupe d'Europe ?",
+      "options": [
+        "1959 et 1960",
+        "1961 et 1962",
+        "1963 et 1965",
+        "1988 et 1990"
+      ],
+      "answer": 1,
+      "fact": "Le Benfica a remporté la Coupe d'Europe en 1960-61 et 1961-62 sous l'entraîneur hongrois Béla Guttmann."
+    },
+    {
+      "theme": "Gloire européenne",
+      "level": 3,
+      "q": "Quel club le Benfica a-t-il battu 3-2 en finale de la Coupe d'Europe 1961 à Berne ?",
+      "options": [
+        "Real Madrid",
+        "Milan",
+        "Eintracht Frankfurt",
+        "Barcelone"
+      ],
+      "answer": 3,
+      "fact": "Le Benfica a battu le FC Barcelone 3-2 en finale 1961 à Berne pour remporter sa première Coupe d'Europe. José Águas a marqué deux fois et Mário Coluna le troisième but."
+    },
+    {
+      "theme": "Gloire européenne",
+      "level": 3,
+      "q": "Quel club espagnol le Benfica a-t-il battu 5-3 en finale de la Coupe d'Europe 1962 à Amsterdam après avoir été mené 2-0 ?",
+      "options": [
+        "Real Madrid",
+        "Barcelone",
+        "Atlético Madrid",
+        "Athletic Bilbao"
+      ],
+      "answer": 0,
+      "fact": "Le Benfica, mené 2-0, a renversé le Real Madrid pour gagner 5-3 à Amsterdam. Eusébio a marqué deux fois et Ferenc Puskás a signé un triplé pour le Real."
+    },
+    {
+      "theme": "Gloire européenne",
+      "level": 3,
+      "q": "Comment appelle-t-on la malédiction que Béla Guttmann aurait jetée sur le Benfica après son départ du club en 1962 ?",
+      "options": [
+        "La malédiction de Lisbonne",
+        "La malédiction de l'Aigle",
+        "La malédiction de Guttmann",
+        "Le mauvais œil de Luz"
+      ],
+      "answer": 2,
+      "fact": "Guttmann aurait déclaré que le Benfica ne remporterait plus de coupe d'Europe pendant 100 ans. Depuis 1962, le Benfica a perdu toutes les finales européennes qu'il a disputées."
+    },
+    {
+      "theme": "Gloire européenne",
+      "level": 3,
+      "q": "Quel club anglais a battu le Benfica 4-1 après prolongation en finale de la Coupe d'Europe 1968 à Wembley ?",
+      "options": [
+        "Liverpool",
+        "Manchester United",
+        "Leeds United",
+        "Chelsea"
+      ],
+      "answer": 1,
+      "fact": "Manchester United a battu le Benfica 4-1 après prolongation en finale 1968. Eusébio avait égalisé pour le Benfica avant la prolongation."
+    },
+    {
+      "theme": "Gloire européenne",
+      "level": 3,
+      "q": "Dans quelle ville le Benfica a-t-il perdu la finale de la Ligue Europa 2013, 2-1 contre Chelsea ?",
+      "options": [
+        "Turin",
+        "Amsterdam",
+        "Dublin",
+        "Bâle"
+      ],
+      "answer": 1,
+      "fact": "Chelsea a battu le Benfica 2-1 à Amsterdam, Branislav Ivanović marquant de la tête dans le temps additionnel. Le Benfica a perdu la finale 2014 contre le Séville à Turin."
+    },
+    {
+      "theme": "Gloire européenne",
+      "level": 2,
+      "q": "Quel club espagnol a battu le Benfica aux tirs au but en finale de la Ligue Europa 2014 à Turin ?",
+      "options": [
+        "Valence",
+        "Séville",
+        "Atlético Madrid",
+        "Villarreal"
+      ],
+      "answer": 1,
+      "fact": "La finale s'est terminée 0-0 après prolongation et le Séville s'est imposé 4-2 aux tirs au but. C'était la deuxième finale de Ligue Europa perdue de suite par le Benfica."
+    },
+    {
+      "theme": "Palmarès et doublés",
+      "level": 1,
+      "q": "Combien de titres de Primeira Liga le Benfica avait-il remportés en 2026 ?",
+      "options": [
+        "26",
+        "30",
+        "38",
+        "45"
+      ],
+      "answer": 2,
+      "fact": "Le Benfica détient le record avec 38 titres de Primeira Liga. Le plus récent date de 2022-23. En 2025-26, le club a terminé troisième malgré une saison sans défaite, avec 23 victoires et 11 nuls."
+    },
+    {
+      "theme": "Palmarès et doublés",
+      "level": 1,
+      "q": "Quel trophée portugais le Benfica a-t-il remporté un record de 26 fois ?",
+      "options": [
+        "Taça da Liga",
+        "Supertaça",
+        "Taça de Portugal",
+        "Campeonato de Portugal"
+      ],
+      "answer": 2,
+      "fact": "Le Benfica a remporté 26 fois la Taça de Portugal, un record, dont quatre fois de suite."
+    },
+    {
+      "theme": "Palmarès et doublés",
+      "level": 2,
+      "q": "Lors de quelle saison le Benfica a-t-il réalisé le premier triplé championnat, coupe et coupe de la Ligue au Portugal ?",
+      "options": [
+        "2009-10",
+        "2013-14",
+        "2016-17",
+        "2022-23"
+      ],
+      "answer": 1,
+      "fact": "Sous Jorge Jesus, le Benfica a remporté la Primeira Liga, la Taça de Portugal et la Taça da Liga en 2013-14. C'était le premier triplé de ce genre dans le football portugais."
+    },
+    {
+      "theme": "Palmarès et doublés",
+      "level": 3,
+      "q": "Lors de quelle saison le Benfica a-t-il remporté son 38e titre de Primeira Liga ?",
+      "options": [
+        "2018-19",
+        "2016-17",
+        "2022-23",
+        "2013-14"
+      ],
+      "answer": 2,
+      "fact": "Roger Schmidt a mené le Benfica à son 38e titre de champion en 2022-23. Le club n'a plus gagné le championnat depuis."
+    },
+    {
+      "theme": "Palmarès et doublés",
+      "level": 2,
+      "q": "En quelle année le Benfica a-t-il remporté la première Taça da Liga, devenant le premier club à gagner toutes les grandes compétitions portugaises ?",
+      "options": [
+        "2008",
+        "2009",
+        "2010",
+        "2011"
+      ],
+      "answer": 1,
+      "fact": "Le Benfica a remporté la Taça da Liga 2008-09, la première de ses huit coupes de la Ligue (record), en 2009."
+    },
+    {
+      "theme": "Palmarès et doublés",
+      "level": 3,
+      "q": "Combien de titres de Primeira Liga consécutifs le Benfica a-t-il remportés de 2013-14 à 2016-17 ?",
+      "options": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "answer": 2,
+      "fact": "Le Benfica a remporté quatre titres de champion consécutifs, son premier « tetra », de 2013-14 à 2016-17."
+    },
+    {
+      "theme": "Palmarès et doublés",
+      "level": 3,
+      "q": "Quel entraîneur a mené le Benfica à son 37e titre de champion en 2018-19 après avoir pris l'équipe en janvier 2019 ?",
+      "options": [
+        "Rui Vitória",
+        "Jorge Jesus",
+        "Roger Schmidt",
+        "Bruno Lage"
+      ],
+      "answer": 3,
+      "fact": "Bruno Lage a remplacé Rui Vitória en janvier 2019 et a mené le Benfica au titre de Primeira Liga 2018-19."
+    },
+    {
+      "theme": "Eusébio et les années 1960",
+      "level": 1,
+      "q": "Quel attaquant du Benfica était surnommé la « Panthère noire » ?",
+      "options": [
+        "José Águas",
+        "Mário Coluna",
+        "Eusébio",
+        "José Torres"
+      ],
+      "answer": 2,
+      "fact": "Eusébio da Silva Ferreira, né au Mozambique, était surnommé la Panthère noire. Il est le meilleur buteur de l'histoire du Benfica."
+    },
+    {
+      "theme": "Eusébio et les années 1960",
+      "level": 1,
+      "q": "En quelle année Eusébio a-t-il remporté le Ballon d'or ?",
+      "options": [
+        "1962",
+        "1965",
+        "1966",
+        "1968"
+      ],
+      "answer": 1,
+      "fact": "Eusébio a remporté le Ballon d'or en 1965, seul joueur à l'avoir gagné pour un club portugais."
+    },
+    {
+      "theme": "Eusébio et les années 1960",
+      "level": 2,
+      "q": "Combien de buts Eusébio a-t-il marqués pour remporter le Soulier d'or de la Coupe du monde 1966 ?",
+      "options": [
+        "6",
+        "7",
+        "9",
+        "11"
+      ],
+      "answer": 2,
+      "fact": "Eusébio a marqué neuf buts à la Coupe du monde 1966, dont quatre lors de la victoire 5-3 du Portugal contre la Corée du Nord après avoir été mené."
+    },
+    {
+      "theme": "Eusébio et les années 1960",
+      "level": 2,
+      "q": "Quelle légende du Real Madrid a inscrit un triplé en finale de la Coupe d'Europe 1962 mais a terminé du côté des perdants ?",
+      "options": [
+        "Alfredo Di Stéfano",
+        "Ferenc Puskás",
+        "Francisco Gento",
+        "Hugo Sánchez"
+      ],
+      "answer": 1,
+      "fact": "Ferenc Puskás a marqué trois buts pour le Real Madrid à Amsterdam, mais le Benfica a gagné 5-3."
+    },
+    {
+      "theme": "Eusébio et les années 1960",
+      "level": 3,
+      "q": "Quel milieu du Benfica né au Mozambique était surnommé « O Monstro Sagrado » (le Monstre sacré) ?",
+      "options": [
+        "José Águas",
+        "António Simões",
+        "Germano",
+        "Mário Coluna"
+      ],
+      "answer": 3,
+      "fact": "Mário Coluna a joué pour le Benfica de 1954 à 1970 et a été un acteur clé des victoires en Coupe d'Europe en 1961 et 1962."
+    },
+    {
+      "theme": "Eusébio et les années 1960",
+      "level": 3,
+      "q": "Combien de buts Eusébio a-t-il marqués en matchs officiels pour le Benfica ?",
+      "options": [
+        "317",
+        "387",
+        "473",
+        "331"
+      ],
+      "answer": 2,
+      "fact": "Eusébio a marqué 473 buts en 440 matchs officiels pour le Benfica, un record du club. Il a aussi marqué 56 buts en compétitions européennes de clubs."
+    },
+    {
+      "theme": "Eusébio et les années 1960",
+      "level": 3,
+      "q": "Quel club luxembourgeois a encaissé 18 buts en deux matchs contre le Benfica en Coupe d'Europe 1965-66, un record d'écart au total dans la compétition ?",
+      "options": [
+        "Jeunesse Esch",
+        "Fola Esch",
+        "Stade Dudelange",
+        "Differdange"
+      ],
+      "answer": 2,
+      "fact": "Le Benfica a battu le Stade Dudelange 18-0 au total en Coupe d'Europe 1965-66, le plus grand écart cumulé de l'histoire de la Coupe d'Europe et de la Ligue des champions."
+    },
+    {
+      "theme": "Légendes et académie",
+      "level": 1,
+      "q": "Quel produit de l'académie du Benfica a remporté le Golden Boy 2016 ?",
+      "options": [
+        "João Félix",
+        "Renato Sanches",
+        "Rúben Dias",
+        "Gonçalo Ramos"
+      ],
+      "answer": 1,
+      "fact": "Renato Sanches est passé par l'académie du Benfica, a remporté le Golden Boy 2016 et a rejoint le Bayern Munich après avoir aidé le Portugal à gagner l'Euro 2016."
+    },
+    {
+      "theme": "Légendes et académie",
+      "level": 2,
+      "q": "Quel produit de l'académie du Benfica a inscrit un triplé pour sa première titularisation en Coupe du monde, contre la Suisse en 2022 ?",
+      "options": [
+        "Gonçalo Ramos",
+        "João Félix",
+        "Rafael Leão",
+        "Diogo Jota"
+      ],
+      "answer": 0,
+      "fact": "Gonçalo Ramos a marqué trois buts lors de la victoire 6-1 du Portugal contre la Suisse en huitième de finale de la Coupe du monde 2022. Il est passé par les jeunes du Benfica."
+    },
+    {
+      "theme": "Légendes et académie",
+      "level": 2,
+      "q": "Quel produit de l'académie du Benfica a rejoint l'Atlético Madrid en 2019 pour un montant record du club ?",
+      "options": [
+        "Rúben Dias",
+        "Gonçalo Guedes",
+        "João Félix",
+        "Enzo Fernández"
+      ],
+      "answer": 2,
+      "fact": "João Félix a rejoint l'Atlético Madrid en 2019 pour environ 126 millions d'euros, après avoir intégré l'équipe première du Benfica en 2018-19."
+    },
+    {
+      "theme": "Légendes et académie",
+      "level": 2,
+      "q": "Quel milieu du Benfica a rejoint Chelsea en janvier 2023 après avoir remporté la Coupe du monde avec l'Argentine ?",
+      "options": [
+        "Enzo Fernández",
+        "Darwin Núñez",
+        "João Félix",
+        "Rúben Dias"
+      ],
+      "answer": 0,
+      "fact": "Enzo Fernández a rejoint Chelsea depuis le Benfica en janvier 2023 pour un montant record en Grande-Bretagne d'environ 106,8 millions de livres."
+    },
+    {
+      "theme": "Légendes et académie",
+      "level": 2,
+      "q": "Quel produit de l'académie du Benfica a été élu joueur de la saison de Premier League en 2020-21 ?",
+      "options": [
+        "Bernardo Silva",
+        "João Cancelo",
+        "Ederson",
+        "Rúben Dias"
+      ],
+      "answer": 3,
+      "fact": "Rúben Dias est passé par l'académie du Benfica et a rejoint Manchester City en 2020. Il a été élu joueur de la saison de Premier League dès sa première saison."
+    },
+    {
+      "theme": "Légendes et académie",
+      "level": 3,
+      "q": "Quel attaquant brésilien a remporté la Bola de Prata de meilleur buteur de Primeira Liga en 2015-16 et en 2017-18 ?",
+      "options": [
+        "Jonas",
+        "Lima",
+        "Óscar Cardozo",
+        "Rodrigo"
+      ],
+      "answer": 0,
+      "fact": "Jonas, arrivé au Benfica depuis Valence en 2014, a été le meilleur buteur de Primeira Liga en 2015-16 puis en 2017-18."
+    },
+    {
+      "theme": "Légendes et académie",
+      "level": 2,
+      "q": "Quel défenseur central et capitaine du Benfica a remporté un record de 20 trophées à Lisbonne ?",
+      "options": [
+        "Luisão",
+        "Rui Costa",
+        "Nené",
+        "Humberto Coelho"
+      ],
+      "answer": 0,
+      "fact": "Luisão a joué pour le Benfica de 2003 à 2018 et a remporté 20 trophées, le plus de tous les joueurs du club."
+    },
+    {
+      "theme": "Légendes et académie",
+      "level": 3,
+      "q": "Qui détient le record d'apparitions du Benfica avec 575 matchs officiels ?",
+      "options": [
+        "Luisão",
+        "Nené",
+        "Eusébio",
+        "Rui Costa"
+      ],
+      "answer": 1,
+      "fact": "Nené, qui a joué pour le Benfica dans les années 1970, a disputé 575 matchs officiels, plus que tout autre joueur."
+    },
+    {
+      "theme": "Entraîneurs et direction",
+      "level": 1,
+      "q": "Quel entraîneur a remporté le plus de trophées comme entraîneur du Benfica, 10 au total ?",
+      "options": [
+        "Béla Guttmann",
+        "Otto Glória",
+        "Jorge Jesus",
+        "Sven-Göran Eriksson"
+      ],
+      "answer": 2,
+      "fact": "Jorge Jesus a remporté 10 trophées au Benfica entre 2009 et 2015 : trois championnats, une Taça de Portugal, cinq coupes de la Ligue et une Supertaça."
+    },
+    {
+      "theme": "Entraîneurs et direction",
+      "level": 2,
+      "q": "Quel entraîneur suédois a mené le Benfica au titre de champion en 1982-83 et en finale de la Coupe UEFA en 1983 ?",
+      "options": [
+        "Lars Lagerbäck",
+        "Tommy Svensson",
+        "Roy Hodgson",
+        "Sven-Göran Eriksson"
+      ],
+      "answer": 3,
+      "fact": "Sven-Göran Eriksson a entraîné le Benfica de 1982 à 1984 puis est revenu pour une deuxième période de 1989 à 1992."
+    },
+    {
+      "theme": "Entraîneurs et direction",
+      "level": 2,
+      "q": "Quel entraîneur anglais a mené le Benfica au titre de champion sans défaite en 1972-73 ?",
+      "options": [
+        "Jimmy Hagan",
+        "Ted Smith",
+        "Malcolm Allison",
+        "Bobby Robson"
+      ],
+      "answer": 0,
+      "fact": "Le Benfica de Jimmy Hagan a gagné 28 et fait match nul 2 fois en 30 matchs de championnat en 1972-73, devenant le premier champion du Portugal invaincu."
+    },
+    {
+      "theme": "Entraîneurs et direction",
+      "level": 2,
+      "q": "Quel entraîneur a quitté le Benfica pour le Sporting CP en 2015 ?",
+      "options": [
+        "Rui Vitória",
+        "Bruno Lage",
+        "Jorge Jesus",
+        "Rui Costa"
+      ],
+      "answer": 2,
+      "fact": "Après six saisons et 10 trophées au Benfica, Jorge Jesus a rejoint le Sporting CP en juin 2015."
+    },
+    {
+      "theme": "Entraîneurs et direction",
+      "level": 3,
+      "q": "Quel ancien capitaine du Benfica est devenu président du club en 2021 ?",
+      "options": [
+        "Luís Filipe Vieira",
+        "João Vale e Azevedo",
+        "Manuel Damásio",
+        "Rui Costa"
+      ],
+      "answer": 3,
+      "fact": "Rui Costa, ancien meneur de jeu du Benfica et du Portugal, est devenu président du Benfica en 2021."
+    },
+    {
+      "theme": "Entraîneurs et direction",
+      "level": 2,
+      "q": "Quel entraîneur a été nommé à la tête du Benfica en juin 2026, après avoir entraîné Fulham ?",
+      "options": [
+        "Marco Silva",
+        "José Mourinho",
+        "Bruno Lage",
+        "Paulo Fonseca"
+      ],
+      "answer": 0,
+      "fact": "Marco Silva a été nommé entraîneur du Benfica en juin 2026 après avoir quitté Fulham, en remplacement de José Mourinho."
+    },
+    {
+      "theme": "Records et rivalités",
+      "level": 2,
+      "q": "Le Benfica détient le record d'Europe de victoires consécutives dans un championnat national. Combien ?",
+      "options": [
+        "19",
+        "23",
+        "29",
+        "34"
+      ],
+      "answer": 2,
+      "fact": "Le Benfica a remporté 29 matchs de championnat de suite entre 1971-72 et 1972-73."
+    },
+    {
+      "theme": "Records et rivalités",
+      "level": 2,
+      "q": "Comment s'appelle le derby de Lisbonne entre le Benfica et le Sporting CP ?",
+      "options": [
+        "O Clássico",
+        "Derby de Lisboa",
+        "Derby da Invicta",
+        "Derby do Tejo"
+      ],
+      "answer": 1,
+      "fact": "Benfica contre Sporting est le Derby de Lisboa. Benfica contre Porto s'appelle O Clássico."
+    },
+    {
+      "theme": "Records et rivalités",
+      "level": 3,
+      "q": "Entre octobre 1976 et septembre 1978, combien de matchs de championnat consécutifs le Benfica a-t-il disputés sans défaite ?",
+      "options": [
+        "38",
+        "48",
+        "56",
+        "29"
+      ],
+      "answer": 2,
+      "fact": "Le Benfica est resté invaincu pendant 56 matchs de championnat entre octobre 1976 et septembre 1978."
+    },
+    {
+      "theme": "Records et rivalités",
+      "level": 3,
+      "q": "Dans quelle compétition de la FIFA le Benfica a-t-il fait ses débuts en 2025 ?",
+      "options": [
+        "Coupe du monde des clubs de la FIFA",
+        "Coupe intercontinentale de la FIFA",
+        "Coupe du monde de la FIFA",
+        "Coupe des confédérations de la FIFA"
+      ],
+      "answer": 0,
+      "fact": "Le Benfica a fait ses débuts dans la Coupe du monde des clubs élargie aux États-Unis en 2025."
+    }
+  ]
+}

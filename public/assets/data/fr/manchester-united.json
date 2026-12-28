@@ -1,0 +1,694 @@
+{
+  "id": "manchester-united",
+  "questions": [
+    {
+      "theme": "Old Trafford et origines",
+      "level": 1,
+      "q": "Quel est le stade de Manchester United ?",
+      "options": [
+        "Maine Road",
+        "Etihad Stadium",
+        "Old Trafford",
+        "Anfield"
+      ],
+      "answer": 2,
+      "fact": "Old Trafford est le terrain de United depuis 1910 et est surnommé le Théâtre des rêves, un nom popularisé par Sir Bobby Charlton."
+    },
+    {
+      "theme": "Entraîneurs et records",
+      "level": 1,
+      "q": "Quel entraîneur dirigeait Manchester United lors de la saison du triplé 1998-99 ?",
+      "options": [
+        "Sir Alex Ferguson",
+        "José Mourinho",
+        "Louis van Gaal",
+        "Ole Gunnar Solskjær"
+      ],
+      "answer": 0,
+      "fact": "Sir Alex Ferguson a mené United à la Premier League, la FA Cup et la Ligue des champions en 1998-99, seul club anglais à remporter les trois la même saison."
+    },
+    {
+      "theme": "Nuits européennes",
+      "level": 1,
+      "q": "Quel club Manchester United a-t-il battu aux tirs au but en finale de la Ligue des champions 2008 ?",
+      "options": [
+        "Arsenal",
+        "Chelsea",
+        "Barcelone",
+        "Bayern Munich"
+      ],
+      "answer": 1,
+      "fact": "United a battu Chelsea 6-5 aux tirs au but à Moscou après un match nul 1-1, Edwin van der Sar arrêtant la tentative de Nicolas Anelka."
+    },
+    {
+      "theme": "Légendes de United",
+      "level": 1,
+      "q": "Quel attaquant de Manchester United est le meilleur buteur de l'histoire du club, avec 253 buts ?",
+      "options": [
+        "Sir Bobby Charlton",
+        "Denis Law",
+        "Cristiano Ronaldo",
+        "Wayne Rooney"
+      ],
+      "answer": 3,
+      "fact": "Wayne Rooney a marqué 253 buts en 559 matchs entre 2004 et 2017, dépassant l'ancien record de Sir Bobby Charlton (249)."
+    },
+    {
+      "theme": "Gloire en championnat",
+      "level": 1,
+      "q": "Combien de titres de Premier League Manchester United a-t-il remportés sous Sir Alex Ferguson ?",
+      "options": [
+        "11",
+        "13",
+        "12",
+        "14"
+      ],
+      "answer": 1,
+      "fact": "Sir Alex Ferguson a remporté 13 titres de Premier League à United, sur les 20 titres de champion d'Angleterre du club."
+    },
+    {
+      "theme": "Old Trafford et origines",
+      "level": 1,
+      "q": "Quel était le nom d'origine de Manchester United à sa fondation en 1878 ?",
+      "options": [
+        "Manchester Central",
+        "Lancashire United",
+        "Manchester Northern",
+        "Newton Heath LYR"
+      ],
+      "answer": 3,
+      "fact": "Le club a été fondé sous le nom de Newton Heath LYR par des ouvriers du Lancashire and Yorkshire Railway, et a été renommé Manchester United en 1902."
+    },
+    {
+      "theme": "Nuits européennes",
+      "level": 1,
+      "q": "Qui a marqué le but victorieux de Manchester United dans le temps additionnel en finale de la Ligue des champions 1999 ?",
+      "options": [
+        "Ole Gunnar Solskjær",
+        "Teddy Sheringham",
+        "David Beckham",
+        "Dwight Yorke"
+      ],
+      "answer": 0,
+      "fact": "Ole Gunnar Solskjær a marqué à la 93e minute, juste après l'égalisation de Teddy Sheringham, alors que United renversait le Bayern Munich pour gagner 2-1."
+    },
+    {
+      "theme": "Légendes de United",
+      "level": 1,
+      "q": "Quel gardien de Manchester United a remporté cinq titres de Premier League et la Ligue des champions 1999 ?",
+      "options": [
+        "Edwin van der Sar",
+        "David de Gea",
+        "Peter Schmeichel",
+        "Fabien Barthez"
+      ],
+      "answer": 2,
+      "fact": "Peter Schmeichel était le gardien de United lors du triplé 1999 et a remporté cinq titres de Premier League pendant ses huit saisons à Old Trafford."
+    },
+    {
+      "theme": "Gloire en championnat",
+      "level": 2,
+      "q": "Lors de quelle saison Manchester United a-t-il réalisé le triplé Premier League, FA Cup et Ligue des champions ?",
+      "options": [
+        "1998-99",
+        "1997-98",
+        "1999-2000",
+        "2000-01"
+      ],
+      "answer": 0,
+      "fact": "United a réussi le triplé en 1998-99, assurant le titre lors de la dernière journée puis remportant la FA Cup et la Ligue des champions en quatre jours."
+    },
+    {
+      "theme": "Nuits européennes",
+      "level": 2,
+      "q": "Quel attaquant de Manchester United a marqué le but victorieux lors du match retour de la demi-finale de la Ligue des champions 1999 à la Juventus ?",
+      "options": [
+        "Roy Keane",
+        "Dwight Yorke",
+        "Andy Cole",
+        "David Beckham"
+      ],
+      "answer": 2,
+      "fact": "Andy Cole a marqué le but de la victoire à la 84e minute à Turin, alors que United, mené 2-0, a gagné 3-2 pour atteindre la finale."
+    },
+    {
+      "theme": "Entraîneurs et records",
+      "level": 2,
+      "q": "Qui était l'entraîneur de Manchester United lors de la relégation du club de First Division en 1974 ?",
+      "options": [
+        "Ron Atkinson",
+        "Dave Sexton",
+        "Wilf McGuinness",
+        "Tommy Docherty"
+      ],
+      "answer": 3,
+      "fact": "Tommy Docherty n'a pas pu éviter la relégation en 1973-74, mais il a fait remonter United immédiatement et a gagné la FA Cup en 1977."
+    },
+    {
+      "theme": "Légendes de United",
+      "level": 2,
+      "q": "Quel ailier de Manchester United a remporté le Ballon d'or en 1968 ?",
+      "options": [
+        "Denis Law",
+        "George Best",
+        "Sir Bobby Charlton",
+        "Nobby Stiles"
+      ],
+      "answer": 1,
+      "fact": "George Best a remporté le Ballon d'or 1968 après avoir aidé United à devenir le premier club anglais à gagner la Coupe d'Europe ; Bobby Charlton l'avait gagné en 1966."
+    },
+    {
+      "theme": "Nuits européennes",
+      "level": 2,
+      "q": "Quel milieu de Manchester United a marqué l'unique but de la demi-finale de la Ligue des champions 2008 contre Barcelone à Old Trafford ?",
+      "options": [
+        "Ryan Giggs",
+        "Cristiano Ronaldo",
+        "Wayne Rooney",
+        "Paul Scholes"
+      ],
+      "answer": 3,
+      "fact": "Paul Scholes a marqué d'une frappe lointaine à la 14e minute pour envoyer United en finale à Moscou."
+    },
+    {
+      "theme": "Old Trafford et origines",
+      "level": 2,
+      "q": "Sur quel terrain Manchester United a-t-il joué ses matchs à domicile pendant la réparation d'Old Trafford après la Seconde Guerre mondiale ?",
+      "options": [
+        "Goodison Park",
+        "Maine Road",
+        "Anfield",
+        "Villa Park"
+      ],
+      "answer": 1,
+      "fact": "Old Trafford a été endommagé par un bombardement en 1940 ; United a donc partagé Maine Road avec Manchester City de 1941 jusqu'à son retour à Old Trafford en 1949."
+    },
+    {
+      "theme": "Entraîneurs et records",
+      "level": 2,
+      "q": "Quel entraîneur a remporté le premier grand trophée de Manchester United après la retraite de Sir Alex Ferguson en 2013 ?",
+      "options": [
+        "David Moyes",
+        "José Mourinho",
+        "Louis van Gaal",
+        "Ole Gunnar Solskjær"
+      ],
+      "answer": 2,
+      "fact": "Le Manchester United de Louis van Gaal a battu Crystal Palace 2-1 après prolongation en finale de la FA Cup 2016 à Wembley."
+    },
+    {
+      "theme": "Gloire en championnat",
+      "level": 2,
+      "q": "Quel joueur de Manchester United a remporté le Soulier d'or de Premier League en 2007-08 avec 31 buts ?",
+      "options": [
+        "Cristiano Ronaldo",
+        "Wayne Rooney",
+        "Carlos Tevez",
+        "Dimitar Berbatov"
+      ],
+      "answer": 0,
+      "fact": "Cristiano Ronaldo a marqué 31 buts en championnat en 2007-08 et a remporté plus tard dans l'année le Ballon d'or et le titre de joueur mondial de l'année de la FIFA."
+    },
+    {
+      "theme": "Old Trafford et origines",
+      "level": 3,
+      "q": "En quelle année Manchester United s'est-il installé à Old Trafford ?",
+      "options": [
+        "1909",
+        "1910",
+        "1912",
+        "1908"
+      ],
+      "answer": 1,
+      "fact": "United a quitté Bank Street pour Old Trafford en 1910 ; son premier match y a été une défaite 4-3 contre Liverpool."
+    },
+    {
+      "theme": "Entraîneurs et records",
+      "level": 3,
+      "q": "Quel entraîneur a mené Manchester United à sa première Coupe d'Europe en 1968 ?",
+      "options": [
+        "Sir Matt Busby",
+        "Tommy Docherty",
+        "Ron Atkinson",
+        "Frank O'Farrell"
+      ],
+      "answer": 0,
+      "fact": "Sir Matt Busby a reconstruit United après la catastrophe aérienne de Munich en 1958 et a remporté la Coupe d'Europe dix ans plus tard grâce à une victoire 4-1 contre le Benfica à Wembley."
+    },
+    {
+      "theme": "Nuits européennes",
+      "level": 3,
+      "q": "Qui a marqué le but de Manchester United en finale de la Ligue des champions 2009 contre Barcelone à Rome ?",
+      "options": [
+        "Wayne Rooney",
+        "Carlos Tevez",
+        "Ryan Giggs",
+        "Cristiano Ronaldo"
+      ],
+      "answer": 3,
+      "fact": "Cristiano Ronaldo a donné l'avantage à United de la tête à la 10e minute à Rome, mais Barcelone a renversé la situation pour gagner 2-0."
+    },
+    {
+      "theme": "Légendes de United",
+      "level": 3,
+      "q": "Quel arrière droit de Manchester United a disputé 602 matchs pour le club entre 1992 et 2011 ?",
+      "options": [
+        "Denis Irwin",
+        "Patrice Evra",
+        "Gary Neville",
+        "Rio Ferdinand"
+      ],
+      "answer": 2,
+      "fact": "Gary Neville a joué 602 matchs pour United ; seuls Ryan Giggs, Sir Bobby Charlton, Paul Scholes et Bill Foulkes en ont joué davantage."
+    },
+    {
+      "theme": "Entraîneurs et records",
+      "level": 3,
+      "q": "Quel entraîneur de Manchester United a recruté Eric Cantona à Leeds United en novembre 1992 ?",
+      "options": [
+        "Ron Atkinson",
+        "Sir Alex Ferguson",
+        "Tommy Docherty",
+        "Dave Sexton"
+      ],
+      "answer": 1,
+      "fact": "Sir Alex Ferguson a recruté Eric Cantona pour 1,2 million de livres, et le Français a aidé United à remporter le titre dès sa première saison."
+    },
+    {
+      "theme": "Nuits européennes",
+      "level": 3,
+      "q": "Quel joueur de Manchester United a transformé le tir au but à mort subite qui a donné l'avantage 6-5 à son équipe lors de la séance de tirs au but de la finale de la Ligue des champions 2008 ?",
+      "options": [
+        "Carlos Tevez",
+        "Owen Hargreaves",
+        "Nani",
+        "Ryan Giggs"
+      ],
+      "answer": 3,
+      "fact": "Ryan Giggs, entré en remplaçant à Moscou, a réussi le sixième tir au but de United avant l'arrêt d'Edwin van der Sar devant Nicolas Anelka."
+    },
+    {
+      "theme": "Légendes de United",
+      "level": 3,
+      "q": "Quel attaquant de Manchester United a marqué cinq buts lors de la victoire 7-1 contre Blackburn Rovers à Old Trafford en novembre 2010 ?",
+      "options": [
+        "Dimitar Berbatov",
+        "Wayne Rooney",
+        "Ruud van Nistelrooy",
+        "Andy Cole"
+      ],
+      "answer": 0,
+      "fact": "Dimitar Berbatov a marqué cinq des sept buts de United contre Blackburn, devenant le quatrième joueur à inscrire cinq buts dans un match de Premier League."
+    },
+    {
+      "theme": "Entraîneurs et records",
+      "level": 3,
+      "q": "Quel entraîneur de Manchester United a mené le club au titre en Ligue Europa en 2017 ?",
+      "options": [
+        "Louis van Gaal",
+        "David Moyes",
+        "José Mourinho",
+        "Ole Gunnar Solskjær"
+      ],
+      "answer": 2,
+      "fact": "Le Manchester United de José Mourinho a battu l'Ajax 2-0 à Stockholm en mai 2017, ajoutant la Ligue Europa à la League Cup gagnée plus tôt dans la saison."
+    },
+    {
+      "theme": "Identité du club",
+      "level": 1,
+      "q": "De quelle couleur est le maillot à domicile traditionnel de Manchester United ?",
+      "options": [
+        "Bleu",
+        "Rouge",
+        "Blanc",
+        "Grenat et bleu"
+      ],
+      "answer": 1,
+      "fact": "United joue en maillots rouges depuis ses débuts sous le nom de Newton Heath, et cette couleur est au cœur de l'identité du club."
+    },
+    {
+      "theme": "Old Trafford et origines",
+      "level": 1,
+      "q": "Quel est le célèbre surnom d'Old Trafford ?",
+      "options": [
+        "Le Théâtre des rêves",
+        "La Cathédrale du football",
+        "La Forteresse",
+        "Le Chaudron"
+      ],
+      "answer": 0,
+      "fact": "Old Trafford est connu comme le Théâtre des rêves, un nom popularisé par Sir Bobby Charlton."
+    },
+    {
+      "theme": "Légendes de United",
+      "level": 1,
+      "q": "Quel attaquant de Manchester United était surnommé « Le Roi » ?",
+      "options": [
+        "Sir Bobby Charlton",
+        "Denis Law",
+        "George Best",
+        "Wayne Rooney"
+      ],
+      "answer": 1,
+      "fact": "Denis Law était surnommé le Roi par les supporters de United, et il a remporté le Ballon d'or en 1964."
+    },
+    {
+      "theme": "Entraîneurs et records",
+      "level": 1,
+      "q": "Quel entraîneur a dirigé Manchester United de 1986 à 2013 ?",
+      "options": [
+        "Sir Matt Busby",
+        "Ron Atkinson",
+        "Sir Alex Ferguson",
+        "Tommy Docherty"
+      ],
+      "answer": 2,
+      "fact": "Sir Alex Ferguson a entraîné United pendant 26 ans, remportant 38 trophées, avant de prendre sa retraite à la fin de la saison 2012-13."
+    },
+    {
+      "theme": "Rivalité",
+      "level": 1,
+      "q": "Comment s'appelle le derby entre Manchester United et Liverpool ?",
+      "options": [
+        "The North West derby",
+        "The Merseyside derby",
+        "The Manchester derby",
+        "The Roses derby"
+      ],
+      "answer": 0,
+      "fact": "Les rencontres de United contre Liverpool s'appellent le North West derby, une rivalité qui s'est développée dans les années 1960 et 1970."
+    },
+    {
+      "theme": "Palmarès",
+      "level": 1,
+      "q": "Combien de FA Cups Manchester United avait-il remportées en 2024 ?",
+      "options": [
+        "11",
+        "12",
+        "13",
+        "14"
+      ],
+      "answer": 2,
+      "fact": "United avait remporté 13 FA Cups en 2024, la première en 1890 et la dernière en 2016."
+    },
+    {
+      "theme": "Identité du club",
+      "level": 1,
+      "q": "Quel attaquant de Manchester United a porté le maillot numéro 7 et remporté le Ballon d'or 2008 ?",
+      "options": [
+        "Cristiano Ronaldo",
+        "Wayne Rooney",
+        "Eric Cantona",
+        "David Beckham"
+      ],
+      "answer": 0,
+      "fact": "Cristiano Ronaldo a porté le numéro 7 de 2003 à 2009 et a remporté le Ballon d'or 2008 après 42 buts cette saison-là."
+    },
+    {
+      "theme": "Old Trafford et origines",
+      "level": 2,
+      "q": "Comment s'appelle la tribune située à l'extrémité nord d'Old Trafford ?",
+      "options": [
+        "The Stretford End",
+        "The Sir Alex Ferguson Stand",
+        "The East Stand",
+        "The Scoreboard End"
+      ],
+      "answer": 1,
+      "fact": "La North Stand a été rebaptisée Sir Alex Ferguson Stand en 2011, tandis que la Stretford End se trouve derrière le but ouest."
+    },
+    {
+      "theme": "Old Trafford et origines",
+      "level": 2,
+      "q": "En quelle année la catastrophe aérienne de Munich a-t-elle eu lieu ?",
+      "options": [
+        "1956",
+        "1957",
+        "1958",
+        "1960"
+      ],
+      "answer": 2,
+      "fact": "Le 6 février 1958, l'avion de United s'est écrasé au décollage à Munich après un match de Coupe d'Europe contre l'Étoile rouge de Belgrade."
+    },
+    {
+      "theme": "Old Trafford et origines",
+      "level": 2,
+      "q": "Combien de joueurs de Manchester United sont morts dans la catastrophe aérienne de Munich ?",
+      "options": [
+        "6",
+        "7",
+        "8",
+        "10"
+      ],
+      "answer": 2,
+      "fact": "Huit des Busby Babes sont morts, dont Duncan Edwards, Tommy Taylor et Roger Byrne, ainsi que trois dirigeants du club."
+    },
+    {
+      "theme": "Légendes de United",
+      "level": 2,
+      "q": "Combien de buts Denis Law a-t-il marqués pour Manchester United ?",
+      "options": [
+        "187",
+        "207",
+        "237",
+        "253"
+      ],
+      "answer": 2,
+      "fact": "Denis Law a marqué 237 buts en 404 matchs pour United entre 1962 et 1973."
+    },
+    {
+      "theme": "Légendes de United",
+      "level": 2,
+      "q": "Quel ailier de Manchester United a disputé un record de 963 matchs pour le club ?",
+      "options": [
+        "Sir Bobby Charlton",
+        "Ryan Giggs",
+        "Paul Scholes",
+        "Gary Neville"
+      ],
+      "answer": 1,
+      "fact": "Ryan Giggs a joué 963 matchs officiels pour United entre 1991 et 2014, plus que tout autre joueur."
+    },
+    {
+      "theme": "Gloire en championnat",
+      "level": 2,
+      "q": "En quelle année Manchester United a-t-il remporté son premier titre de champion d'Angleterre ?",
+      "options": [
+        "1908",
+        "1911",
+        "1952",
+        "1956"
+      ],
+      "answer": 0,
+      "fact": "United a remporté la First Division pour la première fois en 1907-08, alors que le club s'appelait déjà Manchester United."
+    },
+    {
+      "theme": "Gloire en championnat",
+      "level": 2,
+      "q": "Lors de quelle saison Manchester United a-t-il remporté le premier titre de Premier League ?",
+      "options": [
+        "1991-92",
+        "1992-93",
+        "1993-94",
+        "1994-95"
+      ],
+      "answer": 1,
+      "fact": "United a remporté la première saison de Premier League, en 1992-93, avec 10 points d'avance sur Aston Villa."
+    },
+    {
+      "theme": "Nuits européennes",
+      "level": 2,
+      "q": "Qui a marqué les deux buts de la victoire 2-1 de Manchester United contre Barcelone en finale de la Coupe des vainqueurs de coupe 1991 ?",
+      "options": [
+        "Mark Hughes",
+        "Steve Bruce",
+        "Brian McClair",
+        "Lee Sharpe"
+      ],
+      "answer": 0,
+      "fact": "Mark Hughes a marqué deux fois à Rotterdam alors que United battait Barcelone 2-1 pour remporter la Coupe des vainqueurs de coupe 1991."
+    },
+    {
+      "theme": "Entraîneurs et records",
+      "level": 2,
+      "q": "Quel entraîneur a mené Manchester United à la FA Cup en 1985 ?",
+      "options": [
+        "Dave Sexton",
+        "Ron Atkinson",
+        "Tommy Docherty",
+        "Frank O'Farrell"
+      ],
+      "answer": 1,
+      "fact": "Le Manchester United de Ron Atkinson a battu Everton 1-0 en finale de la FA Cup 1985, Norman Whiteside marquant l'unique but."
+    },
+    {
+      "theme": "Nuits européennes",
+      "level": 2,
+      "q": "Lors de quelle saison Manchester United est-il devenu le premier club anglais à jouer la Coupe d'Europe ?",
+      "options": [
+        "1955-56",
+        "1956-57",
+        "1957-58",
+        "1958-59"
+      ],
+      "answer": 1,
+      "fact": "United s'est engagé dans la Coupe d'Europe 1956-57 comme champion d'Angleterre et a atteint les demi-finales, perdues contre le Real Madrid."
+    },
+    {
+      "theme": "Nuits européennes",
+      "level": 2,
+      "q": "Quel club néerlandais Manchester United a-t-il battu 2-0 en finale de la Ligue Europa 2017 ?",
+      "options": [
+        "Ajax",
+        "Feyenoord",
+        "PSV Eindhoven",
+        "AZ Alkmaar"
+      ],
+      "answer": 0,
+      "fact": "United a battu l'Ajax 2-0 à Stockholm en mai 2017, avec des buts de Paul Pogba et Henrikh Mkhitaryan."
+    },
+    {
+      "theme": "Old Trafford et origines",
+      "level": 2,
+      "q": "Quelle est la capacité approximative d'Old Trafford ?",
+      "options": [
+        "Environ 65 000",
+        "Environ 74 000",
+        "Environ 82 000",
+        "Environ 90 000"
+      ],
+      "answer": 1,
+      "fact": "Old Trafford accueille environ 74 000 spectateurs et est le plus grand stade de club du Royaume-Uni."
+    },
+    {
+      "theme": "Légendes de United",
+      "level": 3,
+      "q": "Quel joueur de Manchester United a remporté le Ballon d'or en 1966 ?",
+      "options": [
+        "George Best",
+        "Denis Law",
+        "Sir Bobby Charlton",
+        "Nobby Stiles"
+      ],
+      "answer": 2,
+      "fact": "Sir Bobby Charlton a remporté le Ballon d'or 1966 après la victoire de l'Angleterre en Coupe du monde et une autre grande saison avec United."
+    },
+    {
+      "theme": "Nuits européennes",
+      "level": 3,
+      "q": "Quel club Manchester United a-t-il battu 4-1 en finale de la Coupe d'Europe 1968 ?",
+      "options": [
+        "Benfica",
+        "Real Madrid",
+        "Ajax",
+        "Celtic"
+      ],
+      "answer": 0,
+      "fact": "United a battu le Benfica 4-1 après prolongation à Wembley en mai 1968 pour devenir le premier club anglais à remporter la Coupe d'Europe."
+    },
+    {
+      "theme": "Nuits européennes",
+      "level": 3,
+      "q": "Qui a marqué l'égalisation de Manchester United en finale de la Ligue des champions 1999 ?",
+      "options": [
+        "Teddy Sheringham",
+        "Ole Gunnar Solskjær",
+        "David Beckham",
+        "Dwight Yorke"
+      ],
+      "answer": 0,
+      "fact": "Teddy Sheringham a égalisé à la 91e minute à Barcelone, avant le but victorieux d'Ole Gunnar Solskjær deux minutes plus tard."
+    },
+    {
+      "theme": "Nuits européennes",
+      "level": 3,
+      "q": "Qui était le capitaine de Manchester United en finale de la Ligue des champions 1999 ?",
+      "options": [
+        "Roy Keane",
+        "Peter Schmeichel",
+        "Gary Neville",
+        "Denis Irwin"
+      ],
+      "answer": 1,
+      "fact": "Le capitaine habituel Roy Keane étant suspendu, le gardien Peter Schmeichel a porté le brassard pour son dernier match avec le club."
+    },
+    {
+      "theme": "Palmarès",
+      "level": 3,
+      "q": "En quelle année Manchester United a-t-il remporté la League Cup pour la première fois ?",
+      "options": [
+        "1983",
+        "1986",
+        "1992",
+        "2006"
+      ],
+      "answer": 2,
+      "fact": "United a battu Nottingham Forest 1-0 à Wembley en finale de la League Cup 1992, Brian McClair marquant l'unique but."
+    },
+    {
+      "theme": "Entraîneurs et records",
+      "level": 3,
+      "q": "Qui a été le premier entraîneur de Manchester United après la retraite de Sir Matt Busby en 1969 ?",
+      "options": [
+        "Tommy Docherty",
+        "Frank O'Farrell",
+        "Wilf McGuinness",
+        "Dave Sexton"
+      ],
+      "answer": 2,
+      "fact": "Wilf McGuinness a succédé à Matt Busby en 1969, mais il a été remplacé par Frank O'Farrell en 1971."
+    },
+    {
+      "theme": "Légendes de United",
+      "level": 3,
+      "q": "Quel attaquant de Manchester United a marqué cinq buts lors de la victoire 9-0 contre Ipswich Town en mars 1995 ?",
+      "options": [
+        "Andy Cole",
+        "Dwight Yorke",
+        "Eric Cantona",
+        "Mark Hughes"
+      ],
+      "answer": 0,
+      "fact": "Andy Cole a marqué cinq des neuf buts de United contre Ipswich à Old Trafford, une victoire record en Premier League."
+    },
+    {
+      "theme": "Épopées de coupe",
+      "level": 3,
+      "q": "Quel club Manchester United a-t-il battu 3-1 en finale de la FA Cup 1963 ?",
+      "options": [
+        "Leicester City",
+        "Burnley",
+        "Liverpool",
+        "Tottenham Hotspur"
+      ],
+      "answer": 0,
+      "fact": "United a battu Leicester City 3-1 à Wembley en 1963, avec deux buts de David Herd et un de Denis Law."
+    },
+    {
+      "theme": "Palmarès",
+      "level": 3,
+      "q": "En quelle année Manchester United a-t-il remporté la Coupe du monde des clubs de la FIFA ?",
+      "options": [
+        "1999",
+        "2008",
+        "2013",
+        "2017"
+      ],
+      "answer": 1,
+      "fact": "United a battu LDU Quito 1-0 au Japon en décembre 2008, Wayne Rooney marquant l'unique but."
+    },
+    {
+      "theme": "Épopées de coupe",
+      "level": 3,
+      "q": "Quel club Manchester United a-t-il battu 4-0 en finale de la FA Cup 1994 ?",
+      "options": [
+        "Chelsea",
+        "Arsenal",
+        "Newcastle United",
+        "Wimbledon"
+      ],
+      "answer": 0,
+      "fact": "United a battu Chelsea 4-0 à Wembley en 1994, avec deux penalties d'Eric Cantona, un but de Mark Hughes et un but contre son camp de Paul Gallagher."
+    }
+  ]
+}

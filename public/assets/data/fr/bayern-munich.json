@@ -1,0 +1,694 @@
+{
+  "id": "bayern-munich",
+  "questions": [
+    {
+      "theme": "Identité du club",
+      "level": 1,
+      "q": "Dans quelle ville allemande le Bayern Munich est-il basé ?",
+      "options": [
+        "Munich",
+        "Berlin",
+        "Hambourg",
+        "Cologne"
+      ],
+      "answer": 0,
+      "fact": "Le Bayern Munich est basé à Munich, la capitale de la Bavière, et joue ses matches à domicile à l'Allianz Arena."
+    },
+    {
+      "theme": "Identité du club",
+      "level": 1,
+      "q": "Quelles sont les couleurs traditionnelles à domicile du Bayern Munich ?",
+      "options": [
+        "Vert et blanc",
+        "Bleu et blanc",
+        "Jaune et noir",
+        "Rouge et blanc"
+      ],
+      "answer": 3,
+      "fact": "Le maillot à domicile du Bayern est rouge et blanc pendant la majeure partie de son histoire, et l'Allianz Arena rougeoie les jours de match."
+    },
+    {
+      "theme": "Identité du club",
+      "level": 1,
+      "q": "En quelle année le FC Bayern Munich a-t-il été fondé ?",
+      "options": [
+        "1899",
+        "1909",
+        "1903",
+        "1900"
+      ],
+      "answer": 3,
+      "fact": "Le FC Bayern Munich a été fondé le 27 février 1900 à Munich."
+    },
+    {
+      "theme": "Identité du club",
+      "level": 2,
+      "q": "Dans quel Land allemand le Bayern Munich est-il basé ?",
+      "options": [
+        "Saxe",
+        "Bavière",
+        "Hesse",
+        "Rhénanie-du-Nord-Westphalie"
+      ],
+      "answer": 1,
+      "fact": "Munich est la capitale de la Bavière, dans le sud de l'Allemagne."
+    },
+    {
+      "theme": "Identité du club",
+      "level": 2,
+      "q": "Quel club sportif local les fondateurs du Bayern ont-ils quitté pour créer le nouveau club en 1900 ?",
+      "options": [
+        "TSV 1860 Munich",
+        "SpVgg Unterhaching",
+        "MTV 1879 Munich",
+        "FC Wacker Munich"
+      ],
+      "answer": 2,
+      "fact": "Onze membres du MTV 1879 Munich, menés par Franz John, sont partis après un différend sur l'adhésion à la Fédération allemande de football et ont fondé le FC Bayern le 27 février 1900."
+    },
+    {
+      "theme": "Identité du club",
+      "level": 2,
+      "q": "Quel motif figure au centre de l'écusson du Bayern Munich ?",
+      "options": [
+        "Des rayures rouges et blanches",
+        "Les losanges bleus et blancs de Bavière",
+        "Des losanges noirs et jaunes",
+        "Des rayures vertes et blanches"
+      ],
+      "answer": 1,
+      "fact": "Le centre de l'écusson du Bayern montre le motif de losanges bleus et blancs du drapeau bavarois, entouré du nom du club."
+    },
+    {
+      "theme": "Identité du club",
+      "level": 2,
+      "q": "Quel hymne est joué avant les matches à domicile du Bayern à l'Allianz Arena ?",
+      "options": [
+        "Hala Madrid y nada más",
+        "You'll Never Walk Alone",
+        "Stern des Südens",
+        "Heja BVB"
+      ],
+      "answer": 2,
+      "fact": "« Stern des Südens » (« Étoile du Sud ») a été écrit par Claus Lessmann et Michael Kunze et est joué avant les matches à domicile du Bayern."
+    },
+    {
+      "theme": "Le stade",
+      "level": 1,
+      "q": "Dans quel stade le Bayern Munich joue-t-il aujourd'hui ?",
+      "options": [
+        "Olympiastadion Munich",
+        "Veltins-Arena",
+        "Signal Iduna Park",
+        "Allianz Arena"
+      ],
+      "answer": 3,
+      "fact": "Le Bayern joue à l'Allianz Arena, dans le nord de Munich, depuis 2005."
+    },
+    {
+      "theme": "Le stade",
+      "level": 2,
+      "q": "L'extérieur de l'Allianz Arena est couvert de 2 874 panneaux qui peuvent briller de différentes couleurs. Quelle est leur forme ?",
+      "options": [
+        "Triangles",
+        "Cercles",
+        "Losanges",
+        "Hexagones"
+      ],
+      "answer": 2,
+      "fact": "Les panneaux gonflables sont en forme de losange. Ils brillent en rouge pour le Bayern, en bleu pour le 1860 Munich et en blanc pour l'équipe nationale allemande."
+    },
+    {
+      "theme": "Le stade",
+      "level": 2,
+      "q": "Quel stade le Bayern Munich a-t-il utilisé à domicile de 1972 à 2005 ?",
+      "options": [
+        "Grünwalder Stadion",
+        "Olympiastadion Munich",
+        "Allianz Arena",
+        "Stadion Rote Erde"
+      ],
+      "answer": 1,
+      "fact": "L'Olympiastadion de Munich a été construit pour les Jeux olympiques d'été de 1972 et a été le terrain du Bayern jusqu'à son déménagement à l'Allianz Arena."
+    },
+    {
+      "theme": "Le stade",
+      "level": 3,
+      "q": "Quel autre club a partagé l'Allianz Arena avec le Bayern de 2005 à 2017 ?",
+      "options": [
+        "TSV 1860 Munich",
+        "FC Augsburg",
+        "SpVgg Greuther Fürth",
+        "FC Ingolstadt 04"
+      ],
+      "answer": 0,
+      "fact": "Le rival munichois TSV 1860 Munich a été co-locataire de l'Allianz Arena jusqu'en 2017, avant de retourner au Grünwalder Stadion."
+    },
+    {
+      "theme": "Le stade",
+      "level": 2,
+      "q": "Dans quel stade le Bayern Munich a-t-il perdu la finale de la Ligue des champions 2012 aux tirs au but contre Chelsea ?",
+      "options": [
+        "Olympiastadion Munich",
+        "Allianz Arena",
+        "Wembley Stadium",
+        "Stamford Bridge"
+      ],
+      "answer": 1,
+      "fact": "La finale 2012 s'est jouée à l'Allianz Arena, le stade du Bayern. Le Bayern a fait 1-1, raté un penalty en prolongation et perdu 4-3 aux tirs au but."
+    },
+    {
+      "theme": "Le stade",
+      "level": 3,
+      "q": "Quel cabinet d'architecture a conçu l'Allianz Arena ?",
+      "options": [
+        "Gerkan, Marg and Partners",
+        "Foster + Partners",
+        "Populous",
+        "Herzog & de Meuron"
+      ],
+      "answer": 3,
+      "fact": "Le cabinet suisse Herzog & de Meuron, également auteur du Nid d'oiseau de Pékin, a conçu l'Allianz Arena."
+    },
+    {
+      "theme": "Nuits européennes",
+      "level": 1,
+      "q": "Combien de Coupes d'Europe le Bayern Munich avait-il remportées en 2024 ?",
+      "options": [
+        "4",
+        "5",
+        "7",
+        "6"
+      ],
+      "answer": 3,
+      "fact": "Le Bayern a remporté la Coupe d'Europe en 1974, 1975, 1976, 2001, 2013 et 2020."
+    },
+    {
+      "theme": "Nuits européennes",
+      "level": 1,
+      "q": "Quel club le Bayern Munich a-t-il battu 2-1 en finale de la Ligue des champions 2013 à Wembley ?",
+      "options": [
+        "Borussia Dortmund",
+        "Real Madrid",
+        "Chelsea",
+        "Juventus"
+      ],
+      "answer": 0,
+      "fact": "Le Bayern a battu le Borussia Dortmund 2-1 à Wembley grâce aux buts de Mario Mandžukić et Arjen Robben."
+    },
+    {
+      "theme": "Nuits européennes",
+      "level": 2,
+      "q": "Qui était le capitaine du Bayern Munich lors de ses trois victoires consécutives en Coupe d'Europe de 1974 à 1976 ?",
+      "options": [
+        "Gerd Müller",
+        "Franz Beckenbauer",
+        "Sepp Maier",
+        "Uli Hoeneß"
+      ],
+      "answer": 1,
+      "fact": "Franz Beckenbauer a mené le Bayern aux Coupes d'Europe 1974, 1975 et 1976, contre l'Atlético Madrid, Leeds United et Saint-Étienne."
+    },
+    {
+      "theme": "Nuits européennes",
+      "level": 2,
+      "q": "Quel club le Bayern Munich a-t-il battu 1-0 en finale de la Ligue des champions 2020 à Lisbonne ?",
+      "options": [
+        "Paris Saint-Germain",
+        "Olympique Lyonnais",
+        "Barcelona",
+        "Chelsea"
+      ],
+      "answer": 0,
+      "fact": "Kingsley Coman a marqué le seul but contre le Paris Saint-Germain et le Bayern a remporté sa sixième Coupe d'Europe."
+    },
+    {
+      "theme": "Nuits européennes",
+      "level": 3,
+      "q": "Quel club le Bayern Munich a-t-il battu 8-2 en quart de finale de la Ligue des champions 2019-20 ?",
+      "options": [
+        "Real Madrid",
+        "Barcelona",
+        "Chelsea",
+        "Tottenham Hotspur"
+      ],
+      "answer": 1,
+      "fact": "Le Bayern a écrasé le FC Barcelone 8-2 lors du quart de finale à match unique à Lisbonne le 14 août 2020."
+    },
+    {
+      "theme": "Nuits européennes",
+      "level": 3,
+      "q": "En finale de la Ligue des champions 1999, le Bayern menait 1-0 dans le temps additionnel mais a perdu 2-1 contre quel club ?",
+      "options": [
+        "AC Milan",
+        "Real Madrid",
+        "Juventus",
+        "Manchester United"
+      ],
+      "answer": 3,
+      "fact": "Manchester United a marqué deux fois dans le temps additionnel au Camp Nou par Teddy Sheringham et Ole Gunnar Solskjær."
+    },
+    {
+      "theme": "Nuits européennes",
+      "level": 3,
+      "q": "Qui a marqué le but du Bayern Munich en finale de la Ligue des champions 2012 contre Chelsea ?",
+      "options": [
+        "Arjen Robben",
+        "Mario Gomez",
+        "Thomas Müller",
+        "Franck Ribéry"
+      ],
+      "answer": 2,
+      "fact": "Thomas Müller a donné l'avantage au Bayern à la 83e minute, Didier Drogba a égalisé pour Chelsea à la 88e, et Chelsea a gagné aux tirs au but."
+    },
+    {
+      "theme": "Légendes",
+      "level": 1,
+      "q": "Quel attaquant du Bayern Munich, surnommé « Der Bomber der Nation », a marqué 68 buts pour l'Allemagne de l'Ouest ?",
+      "options": [
+        "Karl-Heinz Rummenigge",
+        "Gerd Müller",
+        "Miroslav Klose",
+        "Jürgen Klinsmann"
+      ],
+      "answer": 1,
+      "fact": "Gerd Müller a marqué 68 buts en 62 sélections avec l'Allemagne de l'Ouest et est le meilleur buteur de tous les temps du Bayern."
+    },
+    {
+      "theme": "Légendes",
+      "level": 1,
+      "q": "Quel gardien du Bayern Munich, surnommé « Die Katze von Anzing », a joué 632 matches de Bundesliga pour le club ?",
+      "options": [
+        "Oliver Kahn",
+        "Sepp Maier",
+        "Manuel Neuer",
+        "Jean-Marie Pfaff"
+      ],
+      "answer": 1,
+      "fact": "Sepp Maier a joué 632 matches de Bundesliga pour le Bayern, un record du club, et a remporté la Coupe du monde 1974 avec l'Allemagne de l'Ouest."
+    },
+    {
+      "theme": "Légendes",
+      "level": 2,
+      "q": "Quel ancien capitaine du Bayern et champion du monde a été président du club de 1994 à 2009 ?",
+      "options": [
+        "Uli Hoeneß",
+        "Karl-Heinz Rummenigge",
+        "Franz Beckenbauer",
+        "Karl Hopfner"
+      ],
+      "answer": 2,
+      "fact": "Franz Beckenbauer a été président du Bayern de 1994 à 2009 et a ensuite été nommé président d'honneur."
+    },
+    {
+      "theme": "Légendes",
+      "level": 3,
+      "q": "Quel ailier français a rejoint le Bayern depuis Marseille en 2007 et gagné neuf titres de Bundesliga à Munich ?",
+      "options": [
+        "Samir Nasri",
+        "Hatem Ben Arfa",
+        "Franck Ribéry",
+        "Kingsley Coman"
+      ],
+      "answer": 2,
+      "fact": "Franck Ribéry a remporté neuf titres de Bundesliga et la Ligue des champions 2013 pendant douze ans au Bayern."
+    },
+    {
+      "theme": "Légendes",
+      "level": 2,
+      "q": "Quel ailier néerlandais a marqué le but vainqueur du Bayern Munich en finale de la Ligue des champions 2013 ?",
+      "options": [
+        "Mario Mandžukić",
+        "Franck Ribéry",
+        "Arjen Robben",
+        "Bastian Schweinsteiger"
+      ],
+      "answer": 2,
+      "fact": "Arjen Robben a glissé le ballon au fond des filets à la 89e minute à Wembley pour offrir au Bayern sa cinquième Coupe d'Europe."
+    },
+    {
+      "theme": "Légendes",
+      "level": 2,
+      "q": "Quel gardien du Bayern a mené l'équipe, comme capitaine, vers le titre en Ligue des champions 2020 à Lisbonne ?",
+      "options": [
+        "Oliver Kahn",
+        "Hans-Jörg Butt",
+        "Sven Ulreich",
+        "Manuel Neuer"
+      ],
+      "answer": 3,
+      "fact": "Manuel Neuer a capitaine le Bayern vers le triplé 2020 et gardé sa cage inviolée lors de la victoire 1-0 en finale contre le Paris Saint-Germain."
+    },
+    {
+      "theme": "Légendes",
+      "level": 3,
+      "q": "Quel attaquant du Bayern a marqué 41 buts en Bundesliga en 2020-21, battant le record de Gerd Müller sur une saison ?",
+      "options": [
+        "Robert Lewandowski",
+        "Harry Kane",
+        "Mario Mandžukić",
+        "Claudio Pizarro"
+      ],
+      "answer": 0,
+      "fact": "Robert Lewandowski a marqué 41 buts en championnat en 2020-21, battant le record de Gerd Müller de 40 buts établi en 1971-72."
+    },
+    {
+      "theme": "Légendes",
+      "level": 3,
+      "q": "Quel milieu du Bayern a marqué le but vainqueur de l'Allemagne en finale de la Coupe du monde 2014 ?",
+      "options": [
+        "Thomas Müller",
+        "Mario Götze",
+        "Toni Kroos",
+        "Bastian Schweinsteiger"
+      ],
+      "answer": 1,
+      "fact": "Mario Götze, alors joueur du Bayern, a marqué en prolongation et l'Allemagne a battu l'Argentine 1-0 à Rio de Janeiro."
+    },
+    {
+      "theme": "Entraîneurs",
+      "level": 3,
+      "q": "Quel entraîneur allemand a mené le Bayern Munich au triplé en 2012-13 ?",
+      "options": [
+        "Jupp Heynckes",
+        "Pep Guardiola",
+        "Ottmar Hitzfeld",
+        "Louis van Gaal"
+      ],
+      "answer": 0,
+      "fact": "Jupp Heynckes a remporté la Bundesliga, la DFB-Pokal et la Ligue des champions lors de son second mandat, avant de prendre sa retraite et de laisser la place à Guardiola."
+    },
+    {
+      "theme": "Entraîneurs",
+      "level": 2,
+      "q": "Quel entraîneur a mené le Bayern Munich au triplé en 2019-20 ?",
+      "options": [
+        "Niko Kovač",
+        "Carlo Ancelotti",
+        "Julian Nagelsmann",
+        "Hansi Flick"
+      ],
+      "answer": 3,
+      "fact": "Hansi Flick a pris les rênes en novembre 2019 et a mené le Bayern à la Bundesliga, à la DFB-Pokal et à la Ligue des champions en 2019-20."
+    },
+    {
+      "theme": "Entraîneurs",
+      "level": 3,
+      "q": "Quel entraîneur a remporté la Ligue des champions 2001 avec le Bayern Munich ?",
+      "options": [
+        "Otto Rehhagel",
+        "Jupp Heynckes",
+        "Giovanni Trapattoni",
+        "Ottmar Hitzfeld"
+      ],
+      "answer": 3,
+      "fact": "Le Bayern d'Ottmar Hitzfeld a battu Valence 5-4 aux tirs au but à Milan après un 1-1 en finale 2001."
+    },
+    {
+      "theme": "Entraîneurs",
+      "level": 3,
+      "q": "Quel entraîneur italien, surnommé « Il Trap », a mené le Bayern Munich au titre de Bundesliga 1996-97 ?",
+      "options": [
+        "Fabio Capello",
+        "Giovanni Trapattoni",
+        "Carlo Ancelotti",
+        "Marcello Lippi"
+      ],
+      "answer": 1,
+      "fact": "Giovanni Trapattoni a connu deux passages au Bayern dans les années 1990 et a gagné la Bundesliga en 1996-97."
+    },
+    {
+      "theme": "Entraîneurs",
+      "level": 3,
+      "q": "Quel entraîneur a mené le Bayern Munich à sa première Coupe d'Europe en 1974 ?",
+      "options": [
+        "Udo Lattek",
+        "Dettmar Cramer",
+        "Branko Zebec",
+        "Pál Csernai"
+      ],
+      "answer": 0,
+      "fact": "Le Bayern d'Udo Lattek a battu l'Atlético Madrid en finale 1974 après un match d'appui ; Dettmar Cramer l'a ensuite emmené vers la coupe en 1975 et 1976."
+    },
+    {
+      "theme": "Entraîneurs",
+      "level": 2,
+      "q": "Quel entraîneur belge, nommé en 2024, a mené le Bayern au doublé Bundesliga et DFB-Pokal en 2025-26 ?",
+      "options": [
+        "Thomas Tuchel",
+        "Julian Nagelsmann",
+        "Vincent Kompany",
+        "Hansi Flick"
+      ],
+      "answer": 2,
+      "fact": "Vincent Kompany est devenu entraîneur du Bayern en juillet 2024, a gagné la Bundesliga en 2024-25 et ajouté la DFB-Pokal en 2025-26."
+    },
+    {
+      "theme": "Trophées et records",
+      "level": 1,
+      "q": "Combien de titres de Bundesliga le Bayern Munich avait-il remportés à la fin de la saison 2025-26 ?",
+      "options": [
+        "30",
+        "32",
+        "34",
+        "36"
+      ],
+      "answer": 2,
+      "fact": "Le Bayern a remporté la Bundesliga 2025-26 avec 89 points, son 34e titre de Bundesliga et son 35e championnat d'Allemagne."
+    },
+    {
+      "theme": "Trophées et records",
+      "level": 1,
+      "q": "Qui est le meilleur buteur de tous les temps du Bayern Munich en matches officiels ?",
+      "options": [
+        "Gerd Müller",
+        "Robert Lewandowski",
+        "Thomas Müller",
+        "Karl-Heinz Rummenigge"
+      ],
+      "answer": 0,
+      "fact": "Gerd Müller a marqué 565 buts en 607 matches pour le Bayern ; Robert Lewandowski est deuxième avec 344 buts."
+    },
+    {
+      "theme": "Trophées et records",
+      "level": 2,
+      "q": "Quel club le Bayern Munich a-t-il battu 3-0 en finale de la DFB-Pokal 2025-26 ?",
+      "options": [
+        "VfB Stuttgart",
+        "RB Leipzig",
+        "Borussia Dortmund",
+        "Bayer Leverkusen"
+      ],
+      "answer": 0,
+      "fact": "Harry Kane a inscrit un triplé en seconde période à Berlin le 23 mai 2026 et le Bayern a remporté sa 21e DFB-Pokal."
+    },
+    {
+      "theme": "Trophées et records",
+      "level": 3,
+      "q": "Le Bayern Munich a établi un nouveau record de Bundesliga avec des buts marqués sur une saison en 2025-26. Combien en a-t-il inscrit ?",
+      "options": [
+        "122",
+        "110",
+        "101",
+        "128"
+      ],
+      "answer": 0,
+      "fact": "Le Bayern a marqué 122 buts en 34 matches de Bundesliga en 2025-26, avec 28 victoires, cinq nuls et une seule défaite."
+    },
+    {
+      "theme": "Trophées et records",
+      "level": 1,
+      "q": "Quel est le nom du trophée remis aux champions de Bundesliga ?",
+      "options": [
+        "Torjägerkanone",
+        "DFB-Pokal",
+        "Meisterschale",
+        "Supercup"
+      ],
+      "answer": 2,
+      "fact": "La Meisterschale est le plat en argent remis aux champions d'Allemagne."
+    },
+    {
+      "theme": "Trophées et records",
+      "level": 3,
+      "q": "En quelle année le Bayern Munich a-t-il remporté la première de ses Coupes d'Europe ?",
+      "options": [
+        "1985",
+        "1975",
+        "1974",
+        "1997"
+      ],
+      "answer": 2,
+      "fact": "Le Bayern a remporté sa première Coupe d'Europe en 1974, en battant l'Atlético Madrid 4-0 lors du match d'appui après un 1-1 à Lisbonne."
+    },
+    {
+      "theme": "Trophées et records",
+      "level": 1,
+      "q": "Quel club a remporté le plus de DFB-Pokals ?",
+      "options": [
+        "Werder Bremen",
+        "Bayern Munich",
+        "Borussia Dortmund",
+        "Schalke 04"
+      ],
+      "answer": 1,
+      "fact": "Le Bayern a remporté la DFB-Pokal 21 fois, dont une victoire 3-0 contre le VfB Stuttgart en finale 2026."
+    },
+    {
+      "theme": "Rivalités",
+      "level": 1,
+      "q": "Quel club est le rival munichois du Bayern Munich ?",
+      "options": [
+        "TSV 1860 Munich",
+        "FC Augsburg",
+        "SpVgg Unterhaching",
+        "FC Ingolstadt 04"
+      ],
+      "answer": 0,
+      "fact": "Le Bayern et le TSV 1860 Munich disputent le derby de la ville de Munich, et les deux clubs ont partagé l'Allianz Arena de 2005 à 2017."
+    },
+    {
+      "theme": "Rivalités",
+      "level": 1,
+      "q": "Quel est le nom de la rivalité de Bundesliga entre le Bayern Munich et le Borussia Dortmund ?",
+      "options": [
+        "Derbyshire",
+        "Revierderby",
+        "El Clásico",
+        "Der Klassiker"
+      ],
+      "answer": 3,
+      "fact": "La Bundesliga présente le match Bayern contre Borussia Dortmund comme « Der Klassiker », la plus grande rivalité moderne du football allemand."
+    },
+    {
+      "theme": "Rivalités",
+      "level": 2,
+      "q": "Quel club a mis fin à la série de onze titres consécutifs de Bundesliga du Bayern Munich en 2023-24 ?",
+      "options": [
+        "Bayer Leverkusen",
+        "Borussia Dortmund",
+        "RB Leipzig",
+        "VfB Stuttgart"
+      ],
+      "answer": 0,
+      "fact": "Le Bayer Leverkusen a remporté la Bundesliga 2023-24 sans perdre un seul match, mettant fin à onze années de règne du Bayern."
+    },
+    {
+      "theme": "Rivalités",
+      "level": 3,
+      "q": "Lors de la dernière journée de la saison 2022-23, quel club menait le classement mais a fait 2-2 à domicile, permettant au Bayern de gagner le titre ?",
+      "options": [
+        "RB Leipzig",
+        "Borussia Dortmund",
+        "Union Berlin",
+        "SC Freiburg"
+      ],
+      "answer": 1,
+      "fact": "Dortmund a fait 2-2 avec Mayence tandis que le Bayern gagnait 2-1 à Cologne ; le Bayern a donc pris le titre à la différence de buts."
+    },
+    {
+      "theme": "Rivalités",
+      "level": 3,
+      "q": "Quel club espagnol a éliminé le Bayern Munich en Ligue des champions en 2014, 2017 et 2018 ?",
+      "options": [
+        "Barcelona",
+        "Real Madrid",
+        "Atlético Madrid",
+        "Sevilla"
+      ],
+      "answer": 1,
+      "fact": "Le Real Madrid a battu le Bayern en demi-finale 2014, en quart de finale 2017 et en demi-finale 2018."
+    },
+    {
+      "theme": "Rivalités",
+      "level": 3,
+      "q": "Quel club portugais a battu le Bayern Munich 2-1 en finale de la Coupe d'Europe 1987 ?",
+      "options": [
+        "Benfica",
+        "Sporting CP",
+        "Boavista",
+        "Porto"
+      ],
+      "answer": 3,
+      "fact": "Le FC Porto a battu le Bayern 2-1 à Vienne en 1987, notamment grâce à la fameuse talonnade de Rabah Madjer."
+    },
+    {
+      "theme": "Culture du club",
+      "level": 1,
+      "q": "Quel est le célèbre slogan du Bayern Munich, qui signifie « Nous sommes ce que nous sommes » en dialecte bavarois ?",
+      "options": [
+        "Echte Liebe",
+        "Més que un club",
+        "Mia san mia",
+        "Ici c'est Paris"
+      ],
+      "answer": 2,
+      "fact": "Mia san mia signifie « nous sommes ce que nous sommes » en dialecte bavarois et est depuis longtemps le cri de ralliement du club."
+    },
+    {
+      "theme": "Culture du club",
+      "level": 2,
+      "q": "Quelle entreprise est le sponsor principal du maillot du Bayern Munich depuis 2002 ?",
+      "options": [
+        "Adidas",
+        "Allianz",
+        "Deutsche Telekom",
+        "Opel"
+      ],
+      "answer": 2,
+      "fact": "Deutsche Telekom est devenu le sponsor principal du maillot du Bayern en 2002, succédant à Opel."
+    },
+    {
+      "theme": "Culture du club",
+      "level": 2,
+      "q": "Quelle marque de sport a fourni les maillots du Bayern Munich depuis 1965 ?",
+      "options": [
+        "Puma",
+        "Nike",
+        "Umbro",
+        "Adidas"
+      ],
+      "answer": 3,
+      "fact": "Adidas est l'équipementier du Bayern depuis 1965, l'un des partenariats les plus longs du football."
+    },
+    {
+      "theme": "Culture du club",
+      "level": 2,
+      "q": "Quel club a été surnommé « FC Hollywood » par les médias allemands dans les années 1990 ?",
+      "options": [
+        "Bayern Munich",
+        "Borussia Dortmund",
+        "Schalke 04",
+        "Hamburger SV"
+      ],
+      "answer": 0,
+      "fact": "Le Bayern a gagné le surnom de « FC Hollywood » dans les années 1990 à cause du flot constant de gros titres sur ses stars, ses entraîneurs et ses querelles de bureau."
+    },
+    {
+      "theme": "Culture du club",
+      "level": 2,
+      "q": "Qu'est-ce que la Säbener Straße ?",
+      "options": [
+        "Un célèbre club de supporters du Bayern",
+        "Une tribune de l'Allianz Arena",
+        "Le musée du club du Bayern",
+        "Le centre d'entraînement du Bayern Munich"
+      ],
+      "answer": 3,
+      "fact": "La Säbener Straße, à Munich, abrite le centre d'entraînement et les bureaux du Bayern."
+    },
+    {
+      "theme": "Culture du club",
+      "level": 3,
+      "q": "Quel ancien attaquant et directeur général du Bayern a été président du club de 2009 à 2014 puis de 2016 à 2019 ?",
+      "options": [
+        "Uli Hoeneß",
+        "Karl-Heinz Rummenigge",
+        "Franz Beckenbauer",
+        "Karl Hopfner"
+      ],
+      "answer": 0,
+      "fact": "Uli Hoeneß a été président du Bayern de 2009 à 2014 et de nouveau de 2016 à 2019, et est aujourd'hui président d'honneur du club."
+    }
+  ]
+}

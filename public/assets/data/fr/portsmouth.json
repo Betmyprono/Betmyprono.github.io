@@ -1,0 +1,429 @@
+{
+  "id": "portsmouth",
+  "questions": [
+    {
+      "theme": "Stade et supporters",
+      "level": 1,
+      "q": "Quel stade est le terrain de Portsmouth ?",
+      "options": ["St Mary's Stadium", "The Dell", "Fratton Park", "The Hawthorns"],
+      "answer": 2,
+      "fact": "Fratton Park est le terrain de Portsmouth depuis 1899, et le club y a toujours joué."
+    },
+    {
+      "theme": "Identité du club",
+      "level": 1,
+      "q": "Quel est le surnom de Portsmouth ?",
+      "options": ["The Saints", "Pompey", "The Bluebirds", "The Baggies"],
+      "answer": 1,
+      "fact": "Pompey est le surnom historique du club, et les supporters sont connus pour chanter les Pompey Chimes."
+    },
+    {
+      "theme": "Identité du club",
+      "level": 1,
+      "q": "Quelles sont les couleurs traditionnelles à domicile de Portsmouth ?",
+      "options": ["Bleu et blanc", "Rayures rouge et blanc", "Bordeaux et bleu", "Jaune et noir"],
+      "answer": 0,
+      "fact": "Portsmouth joue en bleu et blanc pendant la majeure partie de son histoire, ce qui lui a valu le surnom de Blues."
+    },
+    {
+      "theme": "Records et origines",
+      "level": 1,
+      "q": "En quelle année le Portsmouth FC a-t-il été fondé ?",
+      "options": ["1885", "1904", "1912", "1898"],
+      "answer": 3,
+      "fact": "Portsmouth a été fondé en avril 1898 et a rejoint la Football League en 1920."
+    },
+    {
+      "theme": "Épopées de coupe",
+      "level": 1,
+      "q": "Quel club Portsmouth a-t-il battu 4-1 en finale de la FA Cup 1939 ?",
+      "options": ["Manchester United", "Wolverhampton Wanderers", "Arsenal", "Newcastle United"],
+      "answer": 1,
+      "fact": "Cliff Parker a marqué deux fois et Portsmouth a battu Wolves 4-1 à Wembley en avril 1939 pour remporter sa première FA Cup."
+    },
+    {
+      "theme": "Épopées de coupe",
+      "level": 1,
+      "q": "Qui a marqué le but vainqueur de Portsmouth en finale de la FA Cup 2008 contre Cardiff City ?",
+      "options": ["Nwankwo Kanu", "Jermain Defoe", "John Utaka", "Pedro Mendes"],
+      "answer": 0,
+      "fact": "Nwankwo Kanu a marqué à la 37e minute à Wembley et Portsmouth a gagné 1-0 pour soulever la FA Cup pour la première fois depuis 1939."
+    },
+    {
+      "theme": "Stade et supporters",
+      "level": 1,
+      "q": "Quel chant célèbre les supporters de Portsmouth entonnent-ils à Fratton Park ?",
+      "options": ["Keep Right On", "On the Ball, City", "Play Up Pompey", "Hi Ho Wolverhampton"],
+      "answer": 2,
+      "fact": "Play Up Pompey est le chant des Pompey Chimes, entonné par des générations de supporters sur la côte sud."
+    },
+    {
+      "theme": "Rivalités",
+      "level": 1,
+      "q": "Quel club est le principal rival de Portsmouth dans le derby de la côte sud ?",
+      "options": ["Brighton & Hove Albion", "Southampton", "Bournemouth", "Reading"],
+      "answer": 1,
+      "fact": "Portsmouth et Southampton disputent le derby de la côte sud, une rivalité nourrie par l'histoire maritime des deux villes."
+    },
+    {
+      "theme": "Épopées de coupe",
+      "level": 2,
+      "q": "Portsmouth a remporté le titre de First Division lors de quelles deux saisons consécutives ?",
+      "options": ["1948-49 et 1949-50", "1950-51 et 1951-52", "1938-39 et 1946-47", "2002-03 et 2003-04"],
+      "answer": 0,
+      "fact": "Le Portsmouth de Bob Jackson a remporté le championnat en 1948-49 et 1949-50, devenant l'un des cinq seuls clubs à gagner deux titres anglais consécutifs depuis la Seconde Guerre mondiale."
+    },
+    {
+      "theme": "Épopées de coupe",
+      "level": 2,
+      "q": "Qui entraînait Portsmouth lorsqu'il a remporté la FA Cup 2008 ?",
+      "options": ["Avram Grant", "Paul Hart", "Harry Redknapp", "Tony Adams"],
+      "answer": 2,
+      "fact": "Le Portsmouth de Harry Redknapp a battu Cardiff City 1-0 en finale 2008 à Wembley."
+    },
+    {
+      "theme": "Épopées de coupe",
+      "level": 2,
+      "q": "Quelle équipe a battu Portsmouth 1-0 en finale de la FA Cup 2010 ?",
+      "options": ["Manchester United", "Chelsea", "Liverpool", "Arsenal"],
+      "answer": 1,
+      "fact": "Didier Drogba a marqué le seul but et Chelsea a battu Portsmouth en finale de la FA Cup 2010 à Wembley."
+    },
+    {
+      "theme": "Records et origines",
+      "level": 2,
+      "q": "Qui détient le record du plus grand nombre de matches de championnat joués pour Portsmouth ?",
+      "options": ["Jack Froggatt", "Duggie Reid", "Peter Harris", "Jimmy Dickinson"],
+      "answer": 3,
+      "fact": "Jimmy Dickinson a joué 764 matches de championnat pour Portsmouth entre 1946 et 1965, et plus de 800 toutes compétitions confondues."
+    },
+    {
+      "theme": "Ère moderne",
+      "level": 2,
+      "q": "Quel club Portsmouth a-t-il battu aux tirs au but en finale de l'EFL Trophy 2019 ?",
+      "options": ["Sunderland", "Salford City", "Wycombe Wanderers", "Coventry City"],
+      "answer": 0,
+      "fact": "Portsmouth a battu Sunderland 5-4 aux tirs au but après un 2-2 en finale de l'EFL Trophy 2019 à Wembley."
+    },
+    {
+      "theme": "Europe",
+      "level": 2,
+      "q": "Quel club italien a fait 2-2 avec Portsmouth à Fratton Park en phase de groupes de la Coupe UEFA 2008-09 ?",
+      "options": ["Juventus", "Inter Milan", "AC Milan", "Roma"],
+      "answer": 2,
+      "fact": "Portsmouth menait 2-0 grâce à Younes Kaboul et Nwankwo Kanu, mais Ronaldinho et Filippo Inzaghi ont marqué en fin de match pour arracher le nul 2-2 en novembre 2008."
+    },
+    {
+      "theme": "Records et origines",
+      "level": 2,
+      "q": "Quel était le score de la plus large victoire de Portsmouth contre Notts County en avril 1927 ?",
+      "options": ["7-1", "8-0", "6-0", "9-1"],
+      "answer": 3,
+      "fact": "Portsmouth a battu Notts County 9-1 en Second Division à Fratton Park le 9 avril 1927, sa plus large victoire."
+    },
+    {
+      "theme": "Ère moderne",
+      "level": 2,
+      "q": "Quelle entreprise, détenue par l'ancien patron de Disney Michael Eisner, a racheté Portsmouth en 2017 ?",
+      "options": ["Red Bull", "Tornante", "Fenway Sports Group", "City Football Group"],
+      "answer": 1,
+      "fact": "The Tornante Company, détenue par Michael Eisner, a finalisé le rachat de Portsmouth en août 2017."
+    },
+    {
+      "theme": "Épopées de coupe",
+      "level": 3,
+      "q": "Quel joueur de Portsmouth a marqué deux fois lors de la victoire 4-1 en finale de la FA Cup contre Wolves en 1939 ?",
+      "options": ["Bert Barlow", "Cliff Parker", "John Anderson", "Dicky Dorsett"],
+      "answer": 1,
+      "fact": "Cliff Parker a marqué deux fois à Wembley, Bert Barlow et John Anderson ajoutant les autres buts. Dicky Dorsett a marqué pour Wolves."
+    },
+    {
+      "theme": "Ère moderne",
+      "level": 3,
+      "q": "Lors de quelle saison Portsmouth a-t-il remporté le titre de League One sous John Mousinho ?",
+      "options": ["2020-21", "2021-22", "2022-23", "2023-24"],
+      "answer": 3,
+      "fact": "Portsmouth a remporté la League One avec 97 points en 2023-24, mettant fin à douze années passées sous la deuxième division."
+    },
+    {
+      "theme": "Ère moderne",
+      "level": 3,
+      "q": "Quel entraîneur a mené Portsmouth au titre de League Two en 2016-17 ?",
+      "options": ["Paul Cook", "Kenny Jackett", "Danny Cowley", "Andy Awford"],
+      "answer": 0,
+      "fact": "Paul Cook a mené Portsmouth au titre de League Two en 2016-17 avant de partir pour Wigan Athletic plus tard dans l'année."
+    },
+    {
+      "theme": "Records et origines",
+      "level": 3,
+      "q": "De quel club Portsmouth a-t-il recruté sa recrue record Peter Crouch en 2008 ?",
+      "options": ["Tottenham Hotspur", "Aston Villa", "Liverpool", "Southampton"],
+      "answer": 2,
+      "fact": "Peter Crouch est revenu à Portsmouth depuis Liverpool en juillet 2008 pour un montant annoncé de 11 millions de livres, un record du club."
+    },
+    {
+      "theme": "Légendes",
+      "level": 3,
+      "q": "Qui a mené Portsmouth aux titres consécutifs de First Division en 1949 et 1950 ?",
+      "options": ["Jack Tinn", "Bob Jackson", "Freddie Cox", "George Smith"],
+      "answer": 1,
+      "fact": "Bob Jackson était l'entraîneur de Portsmouth lors des titres de 1948-49 et 1949-50, avec Jimmy Dickinson et Peter Harris parmi ses joueurs clés."
+    },
+    {
+      "theme": "Ère moderne",
+      "level": 3,
+      "q": "Quel était le score après la prolongation en finale de l'EFL Trophy 2019 avant que Portsmouth batte Sunderland aux tirs au but ?",
+      "options": ["1-1", "3-3", "0-0", "2-2"],
+      "answer": 3,
+      "fact": "La finale s'est terminée 2-2 après prolongation, Aiden McGeady marquant deux fois pour Sunderland, Nathan Thompson et Jamal Lowe pour Pompey. Oli Hawkins a transformé le penalty décisif."
+    },
+    {
+      "theme": "Records et origines",
+      "level": 3,
+      "q": "À quel club Portsmouth a-t-il vendu Lassana Diarra pour environ 20 millions de livres en décembre 2008 ?",
+      "options": ["Real Madrid", "Barcelona", "Juventus", "Paris Saint-Germain"],
+      "answer": 0,
+      "fact": "Lassana Diarra a rejoint le Real Madrid en décembre 2008 pour un montant annoncé de 20 millions de livres, record de vente pour Portsmouth."
+    },
+    {
+      "theme": "Ère moderne",
+      "level": 3,
+      "q": "À quelle place Portsmouth a-t-il terminé en Championship lors de la saison 2025-26 ?",
+      "options": ["14e", "16e", "18e", "20e"],
+      "answer": 2,
+      "fact": "Portsmouth a terminé 18e du Championship 2025-26 avec 55 points sous John Mousinho, après avoir fini 16e en 2024-25."
+    },
+    {
+      "theme": "Identité du club",
+      "level": 1,
+      "q": "Portsmouth est une ville de quel pays ?",
+      "options": ["Pays de Galles", "Écosse", "Angleterre", "Irlande"],
+      "answer": 2,
+      "fact": "Portsmouth est une ville portuaire de la côte sud de l'Angleterre, dans le Hampshire."
+    },
+    {
+      "theme": "Épopées de coupe",
+      "level": 1,
+      "q": "En quelle année Portsmouth a-t-il remporté sa première FA Cup ?",
+      "options": ["1939", "1949", "1950", "2008"],
+      "answer": 0,
+      "fact": "Portsmouth a battu Wolverhampton Wanderers 4-1 à Wembley en finale de la FA Cup 1939."
+    },
+    {
+      "theme": "Épopées de coupe",
+      "level": 1,
+      "q": "Quel club Portsmouth a-t-il battu 1-0 à Old Trafford en quart de finale de la FA Cup 2008 ?",
+      "options": ["Manchester City", "Liverpool", "Chelsea", "Manchester United"],
+      "answer": 3,
+      "fact": "Portsmouth a gagné 1-0 à Old Trafford pour atteindre les demi-finales de la FA Cup, avant de soulever le trophée en 2008."
+    },
+    {
+      "theme": "Épopées de coupe",
+      "level": 1,
+      "q": "Quel stade a accueilli la demi-finale de la FA Cup 2008 de Portsmouth ?",
+      "options": ["Villa Park", "Wembley Stadium", "Old Trafford", "Millennium Stadium"],
+      "answer": 1,
+      "fact": "Les demi-finales de la FA Cup 2008 se sont jouées au nouveau Wembley. Portsmouth y a battu West Bromwich Albion 1-0."
+    },
+    {
+      "theme": "Stade et supporters",
+      "level": 1,
+      "q": "Dans quel quartier de Portsmouth se trouve Fratton Park ?",
+      "options": ["Fratton", "Southsea", "Copnor", "Eastney"],
+      "answer": 0,
+      "fact": "Le terrain de Portsmouth se trouve dans le quartier de Fratton. C'est le domicile du club depuis 1898."
+    },
+    {
+      "theme": "Ère moderne",
+      "level": 1,
+      "q": "De quel club Portsmouth a-t-il recruté Jermain Defoe en prêt en janvier 2008 ?",
+      "options": ["West Ham United", "Charlton Athletic", "Tottenham Hotspur", "Chelsea"],
+      "answer": 2,
+      "fact": "Jermain Defoe a rejoint Portsmouth en prêt depuis Tottenham Hotspur en janvier 2008. Le transfert est devenu définitif plus tard dans l'année."
+    },
+    {
+      "theme": "Stade et supporters",
+      "level": 1,
+      "q": "En quelle année Portsmouth a-t-il emménagé à Fratton Park ?",
+      "options": ["1898", "1905", "1912", "1920"],
+      "answer": 0,
+      "fact": "Le Portsmouth FC a été fondé en 1898 et Fratton Park a ouvert la même année."
+    },
+    {
+      "theme": "Légendes",
+      "level": 2,
+      "q": "Quel attaquant de Portsmouth a marqué 208 buts pour le club entre 1946 et 1960 ?",
+      "options": ["Peter Harris", "Jimmy Dickinson", "Ron Saunders", "George Ley"],
+      "answer": 0,
+      "fact": "Peter Harris est le meilleur buteur de tous les temps de Portsmouth. Il faisait partie des équipes championnes en 1949 et 1950."
+    },
+    {
+      "theme": "Épopées de coupe",
+      "level": 2,
+      "q": "Qui était le capitaine de Portsmouth en finale de la FA Cup 2008 ?",
+      "options": ["Sylvain Distin", "Sol Campbell", "Hermann Hreiðarsson", "Glen Johnson"],
+      "answer": 1,
+      "fact": "Sol Campbell a rejoint Portsmouth depuis Arsenal en 2006 et était capitaine à Wembley en 2008."
+    },
+    {
+      "theme": "Épopées de coupe",
+      "level": 2,
+      "q": "Quel club Portsmouth a-t-il battu 1-0 en demi-finale de la FA Cup 2008 ?",
+      "options": ["Barnsley", "Cardiff City", "West Bromwich Albion", "Middlesbrough"],
+      "answer": 2,
+      "fact": "Nwankwo Kanu a marqué le seul but à Wembley et Portsmouth a atteint la finale de la FA Cup pour la première fois depuis 1939."
+    },
+    {
+      "theme": "Ère moderne",
+      "level": 2,
+      "q": "Lors de quelle saison Portsmouth a-t-il remporté le titre de Division One sous Harry Redknapp ?",
+      "options": ["2000-01", "2001-02", "2002-03", "2003-04"],
+      "answer": 2,
+      "fact": "Portsmouth a remporté la Division One en 2002-03 et est retourné en Premier League. Harry Redknapp avait rejoint le club en 2002."
+    },
+    {
+      "theme": "Ère moderne",
+      "level": 2,
+      "q": "Quelle place Portsmouth a-t-il obtenue en Premier League en 2007-08, son meilleur classement en première division ?",
+      "options": ["8e", "5e", "6e", "10e"],
+      "answer": 0,
+      "fact": "Portsmouth a terminé 8e de la Premier League en 2007-08 et a aussi remporté la FA Cup."
+    },
+    {
+      "theme": "Ère moderne",
+      "level": 2,
+      "q": "En quelle année Portsmouth est-il entré en administration pour la première fois ?",
+      "options": ["2008", "2010", "2009", "2012"],
+      "answer": 1,
+      "fact": "Portsmouth est entré en administration en février 2010. Le club a quand même atteint la finale de la FA Cup cette saison-là."
+    },
+    {
+      "theme": "Ère moderne",
+      "level": 2,
+      "q": "En quelle année Portsmouth a-t-il été relégué en League Two ?",
+      "options": ["2010", "2012", "2013", "2015"],
+      "answer": 2,
+      "fact": "Portsmouth a été relégué en League Two en 2013 après une saison difficile en League One. Le club a été racheté par son association de supporters plus tard dans l'année."
+    },
+    {
+      "theme": "Épopées de coupe",
+      "level": 2,
+      "q": "Quel club a battu Portsmouth 2-1 en finale de la FA Cup 1934 ?",
+      "options": ["Bolton Wanderers", "Arsenal", "Everton", "Manchester City"],
+      "answer": 3,
+      "fact": "Manchester City a remporté la finale de la FA Cup 1934 2-1 à Wembley. Portsmouth avait aussi été finaliste en 1929."
+    },
+    {
+      "theme": "Épopées de coupe",
+      "level": 2,
+      "q": "Quel gardien de l'équipe d'Angleterre gardait les buts de Portsmouth en finale de la FA Cup 2008 ?",
+      "options": ["David James", "Peter Enckelman", "Antti Niemi", "Jamie Ashdown"],
+      "answer": 0,
+      "fact": "David James a gardé sa cage inviolée et Portsmouth a battu Cardiff City 1-0 en finale 2008."
+    },
+    {
+      "theme": "Ère moderne",
+      "level": 2,
+      "q": "Quel attaquant de Portsmouth a été vendu à Manchester City en janvier 2008 ?",
+      "options": ["Jermain Defoe", "Nwankwo Kanu", "Benjani", "John Utaka"],
+      "answer": 2,
+      "fact": "Benjani est passé à Manchester City en janvier 2008. Portsmouth a recruté Jermain Defoe lors du même mercato."
+    },
+    {
+      "theme": "Légendes",
+      "level": 2,
+      "q": "De quel club Portsmouth a-t-il recruté Sulley Muntari en 2007 ?",
+      "options": ["Udinese", "Inter Milan", "Fiorentina", "Roma"],
+      "answer": 0,
+      "fact": "Sulley Muntari a rejoint Portsmouth depuis l'Udinese en 2007. Il a marqué des buts importants lors de la campagne de FA Cup 2007-08."
+    },
+    {
+      "theme": "Ère moderne",
+      "level": 2,
+      "q": "Quelle place Portsmouth a-t-il obtenue en Premier League en 2009-10 ?",
+      "options": ["20e", "18e", "19e", "17e"],
+      "answer": 0,
+      "fact": "Portsmouth a terminé dernier de la Premier League en 2009-10. Le club a atteint la finale de la FA Cup la même saison."
+    },
+    {
+      "theme": "Entraîneurs",
+      "level": 3,
+      "q": "Qui entraînait Portsmouth lorsqu'il a remporté la FA Cup 1939 ?",
+      "options": ["Jack Tinn", "Bob Jackson", "Eddie Lever", "Freddie Cox"],
+      "answer": 0,
+      "fact": "Jack Tinn a entraîné Portsmouth de 1927 à 1947. Il a mené le club à la FA Cup 1939 et à deux titres de championnat."
+    },
+    {
+      "theme": "Épopées de coupe",
+      "level": 3,
+      "q": "Quel club a terminé deuxième derrière Portsmouth en First Division 1948-49 ?",
+      "options": ["Liverpool", "Manchester United", "Arsenal", "Wolverhampton Wanderers"],
+      "answer": 1,
+      "fact": "Portsmouth a remporté le titre de First Division 1948-49 devant Manchester United. Le club a de nouveau été champion en 1949-50."
+    },
+    {
+      "theme": "Épopées de coupe",
+      "level": 3,
+      "q": "Quel joueur de Portsmouth a raté un penalty en finale de la FA Cup 2010 ?",
+      "options": ["Nwankwo Kanu", "John Utaka", "Kevin-Prince Boateng", "Frédéric Piquionne"],
+      "answer": 2,
+      "fact": "Le penalty de Kevin-Prince Boateng a été arrêté par Petr Čech. Chelsea a gagné la finale 2010 1-0."
+    },
+    {
+      "theme": "Ère moderne",
+      "level": 3,
+      "q": "Quelle organisation a racheté Portsmouth en 2013 ?",
+      "options": ["Tornante Company", "Pompey Supporters Trust", "SFX Sports", "Milan Mandarić"],
+      "answer": 1,
+      "fact": "Le Pompey Supporters Trust a repris Portsmouth en 2013. Le club était en administration et proche de la liquidation."
+    },
+    {
+      "theme": "Entraîneurs",
+      "level": 3,
+      "q": "Quel club Paul Cook a-t-il quitté pour devenir entraîneur de Portsmouth en 2015 ?",
+      "options": ["Chesterfield", "Wigan Athletic", "Sligo Rovers", "Accrington Stanley"],
+      "answer": 0,
+      "fact": "Paul Cook a rejoint Portsmouth depuis Chesterfield en 2015. Il a mené le club au titre de League Two en 2016-17."
+    },
+    {
+      "theme": "Ère moderne",
+      "level": 3,
+      "q": "Quel club a terminé deuxième derrière Portsmouth en League One en 2023-24 ?",
+      "options": ["Bolton Wanderers", "Barnsley", "Oxford United", "Derby County"],
+      "answer": 3,
+      "fact": "Portsmouth a remporté le titre de League One 2023-24 et Derby County a terminé deuxième. Les deux clubs sont montés en Championship."
+    },
+    {
+      "theme": "Ère moderne",
+      "level": 3,
+      "q": "À quel club Portsmouth a-t-il vendu le défenseur Glen Johnson en 2009 ?",
+      "options": ["Chelsea", "Liverpool", "Tottenham Hotspur", "West Ham United"],
+      "answer": 1,
+      "fact": "Glen Johnson a rejoint Liverpool depuis Portsmouth en 2009. Il avait été nommé dans l'équipe type de la Premier League 2008-09."
+    },
+    {
+      "theme": "Ère moderne",
+      "level": 3,
+      "q": "À quel club Portsmouth a-t-il vendu Peter Crouch en 2009 ?",
+      "options": ["Liverpool", "Stoke City", "Tottenham Hotspur", "Aston Villa"],
+      "answer": 2,
+      "fact": "Peter Crouch est retourné à Tottenham Hotspur depuis Portsmouth en 2009. Il avait rejoint Portsmouth depuis Liverpool un an plus tôt."
+    },
+    {
+      "theme": "Légendes",
+      "level": 3,
+      "q": "De quel club Portsmouth a-t-il recruté Lassana Diarra en janvier 2008 ?",
+      "options": ["Arsenal", "Chelsea", "Real Madrid", "Lyon"],
+      "answer": 0,
+      "fact": "Lassana Diarra a rejoint Portsmouth depuis Arsenal en janvier 2008. Il a gagné la FA Cup cette saison-là avant de partir au Real Madrid."
+    },
+    {
+      "theme": "Entraîneurs",
+      "level": 3,
+      "q": "Quel entraîneur a mené Portsmouth en finale de la FA Cup 2010 ?",
+      "options": ["Harry Redknapp", "Paul Hart", "Avram Grant", "Steve Cotterill"],
+      "answer": 2,
+      "fact": "Avram Grant a pris les rênes en novembre 2009 et a mené Portsmouth en finale de la FA Cup 2010. Chelsea l'a emporté 1-0."
+    }
+  ]
+}

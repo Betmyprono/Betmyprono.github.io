@@ -1,0 +1,694 @@
+{
+  "id": "bristol-city",
+  "questions": [
+    {
+      "theme": "Identité du club",
+      "level": 1,
+      "q": "Quel est le surnom de Bristol City ?",
+      "options": [
+        "The Robins",
+        "The Seagulls",
+        "The Tigers",
+        "The Canaries"
+      ],
+      "answer": 0,
+      "fact": "Bristol City est surnommé les Robins, et ses supporters sont aussi connus sous le nom de Cider Army."
+    },
+    {
+      "theme": "Identité du club",
+      "level": 1,
+      "q": "Quelles sont les couleurs traditionnelles de Bristol City à domicile ?",
+      "options": [
+        "Bleu et blanc",
+        "Bordeaux et bleu",
+        "Rouge et blanc",
+        "Noir et blanc"
+      ],
+      "answer": 2,
+      "fact": "Bristol City joue traditionnellement en maillot rouge et short blanc, ce qui lui a valu le surnom de Reds."
+    },
+    {
+      "theme": "Stade et supporters",
+      "level": 1,
+      "q": "Quel stade est le terrain de Bristol City ?",
+      "options": [
+        "Fratton Park",
+        "The Den",
+        "Memorial Stadium",
+        "Ashton Gate"
+      ],
+      "answer": 3,
+      "fact": "Ashton Gate est le domicile de Bristol City depuis 1904 et accueille environ 27 000 spectateurs."
+    },
+    {
+      "theme": "Identité du club",
+      "level": 1,
+      "q": "Quelle ville anglaise Bristol City représente-t-il ?",
+      "options": [
+        "Bath",
+        "Bristol",
+        "Gloucester",
+        "Exeter"
+      ],
+      "answer": 1,
+      "fact": "Bristol City est basé à Bristol, avec son stade Ashton Gate dans le sud de la ville."
+    },
+    {
+      "theme": "Records et origines",
+      "level": 1,
+      "q": "En quelle année le club précurseur de Bristol City a-t-il été fondé ?",
+      "options": [
+        "1884",
+        "1904",
+        "1894",
+        "1912"
+      ],
+      "answer": 2,
+      "fact": "Le club a été créé en 1894 sous le nom de Bristol South End et renommé Bristol City en 1897 lorsqu'il est devenu professionnel."
+    },
+    {
+      "theme": "Stade et supporters",
+      "level": 1,
+      "q": "Qui sont les principaux rivaux locaux de Bristol City dans le derby de Bristol ?",
+      "options": [
+        "Swindon Town",
+        "Bristol Rovers",
+        "Cardiff City",
+        "Plymouth Argyle"
+      ],
+      "answer": 1,
+      "fact": "Bristol City dispute le derby de Bristol avec Bristol Rovers, et joue aussi le Severnside derby contre Cardiff City."
+    },
+    {
+      "theme": "Légendes",
+      "level": 1,
+      "q": "Quel attaquant de Bristol City a marqué 351 buts, record du club, entre 1951 et 1966 ?",
+      "options": [
+        "John Atyeo",
+        "Gerry Gow",
+        "Chris Garland",
+        "Brian Tinnion"
+      ],
+      "answer": 0,
+      "fact": "John Atyeo a marqué 351 buts toutes compétitions confondues pour Bristol City, dont 314 en championnat, en 645 matchs."
+    },
+    {
+      "theme": "Gloire en coupe",
+      "level": 1,
+      "q": "En quelle année Bristol City a-t-il remporté le Football League Trophy pour la troisième fois, un record ?",
+      "options": [
+        "1986",
+        "2003",
+        "2008",
+        "2015"
+      ],
+      "answer": 3,
+      "fact": "Bristol City a battu Walsall 2-0 à Wembley en mars 2015 pour soulever le Football League Trophy pour la troisième fois, un record dans la compétition."
+    },
+    {
+      "theme": "Gloire en coupe",
+      "level": 2,
+      "q": "Quel club a battu Bristol City 1-0 en finale de la FA Cup 1909 ?",
+      "options": [
+        "Manchester United",
+        "Newcastle United",
+        "Aston Villa",
+        "Tottenham Hotspur"
+      ],
+      "answer": 0,
+      "fact": "Manchester United a battu Bristol City 1-0 en finale de la FA Cup 1909, privant City du premier grand trophée de son histoire."
+    },
+    {
+      "theme": "Stade et supporters",
+      "level": 2,
+      "q": "Le record d'affluence à domicile de Bristol City, 43 335 spectateurs, a été établi lors d'un match de FA Cup en 1935 contre quel club ?",
+      "options": [
+        "Hull City",
+        "Preston North End",
+        "Cardiff City",
+        "Swindon Town"
+      ],
+      "answer": 1,
+      "fact": "43 335 spectateurs remplissaient Ashton Gate pour un match de cinquième tour de la FA Cup contre Preston North End le 16 février 1935."
+    },
+    {
+      "theme": "Records et origines",
+      "level": 2,
+      "q": "Lors de quelle saison Bristol City a-t-il remporté le titre de Second Division ?",
+      "options": [
+        "1919-20",
+        "1954-55",
+        "1975-76",
+        "1905-06"
+      ],
+      "answer": 3,
+      "fact": "Bristol City a remporté la Second Division en 1905-06 et a terminé deuxième de la First Division la saison suivante, derrière Newcastle United."
+    },
+    {
+      "theme": "Gloire en coupe",
+      "level": 2,
+      "q": "Quel club a battu Bristol City en finale des barrages de Championship 2008 à Wembley ?",
+      "options": [
+        "Sheffield United",
+        "Crystal Palace",
+        "Hull City",
+        "Watford"
+      ],
+      "answer": 2,
+      "fact": "Hull City a battu Bristol City 1-0 à Wembley le 24 mai 2008 devant 86 703 spectateurs, record d'affluence pour un match de Bristol City."
+    },
+    {
+      "theme": "Légendes",
+      "level": 2,
+      "q": "Quel entraîneur a mené Bristol City à la remontée en première division en 1976 ?",
+      "options": [
+        "Alan Dicks",
+        "Jimmy Hill",
+        "Terry Cooper",
+        "Steve Cotterill"
+      ],
+      "answer": 0,
+      "fact": "Alan Dicks a ramené Bristol City en First Division en 1976, pour la première fois en 65 ans, et le club y est resté jusqu'à sa relégation en 1980."
+    },
+    {
+      "theme": "Époque moderne",
+      "level": 2,
+      "q": "Quel club de Premier League Bristol City a-t-il éliminé en quart de finale de la League Cup 2017-18 ?",
+      "options": [
+        "Arsenal",
+        "Liverpool",
+        "Chelsea",
+        "Manchester United"
+      ],
+      "answer": 3,
+      "fact": "Bristol City a battu Manchester United 2-1 à Ashton Gate en décembre 2017 pour atteindre les demi-finales de la League Cup, où il a perdu contre Manchester City."
+    },
+    {
+      "theme": "Records et origines",
+      "level": 2,
+      "q": "Qui détient le record d'apparitions pour Bristol City, avec 646 matchs ?",
+      "options": [
+        "John Atyeo",
+        "Louis Carey",
+        "Trevor Tainton",
+        "Scott Murray"
+      ],
+      "answer": 1,
+      "fact": "Louis Carey a joué 646 matchs pour Bristol City en deux périodes entre 1995 et 2014, un de plus que John Atyeo."
+    },
+    {
+      "theme": "Stade et supporters",
+      "level": 2,
+      "q": "En 1982, les « Ashton Gate Eight » ont accepté de déchirer leurs contrats pour sauver Bristol City de quel destin ?",
+      "options": [
+        "Une relégation en Fourth Division",
+        "Une fusion avec Bristol Rovers",
+        "Une liquidation",
+        "La fermeture d'Ashton Gate"
+      ],
+      "answer": 2,
+      "fact": "En 1982, huit joueurs professionnels ont renoncé à leurs contrats pour aider à sauver Bristol City de la liquidation, et le club a ensuite retrouvé l'élite."
+    },
+    {
+      "theme": "Records et origines",
+      "level": 3,
+      "q": "Quel joueur de Bristol City a marqué 36 buts en championnat en une saison, record du club, en 1946-47 ?",
+      "options": [
+        "Don Clark",
+        "John Atyeo",
+        "Tommy Walsh",
+        "Chris Garland"
+      ],
+      "answer": 0,
+      "fact": "Don Clark a marqué 36 buts en championnat en Third Division South en 1946-47, record saisonnier de Bristol City."
+    },
+    {
+      "theme": "Gloire en coupe",
+      "level": 3,
+      "q": "La plus large victoire de Bristol City en FA Cup a été un 11-0 contre quel club en 1960 ?",
+      "options": [
+        "Aldershot",
+        "Chichester City",
+        "Crewe Alexandra",
+        "Margate"
+      ],
+      "answer": 1,
+      "fact": "Bristol City a battu Chichester City 11-0 au premier tour de la FA Cup le 5 novembre 1960, sa plus large victoire en FA Cup."
+    },
+    {
+      "theme": "Records et origines",
+      "level": 3,
+      "q": "Quel joueur de Bristol City a obtenu 26 sélections avec l'Angleterre, record du club, entre 1907 et 1914 ?",
+      "options": [
+        "Louis Carey",
+        "Billy Wedlock",
+        "Geoff Merrick",
+        "Rob Newman"
+      ],
+      "answer": 1,
+      "fact": "Billy Wedlock, milieu de terrain né à Bristol, a été capitaine de Bristol City et de l'Angleterre et a connu 26 sélections, record du club."
+    },
+    {
+      "theme": "Légendes",
+      "level": 3,
+      "q": "Quel entraîneur a mené Bristol City au titre de League One et au doublé avec le Football League Trophy en 2014-15 ?",
+      "options": [
+        "Lee Johnson",
+        "Derek McInnes",
+        "Steve Cotterill",
+        "Keith Millen"
+      ],
+      "answer": 2,
+      "fact": "Le Bristol City de Steve Cotterill a remporté la League One avec 99 points en 2014-15 et ajouté le Football League Trophy en battant Walsall 2-0 à Wembley."
+    },
+    {
+      "theme": "Époque moderne",
+      "level": 3,
+      "q": "À quelle place Bristol City a-t-il terminé en Championship en 2024-25 pour atteindre les barrages ?",
+      "options": [
+        "3e",
+        "4e",
+        "5e",
+        "6e"
+      ],
+      "answer": 3,
+      "fact": "Bristol City a terminé sixième du Championship 2024-25 avec 68 points sous Liam Manning, décrochant une place en barrages de promotion."
+    },
+    {
+      "theme": "Époque moderne",
+      "level": 3,
+      "q": "Qui a été nommé entraîneur de Bristol City en juin 2025 après le départ de Liam Manning à Norwich City ?",
+      "options": [
+        "Gerhard Struber",
+        "Roy Hodgson",
+        "Michael Skubala",
+        "Nigel Pearson"
+      ],
+      "answer": 0,
+      "fact": "L'Autrichien Gerhard Struber a été nommé en juin 2025 pour trois ans, après avoir entraîné le FC Cologne et le Red Bull Salzbourg."
+    },
+    {
+      "theme": "Époque moderne",
+      "level": 3,
+      "q": "Où Bristol City a-t-il terminé la saison 2025-26 de Championship ?",
+      "options": [
+        "8e",
+        "10e",
+        "12e",
+        "14e"
+      ],
+      "answer": 2,
+      "fact": "Bristol City a terminé 12e du Championship 2025-26 avec 62 points en 46 matchs, pour 17 victoires, 11 nuls et 18 défaites."
+    },
+    {
+      "theme": "Gloire en coupe",
+      "level": 3,
+      "q": "Qui a marqué le premier but de Bristol City en finale du Football League Trophy 2015 contre Walsall ?",
+      "options": [
+        "Joe Bryan",
+        "Matt Smith",
+        "Jay Emmanuel-Thomas",
+        "Aden Flint"
+      ],
+      "answer": 3,
+      "fact": "Aden Flint a ouvert le score de la tête contre Walsall à Wembley, et Bristol City a remporté la finale du Football League Trophy 2015 2-0."
+    },
+    {
+      "theme": "Identité du club",
+      "level": 1,
+      "q": "Quel oiseau figure sur l'écusson de Bristol City ?",
+      "options": [
+        "Un rouge-gorge",
+        "Un aigle",
+        "Une pie",
+        "Une mouette"
+      ],
+      "answer": 0,
+      "fact": "Bristol City est surnommé les Robins, et un rouge-gorge figure sur l'écusson du club depuis de nombreuses années."
+    },
+    {
+      "theme": "Stade et supporters",
+      "level": 1,
+      "q": "Quel groupe de l'ouest de l'Angleterre a sorti « One for the Bristol City », joué à Ashton Gate ?",
+      "options": [
+        "The Kinks",
+        "Status Quo",
+        "The Wurzels",
+        "The Beatles"
+      ],
+      "answer": 2,
+      "fact": "The Wurzels a sorti « One for the Bristol City » en 1976. Le morceau est joué avant les matchs à domicile à Ashton Gate."
+    },
+    {
+      "theme": "Gloire en coupe",
+      "level": 1,
+      "q": "Dans quelle compétition Bristol City a-t-il atteint la finale en 1909 ?",
+      "options": [
+        "FA Cup",
+        "League Cup",
+        "Football League Trophy",
+        "UEFA Cup"
+      ],
+      "answer": 0,
+      "fact": "Bristol City a perdu 1-0 contre Manchester United en finale de la FA Cup 1909 à Crystal Palace."
+    },
+    {
+      "theme": "Époque moderne",
+      "level": 1,
+      "q": "Quel championnat Bristol City a-t-il remporté en 2014-15 ?",
+      "options": [
+        "League Two",
+        "League One",
+        "Championship",
+        "Southern League"
+      ],
+      "answer": 1,
+      "fact": "Bristol City a remporté la League One en 2014-15 avec 99 points sous Steve Cotterill."
+    },
+    {
+      "theme": "Stade et supporters",
+      "level": 1,
+      "q": "Environ combien de spectateurs Ashton Gate peut-il accueillir ?",
+      "options": [
+        "17 000",
+        "27 000",
+        "37 000",
+        "47 000"
+      ],
+      "answer": 1,
+      "fact": "Après sa reconstruction, Ashton Gate accueille environ 27 000 spectateurs et est le domicile de Bristol City depuis 1904."
+    },
+    {
+      "theme": "Époque moderne",
+      "level": 1,
+      "q": "Dans quel championnat Bristol City joue-t-il ?",
+      "options": [
+        "Premier League",
+        "League One",
+        "Championship",
+        "League Two"
+      ],
+      "answer": 2,
+      "fact": "Bristol City joue en Championship depuis sa promotion de League One en 2015."
+    },
+    {
+      "theme": "Gloire en coupe",
+      "level": 1,
+      "q": "Quel club Bristol City a-t-il battu en finale du Football League Trophy 2015 ?",
+      "options": [
+        "Carlisle United",
+        "Walsall",
+        "Bolton Wanderers",
+        "Mansfield Town"
+      ],
+      "answer": 1,
+      "fact": "Bristol City a battu Walsall 2-0 à Wembley en finale du Football League Trophy 2015, complétant un doublé League One et coupe."
+    },
+    {
+      "theme": "Légendes",
+      "level": 2,
+      "q": "Quel entraîneur a mené Bristol City à la promotion en 2007 puis en finale des barrages de Championship en 2008 ?",
+      "options": [
+        "Gary Johnson",
+        "Lee Johnson",
+        "Steve Cotterill",
+        "Alan Dicks"
+      ],
+      "answer": 0,
+      "fact": "Gary Johnson a entraîné Bristol City de 2005 à 2010. Son équipe a terminé deuxième de League One en 2007 et atteint la finale des barrages de Championship en 2008."
+    },
+    {
+      "theme": "Époque moderne",
+      "level": 2,
+      "q": "Qui a marqué le but tardif de la victoire de Bristol City contre Manchester United en quart de finale de la League Cup 2017-18 ?",
+      "options": [
+        "Bobby Reid",
+        "Korey Smith",
+        "Aden Flint",
+        "Marlon Pack"
+      ],
+      "answer": 1,
+      "fact": "Korey Smith a marqué dans le temps additionnel lors de la victoire 2-1 de Bristol City contre Manchester United à Ashton Gate en décembre 2017."
+    },
+    {
+      "theme": "Stade et supporters",
+      "level": 2,
+      "q": "En quelle année Bristol City s'est-il installé à Ashton Gate ?",
+      "options": [
+        "1894",
+        "1904",
+        "1924",
+        "1948"
+      ],
+      "answer": 1,
+      "fact": "Bristol City a quitté St John's Lane pour Ashton Gate en 1904."
+    },
+    {
+      "theme": "Époque moderne",
+      "level": 2,
+      "q": "Quel attaquant de Chelsea a marqué 23 buts en championnat pour Bristol City en prêt en 2016-17 ?",
+      "options": [
+        "Tammy Abraham",
+        "Mason Mount",
+        "Fikayo Tomori",
+        "Ruben Loftus-Cheek"
+      ],
+      "answer": 0,
+      "fact": "Tammy Abraham a passé la saison 2016-17 en prêt à Bristol City en provenance de Chelsea et a terminé meilleur buteur du club avec 23 buts en championnat."
+    },
+    {
+      "theme": "Époque moderne",
+      "level": 2,
+      "q": "Quel produit du centre de formation de Bristol City a rejoint Cardiff City en 2018 ?",
+      "options": [
+        "Joe Bryan",
+        "Bobby Reid",
+        "Lloyd Kelly",
+        "Josh Brownhill"
+      ],
+      "answer": 1,
+      "fact": "Bobby Reid est passé par le centre de formation de Bristol City et a rejoint Cardiff City en 2018 après avoir marqué 19 buts en championnat en 2017-18."
+    },
+    {
+      "theme": "Époque moderne",
+      "level": 2,
+      "q": "Quel entraîneur a pris les rênes de Bristol City en 2016 et mené le parcours en League Cup 2017-18 ?",
+      "options": [
+        "Gary Johnson",
+        "Steve Cotterill",
+        "Lee Johnson",
+        "Dean Holden"
+      ],
+      "answer": 2,
+      "fact": "Lee Johnson a entraîné Bristol City de 2016 à 2020, avec notamment le parcours jusqu'en demi-finale de la League Cup 2017-18."
+    },
+    {
+      "theme": "Records et origines",
+      "level": 2,
+      "q": "Combien de saisons Bristol City a-t-il passées dans l'élite après sa promotion de 1976 ?",
+      "options": [
+        "Deux",
+        "Trois",
+        "Quatre",
+        "Six"
+      ],
+      "answer": 2,
+      "fact": "Bristol City a été promu en 1976 et est resté quatre saisons en First Division, jusqu'à sa relégation en 1980."
+    },
+    {
+      "theme": "Records et origines",
+      "level": 2,
+      "q": "En quelle année Bristol City a-t-il été relégué de la First Division, mettant fin à son passage dans l'élite de 1976 à 1980 ?",
+      "options": [
+        "1978",
+        "1980",
+        "1982",
+        "1984"
+      ],
+      "answer": 1,
+      "fact": "Bristol City est descendu de la First Division à la fin de la saison 1979-80."
+    },
+    {
+      "theme": "Gloire en coupe",
+      "level": 2,
+      "q": "Quel entraîneur a mené Bristol City à la victoire en Football League Trophy 1986 ?",
+      "options": [
+        "Joe Jordan",
+        "Terry Cooper",
+        "Alan Dicks",
+        "Denis Smith"
+      ],
+      "answer": 1,
+      "fact": "Terry Cooper était l'entraîneur de Bristol City lors de la victoire 3-0 contre Bolton Wanderers à Wembley en finale du Freight Rover Trophy 1986."
+    },
+    {
+      "theme": "Gloire en coupe",
+      "level": 2,
+      "q": "Quel club Bristol City a-t-il battu 3-0 en finale du Football League Trophy 1986 ?",
+      "options": [
+        "Walsall",
+        "Carlisle United",
+        "Bolton Wanderers",
+        "Bury"
+      ],
+      "answer": 2,
+      "fact": "Bristol City a remporté le Freight Rover Trophy 1986 grâce à une victoire 3-0 contre Bolton Wanderers à Wembley."
+    },
+    {
+      "theme": "Époque moderne",
+      "level": 2,
+      "q": "Quel ancien entraîneur de Leicester City a pris les rênes de Bristol City en 2021 ?",
+      "options": [
+        "Dean Holden",
+        "Lee Johnson",
+        "Nigel Pearson",
+        "Liam Manning"
+      ],
+      "answer": 2,
+      "fact": "Nigel Pearson a rejoint Bristol City en février 2021 et a ensuite entraîné le club jusqu'en 2023."
+    },
+    {
+      "theme": "Records et origines",
+      "level": 2,
+      "q": "Combien de points Bristol City a-t-il pris lors de sa saison de titre en League One 2014-15 ?",
+      "options": [
+        "89",
+        "95",
+        "99",
+        "103"
+      ],
+      "answer": 2,
+      "fact": "Bristol City a terminé la saison 2014-15 de League One avec 99 points."
+    },
+    {
+      "theme": "Époque moderne",
+      "level": 3,
+      "q": "À quel club Bristol City a-t-il vendu Lloyd Kelly en 2019 ?",
+      "options": [
+        "Brighton & Hove Albion",
+        "Bournemouth",
+        "Burnley",
+        "Fulham"
+      ],
+      "answer": 1,
+      "fact": "Lloyd Kelly a rejoint Bournemouth en provenance de Bristol City en mai 2019."
+    },
+    {
+      "theme": "Époque moderne",
+      "level": 3,
+      "q": "À quel club Bristol City a-t-il vendu Adam Webster en 2019 ?",
+      "options": [
+        "Bournemouth",
+        "Aston Villa",
+        "Brighton & Hove Albion",
+        "West Ham United"
+      ],
+      "answer": 2,
+      "fact": "Adam Webster est passé de Bristol City à Brighton & Hove Albion en août 2019."
+    },
+    {
+      "theme": "Époque moderne",
+      "level": 3,
+      "q": "À quel club Bristol City a-t-il vendu Josh Brownhill en 2020 ?",
+      "options": [
+        "Sheffield United",
+        "Burnley",
+        "West Bromwich Albion",
+        "Norwich City"
+      ],
+      "answer": 1,
+      "fact": "Josh Brownhill a rejoint Burnley en provenance de Bristol City en janvier 2020."
+    },
+    {
+      "theme": "Époque moderne",
+      "level": 3,
+      "q": "À quel club Bristol City a-t-il vendu Jonathan Kodjia en 2016 ?",
+      "options": [
+        "Nottingham Forest",
+        "Leeds United",
+        "Aston Villa",
+        "Queens Park Rangers"
+      ],
+      "answer": 2,
+      "fact": "Jonathan Kodjia a rejoint Aston Villa en provenance de Bristol City en août 2016."
+    },
+    {
+      "theme": "Époque moderne",
+      "level": 3,
+      "q": "À quel club Bristol City a-t-il vendu Joe Bryan en 2018 ?",
+      "options": [
+        "Cardiff City",
+        "Fulham",
+        "Reading",
+        "Middlesbrough"
+      ],
+      "answer": 1,
+      "fact": "Joe Bryan a rejoint Fulham en provenance de Bristol City en 2018."
+    },
+    {
+      "theme": "Époque moderne",
+      "level": 3,
+      "q": "De quel club Bristol City a-t-il recruté Famara Diedhiou en 2017 ?",
+      "options": [
+        "Nantes",
+        "Angers",
+        "Lorient",
+        "Reims"
+      ],
+      "answer": 1,
+      "fact": "Famara Diedhiou a signé à Bristol City en provenance du club français d'Angers en juin 2017."
+    },
+    {
+      "theme": "Gloire en coupe",
+      "level": 3,
+      "q": "Quel club Bristol City a-t-il battu en finale du Football League Trophy 2003 ?",
+      "options": [
+        "Walsall",
+        "Carlisle United",
+        "Bolton Wanderers",
+        "Bury"
+      ],
+      "answer": 1,
+      "fact": "Bristol City a battu Carlisle United 2-0 au Millennium Stadium de Cardiff pour remporter le LDV Vans Trophy 2003."
+    },
+    {
+      "theme": "Légendes",
+      "level": 3,
+      "q": "De quel club Bristol City a-t-il recruté Brian Tinnion en 1993 ?",
+      "options": [
+        "Newcastle United",
+        "Rotherham United",
+        "Bradford City",
+        "Plymouth Argyle"
+      ],
+      "answer": 2,
+      "fact": "Brian Tinnion a rejoint Bristol City en provenance de Bradford City en mars 1993. Il a joué 458 matchs pour le club."
+    },
+    {
+      "theme": "Légendes",
+      "level": 3,
+      "q": "De quel club Bristol City a-t-il recruté Andy Cole en 1992 ?",
+      "options": [
+        "Newcastle United",
+        "Arsenal",
+        "Manchester United",
+        "Fulham"
+      ],
+      "answer": 1,
+      "fact": "Bristol City a recruté Andy Cole à Arsenal pour 500 000 £, un record pour le club, en 1992. Il a été vendu à Newcastle United en 1993."
+    },
+    {
+      "theme": "Records et origines",
+      "level": 3,
+      "q": "Comment s'appelait Bristol City avant d'être renommé en 1897 ?",
+      "options": [
+        "Bristol Eastville",
+        "Bristol Wanderers",
+        "Bristol United",
+        "Bristol South End"
+      ],
+      "answer": 3,
+      "fact": "Le club a été créé en 1894 sous le nom de Bristol South End et est devenu Bristol City en 1897."
+    }
+  ]
+}

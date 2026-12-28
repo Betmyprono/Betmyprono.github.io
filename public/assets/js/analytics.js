@@ -30,7 +30,7 @@
     threads: "Threads",
     other: "Autres sites"
   };
-  var LANGUAGE_LABELS = { en: "Anglais", es: "Espagnol", pt: "Portugais" };
+  var LANGUAGE_LABELS = { en: "Anglais", es: "Espagnol", pt: "Portugais", fr: "Français" };
   var regionNames = null;
   try {
     if (typeof Intl.DisplayNames === "function") regionNames = new Intl.DisplayNames(["fr"], { type: "region" });
@@ -55,7 +55,7 @@
     if (!/^[A-Z]{2}$/.test(id)) return "";
     return String.fromCodePoint(0x1f1e6 + id.charCodeAt(0) - 65, 0x1f1e6 + id.charCodeAt(1) - 65);
   }
-  var LANGUAGE_HINTS = { en: "English", es: "Español", pt: "Português" };
+  var LANGUAGE_HINTS = { en: "English", es: "Español", pt: "Português", fr: "Français" };
   var updatedEl = document.querySelector("[data-analytics-updated]");
   var listEl = document.getElementById("an-quizzes");
   var numberFormat = new Intl.NumberFormat("fr-FR");

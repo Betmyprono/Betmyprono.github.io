@@ -1,0 +1,694 @@
+{
+  "id": "cardiff-city",
+  "questions": [
+    {
+      "theme": "Stade et domicile",
+      "level": 1,
+      "q": "Quel stade est le terrain à domicile du Cardiff City ?",
+      "options": [
+        "Ninian Park",
+        "Cardiff City Stadium",
+        "Swansea.com Stadium",
+        "Ashton Gate"
+      ],
+      "answer": 1,
+      "fact": "Le Cardiff City Stadium a ouvert en 2009 et a remplacé Ninian Park. Il accueille aussi les matchs à domicile de l'équipe nationale du pays de Galles."
+    },
+    {
+      "theme": "Identité du club",
+      "level": 1,
+      "q": "Quel est le surnom du Cardiff City ?",
+      "options": [
+        "The Swans",
+        "The Robins",
+        "The Bluebirds",
+        "The Seagulls"
+      ],
+      "answer": 2,
+      "fact": "Le Cardiff City est surnommé les Bluebirds, un surnom lié à l'oiseau bleu qui figure sur l'écusson du club."
+    },
+    {
+      "theme": "Identité du club",
+      "level": 1,
+      "q": "Dans quel pays le Cardiff City est-il basé ?",
+      "options": [
+        "Pays de Galles",
+        "Angleterre",
+        "Écosse",
+        "Irlande du Nord"
+      ],
+      "answer": 0,
+      "fact": "Cardiff est la capitale du pays de Galles, et le Cardiff City joue dans les championnats anglais de football."
+    },
+    {
+      "theme": "Rivalité",
+      "level": 1,
+      "q": "Quel club est le principal rival du Cardiff City dans le derby du sud du pays de Galles ?",
+      "options": [
+        "Newport County",
+        "Swansea City",
+        "Bristol City",
+        "Wrexham"
+      ],
+      "answer": 1,
+      "fact": "Le Cardiff City et le Swansea City disputent le derby du sud du pays de Galles, l'une des rivalités les plus féroces du football gallois."
+    },
+    {
+      "theme": "Identité du club",
+      "level": 1,
+      "q": "Quelles sont les couleurs traditionnelles du Cardiff City à domicile ?",
+      "options": [
+        "Rouge et blanc",
+        "Bleu et blanc",
+        "Bordeaux et bleu",
+        "Jaune et vert"
+      ],
+      "answer": 1,
+      "fact": "Le Cardiff joue traditionnellement en maillot bleu et short blanc, même si le club est brièvement passé au rouge entre 2012 et 2015."
+    },
+    {
+      "theme": "Stade et domicile",
+      "level": 1,
+      "q": "En quelle année le Cardiff City a-t-il quitté Ninian Park pour le Cardiff City Stadium ?",
+      "options": [
+        "1989",
+        "1999",
+        "2009",
+        "2019"
+      ],
+      "answer": 2,
+      "fact": "Le Cardiff City a quitté Ninian Park, son domicile depuis 1910, pour s'installer dans le Cardiff City Stadium flambant neuf en 2009."
+    },
+    {
+      "theme": "Supporters et culture",
+      "level": 1,
+      "q": "Quel chant traditionnel gallois est associé aux supporters du Cardiff City ?",
+      "options": [
+        "Men of Harlech",
+        "Delilah",
+        "Hi Ho Silver Lining",
+        "Z-Cars"
+      ],
+      "answer": 0,
+      "fact": "Men of Harlech est une marche traditionnelle galloise que les supporters du Cardiff City chantent et que le club fait jouer pendant les matchs."
+    },
+    {
+      "theme": "Époque moderne",
+      "level": 1,
+      "q": "Lors de quelle saison le Cardiff City a-t-il joué en Premier League pour la première fois ?",
+      "options": [
+        "2003-04",
+        "2010-11",
+        "2011-12",
+        "2013-14"
+      ],
+      "answer": 3,
+      "fact": "Le Cardiff City a atteint la Premier League pour la première fois en 2013-14 après avoir remporté le Championship, et a terminé dernier du classement."
+    },
+    {
+      "theme": "Records et origines",
+      "level": 2,
+      "q": "En quelle année le Cardiff City a-t-il été fondé sous le nom de Riverside FC ?",
+      "options": [
+        "1889",
+        "1899",
+        "1908",
+        "1919"
+      ],
+      "answer": 1,
+      "fact": "Le Cardiff City a été créé en 1899 sous le nom de Riverside FC avant de prendre son nom actuel."
+    },
+    {
+      "theme": "Gloire en coupe",
+      "level": 2,
+      "q": "Qui a marqué le but de la victoire du Cardiff City en finale de la FA Cup 1927 ?",
+      "options": [
+        "Fred Keenor",
+        "Len Davies",
+        "Hughie Ferguson",
+        "Tom Farquharson"
+      ],
+      "answer": 2,
+      "fact": "Hughie Ferguson a marqué l'unique but de la victoire du Cardiff 1-0 face à Arsenal à Wembley le 23 avril 1927."
+    },
+    {
+      "theme": "Gloire en coupe",
+      "level": 2,
+      "q": "Qui a porté le brassard de capitaine du Cardiff City lors de la victoire en finale de la FA Cup 1927 ?",
+      "options": [
+        "Len Davies",
+        "Tom Farquharson",
+        "Fred Keenor",
+        "Hughie Ferguson"
+      ],
+      "answer": 2,
+      "fact": "Fred Keenor a soulevé la FA Cup à Wembley en 1927, quand le Cardiff est devenu le seul club non anglais à remporter la compétition."
+    },
+    {
+      "theme": "Gloire en coupe",
+      "level": 2,
+      "q": "Quel club a battu le Cardiff City 1-0 en finale de la FA Cup 2008 ?",
+      "options": [
+        "Portsmouth",
+        "West Bromwich Albion",
+        "Tottenham Hotspur",
+        "Chelsea"
+      ],
+      "answer": 0,
+      "fact": "Nwankwo Kanu a marqué l'unique but à Wembley et Portsmouth a battu le Cardiff City 1-0 en finale de la FA Cup 2008."
+    },
+    {
+      "theme": "Époque moderne",
+      "level": 2,
+      "q": "Quel entraîneur a mené le Cardiff City au titre de Championship en 2012-13 ?",
+      "options": [
+        "Dave Jones",
+        "Malky Mackay",
+        "Neil Warnock",
+        "Russell Slade"
+      ],
+      "answer": 1,
+      "fact": "Le Cardiff de Malky Mackay a remporté le titre de Championship 2012-13 en terminant huit points devant Hull City pour monter en Premier League."
+    },
+    {
+      "theme": "Époque moderne",
+      "level": 2,
+      "q": "Quel entraîneur a ramené le Cardiff City en Premier League en 2018 ?",
+      "options": [
+        "Malky Mackay",
+        "Neil Harris",
+        "Steve Morison",
+        "Neil Warnock"
+      ],
+      "answer": 3,
+      "fact": "Neil Warnock a mené le Cardiff à la deuxième place du Championship en 2017-18 avec 90 points, décrochant la montée en Premier League."
+    },
+    {
+      "theme": "Records et origines",
+      "level": 2,
+      "q": "Qui est le meilleur buteur de tous les temps du Cardiff City avec 181 buts ?",
+      "options": [
+        "Robert Earnshaw",
+        "Phil Dwyer",
+        "Len Davies",
+        "Peter Whittingham"
+      ],
+      "answer": 2,
+      "fact": "Len Davies a marqué 181 buts en championnat et en coupe pour le Cardiff City dans les années 1920, un record du club toujours d'actualité."
+    },
+    {
+      "theme": "Époque moderne",
+      "level": 2,
+      "q": "Qui a marqué le but de la victoire du Cardiff City en prolongation lors de la finale des play-offs de Division Two 2003 contre QPR ?",
+      "options": [
+        "Andy Campbell",
+        "Robert Earnshaw",
+        "Peter Thorne",
+        "Graham Kavanagh"
+      ],
+      "answer": 0,
+      "fact": "Le remplaçant Andy Campbell a lobé le gardien de QPR Chris Day à la 114e minute pour offrir au Cardiff une victoire 1-0 au Millennium Stadium."
+    },
+    {
+      "theme": "Records et origines",
+      "level": 3,
+      "q": "Qui détient le record de matchs joués pour le Cardiff City toutes compétitions confondues, avec 531 ?",
+      "options": [
+        "Peter Whittingham",
+        "Tom Farquharson",
+        "Phil Dwyer",
+        "Fred Keenor"
+      ],
+      "answer": 2,
+      "fact": "Phil Dwyer a disputé 531 matchs pour le Cardiff City entre 1972 et 1985 et détient aussi le record du club en championnat avec 471 matchs."
+    },
+    {
+      "theme": "Gloire en coupe",
+      "level": 3,
+      "q": "Qui a marqué les deux buts du Cardiff City lors du match nul 2-2 face à Liverpool en finale de la League Cup 2012 ?",
+      "options": [
+        "Kenny Miller et Rudy Gestede",
+        "Joe Mason et Ben Turner",
+        "Peter Whittingham et Aron Gunnarsson",
+        "Joe Mason et Kenny Miller"
+      ],
+      "answer": 1,
+      "fact": "Joe Mason a donné l'avantage au Cardiff dès le début du match et Ben Turner a égalisé en prolongation, mais Liverpool a remporté la séance de tirs au but 3-2 à Wembley."
+    },
+    {
+      "theme": "Gloire en coupe",
+      "level": 3,
+      "q": "Quel joueur du Cardiff City a manqué le penalty décisif lors de la séance de tirs au but de la finale de la League Cup 2012 ?",
+      "options": [
+        "Kenny Miller",
+        "Rudy Gestede",
+        "Peter Whittingham",
+        "Anthony Gerrard"
+      ],
+      "answer": 3,
+      "fact": "Anthony Gerrard, cousin du capitaine de Liverpool Steven Gerrard, a manqué le tir décisif du Cardiff après les échecs de Stevie Gerrard et de Charlie Adam pour Liverpool."
+    },
+    {
+      "theme": "Records et origines",
+      "level": 3,
+      "q": "Qui a marqué six buts lors de la victoire record 16-0 du Cardiff City contre Knighton Town en Welsh Cup en 1961 ?",
+      "options": [
+        "Derek Tapscott",
+        "Robert Earnshaw",
+        "Len Davies",
+        "Trevor Ford"
+      ],
+      "answer": 0,
+      "fact": "Derek Tapscott a marqué six buts lors de la victoire 16-0 en cinquième tour de la Welsh Cup le 28 janvier 1961, deux records du club."
+    },
+    {
+      "theme": "Légendes",
+      "level": 3,
+      "q": "Qui a marqué un record du club de 35 buts en 2002-03 et est le seul joueur à avoir réussi des triplés en Premier League, dans les trois divisions anglaises, en FA Cup et en League Cup ?",
+      "options": [
+        "Peter Thorne",
+        "Michael Chopra",
+        "Robert Earnshaw",
+        "Jay Bothroyd"
+      ],
+      "answer": 2,
+      "fact": "Robert Earnshaw a marqué 35 buts en championnat et en coupe en 2002-03, battant le record de Hughie Ferguson (32), et a ensuite réussi des triplés dans chaque division anglaise et en Premier League."
+    },
+    {
+      "theme": "Époque moderne",
+      "level": 3,
+      "q": "En quelle année le Cardiff City est-il revenu au bleu après le rebranding rouge de Vincent Tan ?",
+      "options": [
+        "2012",
+        "2013",
+        "2015",
+        "2018"
+      ],
+      "answer": 2,
+      "fact": "Le Cardiff City est passé du bleu au rouge en 2012 sous le propriétaire Vincent Tan, puis est revenu à son maillot bleu traditionnel en janvier 2015 sous la pression des supporters."
+    },
+    {
+      "theme": "Époque moderne",
+      "level": 3,
+      "q": "Quel entraîneur a mené le Cardiff City à la montée automatique depuis la League One en 2025-26 ?",
+      "options": [
+        "Erol Bulut",
+        "Omer Riza",
+        "Aaron Ramsey",
+        "Brian Barry-Murphy"
+      ],
+      "answer": 3,
+      "fact": "Brian Barry-Murphy a été nommé en juin 2025 et a mené le Cardiff à la deuxième place de la League One en 2025-26 avec 91 points, ce qui a valu au club un retour immédiat en Championship."
+    },
+    {
+      "theme": "Stade et supporters",
+      "level": 3,
+      "q": "Quelle est l'affluence record pour un match du Cardiff City au Cardiff City Stadium ?",
+      "options": [
+        "33 028",
+        "57 893",
+        "62 634",
+        "33 280"
+      ],
+      "answer": 0,
+      "fact": "33 028 spectateurs ont assisté au match du Cardiff City contre Manchester United au Cardiff City Stadium le 22 décembre 2018 ; l'ancien record de Ninian Park pour un match du Cardiff était de 57 893 contre Arsenal en 1953."
+    },
+    {
+      "theme": "Gloire en coupe",
+      "level": 1,
+      "q": "En quelle année le Cardiff City a-t-il remporté la FA Cup ?",
+      "options": [
+        "1912",
+        "1927",
+        "1936",
+        "1994"
+      ],
+      "answer": 1,
+      "fact": "Le Cardiff City a remporté la FA Cup en 1927 en battant Arsenal 1-0 à Wembley."
+    },
+    {
+      "theme": "Gloire en coupe",
+      "level": 1,
+      "q": "Le Cardiff City est le seul club non anglais à avoir remporté quelle compétition ?",
+      "options": [
+        "FA Cup",
+        "League Cup",
+        "League One",
+        "Champions League"
+      ],
+      "answer": 0,
+      "fact": "Le Cardiff a remporté la FA Cup en 1927 et reste le seul club non anglais à l'avoir soulevée."
+    },
+    {
+      "theme": "Identité du club",
+      "level": 1,
+      "q": "Quel oiseau figure sur l'écusson du Cardiff City ?",
+      "options": [
+        "Rouge-gorge",
+        "Dragon",
+        "Cygne",
+        "Oiseau bleu"
+      ],
+      "answer": 3,
+      "fact": "Le Cardiff City est surnommé les Bluebirds et porte un oiseau bleu sur son écusson."
+    },
+    {
+      "theme": "Gloire en coupe",
+      "level": 1,
+      "q": "Quel club le Cardiff City a-t-il battu 1-0 en demi-finale de la FA Cup 2008 ?",
+      "options": [
+        "Barnsley",
+        "West Bromwich Albion",
+        "Middlesbrough",
+        "Portsmouth"
+      ],
+      "answer": 0,
+      "fact": "Joe Ledley a marqué l'unique but à Wembley et a envoyé le Cardiff en finale de la FA Cup 2008."
+    },
+    {
+      "theme": "Rivalité",
+      "level": 1,
+      "q": "Quel club anglais est le plus proche du Cardiff City ?",
+      "options": [
+        "Coventry City",
+        "Southampton",
+        "Bristol City",
+        "Reading"
+      ],
+      "answer": 2,
+      "fact": "Cardiff et Bristol City sont séparés par l'estuaire de la Severn et se retrouvent dans le derby de la Severnside."
+    },
+    {
+      "theme": "Identité du club",
+      "level": 1,
+      "q": "Quel propriétaire du Cardiff City a changé les couleurs à domicile du club pour le rouge en 2012 ?",
+      "options": [
+        "Sam Hammam",
+        "Peter Ridsdale",
+        "Dato Chan Tien Ghee",
+        "Vincent Tan"
+      ],
+      "answer": 3,
+      "fact": "Vincent Tan a racheté le Cardiff City en 2010. En 2012, il a imposé au club de jouer en rouge, avant le retour au bleu en 2015."
+    },
+    {
+      "theme": "Gloire en coupe",
+      "level": 1,
+      "q": "Quelle coupe galloise le Cardiff City a-t-il remportée un record de 22 fois ?",
+      "options": [
+        "Welsh Cup",
+        "FAW Trophy",
+        "Cymru Premier",
+        "FA Trophy"
+      ],
+      "answer": 0,
+      "fact": "Le Cardiff City a remporté la Welsh Cup 22 fois. Les clubs anglais ont été autorisés à participer à la compétition pendant une grande partie de son histoire."
+    },
+    {
+      "theme": "Légendes",
+      "level": 2,
+      "q": "À quel club le Cardiff City a-t-il acheté Craig Bellamy en 2011 ?",
+      "options": [
+        "Newcastle United",
+        "Manchester City",
+        "Liverpool",
+        "Celtic"
+      ],
+      "answer": 1,
+      "fact": "Craig Bellamy a rejoint le Cardiff City en provenance de Manchester City en 2011. Il avait passé la saison 2010-11 en prêt dans son club formateur."
+    },
+    {
+      "theme": "Gloire en coupe",
+      "level": 2,
+      "q": "Qui a marqué le premier but du Cardiff City en finale de la League Cup 2012 ?",
+      "options": [
+        "Joe Mason",
+        "Craig Bellamy",
+        "Peter Whittingham",
+        "Ben Turner"
+      ],
+      "answer": 0,
+      "fact": "Joe Mason a donné l'avantage au Cardiff à Wembley. Liverpool a égalisé 2-2 et s'est imposé aux tirs au but."
+    },
+    {
+      "theme": "Époque moderne",
+      "level": 2,
+      "q": "Combien de saisons le Cardiff City a-t-il passées en Premier League jusqu'à 2024-25 ?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "answer": 1,
+      "fact": "Le Cardiff a joué en Premier League en 2013-14 et en 2018-19. Il a été relégué lors de ces deux saisons."
+    },
+    {
+      "theme": "Légendes",
+      "level": 2,
+      "q": "À quel club le Cardiff City a-t-il vendu Aaron Ramsey en 2008 ?",
+      "options": [
+        "Arsenal",
+        "Manchester United",
+        "Tottenham Hotspur",
+        "Liverpool"
+      ],
+      "answer": 0,
+      "fact": "Aaron Ramsey est passé par le centre de formation de Cardiff et a rejoint Arsenal en 2008. Il a ensuite été capitaine du pays de Galles."
+    },
+    {
+      "theme": "Époque moderne",
+      "level": 2,
+      "q": "Quel club a battu le Cardiff City 3-2 en finale des play-offs du Championship 2010 ?",
+      "options": [
+        "Swansea City",
+        "Nottingham Forest",
+        "Blackpool",
+        "Leicester City"
+      ],
+      "answer": 2,
+      "fact": "Blackpool s'est imposé 3-2 à Wembley en 2010 pour monter en Premier League."
+    },
+    {
+      "theme": "Entraîneurs",
+      "level": 2,
+      "q": "Quel entraîneur a mené le Cardiff City en finale de la FA Cup 2008 ?",
+      "options": [
+        "Malky Mackay",
+        "Dave Jones",
+        "Neil Warnock",
+        "Lennie Lawrence"
+      ],
+      "answer": 1,
+      "fact": "Dave Jones a entraîné le Cardiff City de 2005 à 2011. Son équipe a atteint la finale de la FA Cup 2008 et celle des play-offs 2010."
+    },
+    {
+      "theme": "Légendes",
+      "level": 2,
+      "q": "À quel club le Cardiff City a-t-il acheté Peter Whittingham en 2007 ?",
+      "options": [
+        "Aston Villa",
+        "Derby County",
+        "Coventry City",
+        "Nottingham Forest"
+      ],
+      "answer": 0,
+      "fact": "Peter Whittingham a rejoint le Cardiff City en provenance d'Aston Villa en 2007. Il a marqué près de 100 buts pour le club et était réputé pour ses coups de pied arrêtés."
+    },
+    {
+      "theme": "Légendes",
+      "level": 2,
+      "q": "À quel club le Cardiff City a-t-il acheté l'attaquant Michael Chopra en 2006 ?",
+      "options": [
+        "Sunderland",
+        "Newcastle United",
+        "Tottenham Hotspur",
+        "Leeds United"
+      ],
+      "answer": 1,
+      "fact": "Michael Chopra a rejoint le Cardiff City en provenance de Newcastle United en 2006. Il a marqué 22 buts lors de sa première saison."
+    },
+    {
+      "theme": "Époque moderne",
+      "level": 2,
+      "q": "Quel club le Cardiff City a-t-il battu 3-2 à domicile en août 2013 pour sa première victoire à domicile en Premier League ?",
+      "options": [
+        "Manchester United",
+        "Chelsea",
+        "Arsenal",
+        "Manchester City"
+      ],
+      "answer": 3,
+      "fact": "Le Cardiff a battu Manchester City 3-2 au Cardiff City Stadium pour son premier match à domicile en Premier League."
+    },
+    {
+      "theme": "Légendes",
+      "level": 2,
+      "q": "Quel ancien attaquant de l'équipe d'Angleterre a rejoint le Cardiff City en provenance de Liverpool en 2007 ?",
+      "options": [
+        "Robbie Fowler",
+        "Michael Owen",
+        "Emile Heskey",
+        "Andrew Johnson"
+      ],
+      "answer": 0,
+      "fact": "Robbie Fowler a rejoint le Cardiff City en provenance de Liverpool en 2007. Il a passé une saison au club."
+    },
+    {
+      "theme": "Légendes",
+      "level": 2,
+      "q": "Quel attaquant du Cardiff City a marqué 18 buts en 2010-11 et obtenu sa seule sélection avec l'Angleterre en 2010 ?",
+      "options": [
+        "Michael Chopra",
+        "Craig Bellamy",
+        "Kenny Miller",
+        "Jay Bothroyd"
+      ],
+      "answer": 3,
+      "fact": "Jay Bothroyd a marqué 18 buts en Championship pour le Cardiff en 2010-11. Il est entré en jeu avec l'Angleterre face à la France en novembre 2010."
+    },
+    {
+      "theme": "Gloire en coupe",
+      "level": 2,
+      "q": "Quel club le Cardiff City a-t-il battu 1-0 en finale de la FA Cup 1927 ?",
+      "options": [
+        "Arsenal",
+        "Bolton Wanderers",
+        "Wolverhampton Wanderers",
+        "Portsmouth"
+      ],
+      "answer": 0,
+      "fact": "Le Cardiff a battu Arsenal 1-0 à Wembley en 1927. Hughie Ferguson a marqué l'unique but."
+    },
+    {
+      "theme": "Gloire en coupe",
+      "level": 3,
+      "q": "Quel joueur du Cardiff City a marqué l'unique but de la demi-finale de la FA Cup 2008 à Wembley ?",
+      "options": [
+        "Joe Ledley",
+        "Peter Whittingham",
+        "Paul Parry",
+        "Jimmy Floyd Hasselbaink"
+      ],
+      "answer": 0,
+      "fact": "Joe Ledley a marqué le but de la victoire contre Barnsley. Ce milieu gallois a ensuite rejoint le Celtic."
+    },
+    {
+      "theme": "Gloire en coupe",
+      "level": 3,
+      "q": "Quel gardien a joué dans les buts du Cardiff City en finale de la FA Cup 2008 ?",
+      "options": [
+        "David Marshall",
+        "Peter Enckelman",
+        "Tom Heaton",
+        "Neil Alexander"
+      ],
+      "answer": 1,
+      "fact": "Peter Enckelman a joué la finale de 2008. David Marshall a rejoint le Cardiff en provenance de Norwich City en 2009 et est devenu le numéro un du club sur le long terme."
+    },
+    {
+      "theme": "Gloire en coupe",
+      "level": 3,
+      "q": "Quel gardien d'Arsenal a laissé filer entre ses mains le tir de Hughie Ferguson en finale de la FA Cup 1927 ?",
+      "options": [
+        "Dan Lewis",
+        "Ted Harper",
+        "Alf King",
+        "Charlie Preedy"
+      ],
+      "answer": 0,
+      "fact": "Dan Lewis n'a pas réussi à retenir le tir de Ferguson et le ballon a roulé dans les filets. Ce fut l'unique but du match."
+    },
+    {
+      "theme": "Gloire en coupe",
+      "level": 3,
+      "q": "Quel club le Cardiff City a-t-il battu en demi-finale de la League Cup 2012 ?",
+      "options": [
+        "Crystal Palace",
+        "Liverpool",
+        "Chelsea",
+        "Middlesbrough"
+      ],
+      "answer": 0,
+      "fact": "Le Cardiff City a battu Crystal Palace en demi-finale 2012. Il a ensuite perdu la finale face à Liverpool aux tirs au but."
+    },
+    {
+      "theme": "Records et origines",
+      "level": 3,
+      "q": "En quelle année le Cardiff City a-t-il joué pour la dernière fois en première division avant sa saison de Premier League 2013-14 ?",
+      "options": [
+        "1962",
+        "1957",
+        "1971",
+        "1949"
+      ],
+      "answer": 0,
+      "fact": "Le Cardiff City a été relégué de la First Division en 1962. Il n'est pas revenu dans l'élite avant 2013."
+    },
+    {
+      "theme": "Europe",
+      "level": 3,
+      "q": "Dans quelle compétition européenne le Cardiff City a-t-il atteint les demi-finales en 1968 ?",
+      "options": [
+        "Cup Winners' Cup",
+        "European Cup",
+        "UEFA Cup",
+        "Inter-Cities Fairs Cup"
+      ],
+      "answer": 0,
+      "fact": "Le Cardiff City a atteint les demi-finales de la Cup Winners' Cup 1967-68. Il a perdu face au Hamburger SV."
+    },
+    {
+      "theme": "Légendes",
+      "level": 3,
+      "q": "À quel club le Cardiff City a-t-il vendu Joe Ledley en 2010 ?",
+      "options": [
+        "Rangers",
+        "Celtic",
+        "Everton",
+        "Southampton"
+      ],
+      "answer": 1,
+      "fact": "Joe Ledley a rejoint le Celtic en 2010 après avoir quitté le Cardiff City. Il a remporté plusieurs titres de champion en Écosse."
+    },
+    {
+      "theme": "Époque moderne",
+      "level": 3,
+      "q": "À quel club le Cardiff City a-t-il vendu Chris Gunter en janvier 2008 ?",
+      "options": [
+        "Arsenal",
+        "Swansea City",
+        "Tottenham Hotspur",
+        "Aston Villa"
+      ],
+      "answer": 2,
+      "fact": "Chris Gunter a rejoint Tottenham Hotspur en provenance du Cardiff City en janvier 2008. Ce latéral droit gallois est passé par le centre de formation de Cardiff."
+    },
+    {
+      "theme": "Époque moderne",
+      "level": 3,
+      "q": "À quel club le Cardiff City a-t-il acheté le défenseur Gary Medel en 2013 ?",
+      "options": [
+        "Barcelona",
+        "Sevilla",
+        "Real Madrid",
+        "Valencia"
+      ],
+      "answer": 1,
+      "fact": "Gary Medel a rejoint le Cardiff City en provenance de Sevilla en 2013. Ce milieu chilien avait une clause dans son contrat qui lui permettait de partir si le Cardiff était relégué."
+    },
+    {
+      "theme": "Époque moderne",
+      "level": 3,
+      "q": "À quel club le Cardiff City a-t-il acheté le défenseur Steven Caulker en 2013 ?",
+      "options": [
+        "Tottenham Hotspur",
+        "Swansea City",
+        "Queens Park Rangers",
+        "Bristol City"
+      ],
+      "answer": 0,
+      "fact": "Steven Caulker a rejoint le Cardiff City en provenance de Tottenham Hotspur en 2013. Le défenseur a marqué pour sa première sélection avec l'Angleterre cette année-là."
+    }
+  ]
+}

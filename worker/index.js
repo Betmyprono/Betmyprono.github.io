@@ -7,7 +7,7 @@ import { createD1Store, createLiveTracker, handleAnalyticsRequest } from "./anal
 const loadBankFromAssets = (request, env) => async (quizId, lang = "en") => {
   if (!/^[a-z0-9-]+$/.test(quizId)) throw new Error("Bad quiz id");
   const dataPath =
-    lang === "es" || lang === "pt" ? `/assets/data/${lang}/${quizId}.json` : `/assets/data/${quizId}.json`;
+    lang === "es" || lang === "pt" || lang === "fr" ? `/assets/data/${lang}/${quizId}.json` : `/assets/data/${quizId}.json`;
   const bankUrl = new URL(dataPath, request.url);
   const response = await env.ASSETS.fetch(new Request(bankUrl, { method: "GET" }));
   if (!response.ok) throw new Error(`Bank not found: ${quizId}`);

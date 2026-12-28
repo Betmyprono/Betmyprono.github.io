@@ -1,0 +1,694 @@
+{
+  "id": "grimsby-town",
+  "questions": [
+    {
+      "theme": "Identité du club",
+      "level": 1,
+      "q": "Dans quel stade Grimsby Town joue-t-il à domicile ?",
+      "options": [
+        "Blundell Park",
+        "Sincil Bank",
+        "Glanford Park",
+        "Boothferry Park"
+      ],
+      "answer": 0,
+      "fact": "Grimsby Town joue à Blundell Park depuis 1899."
+    },
+    {
+      "theme": "Identité du club",
+      "level": 1,
+      "q": "Dans quelle ville se situe Blundell Park ?",
+      "options": [
+        "Cleethorpes",
+        "Grimsby",
+        "Scunthorpe",
+        "Louth"
+      ],
+      "answer": 0,
+      "fact": "Blundell Park, le stade de Grimsby Town depuis 1899, se trouve en réalité dans la ville voisine de Cleethorpes."
+    },
+    {
+      "theme": "Identité du club",
+      "level": 1,
+      "q": "Quel est le surnom principal de Grimsby Town ?",
+      "options": [
+        "The Mariners",
+        "The Imps",
+        "The Iron",
+        "The Tigers"
+      ],
+      "answer": 0,
+      "fact": "Grimsby Town est surnommé les Mariners, en référence à l'histoire de la pêche et de la mer de la ville."
+    },
+    {
+      "theme": "Identité du club",
+      "level": 1,
+      "q": "En quelle année Grimsby Town a-t-il été fondé ?",
+      "options": [
+        "1878",
+        "1885",
+        "1892",
+        "1901"
+      ],
+      "answer": 0,
+      "fact": "Grimsby Town a été créé en 1878 après une réunion au pub Wellington Arms, à Freeman Street."
+    },
+    {
+      "theme": "Identité du club",
+      "level": 1,
+      "q": "Quelles sont les couleurs traditionnelles de Grimsby Town à domicile ?",
+      "options": [
+        "Rayures noir et blanc",
+        "Rayures rouge et blanc",
+        "Anneaux bleu et blanc",
+        "Grenat et bleu"
+      ],
+      "answer": 0,
+      "fact": "Grimsby Town est célèbre pour son maillot à rayures noires et blanches, son short blanc et ses chaussettes noires."
+    },
+    {
+      "theme": "Identité du club",
+      "level": 1,
+      "q": "Dans quel comté anglais Grimsby Town est-il basé ?",
+      "options": [
+        "Lincolnshire",
+        "Yorkshire",
+        "Nottinghamshire",
+        "Norfolk"
+      ],
+      "answer": 0,
+      "fact": "Grimsby et Cleethorpes se trouvent dans le North East Lincolnshire, sur la rive sud de l'Humber."
+    },
+    {
+      "theme": "Ère moderne",
+      "level": 1,
+      "q": "Qui était l'entraîneur de Grimsby Town en décembre 2026 ?",
+      "options": [
+        "David Artell",
+        "Bill Shankly",
+        "Paul Hurst",
+        "Alan Buckley"
+      ],
+      "answer": 0,
+      "fact": "David Artell était l'entraîneur de Grimsby Town en décembre 2026, après avoir mené le club aux play-offs en 2025-26."
+    },
+    {
+      "theme": "Palmarès",
+      "level": 1,
+      "q": "Lors de quelle saison Grimsby Town a-t-il remporté le titre de Fourth Division ?",
+      "options": [
+        "1968-69",
+        "1971-72",
+        "1975-76",
+        "1979-80"
+      ],
+      "answer": 1,
+      "fact": "Grimsby a remporté le titre de Fourth Division en 1971-72."
+    },
+    {
+      "theme": "Légendes",
+      "level": 1,
+      "q": "Quel entraîneur célèbre a dirigé Grimsby Town de 1951 à 1953 ?",
+      "options": [
+        "Bill Shankly",
+        "Brian Clough",
+        "Matt Busby",
+        "Don Revie"
+      ],
+      "answer": 0,
+      "fact": "Bill Shankly a entraîné Grimsby Town de juillet 1951 à janvier 1953 avant de bâtir plus tard les grandes équipes de Liverpool."
+    },
+    {
+      "theme": "Records et origines",
+      "level": 1,
+      "q": "En quelle année Grimsby Town a-t-il emménagé à Blundell Park ?",
+      "options": [
+        "1878",
+        "1889",
+        "1899",
+        "1910"
+      ],
+      "answer": 2,
+      "fact": "Grimsby a quitté Abbey Park pour Blundell Park en 1899."
+    },
+    {
+      "theme": "Stade et supporters",
+      "level": 1,
+      "q": "Quel estuaire passe au large de Grimsby et de Cleethorpes ?",
+      "options": [
+        "L'Humber",
+        "La Severn",
+        "Le Wash",
+        "Le Solent"
+      ],
+      "answer": 0,
+      "fact": "Grimsby et Cleethorpes se trouvent sur la rive sud de l'estuaire de l'Humber, près de son embouchure dans la mer du Nord."
+    },
+    {
+      "theme": "Palmarès",
+      "level": 1,
+      "q": "Quelle coupe Grimsby Town a-t-il remportée à Wembley en 1998 ?",
+      "options": [
+        "Football League Trophy",
+        "FA Trophy",
+        "FA Cup",
+        "League Cup"
+      ],
+      "answer": 0,
+      "fact": "Grimsby a remporté le Football League Trophy 1997-98, alors appelé l'Auto Windscreens Shield, à Wembley."
+    },
+    {
+      "theme": "Palmarès",
+      "level": 1,
+      "q": "Combien de fois Grimsby Town a-t-il été finaliste de la FA Trophy ?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "answer": 1,
+      "fact": "Grimsby a été finaliste de la FA Trophy en 2012-13 et 2015-16."
+    },
+    {
+      "theme": "Légendes",
+      "level": 1,
+      "q": "Quel futur sélectionneur de l'Angleterre a joué pour Grimsby Town de 1962 à 1968 ?",
+      "options": [
+        "Graham Taylor",
+        "Terry Venables",
+        "Bobby Robson",
+        "Alf Ramsey"
+      ],
+      "answer": 0,
+      "fact": "Graham Taylor a joué 189 matchs de championnat pour Grimsby avant d'entraîner Watford, Aston Villa et l'Angleterre."
+    },
+    {
+      "theme": "Histoire du club",
+      "level": 1,
+      "q": "En quelle année Grimsby Town est-il revenu en Football League après avoir remporté les play-offs de National League ?",
+      "options": [
+        "2014",
+        "2015",
+        "2016",
+        "2022"
+      ],
+      "answer": 2,
+      "fact": "Grimsby est revenu en Football League en 2016 en remportant la finale des play-offs de National League à Wembley."
+    },
+    {
+      "theme": "Palmarès",
+      "level": 2,
+      "q": "Grimsby Town a remporté le titre de Second Division en 1900-01 et lors de quelle autre saison ?",
+      "options": [
+        "1925-26",
+        "1928-29",
+        "1933-34",
+        "1955-56"
+      ],
+      "answer": 2,
+      "fact": "Grimsby a remporté le titre de Second Division en 1900-01 et 1933-34."
+    },
+    {
+      "theme": "Palmarès",
+      "level": 2,
+      "q": "Grimsby Town a remporté le titre de Third Division North en 1925-26 et lors de quelle autre saison ?",
+      "options": [
+        "1951-52",
+        "1955-56",
+        "1961-62",
+        "1971-72"
+      ],
+      "answer": 1,
+      "fact": "Grimsby a remporté la Third Division North en 1925-26 et 1955-56."
+    },
+    {
+      "theme": "Palmarès",
+      "level": 2,
+      "q": "Lors de quelle saison Grimsby Town a-t-il remporté le titre de Third Division ?",
+      "options": [
+        "1971-72",
+        "1978-79",
+        "1979-80",
+        "1989-90"
+      ],
+      "answer": 2,
+      "fact": "Grimsby a remporté le titre de Third Division en 1979-80."
+    },
+    {
+      "theme": "Palmarès",
+      "level": 2,
+      "q": "Lors de quelle saison Grimsby Town a-t-il terminé deuxième de Division Four ?",
+      "options": [
+        "1975-76",
+        "1976-77",
+        "1978-79",
+        "1989-90"
+      ],
+      "answer": 2,
+      "fact": "Grimsby a terminé deuxième de Division Four en 1978-79 et est monté en Division Three."
+    },
+    {
+      "theme": "Épopées de coupe",
+      "level": 2,
+      "q": "Quel club Grimsby Town a-t-il battu 2-1 après prolongation en finale du Football League Trophy 1998 ?",
+      "options": [
+        "AFC Bournemouth",
+        "Northampton Town",
+        "Wrexham",
+        "Cheltenham Town"
+      ],
+      "answer": 0,
+      "fact": "Grimsby a battu AFC Bournemouth 2-1 après prolongation à Wembley en finale du Football League Trophy 1998."
+    },
+    {
+      "theme": "Épopées de coupe",
+      "level": 2,
+      "q": "Qui a marqué le but en or de Grimsby Town en finale du Football League Trophy 1998 ?",
+      "options": [
+        "Wayne Burnett",
+        "Kevin Donovan",
+        "Clive Mendonca",
+        "John McDermott"
+      ],
+      "answer": 0,
+      "fact": "Wayne Burnett a marqué le but en or à la 112e minute pour gagner 2-1 la finale du Football League Trophy 1998."
+    },
+    {
+      "theme": "Épopées de coupe",
+      "level": 2,
+      "q": "Quel club Grimsby Town a-t-il battu 1-0 en finale des play-offs de Second Division 1998 ?",
+      "options": [
+        "Northampton Town",
+        "Bournemouth",
+        "Walsall",
+        "Bristol Rovers"
+      ],
+      "answer": 0,
+      "fact": "Grimsby a battu Northampton Town 1-0 à Wembley en finale des play-offs de Second Division 1998."
+    },
+    {
+      "theme": "Épopées de coupe",
+      "level": 2,
+      "q": "Qui a marqué le but de Grimsby Town en finale des play-offs de Second Division 1998 ?",
+      "options": [
+        "Kevin Donovan",
+        "Wayne Burnett",
+        "Jack Lester",
+        "Lee Ashcroft"
+      ],
+      "answer": 0,
+      "fact": "Kevin Donovan a marqué l'unique but de la victoire 1-0 de Grimsby contre Northampton Town à Wembley le 24 mai 1998."
+    },
+    {
+      "theme": "Histoire du club",
+      "level": 2,
+      "q": "Qui était l'entraîneur de Grimsby Town lors du doublé de Wembley en 1997-98 ?",
+      "options": [
+        "Alan Buckley",
+        "Lawrie McMenemy",
+        "David Artell",
+        "Paul Hurst"
+      ],
+      "answer": 0,
+      "fact": "Alan Buckley était l'entraîneur de Grimsby lors de la saison 1997-98, marquée par la victoire en Football League Trophy et en finale des play-offs."
+    },
+    {
+      "theme": "Ère moderne",
+      "level": 2,
+      "q": "Quel club de Premier League Grimsby Town a-t-il éliminé en EFL Cup en août 2025 ?",
+      "options": [
+        "Manchester United",
+        "Liverpool",
+        "Arsenal",
+        "Chelsea"
+      ],
+      "answer": 0,
+      "fact": "Grimsby a battu Manchester United 12-11 aux tirs au but après un match nul 2-2 à Blundell Park en août 2025."
+    },
+    {
+      "theme": "Ère moderne",
+      "level": 2,
+      "q": "Quel a été le score de la séance de tirs au but lors de la victoire de Grimsby Town contre Manchester United en EFL Cup en 2025 ?",
+      "options": [
+        "11-10",
+        "12-11",
+        "10-9",
+        "13-12"
+      ],
+      "answer": 1,
+      "fact": "Grimsby a gagné la séance de tirs au but 12-11 après un match nul 2-2 contre Manchester United au deuxième tour de l'EFL Cup en août 2025."
+    },
+    {
+      "theme": "Ère moderne",
+      "level": 2,
+      "q": "Après avoir éliminé Manchester United, quel club Grimsby Town a-t-il battu 1-0 au troisième tour de l'EFL Cup en 2025 ?",
+      "options": [
+        "Sheffield Wednesday",
+        "Sheffield United",
+        "Barnsley",
+        "Rotherham United"
+      ],
+      "answer": 0,
+      "fact": "Grimsby a gagné 1-0 à Hillsborough contre Sheffield Wednesday au troisième tour de l'EFL Cup en septembre 2025."
+    },
+    {
+      "theme": "Ère moderne",
+      "level": 2,
+      "q": "Où Grimsby Town a-t-il terminé en League Two en 2025-26 ?",
+      "options": [
+        "4e",
+        "7e",
+        "10e",
+        "14e"
+      ],
+      "answer": 1,
+      "fact": "Grimsby a terminé 7e de League Two en 2025-26 avec 78 points, ce qui lui a ouvert les play-offs."
+    },
+    {
+      "theme": "Ère moderne",
+      "level": 2,
+      "q": "Quel club a battu Grimsby Town en demi-finale des play-offs de League Two 2025-26 ?",
+      "options": [
+        "Salford City",
+        "Chesterfield",
+        "Notts County",
+        "Cambridge United"
+      ],
+      "answer": 0,
+      "fact": "Salford City a battu Grimsby 4-3 au total après prolongation en demi-finale des play-offs de League Two 2025-26."
+    },
+    {
+      "theme": "Histoire du club",
+      "level": 2,
+      "q": "Qui était l'entraîneur de Grimsby Town lors de la victoire en finale des play-offs de National League 2016 ?",
+      "options": [
+        "Paul Hurst",
+        "Alan Buckley",
+        "Russell Slade",
+        "David Artell"
+      ],
+      "answer": 0,
+      "fact": "Paul Hurst a mené Grimsby à la montée grâce à la finale des play-offs de National League 2016 à Wembley."
+    },
+    {
+      "theme": "Histoire du club",
+      "level": 2,
+      "q": "Quel club Grimsby Town a-t-il battu 3-1 en finale des play-offs de National League 2016 ?",
+      "options": [
+        "Forest Green Rovers",
+        "Bristol Rovers",
+        "Wrexham",
+        "Dover Athletic"
+      ],
+      "answer": 0,
+      "fact": "Grimsby a battu Forest Green Rovers 3-1 à Wembley en finale des play-offs de National League 2016."
+    },
+    {
+      "theme": "Histoire du club",
+      "level": 2,
+      "q": "En quelle année Grimsby Town a-t-il battu Solihull Moors après prolongation pour revenir en EFL ?",
+      "options": [
+        "2016",
+        "2019",
+        "2021",
+        "2022"
+      ],
+      "answer": 3,
+      "fact": "Grimsby a battu Solihull Moors en finale des play-offs de National League 2022 pour revenir en League Two."
+    },
+    {
+      "theme": "Histoire du club",
+      "level": 2,
+      "q": "Quel était le score lorsque Grimsby Town a battu Solihull Moors en finale des play-offs de National League 2022 ?",
+      "options": [
+        "1-0",
+        "2-1 après prolongation",
+        "3-1",
+        "2-0"
+      ],
+      "answer": 1,
+      "fact": "Grimsby a battu Solihull Moors 2-1 après prolongation en finale des play-offs de National League 2022 au London Stadium."
+    },
+    {
+      "theme": "Histoire du club",
+      "level": 2,
+      "q": "Quel Hongrois est devenu le premier entraîneur étranger du football anglais en rejoignant Grimsby Town en 1954 ?",
+      "options": [
+        "Elemér Berkessy",
+        "Ivano Bonetti",
+        "Zhang Enhua",
+        "Laszlo Kiss"
+      ],
+      "answer": 0,
+      "fact": "Le Hongrois Elemér Berkessy est devenu le premier entraîneur étranger du football anglais lorsque Grimsby l'a nommé en 1954."
+    },
+    {
+      "theme": "Légendes",
+      "level": 2,
+      "q": "Qui détient le record de matchs de championnat de Grimsby Town, avec 647 rencontres ?",
+      "options": [
+        "John McDermott",
+        "Tony Ford",
+        "Pat Glover",
+        "Graham Taylor"
+      ],
+      "answer": 0,
+      "fact": "John McDermott a joué 647 matchs de championnat pour Grimsby entre 1987 et 2007."
+    },
+    {
+      "theme": "Légendes",
+      "level": 3,
+      "q": "Combien de buts en championnat Pat Glover a-t-il marqués pour Grimsby Town, un record du club ?",
+      "options": [
+        "136",
+        "180",
+        "220",
+        "150"
+      ],
+      "answer": 1,
+      "fact": "Pat Glover a marqué 180 buts en championnat pour Grimsby entre 1929 et 1938, un record du club."
+    },
+    {
+      "theme": "Légendes",
+      "level": 3,
+      "q": "Combien de buts en championnat Pat Glover a-t-il marqués lors de la saison 1933-34, un record de Grimsby ?",
+      "options": [
+        "31",
+        "36",
+        "42",
+        "48"
+      ],
+      "answer": 2,
+      "fact": "Pat Glover a marqué 42 buts en championnat en 1933-34, le plus grand total d'un joueur de Grimsby sur une saison."
+    },
+    {
+      "theme": "Légendes",
+      "level": 3,
+      "q": "Quel joueur de Grimsby Town a disputé 931 matchs de championnat anglais en tant que joueur de champ, un record absolu ?",
+      "options": [
+        "Tony Ford",
+        "John McDermott",
+        "Pat Glover",
+        "Clive Mendonca"
+      ],
+      "answer": 0,
+      "fact": "Tony Ford a joué 931 matchs de championnat anglais en tant que joueur de champ, dont deux passages à Grimsby."
+    },
+    {
+      "theme": "Épopées de coupe",
+      "level": 3,
+      "q": "Contre quel club Phil Jevons a-t-il marqué un but vainqueur de 35 mètres après prolongation pour Grimsby Town à Anfield en 2001 ?",
+      "options": [
+        "Liverpool",
+        "Everton",
+        "Manchester United",
+        "Arsenal"
+      ],
+      "answer": 0,
+      "fact": "Phil Jevons a marqué de 35 mètres après prolongation pour la victoire 2-1 de Grimsby à Anfield en League Cup en 2001."
+    },
+    {
+      "theme": "Épopées de coupe",
+      "level": 3,
+      "q": "Quel était le score lorsque Grimsby Town a gagné à Anfield en League Cup en 2001 ?",
+      "options": [
+        "2-1",
+        "1-0",
+        "3-2",
+        "2-0"
+      ],
+      "answer": 0,
+      "fact": "Grimsby a battu Liverpool 2-1 à Anfield en League Cup 2001-02, grâce au but vainqueur de Phil Jevons après prolongation."
+    },
+    {
+      "theme": "Histoire du club",
+      "level": 3,
+      "q": "Quel joueur italien a été impliqué dans l'incident du « plat de poulet » avec l'entraîneur de Grimsby Brian Laws en 1996 ?",
+      "options": [
+        "Ivano Bonetti",
+        "Paolo Di Canio",
+        "Gianfranco Zola",
+        "Fabrizio Ravanelli"
+      ],
+      "answer": 0,
+      "fact": "L'entraîneur de Grimsby Brian Laws a jeté un plat de poulet sur le milieu italien Ivano Bonetti pendant la causerie de la mi-temps en 1996."
+    },
+    {
+      "theme": "Histoire du club",
+      "level": 3,
+      "q": "Avant de rejoindre Grimsby Town, Ivano Bonetti a joué en Serie A pour lequel de ces clubs ?",
+      "options": [
+        "Juventus",
+        "AC Milan",
+        "Inter Milan",
+        "Napoli"
+      ],
+      "answer": 0,
+      "fact": "Ivano Bonetti a joué en Serie A pour la Juventus, la Sampdoria et le Torino avant de rejoindre Grimsby en 1995."
+    },
+    {
+      "theme": "Légendes",
+      "level": 3,
+      "q": "Quel joueur de Grimsby Town a donné son nom à la plus petite rue de Grimsby et Cleethorpes ?",
+      "options": [
+        "Jackie Bestall",
+        "Harry Betmead",
+        "George Tweedy",
+        "Tony Ford"
+      ],
+      "answer": 0,
+      "fact": "Jackie Bestall a disputé 427 matchs pour Grimsby entre 1926 et 1938 et a été sélectionné une fois avec l'Angleterre."
+    },
+    {
+      "theme": "Légendes",
+      "level": 3,
+      "q": "Quel gardien de Grimsby Town a été sélectionné avec l'Angleterre contre la Hongrie en 1936 ?",
+      "options": [
+        "George Tweedy",
+        "Harry Betmead",
+        "Jackie Bestall",
+        "John McDermott"
+      ],
+      "answer": 0,
+      "fact": "Le gardien George Tweedy a joué 347 matchs pour Grimsby et a connu sa sélection avec l'Angleterre contre la Hongrie en décembre 1936."
+    },
+    {
+      "theme": "Légendes",
+      "level": 3,
+      "q": "Qui est le plus jeune joueur de l'histoire de Grimsby Town, âgé de 15 ans et 324 jours en 2020 ?",
+      "options": [
+        "Louis Boyd",
+        "Tony Ford",
+        "John McDermott",
+        "Dean Henderson"
+      ],
+      "answer": 0,
+      "fact": "Louis Boyd est devenu le plus jeune joueur de Grimsby à 15 ans et 324 jours contre Harrogate Town en septembre 2020."
+    },
+    {
+      "theme": "Légendes",
+      "level": 3,
+      "q": "Quel capitaine international chinois a joué pour Grimsby Town en 2000-01 ?",
+      "options": [
+        "Zhang Enhua",
+        "Fan Zhiyi",
+        "Sun Jihai",
+        "Li Tie"
+      ],
+      "answer": 0,
+      "fact": "Zhang Enhua, capitaine de la Chine, a joué 17 matchs pour Grimsby en 2000-01."
+    },
+    {
+      "theme": "Ère moderne",
+      "level": 3,
+      "q": "La 7e place de Grimsby Town en 2025-26 était son meilleur classement en championnat depuis combien d'années ?",
+      "options": [
+        "10",
+        "15",
+        "20",
+        "30"
+      ],
+      "answer": 2,
+      "fact": "La 7e place de Grimsby en 2025-26 était son meilleur classement en championnat depuis vingt ans."
+    },
+    {
+      "theme": "Ère moderne",
+      "level": 3,
+      "q": "Combien de points Grimsby Town a-t-il pris en 2025-26, l'un de ses meilleurs totaux en EFL ?",
+      "options": [
+        "68",
+        "72",
+        "78",
+        "84"
+      ],
+      "answer": 2,
+      "fact": "Grimsby a pris 78 points en 2025-26 en 46 matchs de championnat et a terminé 7e."
+    },
+    {
+      "theme": "Ère moderne",
+      "level": 3,
+      "q": "Quel club Grimsby Town a-t-il battu 4-0 en avril 2026 pour assurer sa place en play-offs ?",
+      "options": [
+        "Swindon Town",
+        "Tranmere Rovers",
+        "Gillingham",
+        "Cambridge United"
+      ],
+      "answer": 0,
+      "fact": "Grimsby a battu Swindon Town 4-0 à Blundell Park le 25 avril 2026 pour assurer sa place en play-offs de League Two."
+    },
+    {
+      "theme": "Épopées de coupe",
+      "level": 3,
+      "q": "Grimsby Town a perdu 1-0 la finale de la FA Trophy 2016 contre quel club ?",
+      "options": [
+        "FC Halifax Town",
+        "Wrexham",
+        "Cambridge United",
+        "Forest Green Rovers"
+      ],
+      "answer": 0,
+      "fact": "Grimsby a perdu 1-0 contre FC Halifax Town en finale de la FA Trophy 2015-16 à Wembley."
+    },
+    {
+      "theme": "Histoire du club",
+      "level": 3,
+      "q": "En quelle année Grimsby Town a-t-il été relégué de la Football League en Conference ?",
+      "options": [
+        "2008",
+        "2010",
+        "2014",
+        "2021"
+      ],
+      "answer": 1,
+      "fact": "Grimsby a été relégué de League Two en Conference en 2010, mettant fin à 100 ans de présence en Football League."
+    },
+    {
+      "theme": "Histoire du club",
+      "level": 3,
+      "q": "Quel club a battu Grimsby Town aux tirs au but en finale des play-offs de National League 2015 ?",
+      "options": [
+        "Bristol Rovers",
+        "Forest Green Rovers",
+        "Wrexham",
+        "Dover Athletic"
+      ],
+      "answer": 0,
+      "fact": "Bristol Rovers a battu Grimsby aux tirs au but après un match nul 1-1 en finale des play-offs de National League 2015 à Wembley."
+    },
+    {
+      "theme": "Histoire du club",
+      "level": 3,
+      "q": "À quel club Grimsby Town a-t-il vendu John Oster pour un record du club de 2 millions de livres en 1997 ?",
+      "options": [
+        "Everton",
+        "Liverpool",
+        "Sunderland",
+        "Newcastle United"
+      ],
+      "answer": 0,
+      "fact": "Grimsby a vendu John Oster à Everton pour 2 millions de livres le 1er août 1997, un record du club."
+    }
+  ]
+}

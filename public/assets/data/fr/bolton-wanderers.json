@@ -1,0 +1,694 @@
+{
+  "id": "bolton-wanderers",
+  "questions": [
+    {
+      "theme": "Identité du club",
+      "level": 1,
+      "q": "Quel stade est le terrain de Bolton Wanderers ?",
+      "options": [
+        "Burnden Park",
+        "Toughsheet Community Stadium",
+        "Deepdale",
+        "Edgeley Park"
+      ],
+      "answer": 1,
+      "fact": "Bolton a déménagé au Toughsheet Community Stadium, anciennement Reebok Stadium, en 1997 après avoir quitté Burnden Park."
+    },
+    {
+      "theme": "Identité du club",
+      "level": 1,
+      "q": "Quel est le surnom de Bolton Wanderers ?",
+      "options": [
+        "The Trotters",
+        "The Latics",
+        "The Bantams",
+        "The Brewers"
+      ],
+      "answer": 0,
+      "fact": "Bolton Wanderers est surnommé les Trotters, et son maillot domicile traditionnel est blanc avec un short bleu marine."
+    },
+    {
+      "theme": "Identité du club",
+      "level": 1,
+      "q": "Quelles sont les couleurs traditionnelles de Bolton Wanderers à domicile ?",
+      "options": [
+        "Grenat et bleu ciel",
+        "Rayures rouge et blanc",
+        "Maillot blanc et short bleu marine",
+        "Jaune et noir"
+      ],
+      "answer": 2,
+      "fact": "Bolton a porté un maillot blanc et un short bleu marine pendant la majeure partie de son histoire, un ensemble qui lui a valu le surnom les Whites."
+    },
+    {
+      "theme": "Records et origines",
+      "level": 1,
+      "q": "En quelle année Bolton Wanderers a-t-il été fondé ?",
+      "options": [
+        "1886",
+        "1895",
+        "1902",
+        "1874"
+      ],
+      "answer": 3,
+      "fact": "Le club a été créé en 1874 sous le nom de Christ Church avant d'être renommé Bolton Wanderers en 1877."
+    },
+    {
+      "theme": "Légendes",
+      "level": 1,
+      "q": "Qui est le meilleur buteur de l'histoire de Bolton Wanderers ?",
+      "options": [
+        "Kevin Davies",
+        "Nat Lofthouse",
+        "John McGinlay",
+        "David Jack"
+      ],
+      "answer": 1,
+      "fact": "Nat Lofthouse a marqué 285 buts en 503 matchs entre 1946 et 1960, dont 255 buts en championnat."
+    },
+    {
+      "theme": "Légendes",
+      "level": 1,
+      "q": "Quel attaquant de Bolton était surnommé « le Lion de Vienne » ?",
+      "options": [
+        "Tommy Banks",
+        "Ray Parry",
+        "Nat Lofthouse",
+        "Willie Moir"
+      ],
+      "answer": 2,
+      "fact": "Nat Lofthouse a gagné ce surnom après une performance courageuse avec l'Angleterre contre l'Autriche à Vienne en 1952."
+    },
+    {
+      "theme": "Stade et supporters",
+      "level": 1,
+      "q": "Quel était le terrain de Bolton Wanderers avant son déménagement en 1997 ?",
+      "options": [
+        "The Hawthorns",
+        "Bloomfield Road",
+        "Victoria Park",
+        "Burnden Park"
+      ],
+      "answer": 3,
+      "fact": "Bolton a joué à Burnden Park de 1895 à 1997, année de son arrivée dans le nouveau stade de Middlebrook."
+    },
+    {
+      "theme": "Épopées de coupe",
+      "level": 1,
+      "q": "Combien de fois Bolton Wanderers a-t-il remporté la FA Cup ?",
+      "options": [
+        "2",
+        "4",
+        "3",
+        "5"
+      ],
+      "answer": 1,
+      "fact": "Bolton a remporté la FA Cup en 1923, 1926, 1929 et 1958, et a été finaliste trois fois."
+    },
+    {
+      "theme": "Épopées de coupe",
+      "level": 2,
+      "q": "Quel club Bolton a-t-il battu 1-0 lors de la première finale de la FA Cup à Wembley en 1923 ?",
+      "options": [
+        "Arsenal",
+        "West Ham United",
+        "Manchester United",
+        "Newcastle United"
+      ],
+      "answer": 1,
+      "fact": "David Jack a marqué le seul but de la victoire 1-0 de Bolton contre West Ham United en finale 1923, la première finale de la FA Cup jouée à Wembley."
+    },
+    {
+      "theme": "Épopées de coupe",
+      "level": 2,
+      "q": "Quel club Bolton a-t-il battu en finale de la FA Cup 1958 pour remporter sa quatrième FA Cup ?",
+      "options": [
+        "Manchester United",
+        "Blackpool",
+        "Wolverhampton Wanderers",
+        "Blackburn Rovers"
+      ],
+      "answer": 0,
+      "fact": "Nat Lofthouse a marqué les deux buts de la victoire 2-0 de Bolton contre Manchester United à Wembley pour gagner la FA Cup 1958."
+    },
+    {
+      "theme": "Épopées de coupe",
+      "level": 2,
+      "q": "Bolton a atteint la finale de la League Cup en 1995, où il a perdu contre quel club ?",
+      "options": [
+        "Aston Villa",
+        "Nottingham Forest",
+        "Liverpool",
+        "Manchester United"
+      ],
+      "answer": 2,
+      "fact": "Liverpool a battu Bolton 2-1 à Wembley en finale de la League Cup 1995. Bolton a aussi été finaliste en 2004, battu par Middlesbrough."
+    },
+    {
+      "theme": "Légendes",
+      "level": 2,
+      "q": "Quel entraîneur a mené Bolton en Premier League puis vers une qualification européenne dans les années 2000 ?",
+      "options": [
+        "Bruce Rioch",
+        "Colin Todd",
+        "Gary Megson",
+        "Sam Allardyce"
+      ],
+      "answer": 3,
+      "fact": "Sam Allardyce a entraîné Bolton de 1999 à 2007, l'a installé en Premier League et l'a mené en Coupe UEFA en 2005."
+    },
+    {
+      "theme": "Légendes",
+      "level": 2,
+      "q": "Quel meneur de jeu nigérian, connu pour sa technique et ses coups francs, a rejoint Bolton en 2002 ?",
+      "options": [
+        "Jay-Jay Okocha",
+        "Nwankwo Kanu",
+        "Yakubu",
+        "Finidi George"
+      ],
+      "answer": 0,
+      "fact": "Jay-Jay Okocha est arrivé du Paris Saint-Germain en 2002 et est devenu le chouchou des supporters, aidant Bolton à atteindre la finale de la League Cup 2004."
+    },
+    {
+      "theme": "Records et origines",
+      "level": 2,
+      "q": "Qui détient le record de matchs joués pour Bolton Wanderers, avec 578 rencontres ?",
+      "options": [
+        "Roy Greaves",
+        "Eddie Hopkinson",
+        "Jussi Jääskeläinen",
+        "Alex Finney"
+      ],
+      "answer": 1,
+      "fact": "Le gardien Eddie Hopkinson a joué 578 matchs pour Bolton entre 1952 et 1970, plus que tout autre joueur."
+    },
+    {
+      "theme": "Épopées de coupe",
+      "level": 2,
+      "q": "Bolton a remporté la FA Cup en 1926 grâce à une victoire 1-0 contre quel club ?",
+      "options": [
+        "Newcastle United",
+        "Arsenal",
+        "Manchester City",
+        "Sheffield United"
+      ],
+      "answer": 2,
+      "fact": "David Jack a marqué le seul but de la victoire 1-0 de Bolton contre Manchester City en finale de la FA Cup 1926 à Wembley."
+    },
+    {
+      "theme": "Épopées de coupe",
+      "level": 2,
+      "q": "Quel club Bolton a-t-il battu 4-3 après prolongation en finale des play-offs de First Division 1995 ?",
+      "options": [
+        "Reading",
+        "Leicester City",
+        "Wolverhampton Wanderers",
+        "Tranmere Rovers"
+      ],
+      "answer": 0,
+      "fact": "Bolton, mené 2-0, a renversé la situation pour battre Reading 4-3 après prolongation à Wembley et monter en Premier League."
+    },
+    {
+      "theme": "Ère moderne",
+      "level": 3,
+      "q": "Qui a marqué le premier but de Bolton lors de sa victoire 4-1 contre Stockport County en finale des play-offs de League One 2026 ?",
+      "options": [
+        "Sam Dalby",
+        "Dion Charles",
+        "Rúben Rodrigues",
+        "Josh Sheehan"
+      ],
+      "answer": 2,
+      "fact": "Rúben Rodrigues a marqué dès la 3e minute et ajouté un penalty dans le temps additionnel lors de la victoire 4-1 de Bolton contre Stockport County à Wembley le 24 mai 2026."
+    },
+    {
+      "theme": "Épopées de coupe",
+      "level": 3,
+      "q": "La finale de la FA Cup 1923 à Wembley est devenue célèbre sous le nom de « White Horse Final » à cause d'un cheval nommé comment ?",
+      "options": [
+        "Warrior",
+        "Emperor",
+        "Duke",
+        "Billy"
+      ],
+      "answer": 3,
+      "fact": "Un cheval blanc nommé Billy et son cavalier, l'agent George Scorey, ont aidé à dégager la foule immense du terrain avant la finale 1923."
+    },
+    {
+      "theme": "Europe",
+      "level": 3,
+      "q": "Quel club portugais a éliminé Bolton de la Coupe UEFA 2007-08 en huitièmes de finale ?",
+      "options": [
+        "Benfica",
+        "Sporting CP",
+        "Porto",
+        "Braga"
+      ],
+      "answer": 1,
+      "fact": "Bolton a perdu 1-2 au total contre le Sporting CP en huitième de finale de la Coupe UEFA 2007-08, après un match nul 1-1 à domicile et une défaite 0-1 à l'extérieur."
+    },
+    {
+      "theme": "Légendes",
+      "level": 3,
+      "q": "Quel entraîneur a mené Bolton Wanderers à la gloire en FA Cup en 1958 ?",
+      "options": [
+        "Bill Ridding",
+        "Charles Foweraker",
+        "Bruce Rioch",
+        "Colin Todd"
+      ],
+      "answer": 0,
+      "fact": "Bill Ridding a entraîné Bolton de 1951 à 1968 et était en poste lors de la victoire 2-0 contre Manchester United en finale de la FA Cup 1958."
+    },
+    {
+      "theme": "Épopées de coupe",
+      "level": 3,
+      "q": "La demi-finale de la FA Cup 2011 de Bolton à Wembley s'est terminée par une défaite 5-0 contre quel club ?",
+      "options": [
+        "Manchester City",
+        "Tottenham Hotspur",
+        "Chelsea",
+        "Stoke City"
+      ],
+      "answer": 3,
+      "fact": "Stoke City a battu Bolton 5-0 à Wembley en demi-finale de la FA Cup 2011, lors de la première visite de Bolton au nouveau Wembley."
+    },
+    {
+      "theme": "Ère moderne",
+      "level": 3,
+      "q": "Quel entraîneur a mené Bolton au titre de Division One en 1996-97 ?",
+      "options": [
+        "Bruce Rioch",
+        "Roy McFarland",
+        "Colin Todd",
+        "Phil Neal"
+      ],
+      "answer": 2,
+      "fact": "Colin Todd a mené Bolton au titre de Division One 1996-97, avec une montée en Premier League comme champion."
+    },
+    {
+      "theme": "Records et origines",
+      "level": 3,
+      "q": "Quel gardien de Bolton a joué 530 matchs pour le club entre 1997 et 2012 ?",
+      "options": [
+        "Eddie Hopkinson",
+        "Ádám Bogdán",
+        "Ali Al-Habsi",
+        "Jussi Jääskeläinen"
+      ],
+      "answer": 3,
+      "fact": "Le gardien finlandais Jussi Jääskeläinen a rejoint Bolton en 1997 et a joué 530 matchs avant de partir à West Ham United en 2012."
+    },
+    {
+      "theme": "Europe",
+      "level": 3,
+      "q": "Quel club français a mis fin à la première campagne européenne de Bolton en seizièmes de finale de la Coupe UEFA 2005-06 ?",
+      "options": [
+        "Marseille",
+        "Lyon",
+        "Monaco",
+        "Paris Saint-Germain"
+      ],
+      "answer": 0,
+      "fact": "Bolton a atteint la Coupe UEFA 2005-06 grâce à son classement en championnat, et sa première campagne européenne s'est terminée par une défaite contre Marseille."
+    },
+    {
+      "theme": "Identité du club",
+      "level": 1,
+      "q": "Comment s'appelle le stade de Bolton Wanderers depuis 2023 ?",
+      "options": [
+        "Toughsheet Community Stadium",
+        "Burnden Park",
+        "Macron Stadium",
+        "Reebok Stadium"
+      ],
+      "answer": 0,
+      "fact": "Le club a signé un contrat de nommage en 2023. Avant cela, le stade s'appelait University of Bolton Stadium et Reebok Stadium."
+    },
+    {
+      "theme": "Identité du club",
+      "level": 1,
+      "q": "Dans quelle ville Bolton Wanderers est-il basé ?",
+      "options": [
+        "Bury",
+        "Wigan",
+        "Bolton",
+        "Preston"
+      ],
+      "answer": 2,
+      "fact": "Bolton Wanderers est basé à Bolton, dans le Grand Manchester, et y joue depuis la création du club."
+    },
+    {
+      "theme": "Épopées de coupe",
+      "level": 1,
+      "q": "Quel trophée Bolton Wanderers a-t-il remporté à Wembley en 2023 ?",
+      "options": [
+        "EFL Trophy",
+        "FA Cup",
+        "League Cup",
+        "FA Trophy"
+      ],
+      "answer": 0,
+      "fact": "Bolton a battu Plymouth Argyle 4-0 en finale de l'EFL Trophy 2023 à Wembley."
+    },
+    {
+      "theme": "Ère moderne",
+      "level": 1,
+      "q": "Quel est le meilleur classement de Bolton Wanderers en Premier League ?",
+      "options": [
+        "4e",
+        "6e",
+        "8e",
+        "10e"
+      ],
+      "answer": 1,
+      "fact": "Bolton a terminé 6e de Premier League en 2004-05 sous Sam Allardyce et s'est qualifié pour la Coupe UEFA."
+    },
+    {
+      "theme": "Légendes",
+      "level": 1,
+      "q": "Quel ancien champion du monde français a rejoint Bolton Wanderers en 2002 ?",
+      "options": [
+        "Zinedine Zidane",
+        "Marcel Desailly",
+        "Emmanuel Petit",
+        "Youri Djorkaeff"
+      ],
+      "answer": 3,
+      "fact": "Youri Djorkaeff a remporté la Coupe du monde 1998 et l'Euro 2000 avec la France. Il a rejoint Bolton en 2002 et y est resté jusqu'en 2004."
+    },
+    {
+      "theme": "Légendes",
+      "level": 1,
+      "q": "Quel pays le gardien de Bolton Jussi Jääskeläinen a-t-il représenté ?",
+      "options": [
+        "Suède",
+        "Finlande",
+        "Danemark",
+        "Norvège"
+      ],
+      "answer": 1,
+      "fact": "Jussi Jääskeläinen a compté 56 sélections avec la Finlande et joué plus de 500 matchs pour Bolton."
+    },
+    {
+      "theme": "Entraîneurs",
+      "level": 1,
+      "q": "Quel ancien entraîneur de Bolton est devenu sélectionneur de l'Angleterre en 2016 ?",
+      "options": [
+        "Sam Allardyce",
+        "Owen Coyle",
+        "Gary Megson",
+        "Colin Todd"
+      ],
+      "answer": 0,
+      "fact": "Sam Allardyce a entraîné Bolton de 1999 à 2007. Il a dirigé l'Angleterre pendant un match en 2016."
+    },
+    {
+      "theme": "Épopées de coupe",
+      "level": 2,
+      "q": "Quel club a battu Bolton Wanderers 4-3 en finale de la FA Cup 1953 ?",
+      "options": [
+        "Preston North End",
+        "Tottenham Hotspur",
+        "Blackpool",
+        "Newcastle United"
+      ],
+      "answer": 2,
+      "fact": "Blackpool a gagné 4-3 à Wembley dans un match connu sous le nom de « Matthews Final ». Stan Mortensen a inscrit un triplé et Bill Perry a marqué le but vainqueur."
+    },
+    {
+      "theme": "Épopées de coupe",
+      "level": 2,
+      "q": "Quel club a battu Bolton Wanderers 2-1 en finale de la League Cup 2004 ?",
+      "options": [
+        "Middlesbrough",
+        "Tottenham Hotspur",
+        "Liverpool",
+        "Chelsea"
+      ],
+      "answer": 0,
+      "fact": "Middlesbrough a remporté la finale de la League Cup 2004 au Millennium Stadium. C'était la première finale majeure de Bolton depuis 1958."
+    },
+    {
+      "theme": "Légendes",
+      "level": 2,
+      "q": "De quel club Bolton a-t-il recruté Jay-Jay Okocha en 2002 ?",
+      "options": [
+        "Marseille",
+        "Lyon",
+        "Monaco",
+        "Paris Saint-Germain"
+      ],
+      "answer": 3,
+      "fact": "Jay-Jay Okocha est arrivé du Paris Saint-Germain en 2002. Il est devenu le chouchou des supporters pour sa technique et ses coups francs."
+    },
+    {
+      "theme": "Légendes",
+      "level": 2,
+      "q": "Quel club le défenseur du Real Madrid Iván Campo a-t-il rejoint en prêt en 2002 ?",
+      "options": [
+        "Bolton Wanderers",
+        "Everton",
+        "Fulham",
+        "Middlesbrough"
+      ],
+      "answer": 0,
+      "fact": "Iván Campo est arrivé à Bolton en prêt du Real Madrid en 2002 puis a signé définitivement. Il est resté au club jusqu'en 2008."
+    },
+    {
+      "theme": "Légendes",
+      "level": 2,
+      "q": "Quel attaquant écossais a marqué 118 buts pour Bolton Wanderers dans les années 1990 ?",
+      "options": [
+        "Jason McAteer",
+        "John McGinlay",
+        "David Lee",
+        "Tony Kelly"
+      ],
+      "answer": 1,
+      "fact": "John McGinlay a rejoint Bolton en provenance de Millwall en 1992. Il a été un attaquant clé des montées de 1995 et 1997."
+    },
+    {
+      "theme": "Entraîneurs",
+      "level": 2,
+      "q": "Quel entraîneur a mené Bolton Wanderers en demi-finale de la FA Cup 2011 ?",
+      "options": [
+        "Gary Megson",
+        "Sam Allardyce",
+        "Owen Coyle",
+        "Dougie Freedman"
+      ],
+      "answer": 2,
+      "fact": "Owen Coyle a entraîné Bolton de 2010 à 2012. Son équipe a atteint la demi-finale de la FA Cup en 2011, où elle a perdu 5-0 contre Stoke City."
+    },
+    {
+      "theme": "Entraîneurs",
+      "level": 2,
+      "q": "Quel entraîneur a mené Bolton Wanderers à la montée depuis la League Two en 2020-21 ?",
+      "options": [
+        "Phil Parkinson",
+        "Neil Lennon",
+        "Keith Hill",
+        "Ian Evatt"
+      ],
+      "answer": 3,
+      "fact": "Ian Evatt a pris les rênes en 2020 et a ramené Bolton en League One dès sa première saison."
+    },
+    {
+      "theme": "Légendes",
+      "level": 2,
+      "q": "De quel club grec Bolton Wanderers a-t-il recruté Stelios Giannakopoulos en 2003 ?",
+      "options": [
+        "Olympiacos",
+        "Panathinaikos",
+        "AEK Athens",
+        "PAOK"
+      ],
+      "answer": 0,
+      "fact": "Stelios Giannakopoulos a rejoint Bolton en provenance de l'Olympiacos en 2003 et a joué plus de 100 matchs pour le club."
+    },
+    {
+      "theme": "Légendes",
+      "level": 2,
+      "q": "De quel club Bolton Wanderers a-t-il recruté El Hadji Diouf en 2004 ?",
+      "options": [
+        "Lens",
+        "Liverpool",
+        "Chelsea",
+        "Marseille"
+      ],
+      "answer": 1,
+      "fact": "El Hadji Diouf est arrivé à Bolton en prêt de Liverpool en 2004 et a signé définitivement un an plus tard."
+    },
+    {
+      "theme": "Légendes",
+      "level": 2,
+      "q": "Quel attaquant islandais a quitté Bolton Wanderers pour Chelsea en 2000 ?",
+      "options": [
+        "Heiðar Helguson",
+        "Grétar Steinsson",
+        "Eiður Guðjohnsen",
+        "Aron Gunnarsson"
+      ],
+      "answer": 2,
+      "fact": "Eiður Guðjohnsen a joué pour Bolton de 1998 à 2000 avant de rejoindre Chelsea pour 4 millions de livres."
+    },
+    {
+      "theme": "Épopées de coupe",
+      "level": 2,
+      "q": "Quel joueur de Bolton a marqué en finale de la League Cup 1995 contre Liverpool ?",
+      "options": [
+        "Jason McAteer",
+        "John McGinlay",
+        "David Lee",
+        "Alan Thompson"
+      ],
+      "answer": 3,
+      "fact": "Alan Thompson a marqué le but de Bolton, mais Liverpool a remporté la finale de la League Cup 1995 2-1 à Wembley."
+    },
+    {
+      "theme": "Épopées de coupe",
+      "level": 2,
+      "q": "Quel club Bolton Wanderers a-t-il battu 2-0 en finale de la FA Cup 1929 ?",
+      "options": [
+        "Portsmouth",
+        "West Ham United",
+        "Manchester City",
+        "Derby County"
+      ],
+      "answer": 0,
+      "fact": "Bolton a gagné 2-0 à Wembley pour soulever la FA Cup pour la troisième fois en sept ans."
+    },
+    {
+      "theme": "Épopées de coupe",
+      "level": 3,
+      "q": "Qui a marqué le premier but de l'histoire du Wembley d'origine lors de la finale de la FA Cup 1923 ?",
+      "options": [
+        "Nat Lofthouse",
+        "David Jack",
+        "Billy Butler",
+        "Joe Smith"
+      ],
+      "answer": 1,
+      "fact": "David Jack a ouvert le score pour Bolton lors de sa victoire 2-0 contre West Ham United au nouveau Wembley."
+    },
+    {
+      "theme": "Stade et supporters",
+      "level": 3,
+      "q": "Contre quel club Bolton jouait-il quand 33 supporters sont morts dans la catastrophe de Burnden Park en 1946 ?",
+      "options": [
+        "Stoke City",
+        "Wolverhampton Wanderers",
+        "Blackpool",
+        "Liverpool"
+      ],
+      "answer": 0,
+      "fact": "La catastrophe s'est produite lors du quart de finale de la FA Cup contre Stoke City le 9 mars 1946. Deux barrières se sont effondrées sous la foule."
+    },
+    {
+      "theme": "Légendes",
+      "level": 3,
+      "q": "Quel milieu de Bolton est devenu le premier joueur à atteindre 500 matchs en Premier League en 2006 ?",
+      "options": [
+        "Gary Speed",
+        "David Beckham",
+        "Ryan Giggs",
+        "Paul Scholes"
+      ],
+      "answer": 0,
+      "fact": "Gary Speed a atteint 500 matchs de Premier League sous les couleurs de Bolton en décembre 2006. Il a pris sa retraite en 2008."
+    },
+    {
+      "theme": "Entraîneurs",
+      "level": 3,
+      "q": "Quel entraîneur a ramené Bolton Wanderers en Championship en 2016-17 ?",
+      "options": [
+        "Neil Lennon",
+        "Dougie Freedman",
+        "Phil Parkinson",
+        "Ian Evatt"
+      ],
+      "answer": 2,
+      "fact": "Phil Parkinson a mené Bolton à la montée depuis la League One en 2016-17. Le club avait été relégué en quatrième division un an plus tôt."
+    },
+    {
+      "theme": "Ère moderne",
+      "level": 3,
+      "q": "Quel club a battu Bolton Wanderers 2-0 en finale des play-offs de League One 2024 ?",
+      "options": [
+        "Barnsley",
+        "Oxford United",
+        "Peterborough United",
+        "Derby County"
+      ],
+      "answer": 1,
+      "fact": "Oxford United a gagné 2-0 à Wembley en mai 2024. Bolton a manqué la remontée en Championship."
+    },
+    {
+      "theme": "Stade et supporters",
+      "level": 3,
+      "q": "Quelle était l'affluence officielle de la finale de la FA Cup 1923 à Wembley ?",
+      "options": [
+        "76 000",
+        "98 500",
+        "126 047",
+        "149 000"
+      ],
+      "answer": 2,
+      "fact": "Le chiffre officiel était de 126 047. Selon les estimations, plus de 200 000 personnes se trouvaient dans le stade pour la première finale de la FA Cup à Wembley."
+    },
+    {
+      "theme": "Épopées de coupe",
+      "level": 3,
+      "q": "Quel gardien de Manchester United a été poussé dans ses filets par Nat Lofthouse en finale de la FA Cup 1958 ?",
+      "options": [
+        "Ray Wood",
+        "Jack Crompton",
+        "Alex Stepney",
+        "Harry Gregg"
+      ],
+      "answer": 3,
+      "fact": "Nat Lofthouse a marqué les deux buts de la victoire 2-0 de Bolton. Sur le deuxième, il a bousculé Harry Gregg et le ballon est entré dans les filets avec le gardien."
+    },
+    {
+      "theme": "Ère moderne",
+      "level": 3,
+      "q": "En quelle année Bolton Wanderers a-t-il été relégué de Championship en League One ?",
+      "options": [
+        "2019",
+        "2016",
+        "2017",
+        "2020"
+      ],
+      "answer": 0,
+      "fact": "Bolton a terminé 23e de Championship en 2018-19 et est descendu en League One. Le club a été placé en administration en mai 2019."
+    },
+    {
+      "theme": "Ère moderne",
+      "level": 3,
+      "q": "À quel club Bolton Wanderers a-t-il vendu le défenseur Gary Cahill en 2012 ?",
+      "options": [
+        "Tottenham Hotspur",
+        "Chelsea",
+        "Arsenal",
+        "Manchester City"
+      ],
+      "answer": 1,
+      "fact": "Gary Cahill a rejoint Chelsea en janvier 2012. Il a ensuite remporté la Premier League, la FA Cup et la Ligue des champions avec le club londonien."
+    },
+    {
+      "theme": "Ère moderne",
+      "level": 3,
+      "q": "À quel club Bolton Wanderers a-t-il vendu le capitaine Kevin Nolan en 2009 ?",
+      "options": [
+        "West Ham United",
+        "Sunderland",
+        "Newcastle United",
+        "Everton"
+      ],
+      "answer": 2,
+      "fact": "Kevin Nolan a rejoint Newcastle United en janvier 2009. Il avait été capitaine de Bolton et marqué plus de 100 buts pour le club."
+    }
+  ]
+}

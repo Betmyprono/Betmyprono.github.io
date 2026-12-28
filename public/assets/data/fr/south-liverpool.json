@@ -1,0 +1,694 @@
+{
+  "id": "south-liverpool",
+  "questions": [
+    {
+      "theme": "Identité du club",
+      "level": 1,
+      "q": "Quel est le surnom de South Liverpool ?",
+      "options": [
+        "The Reds",
+        "The South",
+        "The Dockers",
+        "The Blues"
+      ],
+      "answer": 1,
+      "fact": "Les supporters et le club appellent l'équipe « The South », et le site du club signe « Come on the South »."
+    },
+    {
+      "theme": "Identité du club",
+      "level": 1,
+      "q": "En quelle année le club actuel de South Liverpool a-t-il été fondé ?",
+      "options": [
+        "1894",
+        "1905",
+        "1935",
+        "1968"
+      ],
+      "answer": 2,
+      "fact": "South Liverpool a été fondé en avril 1935 et a commencé à jouer lors de la saison 1935-36. Un club antérieur du même nom a cessé d'exister en 1921 et n'a aucun lien avec le club actuel."
+    },
+    {
+      "theme": "Identité du club",
+      "level": 1,
+      "q": "Quelles couleurs South Liverpool porte-t-il à domicile ?",
+      "options": [
+        "Maillot rouge, short blanc et bas rouges",
+        "Maillot blanc, short noir et bas rouges",
+        "Maillot noir, short blanc et bas rouges",
+        "Tout bordeaux"
+      ],
+      "answer": 1,
+      "fact": "Les couleurs officielles de South à domicile sont maillot blanc, short noir et bas rouges, et l'écusson du club associe généralement le blanc, le noir et le rouge."
+    },
+    {
+      "theme": "Identité du club",
+      "level": 1,
+      "q": "Quel oiseau figure sur l'écusson de South Liverpool ?",
+      "options": [
+        "Liver bird",
+        "Aigle",
+        "Canari",
+        "Chouette"
+      ],
+      "answer": 0,
+      "fact": "L'écusson officiel du club montre le liver bird de Liverpool, généralement dans un anneau. Le liver bird est l'emblème de South depuis le début des années 1960."
+    },
+    {
+      "theme": "Identité du club",
+      "level": 2,
+      "q": "Quelle devise le président de South Liverpool, Harold Arrowsmith, a-t-il introduite à la fin des années 1940 ?",
+      "options": [
+        "Onwards",
+        "Advance",
+        "Ever Up",
+        "Forward Together"
+      ],
+      "answer": 1,
+      "fact": "« Advance » a été utilisée par le président Harold Arrowsmith à la fin des années 1940, puis par le club des supporters au lancement de la Northern Premier League en 1968. Le club ne l'utilise plus."
+    },
+    {
+      "theme": "Identité du club",
+      "level": 3,
+      "q": "Quelles deux lettres étaient entrelacées sur le fanion du club utilisé pour la première fois en 1968 ?",
+      "options": [
+        "S et L",
+        "S et F",
+        "N et W",
+        "A et R"
+      ],
+      "answer": 0,
+      "fact": "Les lettres S et L entrelacées sont apparues pour la première fois sur le fanion du club en 1968 et sur la couverture du programme en 1971. Elles rappelaient le maillot des années 1950, où les lettres occupaient les deux moitiés d'un écusson séparé par une diagonale rouge."
+    },
+    {
+      "theme": "Origines",
+      "level": 1,
+      "q": "Quel championnat South Liverpool a-t-il rejoint pour sa première saison, 1935-36 ?",
+      "options": [
+        "Lancashire Combination",
+        "Cheshire County League",
+        "Northern Premier League",
+        "West Cheshire League"
+      ],
+      "answer": 0,
+      "fact": "South a débuté en Lancashire Combination à Holly Park en 1935-36 et a remporté le championnat trois saisons de suite avant la Seconde Guerre mondiale."
+    },
+    {
+      "theme": "Origines",
+      "level": 1,
+      "q": "Quel était le premier terrain de South Liverpool à partir de 1935 ?",
+      "options": [
+        "Holly Park",
+        "Jericho Lane",
+        "Dingle Lane",
+        "Bucks Park"
+      ],
+      "answer": 0,
+      "fact": "South a joué à Holly Park, à Garston, de 1935 à 1989. Le site est aujourd'hui occupé par la gare de Liverpool South Parkway."
+    },
+    {
+      "theme": "Origines",
+      "level": 2,
+      "q": "Lors de quelles trois saisons consécutives South Liverpool a-t-il remporté la Lancashire Combination ?",
+      "options": [
+        "1934-35, 1935-36 et 1936-37",
+        "1936-37, 1937-38 et 1938-39",
+        "1946-47, 1947-48 et 1948-49",
+        "1963-64, 1964-65 et 1965-66"
+      ],
+      "answer": 1,
+      "fact": "South a remporté la Lancashire Combination en 1936-37, 1937-38 et 1938-39. Le club l'a gagnée une fois de plus en 1965-66 sous l'entraîneur Alan Hampson."
+    },
+    {
+      "theme": "Origines",
+      "level": 1,
+      "q": "En quelle année South Liverpool a-t-il remporté la Welsh Cup ?",
+      "options": [
+        "1935",
+        "1939",
+        "1949",
+        "1965"
+      ],
+      "answer": 1,
+      "fact": "South a remporté la Welsh Cup en 1938-39 dès sa première participation, en battant Cardiff City 2-1 en finale."
+    },
+    {
+      "theme": "Origines",
+      "level": 2,
+      "q": "Où s'est jouée la finale de la Welsh Cup 1939 ?",
+      "options": [
+        "Cardiff",
+        "Swansea",
+        "Wrexham",
+        "Newport"
+      ],
+      "answer": 2,
+      "fact": "South a battu Cardiff City 2-1 en finale de la Welsh Cup 1939 à Wrexham. Jack Roscoe racontait que des milliers de supporters attendaient le retour de l'équipe à Holly Park à deux heures du matin."
+    },
+    {
+      "theme": "Origines",
+      "level": 2,
+      "q": "Quel était le score lorsque South Liverpool a battu Cardiff City en finale de la Welsh Cup 1939 ?",
+      "options": [
+        "1-0",
+        "2-1",
+        "3-1",
+        "3-2"
+      ],
+      "answer": 1,
+      "fact": "South a battu Cardiff City 2-1 à Wrexham en 1939 pour remporter la Welsh Cup, l'un des quatre trophées soulevés par le club cette saison-là."
+    },
+    {
+      "theme": "Origines",
+      "level": 2,
+      "q": "En 1921, le club antérieur de South Liverpool a cessé ses activités et ses restes ont fusionné avec quel club ?",
+      "options": [
+        "New Brighton",
+        "Everton",
+        "Tranmere Rovers",
+        "Wigan Athletic"
+      ],
+      "answer": 0,
+      "fact": "Le South Liverpool antérieur, basé à Dingle Lane, a cessé en 1921 et ses restes ont fusionné avec New Brighton. Le club actuel, fondé en 1935, n'a aucun lien direct avec lui."
+    },
+    {
+      "theme": "Origines",
+      "level": 3,
+      "q": "Quel club a changé de nom pour devenir South Liverpool en décembre 1910 ?",
+      "options": [
+        "African Royal",
+        "Dingle Rovers",
+        "Garston United",
+        "Liverpool South"
+      ],
+      "answer": 0,
+      "fact": "African Royal est devenu South Liverpool en décembre 1910 sous l'influence de W. J. Sawyer. Ce club antérieur jouait à Dingle Lane avant la Première Guerre mondiale et a cessé d'exister en 1921."
+    },
+    {
+      "theme": "Stades et supporters",
+      "level": 1,
+      "q": "Quel est le terrain de South Liverpool aujourd'hui ?",
+      "options": [
+        "Holly Park",
+        "Bucks Park",
+        "Jericho Lane Football Hub",
+        "Goodison Park"
+      ],
+      "answer": 2,
+      "fact": "Le domicile de South depuis janvier 2019 est le Jericho Lane Football Hub, sur Otterspool Drive, à Aigburth. Le club utilise aussi encore son ancien terrain voisin, The North Field."
+    },
+    {
+      "theme": "Stades et supporters",
+      "level": 2,
+      "q": "Dans quel quartier de Liverpool se trouve le terrain actuel de South ?",
+      "options": [
+        "Garston",
+        "Aigburth",
+        "Bootle",
+        "Walton"
+      ],
+      "answer": 1,
+      "fact": "Jericho Lane se situe à Aigburth, près d'Otterspool sur la rive sud de la Mersey. L'ancien terrain de Holly Park était plus au sud, à Garston."
+    },
+    {
+      "theme": "Stades et supporters",
+      "level": 2,
+      "q": "Qu'y a-t-il aujourd'hui sur le site de l'ancien terrain de Holly Park ?",
+      "options": [
+        "Un supermarché",
+        "La gare de Liverpool South Parkway",
+        "Un lotissement",
+        "Anfield"
+      ],
+      "answer": 1,
+      "fact": "Holly Park a été perdu en 1989 et réaménagé plus tard en gare de Liverpool South Parkway, ouverte en 2006. Un panneau de Merseytravel dans la gare raconte l'histoire du club."
+    },
+    {
+      "theme": "Stades et supporters",
+      "level": 3,
+      "q": "Quel club féminin est un partenaire principal du Jericho Lane Football Hub aux côtés de South Liverpool ?",
+      "options": [
+        "Liverpool Feds Women FC",
+        "Everton Ladies",
+        "Liverpool Women",
+        "Marine Women"
+      ],
+      "answer": 0,
+      "fact": "South et Liverpool Feds Women FC sont les deux principaux clubs de football du Jericho Lane Football Hub, un complexe géré conjointement par le conseil municipal de Liverpool, la Liverpool County FA et la FA."
+    },
+    {
+      "theme": "Stades et supporters",
+      "level": 3,
+      "q": "Quel est le record d'affluence enregistré à Jericho Lane pour South Liverpool, établi le 22 février 2025 ?",
+      "options": [
+        "626",
+        "1 250",
+        "2 500",
+        "10 000"
+      ],
+      "answer": 0,
+      "fact": "La North West Counties League indique un record d'affluence de 626 spectateurs à Jericho Lane le 22 février 2025, bien loin des 13 000 vus à Holly Park en 1949."
+    },
+    {
+      "theme": "Records",
+      "level": 1,
+      "q": "Quel était le record d'affluence de South Liverpool à Holly Park, établi en 1949 ?",
+      "options": [
+        "1 300",
+        "3 000",
+        "13 000",
+        "30 000"
+      ],
+      "answer": 2,
+      "fact": "Environ 13 000 spectateurs (13 007 officiellement) remplissaient Holly Park en septembre 1949 pour un match amical contre une sélection du Nigeria en tournée. D'autres sources évoquent une capacité d'environ 13 000, avec près de 10 000 personnes au match Puskas de 1967."
+    },
+    {
+      "theme": "Records",
+      "level": 2,
+      "q": "Qu'est-ce qui rend le match amical de septembre 1949 contre une sélection du Nigeria historique ?",
+      "options": [
+        "Ce fut le premier match au Royaume-Uni joué sous un éclairage permanent",
+        "Ce fut le premier match diffusé à la télévision",
+        "Ce fut le premier match avec des maillots numérotés",
+        "Ce fut le premier match joué un dimanche"
+      ],
+      "answer": 0,
+      "fact": "Le match amical contre la sélection du Nigeria à Holly Park en septembre 1949 est considéré comme le premier match au Royaume-Uni joué sous un éclairage permanent. Kenneth Wolstenholme l'a commenté pour le BBC Overseas Service."
+    },
+    {
+      "theme": "Records",
+      "level": 2,
+      "q": "Quel commentateur, devenu célèbre pour la finale de la Coupe du monde 1966, a couvert le match amical en nocturne de 1949 pour le BBC Overseas Service ?",
+      "options": [
+        "Kenneth Wolstenholme",
+        "David Coleman",
+        "Brian Moore",
+        "John Motson"
+      ],
+      "answer": 0,
+      "fact": "Kenneth Wolstenholme, qui commentera plus tard la victoire de l'Angleterre en finale de la Coupe du monde 1966, a couvert le match amical contre la sélection du Nigeria à Holly Park pour le BBC Overseas Service."
+    },
+    {
+      "theme": "Records",
+      "level": 2,
+      "q": "Qui détient le record de matchs joués pour South Liverpool, avec 544 entre 1956 et 1970 ?",
+      "options": [
+        "Arthur Goldstein",
+        "John McInnes",
+        "Gerry Keegan",
+        "Kevin Martin"
+      ],
+      "answer": 2,
+      "fact": "Gerry Keegan a joué 544 matchs avec l'équipe première de South de 1956 à 1970. Arthur Goldstein suit avec 523 matchs entre 1960 et 1975."
+    },
+    {
+      "theme": "Records",
+      "level": 3,
+      "q": "Qui est deuxième au classement des matchs joués de South Liverpool, avec 523 rencontres entre 1960 et 1975 ?",
+      "options": [
+        "Gerry Keegan",
+        "Arthur Goldstein",
+        "Phil McFerran",
+        "Peter Eales"
+      ],
+      "answer": 1,
+      "fact": "Arthur Goldstein a joué 523 matchs pour South de 1960 à 1975, derrière le record de 544 de Gerry Keegan. Ces chiffres proviennent des archives du club mises à jour au 31 décembre 2022."
+    },
+    {
+      "theme": "Records",
+      "level": 2,
+      "q": "Qui détient le record de buts de South Liverpool sur une seule saison ?",
+      "options": [
+        "Jack Roscoe, 48",
+        "Jack Roscoe, 77",
+        "Gerry Simpson, 45",
+        "Bobby Murdoch, 45"
+      ],
+      "answer": 1,
+      "fact": "Jack Roscoe a marqué 77 buts en 1937-38, après 48 la saison précédente. Gerry Simpson (1960-61) et Bobby Murdoch (1965-66) suivent avec 45 buts chacun."
+    },
+    {
+      "theme": "Records",
+      "level": 2,
+      "q": "Quel gardien a joué 427 matchs avec l'équipe première de South Liverpool entre 1995 et 2016 avant de devenir entraîneur adjoint ?",
+      "options": [
+        "Peter Eales",
+        "Kevin O'Brien",
+        "Stephen Ward",
+        "Colin Ridler"
+      ],
+      "answer": 2,
+      "fact": "Stephen Ward a joué plus de 400 matchs dans les buts de South à partir de 1995 et détient le record de matchs du club pour un gardien avec 427. Il est devenu entraîneur adjoint en 2019."
+    },
+    {
+      "theme": "Gloire en coupe",
+      "level": 2,
+      "q": "Quels trois trophées South Liverpool a-t-il remportés lors de sa saison du triplé 1983-84 ?",
+      "options": [
+        "Northern Premier League Cup, Liverpool Senior Cup et Lancashire Challenge Trophy",
+        "FA Cup, FA Trophy et League Cup",
+        "Liverpool Senior Cup, Welsh Cup et FA Vase",
+        "Lancashire Combination, NPL Cup et FA Trophy"
+      ],
+      "answer": 0,
+      "fact": "En 1983-84, South a remporté la Northern Premier League Cup, la Liverpool Senior Cup et la Lancashire Junior Cup, aussi appelée Lancashire Challenge Trophy. Ce fut sa meilleure saison d'après-guerre."
+    },
+    {
+      "theme": "Gloire en coupe",
+      "level": 3,
+      "q": "Quel entraîneur est arrivé en cours de saison et a mené South Liverpool à trois coupes en 1983-84 ?",
+      "options": [
+        "Alan Hampson",
+        "Cliff Roberts",
+        "Brian Griffiths",
+        "Brian Kettle"
+      ],
+      "answer": 2,
+      "fact": "John King et George Rooney ont commencé la saison 1983-84, puis Brian Griffiths a pris les rênes en cours de saison et a mené South à la NPL Cup, la Liverpool Senior Cup et le Lancashire Challenge Trophy."
+    },
+    {
+      "theme": "Gloire en coupe",
+      "level": 3,
+      "q": "Combien de matchs officiels South Liverpool a-t-il joués lors de la saison du triplé 1983-84 ?",
+      "options": [
+        "56",
+        "66",
+        "76",
+        "86"
+      ],
+      "answer": 2,
+      "fact": "South a joué 76 matchs officiels en 1983-84 : 42 en championnat et 34 en coupe. Phil McFerran et Kevin O'Brien ont chacun joué 71 matchs, et le gardien O'Brien a gardé 21 cages inviolées."
+    },
+    {
+      "theme": "Gloire en coupe",
+      "level": 2,
+      "q": "Jusqu'à quel tour de la FA Cup South Liverpool est-il allé en 1985-86 ?",
+      "options": [
+        "Premier tour de qualification",
+        "Quatrième tour de qualification",
+        "Premier tour principal",
+        "Deuxième tour principal"
+      ],
+      "answer": 2,
+      "fact": "En 1985-86, South a atteint le premier tour principal pour la première fois depuis 1972, après avoir battu Boldmere St Michaels, Long Eaton United, Witton Albion et Bangor City."
+    },
+    {
+      "theme": "Gloire en coupe",
+      "level": 2,
+      "q": "Quelle équipe a éliminé South Liverpool au premier tour de la FA Cup en 1985-86 ?",
+      "options": [
+        "Whitby Town",
+        "Bangor City",
+        "Witton Albion",
+        "Boldmere St Michaels"
+      ],
+      "answer": 0,
+      "fact": "South a perdu 1-0 à Whitby Town au premier tour principal en 1985-86. Le club avait gagné 5-0 à domicile contre Witton Albion au tour précédent."
+    },
+    {
+      "theme": "Gloire en coupe",
+      "level": 3,
+      "q": "Quel club gallois South Liverpool a-t-il battu lors d'un match d'appui en FA Cup 1985-86 ?",
+      "options": [
+        "Bangor City",
+        "Wrexham",
+        "Cardiff City",
+        "Swansea City"
+      ],
+      "answer": 0,
+      "fact": "South a fait 1-1 à Bangor City au quatrième tour de qualification, puis a gagné le match d'appui 3-2. Cela a ouvert la voie au premier tour principal à Whitby."
+    },
+    {
+      "theme": "Gloire en coupe",
+      "level": 3,
+      "q": "Quelle équipe South Liverpool a-t-il battue en deux matchs pour remporter la Northern Premier League Presidents Cup en 1987-88 ?",
+      "options": [
+        "Southport",
+        "Wigan Athletic",
+        "Marine",
+        "Lincoln City"
+      ],
+      "answer": 0,
+      "fact": "South a battu Southport en deux matchs lors de la Presidents Cup 1987-88. Après une défaite 2-3 à domicile, il s'est imposé 3-1 à Haig Avenue grâce à des buts de Chris Camden, Steve Jackson et Mark Brennan."
+    },
+    {
+      "theme": "Gloire en coupe",
+      "level": 3,
+      "q": "Lors de quelle autre saison South Liverpool a-t-il atteint le deuxième tour de la FA Cup, en plus de 1936-37 et 1937-38 ?",
+      "options": [
+        "1946-47",
+        "1952-53",
+        "1954-55",
+        "1964-65"
+      ],
+      "answer": 0,
+      "fact": "Les meilleurs parcours de South en FA Cup se sont arrêtés au deuxième tour en 1936-37, 1937-38 et 1946-47. En 1964-65, le club a battu Halifax Town lors d'un célèbre exploit."
+    },
+    {
+      "theme": "Gloire en coupe",
+      "level": 3,
+      "q": "Quel club de la Football League South Liverpool a-t-il battu lors de son exploit en FA Cup 1964-65 ?",
+      "options": [
+        "Halifax Town",
+        "Doncaster Rovers",
+        "Chester",
+        "Southport"
+      ],
+      "answer": 0,
+      "fact": "South a battu Halifax Town en FA Cup 1964-65, l'exploit le plus célèbre du club. Le club a aussi atteint le premier tour huit fois et le deuxième tour deux fois."
+    },
+    {
+      "theme": "Légendes",
+      "level": 1,
+      "q": "Quelle légende hongroise du football a joué un match caritatif à Holly Park en mai 1967 ?",
+      "options": [
+        "Ferenc Puskas",
+        "Nandor Hidegkuti",
+        "Sandor Kocsis",
+        "Zoltan Czibor"
+      ],
+      "answer": 0,
+      "fact": "Ferenc Puskas, alors âgé de 40 ans, a joué un match amical de collecte de fonds à Holly Park en mai 1967 devant 10 000 spectateurs. Une plaque commémore la rencontre à la gare de Liverpool South Parkway."
+    },
+    {
+      "theme": "Légendes",
+      "level": 3,
+      "q": "Qui menait l'équipe adverse lors du match caritatif de mai 1967 à Holly Park ?",
+      "options": [
+        "Billy Liddell",
+        "Bill Shankly",
+        "Joe Fagan",
+        "Bob Paisley"
+      ],
+      "answer": 0,
+      "fact": "Ferenc Puskas a joué à Holly Park en mai 1967 contre une équipe menée par l'ancien ailier de Liverpool Billy Liddell. John Charles, Malcolm Allison, Billy Bingham et Dave Hickson étaient aussi présents."
+    },
+    {
+      "theme": "Légendes",
+      "level": 1,
+      "q": "Quel futur attaquant de Liverpool et de la république d'Irlande a joué à South Liverpool avant de rejoindre Newport County en 1979 ?",
+      "options": [
+        "Ian Rush",
+        "Robbie Fowler",
+        "John Aldridge",
+        "Michael Owen"
+      ],
+      "answer": 2,
+      "fact": "John Aldridge a joué pour South Liverpool avant de passer à Newport County en 1979. Il est ensuite devenu une star de Liverpool et de la république d'Irlande."
+    },
+    {
+      "theme": "Légendes",
+      "level": 1,
+      "q": "Quel milieu de terrain de Liverpool a débuté sa carrière à Holly Park avant de rejoindre les Reds ?",
+      "options": [
+        "Jimmy Case",
+        "Ray Houghton",
+        "Steve McMahon",
+        "Ronnie Whelan"
+      ],
+      "answer": 0,
+      "fact": "Jimmy Case est passé par South Liverpool avant de rejoindre Anfield, où il a remporté de grands trophées. L'entraîneur Tom Saunders l'a repéré lors d'un match de South en nocturne."
+    },
+    {
+      "theme": "Légendes",
+      "level": 3,
+      "q": "À quoi South Liverpool a-t-il consacré l'argent de la vente de John Aldridge à Newport County ?",
+      "options": [
+        "Une nouvelle tribune principale",
+        "Des projecteurs",
+        "Le nivellement de la pente du terrain de Holly Park",
+        "Un nouveau club-house"
+      ],
+      "answer": 2,
+      "fact": "Newport County a payé 2 500 livres pour John Aldridge, plus 1 000 livres après un certain nombre de matchs. South a utilisé cet argent pour niveler la pente du terrain de Holly Park."
+    },
+    {
+      "theme": "Légendes",
+      "level": 3,
+      "q": "Quel entraîneur a mené South Liverpool au titre de la Lancashire Combination en 1965-66 ?",
+      "options": [
+        "Alan Hampson",
+        "Martin Ryman",
+        "Brian Griffiths",
+        "John King"
+      ],
+      "answer": 0,
+      "fact": "L'équipe d'Alan Hampson a remporté la Lancashire Combination en 1965-66, un succès qui a aidé le club à se qualifier de plein droit pour la nouvelle Northern Premier League en 1968."
+    },
+    {
+      "theme": "Légendes",
+      "level": 1,
+      "q": "Qui entraîne South Liverpool depuis août 2001, ce qui en fait l'entraîneur le plus ancien du club ?",
+      "options": [
+        "Martin Ryman",
+        "Mike Brocken",
+        "Cliff Roberts",
+        "Brian Kettle"
+      ],
+      "answer": 0,
+      "fact": "Martin Ryman est devenu entraîneur en août 2001 et a dirigé plus de 800 matchs. Il a aussi joué pour South en 1992 puis à partir de 1999."
+    },
+    {
+      "theme": "Légendes",
+      "level": 3,
+      "q": "Quel club le défenseur de South Liverpool Joe Hinnigan a-t-il rejoint, où il est devenu un pilier ?",
+      "options": [
+        "Sunderland",
+        "Everton",
+        "Tranmere Rovers",
+        "Wrexham"
+      ],
+      "answer": 0,
+      "fact": "Joe Hinnigan est passé de South Liverpool à Sunderland, où il est devenu titulaire. Peter Houghton, autre joueur de South de cette époque, a rejoint Wigan Athletic puis Preston North End."
+    },
+    {
+      "theme": "Légendes",
+      "level": 3,
+      "q": "Lors de l'élection à la Football League de 1939, South Liverpool a obtenu 5 voix. Quel club en a obtenu zéro ?",
+      "options": [
+        "Wigan Athletic",
+        "Accrington Stanley",
+        "Hartlepools United",
+        "Chester"
+      ],
+      "answer": 0,
+      "fact": "South Liverpool n'a obtenu que 5 voix lors de l'élection à la Football League de 1939, tandis que Wigan Athletic n'en a obtenu aucune. South a présenté sa candidature dix fois et n'a jamais été choisi."
+    },
+    {
+      "theme": "Époque moderne",
+      "level": 1,
+      "q": "En quelle année les supporters ont-ils refondé South Liverpool après la liquidation de la société ?",
+      "options": [
+        "1989",
+        "1991",
+        "1992",
+        "2001"
+      ],
+      "answer": 1,
+      "fact": "Les supporters ont créé South Liverpool FC (1991) pour maintenir le club en vie. Le club refondé a débuté en Liverpool County Combination en 1992 et est remonté petit à petit à travers le football local."
+    },
+    {
+      "theme": "Époque moderne",
+      "level": 2,
+      "q": "Lors de quelle saison South Liverpool est-il revenu en coupes nationales après 30 ans d'absence ?",
+      "options": [
+        "2019-20",
+        "2020-21",
+        "2021-22",
+        "2023-24"
+      ],
+      "answer": 2,
+      "fact": "South est revenu dans le National League System en 2021-22, en jouant en North West Counties League Division One North et en participant à la FA Vase pour la première fois."
+    },
+    {
+      "theme": "Époque moderne",
+      "level": 2,
+      "q": "En quelle année South Liverpool a-t-il rejoint la West Cheshire League ?",
+      "options": [
+        "2006",
+        "2011",
+        "2016",
+        "2021"
+      ],
+      "answer": 1,
+      "fact": "South a rejoint la West Cheshire League en 2011-12 et a commencé en Third Division. Le club a remporté ce titre en gagnant tous ses matchs de championnat à l'extérieur."
+    },
+    {
+      "theme": "Époque moderne",
+      "level": 2,
+      "q": "South Liverpool a établi un record du club de matchs sans défaite en 2015-16 : combien de rencontres ?",
+      "options": [
+        "18",
+        "22",
+        "28",
+        "32"
+      ],
+      "answer": 2,
+      "fact": "En 2015-16, South était dernier du championnat après quatre matchs, puis a enchaîné une série record de 28 matchs sans défaite et conservé son titre de West Cheshire League avec deux matchs à jouer."
+    },
+    {
+      "theme": "Époque moderne",
+      "level": 2,
+      "q": "Après avoir remporté la West Cheshire League en 2020-21, dans quelle ligue South Liverpool est-il monté ?",
+      "options": [
+        "Northern Premier League",
+        "North West Counties League",
+        "West Cheshire League",
+        "Liverpool Premier League"
+      ],
+      "answer": 1,
+      "fact": "South a remporté la saison écourtée 2020-21 de West Cheshire League et est monté en North West Counties League pour 2021-22, de retour dans le National League System après 30 ans."
+    },
+    {
+      "theme": "Époque moderne",
+      "level": 2,
+      "q": "Comment South Liverpool a-t-il obtenu sa promotion en North West Counties League Premier Division en 2023-24 ?",
+      "options": [
+        "En remportant le titre de Division One North",
+        "En remportant la finale des barrages de Division One North",
+        "En remportant la FA Vase",
+        "En terminant deuxième"
+      ],
+      "answer": 1,
+      "fact": "South a atteint les barrages de Division One North en 2023-24 et a gagné la finale aux tirs au but à Ashton Town pour monter en Premier Division en 2024-25."
+    },
+    {
+      "theme": "Époque moderne",
+      "level": 3,
+      "q": "Où South Liverpool a-t-il terminé en North West Counties League Premier Division en 2024-25 ?",
+      "options": [
+        "13e",
+        "16e",
+        "18e",
+        "20e"
+      ],
+      "answer": 3,
+      "fact": "South a terminé 20e de Premier Division en 2024-25, le plus haut niveau atteint par le club depuis sa refondation en 1991."
+    },
+    {
+      "theme": "Époque moderne",
+      "level": 1,
+      "q": "Dans quel championnat South Liverpool joue-t-il aujourd'hui ?",
+      "options": [
+        "Northern Premier League Premier Division",
+        "North West Counties League Premier Division",
+        "West Cheshire League First Division",
+        "Lancashire Combination"
+      ],
+      "answer": 1,
+      "fact": "South Liverpool joue en North West Counties League Premier Division, au Step 5 de la pyramide du football anglais, après sa promotion de 2023-24."
+    },
+    {
+      "theme": "Époque moderne",
+      "level": 3,
+      "q": "En 2011-12, South Liverpool a remporté la West Cheshire League Third Division avec quel record du club ?",
+      "options": [
+        "Le club a gagné tous ses matchs de championnat à l'extérieur",
+        "Le club est resté invaincu à domicile",
+        "Le club a marqué 100 buts en championnat",
+        "Le club a encaissé moins de 10 buts"
+      ],
+      "answer": 0,
+      "fact": "South a gagné tous ses matchs de championnat à l'extérieur en West Cheshire League Third Division en 2011-12, un record du club. Le club a remporté le titre de Second Division la saison suivante."
+    }
+  ]
+}

@@ -1,0 +1,694 @@
+{
+  "id": "brighton",
+  "questions": [
+    {
+      "theme": "Identité du club",
+      "level": 1,
+      "q": "Quel est le surnom de Brighton & Hove Albion ?",
+      "options": [
+        "The Seagulls",
+        "The Robins",
+        "The Saints",
+        "The Cherries"
+      ],
+      "answer": 0,
+      "fact": "Brighton est surnommé les Seagulls, un nom lié au célèbre front de mer de la ville et porté avec fierté par les supporters depuis les années 1970."
+    },
+    {
+      "theme": "Identité du club",
+      "level": 1,
+      "q": "Quelles sont les couleurs traditionnelles de Brighton à domicile ?",
+      "options": [
+        "Rayures rouges et blanches",
+        "Rayures bleues et blanches",
+        "Bordeaux et bleu ciel",
+        "Rayures noires et blanches"
+      ],
+      "answer": 1,
+      "fact": "Brighton joue en rayures bleues et blanches depuis la majeure partie de son histoire. Ces couleurs sont à la base de son identité de Seagulls."
+    },
+    {
+      "theme": "Stade et supporters",
+      "level": 1,
+      "q": "Quel stade est le terrain de Brighton depuis 2011 ?",
+      "options": [
+        "Withdean Stadium",
+        "Priestfield Stadium",
+        "The Amex Stadium",
+        "The Goldstone Ground"
+      ],
+      "answer": 2,
+      "fact": "Brighton a emménagé à l'Amex Stadium, à Falmer, en 2011 après 14 ans sans stade permanent. L'enceinte s'appelle officiellement l'American Express Stadium."
+    },
+    {
+      "theme": "Identité du club",
+      "level": 1,
+      "q": "Dans quel comté anglais se trouve Brighton & Hove Albion ?",
+      "options": [
+        "Kent",
+        "Hampshire",
+        "Surrey",
+        "East Sussex"
+      ],
+      "answer": 3,
+      "fact": "Brighton et Hove se trouvent sur la côte sud, dans l'East Sussex. L'hymne du club, Sussex by the Sea, célèbre le comté."
+    },
+    {
+      "theme": "Rivalité",
+      "level": 1,
+      "q": "Quel club est le principal rival de Brighton ?",
+      "options": [
+        "Crystal Palace",
+        "Southampton",
+        "Portsmouth",
+        "Fulham"
+      ],
+      "answer": 0,
+      "fact": "Brighton et Crystal Palace disputent le derby de la M23. La rivalité s'est renforcée dans les années 1970, en partie à cause de l'âpre concurrence entre les entraîneurs Alan Mullery et Terry Venables."
+    },
+    {
+      "theme": "Records et origines",
+      "level": 1,
+      "q": "En quelle année Brighton & Hove Albion a-t-il été créé ?",
+      "options": [
+        "1886",
+        "1892",
+        "1901",
+        "1919"
+      ],
+      "answer": 2,
+      "fact": "Le club a été créé le 24 juin 1901 lors d'une réunion au pub Seven Stars, dans Ship Street à Brighton. Il a disputé sa première saison en Southern League Second Division."
+    },
+    {
+      "theme": "Stade et supporters",
+      "level": 1,
+      "q": "Quelle chanson est le célèbre hymne de Brighton ?",
+      "options": [
+        "Blaydon Races",
+        "Sussex by the Sea",
+        "The Wild Rover",
+        "On the Ball, City"
+      ],
+      "answer": 1,
+      "fact": "Les supporters de Brighton chantent Good Old Sussex by the Sea avant les matches. La chanson a été écrite par William Ward-Higgs et est étroitement associée au comté."
+    },
+    {
+      "theme": "Stade et supporters",
+      "level": 1,
+      "q": "Quel terrain Brighton a-t-il quitté en 1997 après 95 ans passés là ?",
+      "options": [
+        "The Goldstone Ground",
+        "Withdean Stadium",
+        "Priestfield Stadium",
+        "The Amex Stadium"
+      ],
+      "answer": 0,
+      "fact": "Le Goldstone Ground, à Hove, a été le domicile de Brighton de 1902 à 1997. Le dernier match a été une victoire 1-0 contre Doncaster Rovers."
+    },
+    {
+      "theme": "Records et origines",
+      "level": 2,
+      "q": "Qui est le meilleur buteur de l'histoire de Brighton ?",
+      "options": [
+        "Glenn Murray",
+        "Peter Ward",
+        "Kit Napier",
+        "Tommy Cook"
+      ],
+      "answer": 3,
+      "fact": "Tommy Cook a marqué 123 buts en 209 matches pour Brighton entre 1921 et 1930. Il a aussi été le premier joueur de Brighton à porter le maillot de l'Angleterre, en 1925."
+    },
+    {
+      "theme": "Légendes",
+      "level": 2,
+      "q": "Quel attaquant de Brighton a marqué 36 buts en 1976-77, un record du club ?",
+      "options": [
+        "Peter Ward",
+        "Bobby Zamora",
+        "Glenn Murray",
+        "Kit Napier"
+      ],
+      "answer": 0,
+      "fact": "Peter Ward a rejoint Brighton en provenance de Burton Albion en 1975 et a marqué 36 buts en 1976-77. Il a inscrit 95 buts en 227 matches pour le club."
+    },
+    {
+      "theme": "Moments mémorables",
+      "level": 2,
+      "q": "Qui a marqué l'égalisation de Brighton lors du nul 1-1 à Hereford United en mai 1997, qui a maintenu le club en Football League ?",
+      "options": [
+        "Craig Maskell",
+        "Robbie Reinelt",
+        "Stuart Storer",
+        "Ian Baird"
+      ],
+      "answer": 1,
+      "fact": "Le remplaçant Robbie Reinelt a marqué à la 62e minute à Edgar Street. Le nul a maintenu Brighton en Division Three et relégué Hereford United à sa place."
+    },
+    {
+      "theme": "Records et origines",
+      "level": 2,
+      "q": "Où Brighton a-t-il joué ses matches de championnat à domicile lors des saisons 1997-98 et 1998-99 ?",
+      "options": [
+        "Withdean Stadium",
+        "Goldstone Ground",
+        "Selhurst Park",
+        "Priestfield Stadium"
+      ],
+      "answer": 3,
+      "fact": "Après avoir quitté le Goldstone Ground, Brighton a partagé le Priestfield Stadium de Gillingham, à environ 110 km, pendant deux saisons. Le club a rejoint le Withdean Stadium en 1999."
+    },
+    {
+      "theme": "Entraîneurs",
+      "level": 2,
+      "q": "Quel entraîneur a mené Brighton au titre de League One en 2010-11 ?",
+      "options": [
+        "Gus Poyet",
+        "Micky Adams",
+        "Peter Taylor",
+        "Russell Slade"
+      ],
+      "answer": 0,
+      "fact": "Gus Poyet a pris les rênes en novembre 2009 et a mené Brighton au titre de League One avec 95 points en 2010-11, sa dernière saison au Withdean Stadium."
+    },
+    {
+      "theme": "Entraîneurs",
+      "level": 2,
+      "q": "Quel entraîneur a conduit Brighton en Premier League à l'issue de la saison 2016-17 ?",
+      "options": [
+        "Graham Potter",
+        "Chris Hughton",
+        "Oscar Garcia",
+        "Sami Hyypia"
+      ],
+      "answer": 1,
+      "fact": "Chris Hughton a dirigé Brighton de décembre 2014 à mai 2019. Son équipe a terminé deuxième de Championship en 2016-17, mettant fin à 34 ans d'absence dans l'élite."
+    },
+    {
+      "theme": "Ère moderne",
+      "level": 2,
+      "q": "Qui était l'entraîneur de Brighton quand le club a terminé sixième de Premier League en 2022-23 et s'est qualifié pour l'Europe pour la première fois ?",
+      "options": [
+        "Graham Potter",
+        "Gus Poyet",
+        "Roberto De Zerbi",
+        "Fabian Hürzeler"
+      ],
+      "answer": 2,
+      "fact": "Roberto De Zerbi a remplacé Graham Potter en septembre 2022. Pour sa première saison, Brighton a terminé sixième avec 62 points, décrochant une place en Ligue Europa 2023-24."
+    },
+    {
+      "theme": "Ère moderne",
+      "level": 2,
+      "q": "Lors de quelle saison Brighton a-t-il obtenu son meilleur classement en première division, sixième de Premier League ?",
+      "options": [
+        "2019-20",
+        "2021-22",
+        "2023-24",
+        "2022-23"
+      ],
+      "answer": 3,
+      "fact": "Brighton a terminé sixième en 2022-23 sous Roberto De Zerbi avec 62 points. Son précédent meilleur classement dans l'élite était une neuvième place en 2021-22."
+    },
+    {
+      "theme": "Épopées en coupe",
+      "level": 3,
+      "q": "Qui était l'entraîneur de Brighton lors de la finale de la FA Cup 1983 ?",
+      "options": [
+        "Alan Mullery",
+        "Jimmy Melia",
+        "Peter Taylor",
+        "Chris Cattlin"
+      ],
+      "answer": 1,
+      "fact": "Jimmy Melia, ancien joueur de Brighton, était aux commandes quand les Seagulls ont atteint leur seule finale de FA Cup. Ils ont fait 2-2 avec Manchester United avant de perdre le match à rejouer 4-0."
+    },
+    {
+      "theme": "Épopées en coupe",
+      "level": 3,
+      "q": "Qui a marqué l'égalisation tardive de Brighton lors du nul 2-2 contre Manchester United en finale de la FA Cup 1983 ?",
+      "options": [
+        "Gordon Smith",
+        "Jimmy Case",
+        "Gary Stevens",
+        "Steve Foster"
+      ],
+      "answer": 2,
+      "fact": "Gary Stevens a marqué à la 87e minute à Wembley pour porter le score à 2-2, après l'ouverture du score précoce de Gordon Smith pour Brighton. United a gagné le match à rejouer 4-0."
+    },
+    {
+      "theme": "Légendes",
+      "level": 3,
+      "q": "De quel club Brighton a-t-il recruté Bobby Zamora en 2000 ?",
+      "options": [
+        "Bristol Rovers",
+        "Tottenham Hotspur",
+        "Fulham",
+        "West Ham United"
+      ],
+      "answer": 0,
+      "fact": "Bobby Zamora a rejoint Brighton en provenance de Bristol Rovers en 2000 et a marqué 90 buts pour le club. Il a contribué à deux titres de division consécutifs avant de rejoindre Tottenham en 2003."
+    },
+    {
+      "theme": "Légendes",
+      "level": 3,
+      "q": "Quel joueur formé au club a fait ses débuts avec Brighton en mai 2010 avant de devenir capitaine ?",
+      "options": [
+        "Ben White",
+        "Lewis Dunk",
+        "Adam El-Abd",
+        "Steve Cook"
+      ],
+      "answer": 1,
+      "fact": "Lewis Dunk a fait ses débuts en équipe première à MK Dons le 1er mai 2010. Il est ensuite devenu capitaine de Brighton en Premier League et en Europe et a connu sa première sélection avec l'Angleterre en 2018."
+    },
+    {
+      "theme": "Ère moderne",
+      "level": 3,
+      "q": "Quel milieu de Brighton a rejoint Chelsea en 2023 pour un montant record en Grande-Bretagne ?",
+      "options": [
+        "Moisés Caicedo",
+        "Alexis Mac Allister",
+        "Pascal Groß",
+        "Yves Bissouma"
+      ],
+      "answer": 0,
+      "fact": "Moisés Caicedo est passé de Brighton à Chelsea en août 2023 pour un montant annoncé de 115 millions de £, un record britannique à l'époque. Il avait rejoint Brighton depuis Independiente del Valle en 2021."
+    },
+    {
+      "theme": "Ère moderne",
+      "level": 3,
+      "q": "Quel joueur de Brighton a signé un triplé en Premier League lors du nul 3-3 à Liverpool en octobre 2022 ?",
+      "options": [
+        "Neal Maupay",
+        "Leandro Trossard",
+        "João Pedro",
+        "Danny Welbeck"
+      ],
+      "answer": 1,
+      "fact": "Leandro Trossard a marqué les trois buts de Brighton à Anfield le 1er octobre 2022, pour le premier match de Roberto De Zerbi à la tête de l'équipe. C'était le premier triplé d'un joueur de Brighton en Premier League."
+    },
+    {
+      "theme": "Soirées européennes",
+      "level": 3,
+      "q": "Quel club néerlandais Brighton a-t-il battu à domicile et à l'extérieur en phase de groupes de la Ligue Europa 2023-24 ?",
+      "options": [
+        "Feyenoord",
+        "PSV Eindhoven",
+        "AZ Alkmaar",
+        "Ajax"
+      ],
+      "answer": 3,
+      "fact": "Brighton a battu l'Ajax 2-0 à l'Amex et 2-0 à Amsterdam pour finir en tête du groupe B. Le club a atteint les huitièmes de finale pour sa première campagne européenne."
+    },
+    {
+      "theme": "Entraîneurs",
+      "level": 3,
+      "q": "Qui est devenu le plus jeune entraîneur titulaire de l'histoire de la Premier League quand Brighton l'a nommé en juin 2024 ?",
+      "options": [
+        "Fabian Hürzeler",
+        "Roberto De Zerbi",
+        "Graham Potter",
+        "Russell Martin"
+      ],
+      "answer": 0,
+      "fact": "Fabian Hürzeler avait 31 ans quand Brighton l'a recruté au St Pauli en juin 2024. Il a mené Brighton à la huitième place avec 61 points pour sa première saison, en 2024-25."
+    },
+    {
+      "theme": "Stade et supporters",
+      "level": 1,
+      "q": "En quelle année Brighton a-t-il emménagé à l'Amex Stadium ?",
+      "options": [
+        "2009",
+        "2013",
+        "2011",
+        "2015"
+      ],
+      "answer": 2,
+      "fact": "Brighton a quitté le Withdean Stadium pour l'Amex Stadium en 2011."
+    },
+    {
+      "theme": "Identité du club",
+      "level": 1,
+      "q": "Quel oiseau figure sur l'écusson de Brighton ?",
+      "options": [
+        "Un aigle",
+        "Un rouge-gorge",
+        "Une pie",
+        "Une mouette"
+      ],
+      "answer": 3,
+      "fact": "Une mouette figure sur l'écusson de Brighton, en accord avec le surnom du club, The Seagulls."
+    },
+    {
+      "theme": "Stade et supporters",
+      "level": 1,
+      "q": "Dans quel quartier de Brighton se trouve l'Amex Stadium ?",
+      "options": [
+        "Falmer",
+        "Kemptown",
+        "Hove",
+        "Rottingdean"
+      ],
+      "answer": 0,
+      "fact": "L'Amex Stadium est à Falmer, à la limite est de Brighton, près de l'université du Sussex."
+    },
+    {
+      "theme": "Supporters et culture",
+      "level": 1,
+      "q": "Comment s'appelle la mascotte mouette de Brighton ?",
+      "options": [
+        "Rocky",
+        "Gully",
+        "Sammy",
+        "Chirpy"
+      ],
+      "answer": 1,
+      "fact": "Gully the Seagull est la mascotte de Brighton et apparaît lors des matches à domicile à l'Amex."
+    },
+    {
+      "theme": "Stade et supporters",
+      "level": 1,
+      "q": "En quelle année Brighton a-t-il emménagé au Withdean Stadium ?",
+      "options": [
+        "1997",
+        "2001",
+        "1999",
+        "2003"
+      ],
+      "answer": 2,
+      "fact": "Brighton a joué au Withdean Stadium de 1999 à 2011, après deux saisons à partager le Priestfield Stadium avec Gillingham."
+    },
+    {
+      "theme": "Palmarès",
+      "level": 1,
+      "q": "Quelle division Brighton a-t-il remportée en 2001-02 ?",
+      "options": [
+        "First Division",
+        "Third Division",
+        "Premier League",
+        "Second Division"
+      ],
+      "answer": 3,
+      "fact": "Brighton a remporté la Second Division en 2001-02 sous Peter Taylor, un an après avoir gagné la Third Division sous Micky Adams."
+    },
+    {
+      "theme": "Premier League",
+      "level": 1,
+      "q": "Lors de quelle saison Brighton a-t-il disputé sa première campagne de Premier League ?",
+      "options": [
+        "2017-18",
+        "2015-16",
+        "2016-17",
+        "2018-19"
+      ],
+      "answer": 0,
+      "fact": "Brighton a été promu en 2017 et a terminé 15e de Premier League en 2017-18, sa première saison dans l'élite depuis 1983."
+    },
+    {
+      "theme": "Entraîneurs",
+      "level": 2,
+      "q": "Quel entraîneur a mené Brighton au titre de Third Division en 2000-01 ?",
+      "options": [
+        "Peter Taylor",
+        "Micky Adams",
+        "Steve Coppell",
+        "Mark McGhee"
+      ],
+      "answer": 1,
+      "fact": "Micky Adams a pris les rênes en avril 1999 et a mené Brighton au titre de Third Division en 2000-01 avant de partir pour Leicester City en octobre 2001."
+    },
+    {
+      "theme": "Épopées en coupe",
+      "level": 2,
+      "q": "Quel club Brighton a-t-il battu 2-1 au troisième tour de la FA Cup en janvier 2018 ?",
+      "options": [
+        "Millwall",
+        "Portsmouth",
+        "Crystal Palace",
+        "Charlton Athletic"
+      ],
+      "answer": 2,
+      "fact": "Brighton a battu Crystal Palace 2-1 à l'Amex Stadium le 8 janvier 2018."
+    },
+    {
+      "theme": "Légendes",
+      "level": 2,
+      "q": "Combien de buts Glenn Murray a-t-il marqués en championnat en 2016-17 ?",
+      "options": [
+        "17",
+        "20",
+        "26",
+        "23"
+      ],
+      "answer": 3,
+      "fact": "Glenn Murray a marqué 23 buts en Championship en 2016-17, saison où Brighton a terminé deuxième et obtenu la montée."
+    },
+    {
+      "theme": "Soirées européennes",
+      "level": 2,
+      "q": "À quelle compétition européenne Brighton a-t-il participé pour la première fois en 2023-24 ?",
+      "options": [
+        "La Ligue Europa",
+        "La Ligue des champions",
+        "La Ligue Conference",
+        "La Coupe Intertoto"
+      ],
+      "answer": 0,
+      "fact": "Brighton a terminé sixième en 2022-23 pour se qualifier en Ligue Europa, sa première campagne européenne."
+    },
+    {
+      "theme": "Légendes",
+      "level": 2,
+      "q": "Quel milieu argentin a rejoint Brighton en 2018 avant de remporter la Coupe du monde ?",
+      "options": [
+        "Leandro Trossard",
+        "Alexis Mac Allister",
+        "Pascal Groß",
+        "Moisés Caicedo"
+      ],
+      "answer": 1,
+      "fact": "Alexis Mac Allister a rejoint Brighton depuis Argentinos Juniors en 2018, a remporté la Coupe du monde 2022 avec l'Argentine et a signé à Liverpool en 2023."
+    },
+    {
+      "theme": "Entraîneurs",
+      "level": 2,
+      "q": "Quel entraîneur a quitté Brighton pour Chelsea en septembre 2022 ?",
+      "options": [
+        "Roberto De Zerbi",
+        "Chris Hughton",
+        "Graham Potter",
+        "Gus Poyet"
+      ],
+      "answer": 2,
+      "fact": "Graham Potter a quitté Brighton le 8 septembre 2022 pour devenir l'entraîneur de Chelsea, et Roberto De Zerbi l'a remplacé."
+    },
+    {
+      "theme": "Transferts",
+      "level": 2,
+      "q": "De quel club japonais Brighton a-t-il recruté Kaoru Mitoma en 2021 ?",
+      "options": [
+        "Yokohama F. Marinos",
+        "Urawa Red Diamonds",
+        "FC Tokyo",
+        "Kawasaki Frontale"
+      ],
+      "answer": 3,
+      "fact": "Brighton a recruté Kaoru Mitoma à Kawasaki Frontale en 2021 et l'a prêté à l'Union Saint-Gilloise avant ses débuts en Premier League."
+    },
+    {
+      "theme": "Épopées en coupe",
+      "level": 2,
+      "q": "Quel club a battu Brighton en demi-finale de la FA Cup 2019 ?",
+      "options": [
+        "Manchester City",
+        "Watford",
+        "Wolverhampton Wanderers",
+        "Tottenham Hotspur"
+      ],
+      "answer": 0,
+      "fact": "Manchester City a battu Brighton 1-0 à Wembley le 6 avril 2019 en demi-finale de la FA Cup."
+    },
+    {
+      "theme": "Transferts",
+      "level": 2,
+      "q": "De quel club allemand Brighton a-t-il recruté Pascal Groß en 2017 ?",
+      "options": [
+        "Werder Bremen",
+        "FC Ingolstadt",
+        "Hamburger SV",
+        "SC Freiburg"
+      ],
+      "answer": 1,
+      "fact": "Pascal Groß a rejoint Brighton en provenance du FC Ingolstadt en 2017 et est devenu l'un des joueurs les plus anciens du club."
+    },
+    {
+      "theme": "Épopées en coupe",
+      "level": 2,
+      "q": "Quel club Brighton a-t-il battu 1-0 en finale des play-offs de Second Division 2004 ?",
+      "options": [
+        "Swindon Town",
+        "Hartlepool United",
+        "Bristol City",
+        "Luton Town"
+      ],
+      "answer": 2,
+      "fact": "Brighton a battu Bristol City 1-0 au Millennium Stadium de Cardiff le 30 mai 2004 pour monter en Championship."
+    },
+    {
+      "theme": "Transferts",
+      "level": 2,
+      "q": "De quel club Brighton a-t-il recruté le gardien Bart Verbruggen en 2023 ?",
+      "options": [
+        "Club Brugge",
+        "Ajax",
+        "PSV Eindhoven",
+        "Anderlecht"
+      ],
+      "answer": 3,
+      "fact": "Bart Verbruggen a rejoint Brighton en provenance d'Anderlecht en juillet 2023."
+    },
+    {
+      "theme": "Transferts",
+      "level": 2,
+      "q": "De quel club Brighton a-t-il recruté l'attaquant Georginio Rutter en août 2024 ?",
+      "options": [
+        "Leeds United",
+        "Norwich City",
+        "Bristol City",
+        "Watford"
+      ],
+      "answer": 0,
+      "fact": "Georginio Rutter a rejoint Brighton en provenance de Leeds United en août 2024 pour un montant record du club annoncé à environ 40 millions de £."
+    },
+    {
+      "theme": "Soirées européennes",
+      "level": 3,
+      "q": "Quel club italien a éliminé Brighton en huitièmes de finale de la Ligue Europa 2023-24 ?",
+      "options": [
+        "Lazio",
+        "AS Roma",
+        "Atalanta",
+        "Napoli"
+      ],
+      "answer": 1,
+      "fact": "L'AS Roma a gagné le match aller 4-0 à Rome et s'est qualifiée 4-1 au total malgré sa défaite 1-0 à l'Amex au retour."
+    },
+    {
+      "theme": "Épopées en coupe",
+      "level": 3,
+      "q": "Lors de quelle saison Brighton a-t-il atteint la demi-finale de la FA Cup pour la première fois depuis 1983 ?",
+      "options": [
+        "2016-17",
+        "2017-18",
+        "2018-19",
+        "2019-20"
+      ],
+      "answer": 2,
+      "fact": "Brighton a atteint la demi-finale de la FA Cup 2018-19, où il a perdu 1-0 contre Manchester City, sa première demi-finale depuis la finale de 1983."
+    },
+    {
+      "theme": "Transferts",
+      "level": 3,
+      "q": "À quel club Brighton a-t-il vendu Alexis Mac Allister en 2023 ?",
+      "options": [
+        "Chelsea",
+        "Manchester City",
+        "Arsenal",
+        "Liverpool"
+      ],
+      "answer": 3,
+      "fact": "Alexis Mac Allister a rejoint Liverpool depuis Brighton en juin 2023 pour un montant initial annoncé à environ 35 millions de £."
+    },
+    {
+      "theme": "Transferts",
+      "level": 3,
+      "q": "De quel club Brighton a-t-il recruté le défenseur néerlandais Joël Veltman en 2020 ?",
+      "options": [
+        "Ajax",
+        "PSV Eindhoven",
+        "Feyenoord",
+        "AZ Alkmaar"
+      ],
+      "answer": 0,
+      "fact": "Joël Veltman a rejoint Brighton en provenance de l'Ajax en juillet 2020 après plus de 200 matches avec le club d'Amsterdam."
+    },
+    {
+      "theme": "Transferts",
+      "level": 3,
+      "q": "De quel club Brighton a-t-il recruté Danny Welbeck en 2020 ?",
+      "options": [
+        "Arsenal",
+        "Watford",
+        "Manchester United",
+        "Everton"
+      ],
+      "answer": 1,
+      "fact": "Danny Welbeck a rejoint Brighton libre en provenance de Watford en octobre 2020."
+    },
+    {
+      "theme": "Transferts",
+      "level": 3,
+      "q": "De quel club Brighton a-t-il recruté Adam Lallana en 2020 ?",
+      "options": [
+        "Southampton",
+        "Tottenham Hotspur",
+        "Liverpool",
+        "Leicester City"
+      ],
+      "answer": 2,
+      "fact": "Adam Lallana a rejoint Brighton libre en provenance de Liverpool en juillet 2020, après avoir remporté la Premier League et la Ligue des champions à Anfield."
+    },
+    {
+      "theme": "Transferts",
+      "level": 3,
+      "q": "À quel club Brighton a-t-il vendu Yves Bissouma en 2022 ?",
+      "options": [
+        "Arsenal",
+        "Aston Villa",
+        "West Ham United",
+        "Tottenham Hotspur"
+      ],
+      "answer": 3,
+      "fact": "Yves Bissouma a rejoint Tottenham Hotspur depuis Brighton en juin 2022 pour un montant annoncé d'environ 25 millions de £."
+    },
+    {
+      "theme": "Transferts",
+      "level": 3,
+      "q": "À quel club Brighton a-t-il vendu Leandro Trossard en janvier 2023 ?",
+      "options": [
+        "Arsenal",
+        "Chelsea",
+        "Manchester United",
+        "Newcastle United"
+      ],
+      "answer": 0,
+      "fact": "Leandro Trossard a rejoint Arsenal depuis Brighton en janvier 2023 pour un montant annoncé de 27 millions de £."
+    },
+    {
+      "theme": "Records et statistiques",
+      "level": 3,
+      "q": "Quel défenseur de Brighton détient le record du club de matches joués en Premier League ?",
+      "options": [
+        "Pascal Groß",
+        "Lewis Dunk",
+        "Shane Duffy",
+        "Bruno"
+      ],
+      "answer": 1,
+      "fact": "Lewis Dunk est passé par le centre de formation du club et a disputé plus de matches de Premier League avec Brighton que tout autre joueur."
+    },
+    {
+      "theme": "Transferts",
+      "level": 3,
+      "q": "De quel club Brighton a-t-il recruté Pervis Estupiñán en 2022 ?",
+      "options": [
+        "Getafe",
+        "Barcelona",
+        "Villarreal",
+        "Valencia"
+      ],
+      "answer": 2,
+      "fact": "Pervis Estupiñán a rejoint Brighton en provenance de Villarreal en août 2022 et est devenu le latéral gauche titulaire du club."
+    }
+  ]
+}

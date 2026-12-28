@@ -2,9 +2,9 @@
 (function () {
   "use strict";
 
-  const LANG = document.documentElement.lang === "es" ? "es" : document.documentElement.lang === "pt" ? "pt" : "en";
-  const L = (en, es, pt) => (LANG === "es" ? es : LANG === "pt" ? pt : en);
-  const HOME_PATH = LANG === "es" ? "/es/" : LANG === "pt" ? "/pt/" : "/";
+  const LANG = document.documentElement.lang === "es" ? "es" : document.documentElement.lang === "pt" ? "pt" : document.documentElement.lang === "fr" ? "fr" : "en";
+  const L = (en, es, pt, fr) => (LANG === "es" ? es : LANG === "pt" ? pt : LANG === "fr" ? fr : en);
+  const HOME_PATH = LANG === "es" ? "/es/" : LANG === "pt" ? "/pt/" : LANG === "fr" ? "/fr/" : "/";
   const tabs = Array.from(document.querySelectorAll("[data-hub-tab]"));
   const panels = Array.from(document.querySelectorAll("[data-hub-panel]"));
   if (!tabs.length || !panels.length) return;
@@ -94,6 +94,7 @@
       `Three Lions Quiz — 130 free football quizzes. Pick your badge and prove your football knowledge: ${siteUrl}`,
       `Three Lions Quiz — 130 quizzes de fútbol gratis. Elige tu escudo y demuestra lo que sabes de fútbol: ${siteUrl}`,
       `Three Lions Quiz — 130 quizzes de futebol gratuitos. Escolhe o teu emblema e prova que percebes de futebol: ${siteUrl}`,
+      `Three Lions Quiz — 130 quizzes de foot gratuits. Choisis ton écusson et montre ce que tu sais de foot : ${siteUrl}`,
     );
     whatsappBtn.href = `https://wa.me/?text=${encodeURIComponent(text)}`;
   }
@@ -123,7 +124,7 @@
   shareBtn.addEventListener("click", async () => {
     const url = window.location.origin + window.location.pathname;
     const original = shareBtn.textContent;
-    let message = L("Link copied!", "¡Enlace copiado!", "Link copiado!");
+    let message = L("Link copied!", "¡Enlace copiado!", "Link copiado!", "Lien copié !");
     try {
       if (navigator.share) {
         await navigator.share({
@@ -132,20 +133,21 @@
             "One hundred and thirty football quizzes. Pick your badge and prove you know your football.",
             "Ciento treinta quizzes de fútbol. Elige tu escudo y demuestra lo que sabes de fútbol.",
             "Cento e trinta quizzes de futebol. Escolhe o teu emblema e prova que percebes de futebol.",
+            "Cent trente quizzes de football. Choisis ton écusson et montre que tu connais ton football.",
           ),
           url,
         });
-        message = L("Thanks for sharing!", "¡Gracias por compartir!", "Obrigado por partilhar!");
+        message = L("Thanks for sharing!", "¡Gracias por compartir!", "Obrigado por partilhar!", "Merci d'avoir partagé !");
       } else if (navigator.clipboard && navigator.clipboard.writeText) {
         await navigator.clipboard.writeText(url);
       } else if (!fallbackCopy(url)) {
-        message = L("Copy failed", "No se pudo copiar", "Não foi possível copiar");
+        message = L("Copy failed", "No se pudo copiar", "Não foi possível copiar", "Copie impossible");
       }
     } catch (error) {
       if (error && error.name === "AbortError") return;
       message = fallbackCopy(url)
-        ? L("Link copied!", "¡Enlace copiado!", "Link copiado!")
-        : L("Copy failed", "No se pudo copiar", "Não foi possível copiar");
+        ? L("Link copied!", "¡Enlace copiado!", "Link copiado!", "Lien copié !")
+        : L("Copy failed", "No se pudo copiar", "Não foi possível copiar", "Copie impossible");
     }
     shareBtn.textContent = message;
     window.setTimeout(() => {

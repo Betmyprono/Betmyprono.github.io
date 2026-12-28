@@ -1,0 +1,429 @@
+{
+  "id": "newport-county",
+  "questions": [
+    {
+      "theme": "Identité du club",
+      "level": 1,
+      "q": "Quel stade est le terrain de Newport County ?",
+      "options": ["Rodney Parade", "Somerton Park", "Newport Stadium", "Meadow Park"],
+      "answer": 0,
+      "fact": "Newport County joue à Rodney Parade, au centre de Newport, depuis 2012, partageant le terrain avec l'équipe de rugby des Dragons."
+    },
+    {
+      "theme": "Identité du club",
+      "level": 1,
+      "q": "Quel est le surnom le plus connu de Newport County ?",
+      "options": ["The Exiles", "The Cobblers", "The Valiants", "The Bantams"],
+      "answer": 0,
+      "fact": "Newport County est surnommé les Exiles, un surnom resté après que le club a dû jouer loin de Newport suite à sa refondation en 1989."
+    },
+    {
+      "theme": "Identité du club",
+      "level": 1,
+      "q": "En quelle année Newport County a-t-il été fondé ?",
+      "options": ["1912", "1899", "1920", "1905"],
+      "answer": 0,
+      "fact": "Newport County a été formé en 1912 et a commencé à jouer en Southern League à Somerton Park."
+    },
+    {
+      "theme": "Identité du club",
+      "level": 1,
+      "q": "Quelles sont les couleurs traditionnelles de Newport County ?",
+      "options": ["Ambre et noir", "Rouge et blanc", "Bleu et blanc", "Grenat et bleu"],
+      "answer": 0,
+      "fact": "Newport County joue en ambre et noir, les couleurs que le club porte depuis la majeure partie de son histoire."
+    },
+    {
+      "theme": "Identité du club",
+      "level": 2,
+      "q": "Pourquoi Newport County était-il historiquement surnommé « The Ironsides » ?",
+      "options": ["L'aciérie de la ville", "Les mines de charbon de la ville", "Les chantiers navals de la ville", "Le premier président du club"],
+      "answer": 0,
+      "fact": "Newport abritait l'aciérie Lysaght's Orb Works, d'où le surnom d'Ironsides donné au club avant que celui d'Exiles ne s'impose."
+    },
+    {
+      "theme": "Identité du club",
+      "level": 3,
+      "q": "Quelle aciérie a donné à Newport County son ancien surnom d'Ironsides ?",
+      "options": ["Lysaght's Orb Works", "Ebbw Vale Steelworks", "Consett Iron Works", "Port Talbot Steelworks"],
+      "answer": 0,
+      "fact": "Lysaght's Orb Works à Newport a fait de la ville un centre sidérurgique et inspiré le surnom d'Ironsides."
+    },
+    {
+      "theme": "Histoire du club",
+      "level": 1,
+      "q": "Quel titre de champion Newport County a-t-il remporté en 1938–39 ?",
+      "options": ["Third Division South", "Second Division", "Fourth Division", "Southern League"],
+      "answer": 0,
+      "fact": "Newport County a remporté la Third Division South en 1938–39 sous l'entraîneur Billy McCandless et a été promu en Second Division."
+    },
+    {
+      "theme": "Histoire du club",
+      "level": 1,
+      "q": "Combien d'années après sa refondation en 1989 Newport County est-il revenu dans la Football League en 2013 ?",
+      "options": ["25", "10", "15", "32"],
+      "answer": 0,
+      "fact": "Newport a remporté la finale des play-offs de Conference Premier 2013 et est revenu dans la Football League après 25 ans d'absence."
+    },
+    {
+      "theme": "Histoire du club",
+      "level": 2,
+      "q": "À quelle date de 1989 le Newport County d'origine a-t-il cessé son activité ?",
+      "options": ["27 février 1989", "1er janvier 1989", "15 mai 1989", "30 juin 1989"],
+      "answer": 0,
+      "fact": "Le club d'origine a été liquidé le 27 février 1989 avec des dettes d'environ 330 000 livres et a été exclu de la Conference."
+    },
+    {
+      "theme": "Histoire du club",
+      "level": 2,
+      "q": "Où le club refondé de Newport a-t-il joué ses matchs à domicile en 1989–90 ?",
+      "options": ["Moreton-in-Marsh", "Gloucester", "Cardiff", "Bristol"],
+      "answer": 0,
+      "fact": "Après sa refondation, Newport a joué la saison 1989–90 à Moreton-in-Marsh, dans le Gloucestershire, à environ 130 kilomètres de la ville, ce qui a donné le surnom d'Exiles."
+    },
+    {
+      "theme": "Histoire du club",
+      "level": 2,
+      "q": "Quel stade Newport a-t-il partagé entre 1992 et 1994 ?",
+      "options": ["Le stade de Gloucester City", "Hereford United", "Bristol Rovers", "Cardiff City"],
+      "answer": 0,
+      "fact": "La Fédération galloise de football a envoyé Newport en exil au Meadow Park de Gloucester City pour les saisons 1992–93 et 1993–94."
+    },
+    {
+      "theme": "Histoire du club",
+      "level": 3,
+      "q": "Quelle équipe Newport County a-t-il battue 1–0 lors de la dernière journée de la saison 1976–77 pour éviter la relégation ?",
+      "options": ["Workington", "Hartlepool United", "Southport", "Darlington"],
+      "answer": 0,
+      "fact": "Le Newport de Colin Addison a battu Workington 1–0 lors du dernier match de 1976–77, un maintien devenu célèbre sous le nom de « grande évasion »."
+    },
+    {
+      "theme": "Histoire du club",
+      "level": 3,
+      "q": "Quel a été le meilleur classement de Newport County en championnat après la guerre ?",
+      "options": ["4e de Third Division", "2e de Second Division", "3e de Third Division", "6e de Second Division"],
+      "answer": 0,
+      "fact": "Newport a terminé 4e de Third Division en 1982–83 sous Colin Addison, son meilleur classement après la Seconde Guerre mondiale."
+    },
+    {
+      "theme": "Histoire du club",
+      "level": 3,
+      "q": "Quel record indésirable de la Football League Newport a-t-il établi en 1970–71 ?",
+      "options": ["Aucune victoire lors de ses 25 premiers matchs de championnat", "100 buts encaissés en championnat", "10 défaites à domicile de suite", "Une saison à 10 points"],
+      "answer": 0,
+      "fact": "En 1970–71, sous Bobby Ferguson, Newport n'a remporté aucun de ses 25 premiers matchs de championnat et en a perdu 21."
+    },
+    {
+      "theme": "Palmarès et Europe",
+      "level": 1,
+      "q": "Quelle coupe Newport County a-t-il remportée en 1980 ?",
+      "options": ["Welsh Cup", "FA Trophy", "FA Cup", "Football League Trophy"],
+      "answer": 0,
+      "fact": "Newport County a remporté la Welsh Cup 1979–80 en battant Shrewsbury Town sur deux matchs en finale."
+    },
+    {
+      "theme": "Palmarès et Europe",
+      "level": 1,
+      "q": "Quel titre Newport a-t-il remporté en 2009–10 ?",
+      "options": ["Conference South", "Conference Premier", "League Two", "Southern League Premier"],
+      "answer": 0,
+      "fact": "Newport a remporté la Conference South en 2009–10 avec un record de 103 points, devant Dover Athletic de 28 points."
+    },
+    {
+      "theme": "Palmarès et Europe",
+      "level": 1,
+      "q": "Quel club Newport County a-t-il battu 2–0 en finale des play-offs de Conference Premier 2013 ?",
+      "options": ["Wrexham", "Grimsby Town", "Luton Town", "Cambridge United"],
+      "answer": 0,
+      "fact": "Newport a battu Wrexham 2–0 à Wembley en 2013, première finale à Wembley entre deux clubs gallois, pour revenir dans la Football League."
+    },
+    {
+      "theme": "Palmarès et Europe",
+      "level": 2,
+      "q": "Quel a été le score cumulé quand Newport a battu Shrewsbury Town en finale de la Welsh Cup 1980 ?",
+      "options": ["5–1", "3–0", "4–2", "2–1"],
+      "answer": 0,
+      "fact": "Newport a remporté la finale de la Welsh Cup 1980 5–1 au total, s'imposant 2–1 à domicile et 3–0 à l'extérieur à Gay Meadow."
+    },
+    {
+      "theme": "Palmarès et Europe",
+      "level": 2,
+      "q": "Jusqu'où Newport County est-il allé en Coupe des coupes 1980–81 ?",
+      "options": ["Quarts de finale", "Demi-finales", "Deuxième tour", "Premier tour"],
+      "answer": 0,
+      "fact": "Newport a atteint les quarts de finale de la Coupe des coupes 1980–81, battant Crusaders et Haugar avant de s'incliner contre Carl Zeiss Jena."
+    },
+    {
+      "theme": "Palmarès et Europe",
+      "level": 3,
+      "q": "Quel club est-allemand a éliminé Newport en Coupe des coupes en 1981 ?",
+      "options": ["Carl Zeiss Jena", "Dynamo Dresden", "Dynamo Berlin", "Lokomotive Leipzig"],
+      "answer": 0,
+      "fact": "Carl Zeiss Jena a éliminé Newport après un match nul 2–2 à Iéna ; les Allemands ont gagné 1–0 au retour à Somerton Park devant 18 000 spectateurs."
+    },
+    {
+      "theme": "Palmarès et Europe",
+      "level": 3,
+      "q": "Quel club Newport a-t-il battu 1–0 en finale de la FAW Premier Cup 2008 ?",
+      "options": ["Llanelli", "The New Saints", "Wrexham", "Swansea City"],
+      "answer": 0,
+      "fact": "Newport a battu Llanelli 1–0 en finale 2007–08 pour remporter la dernière édition de la FAW Premier Cup."
+    },
+    {
+      "theme": "Stade et supporters",
+      "level": 1,
+      "q": "Quel sport partage le terrain de Newport County à Rodney Parade ?",
+      "options": ["Rugby", "Cricket", "Speedway", "Hockey sur glace"],
+      "answer": 0,
+      "fact": "Rodney Parade est aussi le terrain de l'équipe de rugby des Dragons, et Newport County s'y est installé en 2012."
+    },
+    {
+      "theme": "Stade et supporters",
+      "level": 2,
+      "q": "Quel était le terrain de Newport County de 1912 à 1989 ?",
+      "options": ["Somerton Park", "Rodney Parade", "Spytty Park", "Meadow Park"],
+      "answer": 0,
+      "fact": "Le Newport County d'origine a joué à Somerton Park pendant la majeure partie de son histoire en Football League jusqu'à sa dissolution en 1989."
+    },
+    {
+      "theme": "Stade et supporters",
+      "level": 2,
+      "q": "Quel terrain Newport a-t-il utilisé entre 1994 et 2012 ?",
+      "options": ["Newport Stadium", "Somerton Park", "Rodney Parade", "Cardiff City Stadium"],
+      "answer": 0,
+      "fact": "Après son retour à Newport en 1994, le club a joué à Newport Stadium, aussi appelé Spytty Park, jusqu'à son déménagement à Rodney Parade en 2012."
+    },
+    {
+      "theme": "Stade et supporters",
+      "level": 2,
+      "q": "Quelle affluence a été enregistrée lors du match de FA Cup 1959–60 de Newport contre Tottenham à Somerton Park ?",
+      "options": ["24 000", "12 000", "18 000", "32 000"],
+      "answer": 0,
+      "fact": "Une affluence record en coupe de 24 000 spectateurs a vu Tottenham Hotspur battre Newport 4–0 à Somerton Park en janvier 1960."
+    },
+    {
+      "theme": "Stade et supporters",
+      "level": 3,
+      "q": "Quelle était l'affluence à Somerton Park pour le match de Coupe des coupes 1981 contre Carl Zeiss Jena ?",
+      "options": ["18 000", "9 000", "24 000", "12 000"],
+      "answer": 0,
+      "fact": "Environ 18 000 supporters ont rempli Somerton Park pour le match retour contre Carl Zeiss Jena le 18 mars 1981."
+    },
+    {
+      "theme": "Stade et supporters",
+      "level": 3,
+      "q": "En quelle année Newport County s'est-il installé à Rodney Parade ?",
+      "options": ["2012", "2008", "2015", "2010"],
+      "answer": 0,
+      "fact": "Newport a conclu un accord en mai 2012 pour s'installer dans le stade de rugby de la ville, Rodney Parade, et y joue depuis."
+    },
+    {
+      "theme": "Épopées en coupe",
+      "level": 1,
+      "q": "Quel club de Premier League Newport a-t-il battu 2–1 en FA Cup 2018–19 ?",
+      "options": ["Leicester City", "Everton", "West Ham United", "Bournemouth"],
+      "answer": 0,
+      "fact": "Newport a battu Leicester City 2–1 à Rodney Parade au troisième tour de la FA Cup 2018–19."
+    },
+    {
+      "theme": "Épopées en coupe",
+      "level": 2,
+      "q": "Quel club Newport a-t-il battu 2–0 au quatrième tour de la FA Cup 2018–19 ?",
+      "options": ["Middlesbrough", "Leeds United", "Crystal Palace", "Huddersfield Town"],
+      "answer": 0,
+      "fact": "Newport a battu Middlesbrough 2–0 au quatrième tour de la FA Cup 2018–19 pour atteindre le cinquième tour pour la première fois depuis 1949."
+    },
+    {
+      "theme": "Épopées en coupe",
+      "level": 2,
+      "q": "Quel club a mis fin au parcours de Newport en FA Cup 2018–19 au cinquième tour ?",
+      "options": ["Manchester City", "Manchester United", "Tottenham Hotspur", "Chelsea"],
+      "answer": 0,
+      "fact": "Manchester City s'est imposé 4–1 à Rodney Parade au cinquième tour de la FA Cup 2018–19."
+    },
+    {
+      "theme": "Épopées en coupe",
+      "level": 2,
+      "q": "Quel club de Championship Newport a-t-il battu 3–1 en EFL Cup 2020–21 pour atteindre le quatrième tour pour la première fois ?",
+      "options": ["Watford", "Norwich City", "Swansea City", "Cardiff City"],
+      "answer": 0,
+      "fact": "Newport a battu Watford 3–1 à Rodney Parade en septembre 2020 pour atteindre le quatrième tour de l'EFL Cup pour la première fois."
+    },
+    {
+      "theme": "Épopées en coupe",
+      "level": 2,
+      "q": "Quel club de Premier League a battu Newport 4–2 au quatrième tour de la FA Cup 2023–24 ?",
+      "options": ["Manchester United", "Liverpool", "Arsenal", "Newcastle United"],
+      "answer": 0,
+      "fact": "Manchester United s'est imposé 4–2 à Rodney Parade en janvier 2024 après que Newport avait deux fois égalisé."
+    },
+    {
+      "theme": "Épopées en coupe",
+      "level": 3,
+      "q": "Quel club a battu Newport 3–2 au cinquième tour de la FA Cup 1948–49 ?",
+      "options": ["Portsmouth", "Sunderland", "Derby County", "Wolverhampton Wanderers"],
+      "answer": 0,
+      "fact": "Newport s'est incliné 3–2 à Portsmouth au cinquième tour de la FA Cup 1948–49, son meilleur parcours à égalité dans la compétition."
+    },
+    {
+      "theme": "Épopées en coupe",
+      "level": 3,
+      "q": "Comment s'est terminé le match de FA Cup 2017–18 de Newport contre Tottenham après le match à rejouer ?",
+      "options": ["Tottenham a gagné 2–0 à Wembley", "Newport a gagné 2–1 à Wembley", "Tottenham a gagné 3–1 à Rodney Parade", "Newport a gagné aux tirs au but"],
+      "answer": 0,
+      "fact": "Newport a fait 1–1 avec Tottenham à Rodney Parade en janvier 2018, puis a perdu le match à rejouer 2–0 à Wembley."
+    },
+    {
+      "theme": "Records et origines",
+      "level": 1,
+      "q": "Quel club a battu Newport County 13–0 sur un score record de la Football League ?",
+      "options": ["Newcastle United", "Sunderland", "Swansea Town", "Cardiff City"],
+      "answer": 0,
+      "fact": "Newport a perdu 13–0 à Newcastle United en 1946–47, une défaite record à égalité dans la Football League."
+    },
+    {
+      "theme": "Records et origines",
+      "level": 2,
+      "q": "Quel trophée Pádraig Amond a-t-il partagé comme meilleur buteur de la FA Cup 2018–19 ?",
+      "options": ["Avec Gabriel Jesus", "Avec Harry Kane", "Avec Sergio Agüero", "Avec Romelu Lukaku"],
+      "answer": 0,
+      "fact": "Pádraig Amond a terminé meilleur buteur ex æquo de la FA Cup 2018–19 avec Gabriel Jesus de Manchester City."
+    },
+    {
+      "theme": "Records et origines",
+      "level": 2,
+      "q": "Quel club a battu Newport 2–0 en finale de l'FA Trophy 2012 à Wembley ?",
+      "options": ["York City", "Mansfield Town", "Wrexham", "Grimsby Town"],
+      "answer": 0,
+      "fact": "Newport a perdu 2–0 contre York City en finale de l'FA Trophy 2012 à Wembley, l'année du centenaire du club."
+    },
+    {
+      "theme": "Records et origines",
+      "level": 3,
+      "q": "Qui a marqué le but de la 119e minute qui a battu Newport en finale des play-offs de League Two 2019 ?",
+      "options": ["Connor Jennings de Tranmere", "James Norwood de Tranmere", "Andrew Tutte de Tranmere", "Kieron Morris de Tranmere"],
+      "answer": 0,
+      "fact": "Connor Jennings a marqué à la 119e minute et Tranmere Rovers a battu Newport County 1–0 en finale des play-offs de League Two 2019 à Wembley."
+    },
+    {
+      "theme": "Records et origines",
+      "level": 3,
+      "q": "Quel club a battu Newport en finale de la Welsh Cup 1987 après un match à rejouer ?",
+      "options": ["Merthyr Tydfil", "Wrexham", "Swansea City", "Bangor City"],
+      "answer": 0,
+      "fact": "Merthyr Tydfil a battu Newport County 1–0 après un match à rejouer en finale de la Welsh Cup 1987."
+    },
+    {
+      "theme": "Records et origines",
+      "level": 3,
+      "q": "Combien de matchs restait-il quand Newport a décroché le titre de Conference South 2009–10 ?",
+      "options": ["7", "3", "10", "1"],
+      "answer": 0,
+      "fact": "Newport a remporté le titre de Conference South en mars 2010 avec sept matchs de championnat à jouer après avoir battu Havant & Waterlooville 2–0."
+    },
+    {
+      "theme": "Records et origines",
+      "level": 3,
+      "q": "Avec combien de points d'avance Newport a-t-il remporté la Southern League Midland Division en 1994–95 ?",
+      "options": ["14", "5", "20", "8"],
+      "answer": 0,
+      "fact": "En 1994–95, première saison de Newport de retour dans la ville, le club a remporté la Southern League Midland Division avec 14 points d'avance."
+    },
+    {
+      "theme": "Ère moderne",
+      "level": 1,
+      "q": "Qui était l'entraîneur de Newport County en décembre 2026 ?",
+      "options": ["Hayden Mullins", "Christian Fuchs", "Michael Flynn", "Graham Coughlan"],
+      "answer": 0,
+      "fact": "Hayden Mullins, ancien entraîneur des moins de 21 ans de Fulham, a été nommé entraîneur de Newport County le 31 juillet 2026."
+    },
+    {
+      "theme": "Ère moderne",
+      "level": 1,
+      "q": "Où Newport County a-t-il terminé en League Two en 2025–26 ?",
+      "options": ["20e", "22e", "15e", "24e"],
+      "answer": 0,
+      "fact": "Newport a terminé 20e de League Two en 2025–26 sous Christian Fuchs pour assurer une nouvelle saison en EFL."
+    },
+    {
+      "theme": "Ère moderne",
+      "level": 2,
+      "q": "Comment Newport a-t-il assuré son maintien en League Two lors de la dernière journée de 2025–26 ?",
+      "options": ["Une victoire 2–1 à Barrow", "Une victoire 1–0 contre Notts County", "Un match nul 0–0 contre Grimsby", "Une victoire 3–2 à Carlisle"],
+      "answer": 0,
+      "fact": "Newport a gagné 2–1 à Barrow lors de la dernière journée de la saison 2025–26 pour finir 20e et éviter la relégation."
+    },
+    {
+      "theme": "Ère moderne",
+      "level": 2,
+      "q": "Quel ancien défenseur de Leicester City a entraîné Newport de novembre 2025 à juin 2026 ?",
+      "options": ["Christian Fuchs", "Robert Huth", "Marcin Wasilewski", "Yohan Benalouane"],
+      "answer": 0,
+      "fact": "Christian Fuchs a été nommé entraîneur de Newport County le 20 novembre 2025 et a démissionné en juin 2026."
+    },
+    {
+      "theme": "Ère moderne",
+      "level": 2,
+      "q": "Quel club Newport a-t-il battu 2–1 lors de la dernière journée de 2016–17 pour rester en League Two ?",
+      "options": ["Notts County", "Hartlepool United", "Swansea, le rival de Newport", "Accrington Stanley"],
+      "answer": 0,
+      "fact": "Le Newport de Michael Flynn a battu Notts County 2–1 à Rodney Parade lors de la dernière journée de 2016–17 pour échapper à la relégation."
+    },
+    {
+      "theme": "Ère moderne",
+      "level": 3,
+      "q": "Qui a marqué le but vainqueur de Newport à la 89e minute contre Notts County lors de la dernière journée de 2016–17 ?",
+      "options": ["Mark O'Brien", "Mickey Demetriou", "Sean Rigg", "Ryan Bird"],
+      "answer": 0,
+      "fact": "Le défenseur central Mark O'Brien a marqué le but vainqueur à la 89e minute lors de la victoire 2–1 contre Notts County qui a maintenu le club en 2016–17."
+    },
+    {
+      "theme": "Ère moderne",
+      "level": 3,
+      "q": "Quelle était la place de Newport en championnat après 20 matchs de la saison 2026–27 ?",
+      "options": ["15e", "8e", "20e", "22e"],
+      "answer": 0,
+      "fact": "Newport était 15e de League Two après 20 matchs en 2026–27, avec 10 matchs nuls, le plus grand nombre à égalité dans la division."
+    },
+    {
+      "theme": "Légendes",
+      "level": 1,
+      "q": "Quel entraîneur a mené Newport à la montée et à la Welsh Cup à la fin des années 1970 et au début des années 1980 ?",
+      "options": ["Len Ashurst", "Colin Addison", "Billy Lucas", "Justin Edinburgh"],
+      "answer": 0,
+      "fact": "Len Ashurst a été l'entraîneur de Newport de 1978 à 1982, une période qui a apporté la montée, la Welsh Cup 1980 et un quart de finale européen."
+    },
+    {
+      "theme": "Légendes",
+      "level": 2,
+      "q": "Quel attaquant a marqué 16 buts en championnat lors de la saison européenne 1980–81 de Newport ?",
+      "options": ["Dave Gwyther", "Tommy Tynan", "John Aldridge", "Kevin Moore"],
+      "answer": 0,
+      "fact": "Dave Gwyther a été le meilleur buteur de Newport en championnat en 1980–81 avec 16 buts et en a marqué 21 toutes compétitions confondues."
+    },
+    {
+      "theme": "Légendes",
+      "level": 2,
+      "q": "Quel futur attaquant de Liverpool et de la République d'Irlande a joué pour Newport en 1980–81 ?",
+      "options": ["John Aldridge", "Ian Rush", "Ray Houghton", "Ronnie Whelan"],
+      "answer": 0,
+      "fact": "John Aldridge faisait partie de l'équipe de Newport en Coupe des coupes 1980–81 avant de rejoindre Oxford United, Liverpool et la République d'Irlande."
+    },
+    {
+      "theme": "Légendes",
+      "level": 3,
+      "q": "Qui a marqué les deux buts de Newport lors du match nul 2–2 à Carl Zeiss Jena en quart de finale de la Coupe des coupes 1981 ?",
+      "options": ["Tommy Tynan", "John Aldridge", "Dave Gwyther", "Steve Lowndes"],
+      "answer": 0,
+      "fact": "Tommy Tynan a marqué deux fois en Allemagne de l'Est, dont un but égalisateur à la 90e minute, lors du match nul 2–2 de Newport à Carl Zeiss Jena."
+    },
+    {
+      "theme": "Légendes",
+      "level": 3,
+      "q": "Quel entraîneur était en poste lors du retour de Newport dans la Football League en 2013 ?",
+      "options": ["Justin Edinburgh", "Michael Flynn", "Terry Butcher", "Dean Holdsworth"],
+      "answer": 0,
+      "fact": "Justin Edinburgh a entraîné Newport de 2011 à février 2015, menant le club à la montée via les play-offs de Conference Premier 2013."
+    }
+  ]
+}

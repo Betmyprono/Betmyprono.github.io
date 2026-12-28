@@ -1,0 +1,694 @@
+{
+  "id": "barcelona",
+  "questions": [
+    {
+      "theme": "Identité du club",
+      "level": 1,
+      "q": "En quelle année le FC Barcelone a-t-il été fondé ?",
+      "options": [
+        "1892",
+        "1899",
+        "1908",
+        "1902"
+      ],
+      "answer": 1,
+      "fact": "Le FC Barcelone a été fondé le 29 novembre 1899 par Joan Gamper et un groupe de footballeurs suisses, anglais et catalans."
+    },
+    {
+      "theme": "Identité du club",
+      "level": 1,
+      "q": "Quelles couleurs le FC Barcelone porte-t-il à domicile ?",
+      "options": [
+        "Bleu et blanc",
+        "Bleu et grenat",
+        "Rouge et blanc",
+        "Jaune et rouge"
+      ],
+      "answer": 1,
+      "fact": "Les maillots bleu et grenat valent au club son surnom, Blaugrana (blau signifie bleu et grana grenat en catalan)."
+    },
+    {
+      "theme": "Identité du club",
+      "level": 1,
+      "q": "Que signifie la devise du club « Més que un club » ?",
+      "options": [
+        "Ville de clubs",
+        "Le meilleur club",
+        "Plus qu'un club",
+        "Un club pour tous"
+      ],
+      "answer": 2,
+      "fact": "Més que un club signifie « Plus qu'un club » en catalan. Le président Narcís de Carreras a popularisé la formule en 1968."
+    },
+    {
+      "theme": "Identité du club",
+      "level": 1,
+      "q": "Comment s'appelle le stade du FC Barcelone ?",
+      "options": [
+        "Camp Nou",
+        "San Mamés",
+        "Santiago Bernabéu",
+        "Mestalla"
+      ],
+      "answer": 0,
+      "fact": "Le Camp Nou est le domicile du Barça depuis 1957. Depuis 2022, il s'appelle officiellement Spotify Camp Nou."
+    },
+    {
+      "theme": "Identité du club",
+      "level": 2,
+      "q": "Qui a fondé le FC Barcelone en 1899 ?",
+      "options": [
+        "Josep Sunyol",
+        "Joan Gamper",
+        "Santiago Bernabéu",
+        "Herbert Kilpin"
+      ],
+      "answer": 1,
+      "fact": "Joan Gamper, né en Suisse, a fondé le club ; il en a aussi été joueur puis président. Le Trophée Joan Gamper porte son nom."
+    },
+    {
+      "theme": "Identité du club",
+      "level": 2,
+      "q": "Comment s'appelle le célèbre centre de formation du Barça ?",
+      "options": [
+        "Lezama",
+        "La Fábrica",
+        "Zubieta",
+        "La Masia"
+      ],
+      "answer": 3,
+      "fact": "La Masia était d'abord un internat pour jeunes joueurs près du Camp Nou. Lionel Messi, Xavi, Iniesta et Pep Guardiola en sont tous sortis."
+    },
+    {
+      "theme": "Le stade",
+      "level": 1,
+      "q": "Dans quelle région d'Espagne se trouve Barcelone ?",
+      "options": [
+        "Andalousie",
+        "Catalogne",
+        "Galice",
+        "Pays basque"
+      ],
+      "answer": 1,
+      "fact": "Barcelone est la capitale de la Catalogne, dans le nord-est de l'Espagne, et le catalan est utilisé avec l'espagnol au club."
+    },
+    {
+      "theme": "Le stade",
+      "level": 1,
+      "q": "Que signifie « Camp Nou » en catalan ?",
+      "options": [
+        "Grand stade",
+        "Vieux camp",
+        "Nouveau terrain",
+        "Terrain bleu"
+      ],
+      "answer": 2,
+      "fact": "Camp Nou signifie « Nouveau terrain ». Le nom est devenu officiel en 2000-01 après un vote des socios."
+    },
+    {
+      "theme": "Le stade",
+      "level": 2,
+      "q": "En quelle année le Camp Nou a-t-il ouvert ?",
+      "options": [
+        "1922",
+        "1965",
+        "1947",
+        "1957"
+      ],
+      "answer": 3,
+      "fact": "Le Camp Nou a ouvert le 24 septembre 1957 et comptait à l'origine environ 93 000 spectateurs."
+    },
+    {
+      "theme": "Le stade",
+      "level": 2,
+      "q": "Quel stade le Barça utilisait-il avant de s'installer au Camp Nou ?",
+      "options": [
+        "RCDE Stadium",
+        "Estadi de Sarrià",
+        "Estadi Olímpic Lluís Companys",
+        "Camp de Les Corts"
+      ],
+      "answer": 3,
+      "fact": "Le Barça a joué au Camp de Les Corts de 1922 à 1957, avant de déménager au Camp Nou, plus grand."
+    },
+    {
+      "theme": "Le stade",
+      "level": 3,
+      "q": "Quel était le nom officiel du Camp Nou à son ouverture en 1957 ?",
+      "options": [
+        "Camp Nou",
+        "Estadi del FC Barcelona",
+        "Estadi de Catalunya",
+        "Camp de la Masia"
+      ],
+      "answer": 1,
+      "fact": "Il a ouvert sous le nom d'Estadi del FC Barcelona. Les membres ont voté pour le renommer Camp Nou en 2000-01."
+    },
+    {
+      "theme": "Le stade",
+      "level": 2,
+      "q": "Dans quel stade le Barça a-t-il joué ses matchs de Liga à domicile en 2023-24 pendant les travaux du Camp Nou ?",
+      "options": [
+        "RCDE Stadium",
+        "Estadi de Sarrià",
+        "Camp de Les Corts",
+        "Estadi Olímpic Lluís Companys"
+      ],
+      "answer": 3,
+      "fact": "Le Barça a joué la saison 2023-24 à l'Estadi Olímpic Lluís Companys, sur Montjuïc, qui a accueilli les Jeux olympiques de 1992."
+    },
+    {
+      "theme": "Trophées et finales",
+      "level": 1,
+      "q": "Combien de Coupes d'Europe ou Ligues des champions le Barça avait-il gagnées fin 2024 ?",
+      "options": [
+        "3",
+        "5",
+        "7",
+        "4"
+      ],
+      "answer": 1,
+      "fact": "Le Barça a remporté la Coupe d'Europe en 1992, 2006, 2009, 2011 et 2015."
+    },
+    {
+      "theme": "Trophées et finales",
+      "level": 1,
+      "q": "Quelle compétition le Barça a-t-il remportée plus souvent que toute autre ?",
+      "options": [
+        "La Liga",
+        "Copa del Rey",
+        "Supercopa de España",
+        "Ligue des champions"
+      ],
+      "answer": 0,
+      "fact": "La Liga est le trophée que le Barça a soulevé le plus souvent, avec 28 titres en 2025."
+    },
+    {
+      "theme": "Trophées et finales",
+      "level": 2,
+      "q": "En quelle année le Barça a-t-il remporté sa première Coupe d'Europe ?",
+      "options": [
+        "1986",
+        "1996",
+        "1989",
+        "1992"
+      ],
+      "answer": 3,
+      "fact": "Le Barça a remporté la Coupe d'Europe 1992 à Wembley, en battant la Sampdoria 1-0 après prolongation."
+    },
+    {
+      "theme": "Trophées et finales",
+      "level": 2,
+      "q": "Quel club le Barça a-t-il battu en finale de la Coupe d'Europe 1992 ?",
+      "options": [
+        "Steaua Bucarest",
+        "Porto",
+        "AC Milan",
+        "Sampdoria"
+      ],
+      "answer": 3,
+      "fact": "Un coup franc de Ronald Koeman en prolongation a donné au Barça la victoire 1-0 sur la Sampdoria à Wembley."
+    },
+    {
+      "theme": "Trophées et finales",
+      "level": 2,
+      "q": "En quelle année le Barça a-t-il réalisé son premier triplé Liga, Copa del Rey et Ligue des champions ?",
+      "options": [
+        "2015",
+        "2006",
+        "2009",
+        "2011"
+      ],
+      "answer": 2,
+      "fact": "L'équipe de Pep Guardiola a réalisé le triplé en 2008-09, en battant Manchester United 2-0 en finale de la Ligue des champions à Rome."
+    },
+    {
+      "theme": "Trophées et finales",
+      "level": 3,
+      "q": "Lors de quelle saison le Barça a-t-il réalisé le triplé pour la deuxième fois ?",
+      "options": [
+        "2012-13",
+        "2014-15",
+        "2010-11",
+        "2008-09"
+      ],
+      "answer": 1,
+      "fact": "Le Barça de Luis Enrique a remporté la Liga, la Copa del Rey et la Ligue des champions en 2014-15."
+    },
+    {
+      "theme": "Trophées et finales",
+      "level": 3,
+      "q": "Dans quelle ville le Barça a-t-il remporté la finale de la Ligue des champions 2015 ?",
+      "options": [
+        "Paris",
+        "Rome",
+        "Berlin",
+        "Londres"
+      ],
+      "answer": 2,
+      "fact": "Le Barça a battu la Juventus 3-1 à Berlin le 6 juin 2015, avec des buts de Rakitić, Suárez et Neymar."
+    },
+    {
+      "theme": "Trophées et finales",
+      "level": 2,
+      "q": "Combien de titres de Copa del Rey le Barça avait-il remportés fin 2025 ?",
+      "options": [
+        "32",
+        "35",
+        "27",
+        "29"
+      ],
+      "answer": 0,
+      "fact": "Le Barça a battu le Real Madrid 3-2 en finale 2025 pour soulever sa 32e Copa del Rey."
+    },
+    {
+      "theme": "Soirées européennes",
+      "level": 2,
+      "q": "Dans quelle ville le Barça a-t-il remporté la finale de la Ligue des champions 2006 ?",
+      "options": [
+        "Rome",
+        "Londres",
+        "Athènes",
+        "Paris"
+      ],
+      "answer": 3,
+      "fact": "Le Barça a battu Arsenal 2-1 au Stade de France à Paris, avec des buts tardifs d'Eto'o et Belletti."
+    },
+    {
+      "theme": "Soirées européennes",
+      "level": 2,
+      "q": "Qui a marqué le but de la victoire du Barça en finale de la Ligue des champions 2009 à Rome ?",
+      "options": [
+        "Lionel Messi",
+        "Xavi",
+        "Samuel Eto'o",
+        "Andrés Iniesta"
+      ],
+      "answer": 0,
+      "fact": "Messi a repris de la tête un centre de Xavi pour porter le score à 2-0 contre Manchester United. Eto'o avait marqué le premier but."
+    },
+    {
+      "theme": "Soirées européennes",
+      "level": 3,
+      "q": "Qui a marqué le premier but du Barça en finale de la Ligue des champions 2011 à Wembley ?",
+      "options": [
+        "Pedro",
+        "David Villa",
+        "Lionel Messi",
+        "Andrés Iniesta"
+      ],
+      "answer": 0,
+      "fact": "Pedro a ouvert le score contre Manchester United. Messi et Villa ont aussi marqué dans une victoire 3-1."
+    },
+    {
+      "theme": "Soirées européennes",
+      "level": 3,
+      "q": "Quel club le Barça a-t-il battu en finale de la Ligue des champions 2015 ?",
+      "options": [
+        "Juventus",
+        "Paris Saint-Germain",
+        "Real Madrid",
+        "Bayern Munich"
+      ],
+      "answer": 0,
+      "fact": "Le Barça a battu la Juventus 3-1 à Berlin pour remporter sa cinquième Coupe d'Europe."
+    },
+    {
+      "theme": "Soirées européennes",
+      "level": 3,
+      "q": "Le Barça a battu le Paris Saint-Germain 6-1 en 2017 après avoir perdu le match aller. Quel était le score du match aller ?",
+      "options": [
+        "3-0",
+        "2-0",
+        "4-0",
+        "5-1"
+      ],
+      "answer": 2,
+      "fact": "Le PSG a gagné 4-0 à Paris. Le Barça a ensuite gagné 6-1 au Camp Nou, en marquant trois fois après la 88e minute."
+    },
+    {
+      "theme": "Soirées européennes",
+      "level": 3,
+      "q": "Qui a marqué le but du Barça à la 95e minute qui a conclu la remontée 6-1 contre le PSG en 2017 ?",
+      "options": [
+        "Neymar",
+        "Lionel Messi",
+        "Sergi Roberto",
+        "Luis Suárez"
+      ],
+      "answer": 2,
+      "fact": "Sergi Roberto a marqué sur une passe de Neymar pour porter le score à 6-1. Neymar avait déjà marqué deux fois dans le temps additionnel."
+    },
+    {
+      "theme": "Soirées européennes",
+      "level": 2,
+      "q": "Quel club italien a éliminé le Barça de la Ligue des champions en 2018 après avoir perdu le match aller 4-1 ?",
+      "options": [
+        "Napoli",
+        "AS Roma",
+        "Inter Milan",
+        "Juventus"
+      ],
+      "answer": 1,
+      "fact": "La Roma a gagné 3-0 le match retour au Stadio Olimpico et s'est qualifiée grâce aux buts à l'extérieur en quart de finale 2017-18."
+    },
+    {
+      "theme": "Soirées européennes",
+      "level": 3,
+      "q": "Quel club allemand a battu le Barça 8-2 en quart de finale de la Ligue des champions 2020 ?",
+      "options": [
+        "Borussia Dortmund",
+        "RB Leipzig",
+        "Bayern Munich",
+        "Bayer Leverkusen"
+      ],
+      "answer": 2,
+      "fact": "Le Bayern Munich a gagné 8-2 à Lisbonne lors d'un quart de finale en match unique joué à huis clos à cause de la pandémie de COVID-19."
+    },
+    {
+      "theme": "Légendes",
+      "level": 1,
+      "q": "Qui est le meilleur buteur de l'histoire du Barça ?",
+      "options": [
+        "Lionel Messi",
+        "Luis Suárez",
+        "César Rodríguez",
+        "László Kubala"
+      ],
+      "answer": 0,
+      "fact": "Lionel Messi a marqué 672 buts en 778 matchs pour le Barça entre 2004 et 2021."
+    },
+    {
+      "theme": "Légendes",
+      "level": 1,
+      "q": "Quel club Lionel Messi a-t-il rejoint en 2021 après avoir quitté le Barça ?",
+      "options": [
+        "Paris Saint-Germain",
+        "Inter Miami",
+        "Newell's Old Boys",
+        "Manchester City"
+      ],
+      "answer": 0,
+      "fact": "Messi a rejoint le Paris Saint-Germain en août 2021, le Barça ne pouvant plus le garder à cause des règles salariales de la Liga. Il est ensuite passé à l'Inter Miami en 2023."
+    },
+    {
+      "theme": "Légendes",
+      "level": 1,
+      "q": "Quel attaquant brésilien a joué au Barça de 2003 à 2008 et remporté le Ballon d'or 2005 ?",
+      "options": [
+        "Romário",
+        "Rivaldo",
+        "Ronaldo",
+        "Ronaldinho"
+      ],
+      "answer": 3,
+      "fact": "Ronaldinho a remporté le Ballon d'or en 2005 et faisait partie de l'équipe du Barça vainqueur de la Ligue des champions en 2006."
+    },
+    {
+      "theme": "Légendes",
+      "level": 2,
+      "q": "Quel joueur détient le record de matchs joués pour le Barça ?",
+      "options": [
+        "Andrés Iniesta",
+        "Lionel Messi",
+        "Xavi",
+        "Sergio Busquets"
+      ],
+      "answer": 1,
+      "fact": "Messi a joué 778 matchs pour le Barça. Xavi suit avec 767, devant Busquets et Iniesta."
+    },
+    {
+      "theme": "Légendes",
+      "level": 2,
+      "q": "Quel milieu espagnol a joué 767 matchs pour le Barça, juste derrière Lionel Messi ?",
+      "options": [
+        "Sergio Busquets",
+        "Xavi",
+        "Andrés Iniesta",
+        "Pep Guardiola"
+      ],
+      "answer": 1,
+      "fact": "Xavi a passé 17 saisons en équipe première du Barça et a remporté huit titres de Liga et quatre Ligues des champions."
+    },
+    {
+      "theme": "Légendes",
+      "level": 2,
+      "q": "Quel attaquant uruguayen a remporté le Soulier d'or européen 2015-16 après avoir marqué 40 buts en Liga pour le Barça ?",
+      "options": [
+        "Sergio Agüero",
+        "Karim Benzema",
+        "Luis Suárez",
+        "Edinson Cavani"
+      ],
+      "answer": 2,
+      "fact": "Luis Suárez a marqué 59 buts toutes compétitions confondues en 2015-16 et a remporté le Soulier d'or européen pour la deuxième fois."
+    },
+    {
+      "theme": "Légendes",
+      "level": 3,
+      "q": "Quel attaquant né en Hongrie a marqué 194 buts pour le Barça dans les années 1950 ?",
+      "options": [
+        "Zoltán Czibor",
+        "Ferenc Puskás",
+        "László Kubala",
+        "Sándor Kocsis"
+      ],
+      "answer": 2,
+      "fact": "László Kubala a marqué 194 buts en 281 matchs pour le Barça après son arrivée au club en 1950."
+    },
+    {
+      "theme": "Légendes",
+      "level": 3,
+      "q": "Qui a marqué le but du Barça en finale de la Coupe d'Europe 1992 ?",
+      "options": [
+        "Hristo Stoichkov",
+        "Txiki Begiristain",
+        "Ronald Koeman",
+        "Michael Laudrup"
+      ],
+      "answer": 2,
+      "fact": "Ronald Koeman a marqué sur coup franc en prolongation contre la Sampdoria à Wembley."
+    },
+    {
+      "theme": "Légendes",
+      "level": 3,
+      "q": "Quel attaquant du Barça a remporté le Ballon d'or en 1994 ?",
+      "options": [
+        "Rivaldo",
+        "Michael Laudrup",
+        "Romário",
+        "Hristo Stoichkov"
+      ],
+      "answer": 3,
+      "fact": "Hristo Stoichkov a remporté le Ballon d'or 1994 après avoir aidé le Barça à atteindre la finale de la Ligue des champions et la Bulgarie les demi-finales de la Coupe du monde."
+    },
+    {
+      "theme": "Entraîneurs et idées",
+      "level": 1,
+      "q": "Quel entraîneur a mené le Barça au triplé en 2008-09 ?",
+      "options": [
+        "Pep Guardiola",
+        "Luis Enrique",
+        "Johan Cruyff",
+        "Frank Rijkaard"
+      ],
+      "answer": 0,
+      "fact": "Pep Guardiola a réalisé le triplé dès sa première saison comme entraîneur du Barça."
+    },
+    {
+      "theme": "Entraîneurs et idées",
+      "level": 1,
+      "q": "Quel Néerlandais a entraîné la « Dream Team » du Barça qui a remporté la première Coupe d'Europe en 1992 ?",
+      "options": [
+        "Louis van Gaal",
+        "Rinus Michels",
+        "Frank Rijkaard",
+        "Johan Cruyff"
+      ],
+      "answer": 3,
+      "fact": "Johan Cruyff a entraîné le Barça de 1988 à 1996 et a remporté quatre titres de Liga consécutifs entre 1991 et 1994."
+    },
+    {
+      "theme": "Entraîneurs et idées",
+      "level": 2,
+      "q": "Quel entraîneur a mené le Barça au triplé en 2014-15 ?",
+      "options": [
+        "Luis Enrique",
+        "Ernesto Valverde",
+        "Pep Guardiola",
+        "Gerardo Martino"
+      ],
+      "answer": 0,
+      "fact": "Luis Enrique a réalisé le triplé dès sa première saison à la tête de l'équipe, puis a ajouté la Supercoupe d'Europe et la Coupe du monde des clubs plus tard en 2015."
+    },
+    {
+      "theme": "Entraîneurs et idées",
+      "level": 2,
+      "q": "Quel entraîneur était en poste quand le Barça a remporté la Ligue des champions 2006 ?",
+      "options": [
+        "Pep Guardiola",
+        "Louis van Gaal",
+        "Johan Cruyff",
+        "Frank Rijkaard"
+      ],
+      "answer": 3,
+      "fact": "Frank Rijkaard a entraîné le Barça de 2003 à 2008 et a remporté deux titres de Liga et la Ligue des champions 2006."
+    },
+    {
+      "theme": "Entraîneurs et idées",
+      "level": 2,
+      "q": "Quel entraîneur néerlandais a passé trois ans au Barça de 1997 à 2000 et remporté deux titres de Liga ?",
+      "options": [
+        "Louis van Gaal",
+        "Frank Rijkaard",
+        "Johan Cruyff",
+        "Rinus Michels"
+      ],
+      "answer": 0,
+      "fact": "Louis van Gaal a remporté la Liga en 1998 et 1999 avec le Barça, puis est revenu pour un deuxième passage en 2002-03."
+    },
+    {
+      "theme": "Entraîneurs et idées",
+      "level": 3,
+      "q": "Qui était l'entraîneur du Barça lors du titre de Liga 2022-23 ?",
+      "options": [
+        "Quique Setién",
+        "Luis Enrique",
+        "Xavi",
+        "Ronald Koeman"
+      ],
+      "answer": 2,
+      "fact": "Xavi a remporté son premier titre de Liga comme entraîneur en 2022-23, lors de sa première saison complète. Il a quitté le club en 2024."
+    },
+    {
+      "theme": "Entraîneurs et idées",
+      "level": 3,
+      "q": "Quel entraîneur allemand a pris les rênes du Barça en 2024 ?",
+      "options": [
+        "Hansi Flick",
+        "Jürgen Klopp",
+        "Thomas Tuchel",
+        "Julian Nagelsmann"
+      ],
+      "answer": 0,
+      "fact": "Hansi Flick, ancien entraîneur du Bayern Munich et de l'Allemagne, est devenu entraîneur du Barça à l'été 2024."
+    },
+    {
+      "theme": "Records et chiffres",
+      "level": 2,
+      "q": "Lors de quelle saison Lionel Messi a-t-il marqué 73 buts toutes compétitions confondues pour le Barça ?",
+      "options": [
+        "2008-09",
+        "2009-10",
+        "2014-15",
+        "2011-12"
+      ],
+      "answer": 3,
+      "fact": "Messi a marqué 73 buts en 60 matchs en 2011-12, dont 50 en Liga."
+    },
+    {
+      "theme": "Records et chiffres",
+      "level": 3,
+      "q": "Combien de buts Ronaldo a-t-il marqués toutes compétitions confondues lors de son unique saison au Barça, en 1996-97 ?",
+      "options": [
+        "52",
+        "47",
+        "41",
+        "37"
+      ],
+      "answer": 1,
+      "fact": "Ronaldo a marqué 47 buts en 49 matchs en 1996-97, dont le but vainqueur en finale de la Coupe des vainqueurs de coupe."
+    },
+    {
+      "theme": "Records et chiffres",
+      "level": 3,
+      "q": "Quel club le Barça a-t-il battu 1-0 en finale de la Coupe des vainqueurs de coupe 1997 ?",
+      "options": [
+        "Paris Saint-Germain",
+        "Real Betis",
+        "Fiorentina",
+        "Arsenal"
+      ],
+      "answer": 1,
+      "fact": "Ronaldo a marqué le seul but contre le Real Betis à Rotterdam. C'était le quatrième titre du Barça dans cette compétition."
+    },
+    {
+      "theme": "Records et chiffres",
+      "level": 3,
+      "q": "Lors de quelle saison le Barça a-t-il remporté le premier titre de Liga ?",
+      "options": [
+        "1927-28",
+        "1930-31",
+        "1928-29",
+        "1932-33"
+      ],
+      "answer": 2,
+      "fact": "Le Barça a remporté la première saison de Liga en 1928-29, avec deux points d'avance sur le Real Madrid."
+    },
+    {
+      "theme": "Rivalités et culture",
+      "level": 1,
+      "q": "Quel est le nom espagnol du match entre le Real Madrid et le Barça ?",
+      "options": [
+        "El Clásico",
+        "El Derbi Madrileño",
+        "La Final",
+        "El Gran Derbi"
+      ],
+      "answer": 0,
+      "fact": "El Clásico est l'un des matchs de clubs les plus regardés au monde. Le Real Madrid et le Barça sont les deux clubs les plus titrés du football espagnol."
+    },
+    {
+      "theme": "Rivalités et culture",
+      "level": 1,
+      "q": "Comment s'appelle l'hymne officiel du Barça ?",
+      "options": [
+        "Hala Madrid y nada más",
+        "El Cant del Barça",
+        "You'll Never Walk Alone",
+        "Glory Glory Man United"
+      ],
+      "answer": 1,
+      "fact": "El Cant del Barça a été écrit en 1974 pour les 75 ans du club, sur une musique de Manuel Valls."
+    },
+    {
+      "theme": "Rivalités et culture",
+      "level": 2,
+      "q": "Quel rival de la ville le Barça affronte-t-il dans le Derbi Barceloní ?",
+      "options": [
+        "Girona",
+        "Espanyol",
+        "Valencia",
+        "Atlético Madrid"
+      ],
+      "answer": 1,
+      "fact": "Le RCD Espanyol est le rival local du Barça. L'Espanyol a déménagé au RCDE Stadium à Cornellà de Llobregat en 2009."
+    },
+    {
+      "theme": "Rivalités et culture",
+      "level": 3,
+      "q": "Qu'y a-t-il dans le coin supérieur gauche de l'écusson du Barça ?",
+      "options": [
+        "Un lion doré",
+        "Un château blanc",
+        "Un taureau noir",
+        "Une croix rouge de Saint-Georges"
+      ],
+      "answer": 3,
+      "fact": "Le coin supérieur gauche montre la croix rouge de Saint-Georges (Creu de Sant Jordi). Le coin supérieur droit montre les rayures rouge et jaune du drapeau catalan."
+    },
+    {
+      "theme": "Rivalités et culture",
+      "level": 3,
+      "q": "Quel était le score quand le Barça a battu le Real Madrid au Santiago Bernabéu en mai 2009 ?",
+      "options": [
+        "3-3",
+        "5-0",
+        "6-2",
+        "4-0"
+      ],
+      "answer": 2,
+      "fact": "Le Barça a gagné 6-2 au Bernabéu en mai 2009, avec deux buts de Thierry Henry et un de Lionel Messi. L'équipe de Pep Guardiola a ensuite remporté le triplé."
+    }
+  ]
+}

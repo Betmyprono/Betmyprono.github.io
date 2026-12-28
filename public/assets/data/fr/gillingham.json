@@ -1,0 +1,429 @@
+{
+  "id": "gillingham",
+  "questions": [
+    {
+      "theme": "Identité du club",
+      "level": 1,
+      "q": "Quel stade est le terrain de Gillingham ?",
+      "options": ["Priestfield Stadium", "The Valley", "Crabble Athletic Ground", "Stonebridge Road"],
+      "answer": 0,
+      "fact": "Gillingham joue au Priestfield Stadium, dans le Kent, depuis la fondation du club en 1893."
+    },
+    {
+      "theme": "Identité du club",
+      "level": 1,
+      "q": "Quel est le principal surnom de Gillingham ?",
+      "options": ["The Gills", "The Shrimpers", "The Spireites", "The Railwaymen"],
+      "answer": 0,
+      "fact": "Gillingham est surnommé les Gills, un diminutif du nom du club et de la région locale de Medway."
+    },
+    {
+      "theme": "Identité du club",
+      "level": 1,
+      "q": "En quelle année Gillingham a-t-il été fondé ?",
+      "options": ["1893", "1908", "1885", "1912"],
+      "answer": 0,
+      "fact": "Gillingham a été fondé en 1893 sous le nom de New Brompton."
+    },
+    {
+      "theme": "Identité du club",
+      "level": 1,
+      "q": "Quel était le nom d'origine de Gillingham en 1893 ?",
+      "options": ["New Brompton", "Gillingham United", "Brompton Rovers", "Medway FC"],
+      "answer": 0,
+      "fact": "Le club a été fondé sous le nom de New Brompton en 1893 et rebaptisé Gillingham en 1912."
+    },
+    {
+      "theme": "Identité du club",
+      "level": 1,
+      "q": "Quelle est aujourd'hui la couleur principale du maillot à domicile de Gillingham ?",
+      "options": ["Bleu", "Rayures rouges et blanches", "Rayures noires et blanches", "Bordeaux et bleu"],
+      "answer": 0,
+      "fact": "Gillingham portait à l'origine des rayures noires et blanches, mais est passé au maillot bleu dans les années 1930."
+    },
+    {
+      "theme": "Identité du club",
+      "level": 1,
+      "q": "Dans quel comté anglais Gillingham est-il situé ?",
+      "options": ["Kent", "Essex", "Sussex", "Surrey"],
+      "answer": 0,
+      "fact": "Gillingham est une ville du Medway, dans le comté du Kent."
+    },
+    {
+      "theme": "Identité du club",
+      "level": 1,
+      "q": "Quel symbole du Kent figure sur l'écusson de Gillingham ?",
+      "options": ["Un cheval blanc", "Un lion", "Un dragon", "Une rose rouge"],
+      "answer": 0,
+      "fact": "L'écusson du club représente traditionnellement le cheval blanc du Kent, appelé le cheval Invicta."
+    },
+    {
+      "theme": "Stade et supporters",
+      "level": 1,
+      "q": "Quelle est la capacité approximative du Priestfield Stadium ?",
+      "options": ["8 720", "11 582", "15 000", "6 083"],
+      "answer": 1,
+      "fact": "Le Priestfield Stadium a une capacité d'environ 11 582 places."
+    },
+    {
+      "theme": "Palmarès",
+      "level": 1,
+      "q": "Combien de titres de Fourth Division ou de League Two Gillingham a-t-il remportés ?",
+      "options": ["1", "2", "3", "4"],
+      "answer": 1,
+      "fact": "Gillingham a remporté la Fourth Division en 1963-64 et la League Two en 2012-13."
+    },
+    {
+      "theme": "Palmarès",
+      "level": 1,
+      "q": "Lors de quelle saison Gillingham a-t-il remporté son premier titre de Fourth Division ?",
+      "options": ["1963-64", "1973-74", "1995-96", "2012-13"],
+      "answer": 0,
+      "fact": "Gillingham a remporté son premier titre de Fourth Division en 1963-64 sous l'entraîneur Freddie Cox."
+    },
+    {
+      "theme": "Palmarès",
+      "level": 1,
+      "q": "Quel entraîneur a mené Gillingham au titre de League Two en 2012-13 ?",
+      "options": ["Martin Allen", "Andy Hessenthaler", "Peter Taylor", "Mark Stimson"],
+      "answer": 0,
+      "fact": "Martin Allen a mené Gillingham au titre de League Two en 2012-13, sa première saison aux commandes."
+    },
+    {
+      "theme": "Ère moderne",
+      "level": 1,
+      "q": "Qui était l'entraîneur de Gillingham en décembre 2026 ?",
+      "options": ["Gareth Ainsworth", "Neil Harris", "Andy Hessenthaler", "Martin Allen"],
+      "answer": 0,
+      "fact": "Gareth Ainsworth a été nommé entraîneur de Gillingham en mars 2025 et était toujours en poste en décembre 2026."
+    },
+    {
+      "theme": "Records et origines",
+      "level": 1,
+      "q": "En quelle année Gillingham a-t-il rejoint la Football League pour la première fois ?",
+      "options": ["1893", "1912", "1920", "1950"],
+      "answer": 2,
+      "fact": "Gillingham a rejoint la Football League en 1920 comme membre fondateur de la Third Division."
+    },
+    {
+      "theme": "Ère moderne",
+      "level": 1,
+      "q": "Lors de quelle saison Gillingham a-t-il atteint pour la première fois la deuxième division anglaise ?",
+      "options": ["1995-96", "1998-99", "1999-2000", "2008-09"],
+      "answer": 2,
+      "fact": "Gillingham a obtenu pour la première fois la montée en Division One en 1999-2000, sous l'entraîneur Peter Taylor."
+    },
+    {
+      "theme": "Stade et supporters",
+      "level": 1,
+      "q": "Quelle tribune du Priestfield Stadium est connue comme le virage des supporters les plus bruyants du club ?",
+      "options": ["Rainham End", "Medway End", "Gordon Road End", "The Kop"],
+      "answer": 0,
+      "fact": "Le Rainham End, derrière le but, accueille les supporters les plus fervents de Gillingham."
+    },
+    {
+      "theme": "Histoire du club",
+      "level": 2,
+      "q": "Gillingham a été exclu de la Football League par un vote en 1938 au profit de quel club ?",
+      "options": ["Ipswich Town", "Colchester United", "Cambridge United", "Southend United"],
+      "answer": 0,
+      "fact": "Gillingham a été exclu de la Football League par un vote en 1938 au profit d'Ipswich Town."
+    },
+    {
+      "theme": "Histoire du club",
+      "level": 2,
+      "q": "En quelle année Gillingham est-il revenu en Football League après son passage en Southern League ?",
+      "options": ["1946", "1950", "1954", "1958"],
+      "answer": 1,
+      "fact": "Gillingham est revenu en Football League en 1950, quand la compétition est passée de 88 à 92 clubs."
+    },
+    {
+      "theme": "Palmarès",
+      "level": 2,
+      "q": "Quel club Gillingham a-t-il battu en finale des play-offs de League Two 2009 ?",
+      "options": ["Shrewsbury Town", "Rochdale", "Bury", "Wycombe Wanderers"],
+      "answer": 0,
+      "fact": "Gillingham a battu Shrewsbury Town 1-0 à Wembley en finale des play-offs de League Two 2009."
+    },
+    {
+      "theme": "Histoire du club",
+      "level": 2,
+      "q": "Quel club Gillingham a-t-il battu 3-2 après prolongation en finale des play-offs de Second Division 2000 ?",
+      "options": ["Wigan Athletic", "Barnsley", "Manchester City", "Preston North End"],
+      "answer": 0,
+      "fact": "Gillingham a battu Wigan Athletic 3-2 après prolongation à Wembley et atteint la deuxième division pour la première fois."
+    },
+    {
+      "theme": "Histoire du club",
+      "level": 2,
+      "q": "Quel club a battu Gillingham aux tirs au but en finale des play-offs 1999, après que Gillingham avait mené 2-0 ?",
+      "options": ["Manchester City", "Wigan Athletic", "Sunderland", "Bolton Wanderers"],
+      "answer": 0,
+      "fact": "Gillingham menait 2-0 en finale des play-offs de Division Two 1999, mais Manchester City a renversé la situation et gagné aux tirs au but."
+    },
+    {
+      "theme": "Histoire du club",
+      "level": 2,
+      "q": "Qui était l'entraîneur de Gillingham lors de la victoire en finale des play-offs 2000 contre Wigan Athletic ?",
+      "options": ["Peter Taylor", "Tony Pulis", "Andy Hessenthaler", "Martin Allen"],
+      "answer": 0,
+      "fact": "Peter Taylor a mené Gillingham à la montée lors de la finale des play-offs 2000 avant de partir à Leicester City."
+    },
+    {
+      "theme": "Histoire du club",
+      "level": 2,
+      "q": "Quel homme d'affaires a racheté Gillingham en juin 1995 et sauvé le club de la fermeture ?",
+      "options": ["Paul Scally", "Brad Galinson", "Andy Pilley", "Eddie Davies"],
+      "answer": 0,
+      "fact": "Paul Scally a racheté Gillingham en juin 1995, après que le club eut été placé en administration."
+    },
+    {
+      "theme": "Histoire du club",
+      "level": 2,
+      "q": "Quel joueur-entraîneur a dirigé Gillingham de 2000 à 2004 ?",
+      "options": ["Andy Hessenthaler", "Peter Taylor", "Tony Pulis", "Steve Bruce"],
+      "answer": 0,
+      "fact": "Andy Hessenthaler a été joueur-entraîneur de Gillingham de 2000 à 2004, avec deux passages au total comme entraîneur."
+    },
+    {
+      "theme": "Histoire du club",
+      "level": 2,
+      "q": "Le meilleur classement de Gillingham en championnat, 11e en 2002-03, a été obtenu dans quelle division ?",
+      "options": ["Division One", "Division Two", "Division Three", "League One"],
+      "answer": 0,
+      "fact": "Gillingham a terminé 11e de la Division One, la deuxième division anglaise, en 2002-03."
+    },
+    {
+      "theme": "Stade et supporters",
+      "level": 2,
+      "q": "Quelle tribune du Priestfield Stadium accueille les supporters adverses ?",
+      "options": ["Brian Moore Stand", "Rainham End", "Medway Stand", "Gordon Road Stand"],
+      "answer": 0,
+      "fact": "Les supporters visiteurs sont principalement assis dans la Brian Moore Stand, la tribune temporaire derrière l'un des buts."
+    },
+    {
+      "theme": "Stade et supporters",
+      "level": 2,
+      "q": "Quelle tribune du Priestfield Stadium est la tribune principale sur deux niveaux ?",
+      "options": ["Medway Stand", "Rainham End", "Brian Moore Stand", "Gordon Road Stand"],
+      "answer": 0,
+      "fact": "La Medway Stand est la tribune principale sur deux niveaux du Priestfield, avec des loges entre les deux étages."
+    },
+    {
+      "theme": "Légendes",
+      "level": 2,
+      "q": "Qui détient le record de matchs de Gillingham, avec 657 rencontres entre 1974 et 1990 ?",
+      "options": ["Ron Hillyard", "John Simpson", "Brian Yeo", "Andy Hessenthaler"],
+      "answer": 0,
+      "fact": "Le gardien Ron Hillyard a disputé 657 matchs pour Gillingham toutes compétitions confondues entre 1974 et 1990."
+    },
+    {
+      "theme": "Légendes",
+      "level": 2,
+      "q": "Qui est le meilleur buteur de Gillingham en championnat, avec 136 buts ?",
+      "options": ["Brian Yeo", "Ernie Morgan", "Fred Cheesmur", "Carl Asaba"],
+      "answer": 0,
+      "fact": "Brian Yeo a marqué 136 buts en championnat pour Gillingham entre 1963 et 1975."
+    },
+    {
+      "theme": "Records et origines",
+      "level": 2,
+      "q": "Le record d'affluence à domicile de Gillingham, 23 002 spectateurs en 1948, a été établi contre quel club ?",
+      "options": ["Queens Park Rangers", "Sunderland", "Manchester City", "Ipswich Town"],
+      "answer": 0,
+      "fact": "23 002 spectateurs ont assisté au match de FA Cup entre Gillingham et Queens Park Rangers le 10 janvier 1948."
+    },
+    {
+      "theme": "Histoire du club",
+      "level": 2,
+      "q": "Qui était l'entraîneur de Gillingham lors du titre de Fourth Division en 1963-64 ?",
+      "options": ["Freddie Cox", "Tony Pulis", "Peter Taylor", "Martin Allen"],
+      "answer": 0,
+      "fact": "Freddie Cox a mené Gillingham au titre de Fourth Division en 1963-64."
+    },
+    {
+      "theme": "Légendes",
+      "level": 2,
+      "q": "Quel défenseur, devenu plus tard capitaine de Manchester United, a été joueur de l'année de Gillingham en 1979-80 ?",
+      "options": ["Steve Bruce", "Bryan Robson", "Mark Hughes", "Gary Pallister"],
+      "answer": 0,
+      "fact": "Steve Bruce a été élu joueur de la saison de Gillingham en 1979-80 avant une longue carrière à Manchester United."
+    },
+    {
+      "theme": "Histoire du club",
+      "level": 2,
+      "q": "À quelle période Gillingham a-t-il été placé en administration ?",
+      "options": ["Janvier 1995", "Juin 1995", "Décembre 1993", "Janvier 1999"],
+      "answer": 0,
+      "fact": "Gillingham a été placé en administration en janvier 1995, avant son rachat par Paul Scally en juin 1995."
+    },
+    {
+      "theme": "Records et origines",
+      "level": 2,
+      "q": "Quel est le montant record des transferts payés par Gillingham, pour Carl Asaba en 1998 ?",
+      "options": ["250 000 £", "400 000 £", "600 000 £", "1 million £"],
+      "answer": 2,
+      "fact": "Gillingham a payé 600 000 £ à Reading pour Carl Asaba en 1998, un record pour le club."
+    },
+    {
+      "theme": "Ère moderne",
+      "level": 2,
+      "q": "Quel propriétaire a pris une participation majoritaire dans Gillingham en décembre 2022 ?",
+      "options": ["Brad Galinson", "Paul Scally", "Andy Pilley", "Paul Barry"],
+      "answer": 0,
+      "fact": "L'homme d'affaires basé en Floride Brad Galinson a racheté une participation majoritaire dans Gillingham en décembre 2022."
+    },
+    {
+      "theme": "Ère moderne",
+      "level": 2,
+      "q": "En quelle année Gillingham est-il descendu de League One en League Two ?",
+      "options": ["2019", "2020", "2022", "2023"],
+      "answer": 2,
+      "fact": "Gillingham a été relégué de League One en League Two en 2022."
+    },
+    {
+      "theme": "Ère moderne",
+      "level": 3,
+      "q": "À quelle place Gillingham a-t-il terminé la League Two en 2025-26 ?",
+      "options": ["10e", "14e", "17e", "20e"],
+      "answer": 2,
+      "fact": "Gillingham a terminé 17e de League Two en 2025-26 avec 53 points."
+    },
+    {
+      "theme": "Ère moderne",
+      "level": 3,
+      "q": "Quelle était l'affluence moyenne à domicile de Gillingham en League Two lors de la saison 2025-26 ?",
+      "options": ["4 500", "6 083", "8 200", "9 700"],
+      "answer": 1,
+      "fact": "L'affluence moyenne à domicile de Gillingham lors de la saison de League Two 2025-26 était de 6 083 spectateurs."
+    },
+    {
+      "theme": "Records et origines",
+      "level": 3,
+      "q": "Quels deux joueurs de Gillingham partagent le record du club de 31 buts en championnat sur une saison ?",
+      "options": ["Brian Yeo et Ernie Morgan", "Brian Yeo et Fred Cheesmur", "Ernie Morgan et Carl Asaba", "Simeon Jackson et Brian Yeo"],
+      "answer": 0,
+      "fact": "Brian Yeo a marqué 31 buts en championnat en 1973-74, égalant le record d'Ernie Morgan de 1954-55."
+    },
+    {
+      "theme": "Records et origines",
+      "level": 3,
+      "q": "Quel joueur de Gillingham a marqué six buts en un match contre Merthyr Town en avril 1930 ?",
+      "options": ["Fred Cheesmur", "Brian Yeo", "Ernie Morgan", "Andy Hessenthaler"],
+      "answer": 0,
+      "fact": "Fred Cheesmur a marqué six buts pour Gillingham contre Merthyr Town en avril 1930."
+    },
+    {
+      "theme": "Records et origines",
+      "level": 3,
+      "q": "La plus large victoire de Gillingham en Football League, 10-0 en 1987, a été obtenue contre quel club ?",
+      "options": ["Chesterfield", "Southend United", "Gloucester City", "Merthyr Town"],
+      "answer": 0,
+      "fact": "Gillingham a battu Chesterfield 10-0 en 1987, son record de victoire en championnat. La semaine précédente, l'équipe avait battu Southend United 8-1."
+    },
+    {
+      "theme": "Histoire du club",
+      "level": 3,
+      "q": "La victoire record de Gillingham, 12-1 en 1946-47, a été obtenue contre quel club ?",
+      "options": ["Gloucester City", "Sittingbourne", "Merthyr Town", "Tonbridge"],
+      "answer": 0,
+      "fact": "Gillingham a battu Gloucester City 12-1 en Southern League lors de la saison 1946-47."
+    },
+    {
+      "theme": "Histoire du club",
+      "level": 3,
+      "q": "En quelle année New Brompton a-t-il été rebaptisé Gillingham ?",
+      "options": ["1904", "1912", "1920", "1938"],
+      "answer": 1,
+      "fact": "Le club a été rebaptisé Gillingham en 1912, même si les actionnaires ont entériné le changement un an plus tard."
+    },
+    {
+      "theme": "Stade et supporters",
+      "level": 3,
+      "q": "Depuis quelle année le Priestfield Stadium est-il le terrain de Gillingham ?",
+      "options": ["1893", "1900", "1912", "1920"],
+      "answer": 0,
+      "fact": "Gillingham joue au Priestfield Stadium depuis sa création en 1893, sans interruption."
+    },
+    {
+      "theme": "Stade et supporters",
+      "level": 3,
+      "q": "La Brian Moore Stand du Priestfield porte le nom d'une célébrité de quel métier ?",
+      "options": ["Commentateur de football", "Ancien joueur", "Ancien entraîneur", "Ancien arbitre"],
+      "answer": 0,
+      "fact": "La tribune porte le nom du commentateur de football Brian Moore, supporter de Gillingham et ancien dirigeant du club."
+    },
+    {
+      "theme": "Stade et supporters",
+      "level": 3,
+      "q": "Quelle est la seule tribune non couverte du Priestfield Stadium ?",
+      "options": ["Brian Moore Stand", "Rainham End", "Gordon Road Stand", "Medway Stand"],
+      "answer": 0,
+      "fact": "La Brian Moore Stand, tribune temporaire, est la seule tribune non couverte du Priestfield Stadium."
+    },
+    {
+      "theme": "Palmarès",
+      "level": 3,
+      "q": "Combien de titres de Southern League Gillingham a-t-il remportés ?",
+      "options": ["1", "2", "3", "4"],
+      "answer": 1,
+      "fact": "Gillingham a remporté la Southern League en 1946-47 et 1948-49."
+    },
+    {
+      "theme": "Légendes",
+      "level": 3,
+      "q": "Combien de matchs de Football League le gardien John Simpson a-t-il disputés pour Gillingham, record du club ?",
+      "options": ["495", "571", "657", "600"],
+      "answer": 1,
+      "fact": "John Simpson a disputé 571 matchs de Football League pour Gillingham entre 1957 et 1972."
+    },
+    {
+      "theme": "Ère moderne",
+      "level": 3,
+      "q": "En quelle année Gareth Ainsworth est-il devenu entraîneur de Gillingham ?",
+      "options": ["2023", "2024", "2025", "2026"],
+      "answer": 2,
+      "fact": "Gareth Ainsworth a été nommé entraîneur de Gillingham le 25 mars 2025 avec un contrat jusqu'en 2027."
+    },
+    {
+      "theme": "Histoire du club",
+      "level": 3,
+      "q": "Qui était l'entraîneur de Gillingham lors de la victoire en finale des play-offs de League Two 2009 ?",
+      "options": ["Mark Stimson", "Andy Hessenthaler", "Martin Allen", "Peter Taylor"],
+      "answer": 0,
+      "fact": "Mark Stimson a mené Gillingham à la victoire 1-0 contre Shrewsbury Town en finale des play-offs de League Two 2009."
+    },
+    {
+      "theme": "Ère moderne",
+      "level": 3,
+      "q": "En quelle année Brad Galinson est-il devenu président de Gillingham ?",
+      "options": ["2021", "2022", "2023", "2024"],
+      "answer": 2,
+      "fact": "Brad Galinson est devenu président de Gillingham en janvier 2023, après avoir racheté le club en décembre 2022."
+    },
+    {
+      "theme": "Histoire du club",
+      "level": 3,
+      "q": "Quel joueur de Gillingham a inscrit de la tête le but vainqueur à la dernière minute en finale des play-offs de League Two 2009 ?",
+      "options": ["Simeon Jackson", "Carl Asaba", "Brian Yeo", "Josh Wright"],
+      "answer": 0,
+      "fact": "Simeon Jackson a repris de la tête un corner de Josh Wright à la 90e minute pour donner à Gillingham la victoire 1-0 contre Shrewsbury Town."
+    },
+    {
+      "theme": "Histoire du club",
+      "level": 3,
+      "q": "Qui était l'entraîneur de Gillingham lors de la montée de Division Three en 1995-96 ?",
+      "options": ["Tony Pulis", "Peter Taylor", "Freddie Cox", "Andy Hessenthaler"],
+      "answer": 0,
+      "fact": "Tony Pulis a pris les commandes en 1995 et a mené Gillingham à la montée comme vice-champion de Division Three en 1995-96."
+    },
+    {
+      "theme": "Histoire du club",
+      "level": 3,
+      "q": "Quelle saison a été la dernière de Gillingham en deuxième division avant 2026 ?",
+      "options": ["1999-2000", "2002-03", "2004-05", "2008-09"],
+      "answer": 2,
+      "fact": "Gillingham a joué en deuxième division de 2000 à 2005 et a été relégué à la fin de la saison 2004-05."
+    }
+  ]
+}

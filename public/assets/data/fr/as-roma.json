@@ -1,0 +1,694 @@
+{
+  "id": "as-roma",
+  "questions": [
+    {
+      "theme": "Identité du club",
+      "level": 1,
+      "q": "Dans quelle ville se trouve l'AS Roma ?",
+      "options": [
+        "Milan",
+        "Rome",
+        "Naples",
+        "Turin"
+      ],
+      "answer": 1,
+      "fact": "La Roma joue dans la capitale italienne et est surnommée les Giallorossi en raison de ses couleurs jaune et rouge."
+    },
+    {
+      "theme": "Identité du club",
+      "level": 1,
+      "q": "Quelles sont les couleurs traditionnelles de la Roma ?",
+      "options": [
+        "Rouge et noir",
+        "Blanc et bleu ciel",
+        "Jaune et rouge",
+        "Bleu et noir"
+      ],
+      "answer": 2,
+      "fact": "Le maillot jaune et rouge de la Roma vaut au club son surnom, les Giallorossi."
+    },
+    {
+      "theme": "Identité du club",
+      "level": 1,
+      "q": "En quelle année l'AS Roma a-t-elle été fondée ?",
+      "options": [
+        "1899",
+        "1908",
+        "1900",
+        "1927"
+      ],
+      "answer": 3,
+      "fact": "L'AS Roma a été fondée le 7 juin 1927."
+    },
+    {
+      "theme": "Identité du club",
+      "level": 2,
+      "q": "Combien de clubs ont fusionné pour former l'AS Roma en 1927 ?",
+      "options": [
+        "Deux",
+        "Trois",
+        "Quatre",
+        "Cinq"
+      ],
+      "answer": 1,
+      "fact": "La Roma a été fondée par Italo Foschi, qui a réuni Roman, Alba et Fortitudo en un seul club pour la capitale."
+    },
+    {
+      "theme": "Identité du club",
+      "level": 2,
+      "q": "Quel animal figure sur l'écusson de la Roma ?",
+      "options": [
+        "Un lion",
+        "Un aigle",
+        "Un taureau",
+        "Une louve"
+      ],
+      "answer": 3,
+      "fact": "L'écusson montre la louve capitoline allaitant Romulus et Remus, les fondateurs mythiques de Rome."
+    },
+    {
+      "theme": "Identité du club",
+      "level": 3,
+      "q": "Qui a été le premier président de l'AS Roma ?",
+      "options": [
+        "Italo Foschi",
+        "Renato Sacerdoti",
+        "Dino Viola",
+        "Franco Sensi"
+      ],
+      "answer": 0,
+      "fact": "Italo Foschi a fondé la Roma en 1927 et en a été le premier président."
+    },
+    {
+      "theme": "Identité du club",
+      "level": 3,
+      "q": "Lequel de ces clubs ne faisait PAS partie des trois clubs fusionnés pour former l'AS Roma en 1927 ?",
+      "options": [
+        "Lazio",
+        "Roman",
+        "Alba",
+        "Fortitudo"
+      ],
+      "answer": 0,
+      "fact": "La Roma est née de Roman, Alba et Fortitudo ; la Lazio, fondée en 1900, est restée indépendante."
+    },
+    {
+      "theme": "L'Olimpico et le derby",
+      "level": 1,
+      "q": "Comment s'appelle le stade de la Roma ?",
+      "options": [
+        "San Siro",
+        "Stadio Olimpico",
+        "Stadio Artemio Franchi",
+        "Stadio Renato Dall'Ara"
+      ],
+      "answer": 1,
+      "fact": "Le Stadio Olimpico de Rome est partagé par la Roma et la Lazio."
+    },
+    {
+      "theme": "L'Olimpico et le derby",
+      "level": 1,
+      "q": "Quel autre club partage le Stadio Olimpico avec la Roma ?",
+      "options": [
+        "Napoli",
+        "Atalanta",
+        "Fiorentina",
+        "Lazio"
+      ],
+      "answer": 3,
+      "fact": "La Lazio joue aussi au Stadio Olimpico, propriété du Comité olympique italien."
+    },
+    {
+      "theme": "L'Olimpico et le derby",
+      "level": 2,
+      "q": "Comment s'appelle le derby entre la Roma et la Lazio ?",
+      "options": [
+        "Derby della Madonnina",
+        "Derby della Mole",
+        "Derby della Capitale",
+        "Derby d'Italia"
+      ],
+      "answer": 2,
+      "fact": "Roma contre Lazio s'appelle le Derby della Capitale, le derby de la capitale."
+    },
+    {
+      "theme": "L'Olimpico et le derby",
+      "level": 2,
+      "q": "Quel virage du Stadio Olimpico abrite les ultras de la Roma ?",
+      "options": [
+        "Curva Nord",
+        "Curva Fiesole",
+        "Curva Sud",
+        "Tribuna Tevere"
+      ],
+      "answer": 2,
+      "fact": "Les supporters organisés de la Roma occupent la Curva Sud, tandis que les ultras de la Lazio sont dans la Curva Nord."
+    },
+    {
+      "theme": "L'Olimpico et le derby",
+      "level": 2,
+      "q": "Quel grand événement le Stadio Olimpico a-t-il accueilli en 1960 ?",
+      "options": [
+        "La Coupe du monde 1934",
+        "L'Euro 1980",
+        "La Coupe du monde 1990",
+        "Les Jeux olympiques d'été de 1960"
+      ],
+      "answer": 3,
+      "fact": "Le stade, appelé à l'origine Stadio dei Centomila, a accueilli les Jeux olympiques d'été de 1960 et est partagé par la Roma et la Lazio."
+    },
+    {
+      "theme": "L'Olimpico et le derby",
+      "level": 3,
+      "q": "Pourquoi le derby de Rome a-t-il été interrompu en mars 2004 ?",
+      "options": [
+        "Une fausse rumeur selon laquelle un enfant avait été tué devant le stade",
+        "Une panne de projecteurs",
+        "Une invasion du terrain après un but refusé",
+        "De fortes chutes de neige"
+      ],
+      "answer": 0,
+      "fact": "Le derby de l'Olimpico a été arrêté en mars 2004 après la diffusion d'une fausse rumeur selon laquelle un jeune garçon avait été tué par la police devant le stade."
+    },
+    {
+      "theme": "L'Olimpico et le derby",
+      "level": 3,
+      "q": "Le Stadio Olimpico se trouve au pied de quelle colline ?",
+      "options": [
+        "Le Palatin",
+        "L'Aventin",
+        "Le Monte Mario",
+        "Le Quirinal"
+      ],
+      "answer": 2,
+      "fact": "L'Olimpico fait partie du complexe sportif du Foro Italico, au pied du Monte Mario, dans le nord de Rome."
+    },
+    {
+      "theme": "Le premier Scudetto et les débuts",
+      "level": 1,
+      "q": "En quelle année la Roma a-t-elle remporté son premier titre de Serie A ?",
+      "options": [
+        "1983",
+        "2001",
+        "1939",
+        "1942"
+      ],
+      "answer": 3,
+      "fact": "La Roma a remporté son premier Scudetto en 1941-1942, seulement 15 ans après la fondation du club."
+    },
+    {
+      "theme": "Le premier Scudetto et les débuts",
+      "level": 1,
+      "q": "Le premier Scudetto de la Roma, en 1942, date de quelle guerre ?",
+      "options": [
+        "La Première Guerre mondiale",
+        "La Seconde Guerre mondiale",
+        "La guerre de Corée",
+        "La guerre d'Espagne"
+      ],
+      "answer": 1,
+      "fact": "La Roma a remporté le titre de Serie A 1941-1942 alors que l'Italie était en guerre ; le club n'avait été fondé que 15 ans plus tôt."
+    },
+    {
+      "theme": "Le premier Scudetto et les débuts",
+      "level": 2,
+      "q": "Quel attaquant de la Roma, surnommé « Il Fornaretto », est devenu le plus jeune joueur de l'histoire de la Serie A lors de ses débuts en 1937 ?",
+      "options": [
+        "Miguel Pantó",
+        "Enrique Guaita",
+        "Renato Cappellini",
+        "Amedeo Amadei"
+      ],
+      "answer": 3,
+      "fact": "Amedeo Amadei, originaire de Frascati, a débuté en Serie A le 2 mai 1937 à l'âge de 15 ans et neuf mois ; il a marqué 115 buts pour la Roma."
+    },
+    {
+      "theme": "Le premier Scudetto et les débuts",
+      "level": 2,
+      "q": "En quelle année la Roma a-t-elle remporté sa première Coppa Italia ?",
+      "options": [
+        "1964",
+        "1939",
+        "1969",
+        "1980"
+      ],
+      "answer": 0,
+      "fact": "La Roma a remporté la Coppa Italia pour la première fois en 1964 et l'a gagnée neuf fois au total."
+    },
+    {
+      "theme": "Le premier Scudetto et les débuts",
+      "level": 3,
+      "q": "Lors de quelle saison la Roma a-t-elle été reléguée de Serie A pour la seule fois de son histoire ?",
+      "options": [
+        "1949-50",
+        "1951-52",
+        "1957-58",
+        "1963-64"
+      ],
+      "answer": 1,
+      "fact": "La Roma est descendue en 1951-52 et est remontée en Serie A dès la saison suivante."
+    },
+    {
+      "theme": "Le premier Scudetto et les débuts",
+      "level": 3,
+      "q": "Quel attaquant né en Argentine a remporté la Coupe du monde 1934 avec l'Italie en jouant pour la Roma ?",
+      "options": [
+        "Enrique Guaita",
+        "Miguel Pantó",
+        "Amedeo Amadei",
+        "Attilio Ferraris"
+      ],
+      "answer": 0,
+      "fact": "Enrique Guaita, né en Argentine, a joué pour la Roma entre 1933 et 1935 et faisait partie de l'effectif italien vainqueur de la Coupe du monde 1934."
+    },
+    {
+      "theme": "Liedholm, Falcão et 1983",
+      "level": 1,
+      "q": "En quelle année la Roma a-t-elle remporté son deuxième titre de Serie A ?",
+      "options": [
+        "1979",
+        "1983",
+        "1991",
+        "1997"
+      ],
+      "answer": 1,
+      "fact": "La Roma a remporté le titre de Serie A 1982-83, 41 ans après son premier sacre."
+    },
+    {
+      "theme": "Liedholm, Falcão et 1983",
+      "level": 2,
+      "q": "Quel entraîneur suédois a mené la Roma au Scudetto de 1983 ?",
+      "options": [
+        "Nils Liedholm",
+        "Sven-Göran Eriksson",
+        "Helenio Herrera",
+        "Fabio Capello"
+      ],
+      "answer": 0,
+      "fact": "Nils Liedholm a entraîné la Roma en deux périodes et l'a menée au titre de Serie A 1982-83."
+    },
+    {
+      "theme": "Liedholm, Falcão et 1983",
+      "level": 2,
+      "q": "Quel milieu brésilien a rejoint la Roma en 1980 et est devenu le symbole du titre de 1983 ?",
+      "options": [
+        "Sócrates",
+        "Zico",
+        "Paulo Roberto Falcão",
+        "Toninho Cerezo"
+      ],
+      "answer": 2,
+      "fact": "Falcão, surnommé « le huitième roi de Rome », est arrivé d'Internacional en 1980 et a brillé lors du titre de 1982-83."
+    },
+    {
+      "theme": "Liedholm, Falcão et 1983",
+      "level": 2,
+      "q": "Qui était le capitaine de la Roma lors de la saison du Scudetto 1982-83 ?",
+      "options": [
+        "Agostino Di Bartolomei",
+        "Giuseppe Giannini",
+        "Bruno Conti",
+        "Carlo Ancelotti"
+      ],
+      "answer": 0,
+      "fact": "Agostino Di Bartolomei était le capitaine de la Roma en 1983 et a marqué 66 buts pour le club toutes compétitions confondues."
+    },
+    {
+      "theme": "Liedholm, Falcão et 1983",
+      "level": 3,
+      "q": "Combien d'années se sont écoulées entre le premier titre de Serie A de la Roma en 1942 et le deuxième en 1983 ?",
+      "options": [
+        "31",
+        "35",
+        "41",
+        "45"
+      ],
+      "answer": 2,
+      "fact": "Le deuxième Scudetto de la Roma, en 1983, est arrivé 41 ans après le premier, en 1942."
+    },
+    {
+      "theme": "Liedholm, Falcão et 1983",
+      "level": 3,
+      "q": "Quel futur entraîneur de l'AC Milan et du Real Madrid était milieu dans l'effectif de la Roma sacré en 1982-83 ?",
+      "options": [
+        "Fabio Capello",
+        "Luciano Spalletti",
+        "Claudio Ranieri",
+        "Carlo Ancelotti"
+      ],
+      "answer": 3,
+      "fact": "Carlo Ancelotti a remporté le Scudetto 1982-83 comme milieu de la Roma ; il a ensuite mené l'AC Milan et le Real Madrid à plusieurs Ligue des champions."
+    },
+    {
+      "theme": "Capello et le titre de 2001",
+      "level": 1,
+      "q": "En quelle année la Roma a-t-elle remporté son titre de Serie A le plus récent ?",
+      "options": [
+        "1983",
+        "1991",
+        "2001",
+        "2003"
+      ],
+      "answer": 2,
+      "fact": "La Roma a remporté son troisième Scudetto en 2000-01, avec deux points d'avance sur la Juventus."
+    },
+    {
+      "theme": "Capello et le titre de 2001",
+      "level": 2,
+      "q": "Quel entraîneur a mené la Roma au titre de Serie A 2000-01 ?",
+      "options": [
+        "Fabio Capello",
+        "Zdeněk Zeman",
+        "Luciano Spalletti",
+        "Sven-Göran Eriksson"
+      ],
+      "answer": 0,
+      "fact": "Fabio Capello a entraîné la Roma de 1999 à 2004 et a remporté le Scudetto 2000-01 dès sa deuxième saison."
+    },
+    {
+      "theme": "Capello et le titre de 2001",
+      "level": 2,
+      "q": "Quel attaquant argentin a rejoint la Roma en 2000 et marqué des buts décisifs dans la course au titre de 2001 ?",
+      "options": [
+        "Hernán Crespo",
+        "Claudio López",
+        "Gabriel Batistuta",
+        "Julio Cruz"
+      ],
+      "answer": 2,
+      "fact": "Gabriel Batistuta est arrivé de la Fiorentina en 2000 et a inscrit 20 buts en Serie A lors de sa première saison à Rome."
+    },
+    {
+      "theme": "Capello et le titre de 2001",
+      "level": 2,
+      "q": "Lors de la dernière journée de la saison 2000-01, la Roma a battu quel club 3-1 pour gagner le titre ?",
+      "options": [
+        "Juventus",
+        "Lazio",
+        "Parma",
+        "Inter"
+      ],
+      "answer": 2,
+      "fact": "La Roma a battu le Parma 3-1 à l'Olimpico le 17 juin 2001, avec des buts de Totti, Montella et Batistuta."
+    },
+    {
+      "theme": "Capello et le titre de 2001",
+      "level": 3,
+      "q": "Qui a été le meilleur buteur de la Roma en championnat lors de la saison du titre 2000-01 ?",
+      "options": [
+        "Francesco Totti",
+        "Vincenzo Montella",
+        "Gabriel Batistuta",
+        "Cafu"
+      ],
+      "answer": 2,
+      "fact": "Gabriel Batistuta a marqué 20 buts en Serie A en 2000-01 ; Totti et Montella en ont ajouté 13 chacun."
+    },
+    {
+      "theme": "Capello et le titre de 2001",
+      "level": 3,
+      "q": "Quel arrière droit brésilien, champion du monde en 1994 et 2002, a joué pour la Roma de 1997 à 2003 ?",
+      "options": [
+        "Aldair",
+        "Roberto Carlos",
+        "Maicon",
+        "Cafu"
+      ],
+      "answer": 3,
+      "fact": "Cafu a rejoint la Roma en 1997, remporté le Scudetto 2001 puis rejoint l'AC Milan en 2003."
+    },
+    {
+      "theme": "Er Pupone : Totti et les héros locaux",
+      "level": 1,
+      "q": "Quel attaquant de la Roma, né à Rome en 1976, a passé toute sa carrière au club et en est le meilleur buteur ?",
+      "options": [
+        "Francesco Totti",
+        "Daniele De Rossi",
+        "Giuseppe Giannini",
+        "Bruno Conti"
+      ],
+      "answer": 0,
+      "fact": "Francesco Totti a joué pour la Roma de 1992 à 2017 et a marqué 307 buts en 786 matchs, deux records du club."
+    },
+    {
+      "theme": "Er Pupone : Totti et les héros locaux",
+      "level": 1,
+      "q": "Quel surnom les supporters de la Roma donnent-ils à Francesco Totti ?",
+      "options": [
+        "Er Pupone",
+        "Il Fenomeno",
+        "Re Leone",
+        "La Pulga"
+      ],
+      "answer": 0,
+      "fact": "Er Pupone vient du dialecte romain et signifie « le grand bébé », un surnom que Totti porte depuis ses débuts en équipe première."
+    },
+    {
+      "theme": "Er Pupone : Totti et les héros locaux",
+      "level": 2,
+      "q": "Combien de buts Francesco Totti a-t-il marqués pour la Roma toutes compétitions confondues ?",
+      "options": [
+        "250",
+        "283",
+        "307",
+        "325"
+      ],
+      "answer": 2,
+      "fact": "Totti a marqué 307 buts en 786 matchs pour la Roma, deux records du club ; il a aussi inscrit 250 buts en Serie A."
+    },
+    {
+      "theme": "Er Pupone : Totti et les héros locaux",
+      "level": 2,
+      "q": "Quel milieu né à Rome a succédé à Totti comme capitaine de la Roma après la retraite de celui-ci en 2017 ?",
+      "options": [
+        "Alessandro Florenzi",
+        "Giuseppe Giannini",
+        "Lorenzo Pellegrini",
+        "Daniele De Rossi"
+      ],
+      "answer": 3,
+      "fact": "Daniele De Rossi a disputé 616 matchs pour la Roma, juste derrière Totti, et a été capitaine du club de 2017 à 2019."
+    },
+    {
+      "theme": "Er Pupone : Totti et les héros locaux",
+      "level": 3,
+      "q": "En quelle année Francesco Totti a-t-il fait ses débuts en Serie A avec la Roma ?",
+      "options": [
+        "1991",
+        "1993",
+        "1995",
+        "1997"
+      ],
+      "answer": 1,
+      "fact": "Totti a fait ses débuts avec la Roma le 28 mars 1993 contre Brescia, à 16 ans."
+    },
+    {
+      "theme": "Er Pupone : Totti et les héros locaux",
+      "level": 3,
+      "q": "Quel milieu de la Roma a marqué lors de la séance de tirs au but remportée par l'Italie en finale de la Coupe du monde 2006 ?",
+      "options": [
+        "Francesco Totti",
+        "Daniele De Rossi",
+        "Simone Perrotta",
+        "Alberto Aquilani"
+      ],
+      "answer": 1,
+      "fact": "De Rossi, Perrotta et Totti faisaient tous partie de l'effectif italien de la Coupe du monde 2006 ; De Rossi a marqué lors de la séance de tirs au but contre la France."
+    },
+    {
+      "theme": "Er Pupone : Totti et les héros locaux",
+      "level": 3,
+      "q": "Quel meneur de jeu de la Roma, surnommé « Il Principe », a été capitaine du club dans les années 1990 ?",
+      "options": [
+        "Bruno Conti",
+        "Giuseppe Giannini",
+        "Sebino Nela",
+        "Carlo Ancelotti"
+      ],
+      "answer": 1,
+      "fact": "Giuseppe Giannini, « Il Principe », est né à Rome, a joué plus de 400 matchs pour la Roma et a porté le brassard après Di Bartolomei."
+    },
+    {
+      "theme": "Soirées européennes",
+      "level": 1,
+      "q": "En quelle année la Roma a-t-elle remporté la Ligue Europa Conférence ?",
+      "options": [
+        "2018",
+        "2021",
+        "2022",
+        "2023"
+      ],
+      "answer": 2,
+      "fact": "La Roma a battu Feyenoord 1-0 à Tirana en mai 2022 pour remporter le premier titre de Ligue Europa Conférence."
+    },
+    {
+      "theme": "Soirées européennes",
+      "level": 1,
+      "q": "Quel club néerlandais la Roma a-t-elle battu en finale de la Ligue Europa Conférence 2022 ?",
+      "options": [
+        "Ajax",
+        "Feyenoord",
+        "PSV Eindhoven",
+        "AZ Alkmaar"
+      ],
+      "answer": 1,
+      "fact": "Nicolò Zaniolo a marqué le seul but à Tirana, où la Roma a battu Feyenoord 1-0."
+    },
+    {
+      "theme": "Soirées européennes",
+      "level": 2,
+      "q": "Quel entraîneur a mené la Roma au titre de Ligue Europa Conférence 2022 ?",
+      "options": [
+        "Paulo Fonseca",
+        "Claudio Ranieri",
+        "Gian Piero Gasperini",
+        "José Mourinho"
+      ],
+      "answer": 3,
+      "fact": "José Mourinho a entraîné la Roma de 2021 à janvier 2024 et a remporté la Ligue Europa Conférence 2022 dès la première saison du club dans la compétition."
+    },
+    {
+      "theme": "Soirées européennes",
+      "level": 2,
+      "q": "En quelle année la Roma a-t-elle atteint la finale de la Coupe d'Europe pour la première fois ?",
+      "options": [
+        "1983",
+        "1985",
+        "1991",
+        "1984"
+      ],
+      "answer": 3,
+      "fact": "La Roma a atteint la finale de la Coupe d'Europe 1984, jouée dans son propre Stadio Olimpico."
+    },
+    {
+      "theme": "Soirées européennes",
+      "level": 3,
+      "q": "Que s'est-il passé pour la Roma en finale de la Coupe d'Europe 1984 ?",
+      "options": [
+        "Elle a perdu aux tirs au but contre Liverpool à l'Olimpico",
+        "Elle a perdu 1-0 contre Liverpool à Londres",
+        "Elle a battu Liverpool aux tirs au but",
+        "Elle a perdu aux tirs au but contre le Bayern Munich"
+      ],
+      "answer": 0,
+      "fact": "La finale 1984 s'est terminée 1-1 à l'Olimpico ; Liverpool a remporté la séance de tirs au but 4-2."
+    },
+    {
+      "theme": "Soirées européennes",
+      "level": 3,
+      "q": "Lors de la Ligue des champions 2017-18, la Roma a battu Barcelone 3-0 à l'Olimpico. Quel défenseur a marqué le troisième but de la tête ?",
+      "options": [
+        "Daniele De Rossi",
+        "Federico Fazio",
+        "Kostas Manolas",
+        "Aleksandar Kolarov"
+      ],
+      "answer": 2,
+      "fact": "Džeko et De Rossi, sur penalty, avaient marqué avant que Manolas n'inscrive le troisième de la tête ; la Roma s'est qualifiée grâce aux buts à l'extérieur."
+    },
+    {
+      "theme": "Soirées européennes",
+      "level": 3,
+      "q": "En quelle année la Roma a-t-elle remporté la Coupe des villes de foires, son premier trophée européen ?",
+      "options": [
+        "1958",
+        "1961",
+        "1964",
+        "1969"
+      ],
+      "answer": 1,
+      "fact": "La Roma a battu Birmingham City 4-2 au total des deux matchs en finale de la Coupe des villes de foires 1961."
+    },
+    {
+      "theme": "Roma moderne et records",
+      "level": 1,
+      "q": "Quel homme d'affaires américain, propriétaire de Friedkin Group, a racheté la Roma en 2020 ?",
+      "options": [
+        "Stan Kroenke",
+        "Todd Boehly",
+        "John W. Henry",
+        "Dan Friedkin"
+      ],
+      "answer": 3,
+      "fact": "Friedkin Group, dirigé par Dan Friedkin, a racheté la Roma en août 2020."
+    },
+    {
+      "theme": "Roma moderne et records",
+      "level": 1,
+      "q": "Quel club est le principal rival de la Roma dans le Derby della Capitale ?",
+      "options": [
+        "Juventus",
+        "Napoli",
+        "Lazio",
+        "Atalanta"
+      ],
+      "answer": 2,
+      "fact": "La Roma et la Lazio partagent le Stadio Olimpico et disputent le Derby della Capitale, l'une des rivalités les plus passionnées d'Italie."
+    },
+    {
+      "theme": "Roma moderne et records",
+      "level": 2,
+      "q": "Quel ancien capitaine de la Roma est revenu comme entraîneur principal en janvier 2024 après le limogeage de José Mourinho ?",
+      "options": [
+        "Claudio Ranieri",
+        "Daniele De Rossi",
+        "Francesco Totti",
+        "Alberto Aquilani"
+      ],
+      "answer": 1,
+      "fact": "De Rossi a remplacé Mourinho en janvier 2024 et a mené la Roma en demi-finale de la Ligue Europa avant d'être limogé en septembre 2024."
+    },
+    {
+      "theme": "Roma moderne et records",
+      "level": 2,
+      "q": "Quel entraîneur italien expérimenté est sorti de sa retraite en novembre 2024 pour prendre en charge la Roma ?",
+      "options": [
+        "Claudio Ranieri",
+        "Carlo Ancelotti",
+        "Fabio Capello",
+        "Luciano Spalletti"
+      ],
+      "answer": 0,
+      "fact": "Claudio Ranieri, originaire de Rome et supporter de la Roma depuis toujours, avait déjà entraîné le club en 2009-10 ; il a pris sa retraite à la fin de la saison 2024-25."
+    },
+    {
+      "theme": "Roma moderne et records",
+      "level": 2,
+      "q": "Qui a succédé à Claudio Ranieri comme entraîneur de la Roma en juin 2025 ?",
+      "options": [
+        "Maurizio Sarri",
+        "Massimiliano Allegri",
+        "Stefano Pioli",
+        "Gian Piero Gasperini"
+      ],
+      "answer": 3,
+      "fact": "Gasperini est arrivé de l'Atalanta, où il avait remporté la Ligue Europa 2023-24, et a mené la Roma à la troisième place en 2025-26."
+    },
+    {
+      "theme": "Roma moderne et records",
+      "level": 3,
+      "q": "Quel attaquant a rejoint la Roma en 2015 et a marqué 29 buts en Serie A en 2016-17 pour finir meilleur buteur du championnat ?",
+      "options": [
+        "Mohamed Salah",
+        "Edin Džeko",
+        "Stephan El Shaarawy",
+        "Diego Perotti"
+      ],
+      "answer": 1,
+      "fact": "Edin Džeko est arrivé de Manchester City en 2015 et a marqué 29 buts en Serie A en 2016-17 pour remporter le Capocannoniere."
+    },
+    {
+      "theme": "Roma moderne et records",
+      "level": 3,
+      "q": "Qui était l'entraîneur de la Roma lors de sa demi-finale de Ligue des champions 2017-18 ?",
+      "options": [
+        "Luciano Spalletti",
+        "Eusebio Di Francesco",
+        "Rudi Garcia",
+        "Paulo Fonseca"
+      ],
+      "answer": 1,
+      "fact": "Eusebio Di Francesco a entraîné la Roma en 2017-18, année où elle a battu Barcelone 3-0 avant de perdre 7-6 au total contre Liverpool en demi-finale."
+    }
+  ]
+}

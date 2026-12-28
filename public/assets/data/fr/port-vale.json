@@ -1,0 +1,694 @@
+{
+ "id": "port-vale",
+ "questions": [
+  {
+   "theme": "Identité du club",
+   "level": 1,
+   "q": "Quel est le surnom de Port Vale ?",
+   "options": [
+    "The Valiants",
+    "The Cobblers",
+    "The Latics",
+    "The Saddlers"
+   ],
+   "answer": 0,
+   "fact": "Port Vale est connu sous le nom des Valiants, et ses supporters sont appelés la Vale faithful."
+  },
+  {
+   "theme": "Identité du club",
+   "level": 1,
+   "q": "En quelle année Port Vale a-t-il été fondé selon l'histoire officielle du club ?",
+   "options": [
+    "1876",
+    "1889",
+    "1892",
+    "1907"
+   ],
+   "answer": 0,
+   "fact": "L'histoire officielle du club indique que Port Vale a été formé en 1876 après une réunion à Port Vale House, même si certains historiens pensent que le club a débuté en 1879."
+  },
+  {
+   "theme": "Identité du club",
+   "level": 1,
+   "q": "Quelles sont les couleurs traditionnelles de Port Vale ?",
+   "options": [
+    "Noir et blanc",
+    "Grenat et bleu",
+    "Rouge et blanc",
+    "Ambre et noir"
+   ],
+   "answer": 0,
+   "fact": "Port Vale joue traditionnellement en noir et blanc, généralement avec un maillot blanc et un short noir."
+  },
+  {
+   "theme": "Identité du club",
+   "level": 1,
+   "q": "Dans quelle ville Port Vale est-il basé ?",
+   "options": [
+    "Stoke-on-Trent",
+    "Derby",
+    "Crewe",
+    "Wolverhampton"
+   ],
+   "answer": 0,
+   "fact": "Port Vale est basé à Burslem, l'une des villes qui forment la cité de Stoke-on-Trent."
+  },
+  {
+   "theme": "Identité du club",
+   "level": 2,
+   "q": "Quel club est le principal rival local de Port Vale dans le derby des Potteries ?",
+   "options": [
+    "Stoke City",
+    "Crewe Alexandra",
+    "Walsall",
+    "Shrewsbury Town"
+   ],
+   "answer": 0,
+   "fact": "Le plus grand rival de Port Vale est Stoke City, et les matchs entre les deux clubs de Stoke-on-Trent s'appellent le derby des Potteries."
+  },
+  {
+   "theme": "Identité du club",
+   "level": 3,
+   "q": "Quelle maison aurait donné son nom à Port Vale ?",
+   "options": [
+    "Port Vale House",
+    "Vale House",
+    "Burslem Hall",
+    "Hamil House"
+   ],
+   "answer": 0,
+   "fact": "Selon l'histoire officielle du club, le nom vient d'une réunion à Port Vale House en 1876."
+  },
+  {
+   "theme": "Histoire du club",
+   "level": 1,
+   "q": "En quelle année Port Vale a-t-il rejoint la Football League ?",
+   "options": [
+    "1892",
+    "1888",
+    "1907",
+    "1920"
+   ],
+   "answer": 0,
+   "fact": "Burslem Port Vale a été membre fondateur de la Second Division de la Football League en 1892."
+  },
+  {
+   "theme": "Histoire du club",
+   "level": 2,
+   "q": "Quel club local a repris le nom de Port Vale après la liquidation du club d'origine en 1907 ?",
+   "options": [
+    "Cobridge Church",
+    "Burslem Wanderers",
+    "Stoke Rangers",
+    "Hanley Town"
+   ],
+   "answer": 0,
+   "fact": "Après la démission de Burslem Port Vale de la ligue et sa liquidation en 1907, Cobridge Church a repris le nom de Port Vale."
+  },
+  {
+   "theme": "Histoire du club",
+   "level": 2,
+   "q": "Quel titre Port Vale a-t-il remporté en 1929-30 sous Tom Morgan ?",
+   "options": [
+    "Third Division North",
+    "Second Division",
+    "Fourth Division",
+    "Division Three South"
+   ],
+   "answer": 0,
+   "fact": "Port Vale a remporté la Third Division North en 1929-30 sous Tom Morgan et est remonté en Second Division dès la première tentative."
+  },
+  {
+   "theme": "Histoire du club",
+   "level": 2,
+   "q": "Port Vale a terminé 5e de quelle division en 1930-31, son meilleur classement en championnat ?",
+   "options": [
+    "Second Division",
+    "First Division",
+    "Third Division North",
+    "Fourth Division"
+   ],
+   "answer": 0,
+   "fact": "Port Vale a terminé 5e de Second Division en 1930-31, le meilleur classement de son histoire en championnat."
+  },
+  {
+   "theme": "Histoire du club",
+   "level": 3,
+   "q": "Quel trophée Port Vale a-t-il remporté pour avoir battu Sunderland en FA Cup en 1962 ?",
+   "options": [
+    "The Giant-Killers Cup",
+    "The FA Amateur Cup",
+    "The Watney Cup",
+    "The Anglo-Italian Cup"
+   ],
+   "answer": 0,
+   "fact": "Port Vale a remporté la Giant-Killers Cup en 1962 pour avoir battu Sunderland en FA Cup et atteint le cinquième tour."
+  },
+  {
+   "theme": "Histoire du club",
+   "level": 3,
+   "q": "Quel club a battu Port Vale en demi-finale de la FA Cup 1953-54 ?",
+   "options": [
+    "West Bromwich Albion",
+    "Wolverhampton Wanderers",
+    "Blackpool",
+    "Preston North End"
+   ],
+   "answer": 0,
+   "fact": "Port Vale a atteint les demi-finales de la FA Cup en 1953-54 et a perdu contre West Bromwich Albion, qui a ensuite remporté la coupe."
+  },
+  {
+   "theme": "Histoire du club",
+   "level": 3,
+   "q": "Avec combien de buts en championnat Port Vale a-t-il remporté la Fourth Division en 1958-59 ?",
+   "options": [
+    "110",
+    "88",
+    "96",
+    "74"
+   ],
+   "answer": 0,
+   "fact": "Le Port Vale de Norman Low a remporté la Fourth Division en 1958-59 avec un record du club de 110 buts en championnat."
+  },
+  {
+   "theme": "Histoire du club",
+   "level": 2,
+   "q": "Quel vainqueur du Ballon d'or est devenu directeur général de Port Vale en 1965 ?",
+   "options": [
+    "Sir Stanley Matthews",
+    "Sir Tom Finney",
+    "Bobby Charlton",
+    "Denis Law"
+   ],
+   "answer": 0,
+   "fact": "Sir Stanley Matthews, premier lauréat du Ballon d'or, a rejoint Port Vale comme directeur général en 1965."
+  },
+  {
+   "theme": "Histoire du club",
+   "level": 2,
+   "q": "Quel entraîneur a mené Port Vale à la montée de Fourth Division en 1969-70 ?",
+   "options": [
+    "Gordon Lee",
+    "John Rudge",
+    "John McGrath",
+    "Norman Low"
+   ],
+   "answer": 0,
+   "fact": "Gordon Lee a entraîné Port Vale de 1968 à 1974 et a obtenu la montée de Fourth Division en 1969-70."
+  },
+  {
+   "theme": "Histoire du club",
+   "level": 3,
+   "q": "Quel entraîneur a mené Port Vale à la montée de Fourth Division en 1982-83 ?",
+   "options": [
+    "John McGrath",
+    "John Rudge",
+    "Gordon Lee",
+    "Micky Adams"
+   ],
+   "answer": 0,
+   "fact": "John McGrath a entraîné Port Vale de 1979 à 1983 et l'a mené à la montée en 1982-83 avant l'arrivée de John Rudge."
+  },
+  {
+   "theme": "Terrains et Vale Park",
+   "level": 1,
+   "q": "En quelle année Port Vale s'est-il installé à Vale Park ?",
+   "options": [
+    "1950",
+    "1935",
+    "1926",
+    "1965"
+   ],
+   "answer": 0,
+   "fact": "Port Vale s'est installé dans son nouveau stade de Vale Park en 1950, et le terrain est resté son domicile depuis."
+  },
+  {
+   "theme": "Terrains et Vale Park",
+   "level": 2,
+   "q": "Sous quel surnom Vale Park était-il connu lorsqu'il a été projeté dans les années 1940 ?",
+   "options": [
+    "The Wembley of the North",
+    "The Cathedral of Football",
+    "The Theatre of Dreams",
+    "The Fortress"
+   ],
+   "answer": 0,
+   "fact": "Vale Park a été conçu comme le « Wembley of the North » avec une capacité ambitieuse de 80 000 places, même s'il a ouvert autour de 40 000."
+  },
+  {
+   "theme": "Terrains et Vale Park",
+   "level": 2,
+   "q": "Quel club a attiré une affluence record de 49 768 spectateurs à Vale Park en FA Cup le 20 février 1960 ?",
+   "options": [
+    "Aston Villa",
+    "Everton",
+    "Liverpool",
+    "Tottenham Hotspur"
+   ],
+   "answer": 0,
+   "fact": "Un record de 49 768 spectateurs a vu Port Vale perdre 2-1 contre Aston Villa au cinquième tour de la FA Cup à Vale Park le 20 février 1960."
+  },
+  {
+   "theme": "Terrains et Vale Park",
+   "level": 2,
+   "q": "Où Port Vale jouait-il ses matchs à domicile avant de s'installer à Vale Park ?",
+   "options": [
+    "The Old Recreation Ground",
+    "The County Ground",
+    "Somerton Park",
+    "The Victoria Ground"
+   ],
+   "answer": 0,
+   "fact": "Port Vale a joué au Old Recreation Ground à Hanley de 1913 jusqu'à son déménagement à Vale Park en 1950."
+  },
+  {
+   "theme": "Terrains et Vale Park",
+   "level": 1,
+   "q": "Quel parc de Burslem se trouve face à Vale Park ?",
+   "options": [
+    "Burslem Park",
+    "Hanley Park",
+    "Queens Park",
+    "Tunstall Park"
+   ],
+   "answer": 0,
+   "fact": "Vale Park se trouve sur Hamil Road, juste en face de Burslem Park."
+  },
+  {
+   "theme": "Terrains et Vale Park",
+   "level": 3,
+   "q": "Combien a coûté le projet de Vale Park à son ouverture ?",
+   "options": [
+    "50 000 £",
+    "250 000 £",
+    "10 000 £",
+    "1 million £"
+   ],
+   "answer": 0,
+   "fact": "Le projet de Vale Park à 50 000 £ était très ambitieux pour l'époque et a ouvert avec une capacité d'environ 40 000 places, dont seulement 360 assises."
+  },
+  {
+   "theme": "Palmarès et épopées de coupe",
+   "level": 1,
+   "q": "Quel trophée Port Vale a-t-il remporté à Wembley en 1993 ?",
+   "options": [
+    "Football League Trophy",
+    "FA Cup",
+    "League Cup",
+    "FA Trophy"
+   ],
+   "answer": 0,
+   "fact": "Port Vale a remporté le Football League Trophy 1993, alors appelé Autoglass Trophy, en battant Stockport County 2-1 à Wembley."
+  },
+  {
+   "theme": "Palmarès et épopées de coupe",
+   "level": 1,
+   "q": "Combien de fois Port Vale a-t-il remporté l'EFL Trophy ?",
+   "options": [
+    "2",
+    "1",
+    "3",
+    "4"
+   ],
+   "answer": 0,
+   "fact": "Port Vale a remporté l'EFL Trophy deux fois : en 1993 à Wembley et en 2001 au Millennium Stadium de Cardiff."
+  },
+  {
+   "theme": "Palmarès et épopées de coupe",
+   "level": 1,
+   "q": "Quel club Port Vale a-t-il battu 3-0 en finale des play-offs de League Two 2022 à Wembley ?",
+   "options": [
+    "Mansfield Town",
+    "Swindon Town",
+    "Northampton Town",
+    "Bristol Rovers"
+   ],
+   "answer": 0,
+   "fact": "Port Vale a battu Mansfield Town 3-0 à Wembley en mai 2022 pour monter en League One sous Darrell Clarke."
+  },
+  {
+   "theme": "Palmarès et épopées de coupe",
+   "level": 2,
+   "q": "Quel club tenant de la FA Cup Port Vale a-t-il battu 2-1 lors de l'édition 1995-96 ?",
+   "options": [
+    "Everton",
+    "Manchester United",
+    "Blackburn Rovers",
+    "Arsenal"
+   ],
+   "answer": 0,
+   "fact": "Port Vale a éliminé le tenant du titre Everton 2-1 à Vale Park en FA Cup 1995-96, l'une des plus belles victoires en coupe du club."
+  },
+  {
+   "theme": "Palmarès et épopées de coupe",
+   "level": 2,
+   "q": "Quel club a mis fin au parcours de Port Vale en FA Cup 2025-26 en quart de finale ?",
+   "options": [
+    "Chelsea",
+    "Liverpool",
+    "Manchester City",
+    "Arsenal"
+   ],
+   "answer": 0,
+   "fact": "Port Vale a atteint les quarts de finale de la FA Cup en 2025-26 et a été éliminé par Chelsea."
+  },
+  {
+   "theme": "Palmarès et épopées de coupe",
+   "level": 3,
+   "q": "Qui a marqué les buts de Port Vale en finale du Football League Trophy 1993 ?",
+   "options": [
+    "Paul Kerr et Bernie Slaven",
+    "Bernie Slaven et Kevin Francis",
+    "Paul Kerr et Ian Taylor",
+    "Robin van der Laan et Bernie Slaven"
+   ],
+   "answer": 0,
+   "fact": "Paul Kerr a marqué après quatre minutes et Bernie Slaven à la 37e minute lors de la victoire 2-1 de Port Vale contre Stockport County à Wembley en 1993."
+  },
+  {
+   "theme": "Palmarès et épopées de coupe",
+   "level": 3,
+   "q": "Jusqu'à quel stade de la League Cup Port Vale est-il allé pour la première fois en 2023-24 ?",
+   "options": [
+    "Quarts de finale",
+    "Demi-finales",
+    "Quatrième tour",
+    "Finale"
+   ],
+   "answer": 0,
+   "fact": "Port Vale a atteint les quarts de finale de la League Cup pour la première fois de son histoire en 2023-24."
+  },
+  {
+   "theme": "Palmarès et épopées de coupe",
+   "level": 3,
+   "q": "Quel club Port Vale a-t-il battu en finale du Football League Trophy 2001 ?",
+   "options": [
+    "Brentford",
+    "Stockport County",
+    "Cambridge United",
+    "Swindon Town"
+   ],
+   "answer": 0,
+   "fact": "Port Vale a remporté le Football League Trophy 2001, alors appelé LDV Vans Trophy, en battant Brentford 2-1 au Millennium Stadium de Cardiff."
+  },
+  {
+   "theme": "Palmarès et épopées de coupe",
+   "level": 3,
+   "q": "Quel entraîneur a mené Port Vale à la montée de League Two en 2012-13 ?",
+   "options": [
+    "Micky Adams",
+    "Darrell Clarke",
+    "John Rudge",
+    "Darren Moore"
+   ],
+   "answer": 0,
+   "fact": "Micky Adams a mené Port Vale à la troisième place de League Two en 2012-13 et à la montée en League One."
+  },
+  {
+   "theme": "Records et origines",
+   "level": 1,
+   "q": "Quel joueur détient le record de matchs de Port Vale avec 842 ?",
+   "options": [
+    "Roy Sproson",
+    "Phil Sproson",
+    "Wilf Kirkham",
+    "John Rudge"
+   ],
+   "answer": 0,
+   "fact": "Roy Sproson a joué 842 matchs pour Port Vale entre 1950 et 1972, dont un record de 760 en championnat."
+  },
+  {
+   "theme": "Records et origines",
+   "level": 1,
+   "q": "Qui est le meilleur buteur de l'histoire de Port Vale avec 164 buts ?",
+   "options": [
+    "Wilf Kirkham",
+    "Roy Sproson",
+    "Andy Jones",
+    "Bernie Slaven"
+   ],
+   "answer": 0,
+   "fact": "Wilf Kirkham a marqué 164 buts pour Port Vale entre 1923 et 1934, dont 153 en championnat et 11 en FA Cup."
+  },
+  {
+   "theme": "Records et origines",
+   "level": 2,
+   "q": "Combien de buts Wilf Kirkham a-t-il marqués lors de la saison 1926-27, record du club ?",
+   "options": [
+    "41",
+    "33",
+    "28",
+    "52"
+   ],
+   "answer": 0,
+   "fact": "Wilf Kirkham a marqué 41 buts en 1926-27, le plus grand total d'un joueur de Port Vale sur une saison."
+  },
+  {
+   "theme": "Records et origines",
+   "level": 2,
+   "q": "Quel club Port Vale a-t-il battu 9-1 le 24 septembre 1932 pour sa plus large victoire en championnat ?",
+   "options": [
+    "Chesterfield",
+    "Crewe Alexandra",
+    "Walsall",
+    "Stockport County"
+   ],
+   "answer": 0,
+   "fact": "Port Vale a battu Chesterfield 9-1 le 24 septembre 1932, sa plus large victoire en championnat."
+  },
+  {
+   "theme": "Records et origines",
+   "level": 2,
+   "q": "Quel défenseur a joué 500 matchs pour Port Vale et est le neveu du recordman Roy Sproson ?",
+   "options": [
+    "Phil Sproson",
+    "Ian Taylor",
+    "Dean Glover",
+    "Neil Aspin"
+   ],
+   "answer": 0,
+   "fact": "Phil Sproson, neveu de Roy, a joué 500 matchs pour Port Vale toutes compétitions confondues."
+  },
+  {
+   "theme": "Records et origines",
+   "level": 3,
+   "q": "Combien de buts ont été marqués lors du match le plus prolifique de Port Vale, à Tottenham Hotspur en novembre 1931 ?",
+   "options": [
+    "12",
+    "8",
+    "10",
+    "14"
+   ],
+   "answer": 0,
+   "fact": "Port Vale a perdu 9-3 à Tottenham Hotspur le 21 novembre 1931, un record de 12 buts cumulés pour le club."
+  },
+  {
+   "theme": "Records et origines",
+   "level": 3,
+   "q": "Quel entraîneur de Port Vale a remporté pour la première fois un titre de champion avec le club, en 1929-30 ?",
+   "options": [
+    "Tom Morgan",
+    "John McGrath",
+    "Gordon Lee",
+    "Norman Low"
+   ],
+   "answer": 0,
+   "fact": "Tom Morgan a été le premier entraîneur de Port Vale à remporter un titre de champion, en menant le club en tête de la Third Division North en 1929-30."
+  },
+  {
+   "theme": "L'ère Rudge",
+   "level": 1,
+   "q": "En quelle année John Rudge est-il devenu entraîneur de Port Vale ?",
+   "options": [
+    "1983",
+    "1979",
+    "1991",
+    "1999"
+   ],
+   "answer": 0,
+   "fact": "John Rudge est devenu entraîneur de Port Vale en décembre 1983 et est resté jusqu'en janvier 1999, le règne moderne le plus long et le plus réussi du club."
+  },
+  {
+   "theme": "L'ère Rudge",
+   "level": 2,
+   "q": "Port Vale a obtenu trois montées sous John Rudge lors de quelles saisons ?",
+   "options": [
+    "1985-86, 1988-89 et 1993-94",
+    "1985-86, 1991-92 et 1995-96",
+    "1982-83, 1988-89 et 1993-94",
+    "1988-89, 1992-93 et 1996-97"
+   ],
+   "answer": 0,
+   "fact": "John Rudge a mené Port Vale à la montée en 1985-86, 1988-89 et 1993-94, ainsi qu'au Football League Trophy en 1993."
+  },
+  {
+   "theme": "L'ère Rudge",
+   "level": 2,
+   "q": "La montée de Port Vale en 1988-89 a mis fin à combien d'années d'absence de la deuxième division ?",
+   "options": [
+    "32",
+    "12",
+    "20",
+    "45"
+   ],
+   "answer": 0,
+   "fact": "Port Vale est monté en Division Two en 1988-89 après 32 ans d'absence de la deuxième division."
+  },
+  {
+   "theme": "L'ère Rudge",
+   "level": 2,
+   "q": "Quelle place Port Vale a-t-il obtenue en 1996-97, son meilleur classement en championnat depuis la guerre ?",
+   "options": [
+    "8e de First Division",
+    "5e de Second Division",
+    "14e de Premier League",
+    "3e de First Division"
+   ],
+   "answer": 0,
+   "fact": "Port Vale a terminé 8e de First Division en 1996-97, son meilleur classement en championnat depuis la Seconde Guerre mondiale."
+  },
+  {
+   "theme": "L'ère Rudge",
+   "level": 3,
+   "q": "Quel club a battu Port Vale 3-0 en finale des play-offs de Second Division 1993 à Wembley ?",
+   "options": [
+    "West Bromwich Albion",
+    "Bolton Wanderers",
+    "Stoke City",
+    "Stockport County"
+   ],
+   "answer": 0,
+   "fact": "Quelques jours après avoir remporté le Football League Trophy, Port Vale a perdu 3-0 contre West Bromwich Albion en finale des play-offs 1993 à Wembley."
+  },
+  {
+   "theme": "L'ère Rudge",
+   "level": 3,
+   "q": "Combien de matchs de championnat à domicile Port Vale a-t-il perdus à Vale Park lors de la saison de la montée 1985-86 ?",
+   "options": [
+    "1",
+    "3",
+    "5",
+    "0"
+   ],
+   "answer": 0,
+   "fact": "Port Vale n'a perdu qu'une seule fois à Vale Park en championnat en 1985-86, saison où l'équipe de John Rudge est montée de Fourth Division."
+  },
+  {
+   "theme": "L'ère Rudge",
+   "level": 3,
+   "q": "Quel club Port Vale a-t-il battu 4-0 lors de la dernière journée 1997-98 pour se maintenir en First Division ?",
+   "options": [
+    "Huddersfield Town",
+    "Manchester City",
+    "Stoke City",
+    "Portsmouth"
+   ],
+   "answer": 0,
+   "fact": "Port Vale a battu Huddersfield Town 4-0 lors de la dernière journée 1997-98 pour se maintenir aux dépens de Manchester City et Stoke City."
+  },
+  {
+   "theme": "Ère moderne",
+   "level": 1,
+   "q": "Qui était l'entraîneur de Port Vale en décembre 2026 ?",
+   "options": [
+    "Jon Brady",
+    "Darren Moore",
+    "Darrell Clarke",
+    "Andy Crosby"
+   ],
+   "answer": 0,
+   "fact": "Jon Brady était l'entraîneur de l'équipe première de Port Vale en décembre 2026, en lien avec le directeur sportif Micky Moore."
+  },
+  {
+   "theme": "Ère moderne",
+   "level": 1,
+   "q": "Quelle place Port Vale a-t-il obtenue en League One en 2025-26 ?",
+   "options": [
+    "22e, relégué",
+    "19e",
+    "24e, relégué",
+    "16e"
+   ],
+   "answer": 0,
+   "fact": "Port Vale a terminé 22e de League One en 2025-26 avec 42 points et a été relégué en League Two."
+  },
+  {
+   "theme": "Ère moderne",
+   "level": 2,
+   "q": "À quelle place Port Vale a-t-il terminé la League Two en 2024-25 pour obtenir la montée ?",
+   "options": [
+    "2e",
+    "3e",
+    "4e",
+    "1er"
+   ],
+   "answer": 0,
+   "fact": "Port Vale a terminé deuxième de League Two en 2024-25 avec 80 points et est monté en League One."
+  },
+  {
+   "theme": "Ère moderne",
+   "level": 2,
+   "q": "Quelle était la position de Port Vale en championnat après 20 matchs de la saison 2026-27 ?",
+   "options": [
+    "6e",
+    "12e",
+    "19e",
+    "22e"
+   ],
+   "answer": 0,
+   "fact": "Port Vale était 6e de League Two après 20 matchs en 2026-27 avec 31 points, dans la zone des play-offs."
+  },
+  {
+   "theme": "Ère moderne",
+   "level": 2,
+   "q": "Quel club Port Vale a-t-il battu 3-1 à Vale Park le 19 décembre 2026 lors du 2 000e match du stade ?",
+   "options": [
+    "Rotherham United",
+    "Swindon Town",
+    "Newport County",
+    "Crawley Town"
+   ],
+   "answer": 0,
+   "fact": "Port Vale a marqué le 2 000e match à Vale Park par une victoire 3-1 contre Rotherham United le 19 décembre 2026."
+  },
+  {
+   "theme": "Ère moderne",
+   "level": 3,
+   "q": "En quel mois de 2002 Port Vale a-t-il été placé en redressement judiciaire avec des dettes d'environ 1,5 million de livres ?",
+   "options": [
+    "Décembre 2002",
+    "Mars 2002",
+    "Juillet 2002",
+    "Octobre 2002"
+   ],
+   "answer": 0,
+   "fact": "Port Vale a été placé en redressement judiciaire en décembre 2002 avec des dettes d'environ 1,5 million de livres et en est sorti en 2003-04 grâce au consortium Valiant 2001."
+  },
+  {
+   "theme": "Ère moderne",
+   "level": 3,
+   "q": "Quel club Port Vale a-t-il battu 2-0 le 26 avril 2025 pour valider la montée de League Two ?",
+   "options": [
+    "AFC Wimbledon",
+    "Bradford City",
+    "Notts County",
+    "Doncaster Rovers"
+   ],
+   "answer": 0,
+   "fact": "Port Vale a gagné 2-0 à l'AFC Wimbledon le 26 avril 2025 pour confirmer son retour en League One dès la première tentative."
+  },
+  {
+   "theme": "Ère moderne",
+   "level": 3,
+   "q": "Combien de points Port Vale a-t-il pris en League One en 2025-26 ?",
+   "options": [
+    "42",
+    "36",
+    "48",
+    "52"
+   ],
+   "answer": 0,
+   "fact": "Port Vale a gagné 10 matchs, fait 12 nuls et perdu 24 rencontres de League One en 2025-26 pour 42 points, terminant 22e et descendant."
+  }
+ ]
+}

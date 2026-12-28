@@ -5,22 +5,22 @@
 (function () {
   "use strict";
 
-  const LANG = document.documentElement.lang === "es" ? "es" : document.documentElement.lang === "pt" ? "pt" : "en";
+  const LANG = document.documentElement.lang === "es" ? "es" : document.documentElement.lang === "pt" ? "pt" : document.documentElement.lang === "fr" ? "fr" : "en";
   const API_BASE = String(window.TL_API_BASE || "").replace(/\/$/, "");
-  const L = (en, es, pt) => (LANG === "es" ? es : LANG === "pt" ? pt : en);
+  const L = (en, es, pt, fr) => (LANG === "es" ? es : LANG === "pt" ? pt : LANG === "fr" ? fr : en);
 
   const $ = (selector, root = document) => root.querySelector(selector);
   const $$ = (selector, root = document) => Array.from(root.querySelectorAll(selector));
   const TIMER_CIRC = 2 * Math.PI * 20;
   const PLAYER_COLORS = ["#f2c14e", "#69c5f2", "#ff7a82", "#9be38f"];
-  const GOOD_TITLES = LANG === "es" ? ["¡A la escuadra!", "¡Definición de crack!", "¡Qué golazo!", "¡Al fondo de la red!", "¡Gol!", "¡Golazo del siglo!"] : LANG === "pt" ? ["Canto superior!", "Finalização de craque!", "Que pontapé!", "No fundo da rede!", "Golo!", "Golaço do século!"] : ["Top corner!", "Clinical finish!", "What a strike!", "Back of the net!", "Goal!", "Worldie!"];
-  const BAD_TITLES = LANG === "es" ? ["Al palo", "¡Parado!", "Por poco", "Fuera de juego", "Por encima del larguero"] : LANG === "pt" ? ["À trave", "Defendido!", "Por pouco", "Fora de jogo", "Por cima da barra"] : ["Off the woodwork", "Saved!", "Just wide", "Flag up", "Over the bar"];
-  const DIFFICULTY = LANG === "es" ? ["Fácil", "Media", "Difícil"] : LANG === "pt" ? ["Fácil", "Média", "Difícil"] : ["Easy", "Medium", "Hard"];
+  const GOOD_TITLES = LANG === "es" ? ["¡A la escuadra!", "¡Definición de crack!", "¡Qué golazo!", "¡Al fondo de la red!", "¡Gol!", "¡Golazo del siglo!"] : LANG === "pt" ? ["Canto superior!", "Finalização de craque!", "Que pontapé!", "No fundo da rede!", "Golo!", "Golaço do século!"] : LANG === "fr" ? ["En pleine lucarne !", "Finition de tueur !", "Quelle frappe !", "Au fond des filets !", "But !", "But de légende !"] : ["Top corner!", "Clinical finish!", "What a strike!", "Back of the net!", "Goal!", "Worldie!"];
+  const BAD_TITLES = LANG === "es" ? ["Al palo", "¡Parado!", "Por poco", "Fuera de juego", "Por encima del larguero"] : LANG === "pt" ? ["À trave", "Defendido!", "Por pouco", "Fora de jogo", "Por cima da barra"] : LANG === "fr" ? ["Sur le poteau", "Arrêté !", "Juste à côté", "Hors-jeu", "Au-dessus de la barre"] : ["Off the woodwork", "Saved!", "Just wide", "Flag up", "Over the bar"];
+  const DIFFICULTY = LANG === "es" ? ["Fácil", "Media", "Difícil"] : LANG === "pt" ? ["Fácil", "Média", "Difícil"] : LANG === "fr" ? ["Facile", "Moyenne", "Difficile"] : ["Easy", "Medium", "Hard"];
   const FORMULA_NAMES = {
-    warmup: L("Warm-up", "Calentamiento", "Aquecimento"),
-    starter: L("Starter", "Inicio", "Arranque"),
-    legend: L("Legend", "Leyenda", "Lenda"),
-    marathon: L("Marathon", "Maratón", "Maratona"),
+    warmup: L("Warm-up", "Calentamiento", "Aquecimento", "Échauffement"),
+    starter: L("Starter", "Inicio", "Arranque", "Départ"),
+    legend: L("Legend", "Leyenda", "Lenda", "Légende"),
+    marathon: L("Marathon", "Maratón", "Maratona", "Marathon"),
   };
   const SERVER_ERROR_ES = {
     "Bad answer.": "Respuesta no válida.",
@@ -70,6 +70,30 @@
     "You are no longer in this room.": "Já não estás nesta sala.",
     "You need at least 2 players to start.": "São precisos pelo menos 2 jogadores para começar.",
   };
+  const SERVER_ERROR_FR = {
+    "Bad answer.": "Réponse invalide.",
+    "Enter a nickname.": "Entre un pseudo.",
+    "Finish the game first.": "Termine d'abord la partie.",
+    "Method not allowed.": "Méthode non autorisée.",
+    "No question is open right now.": "Aucune question n'est ouverte pour le moment.",
+    "Only the host can close the room.": "Seul l'hôte peut fermer la salle.",
+    "Only the host can skip the reveal.": "Seul l'hôte peut passer la révélation.",
+    "Only the host can start a rematch.": "Seul l'hôte peut lancer une revanche.",
+    "Only the host can start the game.": "Seul l'hôte peut lancer la partie.",
+    "Quiz questions could not be loaded.": "Les questions n'ont pas pu être chargées.",
+    "Room not found.": "Salle introuvable.",
+    "Room not found. Check the code and try again.": "Salle introuvable. Vérifie le code et réessaie.",
+    "That nickname is already taken in this room. Pick another one.": "Ce pseudo est déjà pris dans cette salle. Choisis-en un autre.",
+    "The game has already started.": "La partie a déjà commencé.",
+    "The room server hit an unexpected error. Try again.": "Le serveur des salles a rencontré une erreur inattendue. Réessaie.",
+    "This room belongs to another quiz.": "Cette salle appartient à un autre quiz.",
+    "This room has already started. Wait for a rematch or create a new room.": "Cette salle a déjà commencé. Attends une revanche ou crée une nouvelle salle.",
+    "This room is full (4 players maximum).": "Cette salle est complète (4 joueurs maximum).",
+    "Unknown quiz.": "Quiz inconnu.",
+    "Unknown room action.": "Action de salle inconnue.",
+    "You are no longer in this room.": "Tu n'es plus dans cette salle.",
+    "You need at least 2 players to start.": "Il faut au moins 2 joueurs pour commencer.",
+  };
   const REDUCED_MOTION = !!(window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches);
 
   const escapeHtml = (value) =>
@@ -79,7 +103,7 @@
       .replaceAll(">", "&gt;")
       .replaceAll('"', "&quot;")
       .replaceAll("'", "&#39;");
-  const NUMBER_FORMAT = LANG === "es" ? new Intl.NumberFormat("es-ES") : LANG === "pt" ? new Intl.NumberFormat("pt-PT") : null;
+  const NUMBER_FORMAT = LANG === "es" ? new Intl.NumberFormat("es-ES") : LANG === "pt" ? new Intl.NumberFormat("pt-PT") : LANG === "fr" ? new Intl.NumberFormat("fr-FR") : null;
   const formatNumber = (value) =>
     NUMBER_FORMAT
       ? NUMBER_FORMAT.format(Math.round(Number(value) || 0))
@@ -92,13 +116,14 @@
     if (!message) return fallback;
     if (LANG === "es") return SERVER_ERROR_ES[message] || message;
     if (LANG === "pt") return SERVER_ERROR_PT[message] || message;
+    if (LANG === "fr") return SERVER_ERROR_FR[message] || message;
     return message;
   };
 
   let refs = null;
   let slug = "";
   let badge = "Three Lions";
-  let scribble = L("Form is temporary. Class is permanent.", "La forma es temporal; la clase es permanente.", "A forma é temporária; a classe é permanente.");
+  let scribble = L("Form is temporary. Class is permanent.", "La forma es temporal; la clase es permanente.", "A forma é temporária; a classe é permanente.", "La forme est temporaire. La classe est permanente.");
   let currentScreen = "home";
   let lastShareText = "";
   let timerId = null;
@@ -255,7 +280,7 @@
       }
       return { ok: response.ok && data && data.ok, status: response.status, data: data || {} };
     } catch (error) {
-      return { ok: false, status: 0, data: { error: L("Connection lost. Check your network and try again.", "Se perdió la conexión. Comprueba tu red e inténtalo de nuevo.", "Ligação perdida. Verifica a tua rede e tenta novamente.") } };
+      return { ok: false, status: 0, data: { error: L("Connection lost. Check your network and try again.", "Se perdió la conexión. Comprueba tu red e inténtalo de nuevo.", "Ligação perdida. Verifica a tua rede e tenta novamente.", "Connexion perdue. Vérifie ton réseau et réessaie.") } };
     }
   }
 
@@ -395,7 +420,7 @@
         data = null;
       }
       if (response.status === 404 || response.status === 403) {
-        endSession(serverError(data, L("This room is no longer available.", "Esta sala ya no está disponible.", "Esta sala já não está disponível.")));
+        endSession(serverError(data, L("This room is no longer available.", "Esta sala ya no está disponible.", "Esta sala já não está disponível.", "Cette salle n'est plus disponible.")));
         return;
       }
       if (!response.ok || !data || !data.ok || !data.view) {
@@ -436,7 +461,7 @@
       refs.timerNum.textContent = String(seconds);
       refs.timerCircle.style.strokeDashoffset = (TIMER_CIRC * (1 - Math.max(0, Math.min(1, left / total)))).toFixed(2);
       refs.timer.classList.toggle("is-urgent", left <= 5000 && left > 0 && !view.answered);
-      refs.timer.setAttribute("aria-label", L(`${seconds} seconds left`, `Quedan ${seconds} s`, `${seconds} s restantes`));
+      refs.timer.setAttribute("aria-label", L(`${seconds} seconds left`, `Quedan ${seconds} s`, `${seconds} s restantes`, `${seconds} s restantes`));
       if (left <= 0) {
         $$(".answer", refs.answers).forEach((button) => {
           button.disabled = true;
@@ -481,11 +506,11 @@
     const host = view.you.isHost;
     const enteredLobby = currentScreen !== "lobby";
     if (enteredLobby) showScreen("lobby");
-    refs.lobbyKicker.textContent = L("Online room", "Sala online", "Sala online");
-    refs.lobbyTitle.innerHTML = host ? L("Your room is <span>ready</span>", "Tu sala está <span>lista</span>", "A tua sala está <span>pronta</span>") : L("You're <span>in</span>", "Estás <span>dentro</span>", "Estás <span>dentro</span>");
+    refs.lobbyKicker.textContent = L("Online room", "Sala online", "Sala online", "Salle en ligne");
+    refs.lobbyTitle.innerHTML = host ? L("Your room is <span>ready</span>", "Tu sala está <span>lista</span>", "A tua sala está <span>pronta</span>", `Ta salle est <span>prête</span>`) : L("You're <span>in</span>", "Estás <span>dentro</span>", "Estás <span>dentro</span>", `Tu es <span>dans la salle</span>`);
     refs.lobbyText.textContent = host
-      ? L("Share the code with your friends. The game starts when you want, with 2 to 4 players.", "Comparte el código con tus amigos. La partida empieza cuando quieras, con 2 a 4 jugadores.", "Partilha o código com os teus amigos. O jogo começa quando quiseres, com 2 a 4 jogadores.")
-      : L("Waiting for the host to start the game. Stay on this page.", "Esperando a que el anfitrión empiece la partida. No cierres esta página.", "À espera que o anfitrião comece o jogo. Não feches esta página.");
+      ? L("Share the code with your friends. The game starts when you want, with 2 to 4 players.", "Comparte el código con tus amigos. La partida empieza cuando quieras, con 2 a 4 jugadores.", "Partilha o código com os teus amigos. O jogo começa quando quiseres, com 2 a 4 jogadores.", "Partage le code avec tes amis. La partie commence quand tu veux, de 2 à 4 joueurs.")
+      : L("Waiting for the host to start the game. Stay on this page.", "Esperando a que el anfitrión empiece la partida. No cierres esta página.", "À espera que o anfitrião comece o jogo. Não feches esta página.", "En attente du lancement de la partie par l'hôte. Reste sur cette page.");
     refs.lobbyRoom.hidden = false;
     refs.lobbyCode.textContent = view.code;
     refs.lobbyTokens.innerHTML = view.players
@@ -497,14 +522,14 @@
     refs.lobbyStatus.hidden = false;
     refs.lobbyStatus.textContent = host
       ? view.players.length >= 2
-        ? L("Everyone in? Start when you are ready.", "¿Ya estáis todos? Empieza cuando quieras.", "Já estão todos? Começa quando quiseres.")
-        : L("Waiting for at least one more player…", "Esperando al menos a un jugador más…", "À espera de pelo menos mais um jogador…")
-      : L("Waiting for the host to start the game…", "Esperando a que el anfitrión empiece la partida…", "À espera que o anfitrião comece o jogo…");
+        ? L("Everyone in? Start when you are ready.", "¿Ya estáis todos? Empieza cuando quieras.", "Já estão todos? Começa quando quiseres.", "Tout le monde est là ? Lance la partie quand tu veux.")
+        : L("Waiting for at least one more player…", "Esperando al menos a un jugador más…", "À espera de pelo menos mais um jogador…", "En attente d'au moins un autre joueur…")
+      : L("Waiting for the host to start the game…", "Esperando a que el anfitrión empiece la partida…", "À espera que o anfitrião comece o jogo…", "En attente du lancement de la partie par l'hôte…");
     refs.lobbyReady.hidden = true;
     refs.lobbyStart.hidden = !host;
     refs.lobbyStart.disabled = !view.canStart;
-    refs.lobbyStart.innerHTML = L(`Start the game <span class="btn__arrow" aria-hidden="true">→</span>`, `Empezar la partida <span class="btn__arrow" aria-hidden="true">→</span>`, `Começar o jogo <span class="btn__arrow" aria-hidden="true">→</span>`);
-    refs.lobbyQuit.textContent = L("Leave room", "Salir de la sala", "Sair da sala");
+    refs.lobbyStart.innerHTML = L(`Start the game <span class="btn__arrow" aria-hidden="true">→</span>`, `Empezar la partida <span class="btn__arrow" aria-hidden="true">→</span>`, `Começar o jogo <span class="btn__arrow" aria-hidden="true">→</span>`, `Lancer la partie <span class="btn__arrow" aria-hidden="true">→</span>`);
+    refs.lobbyQuit.textContent = L("Leave room", "Salir de la sala", "Sair da sala", "Quitter la salle");
     refs.lobbyQuit.hidden = false;
     if (enteredLobby) refs.lobbyTitle.focus({ preventScroll: true });
   }
@@ -517,12 +542,12 @@
     refs.qTheme.textContent = view.theme;
     refs.qDiff.textContent = `${"★".repeat(view.level)} ${DIFFICULTY[view.level - 1]}`;
     refs.qTurn.hidden = true;
-    refs.qCounter.textContent = L(`Question ${view.index + 1} / ${view.totalQuestions}`, `Pregunta ${view.index + 1} / ${view.totalQuestions}`, `Pergunta ${view.index + 1} / ${view.totalQuestions}`);
+    refs.qCounter.textContent = L(`Question ${view.index + 1} / ${view.totalQuestions}`, `Pregunta ${view.index + 1} / ${view.totalQuestions}`, `Pergunta ${view.index + 1} / ${view.totalQuestions}`, `Question ${view.index + 1} / ${view.totalQuestions}`);
     refs.qQuestion.textContent = view.q;
     refs.answers.innerHTML = view.options
       .map(
         (option, index) =>
-          `<button class="answer" type="button" data-index="${index}" aria-label="${L("Answer", "Respuesta", "Resposta")} ${"ABCD"[index]}: ${escapeHtml(option)}"><span class="answer__key" aria-hidden="true">${"ABCD"[index]}</span><span class="answer__text">${escapeHtml(option)}</span></button>`,
+          `<button class="answer" type="button" data-index="${index}" aria-label="${L("Answer", "Respuesta", "Resposta", "Réponse")} ${"ABCD"[index]}: ${escapeHtml(option)}"><span class="answer__key" aria-hidden="true">${"ABCD"[index]}</span><span class="answer__text">${escapeHtml(option)}</span></button>`,
       )
       .join("");
     refs.answers.classList.remove("is-locked");
@@ -553,8 +578,8 @@
     refs.feedback.hidden = false;
     refs.feedback.className = `feedback${timedOut ? " is-timeout" : " is-waiting"}`;
     refs.feedbackIcon.textContent = timedOut ? "!" : "⏳";
-    refs.feedbackTitle.textContent = timedOut ? L("Time's up!", "¡Se acabó el tiempo!", "Tempo esgotado!") : L("Answer locked", "Respuesta enviada", "Resposta enviada");
-    refs.feedbackSub.textContent = L("Waiting for the other players…", "Esperando a los demás jugadores…", "À espera dos outros jogadores…");
+    refs.feedbackTitle.textContent = timedOut ? L("Time's up!", "¡Se acabó el tiempo!", "Tempo esgotado!", "Temps écoulé !") : L("Answer locked", "Respuesta enviada", "Resposta enviada", "Réponse envoyée");
+    refs.feedbackSub.textContent = L("Waiting for the other players…", "Esperando a los demás jugadores…", "À espera dos outros jogadores…", "En attente des autres joueurs…");
     refs.feedbackPts.textContent = "";
     refs.feedbackExp.hidden = true;
     refs.feedbackExp.textContent = "";
@@ -567,12 +592,12 @@
     const remaining = Math.max(0, Math.ceil((view.nextAt - serverNow()) / 1000));
     if (view.canNext) {
       refs.nextBtn.disabled = session.nextPending;
-      refs.nextLabel.textContent = isLast ? L("See the final standings", "Ver la clasificación final", "Ver a classificação final") : L("Next question", "Siguiente pregunta", "Pergunta seguinte");
+      refs.nextLabel.textContent = isLast ? L("See the final standings", "Ver la clasificación final", "Ver a classificação final", "Voir le classement final") : L("Next question", "Siguiente pregunta", "Pergunta seguinte", "Question suivante");
     } else {
       refs.nextBtn.disabled = true;
       refs.nextLabel.textContent = isLast
-        ? L(`Standings in ${remaining}s`, `Clasificación en ${remaining} s`, `Classificação em ${remaining} s`)
-        : L(`Next question in ${remaining}s`, `Siguiente pregunta en ${remaining} s`, `Pergunta seguinte em ${remaining} s`);
+        ? L(`Standings in ${remaining}s`, `Clasificación en ${remaining} s`, `Classificação em ${remaining} s`, `Classement dans ${remaining} s`)
+        : L(`Next question in ${remaining}s`, `Siguiente pregunta en ${remaining} s`, `Pergunta seguinte em ${remaining} s`, `Question suivante dans ${remaining} s`);
     }
   }
 
@@ -608,12 +633,12 @@
     refs.feedback.hidden = false;
     refs.feedback.className = `feedback${mine.timedOut ? " is-timeout" : mine.correct ? "" : " is-wrong"}`;
     refs.feedbackIcon.textContent = mine.correct ? "✓" : mine.timedOut ? "!" : "✕";
-    refs.feedbackTitle.textContent = mine.correct ? pick(GOOD_TITLES) : mine.timedOut ? L("Time's up!", "¡Se acabó el tiempo!", "Tempo esgotado!") : pick(BAD_TITLES);
+    refs.feedbackTitle.textContent = mine.correct ? pick(GOOD_TITLES) : mine.timedOut ? L("Time's up!", "¡Se acabó el tiempo!", "Tempo esgotado!", "Temps écoulé !") : pick(BAD_TITLES);
     refs.feedbackSub.textContent = mine.correct
-      ? L(`Correct — ${view.answer}.`, `¡Correcto! — ${view.answer}.`, `Correto! — ${view.answer}.`)
+      ? L(`Correct — ${view.answer}.`, `¡Correcto! — ${view.answer}.`, `Correto! — ${view.answer}.`, `Bonne réponse : ${view.answer}.`)
       : mine.timedOut
-        ? L(`The whistle went. The answer was ${view.answer}.`, `Sonó el silbato. La respuesta era ${view.answer}.`, `Soou o apito. A resposta era ${view.answer}.`)
-        : L(`Not quite. The answer was ${view.answer}.`, `Casi. La respuesta era ${view.answer}.`, `Quase. A resposta era ${view.answer}.`);
+        ? L(`The whistle went. The answer was ${view.answer}.`, `Sonó el silbato. La respuesta era ${view.answer}.`, `Soou o apito. A resposta era ${view.answer}.`, `Le coup de sifflet a retenti. La réponse était ${view.answer}.`)
+        : L(`Not quite. The answer was ${view.answer}.`, `Casi. La respuesta era ${view.answer}.`, `Quase. A resposta era ${view.answer}.`, `Pas tout à fait. La réponse était ${view.answer}.`);
     refs.feedbackPts.textContent = mine.correct ? `+${formatNumber(mine.points)}` : "+0";
     refs.feedbackExp.hidden = false;
     refs.feedbackExp.textContent = view.explanation;
@@ -625,10 +650,10 @@
     refs.progressFill.style.width = `${Math.round(((view.index + 1) / view.totalQuestions) * 100)}%`;
     setLive(
       mine.correct
-        ? L(`Correct. ${formatNumber(mine.points)} points.`, `Correcto. ${formatNumber(mine.points)} puntos.`, `Correto. ${formatNumber(mine.points)} pontos.`)
+        ? L(`Correct. ${formatNumber(mine.points)} points.`, `Correcto. ${formatNumber(mine.points)} puntos.`, `Correto. ${formatNumber(mine.points)} pontos.`, `Exact. ${formatNumber(mine.points)} points.`)
         : mine.timedOut
-          ? L(`Time is up. The answer was ${view.answer}.`, `Se acabó el tiempo. La respuesta era ${view.answer}.`, `Tempo esgotado. A resposta era ${view.answer}.`)
-          : L(`Not correct. The answer was ${view.answer}.`, `No es correcto. La respuesta era ${view.answer}.`, `Não está certo. A resposta era ${view.answer}.`),
+          ? L(`Time is up. The answer was ${view.answer}.`, `Se acabó el tiempo. La respuesta era ${view.answer}.`, `Tempo esgotado. A resposta era ${view.answer}.`, `Temps écoulé. La réponse était ${view.answer}.`)
+          : L(`Not correct. The answer was ${view.answer}.`, `No es correcto. La respuesta era ${view.answer}.`, `Não está certo. A resposta era ${view.answer}.`, `Ce n\'est pas la bonne réponse. La réponse était ${view.answer}.`),
     );
   }
 
@@ -639,7 +664,7 @@
         const question = entry.question;
         const correctText = question.options[question.correctIndex];
         const selectedText =
-          entry.selectedIndex === -1 ? L("No answer (time ran out)", "Sin respuesta (se acabó el tiempo)", "Sem resposta (o tempo acabou)") : question.options[entry.selectedIndex];
+          entry.selectedIndex === -1 ? L("No answer (time ran out)", "Sin respuesta (se acabó el tiempo)", "Sem resposta (o tempo acabou)", "Pas de réponse (temps écoulé)") : question.options[entry.selectedIndex];
         return `<details class="review__item">
             <summary>
               <span class="review__num ${entry.correct ? "is-correct" : "is-wrong"}" aria-hidden="true">${pad2(index + 1)}</span>
@@ -648,9 +673,9 @@
               <span class="review__chev" aria-hidden="true">⌄</span>
             </summary>
             <div class="review__body">
-              <p><span class="review__label">${L("Answer given", "Respuesta dada", "Resposta dada")}</span><strong>${escapeHtml(selectedText)}</strong></p>
-              <p><span class="review__label">${L("Correct answer", "Respuesta correcta", "Resposta certa")}</span><strong>${escapeHtml(correctText)}</strong></p>
-              <p class="review__fact"><span class="review__label">${L("The fact", "El dato", "O facto")}</span>${escapeHtml(question.fact)}</p>
+              <p><span class="review__label">${L("Answer given", "Respuesta dada", "Resposta dada", "Réponse donnée")}</span><strong>${escapeHtml(selectedText)}</strong></p>
+              <p><span class="review__label">${L("Correct answer", "Respuesta correcta", "Resposta certa", "Bonne réponse")}</span><strong>${escapeHtml(correctText)}</strong></p>
+              <p class="review__fact"><span class="review__label">${L("The fact", "El dato", "O facto", "L'info")}</span>${escapeHtml(question.fact)}</p>
             </div>
           </details>`;
       })
@@ -658,10 +683,10 @@
     return `<section class="result__review" aria-labelledby="review-title">
         <div class="review__head">
           <div>
-            <p class="kicker">${L("Answer sheet", "Hoja de respuestas", "Folha de respostas")}</p>
-            <h2 class="review__title" id="review-title">${L("The full answer sheet", "Hoja de respuestas completa", "Folha de respostas completa")}</h2>
+            <p class="kicker">${L("Answer sheet", "Hoja de respuestas", "Folha de respostas", "Feuille de réponses")}</p>
+            <h2 class="review__title" id="review-title">${L("The full answer sheet", "Hoja de respuestas completa", "Folha de respostas completa", "La feuille de réponses complète")}</h2>
           </div>
-          <p class="review__hint">${L("Tap a question to see the answer and the fact behind it.", "Toca una pregunta para ver la respuesta y el dato que hay detrás.", "Toca numa pergunta para ver a resposta e o facto por trás dela.")}</p>
+          <p class="review__hint">${L("Tap a question to see the answer and the fact behind it.", "Toca una pregunta para ver la respuesta y el dato que hay detrás.", "Toca numa pergunta para ver a resposta e o facto por trás dela.", "Appuie sur une question pour voir la réponse et l'info derrière.")}</p>
         </div>
         <div class="review__list">${items}</div>
       </section>`;
@@ -678,8 +703,9 @@
         .join("\n")}\n¿Te animas? ${quizUrl}`,
       `⚽ Quiz ${badge} — ${formulaLabel(view)} Online\n${sorted
         .map((player, index) => `${index + 1}. ${player.name} — ${formatNumber(player.score)} pts`)
-        .join("\n")}\nAchas que consegues? ${quizUrl}`,
-    );
+        .join("\n")}\nAchas que consegues? ${quizUrl}`, `⚽ Quiz ${badge} — ${formulaLabel(view)} En ligne\n${sorted
+        .map((player, index) => `${index + 1}. ${player.name} — ${formatNumber(player.score)} pts`)
+        .join("\n")}\nTu te sens prêt ? ${quizUrl}`);
   }
 
   function renderResult(view) {
@@ -687,42 +713,42 @@
     const sorted = view.players.slice().sort((a, b) => b.score - a.score || b.correct - a.correct);
     const tied = sorted.length > 1 && sorted[0].score === sorted[1].score;
     const winners = tied ? sorted.filter((player) => player.score === sorted[0].score) : [sorted[0]];
-    const title = tied ? L("It's a dead heat!", "¡Empate técnico!", "Empate técnico!") : L(`${escapeHtml(sorted[0].name)} takes the win!`, `¡${escapeHtml(sorted[0].name)} se lleva la victoria!`, `${escapeHtml(sorted[0].name)} leva a vitória!`);
+    const title = tied ? L("It's a dead heat!", "¡Empate técnico!", "Empate técnico!", "Égalité parfaite !") : L(`${escapeHtml(sorted[0].name)} takes the win!`, `¡${escapeHtml(sorted[0].name)} se lleva la victoria!`, `${escapeHtml(sorted[0].name)} leva a vitória!`, `${escapeHtml(sorted[0].name)} remporte la victoire !`);
     const subtitle = tied
-      ? L(`Level on ${formatNumber(sorted[0].score)} pts at the top. Start a rematch and settle it.`, `Empate en lo más alto con ${formatNumber(sorted[0].score)} pts. Inicia una revancha y decidid quién gana.`, `Empate no topo com ${formatNumber(sorted[0].score)} pts. Inicia uma revanche e decidam quem ganha.`)
-      : L(`${escapeHtml(sorted[0].name)} finishes top of the ${view.totalQuestions}-question ${formulaLabel(view).toLowerCase()}. Here is how the room finished.`, `${escapeHtml(sorted[0].name)} acaba primero en el ${formulaLabel(view).toLowerCase()} de ${view.totalQuestions} preguntas. Así ha quedado la sala.`, `${escapeHtml(sorted[0].name)} termina no topo do ${formulaLabel(view).toLowerCase()} de ${view.totalQuestions} perguntas. Assim ficou a sala.`);
+      ? L(`Level on ${formatNumber(sorted[0].score)} pts at the top. Start a rematch and settle it.`, `Empate en lo más alto con ${formatNumber(sorted[0].score)} pts. Inicia una revancha y decidid quién gana.`, `Empate no topo com ${formatNumber(sorted[0].score)} pts. Inicia uma revanche e decidam quem ganha.`, `Égalité en tête avec ${formatNumber(sorted[0].score)} pts. Lance une revanche et départagez-vous.`)
+      : L(`${escapeHtml(sorted[0].name)} finishes top of the ${view.totalQuestions}-question ${formulaLabel(view).toLowerCase()}. Here is how the room finished.`, `${escapeHtml(sorted[0].name)} acaba primero en el ${formulaLabel(view).toLowerCase()} de ${view.totalQuestions} preguntas. Así ha quedado la sala.`, `${escapeHtml(sorted[0].name)} termina no topo do ${formulaLabel(view).toLowerCase()} de ${view.totalQuestions} perguntas. Assim ficou a sala.`, `${escapeHtml(sorted[0].name)} termine en tête du ${formulaLabel(view).toLowerCase()} de ${view.totalQuestions} questions. Voici comment la salle a terminé.`);
     const podium = sorted
       .map(
         (player, index) => `<div class="podium__row${winners.includes(player) ? " is-winner" : ""}" role="listitem">
               <span class="podium__rank" aria-hidden="true">${index + 1}</span>
-              <span class="podium__who"><strong>${escapeHtml(player.name)}</strong><small>${L(`${player.correct}/${player.attempts} correct · best streak ${player.bestStreak}`, `${player.correct}/${player.attempts} aciertos · mejor racha ${player.bestStreak}`, `${player.correct}/${player.attempts} certas · melhor sequência ${player.bestStreak}`)}</small></span>
+              <span class="podium__who"><strong>${escapeHtml(player.name)}</strong><small>${L(`${player.correct}/${player.attempts} correct · best streak ${player.bestStreak}`, `${player.correct}/${player.attempts} aciertos · mejor racha ${player.bestStreak}`, `${player.correct}/${player.attempts} certas · melhor sequência ${player.bestStreak}`, `${player.correct}/${player.attempts} bonnes réponses · meilleure série ${player.bestStreak}`)}</small></span>
               <span class="podium__score"><strong>${formatNumber(player.score)}</strong><small>pts</small></span>
             </div>`,
       )
       .join("");
     lastShareText = buildShareText(view, sorted);
     refs.resultContent.innerHTML = `<div class="result__top">
-        <p class="kicker">${L(`Full-time · Online · ${escapeHtml(formulaLabel(view))}`, `Final · En línea · ${escapeHtml(formulaLabel(view))}`, `Final · Online · ${escapeHtml(formulaLabel(view))}`)}</p>
+        <p class="kicker">${L(`Full-time · Online · ${escapeHtml(formulaLabel(view))}`, `Final · En línea · ${escapeHtml(formulaLabel(view))}`, `Final · Online · ${escapeHtml(formulaLabel(view))}`, `Fin du match · En ligne · ${escapeHtml(formulaLabel(view))}`)}</p>
         <h1 class="result__title" id="result-title" tabindex="-1">${title}</h1>
         <p class="result__sub">${subtitle}</p>
       </div>
-      <div class="result__podium" role="list" aria-label="${L("Final standings", "Clasificación final", "Classificação final")}">${podium}</div>
+      <div class="result__podium" role="list" aria-label="${L("Final standings", "Clasificación final", "Classificação final", "Classement final")}">${podium}</div>
       <div class="result__actions">
         ${
           view.canRematch
-            ? `<button class="btn btn--primary btn--xl" type="button" data-online-action="rematch">${L("Rematch", "Revancha", "Revanche")} <span class="btn__arrow" aria-hidden="true">→</span></button>`
+            ? `<button class="btn btn--primary btn--xl" type="button" data-online-action="rematch">${L("Rematch", "Revancha", "Revanche", "Revanche")} <span class="btn__arrow" aria-hidden="true">→</span></button>`
             : ""
         }
-        <button class="btn btn--ghost" type="button" data-online-action="share">${L("Share score", "Compartir puntuación", "Partilhar pontuação")}</button>
-        <button class="btn btn--ghost" type="button" data-online-action="leave">${L("Back to match sheet", "Volver a la ficha del partido", "Voltar à ficha do jogo")}</button>
+        <button class="btn btn--ghost" type="button" data-online-action="share">${L("Share score", "Compartir puntuación", "Partilhar pontuação", "Partager le score")}</button>
+        <button class="btn btn--ghost" type="button" data-online-action="leave">${L("Back to match sheet", "Volver a la ficha del partido", "Voltar à ficha do jogo", "Retour à la feuille de match")}</button>
       </div>
-      ${view.canRematch ? "" : `<p class="result__hall-note">${L("Waiting for the host to start a rematch…", "Esperando a que el anfitrión inicie una revancha…", "À espera que o anfitrião inicie uma revanche…")}</p>`}
+      ${view.canRematch ? "" : `<p class="result__hall-note">${L("Waiting for the host to start a rematch…", "Esperando a que el anfitrión inicie una revancha…", "À espera que o anfitrião inicie uma revanche…", "En attente du lancement d'une revanche par l'hôte…")}</p>`}
       <p class="result__verse">${escapeHtml(scribble)}</p>
       ${buildReview(view)}`;
     if (currentScreen !== "result") showScreen("result");
     const titleEl = $("#result-title", refs.resultContent);
     if (titleEl) titleEl.focus({ preventScroll: true });
-    setLive(L(`Quiz complete. ${sorted[0].name} wins with ${formatNumber(sorted[0].score)} points.`, `Quiz terminado. ${sorted[0].name} gana con ${formatNumber(sorted[0].score)} puntos.`, `Quiz terminado. ${sorted[0].name} ganha com ${formatNumber(sorted[0].score)} pontos.`));
+    setLive(L(`Quiz complete. ${sorted[0].name} wins with ${formatNumber(sorted[0].score)} points.`, `Quiz terminado. ${sorted[0].name} gana con ${formatNumber(sorted[0].score)} puntos.`, `Quiz terminado. ${sorted[0].name} ganha com ${formatNumber(sorted[0].score)} pontos.`, `Quiz terminé. ${sorted[0].name} gagne avec ${formatNumber(sorted[0].score)} points.`));
     if (sorted[0].score > 0) launchConfetti();
   }
 
@@ -784,7 +810,7 @@
     if (result.ok && result.data.view) {
       applyView(result.data.view);
     } else if (result.status === 403 || result.status === 404) {
-      endSession(serverError(result.data, L("This room is no longer available.", "Esta sala ya no está disponible.", "Esta sala já não está disponível.")));
+      endSession(serverError(result.data, L("This room is no longer available.", "Esta sala ya no está disponible.", "Esta sala já não está disponível.", "Cette salle n'est plus disponible.")));
     }
   }
 
@@ -799,7 +825,7 @@
       applyView(result.data.view);
       schedulePoll(500);
     } else if (result.status === 403 || result.status === 404) {
-      endSession(serverError(result.data, L("This room is no longer available.", "Esta sala ya no está disponible.", "Esta sala já não está disponível.")));
+      endSession(serverError(result.data, L("This room is no longer available.", "Esta sala ya no está disponible.", "Esta sala já não está disponível.", "Cette salle n'est plus disponible.")));
     }
   }
 
@@ -813,7 +839,7 @@
       schedulePoll(500);
     } else {
       refs.lobbyStart.disabled = false;
-      refs.lobbyStatus.textContent = serverError(result.data, L("Could not start the game. Try again.", "No se pudo empezar la partida. Inténtalo de nuevo.", "Não foi possível começar o jogo. Tenta novamente."));
+      refs.lobbyStatus.textContent = serverError(result.data, L("Could not start the game. Try again.", "No se pudo empezar la partida. Inténtalo de nuevo.", "Não foi possível começar o jogo. Tenta novamente.", "Impossible de lancer la partie. Réessaie."));
     }
   }
 
@@ -824,7 +850,7 @@
       applyView(result.data.view);
       schedulePoll(500);
     } else {
-      setLive(serverError(result.data, L("Could not start a rematch.", "No se pudo iniciar la revancha.", "Não foi possível iniciar a revanche.")));
+      setLive(serverError(result.data, L("Could not start a rematch.", "No se pudo iniciar la revancha.", "Não foi possível iniciar a revanche.", "Impossible de lancer la revanche. Réessaie.")));
     }
   }
 
@@ -832,7 +858,7 @@
     if (!refs.startBtn) return;
     refs.startBtn.disabled = false;
     const actionInput = $('input[name="onlineAction"]:checked');
-    refs.startLabel.textContent = actionInput && actionInput.value === "join" ? L("Join the room", "Unirse a la sala", "Entrar na sala") : L("Create the room", "Crear una sala", "Criar uma sala");
+    refs.startLabel.textContent = actionInput && actionInput.value === "join" ? L("Join the room", "Unirse a la sala", "Entrar na sala", "Rejoindre la salle") : L("Create the room", "Crear una sala", "Criar uma sala", "Créer la salle");
   }
 
   function endSession(message) {
@@ -890,7 +916,7 @@
     session.connecting = true;
     clearOnlineError();
     if (refs.startBtn) refs.startBtn.disabled = true;
-    if (refs.startLabel) refs.startLabel.textContent = L("Connecting…", "Conectando…", "A ligar…");
+    if (refs.startLabel) refs.startLabel.textContent = L("Connecting…", "Conectando…", "A ligar…", "Connexion…");
 
     const path = action === "join" ? "/api/room/join" : "/api/room/create";
     const body =
@@ -902,7 +928,7 @@
     if (!result.ok) {
       if (refs.startBtn) refs.startBtn.disabled = false;
       resetSetupLabels();
-      showOnlineError(serverError(result.data, L("Could not open the room. Check your connection and try again.", "No se pudo abrir la sala. Comprueba tu conexión e inténtalo de nuevo.", "Não foi possível abrir a sala. Verifica a tua ligação e tenta novamente.")));
+      showOnlineError(serverError(result.data, L("Could not open the room. Check your connection and try again.", "No se pudo abrir la sala. Comprueba tu conexión e inténtalo de nuevo.", "Não foi possível abrir a sala. Verifica a tua ligação e tenta novamente.", "Impossible d'ouvrir la salle. Vérifie ta connexion et réessaie.")));
       return;
     }
 
@@ -953,13 +979,13 @@
     refs.lobbyCopy.addEventListener("click", async () => {
       if (document.body.dataset.online !== "1" || !session.roomCode) return;
       const ok = await copyText(session.roomCode);
-      flashButton(refs.lobbyCopy, ok ? L("Code copied!", "¡Código copiado!", "Código copiado!") : L("Copy failed", "No se pudo copiar", "Não foi possível copiar"));
+      flashButton(refs.lobbyCopy, ok ? L("Code copied!", "¡Código copiado!", "Código copiado!", "Code copié !") : L("Copy failed", "No se pudo copiar", "Não foi possível copiar", "Copie impossible"));
     });
 
     refs.lobbyShare.addEventListener("click", async () => {
       if (document.body.dataset.online !== "1" || !session.roomCode) return;
       const ok = await copyText(inviteLink());
-      flashButton(refs.lobbyShare, ok ? L("Link copied!", "¡Enlace copiado!", "Link copiado!") : L("Copy failed", "No se pudo copiar", "Não foi possível copiar"));
+      flashButton(refs.lobbyShare, ok ? L("Link copied!", "¡Enlace copiado!", "Link copiado!", "Lien copié !") : L("Copy failed", "No se pudo copiar", "Não foi possível copiar", "Copie impossible"));
     });
 
     refs.resultContent.addEventListener("click", async (event) => {
@@ -969,7 +995,7 @@
       const action = button.dataset.onlineAction;
       if (action === "share") {
         const ok = await copyText(lastShareText);
-        flashButton(button, ok ? L("Score copied!", "¡Puntuación copiada!", "Pontuação copiada!") : L("Copy failed", "No se pudo copiar", "Não foi possível copiar"));
+        flashButton(button, ok ? L("Score copied!", "¡Puntuación copiada!", "Pontuação copiada!", "Score copié !") : L("Copy failed", "No se pudo copiar", "Não foi possível copiar", "Copie impossible"));
       } else if (action === "rematch") {
         rematch();
       } else if (action === "leave") {
@@ -1060,7 +1086,7 @@
     if (!refs.home || !refs.quiz || !refs.result) return;
     slug = document.body.dataset.quiz || "";
     badge = document.body.dataset.badge || "Three Lions";
-    scribble = document.body.dataset.scribble || L("Form is temporary. Class is permanent.", "La forma es temporal; la clase es permanente.", "A forma é temporária; a classe é permanente.");
+    scribble = document.body.dataset.scribble || L("Form is temporary. Class is permanent.", "La forma es temporal; la clase es permanente.", "A forma é temporária; a classe é permanente.", "La forme est temporaire. La classe est permanente.");
     bindEvents();
     const resumed = await resumeIfPossible();
     if (!resumed) prefillInvite();

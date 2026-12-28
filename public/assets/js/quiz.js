@@ -6,17 +6,17 @@
 (function () {
   "use strict";
 
-  const LANG = document.documentElement.lang === "es" ? "es" : document.documentElement.lang === "pt" ? "pt" : "en";
-  const L = (en, es, pt) => (LANG === "es" ? es : LANG === "pt" ? pt : en);
+  const LANG = document.documentElement.lang === "es" ? "es" : document.documentElement.lang === "pt" ? "pt" : document.documentElement.lang === "fr" ? "fr" : "en";
+  const L = (en, es, pt, fr) => (LANG === "es" ? es : LANG === "pt" ? pt : LANG === "fr" ? fr : en);
 
   const FORMATS = [
-    { id: "warmup", name: L("Warm-up", "Calentamiento", "Aquecimento"), count: 8, time: 25, dots: 1, mix: { 1: 5, 2: 3, 3: 0 } },
-    { id: "starter", name: L("Starter", "Inicio", "Arranque"), count: 10, time: 20, dots: 2, mix: { 1: 3, 2: 4, 3: 3 } },
-    { id: "legend", name: L("Legend", "Leyenda", "Lenda"), count: 12, time: 15, dots: 3, mix: { 1: 1, 2: 4, 3: 7 } },
-    { id: "marathon", name: L("Marathon", "Maratón", "Maratona"), count: 30, time: 20, dots: 3, mix: { 1: 8, 2: 12, 3: 10 } },
+    { id: "warmup", name: L("Warm-up", "Calentamiento", "Aquecimento", "Échauffement"), count: 8, time: 25, dots: 1, mix: { 1: 5, 2: 3, 3: 0 } },
+    { id: "starter", name: L("Starter", "Inicio", "Arranque", "Départ"), count: 10, time: 20, dots: 2, mix: { 1: 3, 2: 4, 3: 3 } },
+    { id: "legend", name: L("Legend", "Leyenda", "Lenda", "Légende"), count: 12, time: 15, dots: 3, mix: { 1: 1, 2: 4, 3: 7 } },
+    { id: "marathon", name: L("Marathon", "Maratón", "Maratona", "Marathon"), count: 30, time: 20, dots: 3, mix: { 1: 8, 2: 12, 3: 10 } },
   ];
-  const MODE_LABEL = { solo: "Solo", duel: L("Duel", "Duelo", "Duelo"), multi: "Multi", online: L("Online", "En línea", "Online") };
-  const DIFFICULTY = LANG === "es" ? ["Fácil", "Media", "Difícil"] : LANG === "pt" ? ["Fácil", "Média", "Difícil"] : ["Easy", "Medium", "Hard"];
+  const MODE_LABEL = { solo: "Solo", duel: L("Duel", "Duelo", "Duelo", "Duel"), multi: "Multi", online: L("Online", "En línea", "Online", "En ligne") };
+  const DIFFICULTY = LANG === "es" ? ["Fácil", "Media", "Difícil"] : LANG === "pt" ? ["Fácil", "Média", "Difícil"] : LANG === "fr" ? ["Facile", "Moyenne", "Difficile"] : ["Easy", "Medium", "Hard"];
   const PLAYER_COLORS = ["#f2c14e", "#69c5f2", "#ff7a82", "#9be38f"];
   const TIMER_CIRCUMFERENCE = 2 * Math.PI * 20;
   const RING_CIRCUMFERENCE = 2 * Math.PI * 66;
@@ -28,13 +28,17 @@
       ? ["¡A la escuadra!", "¡Definición de crack!", "¡Qué golazo!", "¡Al fondo de la red!", "¡Gol!", "¡Golazo del siglo!"]
       : LANG === "pt"
         ? ["Canto superior!", "Finalização de craque!", "Que pontapé!", "No fundo da rede!", "Golo!", "Golaço do século!"]
-        : ["Top corner!", "Clinical finish!", "What a strike!", "Back of the net!", "Goal!", "Worldie!"];
+        : LANG === "fr"
+          ? ["En pleine lucarne !", "Finition de tueur !", "Quelle frappe !", "Au fond des filets !", "But !", "But de légende !"]
+          : ["Top corner!", "Clinical finish!", "What a strike!", "Back of the net!", "Goal!", "Worldie!"];
   const BAD_TITLES =
     LANG === "es"
       ? ["Al palo", "¡Parado!", "Por poco", "Fuera de juego", "Por encima del larguero"]
       : LANG === "pt"
         ? ["À trave", "Defendido!", "Por pouco", "Fora de jogo", "Por cima da barra"]
-        : ["Off the woodwork", "Saved!", "Just wide", "Flag up", "Over the bar"];
+        : LANG === "fr"
+          ? ["Sur le poteau", "Arrêté !", "Juste à côté", "Hors-jeu", "Au-dessus de la barre"]
+          : ["Off the woodwork", "Saved!", "Just wide", "Flag up", "Over the bar"];
 
   const $ = (selector, root = document) => root.querySelector(selector);
   const $$ = (selector, root = document) => Array.from(root.querySelectorAll(selector));
@@ -47,7 +51,7 @@
       .replaceAll('"', "&quot;")
       .replaceAll("'", "&#39;");
 
-  const NUMBER_FORMAT = LANG === "es" ? new Intl.NumberFormat("es-ES") : LANG === "pt" ? new Intl.NumberFormat("pt-PT") : null;
+  const NUMBER_FORMAT = LANG === "es" ? new Intl.NumberFormat("es-ES") : LANG === "pt" ? new Intl.NumberFormat("pt-PT") : LANG === "fr" ? new Intl.NumberFormat("fr-FR") : null;
   const formatNumber = (value) =>
     NUMBER_FORMAT
       ? NUMBER_FORMAT.format(Math.round(Number(value) || 0))
@@ -66,8 +70,15 @@
   const formatById = (id) => FORMATS.find((format) => format.id === id) || FORMATS[0];
   const FORMAT_NAME_ES = { "Warm-up": "Calentamiento", Starter: "Inicio", Legend: "Leyenda", Marathon: "Maratón" };
   const FORMAT_NAME_PT = { "Warm-up": "Aquecimento", Starter: "Arranque", Legend: "Lenda", Marathon: "Maratona" };
+  const FORMAT_NAME_FR = { "Warm-up": "Échauffement", Starter: "Départ", Legend: "Légende", Marathon: "Marathon" };
   const formatName = (name) =>
-    LANG === "es" && FORMAT_NAME_ES[name] ? FORMAT_NAME_ES[name] : LANG === "pt" && FORMAT_NAME_PT[name] ? FORMAT_NAME_PT[name] : name;
+    LANG === "es" && FORMAT_NAME_ES[name]
+      ? FORMAT_NAME_ES[name]
+      : LANG === "pt" && FORMAT_NAME_PT[name]
+        ? FORMAT_NAME_PT[name]
+        : LANG === "fr" && FORMAT_NAME_FR[name]
+          ? FORMAT_NAME_FR[name]
+          : name;
 
   async function copyText(text) {
     try {
@@ -181,7 +192,7 @@
 
     const screens = { home: refs.home, lobby: refs.lobby, quiz: refs.quiz, result: refs.result };
     const badge = document.body.dataset.badge || "Three Lions";
-    const scribble = document.body.dataset.scribble || L("Form is temporary. Class is permanent.", "La forma es temporal; la clase es permanente.", "A forma é temporária; a classe é permanente.");
+    const scribble = document.body.dataset.scribble || L("Form is temporary. Class is permanent.", "La forma es temporal; la clase es permanente.", "A forma é temporária; a classe é permanente.", "La forme est temporaire. La classe est permanente.");
 
     let quizData = null;
     let quizLoadError = false;
@@ -225,8 +236,7 @@
         refs.hallList.innerHTML = L(
           '<li class="wall__empty"><span class="wall__empty-star" aria-hidden="true">★</span><span><strong>No names on the hall of fame yet.</strong>Finish a solo game to add yours.</span></li>',
           '<li class="wall__empty"><span class="wall__empty-star" aria-hidden="true">★</span><span><strong>Todavía no hay nombres en el salón de la fama.</strong>Termina una partida en solitario para añadir el tuyo.</span></li>',
-          '<li class="wall__empty"><span class="wall__empty-star" aria-hidden="true">★</span><span><strong>Ainda não há nomes no salão da fama.</strong>Termina uma partida a solo para acrescentar o teu.</span></li>',
-        );
+          '<li class="wall__empty"><span class="wall__empty-star" aria-hidden="true">★</span><span><strong>Ainda não há nomes no salão da fama.</strong>Termina uma partida a solo para acrescentar o teu.</span></li>', "<li class=\"wall__empty\"><span class=\"wall__empty-star\" aria-hidden=\"true\">★</span><span><strong>Aucun nom au panthéon pour l'instant.</strong>Termine une partie en solo pour ajouter le tien.</span></li>");
         return;
       }
       refs.hallList.innerHTML = list
@@ -237,7 +247,7 @@
           return `<li class="wall__row${index === 0 ? " is-top" : ""}">
             <span class="wall__rank" aria-hidden="true">${String(index + 1).padStart(2, "0")}</span>
             <span class="wall__who">${escapeHtml(entry.name)}<small>${escapeHtml(formatName(entry.format || ""))}</small></span>
-            <span class="wall__detail">${L(`${correct}/${total} correct · ${pct}%`, `${correct}/${total} aciertos · ${pct}%`, `${correct}/${total} certas · ${pct}%`)}</span>
+            <span class="wall__detail">${L(`${correct}/${total} correct · ${pct}%`, `${correct}/${total} aciertos · ${pct}%`, `${correct}/${total} certas · ${pct}%`, `${correct}/${total} bonnes réponses · ${pct}%`)}</span>
             <span class="wall__score">${formatNumber(entry.score)}<small>pts</small></span>
           </li>`;
         })
@@ -306,8 +316,7 @@
         el.textContent = L(
           `${perPlayer} each${total !== base ? ` (${total})` : ""}`,
           `${perPlayer} cada uno${total !== base ? ` (${total})` : ""}`,
-          `${perPlayer} cada um${total !== base ? ` (${total})` : ""}`,
-        );
+          `${perPlayer} cada um${total !== base ? ` (${total})` : ""}`, `${perPlayer} chacun${total !== base ? ` (${total})` : ""}`);
       });
     }
 
@@ -332,35 +341,35 @@
       const firstLabel = $('[data-label-for="p1"]', refs.setupForm);
       if (firstLabel)
         firstLabel.textContent =
-          mode === "solo" || isOnline ? L("Your nickname", "Tu apodo", "A tua alcunha") : L("Player 1", "Jugador 1", "Jogador 1");
+          mode === "solo" || isOnline ? L("Your nickname", "Tu apodo", "A tua alcunha", "Ton pseudo") : L("Player 1", "Jugador 1", "Jogador 1", "Joueur 1");
 
       const hints = {
-        solo: L("Solo run. Your score can go in the hall of fame.", "Partida en solitario. Tu puntuación puede entrar en el salón de la fama.", "Partida a solo. A tua pontuação pode entrar no salão da fama."),
-        duel: L("Two players, one phone. Players take alternate questions.", "Dos jugadores, un móvil. Responden preguntas alternas.", "Dois jogadores, um telemóvel. Respondem a perguntas alternadas."),
-        multi: L("Two to four players, one phone. Players take turns; the total is rounded so everyone gets the same number of questions.", "De dos a cuatro jugadores, un móvil. Responden por turnos; el total se redondea para que todos tengan las mismas preguntas.", "De dois a quatro jogadores, um telemóvel. Respondem por turnos; o total é arredondado para que todos tenham o mesmo número de perguntas."),
-        online: L("Online room: 2 to 4 players, each on their own phone.", "Sala online: de 2 a 4 jugadores, cada uno en su móvil.", "Sala online: de 2 a 4 jogadores, cada um no seu telemóvel."),
+        solo: L("Solo run. Your score can go in the hall of fame.", "Partida en solitario. Tu puntuación puede entrar en el salón de la fama.", "Partida a solo. A tua pontuação pode entrar no salão da fama.", "Partie en solo. Ton score peut entrer dans le panthéon."),
+        duel: L("Two players, one phone. Players take alternate questions.", "Dos jugadores, un móvil. Responden preguntas alternas.", "Dois jogadores, um telemóvel. Respondem a perguntas alternadas.", "Deux joueurs, un seul téléphone. Les joueurs répondent aux questions à tour de rôle."),
+        multi: L("Two to four players, one phone. Players take turns; the total is rounded so everyone gets the same number of questions.", "De dos a cuatro jugadores, un móvil. Responden por turnos; el total se redondea para que todos tengan las mismas preguntas.", "De dois a quatro jogadores, um telemóvel. Respondem por turnos; o total é arredondado para que todos tenham o mesmo número de perguntas.", "De deux à quatre joueurs, un seul téléphone. Les joueurs répondent à tour de rôle ; le total est arrondi pour que chacun ait le même nombre de questions."),
+        online: L("Online room: 2 to 4 players, each on their own phone.", "Sala online: de 2 a 4 jugadores, cada uno en su móvil.", "Sala online: de 2 a 4 jogadores, cada um no seu telemóvel.", "Salle en ligne : de 2 à 4 joueurs, chacun sur son téléphone."),
       };
       refs.modeHint.textContent = hints[mode];
 
-      const pointRule = L("<strong>100 pts</strong> per correct answer, plus up to <strong>+50 pts</strong> speed bonus.", "<strong>100 pts</strong> por acierto, más hasta <strong>+50 pts</strong> de bonus por velocidad.", "<strong>100 pts</strong> por resposta certa, mais até <strong>+50 pts</strong> de bónus por rapidez.");
+      const pointRule = L("<strong>100 pts</strong> per correct answer, plus up to <strong>+50 pts</strong> speed bonus.", "<strong>100 pts</strong> por acierto, más hasta <strong>+50 pts</strong> de bonus por velocidad.", "<strong>100 pts</strong> por resposta certa, mais até <strong>+50 pts</strong> de bónus por rapidez.", "<strong>100 pts</strong> par bonne réponse, plus jusqu'à <strong>+50 pts</strong> de bonus pour la rapidité.");
       if (mode === "solo") {
-        refs.rules.innerHTML = `${pointRule} ${L("The top five solo scores go in the hall of fame.", "Las cinco mejores puntuaciones en solitario entran en el salón de la fama.", "As cinco melhores pontuações a solo entram no salão da fama.")}`;
+        refs.rules.innerHTML = `${pointRule} ${L("The top five solo scores go in the hall of fame.", "Las cinco mejores puntuaciones en solitario entran en el salón de la fama.", "As cinco melhores pontuações a solo entram no salão da fama.", "Les cinq meilleurs scores en solo entrent dans le panthéon.")}`;
       } else if (isOnline) {
-        refs.rules.innerHTML = `${pointRule} ${L("Everyone answers the same question at the same time. The host picks the format. 2 to 4 players per room.", "Todos responden a la misma pregunta a la vez. El anfitrión elige el formato. De 2 a 4 jugadores por sala.", "Todos respondem à mesma pergunta ao mesmo tempo. O anfitrião escolhe o formato. De 2 a 4 jogadores por sala.")}`;
+        refs.rules.innerHTML = `${pointRule} ${L("Everyone answers the same question at the same time. The host picks the format. 2 to 4 players per room.", "Todos responden a la misma pregunta a la vez. El anfitrión elige el formato. De 2 a 4 jugadores por sala.", "Todos respondem à mesma pergunta ao mesmo tempo. O anfitrião escolhe o formato. De 2 a 4 jogadores por sala.", "Tout le monde répond à la même question en même temps. L'hôte choisit le format. De 2 à 4 joueurs par salle.")}`;
       } else if (mode === "duel") {
-        refs.rules.innerHTML = `${pointRule} ${L("Players take alternate questions. Highest score wins.", "Los jugadores responden preguntas alternas. Gana quien más puntos consiga.", "Os jogadores respondem a perguntas alternadas. Ganha quem fizer mais pontos.")}`;
+        refs.rules.innerHTML = `${pointRule} ${L("Players take alternate questions. Highest score wins.", "Los jugadores responden preguntas alternas. Gana quien más puntos consiga.", "Os jogadores respondem a perguntas alternadas. Ganha quem fizer mais pontos.", "Les joueurs répondent aux questions à tour de rôle. Le meilleur score gagne.")}`;
       } else {
-        refs.rules.innerHTML = `${pointRule} ${L("Players take turns; the total is rounded so everyone gets the same number of questions. Highest score wins.", "Los jugadores responden por turnos; el total se redondea para que todos tengan las mismas preguntas. Gana quien más puntos consiga.", "Os jogadores respondem por turnos; o total é arredondado para que todos tenham o mesmo número de perguntas. Ganha quem fizer mais pontos.")}`;
+        refs.rules.innerHTML = `${pointRule} ${L("Players take turns; the total is rounded so everyone gets the same number of questions. Highest score wins.", "Los jugadores responden por turnos; el total se redondea para que todos tengan las mismas preguntas. Gana quien más puntos consiga.", "Os jogadores respondem por turnos; o total é arredondado para que todos tenham o mesmo número de perguntas. Ganha quem fizer mais pontos.", "Les joueurs répondent à tour de rôle ; le total est arrondi pour que chacun ait le même nombre de questions. Le meilleur score gagne.")}`;
       }
 
       refs.startLabel.textContent = isOnline
         ? onlineAction === "join"
-          ? L("Join the room", "Unirse a la sala", "Entrar na sala")
-          : L("Create the room", "Crear una sala", "Criar a sala")
-        : L("Kick-off", "Empezar partido", "Apito de início");
+          ? L("Join the room", "Unirse a la sala", "Entrar na sala", "Rejoindre la salle")
+          : L("Create the room", "Crear una sala", "Criar a sala", "Créer la salle")
+        : L("Kick-off", "Empezar partido", "Apito de início", "Coup d'envoi");
       refs.consoleFoot.textContent = isOnline
-        ? L("No account, no ads. Share the room code with your mates.", "Sin cuenta ni anuncios. Comparte el código de la sala con tus amigos.", "Sem conta nem anúncios. Partilha o código da sala com os teus amigos.")
-        : L(`No account, no ads. Just ${badge} football.`, `Sin cuenta ni anuncios. Solo fútbol: ${badge}.`, `Sem conta nem anúncios. Só futebol: ${badge}.`);
+        ? L("No account, no ads. Share the room code with your mates.", "Sin cuenta ni anuncios. Comparte el código de la sala con tus amigos.", "Sem conta nem anúncios. Partilha o código da sala com os teus amigos.", "Sans compte, sans pub. Partage le code de la salle avec tes amis.")
+        : L(`No account, no ads. Just ${badge} football.`, `Sin cuenta ni anuncios. Solo fútbol: ${badge}.`, `Sem conta nem anúncios. Só futebol: ${badge}.`, `Sans compte, sans pub. Juste le foot ${badge}.`);
       syncFormulaSplits();
       hideSetupError();
     }
@@ -374,12 +383,12 @@
     function handleSubmit(event) {
       event.preventDefault();
       if (quizLoadError) {
-        showSetupError(L("The quiz questions could not load. Check your connection, then refresh the page.", "No se pudieron cargar las preguntas. Comprueba tu conexión y recarga la página.", "Não foi possível carregar as perguntas. Verifica a tua ligação e recarrega a página."));
+        showSetupError(L("The quiz questions could not load. Check your connection, then refresh the page.", "No se pudieron cargar las preguntas. Comprueba tu conexión y recarga la página.", "Não foi possível carregar as perguntas. Verifica a tua ligação e recarrega a página.", "Les questions n'ont pas pu se charger. Vérifie ta connexion, puis recharge la page."));
         return;
       }
       const mode = getMode();
       if (mode !== "online" && !quizData) {
-        showSetupError(L("The quiz questions are still loading. Try again in a moment.", "Las preguntas aún se están cargando. Inténtalo de nuevo en un momento.", "As perguntas ainda estão a carregar. Tenta novamente dentro de momentos."));
+        showSetupError(L("The quiz questions are still loading. Try again in a moment.", "Las preguntas aún se están cargando. Inténtalo de nuevo en un momento.", "As perguntas ainda estão a carregar. Tenta novamente dentro de momentos.", "Les questions sont encore en train de charger. Réessaie dans un instant."));
         return;
       }
       const format = formatById(getFormat());
@@ -389,17 +398,17 @@
         const action = getOnlineAction();
         const code = (refs.onlineCode ? refs.onlineCode.value : "").trim().toUpperCase();
         if (action === "join" && !/^[A-Z0-9]{4}$/.test(code)) {
-          showSetupError(L("Enter the 4-character room code.", "Escribe el código de sala de 4 caracteres.", "Escreve o código de sala de 4 caracteres."), refs.onlineCode);
+          showSetupError(L("Enter the 4-character room code.", "Escribe el código de sala de 4 caracteres.", "Escreve o código de sala de 4 caracteres.", "Entre le code de salle de 4 caractères."), refs.onlineCode);
           return;
         }
         if (!window.TLQOnline) {
-          showSetupError(L("Online rooms are not available right now. Refresh the page and try again.", "Las salas online no están disponibles ahora mismo. Recarga la página e inténtalo de nuevo.", "As salas online não estão disponíveis neste momento. Recarrega a página e tenta novamente."));
+          showSetupError(L("Online rooms are not available right now. Refresh the page and try again.", "Las salas online no están disponibles ahora mismo. Recarga la página e inténtalo de nuevo.", "As salas online não estão disponíveis neste momento. Recarrega a página e tenta novamente.", "Les salles en ligne ne sont pas disponibles pour le moment. Recharge la page et réessaie."));
           return;
         }
         const raw = refs.inputs[0].value.trim();
         window.TLQOnline.enter({
           action,
-          name: raw || L("Player", "Jugador", "Jogador"),
+          name: raw || L("Player", "Jugador", "Jogador", "Joueur"),
           formulaId: format.id,
           code,
         });
@@ -408,7 +417,7 @@
 
       if (mode === "solo") {
         const raw = refs.inputs[0].value.trim();
-        names.push(raw || L("You", "Tú", "Tu"));
+        names.push(raw || L("You", "Tú", "Tu", "Toi"));
         if (raw) {
           try {
             window.localStorage.setItem(NAME_KEY, raw);
@@ -419,13 +428,13 @@
       } else {
         const count = mode === "duel" ? 2 : getPlayerCount();
         for (let index = 0; index < count; index += 1) {
-          names.push(refs.inputs[index].value.trim() || L(`Player ${index + 1}`, `Jugador ${index + 1}`, `Jogador ${index + 1}`));
+          names.push(refs.inputs[index].value.trim() || L(`Player ${index + 1}`, `Jugador ${index + 1}`, `Jogador ${index + 1}`, `Joueur ${index + 1}`));
         }
         const seen = new Map();
         for (let index = 0; index < names.length; index += 1) {
           const key = names[index].toLowerCase();
           if (seen.has(key)) {
-            showSetupError(L(`Give each player a different name so the scores are clear. "${names[index]}" is already taken.`, `Dale a cada jugador un nombre distinto para que las puntuaciones queden claras. "${names[index]}" ya está en uso.`, `Dá a cada jogador um nome diferente para que as pontuações fiquem claras. "${names[index]}" já está em uso.`), refs.inputs[index]);
+            showSetupError(L(`Give each player a different name so the scores are clear. "${names[index]}" is already taken.`, `Dale a cada jugador un nombre distinto para que las puntuaciones queden claras. "${names[index]}" ya está en uso.`, `Dá a cada jogador um nome diferente para que as pontuações fiquem claras. "${names[index]}" já está em uso.`, `Donne à chaque joueur un nom différent pour que les scores soient clairs. « ${names[index]} » est déjà pris.`), refs.inputs[index]);
             return;
           }
           seen.set(key, index);
@@ -495,7 +504,7 @@
       refs.qFormulaLabel.textContent = `${format.name} · ${format.time} s`;
       refs.progressTrack.setAttribute("aria-valuemax", String(state.totalAttempts));
       refs.progressTrack.setAttribute("aria-valuenow", "0");
-      refs.progressTrack.setAttribute("aria-label", L("Quiz progress", "Progreso del quiz", "Progresso do quiz"));
+      refs.progressTrack.setAttribute("aria-label", L("Quiz progress", "Progreso del quiz", "Progresso do quiz", "Progression du quiz"));
       refs.progressFill.style.width = "0%";
 
       if (state.mode === "duel" || state.mode === "multi") {
@@ -549,7 +558,7 @@
     function showLobby(first) {
       stopTimer();
       if (!state) return;
-      if (refs.lobbyKicker) refs.lobbyKicker.textContent = L("Pass the phone", "Pasa el móvil", "Passa o telemóvel");
+      if (refs.lobbyKicker) refs.lobbyKicker.textContent = L("Pass the phone", "Pasa el móvil", "Passa o telemóvel", "Passe le téléphone");
       if (refs.lobbyRoom) refs.lobbyRoom.hidden = true;
       if (refs.lobbyStatus) {
         refs.lobbyStatus.hidden = true;
@@ -557,25 +566,22 @@
       }
       if (refs.lobbyReady) refs.lobbyReady.hidden = false;
       if (refs.lobbyStart) refs.lobbyStart.hidden = true;
-      if (refs.lobbyQuit) refs.lobbyQuit.textContent = L("Back to match sheet", "Volver a la ficha del partido", "Voltar à ficha do jogo");
+      if (refs.lobbyQuit) refs.lobbyQuit.textContent = L("Back to match sheet", "Volver a la ficha del partido", "Voltar à ficha do jogo", "Retour à la feuille de match");
       state.ownerIndex = currentOwnerIndex();
       const owner = state.players[state.ownerIndex];
       refs.lobbyTitle.innerHTML = L(
         `Your turn, <span>${escapeHtml(owner.name)}</span>`,
         `Te toca, <span>${escapeHtml(owner.name)}</span>`,
-        `É a tua vez, <span>${escapeHtml(owner.name)}</span>`,
-      );
+        `É a tua vez, <span>${escapeHtml(owner.name)}</span>`, `À toi, <span>${escapeHtml(owner.name)}</span>`);
       refs.lobbyText.textContent = first
         ? L(
             `First up: ${owner.name}. Question ${state.questionIndex + 1} of ${state.totalQuestions}. Tap ready when the phone is in the right hands.`,
             `Empieza ${owner.name}. Pregunta ${state.questionIndex + 1} de ${state.totalQuestions}. Pulsa «Listo» cuando el móvil esté en las manos correctas.`,
-            `Começa ${owner.name}. Pergunta ${state.questionIndex + 1} de ${state.totalQuestions}. Toca em «Pronto» quando o telemóvel estiver nas mãos certas.`,
-          )
+            `Começa ${owner.name}. Pergunta ${state.questionIndex + 1} de ${state.totalQuestions}. Toca em «Pronto» quando o telemóvel estiver nas mãos certas.`, `Au départ : ${owner.name}. Question ${state.questionIndex + 1} sur ${state.totalQuestions}. Appuie sur « Prêt » quand le téléphone est dans les bonnes mains.`)
         : L(
             `Pass the phone to ${owner.name}. Question ${state.questionIndex + 1} of ${state.totalQuestions}. Tap ready when they are set.`,
             `Pasa el móvil a ${owner.name}. Pregunta ${state.questionIndex + 1} de ${state.totalQuestions}. Pulsa «Listo» cuando esté preparado.`,
-            `Passa o telemóvel a ${owner.name}. Pergunta ${state.questionIndex + 1} de ${state.totalQuestions}. Toca em «Pronto» quando estiver preparado.`,
-          );
+            `Passa o telemóvel a ${owner.name}. Pergunta ${state.questionIndex + 1} de ${state.totalQuestions}. Toca em «Pronto» quando estiver preparado.`, `Passe le téléphone à ${owner.name}. Question ${state.questionIndex + 1} sur ${state.totalQuestions}. Appuie sur « Prêt » quand c\'est bon.`);
       refs.lobbyTokens.innerHTML = state.players
         .map(
           (player, index) =>
@@ -606,9 +612,9 @@
       if (!state) return;
       if (state.mode === "solo") {
         const player = state.players[0];
-        refs.scorebar.innerHTML = `<span class="scorebar__item is-active"><span class="scorebar__label">${L("Score", "Puntos", "Pontos")}</span><strong>${formatNumber(player.score)}</strong></span>
-          <span class="scorebar__item"><span class="scorebar__label">${L("Streak", "Racha", "Sequência")}</span><strong>${player.streak}</strong></span>
-          <span class="scorebar__item"><span class="scorebar__label">${L("Best", "Mejor", "Melhor")}</span><strong>${player.bestStreak}</strong></span>`;
+        refs.scorebar.innerHTML = `<span class="scorebar__item is-active"><span class="scorebar__label">${L("Score", "Puntos", "Pontos", "Score")}</span><strong>${formatNumber(player.score)}</strong></span>
+          <span class="scorebar__item"><span class="scorebar__label">${L("Streak", "Racha", "Sequência", "Série")}</span><strong>${player.streak}</strong></span>
+          <span class="scorebar__item"><span class="scorebar__label">${L("Best", "Mejor", "Melhor", "Record")}</span><strong>${player.bestStreak}</strong></span>`;
         return;
       }
       refs.scorebar.innerHTML = state.players
@@ -628,16 +634,16 @@
       refs.qTheme.textContent = question.theme;
       refs.qDiff.textContent = `${"★".repeat(question.level)} ${DIFFICULTY[question.level - 1]}`;
       refs.qTurn.hidden = !multi;
-      if (multi) refs.qTurn.textContent = L(`${player.name}'s turn`, `Turno de ${player.name}`, `Vez de ${player.name}`);
+      if (multi) refs.qTurn.textContent = L(`${player.name}'s turn`, `Turno de ${player.name}`, `Vez de ${player.name}`, `Au tour de ${player.name}`);
       refs.qCounter.textContent = multi
-        ? L(`Question ${state.questionIndex + 1} / ${state.totalQuestions} · ${player.name}`, `Pregunta ${state.questionIndex + 1} / ${state.totalQuestions} · ${player.name}`, `Pergunta ${state.questionIndex + 1} / ${state.totalQuestions} · ${player.name}`)
-        : L(`Question ${state.questionIndex + 1} / ${state.totalQuestions}`, `Pregunta ${state.questionIndex + 1} / ${state.totalQuestions}`, `Pergunta ${state.questionIndex + 1} / ${state.totalQuestions}`);
+        ? L(`Question ${state.questionIndex + 1} / ${state.totalQuestions} · ${player.name}`, `Pregunta ${state.questionIndex + 1} / ${state.totalQuestions} · ${player.name}`, `Pergunta ${state.questionIndex + 1} / ${state.totalQuestions} · ${player.name}`, `Question ${state.questionIndex + 1} / ${state.totalQuestions} · ${player.name}`)
+        : L(`Question ${state.questionIndex + 1} / ${state.totalQuestions}`, `Pregunta ${state.questionIndex + 1} / ${state.totalQuestions}`, `Pergunta ${state.questionIndex + 1} / ${state.totalQuestions}`, `Question ${state.questionIndex + 1} / ${state.totalQuestions}`);
       refs.qQuestion.textContent = question.q;
 
       refs.answers.innerHTML = question.options
         .map(
           (option, index) =>
-            `<button class="answer" type="button" data-index="${index}" aria-label="${L("Answer", "Respuesta", "Resposta")} ${"ABCD"[index]}: ${escapeHtml(option)}"><span class="answer__key" aria-hidden="true">${"ABCD"[index]}</span><span class="answer__text">${escapeHtml(option)}</span></button>`,
+            `<button class="answer" type="button" data-index="${index}" aria-label="${L("Answer", "Respuesta", "Resposta", "Réponse")} ${"ABCD"[index]}: ${escapeHtml(option)}"><span class="answer__key" aria-hidden="true">${"ABCD"[index]}</span><span class="answer__text">${escapeHtml(option)}</span></button>`,
         )
         .join("");
       refs.answers.classList.remove("is-locked");
@@ -689,15 +695,15 @@
       refs.feedback.className = `feedback${attempt.timedOut ? " is-timeout" : correct ? "" : " is-wrong"}`;
       refs.feedbackIcon.textContent = correct ? "✓" : "✕";
       refs.feedbackTitle.textContent = attempt.timedOut
-        ? L("Time's up!", "¡Se acabó el tiempo!", "Tempo esgotado!")
+        ? L("Time's up!", "¡Se acabó el tiempo!", "Tempo esgotado!", "Temps écoulé !")
         : correct
           ? pick(GOOD_TITLES)
           : pick(BAD_TITLES);
       refs.feedbackSub.textContent = correct
-        ? L(`Correct — ${correctText}.`, `¡Correcto! — ${correctText}.`, `Correto — ${correctText}.`)
+        ? L(`Correct — ${correctText}.`, `¡Correcto! — ${correctText}.`, `Correto — ${correctText}.`, `Bonne réponse : ${correctText}.`)
         : attempt.timedOut
-          ? L(`The whistle went. The answer was ${correctText}.`, `Sonó el silbato. La respuesta era ${correctText}.`, `O apito soou. A resposta era ${correctText}.`)
-          : L(`Not quite. The answer was ${correctText}.`, `Casi. La respuesta era ${correctText}.`, `Quase. A resposta era ${correctText}.`);
+          ? L(`The whistle went. The answer was ${correctText}.`, `Sonó el silbato. La respuesta era ${correctText}.`, `O apito soou. A resposta era ${correctText}.`, `Le coup de sifflet a retenti. La réponse était ${correctText}.`)
+          : L(`Not quite. The answer was ${correctText}.`, `Casi. La respuesta era ${correctText}.`, `Quase. A resposta era ${correctText}.`, `Pas tout à fait. La réponse était ${correctText}.`);
       refs.feedbackPts.textContent = correct ? `+${formatNumber(attempt.points)}` : "+0";
       refs.feedbackExp.textContent = question.fact;
     }
@@ -738,7 +744,7 @@
       refs.timerNum.textContent = String(seconds);
       refs.timerCircle.style.strokeDashoffset = (TIMER_CIRCUMFERENCE * (1 - ratio)).toFixed(2);
       refs.timer.classList.toggle("is-urgent", seconds <= 5 && attempt.remainingMs > 0 && !attempt.done);
-      refs.timer.setAttribute("aria-label", L(`${seconds} seconds left`, `Quedan ${seconds} s`, `Faltam ${seconds} s`));
+      refs.timer.setAttribute("aria-label", L(`${seconds} seconds left`, `Quedan ${seconds} s`, `Faltam ${seconds} s`, `${seconds} s restantes`));
     }
 
     function selectAnswer(index) {
@@ -804,17 +810,17 @@
       renderFeedback(attempt);
 
       refs.nextLabel.textContent = isLastAttempt()
-        ? L("See results", "Ver resultados", "Ver resultados")
-        : L("Next question", "Siguiente pregunta", "Pergunta seguinte");
+        ? L("See results", "Ver resultados", "Ver resultados", "Voir les résultats")
+        : L("Next question", "Siguiente pregunta", "Pergunta seguinte", "Question suivante");
       refs.progressFill.style.width = `${Math.round((state.attemptIndex / state.totalAttempts) * 100)}%`;
       refs.progressTrack.setAttribute("aria-valuenow", String(state.attemptIndex));
       renderScorebar();
 
       refs.live.textContent = correct
-        ? L(`Correct. ${formatNumber(points)} points.`, `Correcto. ${formatNumber(points)} puntos.`, `Correto. ${formatNumber(points)} pontos.`)
+        ? L(`Correct. ${formatNumber(points)} points.`, `Correcto. ${formatNumber(points)} puntos.`, `Correto. ${formatNumber(points)} pontos.`, `Exact. ${formatNumber(points)} points.`)
         : timedOut
-          ? L(`Time is up. The answer was ${question.options[question.correctIndex]}.`, `Se acabó el tiempo. La respuesta era ${question.options[question.correctIndex]}.`, `Tempo esgotado. A resposta era ${question.options[question.correctIndex]}.`)
-          : L(`Not correct. The answer was ${question.options[question.correctIndex]}.`, `No es correcto. La respuesta era ${question.options[question.correctIndex]}.`, `Não é correto. A resposta era ${question.options[question.correctIndex]}.`);
+          ? L(`Time is up. The answer was ${question.options[question.correctIndex]}.`, `Se acabó el tiempo. La respuesta era ${question.options[question.correctIndex]}.`, `Tempo esgotado. A resposta era ${question.options[question.correctIndex]}.`, `Temps écoulé. La réponse était ${question.options[question.correctIndex]}.`)
+          : L(`Not correct. The answer was ${question.options[question.correctIndex]}.`, `No es correcto. La respuesta era ${question.options[question.correctIndex]}.`, `Não é correto. A resposta era ${question.options[question.correctIndex]}.`, `Ce n\'est pas la bonne réponse. La réponse était ${question.options[question.correctIndex]}.`);
 
       refs.nextBtn.focus({ preventScroll: true });
       window.requestAnimationFrame(() => {
@@ -852,7 +858,7 @@
           const correctText = question.options[question.correctIndex];
           const selectedText =
             entry.selectedIndex === -1
-              ? L("No answer (time ran out)", "Sin respuesta (se acabó el tiempo)", "Sem resposta (tempo esgotado)")
+              ? L("No answer (time ran out)", "Sin respuesta (se acabó el tiempo)", "Sem resposta (tempo esgotado)", "Pas de réponse (temps écoulé)")
               : question.options[entry.selectedIndex];
           return `<details class="review__item">
             <summary>
@@ -862,9 +868,9 @@
               <span class="review__chev" aria-hidden="true">⌄</span>
             </summary>
             <div class="review__body">
-              <p><span class="review__label">${L("Your answer", "Tu respuesta", "A tua resposta")}</span><strong>${escapeHtml(selectedText)}</strong></p>
-              <p><span class="review__label">${L("Correct answer", "Respuesta correcta", "Resposta correta")}</span><strong>${escapeHtml(correctText)}</strong></p>
-              <p class="review__fact"><span class="review__label">${L("The fact", "El dato", "O facto")}</span>${escapeHtml(question.fact)}</p>
+              <p><span class="review__label">${L("Your answer", "Tu respuesta", "A tua resposta", "Ta réponse")}</span><strong>${escapeHtml(selectedText)}</strong></p>
+              <p><span class="review__label">${L("Correct answer", "Respuesta correcta", "Resposta correta", "Bonne réponse")}</span><strong>${escapeHtml(correctText)}</strong></p>
+              <p class="review__fact"><span class="review__label">${L("The fact", "El dato", "O facto", "L'info")}</span>${escapeHtml(question.fact)}</p>
             </div>
           </details>`;
         })
@@ -873,10 +879,10 @@
       return `<section class="result__review" aria-labelledby="review-title">
         <div class="review__head">
           <div>
-            <p class="kicker">${L("Answer sheet", "Hoja de respuestas", "Folha de respostas")}</p>
-            <h2 class="review__title" id="review-title">${multi ? L("The full answer sheet", "Hoja de respuestas completa", "A folha de respostas completa") : L("Your answer sheet", "Tu hoja de respuestas", "A tua folha de respostas")}</h2>
+            <p class="kicker">${L("Answer sheet", "Hoja de respuestas", "Folha de respostas", "Feuille de réponses")}</p>
+            <h2 class="review__title" id="review-title">${multi ? L("The full answer sheet", "Hoja de respuestas completa", "A folha de respostas completa", "La feuille de réponses complète") : L("Your answer sheet", "Tu hoja de respuestas", "A tua folha de respostas", "Ta feuille de réponses")}</h2>
           </div>
-          <p class="review__hint">${L("Tap a question to see the answer and the fact behind it.", "Toca una pregunta para ver la respuesta y el dato que hay detrás.", "Toca numa pergunta para ver a resposta e o facto por trás dela.")}</p>
+          <p class="review__hint">${L("Tap a question to see the answer and the fact behind it.", "Toca una pregunta para ver la respuesta y el dato que hay detrás.", "Toca numa pergunta para ver a resposta e o facto por trás dela.", "Appuie sur une question pour voir la réponse et l'info derrière.")}</p>
         </div>
         <div class="review__list">${items}</div>
       </section>`;
@@ -907,24 +913,23 @@
       if (!multi) {
         const pctTitle =
           pct === 100
-            ? L("Top bins. Every single one.", "A la escuadra. Todas sin fallar.", "Canto superior. Todas sem falhar.")
+            ? L("Top bins. Every single one.", "A la escuadra. Todas sin fallar.", "Canto superior. Todas sem falhar.", "En pleine lucarne. Toutes sans faute.")
             : pct >= 85
-              ? L("Captain material.", "Madera de capitán.", "Material de capitão.")
+              ? L("Captain material.", "Madera de capitán.", "Material de capitão.", "Étoffe de capitaine.")
               : pct >= 70
-                ? L("First-team regular.", "Titular indiscutible.", "Titular indiscutível.")
+                ? L("First-team regular.", "Titular indiscutible.", "Titular indiscutível.", "Titulaire indiscutable.")
                 : pct >= 50
-                  ? L("Solid squad player.", "Jugador de equipo muy sólido.", "Jogador de equipa muito sólido.")
+                  ? L("Solid squad player.", "Jugador de equipo muy sólido.", "Jogador de equipa muito sólido.", "Solide joueur d'effectif.")
                   : pct >= 30
-                    ? L("Super sub.", "Revulsivo de lujo.", "Suplente de luxo.")
-                    : L("Back to training.", "Vuelta a los entrenamientos.", "De volta ao treino.");
+                    ? L("Super sub.", "Revulsivo de lujo.", "Suplente de luxo.", "Joker de luxe.")
+                    : L("Back to training.", "Vuelta a los entrenamientos.", "De volta ao treino.", "Retour à l'entraînement.");
 
         const title = pctTitle;
-        const kicker = L(`Full-time · ${format.name}`, `Final · ${format.name}`, `Final · ${format.name}`);
+        const kicker = L(`Full-time · ${format.name}`, `Final · ${format.name}`, `Final · ${format.name}`, `Fin du match · ${format.name}`);
         const subtitle = L(
           `<strong>${escapeHtml(me.name)}</strong>, you scored <strong>${formatNumber(scoreTotal)} pts</strong> in the ${escapeHtml(badge)} quiz.`,
           `<strong>${escapeHtml(me.name)}</strong>, has sumado <strong>${formatNumber(scoreTotal)} pts</strong> en el quiz de ${escapeHtml(badge)}.`,
-          `<strong>${escapeHtml(me.name)}</strong>, marcaste <strong>${formatNumber(scoreTotal)} pts</strong> no quiz de ${escapeHtml(badge)}.`,
-        );
+          `<strong>${escapeHtml(me.name)}</strong>, marcaste <strong>${formatNumber(scoreTotal)} pts</strong> no quiz de ${escapeHtml(badge)}.`, `<strong>${escapeHtml(me.name)}</strong>, tu as marqué <strong>${formatNumber(scoreTotal)} pts</strong> au quiz ${escapeHtml(badge)}.`);
         const verse = scribble;
         let hallNote = "";
 
@@ -932,8 +937,7 @@
         shareText = L(
           `⚽ ${badge} quiz — ${format.name}\n${me.name}: ${formatNumber(scoreTotal)} pts · ${pct}% · ${correctTotal}/${totalAnswers} correct\nBest streak: ${bestStreak}. Can you beat me? ${quizUrl}`,
           `⚽ Quiz de ${badge} — ${format.name}\n${me.name}: ${formatNumber(scoreTotal)} pts · ${pct}% · ${correctTotal}/${totalAnswers} aciertos\nMejor racha: ${bestStreak}. ¿Puedes superarme? ${quizUrl}`,
-          `⚽ Quiz de ${badge} — ${format.name}\n${me.name}: ${formatNumber(scoreTotal)} pts · ${pct}% · ${correctTotal}/${totalAnswers} certas\nMelhor sequência: ${bestStreak}. Consegues bater-me? ${quizUrl}`,
-        );
+          `⚽ Quiz de ${badge} — ${format.name}\n${me.name}: ${formatNumber(scoreTotal)} pts · ${pct}% · ${correctTotal}/${totalAnswers} certas\nMelhor sequência: ${bestStreak}. Consegues bater-me? ${quizUrl}`, `⚽ Quiz ${badge} — ${format.name}\n${me.name} : ${formatNumber(scoreTotal)} pts · ${pct}% · ${correctTotal}/${totalAnswers} bonnes réponses\nMeilleure série : ${bestStreak}. Tu peux faire mieux ? ${quizUrl}`);
 
         if (mode === "solo" && scoreTotal > 0) {
           const rank = saveHallEntry({
@@ -945,8 +949,8 @@
             format: format.name,
             date: Date.now(),
           });
-          if (rank === 1) hallNote = L("Top of the hall of fame!", "¡Líder del salón de la fama!", "Líder do salão da fama!");
-          else if (rank > 1) hallNote = L(`Number ${rank} in the hall of fame.`, `Puesto ${rank} en el salón de la fama.`, `Lugar ${rank} no salão da fama.`);
+          if (rank === 1) hallNote = L("Top of the hall of fame!", "¡Líder del salón de la fama!", "Líder do salão da fama!", "En tête du panthéon !");
+          else if (rank > 1) hallNote = L(`Number ${rank} in the hall of fame.`, `Puesto ${rank} en el salón de la fama.`, `Lugar ${rank} no salão da fama.`, `Place ${rank} au panthéon.`);
         }
 
         const ringOffset = (RING_CIRCUMFERENCE * (1 - pct / 100)).toFixed(2);
@@ -961,22 +965,22 @@
                 <circle class="ring__bg" cx="80" cy="80" r="66"></circle>
                 <circle class="ring__fg" cx="80" cy="80" r="66" style="stroke-dashoffset:${ringOffset}"></circle>
               </svg>
-              <div class="result__pct"><strong>${pct}%</strong><span>${L(`${correctTotal} of ${totalAnswers} correct`, `${correctTotal} de ${totalAnswers} aciertos`, `${correctTotal} de ${totalAnswers} certas`)}</span></div>
+              <div class="result__pct"><strong>${pct}%</strong><span>${L(`${correctTotal} of ${totalAnswers} correct`, `${correctTotal} de ${totalAnswers} aciertos`, `${correctTotal} de ${totalAnswers} certas`, `${correctTotal} bonnes réponses sur ${totalAnswers}`)}</span></div>
             </div>
             <div class="result__panel">
-              <p class="result__score"><span>${L("Final score", "Puntuación final", "Pontuação final")}</span><strong>${formatNumber(scoreTotal)}</strong><span>${L("points", "puntos", "pontos")}</span></p>
+              <p class="result__score"><span>${L("Final score", "Puntuación final", "Pontuação final", "Score final")}</span><strong>${formatNumber(scoreTotal)}</strong><span>${L("points", "puntos", "pontos", "points")}</span></p>
               <dl class="result__stats">
-                <div><dt>${L("Correct answers", "Aciertos", "Respostas certas")}</dt><dd>${correctTotal} / ${totalAnswers}</dd></div>
-                <div><dt>${L("Best streak", "Mejor racha", "Melhor sequência")}</dt><dd>${bestStreak}</dd></div>
-                <div><dt>${L("Speed bonus", "Bonus de velocidad", "Bónus de rapidez")}</dt><dd>+${formatNumber(speedBonus)}</dd></div>
-                <div><dt>${L("Average time", "Tiempo medio", "Tempo médio")}</dt><dd>${avgTime.toFixed(1)} s</dd></div>
+                <div><dt>${L("Correct answers", "Aciertos", "Respostas certas", "Bonnes réponses")}</dt><dd>${correctTotal} / ${totalAnswers}</dd></div>
+                <div><dt>${L("Best streak", "Mejor racha", "Melhor sequência", "Meilleure série")}</dt><dd>${bestStreak}</dd></div>
+                <div><dt>${L("Speed bonus", "Bonus de velocidad", "Bónus de rapidez", "Bonus de rapidité")}</dt><dd>+${formatNumber(speedBonus)}</dd></div>
+                <div><dt>${L("Average time", "Tiempo medio", "Tempo médio", "Temps moyen")}</dt><dd>${avgTime.toFixed(1)} s</dd></div>
               </dl>
             </div>
           </div>
           <div class="result__actions">
-            <button class="btn btn--primary btn--xl" type="button" data-result-action="again">${L("Play again", "Jugar otra vez", "Jogar outra vez")} <span class="btn__arrow" aria-hidden="true">→</span></button>
-            <button class="btn btn--ghost" type="button" data-result-action="share">${L("Share score", "Compartir puntuación", "Partilhar pontuação")}</button>
-            <button class="btn btn--ghost" type="button" data-result-action="home">${L("Back to match sheet", "Volver a la ficha del partido", "Voltar à ficha do jogo")}</button>
+            <button class="btn btn--primary btn--xl" type="button" data-result-action="again">${L("Play again", "Jugar otra vez", "Jogar outra vez", "Rejouer")} <span class="btn__arrow" aria-hidden="true">→</span></button>
+            <button class="btn btn--ghost" type="button" data-result-action="share">${L("Share score", "Compartir puntuación", "Partilhar pontuação", "Partager le score")}</button>
+            <button class="btn btn--ghost" type="button" data-result-action="home">${L("Back to match sheet", "Volver a la ficha del partido", "Voltar à ficha do jogo", "Retour à la feuille de match")}</button>
           </div>
           ${hallNote ? `<p class="result__hall-note">${hallNote}</p>` : ""}
           <p class="result__verse">${escapeHtml(verse)}</p>
@@ -985,32 +989,32 @@
         const tied = sorted.length > 1 && sorted[0].score === sorted[1].score;
         const winners = tied ? sorted.filter((player) => player.score === sorted[0].score) : [sorted[0]];
         const title = tied
-          ? L("It's a dead heat!", "¡Empate técnico!", "Empate técnico!")
-          : L(`${escapeHtml(sorted[0].name)} takes the win!`, `¡${escapeHtml(sorted[0].name)} se lleva la victoria!`, `${escapeHtml(sorted[0].name)} leva a vitória!`);
+          ? L("It's a dead heat!", "¡Empate técnico!", "Empate técnico!", "Égalité parfaite !")
+          : L(`${escapeHtml(sorted[0].name)} takes the win!`, `¡${escapeHtml(sorted[0].name)} se lleva la victoria!`, `${escapeHtml(sorted[0].name)} leva a vitória!`, `${escapeHtml(sorted[0].name)} remporte la victoire !`);
         const podium = sorted
           .map(
             (player, index) => `<div class="podium__row${winners.includes(player) ? " is-winner" : ""}" role="listitem">
               <span class="podium__rank" aria-hidden="true">${index + 1}</span>
-              <span class="podium__who"><strong>${escapeHtml(player.name)}</strong><small>${L(`${player.correct}/${player.attempts} correct · best streak ${player.bestStreak}`, `${player.correct}/${player.attempts} aciertos · mejor racha ${player.bestStreak}`, `${player.correct}/${player.attempts} certas · melhor sequência ${player.bestStreak}`)}</small></span>
+              <span class="podium__who"><strong>${escapeHtml(player.name)}</strong><small>${L(`${player.correct}/${player.attempts} correct · best streak ${player.bestStreak}`, `${player.correct}/${player.attempts} aciertos · mejor racha ${player.bestStreak}`, `${player.correct}/${player.attempts} certas · melhor sequência ${player.bestStreak}`, `${player.correct}/${player.attempts} bonnes réponses · meilleure série ${player.bestStreak}`)}</small></span>
               <span class="podium__score"><strong>${formatNumber(player.score)}</strong><small>pts</small></span>
             </div>`,
           )
           .join("");
         const modeLabel = MODE_LABEL[mode];
         const subtitle = tied
-          ? L(`Level on ${formatNumber(sorted[0].score)} pts at the top. Share a rematch and settle it.`, `Empate en lo más alto con ${formatNumber(sorted[0].score)} pts. Proponed una revancha y decidid quién gana.`, `Empate no topo com ${formatNumber(sorted[0].score)} pts. Propõe uma revanche e decidam quem ganha.`)
-          : L(`${escapeHtml(sorted[0].name)} finishes top of the ${format.count}-question ${format.name.toLowerCase()}. Here is how the room finished.`, `${escapeHtml(sorted[0].name)} acaba primero en el ${format.name.toLowerCase()} de ${format.count} preguntas. Así ha quedado la sala.`, `${escapeHtml(sorted[0].name)} termina em primeiro no ${format.name.toLowerCase()} de ${format.count} perguntas. Assim terminou a sala.`);
+          ? L(`Level on ${formatNumber(sorted[0].score)} pts at the top. Share a rematch and settle it.`, `Empate en lo más alto con ${formatNumber(sorted[0].score)} pts. Proponed una revancha y decidid quién gana.`, `Empate no topo com ${formatNumber(sorted[0].score)} pts. Propõe uma revanche e decidam quem ganha.`, `Égalité en tête avec ${formatNumber(sorted[0].score)} pts. Lance une revanche et départagez-vous.`)
+          : L(`${escapeHtml(sorted[0].name)} finishes top of the ${format.count}-question ${format.name.toLowerCase()}. Here is how the room finished.`, `${escapeHtml(sorted[0].name)} acaba primero en el ${format.name.toLowerCase()} de ${format.count} preguntas. Así ha quedado la sala.`, `${escapeHtml(sorted[0].name)} termina em primeiro no ${format.name.toLowerCase()} de ${format.count} perguntas. Assim terminou a sala.`, `${escapeHtml(sorted[0].name)} termine en tête du ${format.name.toLowerCase()} de ${format.count} questions. Voici comment la salle a terminé.`);
 
         html = `<div class="result__top">
-            <p class="kicker">${L(`Full-time · ${modeLabel} · ${format.name}`, `Final · ${modeLabel} · ${format.name}`, `Final · ${modeLabel} · ${format.name}`)}</p>
+            <p class="kicker">${L(`Full-time · ${modeLabel} · ${format.name}`, `Final · ${modeLabel} · ${format.name}`, `Final · ${modeLabel} · ${format.name}`, `Fin du match · ${modeLabel} · ${format.name}`)}</p>
             <h1 class="result__title" id="result-title" tabindex="-1">${title}</h1>
             <p class="result__sub">${subtitle}</p>
           </div>
-          <div class="result__podium" role="list" aria-label="${L("Final standings", "Clasificación final", "Classificação final")}">${podium}</div>
+          <div class="result__podium" role="list" aria-label="${L("Final standings", "Clasificación final", "Classificação final", "Classement final")}">${podium}</div>
           <div class="result__actions">
-            <button class="btn btn--primary btn--xl" type="button" data-result-action="again">${L("Rematch", "Revancha", "Revanche")} <span class="btn__arrow" aria-hidden="true">→</span></button>
-            <button class="btn btn--ghost" type="button" data-result-action="share">${L("Share score", "Compartir puntuación", "Partilhar pontuação")}</button>
-            <button class="btn btn--ghost" type="button" data-result-action="home">${L("Back to match sheet", "Volver a la ficha del partido", "Voltar à ficha do jogo")}</button>
+            <button class="btn btn--primary btn--xl" type="button" data-result-action="again">${L("Rematch", "Revancha", "Revanche", "Revanche")} <span class="btn__arrow" aria-hidden="true">→</span></button>
+            <button class="btn btn--ghost" type="button" data-result-action="share">${L("Share score", "Compartir puntuación", "Partilhar pontuação", "Partager le score")}</button>
+            <button class="btn btn--ghost" type="button" data-result-action="home">${L("Back to match sheet", "Volver a la ficha del partido", "Voltar à ficha do jogo", "Retour à la feuille de match")}</button>
           </div>
           <p class="result__verse">${escapeHtml(scribble)}</p>
           ${buildReviewHtml()}`;
@@ -1024,8 +1028,9 @@
             .join("\n")}\n¿Te animas? ${quizUrl}`,
           `⚽ Quiz de ${badge} — ${format.name} ${modeLabel}\n${sorted
             .map((player, index) => `${index + 1}. ${player.name} — ${formatNumber(player.score)} pts`)
-            .join("\n")}\nAtreves-te? ${quizUrl}`,
-        );
+            .join("\n")}\nAtreves-te? ${quizUrl}`, `⚽ Quiz ${badge} — ${format.name} ${modeLabel}\n${sorted
+            .map((player, index) => `${index + 1}. ${player.name} — ${formatNumber(player.score)} pts`)
+            .join("\n")}\nTu te sens prêt ? ${quizUrl}`);
         showConfetti = sorted[0].score > 0;
       }
 
@@ -1036,8 +1041,8 @@
       const resultTitle = $("#result-title", refs.resultContent);
       if (resultTitle) resultTitle.focus({ preventScroll: true });
       refs.live.textContent = multi
-        ? L(`Quiz complete. ${escapeHtml(sorted[0].name)} wins with ${formatNumber(sorted[0].score)} points.`, `Quiz terminado. ${escapeHtml(sorted[0].name)} gana con ${formatNumber(sorted[0].score)} puntos.`, `Quiz terminado. ${escapeHtml(sorted[0].name)} ganha com ${formatNumber(sorted[0].score)} pontos.`)
-        : L(`Quiz complete. Final score: ${formatNumber(scoreTotal)} points.`, `Quiz terminado. Puntuación final: ${formatNumber(scoreTotal)} puntos.`, `Quiz terminado. Pontuação final: ${formatNumber(scoreTotal)} pontos.`);
+        ? L(`Quiz complete. ${escapeHtml(sorted[0].name)} wins with ${formatNumber(sorted[0].score)} points.`, `Quiz terminado. ${escapeHtml(sorted[0].name)} gana con ${formatNumber(sorted[0].score)} puntos.`, `Quiz terminado. ${escapeHtml(sorted[0].name)} ganha com ${formatNumber(sorted[0].score)} pontos.`, `Quiz terminé. ${escapeHtml(sorted[0].name)} gagne avec ${formatNumber(sorted[0].score)} points.`)
+        : L(`Quiz complete. Final score: ${formatNumber(scoreTotal)} points.`, `Quiz terminado. Puntuación final: ${formatNumber(scoreTotal)} puntos.`, `Quiz terminado. Pontuação final: ${formatNumber(scoreTotal)} pontos.`, `Quiz terminé. Score final : ${formatNumber(scoreTotal)} points.`);
 
       if (showConfetti) launchConfetti();
       else hideConfetti();
@@ -1162,7 +1167,7 @@
       if (!loadHall().length) return;
       let confirmed = true;
       try {
-        confirmed = window.confirm(L("Clear the hall of fame on this device?", "¿Borrar el salón de la fama de este dispositivo?", "Limpar o salão da fama neste dispositivo?"));
+        confirmed = window.confirm(L("Clear the hall of fame on this device?", "¿Borrar el salón de la fama de este dispositivo?", "Limpar o salão da fama neste dispositivo?", "Vider le panthéon de cet appareil ?"));
       } catch (error) {
         confirmed = true;
       }
@@ -1181,7 +1186,7 @@
         startGame({ ...lastConfig, names: lastConfig.names.slice() });
       } else if (action === "share") {
         const ok = await copyText(lastShareText);
-        flashButton(button, ok ? L("Score copied!", "¡Puntuación copiada!", "Pontuação copiada!") : L("Copy failed", "No se pudo copiar", "Não foi possível copiar"));
+        flashButton(button, ok ? L("Score copied!", "¡Puntuación copiada!", "Pontuação copiada!", "Score copié !") : L("Copy failed", "No se pudo copiar", "Não foi possível copiar", "Copie impossible"));
       } else if (action === "home") {
         currentAttempt = null;
         stopTimer();
@@ -1225,7 +1230,7 @@
     renderHall();
     syncSetupUI();
     refs.startBtn.disabled = true;
-    if (refs.startLabel) refs.startLabel.textContent = L("Loading…", "Cargando…", "A carregar…");
+    if (refs.startLabel) refs.startLabel.textContent = L("Loading…", "Cargando…", "A carregar…", "Chargement…");
 
     // With 19 quizzes the topbar nav scrolls sideways on desktop. Center the
     // current quiz and fade the cut edges so clipped links do not look broken.
@@ -1258,7 +1263,7 @@
     } catch (error) {
       quizLoadError = true;
       refs.startBtn.disabled = true;
-      showSetupError(L("The quiz questions could not load. Check your connection, then refresh the page.", "No se pudieron cargar las preguntas. Comprueba tu conexión y recarga la página.", "Não foi possível carregar as perguntas. Verifica a tua ligação e recarrega a página."));
+      showSetupError(L("The quiz questions could not load. Check your connection, then refresh the page.", "No se pudieron cargar las preguntas. Comprueba tu conexión y recarga la página.", "Não foi possível carregar as perguntas. Verifica a tua ligação e recarrega a página.", "Les questions n'ont pas pu se charger. Vérifie ta connexion, puis recharge la page."));
     }
   }
 
