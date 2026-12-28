@@ -271,6 +271,21 @@ body[data-view="hub"] .bg > * {
   animation: panel-in 0.28s ease both;
 }
 
+/* Sub-tabs inside a country panel (Brazil: Pro / Amateur) */
+
+.hub__country-tabs--sub {
+  margin: -8px 0 22px;
+}
+
+.hub__country-tabs--sub .hub__country-tab {
+  padding: 6px 11px 6px 13px;
+  font-size: 0.79rem;
+}
+
+.hub__group {
+  animation: panel-in 0.28s ease both;
+}
+
 .hub__countries {
   margin-top: 2px;
 }

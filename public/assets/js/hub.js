@@ -72,6 +72,41 @@
     });
   });
 
+  /* Sub-tabs inside a country panel (for example Brazil: Pro / Amateur). */
+  function activateGroup(scope, id, { focus = false } = {}) {
+    const tabs = Array.from(scope.querySelectorAll("[data-hub-group]"));
+    const panels = Array.from(scope.querySelectorAll("[data-hub-group-panel]"));
+    tabs.forEach((tab) => {
+      const active = tab.getAttribute("data-hub-group") === id;
+      tab.classList.toggle("is-active", active);
+      tab.setAttribute("aria-selected", active ? "true" : "false");
+      tab.tabIndex = active ? 0 : -1;
+      if (active && focus) tab.focus();
+    });
+    panels.forEach((panel) => {
+      panel.hidden = panel.getAttribute("data-hub-group-panel") !== id;
+    });
+  }
+
+  const groupTabs = Array.from(document.querySelectorAll(".hub__country-tabs--sub"));
+  groupTabs.forEach((group) => {
+    const scope = group.closest("[data-hub-country-panel]") || group.closest("[data-hub-panel]") || document;
+    const tabs = Array.from(group.querySelectorAll("[data-hub-group]"));
+    tabs.forEach((tab, index) => {
+      tab.addEventListener("click", () => activateGroup(scope, tab.getAttribute("data-hub-group")));
+      tab.addEventListener("keydown", (event) => {
+        let nextIndex = null;
+        if (event.key === "ArrowRight" || event.key === "ArrowDown") nextIndex = (index + 1) % tabs.length;
+        else if (event.key === "ArrowLeft" || event.key === "ArrowUp") nextIndex = (index - 1 + tabs.length) % tabs.length;
+        else if (event.key === "Home") nextIndex = 0;
+        else if (event.key === "End") nextIndex = tabs.length - 1;
+        if (nextIndex === null) return;
+        event.preventDefault();
+        activateGroup(scope, tabs[nextIndex].getAttribute("data-hub-group"), { focus: true });
+      });
+    });
+  });
+
   /* Deep link: /#card-arsenal should open the right tab (and country) and scroll to the card. */
   function openHashTarget() {
     const id = decodeURIComponent(window.location.hash.replace(/^#/, ""));
@@ -83,6 +118,8 @@
       activate(panel.getAttribute("data-hub-panel"));
       const country = target.closest("[data-hub-country-panel]");
       if (country && panel) activateCountry(panel, country.getAttribute("data-hub-country-panel"));
+      const group = target.closest("[data-hub-group-panel]");
+      if (group && country) activateGroup(country, group.getAttribute("data-hub-group-panel"));
       if (id.startsWith("card-")) {
         window.setTimeout(() => target.scrollIntoView({ behavior: "smooth", block: "start" }), 60);
       }
@@ -96,10 +133,10 @@
   if (whatsappBtn) {
     const siteUrl = window.location.origin + HOME_PATH;
     const text = L(
-      `Three Lions Quiz — 133 free football quizzes. Pick your badge and prove your football knowledge: ${siteUrl}`,
-      `Three Lions Quiz — 133 quizzes de fútbol gratis. Elige tu escudo y demuestra lo que sabes de fútbol: ${siteUrl}`,
-      `Three Lions Quiz — 133 quizzes de futebol gratuitos. Escolhe o teu emblema e prova que percebes de futebol: ${siteUrl}`,
-      `Three Lions Quiz — 133 quiz de foot gratuits. Choisis ton écusson et montre ce que tu sais de foot : ${siteUrl}`,
+      `Three Lions Quiz — 134 free football quizzes. Pick your badge and prove your football knowledge: ${siteUrl}`,
+      `Three Lions Quiz — 134 quizzes de fútbol gratis. Elige tu escudo y demuestra lo que sabes de fútbol: ${siteUrl}`,
+      `Three Lions Quiz — 134 quizzes de futebol gratuitos. Escolhe o teu emblema e prova que percebes de futebol: ${siteUrl}`,
+      `Three Lions Quiz — 134 quiz de foot gratuits. Choisis ton écusson et montre ce que tu sais de foot : ${siteUrl}`,
     );
     whatsappBtn.href = `https://wa.me/?text=${encodeURIComponent(text)}`;
   }
@@ -135,10 +172,10 @@
         await navigator.share({
           title: "Three Lions Quiz",
           text: L(
-            "One hundred and thirty-three football quizzes. Pick your badge and prove you know your football.",
-            "Ciento treinta y tres quizzes de fútbol. Elige tu escudo y demuestra lo que sabes de fútbol.",
-            "Cento e trinta e três quizzes de futebol. Escolhe o teu emblema e prova que percebes de futebol.",
-            "Cent trente-trois quiz de football. Choisis ton écusson et montre que tu connais ton football.",
+            "One hundred and thirty-four football quizzes. Pick your badge and prove you know your football.",
+            "Ciento treinta y cuatro quizzes de fútbol. Elige tu escudo y demuestra lo que sabes de fútbol.",
+            "Cento e trinta e quatro quizzes de futebol. Escolhe o teu emblema e prova que percebes de futebol.",
+            "Cent trente-quatre quiz de football. Choisis ton écusson et montre que tu connais ton football.",
           ),
           url,
         });

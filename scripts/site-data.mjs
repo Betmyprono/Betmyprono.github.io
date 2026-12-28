@@ -6,7 +6,7 @@ export const site = {
   shortName: "Three Lions Quiz",
   tagline: "The England football quiz",
   description:
-    "One hundred and thirty-three fan-made football quizzes: England, twenty Premier League clubs, twenty-four Championship clubs, twenty-four League One clubs, twenty-four League Two clubs, eleven amateur clubs, twenty-three European giants from seven countries, Boca Juniors, River Plate, Flamengo and Palmeiras in South America and two Football culture quizzes. 6974 questions, four formats and four ways to play.",
+    "One hundred and thirty-four fan-made football quizzes: England, twenty Premier League clubs, twenty-four Championship clubs, twenty-four League One clubs, twenty-four League Two clubs, eleven amateur clubs, twenty-three European giants from seven countries, Boca Juniors, River Plate, Flamengo and Palmeiras in South America, E.C. Maresia in the Amateur tab for Brazil and two Football culture quizzes. 7027 questions, four formats and four ways to play.",
   url: "https://betmyprono.github.io",
   // The Cloudflare Worker on Freebuff serves rooms, visits and analytics.
   apiBase: "https://football-quizz-threelions.freebuff.site",
@@ -53,7 +53,7 @@ export const categories = [
     id: "south-america",
     label: "South America",
     aria: "South American clubs",
-    blurb: "The giants of South America. Pick a country: Argentina's Boca Juniors and River Plate, or Brazil's Flamengo and Palmeiras.",
+    blurb: "The giants of South America. Pick a country: Argentina's Boca Juniors and River Plate, or Brazil's Flamengo and Palmeiras, plus E.C. Maresia from Capão Redondo in the Amateur tab.",
   },
   {
     id: "three-lions",
@@ -81,7 +81,14 @@ export const europeCountries = [
 
 export const southAmericaCountries = [
   { id: "argentina", label: "Argentina" },
-  { id: "brazil", label: "Brazil" },
+  {
+    id: "brazil",
+    label: "Brazil",
+    groups: [
+      { id: "pro", label: "Pro" },
+      { id: "amateur", label: "Amateur" },
+    ],
+  },
 ];
 
 export const formats = [
@@ -3767,6 +3774,42 @@ export const quizzes = [
     },
     footerName: "Palmeiras",
     song: "Avanti, Palestra!",
+  },
+  {
+    slug: "maresia",
+    category: "south-america",
+    country: "brazil",
+    group: "amateur",
+    navLabel: "Maresia",
+    badge: "E.C. Maresia",
+    cardTitle: "The ultimate E.C. Maresia quiz",
+    heroTop: "The ultimate quiz",
+    heroAccent: "for E.C. Maresia",
+    since: "2011",
+    kicker: "Since 2011 · 53 questions",
+    shortLead:
+      "From a futsal court in Parelheiros to the elite of the várzea: 53 questions on the Caramujo, Capão Redondo, the Copa Ferradura and the 2026 Copa Sabesp.",
+    lead:
+      "From 2011 to today: <strong>53 questions</strong> to find out if you really know E.C. Maresia. Play solo, in a duel, with 3 or 4 mates in Multi, or open an online room and play from your own phones.",
+    cta: "the E.C. Maresia quiz",
+    scribble: "Vai, Caramujo!",
+    posterTag: "100% yellow & blue",
+    posterStamp: "EST. 2011 · CAPÃO REDONDO, SÃO PAULO",
+    heroStats: [
+      { value: "2011", label: "Futsal project" },
+      { value: "2023", label: "Copa Ferradura champion" },
+    ],
+    imageAlt:
+      "Retro illustrated poster of a small community football ground in Capão Redondo, São Paulo: a green synthetic pitch with white lines, a bright yellow wall and a blue-and-yellow covered stand, a white goal, colourful houses and trees behind; in the background, São Paulo's landmarks at sunset, the red MASP building, the Ibirapuera Oca and obelisk, a cable-stayed bridge, the Pacaembu stadium and the Guarapiranga reservoir; in front, a cheerful cartoon snail mascot (caramujo) in a yellow and blue shirt and scarf waves with a football, a vintage leather football and a yellow and blue scarf at the bottom left, yellow and blue stars and a ribbon that reads VAI, CARAMUJO!",
+    colors: {
+      primary: "#e0a90a",
+      deep: "#0a1c3d",
+      accent: "#ffd34d",
+      hi: "#fff0b0",
+      on: "#ffffff",
+    },
+    footerName: "E.C. Maresia",
+    song: "Vai, Caramujo!",
   },
   {
     slug: "barcelona",

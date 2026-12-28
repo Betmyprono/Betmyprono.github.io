@@ -1,0 +1,694 @@
+{
+  "id": "maresia",
+  "questions": [
+    {
+      "theme": "Nacido en Parelheiros",
+      "level": 1,
+      "q": "¿En qué distrito de São Paulo nació el E.C. Maresia?",
+      "options": [
+        "Capão Redondo",
+        "Parelheiros",
+        "Tatuapé",
+        "Santana"
+      ],
+      "answer": 1,
+      "fact": "El E.C. Maresia nació en Parelheiros, en el extremo sur de São Paulo, antes de trasladar su sede a Capão Redondo."
+    },
+    {
+      "theme": "Nacido en Parelheiros",
+      "level": 1,
+      "q": "¿Quién fundó el E.C. Maresia?",
+      "options": [
+        "Los hermanos Ivan y Danilo",
+        "Los primos Marcos y Paulo",
+        "Un grupo de ferroviarios",
+        "Tres maestros de Santo André"
+      ],
+      "answer": 0,
+      "fact": "El club fue fundado por los hermanos Ivan y Danilo; Ivan es el presidente."
+    },
+    {
+      "theme": "Nacido en Parelheiros",
+      "level": 1,
+      "q": "¿En qué deporte empezó el E.C. Maresia?",
+      "options": [
+        "Fútbol de playa",
+        "Futevóley",
+        "Baloncesto",
+        "Fútbol sala (futsal)"
+      ],
+      "answer": 3,
+      "fact": "El Maresia empezó como proyecto de fútbol sala el 1 de mayo de 2011, diez años antes de su proyecto de fútbol de campo."
+    },
+    {
+      "theme": "Nacido en Parelheiros",
+      "level": 2,
+      "q": "¿En qué fecha arrancó el proyecto de fútbol sala del Maresia?",
+      "options": [
+        "1 de enero de 2001",
+        "1 de mayo de 2021",
+        "1 de mayo de 2011",
+        "26 de agosto de 2014"
+      ],
+      "answer": 2,
+      "fact": "El perfil oficial del club indica 01/05/2011 para el proyecto de fútbol sala y 01/05/2021 para el de campo."
+    },
+    {
+      "theme": "Nacido en Parelheiros",
+      "level": 1,
+      "q": "¿Dónde está Parelheiros, donde empezó el club?",
+      "options": [
+        "En el extremo este de São Paulo",
+        "En el extremo sur de São Paulo",
+        "Al norte, más allá del Tietê",
+        "En el centro histórico"
+      ],
+      "answer": 1,
+      "fact": "Parelheiros forma, junto con Marsilac, la subprefectura de Parelheiros, en el extremo sur de São Paulo; entre los dos distritos ocupan casi una cuarta parte de la ciudad."
+    },
+    {
+      "theme": "Nacido en Parelheiros",
+      "level": 3,
+      "q": "¿Qué parte del territorio de São Paulo ocupa la subprefectura de Parelheiros?",
+      "options": [
+        "Casi una cuarta parte",
+        "Alrededor de una décima parte",
+        "La mitad",
+        "Cerca del 5 %"
+      ],
+      "answer": 0,
+      "fact": "Parelheiros y Marsilac ocupan 353,5 km², casi el 25 % de los 1.523 km² de São Paulo."
+    },
+    {
+      "theme": "Nacido en Parelheiros",
+      "level": 2,
+      "q": "¿Qué área protegida municipal, creada en 2001, cubre buena parte de Parelheiros?",
+      "options": [
+        "APA Cantareira",
+        "Parque Ibirapuera",
+        "Parque Villa-Lobos",
+        "APA Capivari-Monos"
+      ],
+      "answer": 3,
+      "fact": "La APA Capivari-Monos se creó el 9 de junio de 2001, la primera unidad de conservación municipal de São Paulo, con 25.138 hectáreas."
+    },
+    {
+      "theme": "Nacido en Parelheiros",
+      "level": 3,
+      "q": "El cráter de Colônia, estudiado por un posible impacto de meteorito, está en ¿qué distrito de São Paulo?",
+      "options": [
+        "Ipiranga",
+        "Pinheiros",
+        "Parelheiros",
+        "Mooca"
+      ],
+      "answer": 2,
+      "fact": "El cráter de Colônia está en Parelheiros, dentro de la APA Capivari-Monos, y se estudia por su posible origen meteorítico."
+    },
+    {
+      "theme": "El Caramujo",
+      "level": 1,
+      "q": "¿Qué animal es la mascota del E.C. Maresia?",
+      "options": [
+        "Una rana",
+        "Un caracol (caramujo)",
+        "Un cangrejo",
+        "Una gaviota"
+      ],
+      "answer": 1,
+      "fact": "La mascota del club es el caramujo, un caracol, y el apodo del equipo también es Caramujo."
+    },
+    {
+      "theme": "El Caramujo",
+      "level": 1,
+      "q": "'Maresia' en portugués significa brisa del mar. ¿Qué inspiró en realidad el nombre del club?",
+      "options": [
+        "Las muchas babosas de la región donde nació",
+        "La playa de Santos",
+        "Una calle de Capão Redondo",
+        "El apellido del presidente"
+      ],
+      "answer": 0,
+      "fact": "Aunque suena a brisa marina, el nombre viene de las babosas (lesmas) de la región donde nació el club."
+    },
+    {
+      "theme": "El Caramujo",
+      "level": 2,
+      "q": "¿Por qué se eligió el caracol como símbolo del club?",
+      "options": [
+        "Es el animal más rápido de Capão Redondo",
+        "Era la forma del antiguo escudo",
+        "Solo vive en Parelheiros",
+        "Su movimiento lento refleja el estilo y la identidad del equipo"
+      ],
+      "answer": 3,
+      "fact": "El movimiento lento del caracol simboliza el estilo y la identidad del equipo."
+    },
+    {
+      "theme": "El Caramujo",
+      "level": 1,
+      "q": "¿Cuáles son los colores del E.C. Maresia?",
+      "options": [
+        "Rojo y blanco",
+        "Verde y amarillo",
+        "Amarillo y azul",
+        "Negro y azul"
+      ],
+      "answer": 2,
+      "fact": "El club juega de amarillo y azul (amarelo e azul)."
+    },
+    {
+      "theme": "El Caramujo",
+      "level": 1,
+      "q": "¿Qué significa la 'E.C.' de E.C. Maresia?",
+      "options": [
+        "Estádio Central",
+        "Esporte Clube",
+        "Escola de Craques",
+        "Esporte e Cultura"
+      ],
+      "answer": 1,
+      "fact": "El nombre completo del club es Esporte Clube Maresia."
+    },
+    {
+      "theme": "El Caramujo",
+      "level": 3,
+      "q": "¿Cuántos seguidores tenía la cuenta oficial de Instagram del club (@e.c.maresia) en 2026?",
+      "options": [
+        "Unos 8.000",
+        "Unos 800",
+        "Unos 80.000",
+        "Unos 280.000"
+      ],
+      "answer": 0,
+      "fact": "En 2026, el Instagram del club, @e.c.maresia, tenía unos 8.000 seguidores (8.200 en el perfil de la Copa Sabesp)."
+    },
+    {
+      "theme": "Capão Redondo y la Zona Sur",
+      "level": 1,
+      "q": "¿En qué zona de São Paulo está Capão Redondo?",
+      "options": [
+        "Zona Norte",
+        "Zona Este",
+        "Zona Oeste",
+        "Zona Sur"
+      ],
+      "answer": 3,
+      "fact": "Capão Redondo está en la Zona Sur de São Paulo, en la subprefectura de Campo Limpo."
+    },
+    {
+      "theme": "Capão Redondo y la Zona Sur",
+      "level": 2,
+      "q": "¿A qué subprefectura pertenece Capão Redondo?",
+      "options": [
+        "Sé",
+        "Santana",
+        "Campo Limpo",
+        "Lapa"
+      ],
+      "answer": 2,
+      "fact": "Capão Redondo pertenece a la subprefectura de Campo Limpo, en la Zona Sur."
+    },
+    {
+      "theme": "Capão Redondo y la Zona Sur",
+      "level": 3,
+      "q": "¿Cuántos habitantes tenía Capão Redondo en el censo de 2022?",
+      "options": [
+        "Unos 27.000",
+        "Unos 270.000",
+        "Unos 90.000",
+        "Unos 1,2 millones"
+      ],
+      "answer": 1,
+      "fact": "El censo de 2022 contó 270.767 residentes en Capão Redondo, uno de los distritos más poblados de São Paulo."
+    },
+    {
+      "theme": "Capão Redondo y la Zona Sur",
+      "level": 2,
+      "q": "¿Qué embalse está cerca de Capão Redondo?",
+      "options": [
+        "Guarapiranga",
+        "Billings",
+        "Cantareira",
+        "Taiaçupeba"
+      ],
+      "answer": 0,
+      "fact": "Capão Redondo está cerca del embalse de Guarapiranga, a unos 23 km del centro de São Paulo."
+    },
+    {
+      "theme": "Capão Redondo y la Zona Sur",
+      "level": 2,
+      "q": "¿Qué escritor ambientó en Capão Redondo su primera novela, 'Capão Pecado' (2000)?",
+      "options": [
+        "Milton Hatoum",
+        "Carolina Maria de Jesus",
+        "Marcelo Rubens Paiva",
+        "Ferréz"
+      ],
+      "answer": 3,
+      "fact": "Ferréz publicó 'Capão Pecado' en 2000, una novela ambientada en Capão Redondo."
+    },
+    {
+      "theme": "Capão Redondo y la Zona Sur",
+      "level": 2,
+      "q": "El proyecto 'Triângulo da Várzea' une Capão Redondo con ¿otros dos distritos?",
+      "options": [
+        "Pinheiros y Vila Madalena",
+        "Mooca y Tatuapé",
+        "Jardim Ângela y Jardim São Luís",
+        "Santana y Tucuruvi"
+      ],
+      "answer": 2,
+      "fact": "El Triângulo da Várzea abarca Capão Redondo, Jardim Ângela y Jardim São Luís; allí se disputó la Copa Sesc de Fútbol de Várzea en 2023, 2024 y 2025."
+    },
+    {
+      "theme": "Capão Redondo y la Zona Sur",
+      "level": 3,
+      "q": "¿En qué distrito se jugó la Copa Sesc de Fútbol de Várzea de 2023?",
+      "options": [
+        "Jardim Ângela",
+        "Capão Redondo",
+        "Jardim São Luís",
+        "Campo Limpo"
+      ],
+      "answer": 1,
+      "fact": "La Copa Sesc de Fútbol de Várzea se jugó en Capão Redondo en 2023, en Jardim Ângela en 2024 y en Jardim São Luís en 2025."
+    },
+    {
+      "theme": "Del futsal al campo",
+      "level": 3,
+      "q": "¿En qué fecha arrancó el proyecto de campo del Maresia?",
+      "options": [
+        "1 de mayo de 2021",
+        "1 de mayo de 2011",
+        "1 de enero de 2019",
+        "1 de mayo de 2016"
+      ],
+      "answer": 0,
+      "fact": "El proyecto de fútbol de campo ('Projeto Campo') arrancó el 1 de mayo de 2021, diez años después del de fútbol sala."
+    },
+    {
+      "theme": "Del futsal al campo",
+      "level": 1,
+      "q": "¿Cuántos años separan el inicio del proyecto de fútbol sala del proyecto de campo?",
+      "options": [
+        "2 años",
+        "5 años",
+        "15 años",
+        "10 años"
+      ],
+      "answer": 3,
+      "fact": "El fútbol sala empezó el 1 de mayo de 2011 y el proyecto de campo el 1 de mayo de 2021: exactamente 10 años después."
+    },
+    {
+      "theme": "Del futsal al campo",
+      "level": 2,
+      "q": "¿Qué empujó al E.C. Maresia del fútbol sala al fútbol de campo?",
+      "options": [
+        "La ciudad construyó un estadio nuevo",
+        "Un patrocinador exigió jugar a 11",
+        "La pandemia cerró las canchas",
+        "El club fue expulsado del fútbol sala"
+      ],
+      "answer": 2,
+      "fact": "Durante la pandemia de covid-19 se cerraron las canchas de fútbol sala y el club pasó al fútbol de campo."
+    },
+    {
+      "theme": "Del futsal al campo",
+      "level": 2,
+      "q": "¿Cómo acabó la sede del club en Capão Redondo?",
+      "options": [
+        "El club ganó un campo en un sorteo",
+        "El presidente Ivan se mudó allí y montó la sede del club",
+        "Parelheiros prohibió el fútbol",
+        "El estado trasladó el club"
+      ],
+      "answer": 1,
+      "fact": "El presidente Ivan se mudó a Capão Redondo y el club estableció allí su sede."
+    },
+    {
+      "theme": "Del futsal al campo",
+      "level": 1,
+      "q": "¿Cuántos jugadores tiene cada equipo de fútbol sala en la cancha?",
+      "options": [
+        "Cinco",
+        "Cuatro",
+        "Seis",
+        "Siete"
+      ],
+      "answer": 0,
+      "fact": "El fútbol sala se juega cinco contra cinco, con los porteros incluidos."
+    },
+    {
+      "theme": "Del futsal al campo",
+      "level": 1,
+      "q": "¿Dónde se juega el fútbol sala?",
+      "options": [
+        "Sobre césped",
+        "Sobre arena",
+        "En un campo de tierra",
+        "En una cancha dura cubierta"
+      ],
+      "answer": 3,
+      "fact": "El fútbol sala se juega en una cancha dura, más pequeña que un campo de fútbol."
+    },
+    {
+      "theme": "Del futsal al campo",
+      "level": 2,
+      "q": "¿Cuánto dura un partido oficial de fútbol sala?",
+      "options": [
+        "Dos partes de 45 minutos",
+        "Cuatro cuartos de 12 minutos",
+        "Dos partes de 20 minutos",
+        "Dos partes de 30 minutos"
+      ],
+      "answer": 2,
+      "fact": "Un partido de fútbol sala tiene dos partes de 20 minutos cada una."
+    },
+    {
+      "theme": "La Copa Sabesp 2026",
+      "level": 2,
+      "q": "¿Qué edición de la Copa Sabesp de Futebol de Várzea jugó el Maresia en 2026?",
+      "options": [
+        "La primera",
+        "La segunda",
+        "La quinta",
+        "La décima"
+      ],
+      "answer": 1,
+      "fact": "La Copa Sabesp de Futebol de Várzea de 2026 fue la segunda edición del torneo."
+    },
+    {
+      "theme": "La Copa Sabesp 2026",
+      "level": 1,
+      "q": "¿Cuántos equipos jugaron la Copa Sabesp 2026?",
+      "options": [
+        "16",
+        "8",
+        "24",
+        "32"
+      ],
+      "answer": 0,
+      "fact": "Dieciséis de los mejores equipos amateurs de São Paulo, Osasco, Arujá y Santos jugaron la Copa Sabesp 2026."
+    },
+    {
+      "theme": "La Copa Sabesp 2026",
+      "level": 2,
+      "q": "¿Dónde se presentó oficialmente la Copa Sabesp 2026?",
+      "options": [
+        "En el Maracanã",
+        "En Vila Belmiro",
+        "En el Allianz Parque",
+        "En el Museu do Futebol"
+      ],
+      "answer": 3,
+      "fact": "La presentación y el congreso técnico se celebraron en el Museu do Futebol, con la presentación de las camisetas, el balón y el trofeo."
+    },
+    {
+      "theme": "La Copa Sabesp 2026",
+      "level": 2,
+      "q": "¿Qué club eliminó al Maresia en octavos de final de la Copa Sabesp 2026?",
+      "options": [
+        "SC Cohab",
+        "EC Tiradentes",
+        "Ajax FC (Vila Rica)",
+        "SE Dale Capela"
+      ],
+      "answer": 2,
+      "fact": "El Ajax FC, de Vila Rica, ganó 1-0 al E.C. Maresia en octavos de final el 23 de mayo de 2026."
+    },
+    {
+      "theme": "La Copa Sabesp 2026",
+      "level": 3,
+      "q": "¿Cuál fue el resultado del Ajax FC - E.C. Maresia en la Copa Sabesp 2026?",
+      "options": [
+        "2-1",
+        "1-0",
+        "0-0 (4-3 en penaltis)",
+        "3-1"
+      ],
+      "answer": 1,
+      "fact": "El Ajax FC ganó 1-0 y luego alcanzó los cuartos de final."
+    },
+    {
+      "theme": "La Copa Sabesp 2026",
+      "level": 3,
+      "q": "¿En qué fecha jugó el Maresia su partido de la Copa Sabesp 2026?",
+      "options": [
+        "23 de mayo de 2026",
+        "6 de mayo de 2026",
+        "13 de junio de 2026",
+        "20 de junio de 2026"
+      ],
+      "answer": 0,
+      "fact": "Los octavos de final se jugaron los días 23 y 24 de mayo de 2026, en el campo Toca da Coruja de Osasco."
+    },
+    {
+      "theme": "La Copa Sabesp 2026",
+      "level": 2,
+      "q": "¿Dónde jugó el Maresia su partido de la Copa Sabesp 2026?",
+      "options": [
+        "En el estadio Nicolau Alayon de Água Branca",
+        "En el estadio do Pacaembu",
+        "En la Arena Barueri",
+        "En la Toca da Coruja, el campo del AA Vila Izabel en Osasco"
+      ],
+      "answer": 3,
+      "fact": "Los octavos de final se jugaron en el campo del AA Vila Izabel, la Toca da Coruja, en Osasco."
+    },
+    {
+      "theme": "La Copa Sabesp 2026",
+      "level": 2,
+      "q": "¿Qué club ganó la Copa Sabesp 2026?",
+      "options": [
+        "EC Tiradentes",
+        "Ajax FC",
+        "SE Dale Capela",
+        "Marcone FC"
+      ],
+      "answer": 2,
+      "fact": "El SE Dale Capela ganó 6-5 en penaltis al EC Tiradentes tras el 1-1 del 20 de junio de 2026 en el estadio Nicolau Alayon."
+    },
+    {
+      "theme": "La Copa Sabesp 2026",
+      "level": 3,
+      "q": "El Maresia fue uno de los dos equipos de la Zona Sur en la Copa Sabesp 2026. ¿Cuál fue el otro?",
+      "options": [
+        "SC D'Ávila",
+        "SC Cohab",
+        "AE Boa Esperança",
+        "AD Vila Real"
+      ],
+      "answer": 1,
+      "fact": "La Zona Sur estuvo representada por el SC Cohab y el E.C. Maresia; el SC D'Ávila y el AD Vila Real vinieron de Osasco y Arujá."
+    },
+    {
+      "theme": "Títulos y copas",
+      "level": 2,
+      "q": "¿Qué copa ganó el E.C. Maresia en 2023?",
+      "options": [
+        "Copa Ferradura",
+        "Copa Kaiser",
+        "Copa Sesc",
+        "Copa Sabesp"
+      ],
+      "answer": 0,
+      "fact": "El E.C. Maresia fue campeón de la Copa Ferradura en 2023, como figura en el perfil oficial del club."
+    },
+    {
+      "theme": "Títulos y copas",
+      "level": 2,
+      "q": "¿Cuál de estos es también un título del E.C. Maresia?",
+      "options": [
+        "Copa Libertadores",
+        "Copa do Brasil",
+        "Copa Sul-Americana",
+        "Copa da Amizade"
+      ],
+      "answer": 3,
+      "fact": "El perfil del club en la Copa Sabesp cita la Copa da Amizade y la Copa Ferradura entre sus principales logros."
+    },
+    {
+      "theme": "Títulos y copas",
+      "level": 2,
+      "q": "¿Dónde se juega la Copa Ferradura?",
+      "options": [
+        "En el estadio de Morumbi",
+        "En el Neo Química Arena",
+        "En el CDC Ferradura, en Jabaquara",
+        "En el estadio do Pacaembu"
+      ],
+      "answer": 2,
+      "fact": "La Copa Ferradura se juega en el CDC Ferradura, Rua Adelino da Fontoura 404, Jardim Jabaquara, en la Zona Sur de São Paulo."
+    },
+    {
+      "theme": "Títulos y copas",
+      "level": 2,
+      "q": "En São Paulo, ¿qué es un CDC?",
+      "options": [
+        "Una sede de la federación estatal",
+        "Un club deportivo comunitario en suelo municipal gestionado por una asociación local",
+        "Un gimnasio privado para clubes profesionales",
+        "Un programa de televisión sobre fútbol"
+      ],
+      "answer": 1,
+      "fact": "CDC significa Clube da Comunidade: clubes deportivos comunitarios en terrenos municipales gestionados por asociaciones locales; la ciudad tenía unos 284."
+    },
+    {
+      "theme": "Títulos y copas",
+      "level": 3,
+      "q": "Además de la categoría libre Esporte, ¿qué categorías incluye la Copa Ferradura?",
+      "options": [
+        "Más de 40 y más de 50 años",
+        "Sub-13 y sub-15",
+        "Solo femenino",
+        "Solo sub-20"
+      ],
+      "answer": 0,
+      "fact": "La Copa Ferradura se juega en las categorías Esporte (libre), 40+ y 50+."
+    },
+    {
+      "theme": "Títulos y copas",
+      "level": 3,
+      "q": "¿En qué subprefectura está el CDC Ferradura?",
+      "options": [
+        "Campo Limpo",
+        "Parelheiros",
+        "M'Boi Mirim",
+        "Jabaquara"
+      ],
+      "answer": 3,
+      "fact": "El CDC Ferradura está en Jardim Jabaquara, Rua Adelino da Fontoura 404, en la subprefectura de Jabaquara."
+    },
+    {
+      "theme": "Títulos y copas",
+      "level": 3,
+      "q": "¿Qué dos fechas muestra la biografía de Instagram del club para sus proyectos?",
+      "options": [
+        "01/01/2011 y 01/01/2021",
+        "01/05/2016 y 01/05/2026",
+        "01/05/2011 y 01/05/2021",
+        "01/05/2001 y 01/05/2011"
+      ],
+      "answer": 2,
+      "fact": "La biografía de @e.c.maresia indica 'Projeto Futsal: 01/05/2011' y 'Projeto Campo: 01/05/2021'."
+    },
+    {
+      "theme": "La várzea",
+      "level": 2,
+      "q": "¿A qué se refería originalmente 'várzea' en São Paulo?",
+      "options": [
+        "A las colinas de Santana",
+        "A las llanuras de inundación del río Tietê",
+        "A las playas de la costa",
+        "A los depósitos de tren de Luz"
+      ],
+      "answer": 1,
+      "fact": "El fútbol echó raíces en las llanuras del Tietê a principios del siglo XX; hoy 'varzeano' significa fútbol popular y amateur."
+    },
+    {
+      "theme": "La várzea",
+      "level": 1,
+      "q": "¿Qué gran club se fundó en 1910 cerca del río Tietê?",
+      "options": [
+        "Corinthians",
+        "Palmeiras",
+        "São Paulo",
+        "Santos"
+      ],
+      "answer": 0,
+      "fact": "El Corinthians se fundó en 1910 en Bom Retiro, cerca del Tietê, por trabajadores del barrio."
+    },
+    {
+      "theme": "La várzea",
+      "level": 2,
+      "q": "¿Cuándo se jugó la primera Copa Kaiser?",
+      "options": [
+        "1985",
+        "2005",
+        "2010",
+        "1995"
+      ],
+      "answer": 3,
+      "fact": "La primera Copa Kaiser se jugó en 1995; el CA Paulistano, de Jardim Coimbra, fue el primer campeón."
+    },
+    {
+      "theme": "La várzea",
+      "level": 3,
+      "q": "¿Qué club ganó la última Copa Kaiser en 2014?",
+      "options": [
+        "Ajax FC (Vila Rica)",
+        "AA Boa Esperança",
+        "Nove de Julho",
+        "EC Classe A"
+      ],
+      "answer": 2,
+      "fact": "El Nove de Julho, de Casa Verde, ganó la última Copa Kaiser en 2014, una edición con 192 equipos."
+    },
+    {
+      "theme": "La várzea",
+      "level": 3,
+      "q": "¿Qué club es el único bicampeón de la Copa Kaiser?",
+      "options": [
+        "Ajax FC (Vila Rica)",
+        "AA Boa Esperança",
+        "Nove de Julho",
+        "EC Riachuelo"
+      ],
+      "answer": 1,
+      "fact": "El AA Boa Esperança, de São Mateus, ganó la Copa Kaiser en 1996 y 2000."
+    },
+    {
+      "theme": "La várzea",
+      "level": 2,
+      "q": "¿Qué club ganó la Copa Kaiser 2012 y después eliminó al Maresia de la Copa Sabesp?",
+      "options": [
+        "Ajax FC (Vila Rica)",
+        "Marcone FC",
+        "EC Tiradentes",
+        "SC Cohab"
+      ],
+      "answer": 0,
+      "fact": "El Ajax FC, de Vila Rica, ganó la Copa Kaiser 2012 y venció 1-0 al Maresia en la Copa Sabesp 2026."
+    },
+    {
+      "theme": "La várzea",
+      "level": 2,
+      "q": "¿Dónde está el Museu do Futebol, que acogió la presentación de la Copa Sabesp 2026?",
+      "options": [
+        "En el Maracanã",
+        "En el parque Ibirapuera",
+        "Dentro del edificio Copan",
+        "Dentro del estadio do Pacaembu"
+      ],
+      "answer": 3,
+      "fact": "El Museu do Futebol está dentro del estadio do Pacaembu, en la Praça Charles Miller, en São Paulo."
+    },
+    {
+      "theme": "La várzea",
+      "level": 3,
+      "q": "¿En qué fecha se juegan las finales de la Copa Sesc de Futebol de Várzea?",
+      "options": [
+        "El 1 de mayo, Día del Trabajo",
+        "El 7 de septiembre, Día de la Independencia",
+        "El 20 de noviembre, Día de la Conciencia Negra",
+        "El 25 de enero, cumpleaños de São Paulo"
+      ],
+      "answer": 2,
+      "fact": "Las finales de la Copa Sesc se juegan el 20 de noviembre, Día Nacional de Zumbi y de la Conciencia Negra."
+    },
+    {
+      "theme": "La várzea",
+      "level": 2,
+      "q": "¿Qué exjugador del Maresia es un mediocentro defensivo que jugó en el Ponte Preta en 2026?",
+      "options": [
+        "Romário",
+        "André Lima",
+        "Miticov",
+        "Danilo"
+      ],
+      "answer": 1,
+      "fact": "El perfil de la Copa Sabesp cita a André Lima (Ponte Preta), Romário (Anapolina) y Miticov (Betim) como exjugadores del Maresia que llegaron al fútbol profesional."
+    }
+  ]
+}

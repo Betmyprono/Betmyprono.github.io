@@ -7,7 +7,7 @@ export const sitePt = {
   shortName: "Three Lions Quiz",
   tagline: "O quiz de futebol de Inglaterra",
   description:
-    "Cento e trinta e três quizzes de futebol feitos por aficionados: Inglaterra, vinte clubes da Premier League, vinte e quatro da Championship, vinte e quatro da League One, vinte e quatro da League Two, onze clubes amadores, vinte e três gigantes europeus de sete países, o Boca Juniors, o River Plate, o Flamengo e o Palmeiras na América do Sul e dois quizzes de Football culture. 6974 perguntas, quatro formatos e quatro modos de jogo.",
+    "Cento e trinta e quatro quizzes de futebol feitos por aficionados: Inglaterra, vinte clubes da Premier League, vinte e quatro da Championship, vinte e quatro da League One, vinte e quatro da League Two, onze clubes amadores, vinte e três gigantes europeus de sete países, o Boca Juniors, o River Plate, o Flamengo e o Palmeiras na América do Sul, o E.C. Maresia no separador Amador do Brasil e dois quizzes de Football culture. 7027 perguntas, quatro formatos e quatro modos de jogo.",
 };
 
 export const categoriesPt = [
@@ -51,7 +51,7 @@ export const categoriesPt = [
     id: "south-america",
     label: "América do Sul",
     aria: "Clubes sul-americanos",
-    blurb: "Os gigantes da América do Sul. Escolhe um país: o Boca Juniors e o River Plate na Argentina, ou o Flamengo e o Palmeiras no Brasil.",
+    blurb: "Os gigantes da América do Sul. Escolhe um país: o Boca Juniors e o River Plate na Argentina, ou o Flamengo e o Palmeiras no Brasil, mais o E.C. Maresia do Capão Redondo no separador Amador.",
   },
   {
     id: "three-lions",
@@ -69,7 +69,14 @@ export const categoriesPt = [
 
 export const southAmericaCountriesPt = [
   { id: "argentina", label: "Argentina" },
-  { id: "brazil", label: "Brasil" },
+  {
+    id: "brazil",
+    label: "Brasil",
+    groups: [
+      { id: "pro", label: "Pro" },
+      { id: "amateur", label: "Amador" },
+    ],
+  },
 ];
 
 export const europeCountriesPt = [
