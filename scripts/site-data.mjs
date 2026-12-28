@@ -6,7 +6,7 @@ export const site = {
   shortName: "Three Lions Quiz",
   tagline: "The England football quiz",
   description:
-    "One hundred and thirty-two fan-made football quizzes: England, twenty Premier League clubs, twenty-four Championship clubs, twenty-four League One clubs, twenty-four League Two clubs, eleven amateur clubs, twenty-three European giants from seven countries, Boca Juniors, River Plate and Flamengo in South America and two Football culture quizzes. 6921 questions, four formats and four ways to play.",
+    "One hundred and thirty-three fan-made football quizzes: England, twenty Premier League clubs, twenty-four Championship clubs, twenty-four League One clubs, twenty-four League Two clubs, eleven amateur clubs, twenty-three European giants from seven countries, Boca Juniors, River Plate, Flamengo and Palmeiras in South America and two Football culture quizzes. 6974 questions, four formats and four ways to play.",
   url: "https://betmyprono.github.io",
   // The Cloudflare Worker on Freebuff serves rooms, visits and analytics.
   apiBase: "https://football-quizz-threelions.freebuff.site",
@@ -53,7 +53,7 @@ export const categories = [
     id: "south-america",
     label: "South America",
     aria: "South American clubs",
-    blurb: "The giants of South America. Pick a country: Argentina's Boca Juniors and River Plate, or Brazil's Flamengo and the Maracanã.",
+    blurb: "The giants of South America. Pick a country: Argentina's Boca Juniors and River Plate, or Brazil's Flamengo and Palmeiras.",
   },
   {
     id: "three-lions",
@@ -3732,6 +3732,41 @@ export const quizzes = [
     },
     footerName: "Flamengo",
     song: "Hino do Flamengo",
+  },
+  {
+    slug: "palmeiras",
+    category: "south-america",
+    country: "brazil",
+    navLabel: "Palmeiras",
+    badge: "Palmeiras",
+    cardTitle: "The ultimate Palmeiras quiz",
+    heroTop: "The ultimate quiz",
+    heroAccent: "for Palmeiras",
+    since: "1914",
+    kicker: "Since 1914 · 53 questions",
+    shortLead:
+      "From Little Italy to the Academia and Abel's green machine: 53 questions on Ademir da Guia, the 1999 Libertadores, Endrick and the arena that became Nubank Parque.",
+    lead:
+      "From 1914 to today: <strong>53 questions</strong> to find out if you really know Palmeiras. Play solo, in a duel, with 3 or 4 mates in Multi, or open an online room and play from your own phones.",
+    cta: "the Palmeiras quiz",
+    scribble: "Avanti, Palestra!",
+    posterTag: "100% green & white",
+    posterStamp: "EST. 1914 · SÃO PAULO",
+    heroStats: [
+      { value: "4", label: "Copa Libertadores" },
+      { value: "12", label: "Brazilian league titles" },
+    ],
+    imageAlt:
+      "Retro illustrated poster of Nubank Parque, formerly Allianz Parque, in São Paulo seen from above: its huge white curved roof with white truss supports and NUBANK PARQUE lettering, open green bowl, palm trees, an avenue with tiny cars and crowds in green and white with flags; behind, São Paulo's skyline at sunset, the red MASP building, the Ibirapuera Oca and obelisk and a cable-stayed bridge; in front, a cheerful green parakeet mascot in a white Palmeiras shirt and a green and white scarf waves with a football, next to a smiling little pig on a cloud, with a vintage leather football and a green and white scarf at the bottom left, green and white stars and a ribbon that reads AVANTI, PALESTRA!",
+    colors: {
+      primary: "#0e8a3e",
+      deep: "#04180c",
+      accent: "#f2d06b",
+      hi: "#fff2c2",
+      on: "#ffffff",
+    },
+    footerName: "Palmeiras",
+    song: "Avanti, Palestra!",
   },
   {
     slug: "barcelona",
