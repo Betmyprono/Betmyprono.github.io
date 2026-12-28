@@ -133,10 +133,10 @@
   if (whatsappBtn) {
     const siteUrl = window.location.origin + HOME_PATH;
     const text = L(
-      `Three Lions Quiz — 135 free football quizzes. Pick your badge and prove your football knowledge: ${siteUrl}`,
-      `Three Lions Quiz — 135 quizzes de fútbol gratis. Elige tu escudo y demuestra lo que sabes de fútbol: ${siteUrl}`,
-      `Three Lions Quiz — 135 quizzes de futebol gratuitos. Escolhe o teu emblema e prova que percebes de futebol: ${siteUrl}`,
-      `Three Lions Quiz — 135 quiz de foot gratuits. Choisis ton écusson et montre ce que tu sais de foot : ${siteUrl}`,
+      `Three Lions Quiz — 136 free football quizzes. Pick your badge and prove your football knowledge: ${siteUrl}`,
+      `Three Lions Quiz — 136 quizzes de fútbol gratis. Elige tu escudo y demuestra lo que sabes de fútbol: ${siteUrl}`,
+      `Three Lions Quiz — 136 quizzes de futebol gratuitos. Escolhe o teu emblema e prova que percebes de futebol: ${siteUrl}`,
+      `Three Lions Quiz — 136 quiz de foot gratuits. Choisis ton écusson et montre ce que tu sais de foot : ${siteUrl}`,
     );
     whatsappBtn.href = `https://wa.me/?text=${encodeURIComponent(text)}`;
   }
@@ -172,10 +172,10 @@
         await navigator.share({
           title: "Three Lions Quiz",
           text: L(
-            "One hundred and thirty-five football quizzes. Pick your badge and prove you know your football.",
-            "Ciento treinta y cinco quizzes de fútbol. Elige tu escudo y demuestra lo que sabes de fútbol.",
-            "Cento e trinta e cinco quizzes de futebol. Escolhe o teu emblema e prova que percebes de futebol.",
-            "Cent trente-cinq quiz de football. Choisis ton écusson et montre que tu connais ton football.",
+            "One hundred and thirty-six football quizzes. Pick your badge and prove you know your football.",
+            "Ciento treinta y seis quizzes de fútbol. Elige tu escudo y demuestra lo que sabes de fútbol.",
+            "Cento e trinta e seis quizzes de futebol. Escolhe o teu emblema e prova que percebes de futebol.",
+            "Cent trente-six quiz de football. Choisis ton écusson et montre que tu connais ton football.",
           ),
           url,
         });

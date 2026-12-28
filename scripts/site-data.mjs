@@ -6,7 +6,7 @@ export const site = {
   shortName: "Three Lions Quiz",
   tagline: "The England football quiz",
   description:
-    "One hundred and thirty-five fan-made football quizzes: England, twenty Premier League clubs, twenty-four Championship clubs, twenty-four League One clubs, twenty-four League Two clubs, eleven amateur clubs, twenty-three European giants from seven countries, Boca Juniors, River Plate, Flamengo, Palmeiras and Corinthians in South America, E.C. Maresia in the Amateur tab for Brazil and two Football culture quizzes. 7080 questions, four formats and four ways to play.",
+    "One hundred and thirty-six fan-made football quizzes: England, twenty Premier League clubs, twenty-four Championship clubs, twenty-four League One clubs, twenty-four League Two clubs, eleven amateur clubs, twenty-three European giants from seven countries, Boca Juniors, River Plate, Flamengo, Palmeiras, Corinthians and São Paulo in South America, E.C. Maresia in the Amateur tab for Brazil and two Football culture quizzes. 7133 questions, four formats and four ways to play.",
   url: "https://betmyprono.github.io",
   // The Cloudflare Worker on Freebuff serves rooms, visits and analytics.
   apiBase: "https://football-quizz-threelions.freebuff.site",
@@ -53,7 +53,7 @@ export const categories = [
     id: "south-america",
     label: "South America",
     aria: "South American clubs",
-    blurb: "The giants of South America. Pick a country: Argentina's Boca Juniors and River Plate, or Brazil's Flamengo, Palmeiras and Corinthians, plus E.C. Maresia from Capão Redondo in the Amateur tab.",
+    blurb: "The giants of South America. Pick a country: Argentina's Boca Juniors and River Plate, or Brazil's Flamengo, Palmeiras, Corinthians and São Paulo, plus E.C. Maresia from Capão Redondo in the Amateur tab.",
   },
   {
     id: "three-lions",
@@ -3809,6 +3809,41 @@ export const quizzes = [
     },
     footerName: "Sport Club Corinthians Paulista",
     song: "Salve o Corinthians",
+  },
+  {
+    slug: "sao-paulo",
+    category: "south-america",
+    country: "brazil",
+    navLabel: "São Paulo",
+    badge: "São Paulo",
+    cardTitle: "The ultimate São Paulo quiz",
+    heroTop: "The ultimate quiz",
+    heroAccent: "for São Paulo",
+    since: "1930",
+    kicker: "Since 1930 · 53 questions",
+    shortLead:
+      "From Praça da República to Morumbi: 53 questions on Raí, Rogério Ceni, the three world titles, the 2023 cup and the legends of the Tricolor.",
+    lead:
+      "From 1930 to today: <strong>53 questions</strong> to find out if you really know São Paulo. Play solo, in a duel, with 3 or 4 mates in Multi, or open an online room and play from your own phones.",
+    cta: "the São Paulo quiz",
+    scribble: "Salve o Tricolor!",
+    posterTag: "100% tricolor",
+    posterStamp: "EST. 1930 · MORUMBI, SÃO PAULO",
+    heroStats: [
+      { value: "3", label: "World titles" },
+      { value: "6", label: "Brazilian league titles" },
+    ],
+    imageAlt:
+      "Retro illustrated poster of the Morumbi stadium in São Paulo seen from above: a huge oval concrete bowl with three rings of red, white and black striped seats, a thin white roof ring on slender columns and a green pitch in the middle, palm trees, avenues with tiny cars and the city skyline; behind, a golden sky over the red MASP building, the Ibirapuera obelisk and Oca dome, the cable-stayed bridge and two tall towers; in front, a smiling tricolor fan in a white shirt, black shorts and a red, white and black scarf raises a football, beside two S.P.F.C. shields, a vintage leather football and a tricolor scarf at the bottom left, black and red stars and a ribbon that reads SALVE O TRICOLOR!",
+    colors: {
+      primary: "#c8102e",
+      deep: "#140406",
+      accent: "#f2c14e",
+      hi: "#ffe9e2",
+      on: "#ffffff",
+    },
+    footerName: "São Paulo Futebol Clube",
+    song: "Salve o Tricolor Paulista",
   },
   {
     slug: "maresia",
