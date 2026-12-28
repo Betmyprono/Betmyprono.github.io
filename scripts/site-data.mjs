@@ -3680,7 +3680,7 @@ export const quizzes = [
       { value: "38", label: "League titles" },
     ],
     imageAlt:
-      "Retro poster of El Monumental seen from the sky like a city map of Buenos Aires, with the red and white seats forming 1901 and the CARP monogram, red slashes in the stands, a ribbon that reads VAMOS RIVER!, a sign EL MONUMENTAL, and around the stadium the Obelisco, Casa Rosada, Teatro Colón, Caminito, Puente de la Mujer, the Río de la Plata and a tiny blue and yellow La Bombonera; on the cream margin a vintage football, a white scarf with a red band, a CARP crest, stars and a small flag.",
+      "Retro illustrated poster of El Monumental in Núñez, Buenos Aires, seen from above with its white roof and red and white stands, green pitch, training pitches, trees, avenue and the city skyline with the Obelisco behind; in front, a smiling young River Plate fan in a white jersey with a red sash waves a red and white scarf and holds a football, with a vintage leather football and a scarf at the bottom left, red stars and a ribbon that reads VAMOS RIVER!",
     colors: {
       primary: "#d81e2c",
       deep: "#3a060c",
