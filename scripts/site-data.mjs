@@ -6,7 +6,7 @@ export const site = {
   shortName: "Three Lions Quiz",
   tagline: "The England football quiz",
   description:
-    "One hundred and thirty-one fan-made football quizzes: England, twenty Premier League clubs, twenty-four Championship clubs, twenty-four League One clubs, twenty-four League Two clubs, eleven amateur clubs, twenty-three European giants from seven countries, Boca Juniors and River Plate in South America and two Football culture quizzes. 6868 questions, four formats and four ways to play.",
+    "One hundred and thirty-two fan-made football quizzes: England, twenty Premier League clubs, twenty-four Championship clubs, twenty-four League One clubs, twenty-four League Two clubs, eleven amateur clubs, twenty-three European giants from seven countries, Boca Juniors, River Plate and Flamengo in South America and two Football culture quizzes. 6921 questions, four formats and four ways to play.",
   url: "https://betmyprono.github.io",
   // The Cloudflare Worker on Freebuff serves rooms, visits and analytics.
   apiBase: "https://football-quizz-threelions.freebuff.site",
@@ -53,7 +53,7 @@ export const categories = [
     id: "south-america",
     label: "South America",
     aria: "South American clubs",
-    blurb: "The giants of South America. Start with Boca Juniors, the roar of La Bombonera and River Plate's El Monumental.",
+    blurb: "The giants of South America. Pick a country: Argentina's Boca Juniors and River Plate, or Brazil's Flamengo and the Maracanã.",
   },
   {
     id: "three-lions",
@@ -77,6 +77,11 @@ export const europeCountries = [
   { id: "germany", label: "Germany" },
   { id: "netherlands", label: "Netherlands" },
   { id: "scotland", label: "Scotland" },
+];
+
+export const southAmericaCountries = [
+  { id: "argentina", label: "Argentina" },
+  { id: "brazil", label: "Brazil" },
 ];
 
 export const formats = [
@@ -3626,6 +3631,7 @@ export const quizzes = [
   {
     slug: "boca-juniors",
     category: "south-america",
+    country: "argentina",
     navLabel: "Boca Juniors",
     badge: "Boca Juniors",
     cardTitle: "The ultimate Boca Juniors quiz",
@@ -3660,6 +3666,7 @@ export const quizzes = [
   {
     slug: "river-plate",
     category: "south-america",
+    country: "argentina",
     navLabel: "River Plate",
     badge: "River Plate",
     cardTitle: "The ultimate River Plate quiz",
@@ -3690,6 +3697,41 @@ export const quizzes = [
     },
     footerName: "River Plate",
     song: "Vamos River",
+  },
+  {
+    slug: "flamengo",
+    category: "south-america",
+    country: "brazil",
+    navLabel: "Flamengo",
+    badge: "Flamengo",
+    cardTitle: "The ultimate Flamengo quiz",
+    heroTop: "The ultimate quiz",
+    heroAccent: "for Flamengo",
+    since: "1895",
+    kicker: "Since 1895 · 53 questions",
+    shortLead:
+      "From the rowing club on Guanabara Bay to the Maracanã: 53 questions on Zico, the class of 1981, Gabigol in Lima and the Red-Black Nation.",
+    lead:
+      "From 1895 to today: <strong>53 questions</strong> to find out if you really know Flamengo. Play solo, in a duel, with 3 or 4 mates in Multi, or open an online room and play from your own phones.",
+    cta: "the Flamengo quiz",
+    scribble: "Vamos Flamengo!",
+    posterTag: "100% red & black",
+    posterStamp: "EST. 1895 · MARACANÃ, RIO DE JANEIRO",
+    heroStats: [
+      { value: "4", label: "Copa Libertadores" },
+      { value: "10", label: "Brazilian league titles" },
+    ],
+    imageAlt:
+      "Retro illustrated poster of the Maracanã in Rio de Janeiro seen from above: its huge white oval roof, ring of columns and open bowl with a strip of green pitch, palm trees, an avenue with tiny cars and fans in red and black with flags; behind, Christ the Redeemer on Corcovado, Sugarloaf Mountain with a cable car, Guanabara Bay with sailboats and the Copacabana mosaic promenade; in front, a cheerful vulture mascot in a red and black striped jersey waves and holds a football, with a vintage leather ball and a red and black scarf at the bottom left, red and black stars and a ribbon that reads VAMOS FLAMENGO!",
+    colors: {
+      primary: "#d81e2c",
+      deep: "#140507",
+      accent: "#f0b64a",
+      hi: "#ffd98a",
+      on: "#ffffff",
+    },
+    footerName: "Flamengo",
+    song: "Hino do Flamengo",
   },
   {
     slug: "barcelona",

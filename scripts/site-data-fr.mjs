@@ -7,7 +7,7 @@ export const siteFr = {
   shortName: "Three Lions Quiz",
   tagline: "Le quiz de foot anglais",
   description:
-    "Cent trente et un quiz de football faits par des passionnés : l'Angleterre, vingt clubs de Premier League, vingt-quatre de Championship, vingt-quatre de League One, vingt-quatre de League Two, onze clubs amateurs, vingt-trois géants européens de sept pays, Boca Juniors et River Plate en Amérique du Sud et deux quiz de culture foot. 6868 questions, quatre formats et quatre modes de jeu.",
+    "Cent trente-deux quiz de football faits par des passionnés : l'Angleterre, vingt clubs de Premier League, vingt-quatre de Championship, vingt-quatre de League One, vingt-quatre de League Two, onze clubs amateurs, vingt-trois géants européens de sept pays, Boca Juniors, River Plate et Flamengo en Amérique du Sud et deux quiz de culture foot. 6921 questions, quatre formats et quatre modes de jeu.",
 };
 
 export const categoriesFr = [
@@ -52,7 +52,7 @@ export const categoriesFr = [
     id: "south-america",
     label: "Amérique du Sud",
     aria: "Clubs sud-américains",
-    blurb: "Les géants de l'Amérique du Sud. Commence par Boca Juniors, le rugissement de la Bombonera et le River Plate d'El Monumental.",
+    blurb: "Les géants de l'Amérique du Sud. Choisis un pays : Boca Juniors et River Plate en Argentine, ou Flamengo et le Maracanã au Brésil.",
   },
   {
     id: "three-lions",
@@ -67,6 +67,11 @@ export const categoriesFr = [
     blurb:
       "Les histoires, traditions et légendes autour du jeu. Commence par le Boxing Day et continue avec les buteurs de Manchester City.",
   },
+];
+
+export const southAmericaCountriesFr = [
+  { id: "argentina", label: "Argentine" },
+  { id: "brazil", label: "Brésil" },
 ];
 
 export const europeCountriesFr = [

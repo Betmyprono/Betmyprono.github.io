@@ -36,34 +36,39 @@
     });
   });
 
-  /* Country tabs inside the Europe panel. */
-  const countryTabs = Array.from(document.querySelectorAll("[data-hub-country]"));
-  const countryPanels = Array.from(document.querySelectorAll("[data-hub-country-panel]"));
+  /* Country tabs inside panels that group clubs by country (Europe, South America). */
+  const countryGroups = Array.from(document.querySelectorAll(".hub__country-tabs"));
 
-  function activateCountry(id, { focus = false } = {}) {
-    countryTabs.forEach((tab) => {
+  function activateCountry(scope, id, { focus = false } = {}) {
+    const tabs = Array.from(scope.querySelectorAll("[data-hub-country]"));
+    const panels = Array.from(scope.querySelectorAll("[data-hub-country-panel]"));
+    tabs.forEach((tab) => {
       const active = tab.getAttribute("data-hub-country") === id;
       tab.classList.toggle("is-active", active);
       tab.setAttribute("aria-selected", active ? "true" : "false");
       tab.tabIndex = active ? 0 : -1;
       if (active && focus) tab.focus();
     });
-    countryPanels.forEach((panel) => {
+    panels.forEach((panel) => {
       panel.hidden = panel.getAttribute("data-hub-country-panel") !== id;
     });
   }
 
-  countryTabs.forEach((tab, index) => {
-    tab.addEventListener("click", () => activateCountry(tab.getAttribute("data-hub-country")));
-    tab.addEventListener("keydown", (event) => {
-      let nextIndex = null;
-      if (event.key === "ArrowRight" || event.key === "ArrowDown") nextIndex = (index + 1) % countryTabs.length;
-      else if (event.key === "ArrowLeft" || event.key === "ArrowUp") nextIndex = (index - 1 + countryTabs.length) % countryTabs.length;
-      else if (event.key === "Home") nextIndex = 0;
-      else if (event.key === "End") nextIndex = countryTabs.length - 1;
-      if (nextIndex === null) return;
-      event.preventDefault();
-      activateCountry(countryTabs[nextIndex].getAttribute("data-hub-country"), { focus: true });
+  countryGroups.forEach((group) => {
+    const scope = group.closest("[data-hub-panel]") || document;
+    const tabs = Array.from(group.querySelectorAll("[data-hub-country]"));
+    tabs.forEach((tab, index) => {
+      tab.addEventListener("click", () => activateCountry(scope, tab.getAttribute("data-hub-country")));
+      tab.addEventListener("keydown", (event) => {
+        let nextIndex = null;
+        if (event.key === "ArrowRight" || event.key === "ArrowDown") nextIndex = (index + 1) % tabs.length;
+        else if (event.key === "ArrowLeft" || event.key === "ArrowUp") nextIndex = (index - 1 + tabs.length) % tabs.length;
+        else if (event.key === "Home") nextIndex = 0;
+        else if (event.key === "End") nextIndex = tabs.length - 1;
+        if (nextIndex === null) return;
+        event.preventDefault();
+        activateCountry(scope, tabs[nextIndex].getAttribute("data-hub-country"), { focus: true });
+      });
     });
   });
 
@@ -77,7 +82,7 @@
     if (panel) {
       activate(panel.getAttribute("data-hub-panel"));
       const country = target.closest("[data-hub-country-panel]");
-      if (country) activateCountry(country.getAttribute("data-hub-country-panel"));
+      if (country && panel) activateCountry(panel, country.getAttribute("data-hub-country-panel"));
       if (id.startsWith("card-")) {
         window.setTimeout(() => target.scrollIntoView({ behavior: "smooth", block: "start" }), 60);
       }
@@ -91,10 +96,10 @@
   if (whatsappBtn) {
     const siteUrl = window.location.origin + HOME_PATH;
     const text = L(
-      `Three Lions Quiz — 130 free football quizzes. Pick your badge and prove your football knowledge: ${siteUrl}`,
-      `Three Lions Quiz — 130 quizzes de fútbol gratis. Elige tu escudo y demuestra lo que sabes de fútbol: ${siteUrl}`,
-      `Three Lions Quiz — 130 quizzes de futebol gratuitos. Escolhe o teu emblema e prova que percebes de futebol: ${siteUrl}`,
-      `Three Lions Quiz — 130 quiz de foot gratuits. Choisis ton écusson et montre ce que tu sais de foot : ${siteUrl}`,
+      `Three Lions Quiz — 132 free football quizzes. Pick your badge and prove your football knowledge: ${siteUrl}`,
+      `Three Lions Quiz — 132 quizzes de fútbol gratis. Elige tu escudo y demuestra lo que sabes de fútbol: ${siteUrl}`,
+      `Three Lions Quiz — 132 quizzes de futebol gratuitos. Escolhe o teu emblema e prova que percebes de futebol: ${siteUrl}`,
+      `Three Lions Quiz — 132 quiz de foot gratuits. Choisis ton écusson et montre ce que tu sais de foot : ${siteUrl}`,
     );
     whatsappBtn.href = `https://wa.me/?text=${encodeURIComponent(text)}`;
   }

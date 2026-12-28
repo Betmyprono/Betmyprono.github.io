@@ -1,0 +1,694 @@
+{
+  "id": "flamengo",
+  "questions": [
+    {
+      "theme": "Raízes no remo, à beira da baía",
+      "level": 1,
+      "q": "Em que ano foi fundado o Flamengo?",
+      "options": [
+        "1888",
+        "1911",
+        "1895",
+        "1901"
+      ],
+      "answer": 2,
+      "fact": "O Clube de Regatas do Flamengo foi fundado a 15 de novembro de 1895, como clube de remo."
+    },
+    {
+      "theme": "Raízes no remo, à beira da baía",
+      "level": 1,
+      "q": "Em que cidade foi fundado o Flamengo?",
+      "options": [
+        "Rio de Janeiro",
+        "Belo Horizonte",
+        "Salvador",
+        "São Paulo"
+      ],
+      "answer": 0,
+      "fact": "O Flamengo nasceu no Rio de Janeiro, à beira da baía de Guanabara."
+    },
+    {
+      "theme": "Raízes no remo, à beira da baía",
+      "level": 1,
+      "q": "Com que modalidade começou o Flamengo em 1895?",
+      "options": [
+        "Natação",
+        "Remo",
+        "Futebol",
+        "Atletismo"
+      ],
+      "answer": 1,
+      "fact": "O Flamengo começou como clube de remo. A secção de futebol só chegou em 1911."
+    },
+    {
+      "theme": "Raízes no remo, à beira da baía",
+      "level": 1,
+      "q": "De onde vem o nome Flamengo?",
+      "options": [
+        "Um explorador português",
+        "A praia do Flamengo, no Rio",
+        "Um rio da Amazónia",
+        "Um tipo de barco de remo"
+      ],
+      "answer": 1,
+      "fact": "Os fundadores remavam da praia do Flamengo, na baía de Guanabara, e adotaram o nome da praia."
+    },
+    {
+      "theme": "Raízes no remo, à beira da baía",
+      "level": 2,
+      "q": "Em que ano o Flamengo criou a sua secção de futebol?",
+      "options": [
+        "1920",
+        "1911",
+        "1895",
+        "1902"
+      ],
+      "answer": 1,
+      "fact": "Antigos jogadores do Fluminense, liderados por Alberto Borgerth, criaram a equipa de futebol do Flamengo em 1911."
+    },
+    {
+      "theme": "Raízes no remo, à beira da baía",
+      "level": 2,
+      "q": "A primeira partida de futebol do Flamengo, em maio de 1912, terminou com que resultado a seu favor?",
+      "options": [
+        "15-2",
+        "8-1",
+        "5-0",
+        "3-1"
+      ],
+      "answer": 0,
+      "fact": "O Flamengo venceu o Mangueira por 15-2 no seu primeiro jogo de futebol, a 3 de maio de 1912."
+    },
+    {
+      "theme": "Raízes no remo, à beira da baía",
+      "level": 2,
+      "q": "Que clube bateu o Flamengo por 2-1 em 1914 para conquistar o seu primeiro Campeonato Carioca?",
+      "options": [
+        "América",
+        "Botafogo",
+        "Vasco da Gama",
+        "Fluminense"
+      ],
+      "answer": 3,
+      "fact": "O Flamengo garantiu o primeiro título estadual a 15 de novembro de 1914, no seu 19.º aniversário, com uma vitória por 2-1 sobre o Fluminense."
+    },
+    {
+      "theme": "Raízes no remo, à beira da baía",
+      "level": 3,
+      "q": "Quem foi o primeiro presidente do Flamengo?",
+      "options": [
+        "Lamartine Babo",
+        "Alberto Borgerth",
+        "George Helal",
+        "Domingos Marques de Azevedo"
+      ],
+      "answer": 3,
+      "fact": "Domingos Marques de Azevedo foi o primeiro presidente do clube de remo em 1895."
+    },
+    {
+      "theme": "Vermelho, preto, hino e mascote",
+      "level": 2,
+      "q": "Quais foram as cores originais do Flamengo em 1895?",
+      "options": [
+        "Verde e branco",
+        "Vermelho e preto",
+        "Grenat e azul",
+        "Azul-claro e dourado"
+      ],
+      "answer": 3,
+      "fact": "O primeiro estatuto deu ao clube as cores azul-claro e dourado. O vermelho e preto chegou um ano depois."
+    },
+    {
+      "theme": "Vermelho, preto, hino e mascote",
+      "level": 3,
+      "q": "Em que ano é que o Flamengo passou a usar vermelho e preto?",
+      "options": [
+        "1911",
+        "1895",
+        "1896",
+        "1916"
+      ],
+      "answer": 2,
+      "fact": "O clube mudou para vermelho e preto a 23 de novembro de 1896. A equipa de futebol só vestiu a camisola famosa a partir de 1916."
+    },
+    {
+      "theme": "Vermelho, preto, hino e mascote",
+      "level": 1,
+      "q": "Qual é a mascote do Flamengo?",
+      "options": [
+        "Um urubu",
+        "Um buldogue",
+        "Um papagaio",
+        "Um leão"
+      ],
+      "answer": 0,
+      "fact": "O urubu é a mascote do Flamengo desde o final dos anos 1960."
+    },
+    {
+      "theme": "Vermelho, preto, hino e mascote",
+      "level": 2,
+      "q": "Em 1969, quatro adeptos soltaram um urubu no Maracanã antes de um jogo contra que clube?",
+      "options": [
+        "Botafogo",
+        "Fluminense",
+        "Bangu",
+        "Vasco da Gama"
+      ],
+      "answer": 0,
+      "fact": "A 1 de junho de 1969, um urubu voou sobre o Maracanã antes de o Flamengo vencer o Botafogo por 2-1, e a multidão gritou 'é urubu'."
+    },
+    {
+      "theme": "Vermelho, preto, hino e mascote",
+      "level": 2,
+      "q": "Quem escreveu o hino popular 'Uma vez Flamengo, sempre Flamengo'?",
+      "options": [
+        "Noel Rosa",
+        "Paulo Magalhães",
+        "Lamartine Babo",
+        "Ary Barroso"
+      ],
+      "answer": 2,
+      "fact": "Lamartine Babo escreveu a Marcha do Flamengo em 1943 para o programa de rádio Trem da Alegria."
+    },
+    {
+      "theme": "Vermelho, preto, hino e mascote",
+      "level": 3,
+      "q": "Qual é o título do hino oficial do Flamengo, composto pelo antigo guarda-redes Paulo Magalhães?",
+      "options": [
+        "Marcha do Flamengo",
+        "Hino do Maracanã",
+        "Canção da Nação",
+        "Hymno Rubro-Negro"
+      ],
+      "answer": 3,
+      "fact": "O Hymno Rubro-Negro foi composto por volta de 1920 pelo antigo guarda-redes Paulo Magalhães."
+    },
+    {
+      "theme": "O Maracanã e a Gávea",
+      "level": 2,
+      "q": "Qual é o nome oficial do Maracanã?",
+      "options": [
+        "Estádio Nacional do Rio",
+        "Estádio Nilton Santos",
+        "Estádio Jornalista Mário Filho",
+        "Estádio da Guanabara"
+      ],
+      "answer": 2,
+      "fact": "O nome oficial homenageia o jornalista Mário Filho, que criou a expressão 'Clássico das Multidões'."
+    },
+    {
+      "theme": "O Maracanã e a Gávea",
+      "level": 1,
+      "q": "Em que ano abriu o Maracanã?",
+      "options": [
+        "1962",
+        "1970",
+        "1950",
+        "1938"
+      ],
+      "answer": 2,
+      "fact": "O Maracanã abriu a 16 de junho de 1950 para o Mundial, e o Flamengo disputou lá a maioria dos seus grandes jogos."
+    },
+    {
+      "theme": "O Maracanã e a Gávea",
+      "level": 1,
+      "q": "Qual é o nome do histórico estádio do Flamengo na Zona Sul do Rio?",
+      "options": [
+        "Estádio de Laranjeiras",
+        "Estádio da Gávea",
+        "Estádio das Laranjeiras",
+        "Estádio de São Januário"
+      ],
+      "answer": 1,
+      "fact": "O Estádio da Gávea, oficialmente Estádio José Bastos Padilha, foi o recinto do Flamengo durante décadas."
+    },
+    {
+      "theme": "O Maracanã e a Gávea",
+      "level": 2,
+      "q": "Em que ano foi inaugurado o Estádio da Gávea?",
+      "options": [
+        "1950",
+        "1927",
+        "1938",
+        "1919"
+      ],
+      "answer": 2,
+      "fact": "O Flamengo inaugurou o Estádio da Gávea em 1938."
+    },
+    {
+      "theme": "O Maracanã e a Gávea",
+      "level": 2,
+      "q": "Qual é a alcunha do centro de treinos do Flamengo em Vargem Grande?",
+      "options": [
+        "Toca da Raposa",
+        "CT Joaquim Grava",
+        "Ninho do Urubu",
+        "Ninho do Galo"
+      ],
+      "answer": 2,
+      "fact": "O Ninho do Urubu chama-se oficialmente CT Presidente George Helal. Fica em Vargem Grande, na Zona Oeste do Rio."
+    },
+    {
+      "theme": "O Maracanã e a Gávea",
+      "level": 2,
+      "q": "Em 2024, o Flamengo comprou um terreno para construir um novo estádio. Em que zona do Rio?",
+      "options": [
+        "Copacabana",
+        "Gasômetro",
+        "Laranjeiras",
+        "Barra da Tijuca"
+      ],
+      "answer": 1,
+      "fact": "O Flamengo comprou o terreno do Gasômetro, na Zona Portuária do Rio, em 2024. O projeto ainda está em fase de planeamento."
+    },
+    {
+      "theme": "Zico e os reis de 1981",
+      "level": 3,
+      "q": "Qual é o nome completo de Zico?",
+      "options": [
+        "Antunes Pereira da Silva",
+        "Artur Zico de Oliveira",
+        "Arthur Coimbra de Souza",
+        "Arthur Antunes Coimbra"
+      ],
+      "answer": 3,
+      "fact": "Zico é Arthur Antunes Coimbra, nascido em Quintino Bocaiúva, Rio de Janeiro, a 3 de março de 1953."
+    },
+    {
+      "theme": "Zico e os reis de 1981",
+      "level": 2,
+      "q": "Qual é a alcunha famosa de Zico?",
+      "options": [
+        "Galinho de Quintino",
+        "O Peixe",
+        "O Rei do Drible",
+        "O Fenómeno"
+      ],
+      "answer": 0,
+      "fact": "Zico era chamado o 'Galinho de Quintino', por causa do seu bairro no Rio."
+    },
+    {
+      "theme": "Zico e os reis de 1981",
+      "level": 3,
+      "q": "Zico é o melhor marcador de sempre do Flamengo. Quantos golos lhe atribui o clube?",
+      "options": [
+        "708",
+        "508",
+        "308",
+        "408"
+      ],
+      "answer": 1,
+      "fact": "O Flamengo atribui 508 golos a Zico em cerca de 732 jogos. Outros estatísticos apontam 509 em 731 jogos."
+    },
+    {
+      "theme": "Zico e os reis de 1981",
+      "level": 1,
+      "q": "Que número de camisola tornou Zico famoso no Flamengo?",
+      "options": [
+        "9",
+        "11",
+        "10",
+        "7"
+      ],
+      "answer": 2,
+      "fact": "Zico usou o número 10 e ficou famoso pelos seus livres."
+    },
+    {
+      "theme": "Zico e os reis de 1981",
+      "level": 2,
+      "q": "Que clube chileno bateu o Flamengo na final da Copa Libertadores de 1981?",
+      "options": [
+        "Unión Española",
+        "Colo-Colo",
+        "Cobreloa",
+        "Universidad Católica"
+      ],
+      "answer": 2,
+      "fact": "O Flamengo venceu o Cobreloa num desempate em Montevideu (2-0). Zico marcou quatro golos ao longo da final."
+    },
+    {
+      "theme": "Zico e os reis de 1981",
+      "level": 3,
+      "q": "Quem treinou o Flamengo na conquista da Copa Libertadores de 1981?",
+      "options": [
+        "Zagallo",
+        "Paulo César Carpegiani",
+        "Telê Santana",
+        "Cláudio Coutinho"
+      ],
+      "answer": 1,
+      "fact": "Paulo César Carpegiani, antigo médio do Flamengo, liderou a turma de 1981."
+    },
+    {
+      "theme": "Zico e os reis de 1981",
+      "level": 2,
+      "q": "Em dezembro de 1981, o Flamengo venceu que campeão europeu por 3-0 em Tóquio?",
+      "options": [
+        "Aston Villa",
+        "Juventus",
+        "Bayern de Munique",
+        "Liverpool"
+      ],
+      "answer": 3,
+      "fact": "O Flamengo venceu o Liverpool por 3-0 na Taça Intercontinental a 13 de dezembro de 1981, no Estádio Nacional de Tóquio."
+    },
+    {
+      "theme": "Zico e os reis de 1981",
+      "level": 3,
+      "q": "Quem marcou dois golos na vitória por 3-0 sobre o Liverpool na Taça Intercontinental de 1981?",
+      "options": [
+        "Nunes",
+        "Adílio",
+        "Júnior",
+        "Zico"
+      ],
+      "answer": 0,
+      "fact": "Nunes marcou dois golos e Adílio um, todos na primeira parte. Zico deu duas assistências e foi eleito o melhor em campo."
+    },
+    {
+      "theme": "Zico e os reis de 1981",
+      "level": 2,
+      "q": "Júnior detém o recorde de jogos do Flamengo (cerca de 857). Em que posição jogava?",
+      "options": [
+        "Avançado",
+        "Guarda-redes",
+        "Lateral-esquerdo",
+        "Defesa-central"
+      ],
+      "answer": 2,
+      "fact": "Júnior, um lateral-esquerdo elegante e ofensivo, jogou no Flamengo de 1974 a 1984 e novamente de 1989 a 1993."
+    },
+    {
+      "theme": "Reis do Brasil",
+      "level": 1,
+      "q": "Em que ano o Flamengo ganhou o seu primeiro Campeonato Brasileiro?",
+      "options": [
+        "1972",
+        "1980",
+        "1987",
+        "1982"
+      ],
+      "answer": 1,
+      "fact": "O Flamengo ganhou o primeiro título brasileiro em 1980, com Zico na equipa."
+    },
+    {
+      "theme": "Reis do Brasil",
+      "level": 2,
+      "q": "Quantos títulos do Brasileirão reivindica o Flamengo, incluindo 1987?",
+      "options": [
+        "10",
+        "9",
+        "7",
+        "8"
+      ],
+      "answer": 0,
+      "fact": "O Flamengo conta dez: 1980, 1982, 1983, 1987, 1992, 2009, 2019, 2020, 2025 e 2026. O título de 1987 é disputado."
+    },
+    {
+      "theme": "Reis do Brasil",
+      "level": 3,
+      "q": "O Flamengo ganhou a Copa União de 1987. Que clube bateu nessa final?",
+      "options": [
+        "Internacional",
+        "Corinthians",
+        "Grêmio",
+        "Sport"
+      ],
+      "answer": 0,
+      "fact": "O Flamengo venceu o Internacional em duas mãos, com Bebeto a marcar o golo no segundo jogo. O título de 1987 continua em disputa com o Sport."
+    },
+    {
+      "theme": "Reis do Brasil",
+      "level": 2,
+      "q": "Quantas Copas do Brasil ganhou o Flamengo?",
+      "options": [
+        "3",
+        "6",
+        "4",
+        "5"
+      ],
+      "answer": 3,
+      "fact": "Cinco: 1990, 2006, 2013, 2022 e 2024."
+    },
+    {
+      "theme": "Reis do Brasil",
+      "level": 3,
+      "q": "Que clube bateu o Flamengo na final da Copa do Brasil de 1990, o seu primeiro título na competição?",
+      "options": [
+        "Coritiba",
+        "Fluminense",
+        "Goiás",
+        "Novorizontino"
+      ],
+      "answer": 2,
+      "fact": "O Flamengo venceu o Goiás por 1-0 em Juiz de Fora e empatou 0-0 em Goiânia, sob o comando do treinador Jair Pereira."
+    },
+    {
+      "theme": "Reis do Brasil",
+      "level": 3,
+      "q": "A final da Copa do Brasil de 2006 foi a primeira final carioca. Quem bateu o Flamengo?",
+      "options": [
+        "Bangu",
+        "Fluminense",
+        "Botafogo",
+        "Vasco da Gama"
+      ],
+      "answer": 3,
+      "fact": "O Flamengo venceu o Vasco por 2-0 e 1-0, ambos no Maracanã, e ganhou a Copa do Brasil de 2006."
+    },
+    {
+      "theme": "Reis do Brasil",
+      "level": 3,
+      "q": "Quem marcou o golo da vitória do Flamengo por 2-1 sobre o Grêmio na última jornada do Brasileirão de 2009?",
+      "options": [
+        "Adriano",
+        "David",
+        "Petkovic",
+        "Ronaldo Angelim"
+      ],
+      "answer": 3,
+      "fact": "Ronaldo Angelim marcou o golo do título na segunda parte, no Maracanã, a 6 de dezembro de 2009."
+    },
+    {
+      "theme": "Reis do Brasil",
+      "level": 2,
+      "q": "Quem foi o melhor marcador do Flamengo no Brasileirão de 2009, com 19 golos?",
+      "options": [
+        "Petkovic",
+        "Vágner Love",
+        "Adriano",
+        "Obina"
+      ],
+      "answer": 2,
+      "fact": "Adriano, o 'Imperador', foi um dos melhores marcadores do Brasileirão de 2009, com 19 golos."
+    },
+    {
+      "theme": "2019, 2022 e a nova dinastia",
+      "level": 1,
+      "q": "Que treinador português levou o Flamengo à Libertadores e ao Brasileirão em 2019?",
+      "options": [
+        "Leonardo Jardim",
+        "José Mourinho",
+        "Jorge Jesus",
+        "Abel Ferreira"
+      ],
+      "answer": 2,
+      "fact": "Jorge Jesus chegou em junho de 2019 e ganhou a Libertadores e o Brasileirão nos primeiros meses."
+    },
+    {
+      "theme": "2019, 2022 e a nova dinastia",
+      "level": 1,
+      "q": "Quem marcou os dois golos do Flamengo na vitória por 2-1 sobre o River Plate na final da Libertadores de 2019?",
+      "options": [
+        "Bruno Henrique",
+        "Éverton Ribeiro",
+        "Gabigol",
+        "Arrascaeta"
+      ],
+      "answer": 2,
+      "fact": "Gabigol marcou aos 89 e aos 90+2 minutos em Lima, transformando uma desvantagem de 0-1 numa vitória por 2-1."
+    },
+    {
+      "theme": "2019, 2022 e a nova dinastia",
+      "level": 2,
+      "q": "Que clube bateu o Flamengo por 2-1 na final da Copa Libertadores de 2019?",
+      "options": [
+        "Athletico Paranaense",
+        "River Plate",
+        "Boca Juniors",
+        "Palmeiras"
+      ],
+      "answer": 1,
+      "fact": "O Flamengo venceu o River Plate em Lima a 23 de novembro de 2019 e ganhou a sua segunda Libertadores."
+    },
+    {
+      "theme": "2019, 2022 e a nova dinastia",
+      "level": 3,
+      "q": "Quantos pontos somou o Flamengo no Brasileirão de 2019?",
+      "options": [
+        "93",
+        "80",
+        "90",
+        "85"
+      ],
+      "answer": 2,
+      "fact": "O Flamengo somou 90 pontos em 2019 (28 vitórias, 6 empates, 4 derrotas), um recorde na era de 20 equipas."
+    },
+    {
+      "theme": "2019, 2022 e a nova dinastia",
+      "level": 2,
+      "q": "Quantos golos marcou Gabigol para acabar como melhor marcador do Brasileirão de 2019?",
+      "options": [
+        "22",
+        "19",
+        "28",
+        "25"
+      ],
+      "answer": 3,
+      "fact": "Gabigol marcou 25 golos no campeonato em 2019."
+    },
+    {
+      "theme": "2019, 2022 e a nova dinastia",
+      "level": 3,
+      "q": "Quem treinou o Flamengo na conquista da Copa Libertadores de 2022 em Guayaquil?",
+      "options": [
+        "Jorge Jesus",
+        "Filipe Luís",
+        "Dorival Júnior",
+        "Renato Gaúcho"
+      ],
+      "answer": 2,
+      "fact": "Dorival Júnior assumiu em junho de 2022 e ganhou a Copa do Brasil e a Libertadores em dez dias, em outubro."
+    },
+    {
+      "theme": "2019, 2022 e a nova dinastia",
+      "level": 3,
+      "q": "Que equipa bateu o Flamengo na final da Copa Libertadores de 2021?",
+      "options": [
+        "Barcelona SC",
+        "Palmeiras",
+        "Atlético Mineiro",
+        "River Plate"
+      ],
+      "answer": 1,
+      "fact": "O Palmeiras venceu o Flamengo por 2-1, após prolongamento, em Montevideu, a 27 de novembro de 2021."
+    },
+    {
+      "theme": "2019, 2022 e a nova dinastia",
+      "level": 2,
+      "q": "Quem era o treinador do Flamengo quando ganhou a Copa do Brasil de 2024 contra o Atlético Mineiro?",
+      "options": [
+        "Tite",
+        "Jorge Sampaoli",
+        "Dorival Júnior",
+        "Filipe Luís"
+      ],
+      "answer": 3,
+      "fact": "Filipe Luís, duas vezes vencedor da Libertadores como jogador do Flamengo, ganhou o seu primeiro título como treinador em 2024."
+    },
+    {
+      "theme": "2019, 2022 e a nova dinastia",
+      "level": 2,
+      "q": "O Flamengo ganhou a sua quarta Copa Libertadores em 2025 ao bater que clube por 1-0 em Lima?",
+      "options": [
+        "River Plate",
+        "Peñarol",
+        "Palmeiras",
+        "Botafogo"
+      ],
+      "answer": 2,
+      "fact": "Danilo marcou o único golo na sequência de um canto de Arrascaeta, e Filipe Luís tornou-se o primeiro homem a ganhar a Libertadores com o Flamengo como jogador e como treinador."
+    },
+    {
+      "theme": "Rivais e a Nação",
+      "level": 1,
+      "q": "Como se chama o dérbi entre o Flamengo e o Fluminense?",
+      "options": [
+        "Fla-Fogo",
+        "Fla-Flu",
+        "Fla-Vasco",
+        "Dérbi Carioca"
+      ],
+      "answer": 1,
+      "fact": "O Fla-Flu é um dos dérbis mais antigos e famosos do Brasil."
+    },
+    {
+      "theme": "Rivais e a Nação",
+      "level": 2,
+      "q": "Como é também chamado o dérbi Fla-Flu?",
+      "options": [
+        "Superclássico",
+        "Clássico das Multidões",
+        "Clássico dos Milhões",
+        "Clássico da Rivalidade"
+      ],
+      "answer": 1,
+      "fact": "O Clássico das Multidões. O nome foi inventado pelo jornalista Mário Filho."
+    },
+    {
+      "theme": "Rivais e a Nação",
+      "level": 3,
+      "q": "Quantos espectadores assistiram ao Fla-Flu de 15 de dezembro de 1963 no Maracanã, o recorde de público num jogo de clubes?",
+      "options": [
+        "204 603",
+        "174 603",
+        "194 603",
+        "154 603"
+      ],
+      "answer": 2,
+      "fact": "194 603 espectadores viram o Flamengo e o Fluminense empatarem 0-0, e o Flamengo ficou com o título estadual."
+    },
+    {
+      "theme": "Rivais e a Nação",
+      "level": 2,
+      "q": "Além do Fluminense, que dois clubes são os outros grandes rivais do Flamengo no Rio?",
+      "options": [
+        "Bangu e Madureira",
+        "Botafogo e América",
+        "Vasco da Gama e Bangu",
+        "Vasco da Gama e Botafogo"
+      ],
+      "answer": 3,
+      "fact": "Os principais rivais do Flamengo são o Fluminense, o Vasco da Gama e o Botafogo."
+    },
+    {
+      "theme": "Rivais e a Nação",
+      "level": 2,
+      "q": "Que alcunha, ganha num concurso de jornal, os adeptos do Flamengo adoram?",
+      "options": [
+        "O Campeão dos Campeões",
+        "O Mais Querido",
+        "O Time da Virada",
+        "O Rei do Rio"
+      ],
+      "answer": 1,
+      "fact": "Um concurso do Jornal do Brasil em 1928 deu ao Flamengo o nome 'O Mais Querido', e um concurso da Placar em 1973 acrescentou 'do Brasil'."
+    },
+    {
+      "theme": "Rivais e a Nação",
+      "level": 1,
+      "q": "Que clube partilha a gestão do Maracanã com o Flamengo, numa concessão de 20 anos?",
+      "options": [
+        "Nova Iguaçu",
+        "Botafogo",
+        "Fluminense",
+        "Vasco da Gama"
+      ],
+      "answer": 2,
+      "fact": "O Flamengo e o Fluminense gerem o Maracanã em conjunto através da empresa Fla-Flu Serviços, com uma concessão assinada em 2024."
+    },
+    {
+      "theme": "Rivais e a Nação",
+      "level": 1,
+      "q": "Como se chama a enorme massa de adeptos do Flamengo?",
+      "options": [
+        "Gigante da Colina",
+        "Tricolor das Laranjeiras",
+        "Família Alvinegra",
+        "Nação Rubro-Negra"
+      ],
+      "answer": 3,
+      "fact": "Os adeptos do Flamengo são chamados a Nação Rubro-Negra, a maior do Brasil."
+    }
+  ]
+}

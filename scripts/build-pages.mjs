@@ -6,10 +6,10 @@
 import { existsSync, mkdirSync, readFileSync, readdirSync, rmSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
-import { categories, europeCountries, formats, site, quizzes } from "./site-data.mjs";
-import { categoriesEs, europeCountriesEs, formatsEs, siteEs } from "./site-data-es.mjs";
-import { categoriesPt, europeCountriesPt, formatsPt, sitePt } from "./site-data-pt.mjs";
-import { categoriesFr, europeCountriesFr, formatsFr, siteFr } from "./site-data-fr.mjs";
+import { categories, europeCountries, formats, site, quizzes, southAmericaCountries } from "./site-data.mjs";
+import { categoriesEs, europeCountriesEs, formatsEs, siteEs, southAmericaCountriesEs } from "./site-data-es.mjs";
+import { categoriesPt, europeCountriesPt, formatsPt, sitePt, southAmericaCountriesPt } from "./site-data-pt.mjs";
+import { categoriesFr, europeCountriesFr, formatsFr, siteFr, southAmericaCountriesFr } from "./site-data-fr.mjs";
 
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
 const dataDir = join(root, "public", "assets", "data");
@@ -100,7 +100,7 @@ const STR = {
     hubKicker: "English football · 100% fan-made",
     hubH1: "The beautiful game,<span>club by club.</span>",
     hubLead: (n, q) =>
-      `One hundred and thirty-one quizzes. ${q} questions. From Wembley to Anfield, from the Premier League and the Championship to League One, League Two, the amateur game, Europe's biggest clubs, Boca Juniors and River Plate in South America and the history of the game in Football culture. Pick your badge and prove you know your football.`,
+      `One hundred and thirty-two quizzes. ${q} questions. From Wembley to Anfield, from the Premier League and the Championship to League One, League Two, the amateur game, Europe's biggest clubs, Boca Juniors, River Plate and Flamengo in South America and the history of the game in Football culture. Pick your badge and prove you know your football.`,
     crestAlt: "Three Lions Quiz crest: three golden lions above a red cross shield and a football",
     tabsAria: "Choose a quiz category",
     statsAria: "The site in numbers",
@@ -135,7 +135,7 @@ const STR = {
     feature3Title: "A story with every answer",
     feature3Text:
       "Every question comes with a short, checked fact. Learn something new, settle an argument, and come back for a place in your club's local hall of fame.",
-    signoff: "One hundred and thirty-one quizzes. Eight countries. <span>Pick your quiz and sing your song.</span>",
+    signoff: "One hundred and thirty-two quizzes. Nine countries. <span>Pick your quiz and sing your song.</span>",
     footerHub:
       "Three Lions Quiz — an unofficial quiz made by fans. Not linked to the FA, the Premier League, the EFL or any club.",
     footerHand: "Made with love in England.",
@@ -151,7 +151,7 @@ const STR = {
     chooseCountry: "Choose a country",
     panelCount: (num, total, n) => `${num} / ${total} · ${n} ${n === 1 ? "quiz" : "quizzes"}`,
     whatsappText: (url) =>
-      `Three Lions Quiz — 131 free football quizzes. Pick your badge and prove your football knowledge: ${url}`,
+      `Three Lions Quiz — 132 free football quizzes. Pick your badge and prove your football knowledge: ${url}`,
     metaDescSuffix: (n) => `${n} questions, four formats and four game modes.`,
     heroStatsAria: "Quiz in numbers",
     matchSheet: "Match sheet",
@@ -211,7 +211,7 @@ const STR = {
     hubKicker: "Fútbol inglés · 100 % hecho por aficionados",
     hubH1: "El bello juego,<span>club a club.</span>",
     hubLead: (n, q) =>
-      `Ciento treinta y uno quizzes. ${q} preguntas. De Wembley a Anfield, de la Premier League y la Championship a la League One, la League Two, el fútbol amateur, los grandes clubes de Europa, Boca Juniors y River Plate en Sudamérica y la historia del juego en Football culture. Elige tu escudo y demuestra cuánto sabes de fútbol.`,
+      `Ciento treinta y dos quizzes. ${q} preguntas. De Wembley a Anfield, de la Premier League y la Championship a la League One, la League Two, el fútbol amateur, los grandes clubes de Europa, Boca Juniors, River Plate y Flamengo en Sudamérica y la historia del juego en Football culture. Elige tu escudo y demuestra cuánto sabes de fútbol.`,
     crestAlt: "Escudo de Three Lions Quiz: tres leones dorados sobre un escudo con cruz roja y un balón",
     tabsAria: "Elige una categoría de quiz",
     statsAria: "El sitio en cifras",
@@ -246,7 +246,7 @@ const STR = {
     feature3Title: "Una historia en cada respuesta",
     feature3Text:
       "Cada pregunta incluye un dato breve y comprobado. Aprende algo nuevo, resuelve una discusión y vuelve a por un puesto en el salón de la fama de tu club.",
-    signoff: "Ciento treinta y uno quizzes. Ocho países. <span>Elige tu quiz y canta tu canción.</span>",
+    signoff: "Ciento treinta y dos quizzes. Nueve países. <span>Elige tu quiz y canta tu canción.</span>",
     footerHub:
       "Three Lions Quiz — un quiz no oficial hecho por aficionados. Sin vínculo con la FA, la Premier League, la EFL ni ningún club.",
     footerHand: "Hecho con cariño en Inglaterra.",
@@ -263,7 +263,7 @@ const STR = {
     chooseCountry: "Elige un país",
     panelCount: (num, total, n) => `${num} / ${total} · ${n} ${n === 1 ? "quiz" : "quizzes"}`,
     whatsappText: (url) =>
-      `Three Lions Quiz — 131 quizzes de fútbol gratis. Elige tu escudo y demuestra lo que sabes de fútbol: ${url}`,
+      `Three Lions Quiz — 132 quizzes de fútbol gratis. Elige tu escudo y demuestra lo que sabes de fútbol: ${url}`,
     metaDescSuffix: (n) => `${n} preguntas, cuatro formatos y cuatro modos de juego.`,
     heroStatsAria: "El quiz en cifras",
     matchSheet: "Ficha del partido",
@@ -324,7 +324,7 @@ const STR = {
     hubKicker: "Futebol inglês · 100% feito por aficionados",
     hubH1: "O belo jogo,<span>clube a clube.</span>",
     hubLead: (n, q) =>
-      `Cento e trinta e um quizzes. ${q} perguntas. De Wembley a Anfield, da Premier League e da Championship à League One, à League Two, ao futebol amador, aos maiores clubes da Europa, ao Boca Juniors e ao River Plate na América do Sul e à história do jogo em Football culture. Escolhe o teu emblema e prova que percebes de futebol.`,
+      `Cento e trinta e dois quizzes. ${q} perguntas. De Wembley a Anfield, da Premier League e da Championship à League One, à League Two, ao futebol amador, aos maiores clubes da Europa, ao Boca Juniors, ao River Plate e ao Flamengo na América do Sul e à história do jogo em Football culture. Escolhe o teu emblema e prova que percebes de futebol.`,
     crestAlt: "Emblema do Three Lions Quiz: três leões dourados sobre um escudo com uma cruz vermelha e uma bola",
     tabsAria: "Escolhe uma categoria de quiz",
     statsAria: "O site em números",
@@ -360,7 +360,7 @@ const STR = {
     feature3Title: "Uma história em cada resposta",
     feature3Text:
       "Cada pergunta vem com um facto curto e verificado. Aprende algo novo, resolve uma discussão e volta para conquistar um lugar no salão da fama do teu clube.",
-    signoff: "Cento e trinta e um quizzes. Oito países. <span>Escolhe o teu quiz e canta o teu hino.</span>",
+    signoff: "Cento e trinta e dois quizzes. Nove países. <span>Escolhe o teu quiz e canta o teu hino.</span>",
     footerHub:
       "Three Lions Quiz — um quiz não oficial feito por aficionados. Sem ligação à FA, à Premier League, à EFL ou a qualquer clube.",
     footerHand: "Feito com amor em Inglaterra.",
@@ -376,7 +376,7 @@ const STR = {
     chooseCountry: "Escolhe um país",
     panelCount: (num, total, n) => `${num} / ${total} · ${n} ${n === 1 ? "quiz" : "quizzes"}`,
     whatsappText: (url) =>
-      `Three Lions Quiz — 131 quizzes de futebol gratuitos. Escolhe o teu emblema e prova que percebes de futebol: ${url}`,
+      `Three Lions Quiz — 132 quizzes de futebol gratuitos. Escolhe o teu emblema e prova que percebes de futebol: ${url}`,
     metaDescSuffix: (n) => `${n} perguntas, quatro formatos e quatro modos de jogo.`,
     heroStatsAria: "O quiz em números",
     matchSheet: "Ficha do jogo",
@@ -436,7 +436,7 @@ const STR = {
     hubKicker: "Football anglais · 100 % fait par des passionnés",
     hubH1: "Le beau jeu,<span>club par club.</span>",
     hubLead: (n, q) =>
-      `Cent trente et un quiz. ${q} questions. De Wembley à Anfield, de la Premier League et de la Championship à la League One, à la League Two, au football amateur, aux plus grands clubs d'Europe, à Boca Juniors et à River Plate en Amérique du Sud et à l'histoire du jeu dans Culture foot. Choisis ton écusson et montre que tu connais ton football.`,
+      `Cent trente-deux quiz. ${q} questions. De Wembley à Anfield, de la Premier League et de la Championship à la League One, à la League Two, au football amateur, aux plus grands clubs d'Europe, à Boca Juniors, à River Plate et à Flamengo en Amérique du Sud et à l'histoire du jeu dans Culture foot. Choisis ton écusson et montre que tu connais ton football.`,
     crestAlt: "Écusson de Three Lions Quiz : trois lions dorés au-dessus d'un écusson à croix rouge et d'un ballon",
     tabsAria: "Choisis une catégorie de quiz",
     statsAria: "Le site en chiffres",
@@ -472,7 +472,7 @@ const STR = {
     feature3Title: "Une histoire dans chaque réponse",
     feature3Text:
       "Chaque question vient avec un fait court et vérifié. Apprends quelque chose de nouveau, tranche un débat et reviens conquérir une place dans le panthéon de ton club.",
-    signoff: "Cent trente et un quiz. Huit pays. <span>Choisis ton quiz et chante ton hymne.</span>",
+    signoff: "Cent trente-deux quiz. Neuf pays. <span>Choisis ton quiz et chante ton hymne.</span>",
     footerHub:
       "Three Lions Quiz — un quiz non officiel fait par des passionnés. Sans lien avec la FA, la Premier League, l'EFL ni aucun club.",
     footerHand: "Fait avec amour en Angleterre.",
@@ -488,7 +488,7 @@ const STR = {
     chooseCountry: "Choisis un pays",
     panelCount: (num, total, n) => `${num} / ${total} · ${n} ${n === 1 ? "quiz" : "quiz"}`,
     whatsappText: (url) =>
-      `Three Lions Quiz — 131 quiz de foot gratuits. Choisis ton écusson et montre ce que tu sais de foot : ${url}`,
+      `Three Lions Quiz — 132 quiz de foot gratuits. Choisis ton écusson et montre ce que tu sais de foot : ${url}`,
     metaDescSuffix: (n) => `${n} questions, quatre formats et quatre modes de jeu.`,
     heroStatsAria: "Le quiz en chiffres",
     matchSheet: "Feuille de match",
@@ -675,7 +675,7 @@ const CONFIG = {
     dataSub: "",
     site: site,
     categories: categories,
-    countries: europeCountries,
+    subCountries: { europe: europeCountries, "south-america": southAmericaCountries },
     formats: formats,
     quizDir: quizOutDir,
     T: STR.en,
@@ -686,7 +686,7 @@ const CONFIG = {
     dataSub: "es/",
     site: { ...site, ...siteEs, url: `${site.url}/es` },
     categories: categoriesEs,
-    countries: europeCountriesEs,
+    subCountries: { europe: europeCountriesEs, "south-america": southAmericaCountriesEs },
     formats: formatsEs,
     quizDir: quizOutDirEs,
     T: STR.es,
@@ -697,7 +697,7 @@ const CONFIG = {
     dataSub: "pt/",
     site: { ...site, ...sitePt, url: `${site.url}/pt` },
     categories: categoriesPt,
-    countries: europeCountriesPt,
+    subCountries: { europe: europeCountriesPt, "south-america": southAmericaCountriesPt },
     formats: formatsPt,
     quizDir: quizOutDirPt,
     T: STR.pt,
@@ -708,7 +708,7 @@ const CONFIG = {
     dataSub: "fr/",
     site: { ...site, ...siteFr, url: `${site.url}/fr` },
     categories: categoriesFr,
-    countries: europeCountriesFr,
+    subCountries: { europe: europeCountriesFr, "south-america": southAmericaCountriesFr },
     formats: formatsFr,
     quizDir: quizOutDirFr,
     T: STR.fr,
@@ -891,14 +891,15 @@ function buildHub(lang) {
               .join("\n            ")}
         </nav>`;
       let body;
-      if (cat.id === "europe" && cfg.countries.length) {
-        const countryTabs = cfg.countries
+      const subCountries = cfg.subCountries[cat.id] || [];
+      if (subCountries.length) {
+        const countryTabs = subCountries
           .map((country, cIndex) => {
             const count = list.filter((q) => q.country === country.id).length;
             return `<button type="button" class="hub__country-tab${cIndex === 0 ? " is-active" : ""}" id="hub-country-tab-${country.id}" role="tab" aria-selected="${cIndex === 0}" aria-controls="hub-country-${country.id}" tabindex="${cIndex === 0 ? "0" : "-1"}" data-hub-country="${country.id}">${esc(country.label)}<span class="hub__tab-count" aria-hidden="true">${count}</span><span class="visually-hidden">, ${count} ${count === 1 ? T.quizWord : T.quizzesWord}</span></button>`;
           })
           .join("\n          ");
-        const countryPanels = cfg.countries
+        const countryPanels = subCountries
           .map((country, cIndex) => {
             const cList = list.filter((q) => q.country === country.id);
             return `

@@ -1,0 +1,694 @@
+{
+  "id": "flamengo",
+  "questions": [
+    {
+      "theme": "Orígenes en el remo",
+      "level": 1,
+      "q": "¿En qué año se fundó el Flamengo?",
+      "options": [
+        "1888",
+        "1911",
+        "1895",
+        "1901"
+      ],
+      "answer": 2,
+      "fact": "El Clube de Regatas do Flamengo se fundó el 15 de noviembre de 1895 como club de remo."
+    },
+    {
+      "theme": "Orígenes en el remo",
+      "level": 1,
+      "q": "¿En qué ciudad se fundó el Flamengo?",
+      "options": [
+        "Río de Janeiro",
+        "Belo Horizonte",
+        "Salvador",
+        "São Paulo"
+      ],
+      "answer": 0,
+      "fact": "El Flamengo nació en Río de Janeiro, a orillas de la bahía de Guanabara."
+    },
+    {
+      "theme": "Orígenes en el remo",
+      "level": 1,
+      "q": "¿Con qué deporte empezó el Flamengo en 1895?",
+      "options": [
+        "Natación",
+        "Remo",
+        "Fútbol",
+        "Atletismo"
+      ],
+      "answer": 1,
+      "fact": "El Flamengo empezó como club de remo. Su sección de fútbol no llegó hasta 1911."
+    },
+    {
+      "theme": "Orígenes en el remo",
+      "level": 1,
+      "q": "¿De dónde viene el nombre Flamengo?",
+      "options": [
+        "Un explorador portugués",
+        "La playa de Flamengo, en Río",
+        "Un río del Amazonas",
+        "Un tipo de barca de remo"
+      ],
+      "answer": 1,
+      "fact": "Los fundadores remaban desde la playa de Flamengo, en la bahía de Guanabara, y tomaron el nombre de la playa."
+    },
+    {
+      "theme": "Orígenes en el remo",
+      "level": 2,
+      "q": "¿En qué año creó el Flamengo su sección de fútbol?",
+      "options": [
+        "1920",
+        "1911",
+        "1895",
+        "1902"
+      ],
+      "answer": 1,
+      "fact": "Exjugadores del Fluminense liderados por Alberto Borgerth crearon el equipo de fútbol del Flamengo en 1911."
+    },
+    {
+      "theme": "Orígenes en el remo",
+      "level": 2,
+      "q": "El primer partido de fútbol del Flamengo, en mayo de 1912, terminó con ¿qué resultado a su favor?",
+      "options": [
+        "15–2",
+        "8–1",
+        "5–0",
+        "3–1"
+      ],
+      "answer": 0,
+      "fact": "El Flamengo ganó 15–2 al Mangueira en su primer partido de fútbol, el 3 de mayo de 1912."
+    },
+    {
+      "theme": "Orígenes en el remo",
+      "level": 2,
+      "q": "¿A qué club ganó el Flamengo por 2–1 en 1914 para ganar su primer Campeonato Carioca?",
+      "options": [
+        "América",
+        "Botafogo",
+        "Vasco da Gama",
+        "Fluminense"
+      ],
+      "answer": 3,
+      "fact": "El Flamengo cerró su primer título estatal el 15 de noviembre de 1914, el día de su 19.º cumpleaños, con un 2–1 al Fluminense."
+    },
+    {
+      "theme": "Orígenes en el remo",
+      "level": 3,
+      "q": "¿Quién fue el primer presidente del Flamengo?",
+      "options": [
+        "Lamartine Babo",
+        "Alberto Borgerth",
+        "George Helal",
+        "Domingos Marques de Azevedo"
+      ],
+      "answer": 3,
+      "fact": "Domingos Marques de Azevedo fue el primer presidente del club de remo en 1895."
+    },
+    {
+      "theme": "Rojo, negro, himno y mascota",
+      "level": 2,
+      "q": "¿Cuáles eran los colores originales del Flamengo en 1895?",
+      "options": [
+        "Verde y blanco",
+        "Rojo y negro",
+        "Granate y azul",
+        "Azul claro y dorado"
+      ],
+      "answer": 3,
+      "fact": "El primer estatuto daba al club los colores azul claro y dorado. El rojo y negro llegaron un año después."
+    },
+    {
+      "theme": "Rojo, negro, himno y mascota",
+      "level": 3,
+      "q": "¿En qué año pasó el Flamengo al rojo y negro?",
+      "options": [
+        "1911",
+        "1895",
+        "1896",
+        "1916"
+      ],
+      "answer": 2,
+      "fact": "El club cambió al rojo y negro el 23 de noviembre de 1896. El equipo de fútbol solo vistió la camiseta famosa a partir de 1916."
+    },
+    {
+      "theme": "Rojo, negro, himno y mascota",
+      "level": 1,
+      "q": "¿Cuál es la mascota del Flamengo?",
+      "options": [
+        "Un buitre",
+        "Un bulldog",
+        "Un loro",
+        "Un león"
+      ],
+      "answer": 0,
+      "fact": "El urubu, el buitre, es la mascota del Flamengo desde finales de los años sesenta."
+    },
+    {
+      "theme": "Rojo, negro, himno y mascota",
+      "level": 2,
+      "q": "En 1969, cuatro aficionados soltaron un buitre en el Maracaná antes de un partido contra ¿qué club?",
+      "options": [
+        "Botafogo",
+        "Fluminense",
+        "Bangu",
+        "Vasco da Gama"
+      ],
+      "answer": 0,
+      "fact": "El 1 de junio de 1969 un buitre voló sobre el Maracaná antes de que el Flamengo ganara 2–1 al Botafogo, y la afición coreó 'é urubu'."
+    },
+    {
+      "theme": "Rojo, negro, himno y mascota",
+      "level": 2,
+      "q": "¿Quién escribió el himno popular 'Uma vez Flamengo, sempre Flamengo'?",
+      "options": [
+        "Noel Rosa",
+        "Paulo Magalhães",
+        "Lamartine Babo",
+        "Ary Barroso"
+      ],
+      "answer": 2,
+      "fact": "Lamartine Babo escribió la Marcha do Flamengo en 1943 para el programa de radio Trem da Alegria."
+    },
+    {
+      "theme": "Rojo, negro, himno y mascota",
+      "level": 3,
+      "q": "¿Cómo se titula el himno oficial del Flamengo, compuesto por el exguardameta Paulo Magalhães?",
+      "options": [
+        "Marcha do Flamengo",
+        "Hino do Maracanã",
+        "Canção da Nação",
+        "Hymno Rubro-Negro"
+      ],
+      "answer": 3,
+      "fact": "El Hymno Rubro-Negro fue compuesto hacia 1920 por el exguardameta Paulo Magalhães."
+    },
+    {
+      "theme": "Maracaná y la Gávea",
+      "level": 2,
+      "q": "¿Cuál es el nombre oficial del Maracaná?",
+      "options": [
+        "Estádio Nacional do Rio",
+        "Estádio Nilton Santos",
+        "Estádio Jornalista Mário Filho",
+        "Estádio da Guanabara"
+      ],
+      "answer": 2,
+      "fact": "Su nombre oficial homenajea al periodista Mário Filho, que acuñó el término 'Clássico das Multidões'."
+    },
+    {
+      "theme": "Maracaná y la Gávea",
+      "level": 1,
+      "q": "¿En qué año se inauguró el Maracaná?",
+      "options": [
+        "1962",
+        "1970",
+        "1950",
+        "1938"
+      ],
+      "answer": 2,
+      "fact": "El Maracaná se inauguró el 16 de junio de 1950 para el Mundial, y el Flamengo ha jugado allí la mayoría de sus grandes partidos."
+    },
+    {
+      "theme": "Maracaná y la Gávea",
+      "level": 1,
+      "q": "¿Cómo se llama el histórico estadio del Flamengo en la Zona Sur de Río?",
+      "options": [
+        "Estádio de Laranjeiras",
+        "Estádio da Gávea",
+        "Estádio das Laranjeiras",
+        "Estádio de São Januário"
+      ],
+      "answer": 1,
+      "fact": "El Estádio da Gávea, oficialmente Estádio José Bastos Padilha, fue el campo propio del Flamengo durante décadas."
+    },
+    {
+      "theme": "Maracaná y la Gávea",
+      "level": 2,
+      "q": "¿En qué año se inauguró el Estádio da Gávea?",
+      "options": [
+        "1950",
+        "1927",
+        "1938",
+        "1919"
+      ],
+      "answer": 2,
+      "fact": "El Flamengo inauguró el Estádio da Gávea en 1938."
+    },
+    {
+      "theme": "Maracaná y la Gávea",
+      "level": 2,
+      "q": "¿Cuál es el apodo de la ciudad deportiva del Flamengo en Vargem Grande?",
+      "options": [
+        "Toca da Raposa",
+        "CT Joaquim Grava",
+        "Ninho do Urubu",
+        "Ninho do Galo"
+      ],
+      "answer": 2,
+      "fact": "El Ninho do Urubu se llama oficialmente CT Presidente George Helal. Está en Vargem Grande, en la Zona Oeste de Río."
+    },
+    {
+      "theme": "Maracaná y la Gávea",
+      "level": 2,
+      "q": "En 2024 el Flamengo compró un terreno para construir un nuevo estadio. ¿En qué zona de Río está?",
+      "options": [
+        "Copacabana",
+        "Gasômetro",
+        "Laranjeiras",
+        "Barra da Tijuca"
+      ],
+      "answer": 1,
+      "fact": "El Flamengo compró el terreno del Gasômetro, en la Zona Portuaria de Río, en 2024. El proyecto sigue en fase de planificación."
+    },
+    {
+      "theme": "Zico y los reyes de 1981",
+      "level": 3,
+      "q": "¿Cuál es el nombre completo de Zico?",
+      "options": [
+        "Antunes Pereira da Silva",
+        "Artur Zico de Oliveira",
+        "Arthur Coimbra de Souza",
+        "Arthur Antunes Coimbra"
+      ],
+      "answer": 3,
+      "fact": "Zico es Arthur Antunes Coimbra, nacido en Quintino Bocaiúva, Río de Janeiro, el 3 de marzo de 1953."
+    },
+    {
+      "theme": "Zico y los reyes de 1981",
+      "level": 2,
+      "q": "¿Cuál es el famoso apodo de Zico?",
+      "options": [
+        "Galinho de Quintino",
+        "O Peixe",
+        "O Rei do Drible",
+        "O Fenômeno"
+      ],
+      "answer": 0,
+      "fact": "A Zico le llamaban 'el gallito de Quintino', por su barrio de Río."
+    },
+    {
+      "theme": "Zico y los reyes de 1981",
+      "level": 3,
+      "q": "Zico es el máximo goleador histórico del Flamengo. ¿Cuántos goles le cuenta el club?",
+      "options": [
+        "708",
+        "508",
+        "308",
+        "408"
+      ],
+      "answer": 1,
+      "fact": "El Flamengo cuenta 508 goles de Zico en unos 732 partidos. Otros estadísticos recogen 509 en 731 partidos."
+    },
+    {
+      "theme": "Zico y los reyes de 1981",
+      "level": 1,
+      "q": "¿Qué número de camiseta hizo famoso Zico en el Flamengo?",
+      "options": [
+        "9",
+        "11",
+        "10",
+        "7"
+      ],
+      "answer": 2,
+      "fact": "Zico llevaba el número 10 y era famoso por sus faltas."
+    },
+    {
+      "theme": "Zico y los reyes de 1981",
+      "level": 2,
+      "q": "¿A qué club chileno ganó el Flamengo en la final de la Copa Libertadores de 1981?",
+      "options": [
+        "Unión Española",
+        "Colo-Colo",
+        "Cobreloa",
+        "Universidad Católica"
+      ],
+      "answer": 2,
+      "fact": "El Flamengo ganó al Cobreloa en un partido de desempate en Montevideo (2–0). Zico marcó cuatro goles en la final."
+    },
+    {
+      "theme": "Zico y los reyes de 1981",
+      "level": 3,
+      "q": "¿Quién entrenó al Flamengo en su título de la Copa Libertadores de 1981?",
+      "options": [
+        "Zagallo",
+        "Paulo César Carpegiani",
+        "Telê Santana",
+        "Cláudio Coutinho"
+      ],
+      "answer": 1,
+      "fact": "Paulo César Carpegiani, excentrocampista del Flamengo, dirigió a la generación de 1981."
+    },
+    {
+      "theme": "Zico y los reyes de 1981",
+      "level": 2,
+      "q": "En diciembre de 1981, el Flamengo ganó 3–0 en Tokio a ¿qué campeón europeo?",
+      "options": [
+        "Aston Villa",
+        "Juventus",
+        "Bayern de Múnich",
+        "Liverpool"
+      ],
+      "answer": 3,
+      "fact": "El Flamengo ganó 3–0 al Liverpool en la Copa Intercontinental el 13 de diciembre de 1981 en el Estadio Nacional de Tokio."
+    },
+    {
+      "theme": "Zico y los reyes de 1981",
+      "level": 3,
+      "q": "¿Quién marcó dos goles en el 3–0 del Flamengo al Liverpool en la Copa Intercontinental de 1981?",
+      "options": [
+        "Nunes",
+        "Adílio",
+        "Júnior",
+        "Zico"
+      ],
+      "answer": 0,
+      "fact": "Nunes marcó dos goles y Adílio uno, todos en la primera parte. Zico dio dos asistencias y fue el mejor del partido."
+    },
+    {
+      "theme": "Zico y los reyes de 1981",
+      "level": 2,
+      "q": "Júnior tiene el récord de partidos del Flamengo (unos 857). ¿En qué posición jugaba?",
+      "options": [
+        "Delantero centro",
+        "Guardameta",
+        "Lateral izquierdo",
+        "Defensa central"
+      ],
+      "answer": 2,
+      "fact": "Júnior, un lateral izquierdo con mucho estilo ofensivo, jugó en el Flamengo de 1974 a 1984 y de nuevo de 1989 a 1993."
+    },
+    {
+      "theme": "Reyes de Brasil",
+      "level": 1,
+      "q": "¿En qué año ganó el Flamengo su primer Campeonato Brasileiro?",
+      "options": [
+        "1972",
+        "1980",
+        "1987",
+        "1982"
+      ],
+      "answer": 1,
+      "fact": "El Flamengo ganó su primer título de liga brasileña en 1980, con Zico en el equipo."
+    },
+    {
+      "theme": "Reyes de Brasil",
+      "level": 2,
+      "q": "¿Cuántos títulos de liga brasileña reclama el Flamengo, incluido 1987?",
+      "options": [
+        "10",
+        "9",
+        "7",
+        "8"
+      ],
+      "answer": 0,
+      "fact": "El Flamengo cuenta diez: 1980, 1982, 1983, 1987, 1992, 2009, 2019, 2020, 2025 y 2026. El título de 1987 está en disputa."
+    },
+    {
+      "theme": "Reyes de Brasil",
+      "level": 3,
+      "q": "El Flamengo ganó la Copa União de 1987. ¿A qué club ganó en esa final?",
+      "options": [
+        "Internacional",
+        "Corinthians",
+        "Grêmio",
+        "Sport"
+      ],
+      "answer": 0,
+      "fact": "El Flamengo ganó al Internacional en dos partidos, con un gol de Bebeto en el segundo. El título de 1987 sigue en disputa con el Sport."
+    },
+    {
+      "theme": "Reyes de Brasil",
+      "level": 2,
+      "q": "¿Cuántas Copas do Brasil ha ganado el Flamengo?",
+      "options": [
+        "3",
+        "6",
+        "4",
+        "5"
+      ],
+      "answer": 3,
+      "fact": "Cinco: 1990, 2006, 2013, 2022 y 2024."
+    },
+    {
+      "theme": "Reyes de Brasil",
+      "level": 3,
+      "q": "¿A qué club ganó el Flamengo en la final de la Copa do Brasil de 1990, su primer título en la competición?",
+      "options": [
+        "Coritiba",
+        "Fluminense",
+        "Goiás",
+        "Novorizontino"
+      ],
+      "answer": 2,
+      "fact": "El Flamengo ganó 1–0 al Goiás en Juiz de Fora y empató 0–0 en Goiânia, con Jair Pereira como entrenador."
+    },
+    {
+      "theme": "Reyes de Brasil",
+      "level": 3,
+      "q": "La final de la Copa do Brasil de 2006 fue la primera final solo carioca. ¿A quién ganó el Flamengo?",
+      "options": [
+        "Bangu",
+        "Fluminense",
+        "Botafogo",
+        "Vasco da Gama"
+      ],
+      "answer": 3,
+      "fact": "El Flamengo ganó al Vasco por 2–0 y 1–0, ambos partidos en el Maracaná, para ganar la Copa do Brasil de 2006."
+    },
+    {
+      "theme": "Reyes de Brasil",
+      "level": 3,
+      "q": "¿Quién marcó el gol de la victoria del Flamengo en el 2–1 al Grêmio en la última jornada del Brasileirão 2009?",
+      "options": [
+        "Adriano",
+        "David",
+        "Petkovic",
+        "Ronaldo Angelim"
+      ],
+      "answer": 3,
+      "fact": "Ronaldo Angelim marcó el gol del título en la segunda parte en el Maracaná el 6 de diciembre de 2009."
+    },
+    {
+      "theme": "Reyes de Brasil",
+      "level": 2,
+      "q": "¿Quién fue el máximo goleador del Flamengo en el Brasileirão 2009, con 19 goles?",
+      "options": [
+        "Petkovic",
+        "Vágner Love",
+        "Adriano",
+        "Obina"
+      ],
+      "answer": 2,
+      "fact": "Adriano, el 'Imperador', compartió el título de máximo goleador del Brasileirão 2009 con 19 goles."
+    },
+    {
+      "theme": "2019, 2022 y la nueva dinastía",
+      "level": 1,
+      "q": "¿Qué entrenador portugués llevó al Flamengo a la Libertadores y al Brasileirão en 2019?",
+      "options": [
+        "Leonardo Jardim",
+        "José Mourinho",
+        "Jorge Jesus",
+        "Abel Ferreira"
+      ],
+      "answer": 2,
+      "fact": "Jorge Jesus llegó en junio de 2019 y ganó la Libertadores y el Brasileirão en sus primeros meses."
+    },
+    {
+      "theme": "2019, 2022 y la nueva dinastía",
+      "level": 1,
+      "q": "¿Quién marcó los dos goles del Flamengo en el 2–1 al River Plate en la final de la Libertadores de 2019?",
+      "options": [
+        "Bruno Henrique",
+        "Éverton Ribeiro",
+        "Gabigol",
+        "Arrascaeta"
+      ],
+      "answer": 2,
+      "fact": "Gabigol marcó en el minuto 89 y en el 90+2 en Lima, y dio la vuelta a un 0–1 para ganar 2–1."
+    },
+    {
+      "theme": "2019, 2022 y la nueva dinastía",
+      "level": 2,
+      "q": "¿A qué club ganó el Flamengo por 2–1 en la final de la Copa Libertadores de 2019?",
+      "options": [
+        "Athletico Paranaense",
+        "River Plate",
+        "Boca Juniors",
+        "Palmeiras"
+      ],
+      "answer": 1,
+      "fact": "El Flamengo ganó al River Plate en Lima el 23 de noviembre de 2019 y logró su segunda Libertadores."
+    },
+    {
+      "theme": "2019, 2022 y la nueva dinastía",
+      "level": 3,
+      "q": "¿Cuántos puntos sumó el Flamengo en el Brasileirão 2019?",
+      "options": [
+        "93",
+        "80",
+        "90",
+        "85"
+      ],
+      "answer": 2,
+      "fact": "El Flamengo sumó 90 puntos en 2019 (28 victorias, 6 empates y 4 derrotas), un récord en la era de 20 equipos."
+    },
+    {
+      "theme": "2019, 2022 y la nueva dinastía",
+      "level": 2,
+      "q": "¿Cuántos goles marcó Gabigol para acabar máximo goleador del Brasileirão 2019?",
+      "options": [
+        "22",
+        "19",
+        "28",
+        "25"
+      ],
+      "answer": 3,
+      "fact": "Gabigol marcó 25 goles de liga en 2019."
+    },
+    {
+      "theme": "2019, 2022 y la nueva dinastía",
+      "level": 3,
+      "q": "¿Quién entrenó al Flamengo en su título de la Copa Libertadores de 2022 en Guayaquil?",
+      "options": [
+        "Jorge Jesus",
+        "Filipe Luís",
+        "Dorival Júnior",
+        "Renato Gaúcho"
+      ],
+      "answer": 2,
+      "fact": "Dorival Júnior llegó en junio de 2022 y ganó la Copa do Brasil y la Libertadores en diez días ese octubre."
+    },
+    {
+      "theme": "2019, 2022 y la nueva dinastía",
+      "level": 3,
+      "q": "¿Qué equipo ganó al Flamengo en la final de la Copa Libertadores de 2021?",
+      "options": [
+        "Barcelona SC",
+        "Palmeiras",
+        "Atlético Mineiro",
+        "River Plate"
+      ],
+      "answer": 1,
+      "fact": "El Palmeiras ganó 2–1 al Flamengo en la prórroga en Montevideo el 27 de noviembre de 2021."
+    },
+    {
+      "theme": "2019, 2022 y la nueva dinastía",
+      "level": 2,
+      "q": "¿Quién era el entrenador del Flamengo cuando ganó la Copa do Brasil de 2024 al Atlético Mineiro?",
+      "options": [
+        "Tite",
+        "Jorge Sampaoli",
+        "Dorival Júnior",
+        "Filipe Luís"
+      ],
+      "answer": 3,
+      "fact": "Filipe Luís, dos veces campeón de la Libertadores como jugador del Flamengo, ganó su primer título como entrenador en 2024."
+    },
+    {
+      "theme": "2019, 2022 y la nueva dinastía",
+      "level": 2,
+      "q": "El Flamengo ganó su cuarta Copa Libertadores en 2025 al ganar 1–0 en Lima a ¿qué club?",
+      "options": [
+        "River Plate",
+        "Peñarol",
+        "Palmeiras",
+        "Botafogo"
+      ],
+      "answer": 2,
+      "fact": "Danilo marcó el único gol tras un córner de Arrascaeta, y Filipe Luís se convirtió en el primer hombre en ganar la Libertadores con el Flamengo como jugador y como entrenador."
+    },
+    {
+      "theme": "Rivales y la Nación",
+      "level": 1,
+      "q": "¿Cómo se llama el derbi entre el Flamengo y el Fluminense?",
+      "options": [
+        "Fla-Fogo",
+        "Fla-Flu",
+        "Fla-Vasco",
+        "Derbi Carioca"
+      ],
+      "answer": 1,
+      "fact": "El Fla-Flu es uno de los derbis más antiguos y famosos de Brasil."
+    },
+    {
+      "theme": "Rivales y la Nación",
+      "level": 2,
+      "q": "¿Cómo se llama también el derbi Fla-Flu?",
+      "options": [
+        "Superclásico",
+        "Clássico das Multidões",
+        "Clássico dos Milhões",
+        "Clássico da Rivalidade"
+      ],
+      "answer": 1,
+      "fact": "El Clássico das Multidões. El nombre lo inventó el periodista Mário Filho."
+    },
+    {
+      "theme": "Rivales y la Nación",
+      "level": 3,
+      "q": "¿Cuántos espectadores vieron el Fla-Flu del 15 de diciembre de 1963 en el Maracaná, récord de público en un partido de clubes?",
+      "options": [
+        "204.603",
+        "174.603",
+        "194.603",
+        "154.603"
+      ],
+      "answer": 2,
+      "fact": "194.603 espectadores vieron el 0–0 entre Flamengo y Fluminense, y el Flamengo se llevó el título estatal."
+    },
+    {
+      "theme": "Rivales y la Nación",
+      "level": 2,
+      "q": "Además del Fluminense, ¿qué dos clubes son los otros grandes rivales del Flamengo en Río?",
+      "options": [
+        "Bangu y Madureira",
+        "Botafogo y América",
+        "Vasco da Gama y Bangu",
+        "Vasco da Gama y Botafogo"
+      ],
+      "answer": 3,
+      "fact": "Los principales rivales del Flamengo son el Fluminense, el Vasco da Gama y el Botafogo."
+    },
+    {
+      "theme": "Rivales y la Nación",
+      "level": 2,
+      "q": "¿Qué apodo, ganado en una encuesta de periódico, adoran los aficionados del Flamengo?",
+      "options": [
+        "O Campeão dos Campeões",
+        "O Mais Querido",
+        "O Time da Virada",
+        "O Rei do Rio"
+      ],
+      "answer": 1,
+      "fact": "Una encuesta del Jornal do Brasil de 1928 llamó al Flamengo 'O Mais Querido', y otra de la revista Placar en 1973 añadió 'do Brasil'."
+    },
+    {
+      "theme": "Rivales y la Nación",
+      "level": 1,
+      "q": "¿Qué club comparte con el Flamengo la gestión del Maracaná en una concesión de 20 años?",
+      "options": [
+        "Nova Iguaçu",
+        "Botafogo",
+        "Fluminense",
+        "Vasco da Gama"
+      ],
+      "answer": 2,
+      "fact": "El Flamengo y el Fluminense gestionan el Maracaná juntos a través de la empresa Fla-Flu Serviços, con una concesión firmada en 2024."
+    },
+    {
+      "theme": "Rivales y la Nación",
+      "level": 1,
+      "q": "¿Cómo se llama la enorme afición del Flamengo?",
+      "options": [
+        "Gigante da Colina",
+        "Tricolor das Laranjeiras",
+        "Família Alvinegra",
+        "Nação Rubro-Negra"
+      ],
+      "answer": 3,
+      "fact": "La afición del Flamengo se llama Nação Rubro-Negra, la Nación Roji-Negra, la mayor de Brasil."
+    }
+  ]
+}
