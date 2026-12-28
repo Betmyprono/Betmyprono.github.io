@@ -799,6 +799,14 @@ figure {
     display: none;
   }
 
+  .topbar--hub {
+    gap: 12px;
+  }
+
+  .topbar--hub .brand__sub {
+    display: none;
+  }
+
   .brand__badge {
     width: 40px;
     height: 40px;
