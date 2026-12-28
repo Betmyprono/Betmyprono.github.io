@@ -1,0 +1,694 @@
+{
+  "id": "benfica",
+  "questions": [
+    {
+      "theme": "Identidade do clube",
+      "level": 1,
+      "q": "Em que cidade está sediado o Benfica?",
+      "options": [
+        "Lisboa",
+        "Porto",
+        "Braga",
+        "Setúbal"
+      ],
+      "answer": 0,
+      "fact": "O Sport Lisboa e Benfica está sediado em Lisboa, onde partilha a cidade com o rival Sporting CP."
+    },
+    {
+      "theme": "Identidade do clube",
+      "level": 1,
+      "q": "Qual é a alcunha do Benfica?",
+      "options": [
+        "Os Leões",
+        "Os Dragões",
+        "Os Tripeiros",
+        "As Águias"
+      ],
+      "answer": 3,
+      "fact": "O Benfica é conhecido como As Águias, por causa da águia acima do emblema. Os adeptos também lhe chamam O Glorioso."
+    },
+    {
+      "theme": "Identidade do clube",
+      "level": 1,
+      "q": "Em que data foi fundado o Benfica?",
+      "options": [
+        "28 de fevereiro de 1904",
+        "1 de julho de 1906",
+        "2 de outubro de 1893",
+        "1 de julho de 1899"
+      ],
+      "answer": 0,
+      "fact": "O Benfica foi fundado a 28 de fevereiro de 1904 como Sport Lisboa. O clube adotou o nome atual em 1908, depois de se juntar ao Grupo Sport Benfica."
+    },
+    {
+      "theme": "Identidade do clube",
+      "level": 1,
+      "q": "Quais são as principais cores da camisola do Benfica?",
+      "options": [
+        "Encarnado e branco",
+        "Verde e branco",
+        "Azul e branco",
+        "Preto e branco"
+      ],
+      "answer": 0,
+      "fact": "O Benfica veste camisola encarnada e é conhecido como Os Encarnados."
+    },
+    {
+      "theme": "Identidade do clube",
+      "level": 2,
+      "q": "Qual é o lema do Benfica, escrito no emblema do clube?",
+      "options": [
+        "E pluribus unum",
+        "Esforço, Dedicação, Devoção e Glória",
+        "Més que un club",
+        "Plus ultra"
+      ],
+      "answer": 0,
+      "fact": "E pluribus unum é latim para «De muitos, um». O emblema tem também uma roda de bicicleta, uma recordação de que o ciclismo foi um dos primeiros desportos do Benfica."
+    },
+    {
+      "theme": "Identidade do clube",
+      "level": 2,
+      "q": "Qual é o título do hino oficial do Benfica?",
+      "options": [
+        "A Marcha do Sporting",
+        "Hino dos Campeões",
+        "Glorioso SLB",
+        "Ser Benfiquista"
+      ],
+      "answer": 3,
+      "fact": "Ser Benfiquista é cantado no início de cada jogo em casa do Benfica. Glorioso SLB é um famoso cântico das bancadas, não o hino."
+    },
+    {
+      "theme": "Identidade do clube",
+      "level": 2,
+      "q": "Como se chama a águia que voa sobre o Estádio da Luz antes dos jogos em casa do Benfica?",
+      "options": [
+        "Vitória",
+        "Jubas",
+        "Faro",
+        "Rabito"
+      ],
+      "answer": 0,
+      "fact": "A águia do Benfica chama-se Vitória. Jubas é o leão mascote do Sporting."
+    },
+    {
+      "theme": "Estádio da Luz",
+      "level": 1,
+      "q": "Como se chama o estádio do Benfica?",
+      "options": [
+        "Estádio José Alvalade",
+        "Estádio do Restelo",
+        "Estádio do Dragão",
+        "Estádio da Luz"
+      ],
+      "answer": 3,
+      "fact": "O Benfica joga no Estádio da Luz, em Lisboa. O Estádio José Alvalade pertence ao Sporting e o Estádio do Dragão ao Porto."
+    },
+    {
+      "theme": "Estádio da Luz",
+      "level": 1,
+      "q": "Qual destas palavras inglesas significa «Luz»?",
+      "options": [
+        "Eagle",
+        "Glory",
+        "Red",
+        "Light"
+      ],
+      "answer": 3,
+      "fact": "Luz significa «luz». O estádio deve o nome ao bairro da Luz, em Lisboa."
+    },
+    {
+      "theme": "Estádio da Luz",
+      "level": 1,
+      "q": "Em que ano abriu o atual Estádio da Luz?",
+      "options": [
+        "1954",
+        "1999",
+        "2014",
+        "2003"
+      ],
+      "answer": 3,
+      "fact": "O atual Estádio da Luz abriu em 2003, substituindo o antigo estádio com o mesmo nome. Foi construído para o Euro 2004."
+    },
+    {
+      "theme": "Estádio da Luz",
+      "level": 3,
+      "q": "O Estádio da Luz recebeu a final de que competição da UEFA em 2014 e em 2020?",
+      "options": [
+        "Final da Liga Europa",
+        "Final da Liga dos Campeões",
+        "Final da Taça das Taças",
+        "Supertaça Europeia"
+      ],
+      "answer": 1,
+      "fact": "O Estádio da Luz recebeu a final da Liga dos Campeões de 2014, quando o Real Madrid venceu o Atlético de Madrid por 4-3 após prolongamento, e a final de 2020, quando o Bayern de Munique venceu o Paris Saint-Germain por 1-0."
+    },
+    {
+      "theme": "Estádio da Luz",
+      "level": 3,
+      "q": "Qual era a lotação máxima do antigo Estádio da Luz, quando era o maior estádio da Europa?",
+      "options": [
+        "80 000",
+        "95 000",
+        "150 000",
+        "120 000"
+      ],
+      "answer": 3,
+      "fact": "O antigo Estádio da Luz chegou a ter 120 000 espetadores em meados dos anos 1980, sendo então o maior estádio da Europa. Foi demolido em 2002-03."
+    },
+    {
+      "theme": "Estádio da Luz",
+      "level": 2,
+      "q": "Em que ano o Benfica passou para o Estádio da Luz original?",
+      "options": [
+        "1944",
+        "1954",
+        "1960",
+        "1972"
+      ],
+      "answer": 1,
+      "fact": "O Estádio da Luz original abriu em 1954 com 40 000 lugares e foi ampliado para 70 000 em 1960."
+    },
+    {
+      "theme": "Glória europeia",
+      "level": 1,
+      "q": "Quantas Taças dos Clubes Campeões Europeus venceu o Benfica?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "5"
+      ],
+      "answer": 1,
+      "fact": "O Benfica venceu a Taça dos Clubes Campeões Europeus em 1961 e 1962, em anos consecutivos, e não a venceu mais desde então."
+    },
+    {
+      "theme": "Glória europeia",
+      "level": 1,
+      "q": "Em que anos venceu o Benfica a Taça dos Clubes Campeões Europeus?",
+      "options": [
+        "1959 e 1960",
+        "1961 e 1962",
+        "1963 e 1965",
+        "1988 e 1990"
+      ],
+      "answer": 1,
+      "fact": "O Benfica venceu a Taça dos Clubes Campeões Europeus em 1960-61 e 1961-62, com o treinador húngaro Béla Guttmann."
+    },
+    {
+      "theme": "Glória europeia",
+      "level": 3,
+      "q": "Que clube venceu o Benfica por 3-2 na final da Taça dos Clubes Campeões Europeus de 1961, em Berna?",
+      "options": [
+        "Real Madrid",
+        "Milan",
+        "Eintracht Frankfurt",
+        "Barcelona"
+      ],
+      "answer": 3,
+      "fact": "O Benfica venceu o Barcelona por 3-2 na final de 1961, em Berna, para conquistar a primeira Taça dos Clubes Campeões Europeus. José Águas marcou dois golos e Mário Coluna o outro."
+    },
+    {
+      "theme": "Glória europeia",
+      "level": 3,
+      "q": "Que clube espanhol venceu o Benfica por 5-3 na final da Taça dos Clubes Campeões Europeus de 1962, em Amesterdão, depois de estar a perder por 2-0?",
+      "options": [
+        "Real Madrid",
+        "Barcelona",
+        "Atlético de Madrid",
+        "Athletic Bilbao"
+      ],
+      "answer": 0,
+      "fact": "O Benfica deu a volta a um 0-2 e venceu o Real Madrid por 5-3 em Amesterdão. Eusébio marcou duas vezes e Ferenc Puskás fez um hat-trick pelo Real."
+    },
+    {
+      "theme": "Glória europeia",
+      "level": 3,
+      "q": "Como se chama a suposta maldição lançada ao Benfica por Béla Guttmann depois de ter deixado o clube em 1962?",
+      "options": [
+        "A maldição de Lisboa",
+        "A maldição da Águia",
+        "A maldição de Guttmann",
+        "O azar da Luz"
+      ],
+      "answer": 2,
+      "fact": "Reza-se que Guttmann disse que o Benfica não voltaria a ganhar outra taça europeia durante 100 anos. O Benfica perdeu todas as finais europeias que disputou desde 1962."
+    },
+    {
+      "theme": "Glória europeia",
+      "level": 3,
+      "q": "Que clube inglês venceu o Benfica por 4-1 após prolongamento na final da Taça dos Clubes Campeões Europeus de 1968, em Wembley?",
+      "options": [
+        "Liverpool",
+        "Manchester United",
+        "Leeds United",
+        "Chelsea"
+      ],
+      "answer": 1,
+      "fact": "O Manchester United venceu o Benfica por 4-1 após prolongamento na final de 1968. Eusébio tinha empatado pelo Benfica antes do prolongamento."
+    },
+    {
+      "theme": "Glória europeia",
+      "level": 3,
+      "q": "Em que cidade perdeu o Benfica a final da Liga Europa de 2013 por 2-1 frente ao Chelsea?",
+      "options": [
+        "Turim",
+        "Amesterdão",
+        "Dublim",
+        "Basileia"
+      ],
+      "answer": 1,
+      "fact": "O Chelsea venceu o Benfica por 2-1 em Amesterdão, com Branislav Ivanović a marcar de cabeça nos descontos. O Benfica perdeu a final de 2014 frente ao Sevilha, em Turim."
+    },
+    {
+      "theme": "Glória europeia",
+      "level": 2,
+      "q": "Que clube espanhol venceu o Benfica nas grandes penalidades na final da Liga Europa de 2014, em Turim?",
+      "options": [
+        "Valência",
+        "Sevilha",
+        "Atlético de Madrid",
+        "Villarreal"
+      ],
+      "answer": 1,
+      "fact": "A final terminou 0-0 após prolongamento e o Sevilha venceu por 4-2 nas grandes penalidades. Foi a segunda derrota consecutiva do Benfica numa final da Liga Europa."
+    },
+    {
+      "theme": "Palmarés e dobradinhas",
+      "level": 1,
+      "q": "Quantos títulos da Primeira Liga tinha o Benfica conquistado até 2026?",
+      "options": [
+        "26",
+        "30",
+        "38",
+        "45"
+      ],
+      "answer": 2,
+      "fact": "O Benfica detém o recorde com 38 títulos da Primeira Liga. O mais recente foi em 2022-23. Em 2025-26 terminou em terceiro, apesar de não ter perdido, com 23 vitórias e 11 empates."
+    },
+    {
+      "theme": "Palmarés e dobradinhas",
+      "level": 1,
+      "q": "Que troféu português venceu o Benfica um recorde de 26 vezes?",
+      "options": [
+        "Taça da Liga",
+        "Supertaça",
+        "Taça de Portugal",
+        "Campeonato de Portugal"
+      ],
+      "answer": 2,
+      "fact": "O Benfica venceu a Taça de Portugal 26 vezes, um recorde, incluindo quatro vezes seguidas."
+    },
+    {
+      "theme": "Palmarés e dobradinhas",
+      "level": 2,
+      "q": "Em que época venceu o Benfica a primeira Tripla do campeonato, taça e taça da liga em Portugal?",
+      "options": [
+        "2009-10",
+        "2013-14",
+        "2016-17",
+        "2022-23"
+      ],
+      "answer": 1,
+      "fact": "Com Jorge Jesus, o Benfica venceu a Primeira Liga, a Taça de Portugal e a Taça da Liga em 2013-14. Foi a primeira tripla do género no futebol português."
+    },
+    {
+      "theme": "Palmarés e dobradinhas",
+      "level": 3,
+      "q": "Em que época venceu o Benfica o seu 38.º título da Primeira Liga?",
+      "options": [
+        "2018-19",
+        "2016-17",
+        "2022-23",
+        "2013-14"
+      ],
+      "answer": 2,
+      "fact": "Roger Schmidt levou o Benfica ao 38.º título de liga em 2022-23. O Benfica não voltou a ganhar a liga desde então."
+    },
+    {
+      "theme": "Palmarés e dobradinhas",
+      "level": 2,
+      "q": "Em que ano venceu o Benfica a primeira Taça da Liga, tornando-se o primeiro clube a ganhar todas as principais competições portuguesas?",
+      "options": [
+        "2008",
+        "2009",
+        "2010",
+        "2011"
+      ],
+      "answer": 1,
+      "fact": "O Benfica venceu a Taça da Liga de 2008-09, a primeira das suas oito Taças da Liga, em 2009."
+    },
+    {
+      "theme": "Palmarés e dobradinhas",
+      "level": 3,
+      "q": "Quantos títulos consecutivos da Primeira Liga venceu o Benfica de 2013-14 a 2016-17?",
+      "options": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "answer": 2,
+      "fact": "O Benfica venceu quatro títulos consecutivos da liga, o seu primeiro «tetra», de 2013-14 a 2016-17."
+    },
+    {
+      "theme": "Palmarés e dobradinhas",
+      "level": 3,
+      "q": "Que treinador levou o Benfica ao 37.º título de liga em 2018-19 depois de assumir em janeiro de 2019?",
+      "options": [
+        "Rui Vitória",
+        "Jorge Jesus",
+        "Roger Schmidt",
+        "Bruno Lage"
+      ],
+      "answer": 3,
+      "fact": "Bruno Lage substituiu Rui Vitória em janeiro de 2019 e levou o Benfica ao título da Primeira Liga de 2018-19."
+    },
+    {
+      "theme": "Eusébio e os anos 1960",
+      "level": 1,
+      "q": "Que avançado do Benfica era conhecido como «Pantera Negra»?",
+      "options": [
+        "José Águas",
+        "Mário Coluna",
+        "Eusébio",
+        "José Torres"
+      ],
+      "answer": 2,
+      "fact": "Eusébio da Silva Ferreira, nascido em Moçambique, era conhecido como a Pantera Negra. É o melhor marcador de sempre do Benfica."
+    },
+    {
+      "theme": "Eusébio e os anos 1960",
+      "level": 1,
+      "q": "Em que ano venceu Eusébio a Bola de Ouro?",
+      "options": [
+        "1962",
+        "1965",
+        "1966",
+        "1968"
+      ],
+      "answer": 1,
+      "fact": "Eusébio venceu a Bola de Ouro em 1965, o único jogador a conquistá-la por um clube português."
+    },
+    {
+      "theme": "Eusébio e os anos 1960",
+      "level": 2,
+      "q": "Quantos golos marcou Eusébio para ganhar a Bota de Ouro no Mundial de 1966?",
+      "options": [
+        "6",
+        "7",
+        "9",
+        "11"
+      ],
+      "answer": 2,
+      "fact": "Eusébio marcou nove golos no Mundial de 1966, incluindo quatro na vitória de reviravolta de Portugal por 5-3 sobre a Coreia do Norte."
+    },
+    {
+      "theme": "Eusébio e os anos 1960",
+      "level": 2,
+      "q": "Que lenda do Real Madrid fez um hat-trick na final da Taça dos Clubes Campeões Europeus de 1962 e acabou ainda assim derrotado?",
+      "options": [
+        "Alfredo Di Stéfano",
+        "Ferenc Puskás",
+        "Francisco Gento",
+        "Hugo Sánchez"
+      ],
+      "answer": 1,
+      "fact": "Ferenc Puskás marcou três golos pelo Real Madrid em Amesterdão, mas o Benfica venceu por 5-3."
+    },
+    {
+      "theme": "Eusébio e os anos 1960",
+      "level": 3,
+      "q": "Que médio do Benfica nascido em Moçambique era conhecido como «O Monstro Sagrado»?",
+      "options": [
+        "José Águas",
+        "António Simões",
+        "Germano",
+        "Mário Coluna"
+      ],
+      "answer": 3,
+      "fact": "Mário Coluna jogou no Benfica de 1954 a 1970 e foi uma figura essencial nas conquistas da Taça dos Clubes Campeões Europeus de 1961 e 1962."
+    },
+    {
+      "theme": "Eusébio e os anos 1960",
+      "level": 3,
+      "q": "Quantos golos oficiais marcou Eusébio pelo Benfica?",
+      "options": [
+        "317",
+        "387",
+        "473",
+        "331"
+      ],
+      "answer": 2,
+      "fact": "Eusébio marcou 473 golos em 440 jogos oficiais pelo Benfica, um recorde do clube. Marcou também 56 golos nas competições europeias de clubes da UEFA."
+    },
+    {
+      "theme": "Eusébio e os anos 1960",
+      "level": 3,
+      "q": "Que clube luxemburguês sofreu 18 golos em dois jogos frente ao Benfica na Taça dos Clubes Campeões Europeus de 1965-66, um recorde de diferença total na competição?",
+      "options": [
+        "Jeunesse Esch",
+        "Fola Esch",
+        "Stade Dudelange",
+        "Differdange"
+      ],
+      "answer": 2,
+      "fact": "O Benfica venceu o Stade Dudelange por 18-0 no total na Taça dos Clubes Campeões Europeus de 1965-66, a maior vitória total da história da Taça dos Clubes Campeões Europeus e da Liga dos Campeões."
+    },
+    {
+      "theme": "Lendas e formação",
+      "level": 1,
+      "q": "Que jogador formado no Benfica venceu o Golden Boy de 2016?",
+      "options": [
+        "João Félix",
+        "Renato Sanches",
+        "Rúben Dias",
+        "Gonçalo Ramos"
+      ],
+      "answer": 1,
+      "fact": "Renato Sanches saiu da formação do Benfica, venceu o Golden Boy de 2016 e juntou-se ao Bayern de Munique depois de ajudar Portugal a ganhar o Euro 2016."
+    },
+    {
+      "theme": "Lendas e formação",
+      "level": 2,
+      "q": "Que jogador formado no Benfica marcou um hat-trick na primeira titularidade num Mundial, frente à Suíça em 2022?",
+      "options": [
+        "Gonçalo Ramos",
+        "João Félix",
+        "Rafael Leão",
+        "Diogo Jota"
+      ],
+      "answer": 0,
+      "fact": "Gonçalo Ramos marcou três golos na vitória de Portugal por 6-1 sobre a Suíça nos oitavos de final do Mundial de 2022. Veio da formação do Benfica."
+    },
+    {
+      "theme": "Lendas e formação",
+      "level": 2,
+      "q": "Que jogador formado no Benfica se juntou ao Atlético de Madrid em 2019 por um valor recorde do clube?",
+      "options": [
+        "Rúben Dias",
+        "Gonçalo Guedes",
+        "João Félix",
+        "Enzo Fernández"
+      ],
+      "answer": 2,
+      "fact": "João Félix juntou-se ao Atlético de Madrid em 2019 por cerca de 126 milhões de euros, depois de entrar na equipa principal do Benfica em 2018-19."
+    },
+    {
+      "theme": "Lendas e formação",
+      "level": 2,
+      "q": "Que médio do Benfica se juntou ao Chelsea em janeiro de 2023 depois de vencer o Mundial com a Argentina?",
+      "options": [
+        "Enzo Fernández",
+        "Darwin Núñez",
+        "João Félix",
+        "Rúben Dias"
+      ],
+      "answer": 0,
+      "fact": "Enzo Fernández passou do Benfica para o Chelsea em janeiro de 2023 por um valor recorde britânico de cerca de 106,8 milhões de libras."
+    },
+    {
+      "theme": "Lendas e formação",
+      "level": 2,
+      "q": "Que jogador formado no Benfica foi nomeado Jogador da Época da Premier League em 2020-21?",
+      "options": [
+        "Bernardo Silva",
+        "João Cancelo",
+        "Ederson",
+        "Rúben Dias"
+      ],
+      "answer": 3,
+      "fact": "Rúben Dias saiu da formação do Benfica e juntou-se ao Manchester City em 2020. Foi nomeado Jogador da Época da Premier League na primeira temporada."
+    },
+    {
+      "theme": "Lendas e formação",
+      "level": 3,
+      "q": "Que avançado brasileiro venceu a Bola de Prata como melhor marcador da Primeira Liga em 2015-16 e 2017-18?",
+      "options": [
+        "Jonas",
+        "Lima",
+        "Óscar Cardozo",
+        "Rodrigo"
+      ],
+      "answer": 0,
+      "fact": "Jonas, que chegou ao Benfica vindo do Valência em 2014, foi o melhor marcador da Primeira Liga em 2015-16 e novamente em 2017-18."
+    },
+    {
+      "theme": "Lendas e formação",
+      "level": 2,
+      "q": "Que defesa-central e capitão do Benfica venceu um recorde de 20 troféus em Lisboa?",
+      "options": [
+        "Luisão",
+        "Rui Costa",
+        "Nené",
+        "Humberto Coelho"
+      ],
+      "answer": 0,
+      "fact": "Luisão jogou no Benfica de 2003 a 2018 e venceu 20 troféus, o máximo de qualquer jogador do Benfica."
+    },
+    {
+      "theme": "Lendas e formação",
+      "level": 3,
+      "q": "Quem é o jogador com mais jogos oficiais pelo Benfica, com 575?",
+      "options": [
+        "Luisão",
+        "Nené",
+        "Eusébio",
+        "Rui Costa"
+      ],
+      "answer": 1,
+      "fact": "Nené, que jogou no Benfica nos anos 1970, fez 575 jogos oficiais, mais do que qualquer outro jogador."
+    },
+    {
+      "theme": "Treinadores e direção",
+      "level": 1,
+      "q": "Que treinador venceu mais troféus como treinador do Benfica, 10 no total?",
+      "options": [
+        "Béla Guttmann",
+        "Otto Glória",
+        "Jorge Jesus",
+        "Sven-Göran Eriksson"
+      ],
+      "answer": 2,
+      "fact": "Jorge Jesus venceu 10 troféus no Benfica entre 2009 e 2015: três ligas, uma Taça de Portugal, cinco Taças da Liga e uma Supertaça."
+    },
+    {
+      "theme": "Treinadores e direção",
+      "level": 2,
+      "q": "Que treinador sueco levou o Benfica ao título da liga em 1982-83 e à final da Taça UEFA em 1983?",
+      "options": [
+        "Lars Lagerbäck",
+        "Tommy Svensson",
+        "Roy Hodgson",
+        "Sven-Göran Eriksson"
+      ],
+      "answer": 3,
+      "fact": "Sven-Göran Eriksson treinou o Benfica de 1982 a 1984 e regressou para uma segunda passagem de 1989 a 1992."
+    },
+    {
+      "theme": "Treinadores e direção",
+      "level": 2,
+      "q": "Que treinador inglês levou o Benfica ao título da liga sem derrotas em 1972-73?",
+      "options": [
+        "Jimmy Hagan",
+        "Ted Smith",
+        "Malcolm Allison",
+        "Bobby Robson"
+      ],
+      "answer": 0,
+      "fact": "O Benfica de Jimmy Hagan venceu 28 e empatou dois dos 30 jogos de liga em 1972-73, tornando-se o primeiro campeão português invicto."
+    },
+    {
+      "theme": "Treinadores e direção",
+      "level": 2,
+      "q": "Que treinador deixou o Benfica para o Sporting CP em 2015?",
+      "options": [
+        "Rui Vitória",
+        "Bruno Lage",
+        "Jorge Jesus",
+        "Rui Costa"
+      ],
+      "answer": 2,
+      "fact": "Depois de seis épocas e 10 troféus no Benfica, Jorge Jesus juntou-se ao Sporting CP em junho de 2015."
+    },
+    {
+      "theme": "Treinadores e direção",
+      "level": 3,
+      "q": "Que antigo capitão do Benfica se tornou presidente do clube em 2021?",
+      "options": [
+        "Luís Filipe Vieira",
+        "João Vale e Azevedo",
+        "Manuel Damásio",
+        "Rui Costa"
+      ],
+      "answer": 3,
+      "fact": "Rui Costa, antigo médio ofensivo do Benfica e de Portugal, tornou-se presidente do Benfica em 2021."
+    },
+    {
+      "theme": "Treinadores e direção",
+      "level": 2,
+      "q": "Que treinador foi nomeado treinador do Benfica em junho de 2026, depois de treinar o Fulham?",
+      "options": [
+        "Marco Silva",
+        "José Mourinho",
+        "Bruno Lage",
+        "Paulo Fonseca"
+      ],
+      "answer": 0,
+      "fact": "Marco Silva foi nomeado treinador do Benfica em junho de 2026 depois de deixar o Fulham, substituindo José Mourinho."
+    },
+    {
+      "theme": "Recordes e rivalidades",
+      "level": 2,
+      "q": "O Benfica detém o recorde europeu de vitórias consecutivas numa liga nacional. Quantas?",
+      "options": [
+        "19",
+        "23",
+        "29",
+        "34"
+      ],
+      "answer": 2,
+      "fact": "O Benfica venceu 29 jogos de liga seguidos entre 1971-72 e 1972-73."
+    },
+    {
+      "theme": "Recordes e rivalidades",
+      "level": 2,
+      "q": "Como se chama o dérbi de Lisboa entre o Benfica e o Sporting CP?",
+      "options": [
+        "O Clássico",
+        "Derby de Lisboa",
+        "Derby da Invicta",
+        "Derby do Tejo"
+      ],
+      "answer": 1,
+      "fact": "Benfica contra Sporting é o Derby de Lisboa. Benfica contra Porto chama-se O Clássico."
+    },
+    {
+      "theme": "Recordes e rivalidades",
+      "level": 3,
+      "q": "Entre outubro de 1976 e setembro de 1978, quantos jogos consecutivos de liga disputou o Benfica sem perder?",
+      "options": [
+        "38",
+        "48",
+        "56",
+        "29"
+      ],
+      "answer": 2,
+      "fact": "O Benfica esteve 56 jogos de liga sem perder entre outubro de 1976 e setembro de 1978."
+    },
+    {
+      "theme": "Recordes e rivalidades",
+      "level": 3,
+      "q": "Em que competição da FIFA se estreou o Benfica em 2025?",
+      "options": [
+        "Mundial de Clubes da FIFA",
+        "Taça Intercontinental da FIFA",
+        "Mundial da FIFA",
+        "Taça das Confederações da FIFA"
+      ],
+      "answer": 0,
+      "fact": "O Benfica estreou-se no Mundial de Clubes da FIFA alargado, nos Estados Unidos, em 2025."
+    }
+  ]
+}

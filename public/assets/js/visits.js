@@ -48,8 +48,13 @@
   var quizId = String(bodyData.quiz || "");
   if (!/^[a-z0-9-]{2,40}$/.test(quizId)) quizId = "";
 
-  /* Langue de la page : "es" pour /es/, sinon "en". */
-  var pageLang = bodyData.lang === "es" || /^es/i.test(String(document.documentElement.lang || "")) ? "es" : "en";
+  /* Langue de la page : "es" pour /es/, "pt" pour /pt/, sinon "en". */
+  var pageLang =
+    bodyData.lang === "es" || /^es/i.test(String(document.documentElement.lang || ""))
+      ? "es"
+      : bodyData.lang === "pt" || /^pt/i.test(String(document.documentElement.lang || ""))
+        ? "pt"
+        : "en";
 
   /* Origine de la visite : catégorie grossière tirée du référent ou de
    * utm_source. Aucune URL complète n'est envoyée, seulement un mot. */

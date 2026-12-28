@@ -1,0 +1,694 @@
+{
+  "id": "newcastle-united",
+  "questions": [
+    {
+      "theme": "Identidade do clube",
+      "level": 1,
+      "q": "Qual é o estádio do Newcastle United?",
+      "options": [
+        "St James' Park",
+        "Elland Road",
+        "Stadium of Light",
+        "Villa Park"
+      ],
+      "answer": 0,
+      "fact": "St James' Park é a casa do Newcastle desde a fundação do clube, em 1892, e é um dos maiores estádios de clube de Inglaterra."
+    },
+    {
+      "theme": "Identidade do clube",
+      "level": 1,
+      "q": "Qual é a principal alcunha do Newcastle United?",
+      "options": [
+        "The Toffees",
+        "The Magpies",
+        "The Tigers",
+        "The Hornets"
+      ],
+      "answer": 1,
+      "fact": "Os Magpies devem a alcunha à camisola às riscas pretas e brancas do clube."
+    },
+    {
+      "theme": "Identidade do clube",
+      "level": 1,
+      "q": "Como é a camisola do Newcastle United em casa?",
+      "options": [
+        "Riscas vermelhas e brancas",
+        "Grená e azul",
+        "Riscas pretas e brancas",
+        "Azul liso"
+      ],
+      "answer": 2,
+      "fact": "O Newcastle usa riscas pretas e brancas desde os primeiros anos, o que lhe valeu a alcunha de Magpies."
+    },
+    {
+      "theme": "Ídolos do Toon",
+      "level": 1,
+      "q": "Quem é o melhor marcador de sempre do Newcastle United?",
+      "options": [
+        "Jackie Milburn",
+        "Peter Beardsley",
+        "Alan Shearer",
+        "Les Ferdinand"
+      ],
+      "answer": 2,
+      "fact": "Alan Shearer marcou 206 golos em 404 jogos pelo Newcastle entre 1996 e 2006."
+    },
+    {
+      "theme": "Ídolos do Toon",
+      "level": 1,
+      "q": "Qual avançado do Newcastle, apelidado 'Wor Jackie', marcou 200 golos pelo clube?",
+      "options": [
+        "Jackie Milburn",
+        "Jackie Charlton",
+        "Bobby Moncur",
+        "Joe Harvey"
+      ],
+      "answer": 0,
+      "fact": "Jackie Milburn jogou 397 partidas entre 1946 e 1957 e ganhou a FA Cup três vezes pelo Newcastle."
+    },
+    {
+      "theme": "Glória em taças e Europa",
+      "level": 1,
+      "q": "Quem era o treinador do Newcastle United quando ganhou a EFL Cup de 2024-25?",
+      "options": [
+        "Rafa Benítez",
+        "Steve Bruce",
+        "Graeme Jones",
+        "Eddie Howe"
+      ],
+      "answer": 3,
+      "fact": "A equipa de Eddie Howe venceu o Liverpool por 2-1 em Wembley, em março de 2025, e conquistou o primeiro grande troféu nacional do clube desde a FA Cup de 1955."
+    },
+    {
+      "theme": "Identidade do clube",
+      "level": 1,
+      "q": "Em que cidade tem o Newcastle United a sua sede?",
+      "options": [
+        "Sunderland",
+        "Durham",
+        "Newcastle upon Tyne",
+        "Carlisle"
+      ],
+      "answer": 2,
+      "fact": "O clube foi fundado em Newcastle upon Tyne em 1892 e joga em St James' Park, no centro da cidade."
+    },
+    {
+      "theme": "Identidade do clube",
+      "level": 1,
+      "q": "Que nome é dado aos adeptos do Newcastle United?",
+      "options": [
+        "The Toon Army",
+        "The Kop",
+        "The Shed End",
+        "The Stretford End"
+      ],
+      "answer": 0,
+      "fact": "'Toon Army' vem da pronúncia geordie de 'town'."
+    },
+    {
+      "theme": "Recordes e origens",
+      "level": 2,
+      "q": "O Newcastle United foi fundado em 1892 pela fusão do Newcastle East End com que outro clube?",
+      "options": [
+        "Newcastle West End",
+        "Newcastle Rovers",
+        "Wallsend Athletic",
+        "Gateshead United"
+      ],
+      "answer": 0,
+      "fact": "O Newcastle East End absorveu o Newcastle West End em 1892 e assumiu o arrendamento de St James' Park. O clube passou a chamar-se Newcastle United em dezembro desse ano."
+    },
+    {
+      "theme": "Ídolos do Toon",
+      "level": 2,
+      "q": "Qual avançado do Newcastle era apelidado 'Supermac'?",
+      "options": [
+        "Andy Cole",
+        "Peter Beardsley",
+        "Malcolm Macdonald",
+        "Kevin Keegan"
+      ],
+      "answer": 2,
+      "fact": "Malcolm Macdonald foi o ponta de lança goleador do Newcastle em meados dos anos 1970 e mais tarde jogou no Arsenal."
+    },
+    {
+      "theme": "Ídolos do Toon",
+      "level": 2,
+      "q": "Quem foi o capitão do Newcastle nas vitórias na FA Cup de 1951 e 1952?",
+      "options": [
+        "Bobby Moncur",
+        "Joe Harvey",
+        "Jackie Milburn",
+        "Frank Clark"
+      ],
+      "answer": 1,
+      "fact": "Joe Harvey treinou mais tarde o Newcastle de 1962 a 1975 e levou a equipa à Taça das Cidades com Feira de 1969."
+    },
+    {
+      "theme": "Era moderna",
+      "level": 2,
+      "q": "Qual avançado se tornou o futebolista mais caro do mundo quando chegou ao Newcastle em 1996?",
+      "options": [
+        "David Ginola",
+        "Faustino Asprilla",
+        "Les Ferdinand",
+        "Alan Shearer"
+      ],
+      "answer": 3,
+      "fact": "Alan Shearer chegou do Blackburn Rovers por 15 milhões de libras, então um recorde mundial, e tornou-se o melhor marcador de sempre do Newcastle."
+    },
+    {
+      "theme": "Era moderna",
+      "level": 2,
+      "q": "Quem treinou a equipa dos 'Entertainers' do Newcastle na luta pelo título da Premier League de 1995-96?",
+      "options": [
+        "Kenny Dalglish",
+        "Ruud Gullit",
+        "Bobby Robson",
+        "Kevin Keegan"
+      ],
+      "answer": 3,
+      "fact": "O Newcastle de Kevin Keegan terminou em segundo em 1995-96 e novamente em 1996-97."
+    },
+    {
+      "theme": "Era moderna",
+      "level": 2,
+      "q": "Qual treinador levou o Newcastle United à Taça Intertoto da UEFA de 2006?",
+      "options": [
+        "Glenn Roeder",
+        "Graeme Souness",
+        "Sam Allardyce",
+        "Alan Pardew"
+      ],
+      "answer": 0,
+      "fact": "A equipa de Glenn Roeder venceu o Lillestrøm por 4-1 no total das duas mãos e recebeu mais tarde a Taça Intertoto como último clube ainda em prova na Taça UEFA."
+    },
+    {
+      "theme": "Glória em taças e Europa",
+      "level": 2,
+      "q": "Quem marcou o primeiro golo do Newcastle na final da EFL Cup de 2024-25?",
+      "options": [
+        "Sven Botman",
+        "Dan Burn",
+        "Fabian Schär",
+        "Kieran Trippier"
+      ],
+      "answer": 1,
+      "fact": "Dan Burn cabeceou para a baliza um canto nos descontos da primeira parte e Alexander Isak acrescentou o segundo na vitória por 2-1 sobre o Liverpool."
+    },
+    {
+      "theme": "Era moderna",
+      "level": 2,
+      "q": "Em que época jogou o Newcastle pela primeira vez na Premier League?",
+      "options": [
+        "1992-93",
+        "1993-94",
+        "1994-95",
+        "1995-96"
+      ],
+      "answer": 1,
+      "fact": "O Newcastle ganhou o título da First Division em 1992-93 e terminou em terceiro na primeira época na Premier League, 1993-94."
+    },
+    {
+      "theme": "Glória em taças e Europa",
+      "level": 3,
+      "q": "Em que ano ganhou o Newcastle a sua última FA Cup antes do triunfo na Taça da Liga em 2025?",
+      "options": [
+        "1951",
+        "1952",
+        "1969",
+        "1955"
+      ],
+      "answer": 3,
+      "fact": "O Newcastle venceu o Manchester City por 3-1 em Wembley em 1955. A Taça das Cidades com Feira de 1969 e a Taça Intertoto de 2006 foram troféus europeus."
+    },
+    {
+      "theme": "Glória em taças e Europa",
+      "level": 3,
+      "q": "Que clube húngaro derrotou o Newcastle na final da Taça das Cidades com Feira de 1969?",
+      "options": [
+        "Újpest",
+        "Barcelona",
+        "Feyenoord",
+        "Rangers"
+      ],
+      "answer": 0,
+      "fact": "O Newcastle venceu o Újpest por 6-2 no total das duas mãos e ganhou a Taça das Cidades com Feira de 1968-69, o primeiro troféu europeu do clube."
+    },
+    {
+      "theme": "Glória em taças e Europa",
+      "level": 3,
+      "q": "Quem treinou o Newcastle na conquista da Taça das Cidades com Feira de 1969?",
+      "options": [
+        "Stan Seymour",
+        "Joe Harvey",
+        "Bill McGarry",
+        "Gordon Lee"
+      ],
+      "answer": 1,
+      "fact": "Joe Harvey tinha sido capitão das equipas do Newcastle campeãs da FA Cup em 1951 e 1952 antes de treinar o clube de 1962 a 1975."
+    },
+    {
+      "theme": "Recordes e origens",
+      "level": 3,
+      "q": "Que clube derrotou o Newcastle por 13-0 na sua maior vitória na liga, em 1946?",
+      "options": [
+        "Darlington",
+        "Newport County",
+        "Bradford City",
+        "Swansea Town"
+      ],
+      "answer": 1,
+      "fact": "Len Shackleton marcou seis golos na estreia pelo Newcastle na vitória por 13-0 sobre o Newport County na Second Division, em St James' Park, a 5 de outubro de 1946."
+    },
+    {
+      "theme": "Recordes e origens",
+      "level": 3,
+      "q": "Quem tem o recorde de jogos do Newcastle United?",
+      "options": [
+        "Alan Shearer",
+        "Jackie Milburn",
+        "Bobby Moncur",
+        "Jimmy Lawrence"
+      ],
+      "answer": 3,
+      "fact": "O guarda-redes Jimmy Lawrence fez mais de 500 jogos pelo Newcastle entre 1904 e 1922."
+    },
+    {
+      "theme": "Era moderna",
+      "level": 3,
+      "q": "Que jogador chegou ao Newcastle vindo do Manchester United como parte do negócio que levou Andy Cole no sentido inverso, em 1995?",
+      "options": [
+        "Nicky Butt",
+        "Paul Parker",
+        "Lee Sharpe",
+        "Keith Gillespie"
+      ],
+      "answer": 3,
+      "fact": "Keith Gillespie mudou-se para St James' Park em janeiro de 1995, quando Andy Cole foi para o Manchester United por cerca de 7 milhões de libras."
+    },
+    {
+      "theme": "Glória em taças e Europa",
+      "level": 3,
+      "q": "Quem marcou um hat-trick pelo Newcastle na vitória por 3-2 sobre o Barcelona na Liga dos Campeões, em setembro de 1997?",
+      "options": [
+        "Alan Shearer",
+        "David Ginola",
+        "Faustino Asprilla",
+        "Les Ferdinand"
+      ],
+      "answer": 2,
+      "fact": "Faustino Asprilla marcou os três golos em St James' Park e o Newcastle venceu o Barcelona por 3-2."
+    },
+    {
+      "theme": "Era moderna",
+      "level": 3,
+      "q": "Quantos golos no campeonato marcou Andy Cole pelo Newcastle na época 1993-94 da Premier League?",
+      "options": [
+        "29",
+        "31",
+        "34",
+        "41"
+      ],
+      "answer": 2,
+      "fact": "Andy Cole marcou 34 golos em 40 jogos no campeonato em 1993-94 e ganhou a Bota de Ouro da Premier League antes de se juntar ao Manchester United em janeiro de 1995."
+    },
+    {
+      "theme": "Estádio e adeptos",
+      "level": 1,
+      "q": "Qual é a capacidade aproximada de St James' Park?",
+      "options": [
+        "Cerca de 75 000 lugares",
+        "Cerca de 52 300 lugares",
+        "Cerca de 60 700 lugares",
+        "Cerca de 39 000 lugares"
+      ],
+      "answer": 1,
+      "fact": "St James' Park tem cerca de 52 350 espetadores, o que o torna um dos maiores estádios de clube de Inglaterra."
+    },
+    {
+      "theme": "Estádio e adeptos",
+      "level": 1,
+      "q": "Qual destes é o nome de uma famosa bancada de St James' Park?",
+      "options": [
+        "The Shed End",
+        "The Gallowgate End",
+        "The Holte End",
+        "The Stretford End"
+      ],
+      "answer": 1,
+      "fact": "The Gallowgate End é a bancada tradicional da casa em St James' Park, com o nome da zona de Gallowgate, em Newcastle."
+    },
+    {
+      "theme": "Palmarés",
+      "level": 1,
+      "q": "Quantas vezes ganhou o Newcastle United a FA Cup?",
+      "options": [
+        "Cinco",
+        "Sete",
+        "Seis",
+        "Quatro"
+      ],
+      "answer": 2,
+      "fact": "O Newcastle ganhou a FA Cup seis vezes: em 1910, 1924, 1932, 1951, 1952 e 1955."
+    },
+    {
+      "theme": "Glória em taças e Europa",
+      "level": 1,
+      "q": "Que clube derrotou o Newcastle por 2-1 na final da EFL Cup de 2025?",
+      "options": [
+        "Chelsea",
+        "Manchester City",
+        "Liverpool",
+        "Arsenal"
+      ],
+      "answer": 2,
+      "fact": "O Newcastle venceu o Liverpool por 2-1 em Wembley a 16 de março de 2025 e ganhou o primeiro grande troféu nacional desde 1955."
+    },
+    {
+      "theme": "Era moderna",
+      "level": 1,
+      "q": "A que clube contratou o Newcastle Alexander Isak em 2022?",
+      "options": [
+        "Real Sociedad",
+        "Borussia Dortmund",
+        "Real Madrid",
+        "Villarreal"
+      ],
+      "answer": 0,
+      "fact": "O Newcastle contratou o avançado sueco Alexander Isak à Real Sociedad em agosto de 2022, por um valor recorde do clube."
+    },
+    {
+      "theme": "Era moderna",
+      "level": 1,
+      "q": "A que clube contratou o Newcastle Bruno Guimarães em janeiro de 2022?",
+      "options": [
+        "Monaco",
+        "Lyon",
+        "Marseille",
+        "Paris Saint-Germain"
+      ],
+      "answer": 1,
+      "fact": "O médio brasileiro Bruno Guimarães chegou ao Newcastle vindo do Lyon em janeiro de 2022."
+    },
+    {
+      "theme": "Rivalidade",
+      "level": 1,
+      "q": "Qual é o principal rival do Newcastle United no dérbi Tyne-Wear?",
+      "options": [
+        "Middlesbrough",
+        "Leeds United",
+        "Carlisle United",
+        "Sunderland"
+      ],
+      "answer": 3,
+      "fact": "O Newcastle e o Sunderland disputam o dérbi Tyne-Wear, uma das rivalidades locais mais intensas do futebol inglês."
+    },
+    {
+      "theme": "Recordes e origens",
+      "level": 2,
+      "q": "Em que ano ganhou o Newcastle United o último título de campeão inglês?",
+      "options": [
+        "1927",
+        "1909",
+        "1955",
+        "1969"
+      ],
+      "answer": 0,
+      "fact": "O Newcastle ganhou a First Division em 1926-27, o seu quarto e mais recente título de campeão."
+    },
+    {
+      "theme": "Glória em taças e Europa",
+      "level": 2,
+      "q": "Quem marcou o segundo golo do Newcastle na final da EFL Cup de 2025?",
+      "options": [
+        "Bruno Guimarães",
+        "Dan Burn",
+        "Alexander Isak",
+        "Anthony Gordon"
+      ],
+      "answer": 2,
+      "fact": "Alexander Isak marcou na segunda parte, depois do cabeceamento de Dan Burn, e o Newcastle venceu o Liverpool por 2-1."
+    },
+    {
+      "theme": "Glória em taças e Europa",
+      "level": 2,
+      "q": "Que clube derrotou o Newcastle na final da FA Cup de 1998?",
+      "options": [
+        "Chelsea",
+        "Liverpool",
+        "Manchester United",
+        "Arsenal"
+      ],
+      "answer": 3,
+      "fact": "O Arsenal venceu o Newcastle por 2-0 em Wembley na final da FA Cup de 1998."
+    },
+    {
+      "theme": "Era moderna",
+      "level": 2,
+      "q": "Qual avançado do Newcastle marcou 18 golos na Premier League em 2022-23 e foi o melhor marcador do clube?",
+      "options": [
+        "Alexander Isak",
+        "Allan Saint-Maximin",
+        "Miguel Almirón",
+        "Callum Wilson"
+      ],
+      "answer": 3,
+      "fact": "Callum Wilson marcou 18 golos no campeonato em 2022-23, época em que o Newcastle terminou em quarto e chegou à final da Taça da Liga."
+    },
+    {
+      "theme": "Treinadores",
+      "level": 2,
+      "q": "Quem treinava o Newcastle United na final da FA Cup de 1998?",
+      "options": [
+        "Kenny Dalglish",
+        "Kevin Keegan",
+        "Bobby Robson",
+        "Ruud Gullit"
+      ],
+      "answer": 0,
+      "fact": "Kenny Dalglish estava no comando na final de 1998 e foi despedido no início da época seguinte."
+    },
+    {
+      "theme": "Estádio e adeptos",
+      "level": 2,
+      "q": "Qual antigo avançado do Newcastle tem uma bancada de St James' Park com o seu nome?",
+      "options": [
+        "Peter Beardsley",
+        "Alan Shearer",
+        "Andy Cole",
+        "Jackie Milburn"
+      ],
+      "answer": 3,
+      "fact": "A Milburn Stand tem o nome de Jackie Milburn, que marcou 200 golos pelo clube entre 1946 e 1957."
+    },
+    {
+      "theme": "Treinadores",
+      "level": 2,
+      "q": "Qual treinador levou o Newcastle à final da Taça da Liga de 2023?",
+      "options": [
+        "Eddie Howe",
+        "Steve Bruce",
+        "Alan Pardew",
+        "Rafa Benítez"
+      ],
+      "answer": 0,
+      "fact": "Eddie Howe levou o Newcastle à final da Taça da Liga de 2023, onde perdeu por 2-0 frente ao Manchester United."
+    },
+    {
+      "theme": "Era moderna",
+      "level": 2,
+      "q": "Que extremo francês contratou o Newcastle ao Paris Saint-Germain em 1995?",
+      "options": [
+        "Eric Cantona",
+        "Patrice Evra",
+        "Robert Pirès",
+        "David Ginola"
+      ],
+      "answer": 3,
+      "fact": "David Ginola chegou ao Newcastle vindo do Paris Saint-Germain em 1995 e tornou-se uma peça-chave dos Entertainers de Kevin Keegan."
+    },
+    {
+      "theme": "Treinadores",
+      "level": 2,
+      "q": "Quem levou o Newcastle United ao título da Championship em 2016-17?",
+      "options": [
+        "Alan Pardew",
+        "Steve McClaren",
+        "John Carver",
+        "Rafa Benítez"
+      ],
+      "answer": 3,
+      "fact": "Rafa Benítez devolveu o Newcastle à Premier League à primeira tentativa, ganhando a Championship de 2016-17."
+    },
+    {
+      "theme": "Glória em taças e Europa",
+      "level": 2,
+      "q": "Que clube derrotou o Newcastle na final da Taça da Liga de 2023?",
+      "options": [
+        "Liverpool",
+        "Chelsea",
+        "Arsenal",
+        "Manchester United"
+      ],
+      "answer": 3,
+      "fact": "O Manchester United venceu o Newcastle por 2-0 em Wembley em fevereiro de 2023."
+    },
+    {
+      "theme": "Lendas",
+      "level": 2,
+      "q": "Quem foi o capitão do Newcastle na Taça das Cidades com Feira de 1969?",
+      "options": [
+        "Frank Clark",
+        "Joe Harvey",
+        "Bobby Moncur",
+        "Jackie Milburn"
+      ],
+      "answer": 2,
+      "fact": "O defesa local Bobby Moncur foi o capitão do Newcastle na final da Taça das Cidades com Feira de 1969 e marcou nas duas mãos contra o Újpest."
+    },
+    {
+      "theme": "Recordes e origens",
+      "level": 2,
+      "q": "A que clube contratou o Newcastle Andy Cole em 1993?",
+      "options": [
+        "Bristol Rovers",
+        "Arsenal",
+        "Nottingham Forest",
+        "Bristol City"
+      ],
+      "answer": 3,
+      "fact": "Andy Cole chegou ao Newcastle vindo do Bristol City em março de 1993 e marcou 41 golos em todas as competições em 1993-94."
+    },
+    {
+      "theme": "Glória em taças e Europa",
+      "level": 3,
+      "q": "Qual treinador levou o Newcastle às meias-finais da Taça UEFA em 2004?",
+      "options": [
+        "Bobby Robson",
+        "Kenny Dalglish",
+        "Ruud Gullit",
+        "Graeme Souness"
+      ],
+      "answer": 0,
+      "fact": "O Newcastle de Bobby Robson chegou às meias-finais da Taça UEFA de 2003-04, onde perdeu frente ao Marseille."
+    },
+    {
+      "theme": "Glória em taças e Europa",
+      "level": 3,
+      "q": "Que clube venceu o Newcastle por 3-0 na final da FA Cup de 1974?",
+      "options": [
+        "Chelsea",
+        "Liverpool",
+        "Leeds United",
+        "Arsenal"
+      ],
+      "answer": 1,
+      "fact": "O Liverpool venceu o Newcastle por 3-0 em Wembley em 1974, com Kevin Keegan a marcar duas vezes."
+    },
+    {
+      "theme": "Era moderna",
+      "level": 3,
+      "q": "Qual médio do Newcastle marcou um hat-trick na vitória por 5-1 sobre o Sunderland em outubro de 2010?",
+      "options": [
+        "Joey Barton",
+        "Kevin Nolan",
+        "Cheick Tioté",
+        "Jonás Gutiérrez"
+      ],
+      "answer": 1,
+      "fact": "Kevin Nolan marcou três golos e o Newcastle venceu o Sunderland por 5-1 em St James' Park a 31 de outubro de 2010."
+    },
+    {
+      "theme": "Ídolos do Toon",
+      "level": 3,
+      "q": "Qual avançado do Newcastle marcou 25 golos na Premier League em 1995-96?",
+      "options": [
+        "Les Ferdinand",
+        "Peter Beardsley",
+        "Alan Shearer",
+        "Andy Cole"
+      ],
+      "answer": 0,
+      "fact": "Les Ferdinand marcou 25 golos no campeonato e 29 em todas as competições em 1995-96, época em que o Newcastle terminou em segundo."
+    },
+    {
+      "theme": "Recordes e origens",
+      "level": 3,
+      "q": "Qual foi a melhor classificação do Newcastle United na Premier League?",
+      "options": [
+        "Terceiro",
+        "Segundo",
+        "Primeiro",
+        "Quarto"
+      ],
+      "answer": 1,
+      "fact": "O Newcastle foi vice-campeão em 1995-96 e 1996-97, com Kevin Keegan."
+    },
+    {
+      "theme": "Glória em taças e Europa",
+      "level": 3,
+      "q": "Que clube eliminou o Newcastle na meia-final da Taça UEFA de 2004?",
+      "options": [
+        "Valencia",
+        "Marseille",
+        "Benfica",
+        "Roma"
+      ],
+      "answer": 1,
+      "fact": "O Marseille venceu o Newcastle por 2-0 na segunda mão, em França, depois de um empate 0-0 em St James' Park."
+    },
+    {
+      "theme": "Recordes e origens",
+      "level": 3,
+      "q": "Quantos golos na Premier League marcou Alan Shearer pelo Newcastle United?",
+      "options": [
+        "206",
+        "132",
+        "113",
+        "148"
+      ],
+      "answer": 3,
+      "fact": "Alan Shearer marcou 148 golos na Premier League pelo Newcastle, parte do seu recorde de 206 golos pelo clube em todas as competições."
+    },
+    {
+      "theme": "Treinadores",
+      "level": 3,
+      "q": "Qual treinador foi despedido pelo Newcastle ao fim de apenas dois jogos no campeonato da época 1998-99?",
+      "options": [
+        "Ruud Gullit",
+        "Kenny Dalglish",
+        "Bobby Robson",
+        "Kevin Keegan"
+      ],
+      "answer": 1,
+      "fact": "Kenny Dalglish saiu em agosto de 1998 após dois jogos no campeonato e foi substituído por Ruud Gullit."
+    },
+    {
+      "theme": "Glória em taças e Europa",
+      "level": 3,
+      "q": "Em que ano ganhou o Newcastle a sua primeira FA Cup?",
+      "options": [
+        "1905",
+        "1897",
+        "1924",
+        "1910"
+      ],
+      "answer": 3,
+      "fact": "O Newcastle ganhou a primeira FA Cup em 1910, batendo o Barnsley num desempate em Crystal Palace."
+    },
+    {
+      "theme": "Era moderna",
+      "level": 3,
+      "q": "A que clube contratou o Newcastle Joelinton em 2019?",
+      "options": [
+        "RB Leipzig",
+        "Bayer Leverkusen",
+        "Hoffenheim",
+        "Schalke 04"
+      ],
+      "answer": 2,
+      "fact": "O Newcastle contratou o avançado brasileiro Joelinton ao Hoffenheim em julho de 2019, por um valor que era então recorde do clube."
+    }
+  ]
+}

@@ -1,0 +1,429 @@
+{
+  "id": "napoli",
+  "questions": [
+    {
+      "theme": "Identidade do clube",
+      "level": 1,
+      "q": "Em que cidade está sediado o Napoli?",
+      "options": ["Nápoles", "Roma", "Palermo", "Bari"],
+      "answer": 0,
+      "fact": "O Napoli está sediado em Nápoles (Napoli em italiano), a maior cidade do sul de Itália."
+    },
+    {
+      "theme": "Identidade do clube",
+      "level": 1,
+      "q": "Quais são as cores tradicionais da camisola do Napoli?",
+      "options": ["Vermelho e preto", "Azul-céu e branco", "Preto e branco", "Amarelo e vermelho"],
+      "answer": 1,
+      "fact": "O Napoli usa azul-céu e branco, razão pela qual a equipa também é chamada de Azzurri."
+    },
+    {
+      "theme": "Identidade do clube",
+      "level": 1,
+      "q": "Qual é a alcunha tradicional do Napoli?",
+      "options": ["Bianconeri", "Rossoneri", "Partenopei", "Nerazzurri"],
+      "answer": 2,
+      "fact": "O Napoli é conhecido como os Partenopei, por Parténope, o antigo nome grego de Nápoles."
+    },
+    {
+      "theme": "Identidade do clube",
+      "level": 1,
+      "q": "Em que ano foi fundado o Napoli?",
+      "options": ["1908", "1899", "1930", "1926"],
+      "answer": 3,
+      "fact": "O Napoli foi fundado a 1 de agosto de 1926 e celebrou o seu centenário em 2026."
+    },
+    {
+      "theme": "Identidade do clube",
+      "level": 2,
+      "q": "Que dois clubes se fundiram para formar o Napoli em 1926?",
+      "options": ["US Internazionale Napoli e Naples Foot-Ball Club", "Génova e Andrea Doria", "Pro Vercelli e Novara", "Palermo e Messina"],
+      "answer": 0,
+      "fact": "O Napoli nasceu da fusão do US Internazionale Napoli com o Naples Foot-Ball Club em 1926."
+    },
+    {
+      "theme": "Identidade do clube",
+      "level": 2,
+      "q": "De onde vem a alcunha «Partenopei»?",
+      "options": ["Um vulcão perto da cidade", "O antigo nome grego de Nápoles, da sereia Parténope", "Um rei que governou Nápoles", "Um bairro do porto"],
+      "answer": 1,
+      "fact": "Parténope era a sereia do mito grego ligada à fundação de Nápoles, por isso os adeptos do Napoli são os Partenopei."
+    },
+    {
+      "theme": "Identidade do clube",
+      "level": 2,
+      "q": "Que produtora de cinema, propriedade de Aurelio De Laurentiis, é dona do Napoli?",
+      "options": ["Cinecittà", "Medusa", "Filmauro", "RAI Cinema"],
+      "answer": 2,
+      "fact": "A produtora de Aurelio De Laurentiis, Filmauro, é dona do Napoli, e ele é presidente do clube desde 2004."
+    },
+    {
+      "theme": "O estádio e Nápoles",
+      "level": 1,
+      "q": "Como se chama o estádio do Napoli?",
+      "options": ["San Siro", "Stadio Olimpico", "Stadio Artemio Franchi", "Stadio Diego Armando Maradona"],
+      "answer": 3,
+      "fact": "O Napoli joga no Stadio Diego Armando Maradona, em Nápoles."
+    },
+    {
+      "theme": "O estádio e Nápoles",
+      "level": 1,
+      "q": "Como se chamava o estádio do Napoli antes de ser renomeado em 2020?",
+      "options": ["Stadio San Paolo", "Stadio del Sole", "Stadio Vesuvio", "Stadio Comunale"],
+      "answer": 0,
+      "fact": "O estádio chamou-se Stadio San Paolo de 1959 até dezembro de 2020, quando foi renomeado em homenagem a Diego Maradona."
+    },
+    {
+      "theme": "O estádio e Nápoles",
+      "level": 2,
+      "q": "Em que ano foi inaugurado o estádio do Napoli?",
+      "options": ["1947", "1959", "1980", "1990"],
+      "answer": 1,
+      "fact": "O estádio do Napoli foi inaugurado em 1959, muito antes de receber jogos do Mundial de 1990."
+    },
+    {
+      "theme": "O estádio e Nápoles",
+      "level": 2,
+      "q": "Que famoso vulcão domina Nápoles?",
+      "options": ["Monte Etna", "Monte Stromboli", "Monte Vesúvio", "Monte Branco"],
+      "answer": 2,
+      "fact": "O Monte Vesúvio fica a leste de Nápoles; a sua erupção no ano 79 d.C. soterrou Pompeia e Herculano."
+    },
+    {
+      "theme": "O estádio e Nápoles",
+      "level": 2,
+      "q": "Que castelo de Nápoles está ligado a uma lenda sobre um ovo mágico que mantém a cidade segura?",
+      "options": ["Maschio Angioino", "Castel Capuano", "Castel Sant'Elmo", "Castel dell'Ovo"],
+      "answer": 3,
+      "fact": "Castel dell'Ovo significa «Castelo do Ovo»; a lenda diz que o poeta Virgílio escondeu um ovo nas suas fundações."
+    },
+    {
+      "theme": "O estádio e Nápoles",
+      "level": 3,
+      "q": "Que meia-final do Mundial de 1990 foi disputada no estádio do Napoli?",
+      "options": ["Argentina-Itália", "Alemanha Ocidental-Inglaterra", "Itália-Alemanha Ocidental", "Argentina-Inglaterra"],
+      "answer": 0,
+      "fact": "A Argentina empatou 1-1 com a Itália em Nápoles a 3 de julho de 1990 e ganhou nos penáltis, com os adeptos locais a apoiar a Argentina de Maradona."
+    },
+    {
+      "theme": "Glória dos Scudetti",
+      "level": 1,
+      "q": "Quantos títulos da Serie A tinha o Napoli ganho até 2026?",
+      "options": ["2", "4", "3", "5"],
+      "answer": 1,
+      "fact": "O Napoli tem quatro títulos da Serie A: 1986-87, 1989-90, 2022-23 e 2024-25."
+    },
+    {
+      "theme": "Glória dos Scudetti",
+      "level": 1,
+      "q": "Em que ano ganhou o Napoli o seu primeiro título da Serie A?",
+      "options": ["1984", "1990", "1987", "1976"],
+      "answer": 2,
+      "fact": "O primeiro Scudetto do Napoli chegou em 1986-87, inspirado por Diego Maradona."
+    },
+    {
+      "theme": "Glória dos Scudetti",
+      "level": 2,
+      "q": "Quem era o treinador do Napoli quando ganhou o primeiro Scudetto em 1986-87?",
+      "options": ["Alberto Bigon", "Rafa Benítez", "Carlo Ancelotti", "Ottavio Bianchi"],
+      "answer": 3,
+      "fact": "Ottavio Bianchi levou o Napoli ao Scudetto de 1986-87 e à Taça de Itália de 1987; Alberto Bigon treinou a equipa campeã de 1989-90."
+    },
+    {
+      "theme": "Glória dos Scudetti",
+      "level": 2,
+      "q": "Em que época ganhou o Napoli o terceiro título da Serie A, 33 anos depois do segundo?",
+      "options": ["2022-23", "2021-22", "2023-24", "2020-21"],
+      "answer": 0,
+      "fact": "O terceiro Scudetto do Napoli chegou em 2022-23 com Luciano Spalletti, 33 anos depois do título de 1989-90."
+    },
+    {
+      "theme": "Glória dos Scudetti",
+      "level": 3,
+      "q": "Que treinador levou o Napoli ao título da Serie A de 2024-25?",
+      "options": ["Luciano Spalletti", "Antonio Conte", "Francesco Calzona", "Massimiliano Allegri"],
+      "answer": 1,
+      "fact": "Antonio Conte assumiu em 2024 e ganhou o Scudetto de 2024-25 na primeira época, o quarto título de liga do Napoli."
+    },
+    {
+      "theme": "Glória dos Scudetti",
+      "level": 3,
+      "q": "Que clube terminou vice-campeão atrás do Napoli em 2024-25, apenas um ponto atrás?",
+      "options": ["Milan", "Juventus", "Inter", "Atalanta"],
+      "answer": 2,
+      "fact": "O Napoli ganhou o título de 2024-25 com 82 pontos, mais um do que o Inter, com 81."
+    },
+    {
+      "theme": "Glória dos Scudetti",
+      "level": 3,
+      "q": "Que treinador levou o Napoli ao segundo lugar em 2025-26 e à Supertaça italiana em dezembro de 2025?",
+      "options": ["Antonio Conte", "Luciano Spalletti", "Gennaro Gattuso", "Massimiliano Allegri"],
+      "answer": 3,
+      "fact": "Massimiliano Allegri assumiu em 2025 e levou o Napoli ao segundo lugar em 2025-26 com 76 pontos e à Supertaça italiana."
+    },
+    {
+      "theme": "A era Maradona",
+      "level": 1,
+      "q": "De que clube contratou o Napoli Diego Maradona em 1984?",
+      "options": ["Real Madrid", "Boca Juniors", "Barcelona", "Argentinos Juniors"],
+      "answer": 2,
+      "fact": "O Napoli contratou Maradona ao Barcelona em 1984 por um valor que era recorde mundial na altura."
+    },
+    {
+      "theme": "A era Maradona",
+      "level": 1,
+      "q": "Que número de camisola vestiu Diego Maradona no Napoli?",
+      "options": ["9", "11", "7", "10"],
+      "answer": 3,
+      "fact": "Maradona vestiu a camisola número 10 no Napoli; o clube retirou-a mais tarde em sua homenagem."
+    },
+    {
+      "theme": "A era Maradona",
+      "level": 2,
+      "q": "Que avançado brasileiro fez dupla com Maradona no ataque campeão do Napoli em 1989-90?",
+      "options": ["Careca", "Ronaldo", "Romário", "Bebeto"],
+      "answer": 0,
+      "fact": "Careca chegou ao Napoli em 1987 e formou o famoso trio «MaGiCa» com Maradona e Bruno Giordano."
+    },
+    {
+      "theme": "A era Maradona",
+      "level": 2,
+      "q": "Quem completava o trio ofensivo «MaGiCa» do Napoli ao lado de Maradona e Careca?",
+      "options": ["Ciro Ferrara", "Bruno Giordano", "Andrea Carnevale", "Fernando De Napoli"],
+      "answer": 1,
+      "fact": "MaGiCa era Maradona, Giordano e Careca, o famoso trio ofensivo do Napoli no final dos anos 1980."
+    },
+    {
+      "theme": "A era Maradona",
+      "level": 3,
+      "q": "Em que ano deixou Diego Maradona o Napoli?",
+      "options": ["1990", "1991", "1992", "1993"],
+      "answer": 2,
+      "fact": "Maradona deixou o Napoli em 1992 depois de uma suspensão de 15 meses por cocaína e juntou-se ao Sevilha."
+    },
+    {
+      "theme": "A era Maradona",
+      "level": 2,
+      "q": "Quantos golos marcou Diego Maradona pelo Napoli em todas as competições?",
+      "options": ["81", "98", "134", "115"],
+      "answer": 3,
+      "fact": "Maradona marcou 115 golos em 259 jogos pelo Napoli entre 1984 e 1991."
+    },
+    {
+      "theme": "A era Maradona",
+      "level": 3,
+      "q": "De que clube argentino contratou o Barcelona Maradona antes da sua mudança para o Napoli?",
+      "options": ["Argentinos Juniors", "Boca Juniors", "River Plate", "Racing Club"],
+      "answer": 0,
+      "fact": "Maradona chegou ao Barcelona vindo dos Argentinos Juniors em 1982 e passou depois ao Napoli em 1984."
+    },
+    {
+      "theme": "Taças e noites europeias",
+      "level": 1,
+      "q": "Em que ano ganhou o Napoli a Taça UEFA?",
+      "options": ["1990", "1989", "1987", "1994"],
+      "answer": 1,
+      "fact": "O Napoli ganhou a Taça UEFA de 1988-89, batendo o VfB Estugarda na final."
+    },
+    {
+      "theme": "Taças e noites europeias",
+      "level": 1,
+      "q": "Que clube alemão venceu o Napoli na final da Taça UEFA de 1989?",
+      "options": ["Bayern de Munique", "Borussia Dortmund", "VfB Estugarda", "Hamburger SV"],
+      "answer": 2,
+      "fact": "O Napoli venceu o VfB Estugarda por 5-4 no total para ganhar a Taça UEFA de 1989, o seu único grande troféu europeu."
+    },
+    {
+      "theme": "Taças e noites europeias",
+      "level": 2,
+      "q": "Qual foi o resultado total quando o Napoli venceu o VfB Estugarda na final da Taça UEFA de 1989?",
+      "options": ["4-2", "3-1", "6-5", "5-4"],
+      "answer": 3,
+      "fact": "O Napoli ganhou a primeira mão por 2-1 em Nápoles e empatou 3-3 em Estugarda, para um 5-4 no total."
+    },
+    {
+      "theme": "Taças e noites europeias",
+      "level": 2,
+      "q": "Em que ano ganhou o Napoli a sua primeira Taça de Itália?",
+      "options": ["1962", "1976", "1987", "2012"],
+      "answer": 0,
+      "fact": "O Napoli ganhou a sua primeira Taça de Itália em 1962 e a segunda em 1976, muito antes da era Maradona."
+    },
+    {
+      "theme": "Taças e noites europeias",
+      "level": 3,
+      "q": "Quantas Taças de Itália tinha o Napoli ganho até 2026?",
+      "options": ["4", "6", "8", "5"],
+      "answer": 1,
+      "fact": "O Napoli ganhou seis Taças de Itália: 1962, 1976, 1987, 2012, 2014 e 2020."
+    },
+    {
+      "theme": "Taças e noites europeias",
+      "level": 3,
+      "q": "Que clube venceu o Napoli por 2-0 na final da Taça de Itália de 2012?",
+      "options": ["Roma", "Lazio", "Juventus", "Fiorentina"],
+      "answer": 2,
+      "fact": "O Napoli venceu a Juventus por 2-0 em Roma na final de 2012, com golos de Edinson Cavani e Marek Hamšík."
+    },
+    {
+      "theme": "Taças e noites europeias",
+      "level": 3,
+      "q": "Que clube eliminou o Napoli da Taça de Itália de 2025-26?",
+      "options": ["Inter", "Milan", "Bolonha", "Como"],
+      "answer": 3,
+      "fact": "O Como venceu o Napoli nos quartos de final da Taça de Itália de 2025-26; o Inter acabou por ganhar o troféu."
+    },
+    {
+      "theme": "Taças e noites europeias",
+      "level": 2,
+      "q": "Que clube venceu o Napoli na final da Supertaça italiana em dezembro de 2025?",
+      "options": ["Bolonha", "Inter", "Milan", "Juventus"],
+      "answer": 0,
+      "fact": "O Napoli venceu o Bolonha na final de dezembro de 2025 para ganhar a Supertaça italiana pela terceira vez."
+    },
+    {
+      "theme": "Lendas e treinadores modernos",
+      "level": 2,
+      "q": "Que extremo belga se tornou o melhor marcador de sempre do Napoli com 148 golos?",
+      "options": ["Marek Hamšík", "Lorenzo Insigne", "Edinson Cavani", "Dries Mertens"],
+      "answer": 3,
+      "fact": "Dries Mertens marcou 148 golos em 397 jogos pelo Napoli entre 2013 e 2022."
+    },
+    {
+      "theme": "Lendas e treinadores modernos",
+      "level": 2,
+      "q": "Que avançado do Napoli marcou 36 golos na época de 2015-16 da Serie A?",
+      "options": ["Gonzalo Higuaín", "Edinson Cavani", "Dries Mertens", "Lorenzo Insigne"],
+      "answer": 0,
+      "fact": "Gonzalo Higuaín marcou 36 golos na liga em 2015-16 para ganhar a Capocannoniere e depois juntou-se à Juventus por cerca de 90 milhões de euros."
+    },
+    {
+      "theme": "Lendas e treinadores modernos",
+      "level": 2,
+      "q": "Que defesa, contratado em 2014, se tornou favorito dos adeptos do Napoli antes de se juntar ao Chelsea em 2022?",
+      "options": ["Raúl Albiol", "Kalidou Koulibaly", "Faouzi Ghoulam", "Nikola Maksimović"],
+      "answer": 1,
+      "fact": "O defesa-central senegalês Kalidou Koulibaly passou oito épocas no Napoli antes de se mudar para o Chelsea em 2022."
+    },
+    {
+      "theme": "Lendas e treinadores modernos",
+      "level": 3,
+      "q": "Que avançado nigeriano marcou 26 golos na Serie A na época do título do Napoli em 2022-23?",
+      "options": ["Khvicha Kvaratskhelia", "Hirving Lozano", "Victor Osimhen", "Giovanni Simeone"],
+      "answer": 2,
+      "fact": "Victor Osimhen marcou 26 golos na Serie A em 2022-23 para ganhar a Capocannoniere quando o Napoli foi campeão."
+    },
+    {
+      "theme": "Lendas e treinadores modernos",
+      "level": 3,
+      "q": "De que clube contratou o Napoli Khvicha Kvaratskhelia em 2022?",
+      "options": ["Dínamo Tbilisi", "Rubin Kazan", "Lokomotiv Moscovo", "Dínamo Batumi"],
+      "answer": 3,
+      "fact": "O Napoli contratou o extremo georgiano Khvicha Kvaratskhelia ao Dínamo Batumi em julho de 2022; tornou-se uma estrela do título de 2022-23."
+    },
+    {
+      "theme": "Lendas e treinadores modernos",
+      "level": 3,
+      "q": "Que treinador levou o Napoli à Taça de Itália de 2019-20?",
+      "options": ["Gennaro Gattuso", "Carlo Ancelotti", "Maurizio Sarri", "Walter Mazzarri"],
+      "answer": 0,
+      "fact": "O Napoli de Gennaro Gattuso venceu a Juventus nos penáltis em Roma para ganhar a Taça de Itália de 2019-20."
+    },
+    {
+      "theme": "Rivaldades e cultura de adeptos",
+      "level": 1,
+      "q": "O Napoli e a AS Roma disputam que derby?",
+      "options": ["Derby della Capitale", "Derby del Sole", "Derby d'Italia", "Derby della Mole"],
+      "answer": 1,
+      "fact": "Napoli-Roma chama-se Derby del Sole, o Derby do Sol, uma das rivalidades mais intensas de Itália."
+    },
+    {
+      "theme": "Rivaldades e cultura de adeptos",
+      "level": 1,
+      "q": "Que canção napolitana clássica é cantada pelos adeptos do Napoli antes dos jogos?",
+      "options": ["«C'è solo l'Inter»", "«Grazie Roma»", "«O surdato 'nnammurato»", "«Storia di un grande amore»"],
+      "answer": 2,
+      "fact": "«O surdato 'nnammurato» é uma canção napolitana de 1915 entoada pelos adeptos do Napoli no estádio."
+    },
+    {
+      "theme": "Rivaldades e cultura de adeptos",
+      "level": 1,
+      "q": "Que mar banha a costa de Nápoles?",
+      "options": ["Mar Adriático", "Mar Jónico", "Mar Egeu", "Mar Tirreno"],
+      "answer": 3,
+      "fact": "Nápoles situa-se na Baía de Nápoles, no Mar Tirreno, no sudoeste de Itália."
+    },
+    {
+      "theme": "Rivaldades e cultura de adeptos",
+      "level": 2,
+      "q": "Que produtor de cinema comprou o Napoli falido em 2004 e o refundou como SSC Napoli?",
+      "options": ["Aurelio De Laurentiis", "Silvio Berlusconi", "Massimo Moratti", "Franco Sensi"],
+      "answer": 0,
+      "fact": "Aurelio De Laurentiis comprou o clube falido em 2004, refundou-o como SSC Napoli e continua a ser presidente."
+    },
+    {
+      "theme": "Rivaldades e cultura de adeptos",
+      "level": 2,
+      "q": "Porque foi o estádio do Napoli renomeado em 2020?",
+      "options": ["Para assinalar os 90 anos do clube", "Dias depois da morte de Diego Maradona", "Quando o clube foi refundado", "Depois do Mundial de 1990"],
+      "answer": 1,
+      "fact": "O Stadio San Paolo passou a ser o Stadio Diego Armando Maradona em dezembro de 2020, dias depois de Maradona ter morrido aos 60 anos."
+    },
+    {
+      "theme": "Recordes e números",
+      "level": 2,
+      "q": "Em que ano regressou o Napoli à Serie A depois da falência e refundação?",
+      "options": ["2004", "2005", "2007", "2009"],
+      "answer": 2,
+      "fact": "Refundado em 2004, o Napoli subiu da Serie B em 2006-07 e voltou a jogar na Serie A em 2007-08."
+    },
+    {
+      "theme": "Recordes e números",
+      "level": 3,
+      "q": "Quem detém o recorde de jogos pelo Napoli?",
+      "options": ["Dries Mertens", "Lorenzo Insigne", "Giuseppe Bruscolotti", "Marek Hamšík"],
+      "answer": 3,
+      "fact": "Marek Hamšík fez 520 jogos pelo Napoli entre 2007 e 2019, mais do que qualquer outro jogador."
+    },
+    {
+      "theme": "Recordes e números",
+      "level": 3,
+      "q": "Quantos pontos somou o Napoli na época do título de 2022-23?",
+      "options": ["90", "86", "82", "94"],
+      "answer": 0,
+      "fact": "O Napoli ganhou o título de 2022-23 com 90 pontos, mais 16 do que a Lazio, segunda classificada."
+    },
+    {
+      "theme": "Recordes e números",
+      "level": 3,
+      "q": "Com quantos jogos por disputar garantiu o Napoli o título da Serie A de 2022-23?",
+      "options": ["1", "5", "3", "7"],
+      "answer": 1,
+      "fact": "Um empate 1-1 em Udine a 4 de maio de 2023 garantiu o título ainda com cinco jogos por jogar."
+    },
+    {
+      "theme": "Recordes e números",
+      "level": 3,
+      "q": "Quem foi o primeiro jogador do Napoli a ganhar o prémio de melhor marcador da Serie A (Capocannoniere)?",
+      "options": ["Gonzalo Higuaín", "Edinson Cavani", "Diego Maradona", "Careca"],
+      "answer": 2,
+      "fact": "Diego Maradona foi o melhor marcador da Serie A em 1987-88 com 15 golos; Gonzalo Higuaín ganhou-o mais tarde com 36, em 2015-16."
+    },
+    {
+      "theme": "Recordes e números",
+      "level": 3,
+      "q": "Quantos pontos somou o Napoli em 2017-18, um recorde para um segundo classificado da Serie A?",
+      "options": ["86", "82", "94", "91"],
+      "answer": 3,
+      "fact": "Os 91 pontos do Napoli em 2017-18 foram o máximo de sempre de um vice-campeão da Serie A; a Juventus ganhou o título com 95."
+    },
+    {
+      "theme": "Recordes e números",
+      "level": 3,
+      "q": "Quantos golos marcou Edinson Cavani pelo Napoli em todas as competições?",
+      "options": ["104", "78", "90", "120"],
+      "answer": 0,
+      "fact": "Edinson Cavani marcou 104 golos em 138 jogos pelo Napoli entre 2010 e 2013."
+    }
+  ]
+}

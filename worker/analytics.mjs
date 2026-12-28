@@ -13,14 +13,14 @@
 // Visit source: the browser sends a coarse source token (direct, google,
 // instagram, ...) with its pings. The first source seen for a visitor each day
 // is kept in source_daily and source_visitors. No referrer URL is stored.
-// Quiz language: a quiz page view also carries lang (en or es), counted per
+// Quiz language: a quiz page view also carries lang (en, es or pt), counted per
 // day and since the start in lang_daily / lang_totals.
 // Visit country: the 2-letter country code given by the Cloudflare edge
 // (cf-ipcountry). The IP address itself is never read nor stored.
 
 const VISITOR_RE = /^[A-Za-z0-9_-]{8,64}$/;
 const QUIZ_RE = /^[a-z0-9-]{2,40}$/;
-const LANG_RE = /^(en|es)$/;
+const LANG_RE = /^(en|es|pt)$/;
 const SOURCE_LIST = [
   "direct",
   "google",
@@ -42,7 +42,7 @@ const SOURCE_LIST = [
   "other",
 ];
 const SOURCE_SET = new Set(SOURCE_LIST);
-const LANGUAGES = ["en", "es"];
+const LANGUAGES = ["en", "es", "pt"];
 const COUNTRY_RE = /^[A-Z]{2}$/;
 // "XX" (unknown) and "T1" (Tor) are not counted as a country.
 const UNKNOWN_COUNTRIES = new Set(["XX", "T1"]);
@@ -102,7 +102,7 @@ const SCHEMA = [
   "CREATE TABLE IF NOT EXISTS source_seen (day TEXT NOT NULL, visitor TEXT NOT NULL, source TEXT NOT NULL, PRIMARY KEY (day, visitor))",
   "CREATE TABLE IF NOT EXISTS source_daily (day TEXT NOT NULL, source TEXT NOT NULL, visitors INTEGER NOT NULL DEFAULT 0, PRIMARY KEY (day, source))",
   "CREATE TABLE IF NOT EXISTS source_visitors (source TEXT NOT NULL, visitor TEXT NOT NULL, PRIMARY KEY (source, visitor))",
-  // Quiz page views and unique visitors per language (en, es).
+  // Quiz page views and unique visitors per language (en, es, pt).
   "CREATE TABLE IF NOT EXISTS lang_daily (day TEXT NOT NULL, lang TEXT NOT NULL, views INTEGER NOT NULL DEFAULT 0, visitors INTEGER NOT NULL DEFAULT 0, PRIMARY KEY (day, lang))",
   "CREATE TABLE IF NOT EXISTS lang_daily_seen (day TEXT NOT NULL, lang TEXT NOT NULL, visitor TEXT NOT NULL, PRIMARY KEY (day, lang, visitor))",
   "CREATE TABLE IF NOT EXISTS lang_totals (lang TEXT PRIMARY KEY, views INTEGER NOT NULL DEFAULT 0, visitors INTEGER NOT NULL DEFAULT 0, last_visit INTEGER NOT NULL DEFAULT 0)",
@@ -427,7 +427,7 @@ function buildSources(dailyRows, totalRows) {
   );
 }
 
-/** Merge daily and all-time language rows into the API shape (en and es always present). */
+/** Merge daily and all-time language rows into the API shape (en, es and pt always present). */
 function buildLanguages(dailyRows, totalRows) {
   const byLang = new Map();
   for (const id of LANGUAGES) {

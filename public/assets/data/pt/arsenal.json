@@ -1,0 +1,429 @@
+{
+  "id": "arsenal",
+  "questions": [
+    {
+      "theme": "Origens",
+      "level": 1,
+      "q": "Em que ano foi fundado o Arsenal?",
+      "options": ["1878", "1886", "1892", "1901"],
+      "answer": 1,
+      "fact": "O Arsenal foi fundado a 1 de dezembro de 1886 em Woolwich, no sudeste de Londres, por trabalhadores do Royal Arsenal."
+    },
+    {
+      "theme": "Origens",
+      "level": 1,
+      "q": "Com que nome foi o clube fundado em 1886?",
+      "options": ["Royal Arsenal", "Woolwich Arsenal", "Dial Square", "The Gunners"],
+      "answer": 2,
+      "fact": "O clube nasceu como Dial Square, batizado com o nome da oficina do Royal Arsenal onde trabalhavam os fundadores, antes de se tornar Royal Arsenal e depois Woolwich Arsenal."
+    },
+    {
+      "theme": "Highbury",
+      "level": 1,
+      "q": "Em que estádio jogou o Arsenal de 1913 a 2006?",
+      "options": ["White Hart Lane", "Highbury", "Stamford Bridge", "Wembley Stadium"],
+      "answer": 1,
+      "fact": "O Arsenal jogou em Highbury, oficialmente Arsenal Stadium, de 1913 a maio de 2006 — 93 anos — antes de se mudar para o Emirates Stadium."
+    },
+    {
+      "theme": "Emirates Stadium",
+      "level": 1,
+      "q": "Em que estádio joga o Arsenal desde 2006?",
+      "options": ["Highbury", "Wembley Stadium", "Tottenham Hotspur Stadium", "Emirates Stadium"],
+      "answer": 3,
+      "fact": "O Emirates Stadium, em Holloway, no norte de Londres, é a casa do Arsenal desde a sua abertura a 22 de julho de 2006."
+    },
+    {
+      "theme": "Emirates Stadium",
+      "level": 1,
+      "q": "Em que cidade fica o Emirates Stadium?",
+      "options": ["Manchester", "Birmingham", "Londres", "Liverpool"],
+      "answer": 2,
+      "fact": "O Emirates Stadium fica em Londres, na zona de Holloway, a algumas centenas de metros do antigo recinto de Highbury."
+    },
+    {
+      "theme": "Emirates Stadium",
+      "level": 1,
+      "q": "Qual é a capacidade aproximada do Emirates Stadium?",
+      "options": ["Cerca de 60 700 lugares", "Cerca de 38 400 lugares", "Cerca de 45 000 lugares", "Cerca de 75 000 lugares"],
+      "answer": 0,
+      "fact": "O Emirates Stadium tem 60 704 lugares, quase mais 22 300 do que Highbury quando fechou (38 419)."
+    },
+    {
+      "theme": "Os Gunners",
+      "level": 1,
+      "q": "Qual é a alcunha do Arsenal e dos seus jogadores?",
+      "options": ["The Toffees", "The Red Devils", "The Citizens", "The Gunners"],
+      "answer": 3,
+      "fact": "O Arsenal tem a alcunha de Gunners, por causa do canhão do emblema e do complexo militar do Royal Arsenal em Woolwich."
+    },
+    {
+      "theme": "Os Gunners",
+      "level": 1,
+      "q": "Quais são as cores tradicionais da camisola de casa do Arsenal?",
+      "options": ["Vermelho e branco", "Azul e branco", "Preto e branco", "Vermelho e azul"],
+      "answer": 0,
+      "fact": "O Arsenal veste uma camisola vermelha viva com mangas brancas e calções brancos, uma combinação que se tornou icónica nos Gunners."
+    },
+    {
+      "theme": "Títulos de liga",
+      "level": 1,
+      "q": "Quantos títulos da liga inglesa ganhou o Arsenal depois do triunfo de 2026?",
+      "options": ["12", "13", "14", "15"],
+      "answer": 2,
+      "fact": "Com o título da Premier League de 2025-2026, o Arsenal chegou a 14 campeonatos ingleses: 10 títulos da First Division e 4 da Premier League."
+    },
+    {
+      "theme": "Taça de Inglaterra",
+      "level": 1,
+      "q": "Quantas FA Cups ganhou o Arsenal?",
+      "options": ["10", "12", "16", "14"],
+      "answer": 3,
+      "fact": "O Arsenal é o clube mais bem-sucedido da história da FA Cup, com 14 troféus, à frente do Manchester United (13). O mais recente chegou em 2020."
+    },
+    {
+      "theme": "Época 2025-2026",
+      "level": 1,
+      "q": "Que treinador levou o Arsenal ao título da Premier League de 2025-2026?",
+      "options": ["Arsène Wenger", "Unai Emery", "Mikel Arteta", "Pep Guardiola"],
+      "answer": 2,
+      "fact": "Mikel Arteta, no cargo desde dezembro de 2019, deu ao Arsenal o primeiro título de liga desde 2004 e a sua quarta Premier League."
+    },
+    {
+      "theme": "Época 2025-2026",
+      "level": 1,
+      "q": "Quem foi o capitão do Arsenal na época 2025-2026?",
+      "options": ["Declan Rice", "Bukayo Saka", "Martin Ødegaard", "Gabriel Magalhães"],
+      "answer": 2,
+      "fact": "O médio norueguês Martin Ødegaard usa a braçadeira de capitão dos Gunners desde 2022 e levantou o troféu da Premier League em 2026."
+    },
+    {
+      "theme": "Lendas dos Gunners",
+      "level": 1,
+      "q": "Que jogador é o melhor marcador de sempre do Arsenal?",
+      "options": ["Ian Wright", "Thierry Henry", "Dennis Bergkamp", "Robin van Persie"],
+      "answer": 1,
+      "fact": "Thierry Henry marcou 228 golos em 377 jogos pelo Arsenal entre 1999 e 2007, e de novo durante um empréstimo em 2012."
+    },
+    {
+      "theme": "Lendas dos Gunners",
+      "level": 1,
+      "q": "Que médio francês foi capitão dos Invincibles do Arsenal em 2003-2004?",
+      "options": ["Emmanuel Petit", "William Gallas", "Patrick Vieira", "Laurent Koscielny"],
+      "answer": 2,
+      "fact": "Patrick Vieira, que chegou em 1996, foi o capitão emblemático dos Invincibles, que atravessaram 2003-2004 sem perder."
+    },
+    {
+      "theme": "Adeptos e rivalidades",
+      "level": 1,
+      "q": "Qual é o principal rival do Arsenal no norte de Londres?",
+      "options": ["Tottenham Hotspur", "Chelsea", "West Ham United", "Manchester United"],
+      "answer": 0,
+      "fact": "O Arsenal e o Tottenham Hotspur disputam o dérbi do norte de Londres, uma das rivalidades mais famosas do futebol inglês."
+    },
+    {
+      "theme": "Origens",
+      "level": 2,
+      "q": "Em que zona de Londres trabalhavam os fundadores do Arsenal?",
+      "options": ["Highbury", "Woolwich", "Holloway", "Camden"],
+      "answer": 1,
+      "fact": "Os fundadores trabalhavam no Royal Arsenal, em Woolwich, no sudeste de Londres; o clube ficou por lá até se mudar para Highbury em 1913."
+    },
+    {
+      "theme": "Os Gunners",
+      "level": 2,
+      "q": "Porque é que o Arsenal escolheu o vermelho para a camisola?",
+      "options": ["Para homenagear a bandeira de Londres", "Por causa da cor do Royal Arsenal", "Para copiar o equipamento do Liverpool", "Para agradecer uma oferta ao Nottingham Forest"],
+      "answer": 3,
+      "fact": "Pouco depois da fundação, o Nottingham Forest ofereceu camisolas e bolas vermelhas ao Arsenal; o clube adotou o vermelho em sinal de gratidão."
+    },
+    {
+      "theme": "Os Gunners",
+      "level": 2,
+      "q": "Que objeto aparece no emblema do Arsenal?",
+      "options": ["Um leão", "Uma águia", "Um canhão", "Um navio"],
+      "answer": 2,
+      "fact": "O emblema do Arsenal mostra um canhão apontado a leste, uma referência ao arsenal de Woolwich e à alcunha de Gunners."
+    },
+    {
+      "theme": "Títulos de liga",
+      "level": 2,
+      "q": "Que treinador levou o Arsenal aos primeiros títulos de liga nos anos 1930?",
+      "options": ["Herbert Chapman", "George Allison", "Tom Whittaker", "Bertie Mee"],
+      "answer": 0,
+      "fact": "Herbert Chapman, que chegou em 1925, ganhou os títulos de liga de 1931 e 1933 e a FA Cup de 1930 antes de morrer no cargo em 1934; o Arsenal ganhou cinco títulos nos anos 1930."
+    },
+    {
+      "theme": "Títulos de liga",
+      "level": 2,
+      "q": "Em que época ficou o Arsenal invicto na Premier League?",
+      "options": ["1997-1998", "2001-2002", "2003-2004", "2007-2008"],
+      "answer": 2,
+      "fact": "Em 2003-2004, os Invincibles de Arsène Wenger terminaram com 26 vitórias, 12 empates e nenhuma derrota, para 90 pontos."
+    },
+    {
+      "theme": "Taça de Inglaterra",
+      "level": 2,
+      "q": "Que clube venceu o Arsenal para ganhar a sua 14.ª FA Cup em 2020?",
+      "options": ["Manchester United", "Aston Villa", "Chelsea", "Hull City"],
+      "answer": 2,
+      "fact": "A 1 de agosto de 2020, em Wembley, o Arsenal venceu o Chelsea por 2-1 com um bis de Pierre-Emerick Aubameyang e ganhou a sua 14.ª FA Cup, a primeira de Mikel Arteta."
+    },
+    {
+      "theme": "Taças nacionais",
+      "level": 2,
+      "q": "Quantas vezes ganhou o Arsenal a Taça da Liga inglesa?",
+      "options": ["1", "2", "3", "4"],
+      "answer": 1,
+      "fact": "O Arsenal ganhou a Taça da Liga em 1987 contra o Liverpool (2-1) e em 1993 contra o Sheffield Wednesday (2-1); perdeu 0-2 com o Manchester City na final de 2026."
+    },
+    {
+      "theme": "Europa",
+      "level": 2,
+      "q": "Em que ano ganhou o Arsenal o seu primeiro troféu europeu, a Taça das Cidades com Feira?",
+      "options": ["1968", "1970", "1971", "1994"],
+      "answer": 1,
+      "fact": "Com Bertie Mee, o Arsenal venceu o Anderlecht por 4-3 no total na Taça das Cidades com Feira de 1969-1970."
+    },
+    {
+      "theme": "Europa",
+      "level": 2,
+      "q": "Por que resultado perdeu o Arsenal a final da Liga dos Campeões de 2006 com o Barcelona?",
+      "options": ["0-2", "1-3", "0-1", "1-2"],
+      "answer": 3,
+      "fact": "No Stade de France, o Arsenal adiantou-se por Sol Campbell mas perdeu 1-2 com golos de Samuel Eto'o e Juliano Belletti, depois da expulsão de Jens Lehmann."
+    },
+    {
+      "theme": "Época 2025-2026",
+      "level": 2,
+      "q": "Que jogador do Arsenal terminou como melhor marcador do clube em 2025-2026 em todas as competições?",
+      "options": ["Viktor Gyökeres", "Bukayo Saka", "Gabriel Martinelli", "Eberechi Eze"],
+      "answer": 0,
+      "fact": "Na primeira época, Viktor Gyökeres marcou 21 golos em todas as competições (14 na Premier League), à frente de Saka e Martinelli (11 cada) e Eze (10)."
+    },
+    {
+      "theme": "Época 2025-2026",
+      "level": 2,
+      "q": "Que guarda-redes do Arsenal ganhou a Luva de Ouro de 2025-2026 com 19 jogos sem sofrer golos na Premier League?",
+      "options": ["Kepa Arrizabalaga", "Illan Meslier", "David Raya", "Tommy Setford"],
+      "answer": 2,
+      "fact": "David Raya manteve 19 jogos sem sofrer golos em 37 encontros da Premier League em 2025-2026 e ganhou a sua terceira Luva de Ouro consecutiva."
+    },
+    {
+      "theme": "Época 2026-2027",
+      "level": 2,
+      "q": "A que clube foi buscar o Arsenal o médio brasileiro Bruno Guimarães no verão de 2026?",
+      "options": ["Chelsea", "Aston Villa", "Newcastle United", "Manchester City"],
+      "answer": 2,
+      "fact": "O Arsenal contratou Bruno Guimarães ao Newcastle United em agosto de 2026; foi uma de cinco contratações de verão, a par de Hincapié, Meslier, Tzolis e Konsa."
+    },
+    {
+      "theme": "Época 2026-2027",
+      "level": 2,
+      "q": "Até que ano prolongou Mikel Arteta o contrato com o Arsenal em outubro de 2026?",
+      "options": ["2028", "2029", "2030", "2031"],
+      "answer": 2,
+      "fact": "A 7 de outubro de 2026, depois do título da Premier League, Mikel Arteta assinou um novo contrato que o liga ao Arsenal até junho de 2030."
+    },
+    {
+      "theme": "Arsène Wenger",
+      "level": 2,
+      "q": "Em que ano foi Arsène Wenger nomeado treinador do Arsenal?",
+      "options": ["1994", "1996", "1998", "2000"],
+      "answer": 1,
+      "fact": "Arsène Wenger foi nomeado a 30 de setembro de 1996; tornou-se o primeiro treinador não britânico do clube e dirigiu o Arsenal durante 22 anos."
+    },
+    {
+      "theme": "Arsène Wenger",
+      "level": 2,
+      "q": "Quantas FA Cups ganhou Arsène Wenger com o Arsenal?",
+      "options": ["5", "6", "7", "8"],
+      "answer": 2,
+      "fact": "Arsène Wenger ganhou 7 FA Cups: 1998, 2002, 2003, 2005, 2014, 2015 e 2017, um recorde para um treinador do Arsenal."
+    },
+    {
+      "theme": "Treinadores",
+      "level": 2,
+      "q": "Que treinador dirigiu o Arsenal de 1986 a 1995, ganhando dois títulos de liga e uma Taça dos Clubes Vencedores de Taças?",
+      "options": ["Bertie Mee", "George Graham", "Terry Neill", "Don Howe"],
+      "answer": 1,
+      "fact": "George Graham ganhou dois títulos de liga (1989, 1991), a FA Cup de 1993, duas Taças da Liga (1987, 1993) e a Taça dos Vencedores de Taças de 1994."
+    },
+    {
+      "theme": "Treinadores",
+      "level": 2,
+      "q": "Em que ano foi Mikel Arteta nomeado treinador do Arsenal?",
+      "options": ["2018", "2019", "2020", "2021"],
+      "answer": 1,
+      "fact": "Antigo capitão do Arsenal (2011-2016), o espanhol Mikel Arteta assumiu o clube em dezembro de 2019."
+    },
+    {
+      "theme": "Lendas dos Gunners",
+      "level": 2,
+      "q": "Que jogador neerlandês marcou 120 golos em 423 jogos pelo Arsenal e tem uma estátua à frente do Emirates Stadium?",
+      "options": ["Robin van Persie", "Marc Overmars", "Dennis Bergkamp", "Giovanni van Bronckhorst"],
+      "answer": 2,
+      "fact": "Dennis Bergkamp jogou no Arsenal de 1995 a 2006 (120 golos em 423 jogos); a sua estátua foi inaugurada em frente ao Emirates Stadium a 22 de fevereiro de 2014."
+    },
+    {
+      "theme": "Lendas dos Gunners",
+      "level": 2,
+      "q": "Que defesa irlandês detém o recorde de jogos do Arsenal com 722 encontros?",
+      "options": ["Tony Adams", "David O'Leary", "Nigel Winterburn", "Lee Dixon"],
+      "answer": 1,
+      "fact": "David O'Leary fez 722 jogos pelo Arsenal entre 1975 e 1993, um recorde à frente de Tony Adams (669)."
+    },
+    {
+      "theme": "Recordes e números",
+      "level": 2,
+      "q": "Quantos jogos de liga consecutivos ficou o Arsenal sem perder entre maio de 2003 e outubro de 2004?",
+      "options": ["38", "42", "51", "49"],
+      "answer": 3,
+      "fact": "O Arsenal ficou 49 jogos da Premier League sem perder, um recorde; a série terminou em Old Trafford a 24 de outubro de 2004 (0-2)."
+    },
+    {
+      "theme": "Origens",
+      "level": 3,
+      "q": "A que se refere o nome Dial Square, que o Arsenal tinha quando foi fundado em 1886?",
+      "options": ["Uma praça em Woolwich", "O primeiro presidente do clube", "Uma oficina do Royal Arsenal", "O nome de um antigo jogador"],
+      "answer": 2,
+      "fact": "Dial Square é o nome de uma oficina do Royal Arsenal em Woolwich, onde trabalhavam os trabalhadores que fundaram o clube a 1 de dezembro de 1886."
+    },
+    {
+      "theme": "Highbury",
+      "level": 3,
+      "q": "Qual era a capacidade de Highbury quando fechou em 2006?",
+      "options": ["Cerca de 38 400 lugares", "Cerca de 28 400 lugares", "Cerca de 48 400 lugares", "Cerca de 60 700 lugares"],
+      "answer": 0,
+      "fact": "Depois de passar a ter só lugares sentados, Highbury tinha apenas 38 419 quando fechou a 7 de maio de 2006, contra um recorde de 73 295 espectadores em 1935."
+    },
+    {
+      "theme": "Emirates Stadium",
+      "level": 3,
+      "q": "Que jogador marcou o primeiro golo oficial do Arsenal no Emirates Stadium a 19 de agosto de 2006?",
+      "options": ["Thierry Henry", "Dennis Bergkamp", "Gilberto Silva", "Olof Mellberg"],
+      "answer": 2,
+      "fact": "No primeiro jogo oficial no Emirates, Gilberto Silva empatou contra o Aston Villa (1-1), depois de Olof Mellberg ter aberto o marcador."
+    },
+    {
+      "theme": "Títulos de liga",
+      "level": 3,
+      "q": "Quem marcou o golo do título do Arsenal em Liverpool a 26 de maio de 1989?",
+      "options": ["Michael Thomas", "Alan Smith", "Ian Wright", "Paul Merson"],
+      "answer": 0,
+      "fact": "Michael Thomas marcou o segundo golo aos 90+1 minutos em Anfield (2-0); o Arsenal ultrapassou o Liverpool por número de golos marcados."
+    },
+    {
+      "theme": "Taça de Inglaterra",
+      "level": 3,
+      "q": "Que jogador marcou o golo da vitória por 3-2 sobre o Manchester United na final da FA Cup de 1979?",
+      "options": ["Liam Brady", "Frank Stapleton", "Brian Talbot", "Alan Sunderland"],
+      "answer": 3,
+      "fact": "Alan Sunderland marcou aos 89 minutos, momentos depois de o empate do Manchester United ter feito 2-2, para dar a FA Cup ao Arsenal."
+    },
+    {
+      "theme": "Taça de Inglaterra",
+      "level": 3,
+      "q": "Quem marcou o golo da vitória do Arsenal contra o Chelsea (2-1) na final da FA Cup de 2017?",
+      "options": ["Alexis Sánchez", "Aaron Ramsey", "Mesut Özil", "Olivier Giroud"],
+      "answer": 1,
+      "fact": "Alexis Sánchez abriu o marcador, Diego Costa empatou e Aaron Ramsey marcou o golo da vitória aos 79 minutos; foi a 7.ª FA Cup de Arsène Wenger."
+    },
+    {
+      "theme": "Taças nacionais",
+      "level": 3,
+      "q": "Que clube venceu o Arsenal por 2-1 na final da Taça da Liga de 1987?",
+      "options": ["Liverpool", "Everton", "Tottenham Hotspur", "Manchester United"],
+      "answer": 0,
+      "fact": "A 5 de abril de 1987, em Wembley, o Arsenal venceu o Liverpool por 2-1 com um bis de Charlie Nicholas e ganhou a sua primeira Taça da Liga."
+    },
+    {
+      "theme": "Europa",
+      "level": 3,
+      "q": "Quem marcou o único golo da final da Taça dos Vencedores de Taças de 1994, ganha contra o Parma?",
+      "options": ["Ian Wright", "Kevin Campbell", "Alan Smith", "Paul Merson"],
+      "answer": 2,
+      "fact": "A 4 de maio de 1994, em Copenhaga, Alan Smith marcou o único golo numa vitória por 1-0 sobre o Parma e deu ao Arsenal a sua primeira Taça dos Clubes Vencedores de Taças."
+    },
+    {
+      "theme": "Europa",
+      "level": 3,
+      "q": "Que jogador do Real Zaragoza eliminou o Arsenal com um chapéu de 40 metros na final da Taça dos Vencedores de Taças de 1995?",
+      "options": ["Juan Esnáider", "Gustavo Poyet", "Nayim", "Xavi Aguado"],
+      "answer": 2,
+      "fact": "A 10 de maio de 1995, no Parc des Princes, Nayim, antigo jogador do Tottenham, marcou no último minuto do prolongamento e deu ao Real Zaragoza uma vitória por 2-1."
+    },
+    {
+      "theme": "Época 2025-2026",
+      "level": 3,
+      "q": "Que jogador do Arsenal abriu o marcador na final da Liga dos Campeões de 2026 contra o PSG?",
+      "options": ["Bukayo Saka", "Kai Havertz", "Martin Ødegaard", "Viktor Gyökeres"],
+      "answer": 1,
+      "fact": "A 30 de maio de 2026, em Budapeste, Kai Havertz marcou aos 6 minutos; Ousmane Dembélé empatou de penálti e o PSG venceu 4-3 nos penáltis."
+    },
+    {
+      "theme": "Época 2026-2027",
+      "level": 3,
+      "q": "Na Supertaça de Inglaterra de 2026, ganha 3-0 contra o Manchester City, quantos segundos tinham passado quando Riccardo Calafiori marcou?",
+      "options": ["24 segundos", "45 segundos", "1 minuto", "2 minutos"],
+      "answer": 0,
+      "fact": "Riccardo Calafiori abriu o marcador aos 24 segundos em Cardiff; Kai Havertz e Martin Ødegaard fecharam o 3-0, a 18.ª Supertaça de Inglaterra do Arsenal."
+    },
+    {
+      "theme": "Época 2026-2027",
+      "level": 3,
+      "q": "Que clube promovido defrontou o Arsenal em casa no primeiro jogo da Premier League de 2026-2027, a 21 de agosto de 2026?",
+      "options": ["Leeds United", "Burnley", "Coventry City", "Sunderland"],
+      "answer": 2,
+      "fact": "O Arsenal começou a defesa do título no Emirates Stadium contra o promovido Coventry City, na sexta-feira 21 de agosto de 2026, às 20:00."
+    },
+    {
+      "theme": "Arsène Wenger",
+      "level": 3,
+      "q": "A que clube foi buscar o Arsenal Robert Pires em 2000?",
+      "options": ["AS Monaco", "FC Metz", "Olympique de Marseille", "Olympique Lyonnais"],
+      "answer": 2,
+      "fact": "Robert Pires chegou ao Arsenal em 2000, vindo do Olympique de Marseille; tornou-se peça fundamental nas equipas campeãs de 2002 e 2004."
+    },
+    {
+      "theme": "Treinadores",
+      "level": 3,
+      "q": "Que treinador levou o Arsenal a vencer a liga e a FA Cup na época 1970-1971?",
+      "options": ["George Graham", "Terry Neill", "Bertie Mee", "Don Howe"],
+      "answer": 2,
+      "fact": "Bertie Mee (1966-1976) ganhou a Taça das Cidades com Feira de 1970 e depois a primeira dobradinha do Arsenal em 1971, com o título de liga e a FA Cup."
+    },
+    {
+      "theme": "Lendas dos Gunners",
+      "level": 3,
+      "q": "Que defesa inglês passou toda a carreira profissional no Arsenal entre 1983 e 2002 e tinha a alcunha de 'Mr Arsenal'?",
+      "options": ["Tony Adams", "Sol Campbell", "Martin Keown", "Steve Bould"],
+      "answer": 0,
+      "fact": "Tony Adams fez 669 jogos pelo Arsenal, capitão do clube de 1988 a 2002; ganhou 4 títulos de liga e 3 FA Cups."
+    },
+    {
+      "theme": "Recordes e números",
+      "level": 3,
+      "q": "Que lendário guarda-redes do Arsenal partilha com David Raya o recorde do clube de jogos sem sofrer golos numa só época da Premier League (19)?",
+      "options": ["David Seaman", "Jens Lehmann", "Petr Cech", "Wojciech Szczęsny"],
+      "answer": 0,
+      "fact": "Com 19 jogos sem sofrer golos em 2025-2026, David Raya igualou os totais de David Seaman de 1993-1994 e 1998-1999."
+    },
+    {
+      "theme": "Adeptos e rivalidades",
+      "level": 3,
+      "q": "Que defesa inglês deixou o Tottenham pelo Arsenal em 2001, para grande desgosto dos adeptos dos Spurs?",
+      "options": ["Sol Campbell", "Emmanuel Adebayor", "William Gallas", "Kolo Touré"],
+      "answer": 0,
+      "fact": "Sol Campbell assinou pelo Arsenal em julho de 2001 depois de deixar o Tottenham; ganhou dois títulos de liga e três FA Cups lá."
+    },
+    {
+      "theme": "Adeptos e rivalidades",
+      "level": 3,
+      "q": "Que canção lançada para a final da FA Cup de 1971 se tornou um clássico dos adeptos do Arsenal?",
+      "options": ["Blue Is the Colour", "You'll Never Walk Alone", "Glory, Glory Man United", "Good Old Arsenal"],
+      "answer": 3,
+      "fact": "'Good Old Arsenal', uma adaptação de 'Rule Britannia' gravada para a final de 1971, é cantada em Highbury e no Emirates Stadium."
+    }
+  ]
+}

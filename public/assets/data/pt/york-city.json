@@ -1,0 +1,429 @@
+{
+ "id": "york-city",
+ "questions": [
+  {
+   "theme": "Identidade do clube",
+   "level": 1,
+   "q": "Qual é a principal alcunha do York City?",
+   "options": ["The Minstermen", "The Robins", "The Saddlers", "The Super Whites"],
+   "answer": 0,
+   "fact": "O York City é conhecido como os Minstermen, uma referência à York Minster, a catedral da cidade."
+  },
+  {
+   "theme": "Identidade do clube",
+   "level": 1,
+   "q": "Em que ano foi fundado o York City?",
+   "options": ["1908", "1914", "1922", "1929"],
+   "answer": 2,
+   "fact": "O York City Football Club foi formado em maio de 1922 e juntou-se à Midland League ainda nesse ano."
+  },
+  {
+   "theme": "Identidade do clube",
+   "level": 1,
+   "q": "Qual é o estádio atual do York City?",
+   "options": ["The York Community Stadium", "Bootham Crescent", "Fulfordgate", "The County Ground"],
+   "answer": 0,
+   "fact": "O York mudou-se para o York Community Stadium, também conhecido como LNER Community Stadium, em 2021."
+  },
+  {
+   "theme": "Identidade do clube",
+   "level": 1,
+   "q": "Qual é a cor tradicional da camisola do York City?",
+   "options": ["Vermelho", "Azul e branco", "Grená e azul", "Preto e branco"],
+   "answer": 0,
+   "fact": "O York City jogou tradicionalmente de camisola vermelha, embora tenha tido fases de grená, branco e até riscas cor de chocolate e creme."
+  },
+  {
+   "theme": "Identidade do clube",
+   "level": 3,
+   "q": "Que alcunha tinha o York City antes de serem os Minstermen?",
+   "options": ["The Robins", "The Quakers", "The Vikings", "The Great North Roaders"],
+   "answer": 0,
+   "fact": "Antes de o nome Minstermen se impor, o York era conhecido como os Robins por causa das camisolas vermelhas."
+  },
+  {
+   "theme": "Identidade do clube",
+   "level": 2,
+   "q": "Em 1933 o York passou a camisolas de riscas cor de chocolate e creme devido à ligação da cidade a que indústria?",
+   "options": ["À confeitaria", "Aos caminhos de ferro", "À pesca", "À lã"],
+   "answer": 0,
+   "fact": "As riscas cor de chocolate e creme do York refletiam a indústria de confeitaria da cidade. O clube voltou ao vermelho em 1937."
+  },
+  {
+   "theme": "Identidade do clube",
+   "level": 3,
+   "q": "Em que ano foi usada pela primeira vez a alcunha Minstermen em publicações oficiais do clube?",
+   "options": ["1954", "1962", "1972", "1984"],
+   "answer": 2,
+   "fact": "Pensa-se que a alcunha Minstermen foi criada por um jornalista e foi usada pela primeira vez de forma oficial em publicações em 1972."
+  },
+  {
+   "theme": "Estádio e adeptos",
+   "level": 1,
+   "q": "Em que ano se mudou o York City para o York Community Stadium?",
+   "options": ["2016", "2019", "2021", "2023"],
+   "answer": 2,
+   "fact": "O York disputou o seu primeiro jogo no York Community Stadium em 2021, depois de deixar Bootham Crescent."
+  },
+  {
+   "theme": "Estádio e adeptos",
+   "level": 1,
+   "q": "Durante quantos anos foi Bootham Crescent a casa do York City?",
+   "options": ["58", "68", "78", "88"],
+   "answer": 3,
+   "fact": "O York jogou em Bootham Crescent de 1932 a 2021, uma permanência de 88 anos."
+  },
+  {
+   "theme": "Estádio e adeptos",
+   "level": 2,
+   "q": "Qual foi o primeiro campo do York City depois da fundação em 1922?",
+   "options": ["Fulfordgate", "Bootham Crescent", "Mille Crux", "The Community Stadium"],
+   "answer": 0,
+   "fact": "O York jogou em Fulfordgate de 1922 a 1932 antes de se mudar para Bootham Crescent."
+  },
+  {
+   "theme": "Estádio e adeptos",
+   "level": 2,
+   "q": "Qual foi o recorde de assistência de Bootham Crescent?",
+   "options": ["10 840", "12 721", "28 123", "32 000"],
+   "answer": 2,
+   "fact": "28 123 pessoas viram o York jogar contra o Huddersfield Town na FA Cup em 5 de março de 1938."
+  },
+  {
+   "theme": "Estádio e adeptos",
+   "level": 3,
+   "q": "Qual é a capacidade do York Community Stadium?",
+   "options": ["6 000", "8 500", "10 500", "13 000"],
+   "answer": 1,
+   "fact": "O York Community Stadium tem capacidade para 8 500 adeptos e é partilhado com o clube de rugby league da cidade."
+  },
+  {
+   "theme": "Estádio e adeptos",
+   "level": 3,
+   "q": "Que clube empatou 2–2 com o York no primeiro jogo em Bootham Crescent, em 31 de agosto de 1932?",
+   "options": ["Stockport County", "Mansfield Town", "Huddersfield Town", "Rochdale"],
+   "answer": 0,
+   "fact": "Bootham Crescent foi inaugurado oficialmente em 31 de agosto de 1932 com um empate 2–2 frente ao Stockport County na Third Division North."
+  },
+  {
+   "theme": "História do clube",
+   "level": 1,
+   "q": "Em que ano foi o York City eleito para a Football League?",
+   "options": ["1922", "1929", "1934", "1946"],
+   "answer": 1,
+   "fact": "O York foi eleito para a Football League em 1929 como membro da Third Division North."
+  },
+  {
+   "theme": "História do clube",
+   "level": 1,
+   "q": "Em que temporada chegou o York City às meias-finais da FA Cup pela única vez?",
+   "options": ["1937–38", "1954–55", "1973–74", "1984–85"],
+   "answer": 1,
+   "fact": "O York chegou às meias-finais da FA Cup em 1954–55, onde perdeu com o Newcastle United após um desempate."
+  },
+  {
+   "theme": "História do clube",
+   "level": 1,
+   "q": "Em que temporada subiu o York City da Fourth Division pela primeira vez?",
+   "options": ["1954–55", "1958–59", "1964–65", "1973–74"],
+   "answer": 1,
+   "fact": "O York terminou em terceiro na Fourth Division em 1958–59 e conseguiu a sua primeira subida."
+  },
+  {
+   "theme": "História do clube",
+   "level": 3,
+   "q": "Em que temporada chegou o York City à Second Division pela primeira vez?",
+   "options": ["1958–59", "1964–65", "1973–74", "1983–84"],
+   "answer": 2,
+   "fact": "O York terminou em terceiro na Third Division em 1973–74 e subiu à Second Division pela primeira vez."
+  },
+  {
+   "theme": "História do clube",
+   "level": 2,
+   "q": "O York ganhou o título da Fourth Division em 1983–84 com quantos pontos?",
+   "options": ["91", "96", "101", "106"],
+   "answer": 2,
+   "fact": "O York ganhou a Fourth Division em 1983–84 com 101 pontos às ordens de Denis Smith, o primeiro clube da Football League a ultrapassar os 100 pontos numa temporada."
+  },
+  {
+   "theme": "História do clube",
+   "level": 2,
+   "q": "O York subiu em 1993 ao vencer nas grandes penalidades da final dos play-offs qual clube?",
+   "options": ["Crewe Alexandra", "Stockport County", "Burnley", "Chesterfield"],
+   "answer": 0,
+   "fact": "O York empatou 1–1 com o Crewe Alexandra após o prolongamento em Wembley e ganhou 5–3 nas grandes penalidades a final dos play-offs da Third Division de 1993."
+  },
+  {
+   "theme": "História do clube",
+   "level": 2,
+   "q": "O York venceu por 4–3 na eliminatória qual clube da Premier League na League Cup de 1995–96?",
+   "options": ["Manchester United", "Liverpool", "Arsenal", "Newcastle United"],
+   "answer": 0,
+   "fact": "O York bateu o Manchester United por 4–3 no conjunto das duas mãos na segunda ronda da League Cup de 1995–96."
+  },
+  {
+   "theme": "História do clube",
+   "level": 2,
+   "q": "Em que ano desceu o York City da Football League após 75 anos como membro?",
+   "options": ["1999", "2004", "2008", "2012"],
+   "answer": 1,
+   "fact": "O York terminou em último na Third Division em 2003–04 e desceu à Conference, pondo fim a 75 anos na Football League."
+  },
+  {
+   "theme": "História do clube",
+   "level": 3,
+   "q": "Em que ano desceu o York City da League Two e voltou ao futebol não profissional?",
+   "options": ["2012", "2014", "2016", "2018"],
+   "answer": 2,
+   "fact": "O York desceu da League Two em 2016, dez anos antes de regressar à EFL em 2026."
+  },
+  {
+   "theme": "História do clube",
+   "level": 2,
+   "q": "Que título ganhou o York City em 2025–26 para voltar à Football League?",
+   "options": ["A National League", "A National League North", "A FA Trophy", "A League Two"],
+   "answer": 0,
+   "fact": "O York ganhou a National League de 2025–26 com um recorde do clube de 108 pontos e 114 golos, regressando à EFL ao fim de dez anos."
+  },
+  {
+   "theme": "História do clube",
+   "level": 3,
+   "q": "Com que clube empatou o York 1–1 em 25 de abril de 2026 para conquistar o título da National League?",
+   "options": ["Rochdale", "Oldham Athletic", "Boston United", "Scunthorpe United"],
+   "answer": 0,
+   "fact": "O York empatou 1–1 em Rochdale em 25 de abril de 2026, com um golo de Josh Stones nos descontos a selar o título."
+  },
+  {
+   "theme": "História do clube",
+   "level": 3,
+   "q": "Em que mês de 2026 nomeou o York City Scott Lindsey como treinador principal?",
+   "options": ["Maio", "Junho", "Julho", "Agosto"],
+   "answer": 2,
+   "fact": "O York dispensou o campeão Stuart Maynard em 26 de julho de 2026 e nomeou Scott Lindsey treinador principal no dia seguinte."
+  },
+  {
+   "theme": "Títulos e taças",
+   "level": 1,
+   "q": "Quantas vezes ganhou o York City a FA Trophy?",
+   "options": ["Uma", "Duas", "Três", "Quatro"],
+   "answer": 1,
+   "fact": "O York ganhou a FA Trophy em 2011–12 e 2016–17 e foi vice-campeão em 2008–09."
+  },
+  {
+   "theme": "Títulos e taças",
+   "level": 1,
+   "q": "O York ganhou a final da FA Trophy de 2012 por 2–0 contra que clube?",
+   "options": ["Newport County", "Macclesfield Town", "Stevenage Borough", "Luton Town"],
+   "answer": 0,
+   "fact": "O York venceu o Newport County por 2–0 em Wembley na final da FA Trophy de 2012, o primeiro troféu nacional eliminatório do clube."
+  },
+  {
+   "theme": "Títulos e taças",
+   "level": 2,
+   "q": "O York ganhou a final da FA Trophy de 2017 por 3–2 contra que clube?",
+   "options": ["Macclesfield Town", "Newport County", "Tranmere Rovers", "Bromley"],
+   "answer": 0,
+   "fact": "O York venceu o Macclesfield Town por 3–2 em Wembley na final da FA Trophy de 2017, na mesma temporada em que desceu da National League."
+  },
+  {
+   "theme": "Títulos e taças",
+   "level": 2,
+   "q": "Que clube venceu o York por 2–0 na final da FA Trophy de 2009?",
+   "options": ["Stevenage Borough", "Newport County", "Macclesfield Town", "Oxford United"],
+   "answer": 0,
+   "fact": "O Stevenage Borough venceu o York por 2–0 na final da FA Trophy de 2009 em Wembley."
+  },
+  {
+   "theme": "Títulos e taças",
+   "level": 2,
+   "q": "O York regressou à Football League em 2012 ao vencer por 2–1 na final dos play-offs da Conference Premier que clube?",
+   "options": ["Luton Town", "Mansfield Town", "Wrexham", "Fleetwood Town"],
+   "answer": 0,
+   "fact": "O York venceu o Luton Town por 2–1 em Wembley em 20 de maio de 2012 e voltou à League Two após oito anos de ausência."
+  },
+  {
+   "theme": "Títulos e taças",
+   "level": 2,
+   "q": "O York ganhou a final dos play-offs da National League North de 2022 por 2–0 contra que clube?",
+   "options": ["Boston United", "Dorking Wanderers", "Fylde", "Chorley"],
+   "answer": 0,
+   "fact": "O York venceu o Boston United por 2–0 em casa na final dos play-offs da National League North de 2022 e subiu à quinta categoria."
+  },
+  {
+   "theme": "Títulos e taças",
+   "level": 3,
+   "q": "Que clube venceu o York por 2–0 no desempate das meias-finais da FA Cup de 1954–55?",
+   "options": ["Newcastle United", "Sunderland", "Manchester United", "Blackpool"],
+   "answer": 0,
+   "fact": "Depois de um empate 1–1 em Hillsborough, o York perdeu 2–0 com o Newcastle United no desempate das meias-finais em Roker Park."
+  },
+  {
+   "theme": "Títulos e taças",
+   "level": 3,
+   "q": "Que distinção alcançou o York City com a sua campanha na FA Cup de 1954–55?",
+   "options": ["Ser o primeiro clube da terceira categoria a disputar um desempate de meias-finais da FA Cup", "Ser o primeiro clube a marcar 20 golos numa eliminatória", "Ter a equipa semifinalista mais jovem", "Ser o primeiro clube da Fourth Division a chegar às meias-finais"],
+   "answer": 0,
+   "fact": "O York tornou-se o primeiro clube da terceira categoria a disputar um desempate de meias-finais da FA Cup, depois de chegar às meias-finais pela única vez."
+  },
+  {
+   "theme": "Títulos e taças",
+   "level": 3,
+   "q": "Quem marcou o penálti decisivo na tanda do York na final dos play-offs de 1993 contra o Crewe?",
+   "options": ["Wayne Hall", "Gary Swann", "Dave McKearney", "Gareth Whalley"],
+   "answer": 0,
+   "fact": "Wayne Hall marcou o penálti decisivo e o York venceu o Crewe Alexandra por 5–3 na tanda em Wembley em 1993."
+  },
+  {
+   "theme": "Recordes",
+   "level": 1,
+   "q": "Qual é o resultado da maior vitória do York City?",
+   "options": ["9–1", "11–1", "13–0", "8–0"],
+   "answer": 0,
+   "fact": "O York venceu o Southport por 9–1 na Third Division North em 1957, a maior vitória da sua história."
+  },
+  {
+   "theme": "Recordes",
+   "level": 2,
+   "q": "Qual é a maior derrota do York City na liga?",
+   "options": ["0–12 contra o Chester City", "0–7 contra o Liverpool", "0–9 contra o Tottenham Hotspur", "0–8 contra o Manchester United"],
+   "answer": 0,
+   "fact": "O York perdeu 12–0 com o Chester City na Third Division North em 1936, a derrota mais pesada da sua história."
+  },
+  {
+   "theme": "Recordes",
+   "level": 2,
+   "q": "O York perdeu 7–0 em Anfield num desempate da FA Cup de 1985 contra que clube?",
+   "options": ["Liverpool", "Everton", "Manchester United", "Arsenal"],
+   "answer": 0,
+   "fact": "Depois de um empate 1–1 em Bootham Crescent, o York perdeu 7–0 com o Liverpool no desempate da quinta ronda da FA Cup de 1984–85, a sua maior derrota na FA Cup."
+  },
+  {
+   "theme": "Recordes",
+   "level": 3,
+   "q": "Qual é a melhor posição de sempre do York City na Football League?",
+   "options": ["5.º na Second Division", "1.º na Third Division", "3.º na Second Division", "15.º na Second Division"],
+   "answer": 0,
+   "fact": "O York chegou a 5.º na Second Division em meados de outubro de 1974 e terminou em 15.º na segunda categoria nessa temporada."
+  },
+  {
+   "theme": "Recordes",
+   "level": 2,
+   "q": "Que recorde estabeleceu o York ao ganhar a Fourth Division em 1983–84?",
+   "options": ["Primeiro clube a atingir 100 pontos de liga numa temporada", "Menos golos sofridos numa temporada", "Mais vitórias fora de casa numa temporada", "Primeiro clube a sagrar-se campeão em março"],
+   "answer": 0,
+   "fact": "O York ganhou a Fourth Division com 101 pontos em 1983–84, o primeiro clube da Football League a atingir um total de três dígitos."
+  },
+  {
+   "theme": "Recordes",
+   "level": 3,
+   "q": "Quantos golos marcou Arthur Bottom na campanha do York na FA Cup de 1954–55?",
+   "options": ["Cinco", "Seis", "Oito", "Dez"],
+   "answer": 2,
+   "fact": "Arthur Bottom marcou oito golos no caminho do York até às meias-finais da FA Cup de 1954–55."
+  },
+  {
+   "theme": "Recordes",
+   "level": 3,
+   "q": "Qual foi o recorde de assistência no primeiro campo do York, Fulfordgate?",
+   "options": ["10 840", "12 721", "17 000", "28 123"],
+   "answer": 1,
+   "fact": "12 721 pessoas viram o York jogar contra o Sheffield United na FA Cup em Fulfordgate em 14 de janeiro de 1931."
+  },
+  {
+   "theme": "Recordes",
+   "level": 2,
+   "q": "Que dois clubes da First Division eliminou o York na FA Cup de 1937–38?",
+   "options": ["West Bromwich Albion e Middlesbrough", "Arsenal e Liverpool", "Sunderland e Aston Villa", "Wolverhampton Wanderers e Leeds United"],
+   "answer": 0,
+   "fact": "O York eliminou os clubes da First Division West Bromwich Albion e Middlesbrough na FA Cup de 1937–38."
+  },
+  {
+   "theme": "Recordes",
+   "level": 3,
+   "q": "Qual foi a assistência mais baixa registada em Bootham Crescent?",
+   "options": ["608 contra o Mansfield Town", "1 500 contra o Maltby Main", "2 014 contra o Gateshead", "3 120 contra o Woking"],
+   "answer": 0,
+   "fact": "Apenas 608 adeptos viram o York jogar contra o Mansfield Town na Conference League Cup em 4 de novembro de 2008, a entrada mais baixa de Bootham Crescent."
+  },
+  {
+   "theme": "Lendas",
+   "level": 1,
+   "q": "Quem marcou o penálti no último minuto para o York vencer o Arsenal por 1–0 na quarta ronda da FA Cup de 1985?",
+   "options": ["Keith Houchen", "Arthur Bottom", "Keith Walwyn", "Denis Smith"],
+   "answer": 0,
+   "fact": "Keith Houchen marcou um penálti ao minuto 89 e o York venceu o Arsenal por 1–0 num nevado Bootham Crescent em 26 de janeiro de 1985."
+  },
+  {
+   "theme": "Lendas",
+   "level": 1,
+   "q": "Quantos golos de liga marcou Ollie Pearce pelo York em 2025–26?",
+   "options": ["24", "29", "34", "39"],
+   "answer": 2,
+   "fact": "Ollie Pearce marcou 34 golos de liga e 35 em todas as competições em 2025–26, temporada em que o York ganhou a National League."
+  },
+  {
+   "theme": "Lendas",
+   "level": 1,
+   "q": "Quem era o capitão do York City em dezembro de 2026?",
+   "options": ["Ryan Fallowfield", "Ollie Pearce", "Joe Grey", "Josh Stones"],
+   "answer": 0,
+   "fact": "Ryan Fallowfield era o capitão do York City na sua primeira temporada de regresso à Football League, a de 2026–27."
+  },
+  {
+   "theme": "Lendas",
+   "level": 2,
+   "q": "Quem marcou o golo da vitória do York ao cair do pano na final da FA Trophy de 2017 contra o Macclesfield?",
+   "options": ["Aidan Connolly", "Jon Parkin", "Vadaine Oliver", "Sean Newton"],
+   "answer": 0,
+   "fact": "Aidan Connolly marcou a quatro minutos do fim e o York venceu o Macclesfield Town por 3–2 em Wembley na final da FA Trophy de 2017."
+  },
+  {
+   "theme": "Lendas",
+   "level": 3,
+   "q": "Quem marcou o primeiro golo do York aos cinco minutos da final dos play-offs da National League North de 2022?",
+   "options": ["Lenell John-Lewis", "Maziar Kouhyar", "Ollie Pearce", "Josh Stones"],
+   "answer": 0,
+   "fact": "Lenell John-Lewis marcou aos cinco minutos e Maziar Kouhyar acrescentou um segundo golo já no fim, com o York a vencer o Boston United por 2–0 em 2022."
+  },
+  {
+   "theme": "Lendas",
+   "level": 2,
+   "q": "Em que posição estava o York City no Natal na tabela da League Two de 2026–27?",
+   "options": ["8.º com 30 pontos", "1.º com 37 pontos", "16.º com 25 pontos", "23.º com 18 pontos"],
+   "answer": 0,
+   "fact": "O York era 8.º no Natal em 2026–27 com 30 pontos em 20 jogos: oito vitórias, seis empates e seis derrotas."
+  },
+  {
+   "theme": "Lendas",
+   "level": 2,
+   "q": "Que clube venceu o York City por 4–1 em 19 de dezembro de 2026?",
+   "options": ["Crawley Town", "Swindon Town", "Newport County", "Oldham Athletic"],
+   "answer": 0,
+   "fact": "O York venceu o Crawley Town por 4–1 em 19 de dezembro de 2026, com o avançado Joe Grey elogiado pelo treinador Scott Lindsey."
+  },
+  {
+   "theme": "Lendas",
+   "level": 2,
+   "q": "Quem marcou o golo do empate do York nos descontos em Rochdale, em abril de 2026, a selar o título da National League?",
+   "options": ["Josh Stones", "Ollie Pearce", "Lenell John-Lewis", "Maziar Kouhyar"],
+   "answer": 0,
+   "fact": "Josh Stones empurrou a bola para dentro da baliza nos descontos em Rochdale e conseguiu o 1–1 que dava o título."
+  },
+  {
+   "theme": "Lendas",
+   "level": 3,
+   "q": "Quem se tornou copresidente do York City em 2023?",
+   "options": ["Julie-Anne e Matt Uggla", "Glen Henderson e Jason McGill", "Mark e Nicola Palios", "Trivela Group"],
+   "answer": 0,
+   "fact": "Julie-Anne e Matt Uggla, através da sua empresa 394 Sports, compraram uma participação de controlo do York City em junho de 2023 e tornaram-se copresidentes."
+  },
+  {
+   "theme": "Lendas",
+   "level": 3,
+   "q": "Que treinador levou o York City ao título da National League em 2025–26 mas foi demitido em julho de 2026?",
+   "options": ["Stuart Maynard", "Adam Hinshelwood", "Scott Lindsey", "Gary Mills"],
+   "answer": 0,
+   "fact": "Stuart Maynard assumiu a equipa em agosto de 2025 e ganhou a National League com 108 pontos antes de ser demitido em 26 de julho de 2026."
+  }
+ ]
+}

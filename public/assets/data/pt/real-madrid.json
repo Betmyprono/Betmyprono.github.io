@@ -1,0 +1,694 @@
+{
+  "id": "real-madrid",
+  "questions": [
+    {
+      "theme": "Identidade do clube",
+      "level": 1,
+      "q": "Em que ano foi fundado o Real Madrid?",
+      "options": [
+        "1899",
+        "1902",
+        "1897",
+        "1908"
+      ],
+      "answer": 1,
+      "fact": "O Real Madrid foi fundado a 6 de março de 1902 como Madrid Football Club. O rei Afonso XIII concedeu ao clube o título de 'Real' em 1920."
+    },
+    {
+      "theme": "Identidade do clube",
+      "level": 1,
+      "q": "Que cores usa o Real Madrid em casa?",
+      "options": [
+        "Amarelo e preto",
+        "Verde e branco",
+        "Vermelho e azul",
+        "Branco"
+      ],
+      "answer": 3,
+      "fact": "O equipamento todo branco do Real Madrid dá à equipa a alcunha de Los Blancos (os Brancos)."
+    },
+    {
+      "theme": "Identidade do clube",
+      "level": 1,
+      "q": "O que significa 'Real' em espanhol?",
+      "options": [
+        "Grande",
+        "União",
+        "Real",
+        "Cidade"
+      ],
+      "answer": 2,
+      "fact": "'Real' significa 'real', do rei. O rei Afonso XIII concedeu o título ao clube em 1920 e uma coroa foi acrescentada ao emblema."
+    },
+    {
+      "theme": "Identidade do clube",
+      "level": 1,
+      "q": "Como se chama o estádio do Real Madrid?",
+      "options": [
+        "Camp Nou",
+        "Santiago Bernabéu",
+        "Cívitas Metropolitano",
+        "Benito Villamarín"
+      ],
+      "answer": 1,
+      "fact": "O Santiago Bernabéu fica no distrito de Chamartín, em Madrid, e é a casa do Real Madrid desde 1947."
+    },
+    {
+      "theme": "Identidade do clube",
+      "level": 2,
+      "q": "Como se chamava o clube antes de receber o título de 'Real' em 1920?",
+      "options": [
+        "Atlético Madrid",
+        "Club Deportivo Madrid",
+        "Madrid Football Club",
+        "Madrid Español"
+      ],
+      "answer": 2,
+      "fact": "O clube foi fundado como Madrid Football Club em 1902 e tornou-se Real Madrid em 1920."
+    },
+    {
+      "theme": "Identidade do clube",
+      "level": 2,
+      "q": "Qual é a alcunha da equipa e dos adeptos do Real Madrid?",
+      "options": [
+        "Culés",
+        "Colchoneros",
+        "Merengues",
+        "Verdiblancos"
+      ],
+      "answer": 2,
+      "fact": "O Real Madrid é chamado os Merengues e também Los Blancos. Os Culés são os adeptos do Barcelona e os Colchoneros os do Atlético Madrid."
+    },
+    {
+      "theme": "O Bernabéu",
+      "level": 1,
+      "q": "Em que cidade tem sede o Real Madrid?",
+      "options": [
+        "Sevilha",
+        "Madrid",
+        "Barcelona",
+        "Valência"
+      ],
+      "answer": 1,
+      "fact": "O Real Madrid tem sede na capital espanhola, Madrid. A cidade é também a casa do Atlético Madrid e do Rayo Vallecano."
+    },
+    {
+      "theme": "O Bernabéu",
+      "level": 1,
+      "q": "Depois da reconstrução, quantos espetadores pode receber aproximadamente o Santiago Bernabéu?",
+      "options": [
+        "60 000",
+        "85 000",
+        "99 000",
+        "72 000"
+      ],
+      "answer": 1,
+      "fact": "O Santiago Bernabéu reconstruído recebe cerca de 85 000 espetadores e tem uma cobertura retrátil."
+    },
+    {
+      "theme": "O Bernabéu",
+      "level": 2,
+      "q": "Em que ano abriu o Santiago Bernabéu?",
+      "options": [
+        "1943",
+        "1950",
+        "1955",
+        "1947"
+      ],
+      "answer": 3,
+      "fact": "O Santiago Bernabéu abriu em dezembro de 1947 e é a casa do Real Madrid desde então."
+    },
+    {
+      "theme": "O Bernabéu",
+      "level": 2,
+      "q": "Em homenagem a quem se chama Santiago Bernabéu?",
+      "options": [
+        "Florentino Pérez",
+        "Alfredo Di Stéfano",
+        "Santiago Solari",
+        "Santiago Bernabéu"
+      ],
+      "answer": 3,
+      "fact": "Santiago Bernabéu foi antigo jogador e presidente do clube de 1943 a 1978. O estádio foi rebatizado em sua honra em 1955."
+    },
+    {
+      "theme": "O Bernabéu",
+      "level": 3,
+      "q": "Como se chamava o estádio do Real Madrid antes de ser rebatizado em homenagem a Santiago Bernabéu em 1955?",
+      "options": [
+        "Estadio Villaverde",
+        "Estadio de Vallecas",
+        "Estadio Metropolitano",
+        "Estadio Chamartín"
+      ],
+      "answer": 3,
+      "fact": "O novo estádio abriu em 1947 como Estadio Chamartín, com o nome do distrito. Tornou-se o Estadio Santiago Bernabéu em 1955."
+    },
+    {
+      "theme": "O Bernabéu",
+      "level": 2,
+      "q": "Em que estádio jogou o Real Madrid os seus jogos de liga em casa em 2020-21 enquanto o Bernabéu estava em obras?",
+      "options": [
+        "Estadio de Vallecas",
+        "Estadio Municipal de Butarque",
+        "Estadio Alfredo Di Stéfano",
+        "Estadio Vicente Calderón"
+      ],
+      "answer": 2,
+      "fact": "O Real Madrid disputou os jogos de liga em casa de 2020-21 no estádio Alfredo Di Stéfano, no seu centro de treinos de Valdebebas."
+    },
+    {
+      "theme": "Reis da Taça dos Campeões",
+      "level": 1,
+      "q": "Quantas Taças dos Campeões ou Ligas dos Campeões tinha o Real Madrid ganho até ao fim de 2024?",
+      "options": [
+        "10",
+        "20",
+        "15",
+        "12"
+      ],
+      "answer": 2,
+      "fact": "O Real Madrid ganhou a 15.ª Taça dos Campeões em 2024, mais do que qualquer outro clube."
+    },
+    {
+      "theme": "Reis da Taça dos Campeões",
+      "level": 2,
+      "q": "Em que ano ganhou o Real Madrid a sua primeira Taça dos Campeões?",
+      "options": [
+        "1956",
+        "1960",
+        "1955",
+        "1958"
+      ],
+      "answer": 0,
+      "fact": "O Real Madrid ganhou a primeira Taça dos Campeões em 1956 e venceu as cinco primeiras edições."
+    },
+    {
+      "theme": "Reis da Taça dos Campeões",
+      "level": 2,
+      "q": "Que clube o Real Madrid venceu na primeira final da Taça dos Campeões em 1956?",
+      "options": [
+        "Stade de Reims",
+        "Fiorentina",
+        "AC Milan",
+        "Eintracht Frankfurt"
+      ],
+      "answer": 0,
+      "fact": "O Real Madrid venceu o Stade de Reims por 4-3 em Paris na primeira final da Taça dos Campeões, em 1956."
+    },
+    {
+      "theme": "Reis da Taça dos Campeões",
+      "level": 2,
+      "q": "Quem marcou quatro golos na vitória por 7-3 do Real Madrid sobre o Eintracht Frankfurt na final da Taça dos Campeões de 1960?",
+      "options": [
+        "Raymond Kopa",
+        "Francisco Gento",
+        "Ferenc Puskás",
+        "Alfredo Di Stéfano"
+      ],
+      "answer": 2,
+      "fact": "Puskás marcou quatro e Di Stéfano três na final de 1960 em Hampden Park, que o Real Madrid venceu por 7-3."
+    },
+    {
+      "theme": "Reis da Taça dos Campeões",
+      "level": 2,
+      "q": "Que jogador do Real Madrid ganhou um recorde de seis Taças dos Campeões entre 1956 e 1966?",
+      "options": [
+        "José Santamaría",
+        "Francisco Gento",
+        "Ferenc Puskás",
+        "Alfredo Di Stéfano"
+      ],
+      "answer": 1,
+      "fact": "Francisco Gento ganhou seis vezes a Taça dos Campeões com o Real Madrid, um recorde entre jogadores."
+    },
+    {
+      "theme": "Reis da Taça dos Campeões",
+      "level": 3,
+      "q": "Que clube eliminou o Real Madrid na primeira ronda da Taça dos Campeões de 1960-61, pondo fim a cinco títulos seguidos?",
+      "options": [
+        "Benfica",
+        "Barcelona",
+        "Juventus",
+        "AC Milan"
+      ],
+      "answer": 1,
+      "fact": "O Barcelona eliminou o Real Madrid na primeira ronda da Taça dos Campeões de 1960-61, acabando com a série de cinco títulos consecutivos."
+    },
+    {
+      "theme": "Reis da Taça dos Campeões",
+      "level": 3,
+      "q": "Quem marcou o golo do Real Madrid na final da Liga dos Campeões de 1998 contra a Juventus?",
+      "options": [
+        "Raúl",
+        "Fernando Morientes",
+        "Predrag Mijatović",
+        "Roberto Carlos"
+      ],
+      "answer": 2,
+      "fact": "Mijatović marcou o único golo contra a Juventus em Amesterdão em 1998, a primeira Taça dos Campeões do Real Madrid desde 1966."
+    },
+    {
+      "theme": "Reis da Taça dos Campeões",
+      "level": 3,
+      "q": "Quem marcou o golo da vitória do Real Madrid na final da Liga dos Campeões de 2002 contra o Bayer Leverkusen?",
+      "options": [
+        "Roberto Carlos",
+        "Raúl",
+        "Luís Figo",
+        "Zinedine Zidane"
+      ],
+      "answer": 3,
+      "fact": "O voleio de pé esquerdo de Zidane deu ao Real Madrid uma vitória por 2-1 sobre o Bayer Leverkusen em Glasgow em 2002."
+    },
+    {
+      "theme": "Reis da Taça dos Campeões",
+      "level": 3,
+      "q": "Que clube o Real Madrid venceu na final da Liga dos Campeões de 2024 em Wembley?",
+      "options": [
+        "Manchester City",
+        "Bayern Munich",
+        "Borussia Dortmund",
+        "Paris Saint-Germain"
+      ],
+      "answer": 2,
+      "fact": "O Real Madrid venceu o Borussia Dortmund por 2-0 em Wembley em 2024, com golos de Dani Carvajal e Vinícius Júnior, para ganhar a 15.ª Taça dos Campeões."
+    },
+    {
+      "theme": "Troféus e finais",
+      "level": 1,
+      "q": "Que competição nacional ganhou o Real Madrid mais vezes do que qualquer outra?",
+      "options": [
+        "Copa de la Liga",
+        "Copa del Rey",
+        "La Liga",
+        "Supercopa de España"
+      ],
+      "answer": 2,
+      "fact": "A La Liga é o troféu que o Real Madrid levantou mais vezes, com 36 títulos até 2024."
+    },
+    {
+      "theme": "Troféus e finais",
+      "level": 1,
+      "q": "Quantos títulos da La Liga tinha o Real Madrid ganho até ao fim de 2024?",
+      "options": [
+        "33",
+        "40",
+        "30",
+        "36"
+      ],
+      "answer": 3,
+      "fact": "O Real Madrid ganhou o 36.º título da La Liga em 2024."
+    },
+    {
+      "theme": "Troféus e finais",
+      "level": 2,
+      "q": "Quantas Copas del Rey tinha o Real Madrid ganho até ao fim de 2023?",
+      "options": [
+        "17",
+        "25",
+        "20",
+        "18"
+      ],
+      "answer": 2,
+      "fact": "O Real Madrid ganhou a 20.ª Copa del Rey em 2023, batendo o Osasuna por 2-1 em Sevilha."
+    },
+    {
+      "theme": "Troféus e finais",
+      "level": 2,
+      "q": "Que clube o Real Madrid venceu na final da Copa del Rey de 2023?",
+      "options": [
+        "Osasuna",
+        "Barcelona",
+        "Real Sociedad",
+        "Athletic Club"
+      ],
+      "answer": 0,
+      "fact": "Rodrygo marcou os dois golos na vitória por 2-1 do Real Madrid sobre o Osasuna na final da Copa del Rey de 2023."
+    },
+    {
+      "theme": "Troféus e finais",
+      "level": 3,
+      "q": "Em que temporada ganhou o Real Madrid o seu primeiro título da La Liga?",
+      "options": [
+        "1931-32",
+        "1932-33",
+        "1928-29",
+        "1933-34"
+      ],
+      "answer": 0,
+      "fact": "O Real Madrid ganhou o primeiro título da La Liga em 1931-32 e revalidou-o em 1932-33."
+    },
+    {
+      "theme": "Troféus e finais",
+      "level": 3,
+      "q": "Quem marcou o golo da vitória do Real Madrid na final da Copa del Rey de 2011 contra o Barcelona?",
+      "options": [
+        "Cristiano Ronaldo",
+        "Mesut Özil",
+        "Gonzalo Higuaín",
+        "Kaká"
+      ],
+      "answer": 0,
+      "fact": "Ronaldo marcou o único golo no prolongamento e o Real Madrid venceu o Barcelona por 1-0 em Valência na final da Copa del Rey de 2011."
+    },
+    {
+      "theme": "Troféus e finais",
+      "level": 3,
+      "q": "Que clube o Real Madrid venceu por 4-1 na final da Supercopa de España de 2024?",
+      "options": [
+        "Osasuna",
+        "Barcelona",
+        "Atlético Madrid",
+        "Athletic Club"
+      ],
+      "answer": 1,
+      "fact": "O Real Madrid venceu o Barcelona por 4-1 em Riade em janeiro de 2024 para ganhar a Supercopa de España, com Vinícius Júnior a fazer um hat-trick na primeira parte."
+    },
+    {
+      "theme": "Lendas",
+      "level": 1,
+      "q": "Quem é o melhor marcador de sempre do Real Madrid?",
+      "options": [
+        "Raúl",
+        "Cristiano Ronaldo",
+        "Alfredo Di Stéfano",
+        "Karim Benzema"
+      ],
+      "answer": 1,
+      "fact": "Cristiano Ronaldo marcou 450 golos em 438 jogos pelo Real Madrid entre 2009 e 2018."
+    },
+    {
+      "theme": "Lendas",
+      "level": 1,
+      "q": "Que avançado francês marcou 354 golos pelo Real Madrid, só atrás de Cristiano Ronaldo?",
+      "options": [
+        "Karim Benzema",
+        "Raúl",
+        "Gonzalo Higuaín",
+        "Álvaro Morata"
+      ],
+      "answer": 0,
+      "fact": "Karim Benzema marcou 354 golos pelo Real Madrid e ganhou a Bola de Ouro de 2022."
+    },
+    {
+      "theme": "Lendas",
+      "level": 1,
+      "q": "Que jogador contratou o Real Madrid ao Manchester United em 2009 por um valor então recorde mundial?",
+      "options": [
+        "Cristiano Ronaldo",
+        "Xabi Alonso",
+        "Kaká",
+        "Karim Benzema"
+      ],
+      "answer": 0,
+      "fact": "O Real Madrid contratou Cristiano Ronaldo ao Manchester United em 2009 por um valor então recorde mundial de cerca de 80 milhões de libras."
+    },
+    {
+      "theme": "Lendas",
+      "level": 2,
+      "q": "De que clube chegou Luka Modrić ao Real Madrid em 2012?",
+      "options": [
+        "Tottenham Hotspur",
+        "Liverpool",
+        "Arsenal",
+        "Chelsea"
+      ],
+      "answer": 0,
+      "fact": "Luka Modrić chegou ao Real Madrid vindo do Tottenham Hotspur em 2012 e ganhou seis Ligas dos Campeões com o clube."
+    },
+    {
+      "theme": "Lendas",
+      "level": 2,
+      "q": "Que avançado nascido na Argentina, apelidado 'La Saeta Rubia' (a Flecha Loira), brilhou no Real Madrid nos anos 1950?",
+      "options": [
+        "Héctor Rial",
+        "Ferenc Puskás",
+        "Alfredo Di Stéfano",
+        "Francisco Gento"
+      ],
+      "answer": 2,
+      "fact": "Alfredo Di Stéfano marcou 308 golos pelo Real Madrid e ganhou a Bola de Ouro em 1957 e 1959."
+    },
+    {
+      "theme": "Lendas",
+      "level": 2,
+      "q": "Que avançado espanhol é o segundo melhor marcador do Real Madrid, com 323 golos?",
+      "options": [
+        "Hugo Sánchez",
+        "Carlos Santillana",
+        "Emilio Butragueño",
+        "Raúl"
+      ],
+      "answer": 3,
+      "fact": "Raúl marcou 323 golos em 741 jogos pelo Real Madrid, recorde de jogos do clube."
+    },
+    {
+      "theme": "Lendas",
+      "level": 2,
+      "q": "Que médio do Real Madrid ganhou a Bola de Ouro de 2018?",
+      "options": [
+        "Marcelo Brozović",
+        "Ivan Rakitić",
+        "Mateo Kovačić",
+        "Luka Modrić"
+      ],
+      "answer": 3,
+      "fact": "Luka Modrić ganhou a Bola de Ouro de 2018 depois de ajudar o Real Madrid a ganhar a terceira Liga dos Campeões consecutiva e a Croácia a chegar à final do Mundial."
+    },
+    {
+      "theme": "Lendas",
+      "level": 3,
+      "q": "Que avançado espanhol foi apelidado 'El Buitre' (o Abutre) e liderou a famosa geração do Real Madrid dos anos 1980?",
+      "options": [
+        "Manolo Sanchís",
+        "Hugo Sánchez",
+        "Emilio Butragueño",
+        "Míchel"
+      ],
+      "answer": 2,
+      "fact": "Emilio Butragueño foi a estrela da geração 'Quinta del Buitre', que saiu da formação do Real Madrid nos anos 1980."
+    },
+    {
+      "theme": "Lendas",
+      "level": 3,
+      "q": "Que avançado mexicano marcou 208 golos pelo Real Madrid nos anos 1980 e início dos anos 1990?",
+      "options": [
+        "Emilio Butragueño",
+        "Hugo Sánchez",
+        "Carlos Santillana",
+        "Iván Zamorano"
+      ],
+      "answer": 1,
+      "fact": "O avançado mexicano Hugo Sánchez marcou 208 golos pelo Real Madrid depois de chegar do Atlético Madrid em 1985."
+    },
+    {
+      "theme": "Lendas",
+      "level": 3,
+      "q": "Que guarda-redes fez 725 jogos pelo Real Madrid e foi capitão do clube na final da Liga dos Campeões de 2014?",
+      "options": [
+        "Thibaut Courtois",
+        "Bodo Illgner",
+        "Francisco Buyo",
+        "Iker Casillas"
+      ],
+      "answer": 3,
+      "fact": "Iker Casillas fez 725 jogos pelo Real Madrid e ganhou três Ligas dos Campeões, incluindo a final de 2014 como capitão."
+    },
+    {
+      "theme": "Treinadores",
+      "level": 1,
+      "q": "Que treinador levou o Real Madrid à Liga dos Campeões três vezes seguidas de 2016 a 2018?",
+      "options": [
+        "Rafael Benítez",
+        "Carlo Ancelotti",
+        "José Mourinho",
+        "Zinedine Zidane"
+      ],
+      "answer": 3,
+      "fact": "Zinedine Zidane levou o Real Madrid a três títulos consecutivos da Liga dos Campeões em 2016, 2017 e 2018."
+    },
+    {
+      "theme": "Treinadores",
+      "level": 2,
+      "q": "Que treinador italiano ganhou a Liga dos Campeões com o Real Madrid em 2022 e 2024?",
+      "options": [
+        "Zinedine Zidane",
+        "Carlo Ancelotti",
+        "Fabio Capello",
+        "Marcello Lippi"
+      ],
+      "answer": 1,
+      "fact": "Carlo Ancelotti ganhou a Liga dos Campeões com o Real Madrid em 2014, 2022 e 2024. É o único treinador a vencer a prova cinco vezes."
+    },
+    {
+      "theme": "Treinadores",
+      "level": 2,
+      "q": "Que treinador levou o Real Madrid à Copa del Rey de 2011 e ao título da La Liga de 2012?",
+      "options": [
+        "José Mourinho",
+        "Rafael Benítez",
+        "Carlo Ancelotti",
+        "Manuel Pellegrini"
+      ],
+      "answer": 0,
+      "fact": "José Mourinho treinou o Real Madrid de 2010 a 2013 e ganhou a Copa del Rey em 2011 e a La Liga com um recorde de 100 pontos em 2012."
+    },
+    {
+      "theme": "Treinadores",
+      "level": 2,
+      "q": "Que treinador espanhol levou o Real Madrid à Liga dos Campeões em 2000 e 2002?",
+      "options": [
+        "Jupp Heynckes",
+        "Vicente del Bosque",
+        "John Toshack",
+        "Fabio Capello"
+      ],
+      "answer": 1,
+      "fact": "Vicente del Bosque ganhou duas Ligas dos Campeões e dois títulos da La Liga como treinador do Real Madrid entre 1999 e 2003."
+    },
+    {
+      "theme": "Treinadores",
+      "level": 2,
+      "q": "Que treinador italiano ganhou a La Liga em 2007 na sua segunda passagem pelo Real Madrid?",
+      "options": [
+        "Fabio Capello",
+        "Carlos Queiroz",
+        "Bernd Schuster",
+        "Vanderlei Luxemburgo"
+      ],
+      "answer": 0,
+      "fact": "Fabio Capello ganhou a La Liga em 1997 e de novo em 2007, na segunda passagem. Foi demitido poucos dias depois do título de 2007."
+    },
+    {
+      "theme": "Treinadores",
+      "level": 3,
+      "q": "Que treinador alemão levou o Real Madrid à Liga dos Campeões de 1998, acabando com 32 anos de espera pelo troféu?",
+      "options": [
+        "Jupp Heynckes",
+        "Vicente del Bosque",
+        "Fabio Capello",
+        "Guus Hiddink"
+      ],
+      "answer": 0,
+      "fact": "Jupp Heynckes levou o Real Madrid à Liga dos Campeões de 1998, acabando com 32 anos de espera pelo troféu."
+    },
+    {
+      "theme": "Treinadores",
+      "level": 3,
+      "q": "Que treinador do Real Madrid ganhou nove títulos da La Liga e duas Taças dos Campeões entre 1960 e 1974?",
+      "options": [
+        "Miguel Muñoz",
+        "Alfredo Di Stéfano",
+        "Milan Miljanić",
+        "Santiago Bernabéu"
+      ],
+      "answer": 0,
+      "fact": "Miguel Muñoz treinou o Real Madrid de 1960 a 1974, ganhando duas Taças dos Campeões e nove títulos da La Liga."
+    },
+    {
+      "theme": "Rivalidades e cultura",
+      "level": 1,
+      "q": "Qual é o nome espanhol do jogo entre o Real Madrid e o Barcelona?",
+      "options": [
+        "La Copa",
+        "El Derbi Madrileño",
+        "El Clásico",
+        "El Gran Derbi"
+      ],
+      "answer": 2,
+      "fact": "El Clásico é um dos jogos de clubes mais vistos do mundo. O Real Madrid e o Barcelona são os dois clubes com mais sucesso do futebol espanhol."
+    },
+    {
+      "theme": "Rivalidades e cultura",
+      "level": 2,
+      "q": "Como se chama o hino do Real Madrid lançado em 2014?",
+      "options": [
+        "Glory Glory Man United",
+        "Hala Madrid y nada más",
+        "Cant del Barça",
+        "You'll Never Walk Alone"
+      ],
+      "answer": 1,
+      "fact": "Hala Madrid y nada más foi lançado em 2014, com música e letra de RedOne, e tornou-se o hino oficial do Real Madrid."
+    },
+    {
+      "theme": "Rivalidades e cultura",
+      "level": 1,
+      "q": "Que clube é o rival de cidade do Real Madrid no El Derbi Madrileño?",
+      "options": [
+        "Atlético Madrid",
+        "Getafe",
+        "Rayo Vallecano",
+        "CD Leganés"
+      ],
+      "answer": 0,
+      "fact": "O Atlético Madrid é o rival de cidade do Real Madrid. Os clubes encontraram-se nas finais da Liga dos Campeões de 2014 e 2016, com o Real Madrid a ganhar ambas."
+    },
+    {
+      "theme": "Rivalidades e cultura",
+      "level": 3,
+      "q": "Que letras aparecem no emblema do Real Madrid?",
+      "options": [
+        "RMF",
+        "RM",
+        "CFM",
+        "MCF"
+      ],
+      "answer": 3,
+      "fact": "O emblema do Real Madrid tem as letras entrelaçadas MCF (Madrid Club de Fútbol) sob uma coroa, acrescentada depois de o rei Afonso XIII conceder o título de 'Real' em 1920."
+    },
+    {
+      "theme": "Rivalidades e cultura",
+      "level": 3,
+      "q": "Que jogador do Real Madrid foi expulso na final do Mundial de 2006 enquanto jogava por França?",
+      "options": [
+        "Claude Makélélé",
+        "Zinedine Zidane",
+        "Lilian Thuram",
+        "Thierry Henry"
+      ],
+      "answer": 1,
+      "fact": "Zinedine Zidane, então no Real Madrid, foi expulso no prolongamento da final do Mundial de 2006 por cabeçada a Marco Materazzi. França perdeu nos penáltis."
+    },
+    {
+      "theme": "Recordes e números",
+      "level": 3,
+      "q": "Em que temporada ganhou o Real Madrid a La Liga com um recorde de 100 pontos?",
+      "options": [
+        "2019-20",
+        "2007-08",
+        "2016-17",
+        "2011-12"
+      ],
+      "answer": 3,
+      "fact": "O Real Madrid ganhou a La Liga com um recorde de 100 pontos em 2011-12, com José Mourinho, marcando 121 golos."
+    },
+    {
+      "theme": "Recordes e números",
+      "level": 3,
+      "q": "Quem detém o recorde do Real Madrid de mais golos numa só temporada da La Liga (48, em 2014-15)?",
+      "options": [
+        "Gonzalo Higuaín",
+        "Hugo Sánchez",
+        "Karim Benzema",
+        "Cristiano Ronaldo"
+      ],
+      "answer": 3,
+      "fact": "Cristiano Ronaldo marcou 48 golos na La Liga em 2014-15, recorde de um jogador do Real Madrid numa só temporada de liga."
+    },
+    {
+      "theme": "Recordes e números",
+      "level": 3,
+      "q": "Quem foi o primeiro jogador do Real Madrid a ganhar a Bola de Ouro, em 1957?",
+      "options": [
+        "Ferenc Puskás",
+        "Raymond Kopa",
+        "Francisco Gento",
+        "Alfredo Di Stéfano"
+      ],
+      "answer": 3,
+      "fact": "Alfredo Di Stéfano ganhou a Bola de Ouro em 1957, o primeiro jogador do Real Madrid a receber o prémio. Voltou a ganhá-lo em 1959."
+    }
+  ]
+}

@@ -1,0 +1,429 @@
+{
+  "id": "preston-north-end",
+  "questions": [
+    {
+      "theme": "Identidade do clube",
+      "level": 1,
+      "q": "De que cidade inglesa é o Preston North End?",
+      "options": ["Blackburn", "Preston", "Burnley", "Blackpool"],
+      "answer": 1,
+      "fact": "O Preston North End está sediado em Preston, Lancashire, e joga em Deepdale desde o século XIX. O clube é um dos mais antigos clubes profissionais de Inglaterra."
+    },
+    {
+      "theme": "Estádio e adeptos",
+      "level": 1,
+      "q": "Qual é o estádio do Preston North End em casa?",
+      "options": ["Ewood Park", "Turf Moor", "Deepdale", "Vale Park"],
+      "answer": 2,
+      "fact": "Deepdale é a casa do Preston desde 1875 e é o estádio de futebol mais antigo do mundo em uso contínuo."
+    },
+    {
+      "theme": "Identidade do clube",
+      "level": 1,
+      "q": "Qual é a alcunha do Preston North End?",
+      "options": ["The Lilywhites", "The Clarets", "The Seasiders", "The Tigers"],
+      "answer": 0,
+      "fact": "Os jogadores do Preston são conhecidos como os Lilywhites por causa das camisolas brancas, nome usado desde o século XIX."
+    },
+    {
+      "theme": "Identidade do clube",
+      "level": 1,
+      "q": "Quais são as cores tradicionais do Preston North End em casa?",
+      "options": ["Grená e azul", "Vermelho e branco às riscas", "Amarelo e preto", "Camisolas brancas e calções azul-marinho"],
+      "answer": 3,
+      "fact": "O Preston joga de camisola branca e calções azul-marinho há grande parte da sua história, combinação ligada à alcunha Lilywhites."
+    },
+    {
+      "theme": "Rivalidades",
+      "level": 1,
+      "q": "Que rival de Lancashire defronta o Preston North End no derby de West Lancashire?",
+      "options": ["Blackpool", "Leeds United", "Sheffield Wednesday", "Norwich City"],
+      "answer": 0,
+      "fact": "O Preston e o Blackpool disputam o derby de West Lancashire, uma das rivalidades locais mais antigas do futebol inglês."
+    },
+    {
+      "theme": "Recordes e origens",
+      "level": 1,
+      "q": "Em que ano foi fundado o Preston North End?",
+      "options": ["1875", "1888", "1880", "1892"],
+      "answer": 2,
+      "fact": "O Preston North End foi fundado em 1880, profissionalizou-se em 1885 e tornou-se membro fundador da Football League em 1888."
+    },
+    {
+      "theme": "Recordes e origens",
+      "level": 1,
+      "q": "Qual era a alcunha da famosa equipa do Preston de 1888-89?",
+      "options": ["The Busby Babes", "The Crazy Gang", "The Invincibles", "The Entertainers"],
+      "answer": 2,
+      "fact": "A equipa do Preston de 1888-89 venceu a liga e a FA Cup sem perder nenhum jogo e ficou conhecida como os Invincibles."
+    },
+    {
+      "theme": "Lendas",
+      "level": 1,
+      "q": "Que lendário extremo inglês passou toda a carreira no Preston e era conhecido como «The Preston Plumber»?",
+      "options": ["Stanley Matthews", "Tom Finney", "Jimmy Armfield", "Nat Lofthouse"],
+      "answer": 1,
+      "fact": "Tom Finney, conhecido como «The Preston Plumber», marcou 210 golos em 473 jogos pelo clube da sua cidade e somou 76 internacionalizações por Inglaterra."
+    },
+    {
+      "theme": "Recordes e origens",
+      "level": 2,
+      "q": "O Preston North End foi membro fundador da Football League em que ano?",
+      "options": ["1885", "1892", "1901", "1888"],
+      "answer": 3,
+      "fact": "O Preston foi um dos 12 membros fundadores da Football League quando esta nasceu em 1888."
+    },
+    {
+      "theme": "Recordes e origens",
+      "level": 2,
+      "q": "O Preston venceu o primeiro título da Football League em 1888-89 sem perder um único jogo. Quantos dos seus 22 jogos de liga venceu?",
+      "options": ["14", "18", "20", "22"],
+      "answer": 1,
+      "fact": "O Preston venceu 18 e empatou 4 dos seus 22 jogos de liga em 1888-89, terminando invicto no topo da primeira tabela da Football League."
+    },
+    {
+      "theme": "Glória nas taças",
+      "level": 2,
+      "q": "Em que época completou o Preston North End o primeiro doblete liga e FA Cup do futebol inglês?",
+      "options": ["1888-89", "1889-90", "1890-91", "1887-88"],
+      "answer": 0,
+      "fact": "O Preston venceu o Wolverhampton Wanderers por 3-0 na final da FA Cup de 1889 e não sofreu nenhum golo na competição, completando o primeiro doblete."
+    },
+    {
+      "theme": "Palmarés",
+      "level": 2,
+      "q": "Quantos títulos de liga venceu o Preston North End?",
+      "options": ["1", "3", "4", "2"],
+      "answer": 3,
+      "fact": "O Preston venceu os dois primeiros campeonatos da Football League em 1888-89 e 1889-90 e não voltou a conquistar o título máximo."
+    },
+    {
+      "theme": "Glória nas taças",
+      "level": 2,
+      "q": "A segunda vitória do Preston na FA Cup aconteceu em 1938, quando venceu por 1-0 que clube em Wembley?",
+      "options": ["Wolverhampton Wanderers", "West Bromwich Albion", "Huddersfield Town", "Bolton Wanderers"],
+      "answer": 2,
+      "fact": "O Preston venceu o Huddersfield Town por 1-0 em Wembley na final da FA Cup de 1938, com George Mutch a marcar o único golo de penálti no último minuto do prolongamento."
+    },
+    {
+      "theme": "Glória nas taças",
+      "level": 2,
+      "q": "Quem marcou o penálti vencedor do Preston no último minuto da final da FA Cup de 1938?",
+      "options": ["Bill Shankly", "George Mutch", "Tom Finney", "Andy Beattie"],
+      "answer": 1,
+      "fact": "George Mutch marcou um penálti ao minuto 119 na vitória do Preston por 1-0 sobre o Huddersfield Town em 1938, a primeira final da FA Cup transmitida em direto na televisão."
+    },
+    {
+      "theme": "Lendas",
+      "level": 2,
+      "q": "Que futuro treinador do Liverpool jogou no Preston de 1933 a 1949 e alinhou na final da FA Cup de 1938?",
+      "options": ["Bob Paisley", "Joe Fagan", "Bill Shankly", "Kenny Dalglish"],
+      "answer": 2,
+      "fact": "Bill Shankly fez 297 jogos de liga pelo Preston entre 1933 e 1949 e mais tarde treinou o Liverpool de 1959 a 1974; em Deepdale foi jogador, não treinador."
+    },
+    {
+      "theme": "Era moderna",
+      "level": 2,
+      "q": "Quem era o treinador do Preston na vitória na final do play-off da League One de 2015?",
+      "options": ["Simon Grayson", "Billy Davies", "Paul Simpson", "David Moyes"],
+      "answer": 0,
+      "fact": "O Preston de Simon Grayson venceu o Swindon Town por 4-0 em Wembley na final do play-off da League One de 2015, com Jermaine Beckford a marcar um hat-trick."
+    },
+    {
+      "theme": "Recordes e origens",
+      "level": 3,
+      "q": "Quem é o melhor marcador de sempre do Preston North End, com 210 golos?",
+      "options": ["Ted Harper", "Bobby Beattie", "George Mutch", "Tom Finney"],
+      "answer": 3,
+      "fact": "Tom Finney marcou 210 golos em 473 jogos pelo Preston entre 1946 e 1960, sendo o melhor marcador de sempre do clube."
+    },
+    {
+      "theme": "Recordes e origens",
+      "level": 3,
+      "q": "Que guarda-redes detém o recorde de jogos pelo Preston, com 513 entre 1958 e 1973?",
+      "options": ["Fred Else", "Alan Kelly Sr.", "Roy Tunks", "John Vaughan"],
+      "answer": 1,
+      "fact": "Alan Kelly Sr. somou 126 jogos sem sofrer golos em 447 partidas de liga; a bancada Town End em Deepdale tem o seu nome."
+    },
+    {
+      "theme": "Estádio e adeptos",
+      "level": 3,
+      "q": "Qual é o recorde de assistência do Preston North End em Deepdale?",
+      "options": ["38 010", "49 335", "42 684", "33 500"],
+      "answer": 2,
+      "fact": "O recorde de público em Deepdale foi de 42 684 espectadores num jogo da First Division contra o Arsenal em 23 de abril de 1938."
+    },
+    {
+      "theme": "Glória nas taças",
+      "level": 3,
+      "q": "Que clube venceu o Preston por 26-0 na primeira ronda da FA Cup em outubro de 1887, recorde da competição?",
+      "options": ["Burnley", "Hyde", "Stoke", "Blackburn Rovers"],
+      "answer": 1,
+      "fact": "O Preston venceu o Hyde por 26-0 num jogo da primeira ronda da FA Cup em outubro de 1887, ainda hoje recorde de vitória na competição."
+    },
+    {
+      "theme": "Recordes e origens",
+      "level": 3,
+      "q": "Que avançado marcou 37 golos na liga na época 1932-33, recorde do clube?",
+      "options": ["Ted Harper", "Tom Finney", "George Mutch", "Bobby Beattie"],
+      "answer": 0,
+      "fact": "Ted Harper marcou 37 golos na Second Division em 1932-33, o máximo de um jogador do Preston numa só época de liga."
+    },
+    {
+      "theme": "Era moderna",
+      "level": 3,
+      "q": "Em que ano chegou David Beckham ao Preston North End, por empréstimo do Manchester United?",
+      "options": ["1993", "1997", "1999", "1995"],
+      "answer": 3,
+      "fact": "David Beckham chegou ao Preston por empréstimo do Manchester United em março de 1995 e marcou dois golos em cinco jogos, incluindo um canto direto na estreia."
+    },
+    {
+      "theme": "Era moderna",
+      "level": 3,
+      "q": "O Preston terminou em 14.º lugar na Championship de 2025-26 com que treinador?",
+      "options": ["Ryan Lowe", "Alex Neil", "Paul Heckingbottom", "Simon Grayson"],
+      "answer": 2,
+      "fact": "Paul Heckingbottom levou o Preston ao 14.º lugar da Championship em 2025-26, acabando com 60 pontos."
+    },
+    {
+      "theme": "Recordes e origens",
+      "level": 3,
+      "q": "Que clube venceu o Preston por 10-0 na First Division em setembro de 1889 para o recorde de vitória na liga?",
+      "options": ["Stoke", "Burnley", "Wolverhampton Wanderers", "Notts County"],
+      "answer": 0,
+      "fact": "O Preston venceu o Stoke por 10-0 na First Division em setembro de 1889, o seu recorde de vitória na liga."
+    },
+    {
+      "theme": "Estádio e adeptos",
+      "level": 1,
+      "q": "Qual é a capacidade atual de Deepdale?",
+      "options": ["Cerca de 45 000", "Cerca de 23 400", "Cerca de 12 000", "Cerca de 32 000"],
+      "answer": 1,
+      "fact": "Deepdale tem capacidade para cerca de 23 400 adeptos e é o estádio de futebol mais antigo do mundo em uso contínuo."
+    },
+    {
+      "theme": "Glória nas taças",
+      "level": 1,
+      "q": "Que clube venceu o Preston por 2-1 na final da FA Cup de 1888, a primeira do clube?",
+      "options": ["Aston Villa", "Wolverhampton Wanderers", "West Bromwich Albion", "Blackburn Rovers"],
+      "answer": 2,
+      "fact": "O West Bromwich Albion venceu o Preston por 2-1 na final da FA Cup de 1888. O Preston conquistou o troféu um ano depois."
+    },
+    {
+      "theme": "Estádio e adeptos",
+      "level": 1,
+      "q": "Que bancada em Deepdale tem o nome de um antigo treinador do Liverpool que jogou no Preston?",
+      "options": ["Tom Finney Stand", "Alan Kelly Town End", "Invincibles Pavilion", "Bill Shankly Kop"],
+      "answer": 3,
+      "fact": "A Bill Shankly Kop homenageia o antigo capitão do Preston e treinador do Liverpool."
+    },
+    {
+      "theme": "Glória nas taças",
+      "level": 1,
+      "q": "Que clube venceu o Preston por 3-2 na final da FA Cup de 1964?",
+      "options": ["West Ham United", "Everton", "Tottenham Hotspur", "Burnley"],
+      "answer": 0,
+      "fact": "O Preston chegou à final com Jimmy Milne e perdeu por 3-2 com o West Ham United em Wembley."
+    },
+    {
+      "theme": "Glória nas taças",
+      "level": 1,
+      "q": "Que clube venceu o Preston na final da FA Cup de 1937?",
+      "options": ["West Bromwich Albion", "Sunderland", "Huddersfield Town", "Arsenal"],
+      "answer": 1,
+      "fact": "O Sunderland venceu o Preston por 3-1 em Wembley na final da FA Cup de 1937. O Preston ganhou a prova um ano depois."
+    },
+    {
+      "theme": "Era moderna",
+      "level": 1,
+      "q": "Que clube venceu o Preston por 3-0 na final do play-off da First Division de 2001?",
+      "options": ["West Ham United", "Blackburn Rovers", "Bolton Wanderers", "Wolverhampton Wanderers"],
+      "answer": 2,
+      "fact": "O Bolton Wanderers venceu o Preston por 3-0 no Millennium Stadium na final do play-off de 2001 e subiu à Premier League."
+    },
+    {
+      "theme": "Era moderna",
+      "level": 1,
+      "q": "Quem marcou um hat-trick pelo Preston na final do play-off da League One de 2015?",
+      "options": ["Joe Garner", "Jordan Hugill", "Callum Robinson", "Jermaine Beckford"],
+      "answer": 3,
+      "fact": "Jermaine Beckford marcou três golos na vitória do Preston por 4-0 sobre o Swindon Town em Wembley em 2015."
+    },
+    {
+      "theme": "Recordes e origens",
+      "level": 2,
+      "q": "Em que três épocas venceu o Preston o título da Second Division?",
+      "options": ["1903-04, 1912-13 e 1950-51", "1901-02, 1921-22 e 1933-34", "1898-99, 1908-09 e 1929-30", "1904-05, 1914-15 e 1953-54"],
+      "answer": 0,
+      "fact": "O Preston venceu a Second Division em 1903-04, 1912-13 e 1950-51."
+    },
+    {
+      "theme": "Recordes e origens",
+      "level": 2,
+      "q": "Em que época desceu o Preston à Third Division pela primeira vez?",
+      "options": ["1981-82", "1969-70", "1963-64", "1974-75"],
+      "answer": 1,
+      "fact": "O Preston desceu à Third Division pela primeira vez no fim da época 1969-70 e voltou a subir de imediato em 1970-71."
+    },
+    {
+      "theme": "Recordes e origens",
+      "level": 2,
+      "q": "Em que época venceu o Preston o título da quarta divisão para se tornar campeão de todas as quatro divisões principais?",
+      "options": ["1993-94", "1999-2000", "1995-96", "1986-87"],
+      "answer": 2,
+      "fact": "O Preston venceu a Third Division de 1995-96 com Gary Peters, tornando-se o terceiro clube a ganhar as quatro divisões."
+    },
+    {
+      "theme": "Era moderna",
+      "level": 2,
+      "q": "Quem era o treinador do Preston no título da Division Two de 1999-2000?",
+      "options": ["Billy Davies", "Gary Peters", "Craig Brown", "David Moyes"],
+      "answer": 3,
+      "fact": "David Moyes assumiu em fevereiro de 1998 e venceu o título da Division Two em 2000."
+    },
+    {
+      "theme": "Era moderna",
+      "level": 2,
+      "q": "Que clube venceu o Preston por 1-0 na final do play-off da Championship de 2005?",
+      "options": ["West Ham United", "Bolton Wanderers", "Leeds United", "Watford"],
+      "answer": 0,
+      "fact": "O West Ham United venceu o Preston de Billy Davies por 1-0 no Millennium Stadium na final do play-off de 2005."
+    },
+    {
+      "theme": "Glória nas taças",
+      "level": 2,
+      "q": "Que treinador levou o Preston à final da FA Cup de 1964?",
+      "options": ["Bob Kelly", "Jimmy Milne", "Bill Shankly", "Tom Finney"],
+      "answer": 1,
+      "fact": "Jimmy Milne levou o Preston ao terceiro lugar da Second Division e à final da FA Cup de 1964 na mesma época."
+    },
+    {
+      "theme": "Era moderna",
+      "level": 2,
+      "q": "Que treinador assumiu o Preston em 2017 depois de deixar o Norwich City?",
+      "options": ["Frankie McAvoy", "Paul Heckingbottom", "Alex Neil", "Ryan Lowe"],
+      "answer": 2,
+      "fact": "Alex Neil treinou o Preston de 2017 a 2021 e levou-o ao 7.º lugar da Championship em 2017-18."
+    },
+    {
+      "theme": "Era moderna",
+      "level": 2,
+      "q": "Que treinador estava no comando quando o Preston chegou aos quartos de final da FA Cup de 2024-25?",
+      "options": ["Ryan Lowe", "Alex Neil", "Simon Grayson", "Paul Heckingbottom"],
+      "answer": 3,
+      "fact": "Paul Heckingbottom substituiu Ryan Lowe em 2024 e levou o Preston aos quartos de final da FA Cup de 2024-25, onde perdeu por 3-0 com o Aston Villa."
+    },
+    {
+      "theme": "Glória nas taças",
+      "level": 2,
+      "q": "Que clube venceu o Preston na final da FA Cup de 1954?",
+      "options": ["West Bromwich Albion", "Blackpool", "Newcastle United", "Bolton Wanderers"],
+      "answer": 0,
+      "fact": "O West Bromwich Albion venceu o Preston por 3-2 em Wembley na final da FA Cup de 1954."
+    },
+    {
+      "theme": "Glória nas taças",
+      "level": 2,
+      "q": "Contra que clube perdeu o Preston na final da FA Cup de 1922?",
+      "options": ["Sheffield United", "Huddersfield Town", "Aston Villa", "Burnley"],
+      "answer": 1,
+      "fact": "O Huddersfield Town venceu o Preston por 1-0 em Stamford Bridge na final da FA Cup de 1922."
+    },
+    {
+      "theme": "Glória nas taças",
+      "level": 2,
+      "q": "O Preston venceu a FA Cup de 1889 sem sofrer golos. Quantos jogos da FA Cup disputou nessa época?",
+      "options": ["Quatro", "Seis", "Cinco", "Três"],
+      "answer": 2,
+      "fact": "O Preston venceu os cinco jogos da FA Cup em 1889 sem sofrer nenhum golo."
+    },
+    {
+      "theme": "Era moderna",
+      "level": 2,
+      "q": "Que proprietário do Preston morreu em outubro de 2021?",
+      "options": ["Ian Penrose", "Peter Ridsdale", "Eddie Davies", "Trevor Hemmings"],
+      "answer": 3,
+      "fact": "O empresário local Trevor Hemmings foi dono do Preston North End até à sua morte em outubro de 2021."
+    },
+    {
+      "theme": "Recordes e origens",
+      "level": 3,
+      "q": "Que avançado marcou oito golos na vitória do Preston por 26-0 sobre o Hyde na FA Cup de 1887?",
+      "options": ["Jimmy Ross", "Ted Harper", "George Mutch", "Bill Shankly"],
+      "answer": 0,
+      "fact": "Jimmy Ross marcou oito golos na vitória do Preston por 26-0 sobre o Hyde em outubro de 1887 e somou 19 na taça nessa época."
+    },
+    {
+      "theme": "Recordes e origens",
+      "level": 3,
+      "q": "Quem é o jogador mais jovem de sempre do Preston North End, estreando-se aos 16 anos e 156 dias?",
+      "options": ["Paul Huntington", "Ethan Walker", "Jermaine Beckford", "Jordan Hugill"],
+      "answer": 1,
+      "fact": "Ethan Walker é o jogador mais jovem de sempre do Preston, estreando-se aos 16 anos e 156 dias."
+    },
+    {
+      "theme": "Era moderna",
+      "level": 3,
+      "q": "A que clube contratou o Preston o avançado Jordan Hugill em 2014?",
+      "options": ["Oldham Athletic", "Rochdale", "Port Vale", "Walsall"],
+      "answer": 2,
+      "fact": "O Preston contratou Jordan Hugill ao Port Vale em 2014 e vendeu-o ao West Ham United por 10 milhões de libras em janeiro de 2018."
+    },
+    {
+      "theme": "Lendas",
+      "level": 3,
+      "q": "Que antigo treinador do Preston levou depois a Escócia ao Mundial de 1998?",
+      "options": ["Alex Neil", "Billy Davies", "David Moyes", "Craig Brown"],
+      "answer": 3,
+      "fact": "Craig Brown treinou o Preston de 2002 a 2004 depois de ter levado a Escócia ao Mundial de 1998."
+    },
+    {
+      "theme": "Era moderna",
+      "level": 3,
+      "q": "Que treinador levou o Preston à final do play-off da Championship de 2005?",
+      "options": ["Billy Davies", "David Moyes", "Craig Brown", "Paul Simpson"],
+      "answer": 0,
+      "fact": "Billy Davies treinou o Preston de 2004 a 2006 e levou-o à final do play-off da Championship de 2005, onde perdeu por 1-0 com o West Ham United."
+    },
+    {
+      "theme": "Recordes e origens",
+      "level": 3,
+      "q": "Em que época disputou o Preston pela última vez a primeira divisão do futebol inglês?",
+      "options": ["1969-70", "1960-61", "1959-60", "1964-65"],
+      "answer": 1,
+      "fact": "O Preston esteve pela última vez no escalão principal em 1960-61 e desceu no fim dessa época."
+    },
+    {
+      "theme": "Recordes e origens",
+      "level": 3,
+      "q": "Que clube venceu o Preston por 7-0 em maio de 1948 para a maior derrota do clube na liga?",
+      "options": ["Everton", "Wolverhampton Wanderers", "Blackpool", "Manchester United"],
+      "answer": 2,
+      "fact": "O Blackpool venceu o Preston por 7-0 em maio de 1948, a maior derrota do clube na liga."
+    },
+    {
+      "theme": "Lendas",
+      "level": 3,
+      "q": "Que treinador do Preston contratou David Beckham por empréstimo em março de 1995?",
+      "options": ["John Beck", "David Moyes", "Les Chapman", "Gary Peters"],
+      "answer": 3,
+      "fact": "Gary Peters era o treinador do Preston em março de 1995 quando David Beckham chegou por empréstimo do Manchester United."
+    },
+    {
+      "theme": "Era moderna",
+      "level": 3,
+      "q": "A que clube da Premier League vendeu o Preston Callum Robinson em janeiro de 2020?",
+      "options": ["Sheffield United", "Aston Villa", "Burnley", "West Bromwich Albion"],
+      "answer": 0,
+      "fact": "Callum Robinson saiu do Preston para o Sheffield United em janeiro de 2020."
+    },
+    {
+      "theme": "Era moderna",
+      "level": 3,
+      "q": "A que clube escocês se juntou o avançado do Preston Joe Garner em 2016?",
+      "options": ["Ipswich Town", "Rangers", "Celtic", "Sheffield Wednesday"],
+      "answer": 1,
+      "fact": "Joe Garner, melhor marcador do Preston em 2016, saiu para os Rangers em agosto de 2016."
+    }
+  ]
+}

@@ -1,0 +1,694 @@
+{
+ "id": "mansfield-town",
+ "questions": [
+  {
+   "theme": "Identidade do clube",
+   "level": 1,
+   "q": "Qual é a alcunha do Mansfield Town?",
+   "options": [
+    "The Stags",
+    "The Magpies",
+    "The U's",
+    "The Dons"
+   ],
+   "answer": 0,
+   "fact": "O Mansfield Town tem a alcunha de Stags, uma alusão a Sherwood Forest e aos veados da região."
+  },
+  {
+   "theme": "Identidade do clube",
+   "level": 1,
+   "q": "Qual é o estádio do Mansfield Town?",
+   "options": [
+    "Meadow Lane",
+    "Field Mill (One Call Stadium)",
+    "Deepdale",
+    "Blundell Park"
+   ],
+   "answer": 1,
+   "fact": "O Mansfield joga em Field Mill desde 1919. Desde 2012, o estádio chama-se One Call Stadium ao abrigo de um acordo de patrocínio."
+  },
+  {
+   "theme": "Recordes e origens",
+   "level": 1,
+   "q": "Em que ano foi fundado o Mansfield Town?",
+   "options": [
+    "1889",
+    "1910",
+    "1897",
+    "1862"
+   ],
+   "answer": 2,
+   "fact": "O clube foi formado em 1897 como Mansfield Wesleyans, antes de adotar o nome Mansfield Town em 1910."
+  },
+  {
+   "theme": "Recordes e origens",
+   "level": 1,
+   "q": "Com que nome foi fundado o Mansfield Town em 1897?",
+   "options": [
+    "Mansfield Mechanics",
+    "Mansfield Celtic",
+    "Mansfield Rovers",
+    "Mansfield Wesleyans"
+   ],
+   "answer": 3,
+   "fact": "Os Mansfield Wesleyans tiraram o nome da igreja wesleyana local. O clube passou a Mansfield Wesley em 1906 e a Mansfield Town em 1910."
+  },
+  {
+   "theme": "Identidade do clube",
+   "level": 1,
+   "q": "Quais são as cores tradicionais do Mansfield Town?",
+   "options": [
+    "Âmbar (amarelo) e azul",
+    "Listas pretas e brancas",
+    "Listas vermelhas e brancas",
+    "Grená e azul"
+   ],
+   "answer": 0,
+   "fact": "O Mansfield Town joga em âmbar e azul, as cores que os adeptos consideram o emblema de identidade mais orgulhoso do clube."
+  },
+  {
+   "theme": "Identidade do clube",
+   "level": 1,
+   "q": "Em que condado inglês fica Mansfield?",
+   "options": [
+    "Derbyshire",
+    "Nottinghamshire",
+    "Yorkshire",
+    "Lincolnshire"
+   ],
+   "answer": 1,
+   "fact": "Mansfield é uma cidade de mercado e antiga cidade mineira em Nottinghamshire, perto de Sherwood Forest."
+  },
+  {
+   "theme": "Estádio e adeptos",
+   "level": 1,
+   "q": "Qual é o nome patrocinado do estádio Field Mill do Mansfield?",
+   "options": [
+    "Keepmoat Stadium",
+    "Pirelli Stadium",
+    "One Call Stadium",
+    "LNER Stadium"
+   ],
+   "answer": 2,
+   "fact": "Desde 2012 o estádio é conhecido como One Call Stadium, embora os adeptos continuem a chamar-lhe Field Mill."
+  },
+  {
+   "theme": "Rivalidades",
+   "level": 1,
+   "q": "Quem são os principais rivais do Mansfield Town?",
+   "options": [
+    "Notts County",
+    "Derby County",
+    "Lincoln City",
+    "Chesterfield"
+   ],
+   "answer": 3,
+   "fact": "A principal rivalidade do Mansfield é com o Chesterfield, que fica perto, um jogo que divide o norte de Nottinghamshire e o norte de Derbyshire."
+  },
+  {
+   "theme": "Era moderna",
+   "level": 1,
+   "q": "Em que divisão joga o Mansfield Town na época 2026-27?",
+   "options": [
+    "League One",
+    "League Two",
+    "Championship",
+    "National League"
+   ],
+   "answer": 0,
+   "fact": "O Mansfield subiu da League Two em 2023-24 e joga na League One desde então."
+  },
+  {
+   "theme": "Palmarés",
+   "level": 1,
+   "q": "Em que ano ganhou o Mansfield Town a Associate Members' Cup (atual EFL Trophy)?",
+   "options": [
+    "1977",
+    "1987",
+    "1997",
+    "2007"
+   ],
+   "answer": 1,
+   "fact": "O Mansfield bateu o Bristol City nas grandes penalidades depois de um empate 1-1 em Wembley na final de 1987."
+  },
+  {
+   "theme": "Lendas",
+   "level": 1,
+   "q": "Que treinador está no comando do Mansfield Town desde novembro de 2020?",
+   "options": [
+    "Steve Evans",
+    "Paul Cox",
+    "Nigel Clough",
+    "Graham Coughlan"
+   ],
+   "answer": 2,
+   "fact": "Nigel Clough assumiu o Mansfield Town em novembro de 2020 e levou o clube de volta à League One em 2024."
+  },
+  {
+   "theme": "Lendas",
+   "level": 1,
+   "q": "Quem detém o recorde de mais jogos pelo Mansfield Town?",
+   "options": [
+    "Harry Johnson",
+    "Ken Wagstaff",
+    "Sandy Pate",
+    "Rod Arnold"
+   ],
+   "answer": 3,
+   "fact": "O guarda-redes Rod Arnold fez 513 jogos pelo Mansfield entre 1971 e 1984."
+  },
+  {
+   "theme": "Lendas",
+   "level": 1,
+   "q": "Quem é o melhor marcador de sempre do Mansfield Town?",
+   "options": [
+    "Harry Johnson",
+    "Ken Wagstaff",
+    "Steve Wilkinson",
+    "Ted Harston"
+   ],
+   "answer": 0,
+   "fact": "Harry Johnson marcou 114 golos pelo Mansfield entre 1931 e 1936 e também é o melhor marcador de sempre do Sheffield United."
+  },
+  {
+   "theme": "História do clube",
+   "level": 1,
+   "q": "Em que ano foi o Mansfield Town eleito para a Football League?",
+   "options": [
+    "1921",
+    "1931",
+    "1938",
+    "1947"
+   ],
+   "answer": 1,
+   "fact": "O Mansfield foi admitido na Third Division South em 1931, depois de várias tentativas falhadas de eleição nos anos 1920."
+  },
+  {
+   "theme": "Era moderna",
+   "level": 1,
+   "q": "Que título ganhou o Mansfield em 2012-13 para regressar à Football League?",
+   "options": [
+    "FA Trophy",
+    "EFL Trophy",
+    "Conference Premier",
+    "League Two play-offs"
+   ],
+   "answer": 2,
+   "fact": "O Mansfield ganhou a Conference Premier em 2012-13 com Paul Cox e regressou à League Two depois de cinco épocas fora."
+  },
+  {
+   "theme": "Era moderna",
+   "level": 2,
+   "q": "Em que época ganhou o Mansfield Town a subida à League One?",
+   "options": [
+    "2022-23",
+    "2021-22",
+    "2018-19",
+    "2023-24"
+   ],
+   "answer": 3,
+   "fact": "O Mansfield terminou em terceiro na League Two em 2023-24, com 86 pontos, pondo fim a 21 anos de ausência da terceira divisão."
+  },
+  {
+   "theme": "Glória nas taças",
+   "level": 2,
+   "q": "Que clube bateu o Mansfield por 3-0 na final do play-off da League Two de 2022?",
+   "options": [
+    "Port Vale",
+    "Northampton Town",
+    "Swindon Town",
+    "Tranmere Rovers"
+   ],
+   "answer": 0,
+   "fact": "O Mansfield perdeu 3-0 com o Port Vale em Wembley na final do play-off da League Two de 2022."
+  },
+  {
+   "theme": "Glória nas taças",
+   "level": 2,
+   "q": "Que gigante da Premier League visitou Field Mill na terceira ronda da FA Cup em janeiro de 2013?",
+   "options": [
+    "Manchester United",
+    "Liverpool",
+    "Arsenal",
+    "Chelsea"
+   ],
+   "answer": 1,
+   "fact": "O Liverpool venceu 2-1 em Field Mill na terceira ronda da FA Cup de 2012-13, com casa cheia."
+  },
+  {
+   "theme": "Glória nas taças",
+   "level": 2,
+   "q": "Que clube da First Division bateu o Mansfield por 3-0 na quinta ronda da FA Cup de 1968-69?",
+   "options": [
+    "Leicester City",
+    "Leeds United",
+    "West Ham United",
+    "Everton"
+   ],
+   "answer": 2,
+   "fact": "O Mansfield, então na Third Division, bateu o West Ham United, da First Division, por 3-0 em Field Mill na quinta ronda da FA Cup de 1968-69."
+  },
+  {
+   "theme": "Glória nas taças",
+   "level": 2,
+   "q": "Quem pôs fim à caminhada do Mansfield na FA Cup de 1968-69, nos quartos de final?",
+   "options": [
+    "West Ham United",
+    "Chelsea",
+    "Tottenham Hotspur",
+    "Leicester City"
+   ],
+   "answer": 3,
+   "fact": "O Leicester City bateu o Mansfield nos quartos de final da FA Cup de 1968-69, a melhor prestação de sempre do clube na prova."
+  },
+  {
+   "theme": "Glória nas taças",
+   "level": 2,
+   "q": "Que clube bateu o Mansfield na final da Associate Members' Cup de 1987?",
+   "options": [
+    "Bristol City",
+    "Grimsby Town",
+    "Wigan Athletic",
+    "Stockport County"
+   ],
+   "answer": 0,
+   "fact": "O Mansfield empatou 1-1 com o Bristol City em Wembley e ganhou a final de 1987 nas grandes penalidades."
+  },
+  {
+   "theme": "Glória nas taças",
+   "level": 2,
+   "q": "Onde se disputou a final da Associate Members' Cup de 1987?",
+   "options": [
+    "Villa Park",
+    "Wembley Stadium",
+    "Old Trafford",
+    "Hillsborough"
+   ],
+   "answer": 1,
+   "fact": "A final de 1987 disputou-se em Wembley, diante de cerca de 58.000 adeptos, e o Mansfield bateu o Bristol City nas grandes penalidades."
+  },
+  {
+   "theme": "Lendas",
+   "level": 2,
+   "q": "Que treinador levou o Mansfield Town ao título da Conference Premier em 2012-13?",
+   "options": [
+    "Steve Evans",
+    "Nigel Clough",
+    "Paul Cox",
+    "David Holdsworth"
+   ],
+   "answer": 2,
+   "fact": "Paul Cox foi treinador do Mansfield de 2011 a 2014 e ganhou o título da Conference Premier em 2012-13."
+  },
+  {
+   "theme": "Lendas",
+   "level": 2,
+   "q": "Que competição ganhou o Mansfield em 2023-24 com Nigel Clough?",
+   "options": [
+    "Play-offs da League Two",
+    "EFL Trophy",
+    "FA Cup",
+    "Subida direta da League Two"
+   ],
+   "answer": 3,
+   "fact": "O Mansfield terminou em terceiro na League Two em 2023-24 para garantir a subida direta, com Nigel Clough eleito Treinador da Época da League Two."
+  },
+  {
+   "theme": "Era moderna",
+   "level": 2,
+   "q": "O Mansfield garantiu o título da Conference de 2012-13 com uma vitória por 1-0 sobre que clube?",
+   "options": [
+    "Wrexham",
+    "Kidderminster Harriers",
+    "Newport County",
+    "Luton Town"
+   ],
+   "answer": 0,
+   "fact": "Uma vitória por 1-0 sobre o Wrexham em 20 de abril de 2013 confirmou o Mansfield como campeão da Conference Premier."
+  },
+  {
+   "theme": "História do clube",
+   "level": 2,
+   "q": "Em que ano perdeu o Mansfield Town o estatuto na Football League?",
+   "options": [
+    "2003",
+    "2008",
+    "2013",
+    "2019"
+   ],
+   "answer": 1,
+   "fact": "O Mansfield desceu à Conference em 2008, depois de 77 anos na Football League, e ficou lá cinco épocas."
+  },
+  {
+   "theme": "Recordes e origens",
+   "level": 2,
+   "q": "Contra que clube registou o Mansfield uma vitória por 9-2 em fevereiro de 2024?",
+   "options": [
+    "Rotherham United",
+    "Walsall",
+    "Harrogate Town",
+    "Accrington Stanley"
+   ],
+   "answer": 2,
+   "fact": "O Mansfield bateu o Harrogate Town por 9-2 em 13 de fevereiro de 2024, igualando o recorde do clube de 9-2 sobre o Rotherham United em 1932."
+  },
+  {
+   "theme": "Lendas",
+   "level": 2,
+   "q": "Quem marcou um recorde do clube de 55 golos pelo Mansfield na época 1936-37?",
+   "options": [
+    "Harry Johnson",
+    "Ken Wagstaff",
+    "Steve Wilkinson",
+    "Ted Harston"
+   ],
+   "answer": 3,
+   "fact": "Ted Harston marcou 55 golos na época 1936-37 da Third Division South, ainda hoje um recorde do Mansfield numa só época."
+  },
+  {
+   "theme": "Estádio e adeptos",
+   "level": 2,
+   "q": "Que clube foi o adversário no recorde de assistência em casa do Mansfield, de 24.467, em 1953?",
+   "options": [
+    "Nottingham Forest",
+    "Notts County",
+    "Liverpool",
+    "Leicester City"
+   ],
+   "answer": 0,
+   "fact": "24.467 espectadores viram o Mansfield jogar com o Nottingham Forest numa eliminatória da terceira ronda da FA Cup em Field Mill, em 10 de janeiro de 1953."
+  },
+  {
+   "theme": "Lendas",
+   "level": 2,
+   "q": "Que avançado nascido na Jamaica se tornou o primeiro jogador negro do Mansfield em 1958?",
+   "options": [
+    "Ken Wagstaff",
+    "Lindy Delapenha",
+    "Colin Calderwood",
+    "Sandy Pate"
+   ],
+   "answer": 1,
+   "fact": "Lindy Delapenha juntou-se ao Mansfield vindo do Middlesbrough em 1958 e marcou 27 golos em 115 jogos de liga pelos Stags."
+  },
+  {
+   "theme": "Palmarés",
+   "level": 2,
+   "q": "Em que competição foram os Mansfield finalistas vencidos em 2011?",
+   "options": [
+    "EFL Trophy",
+    "Conference play-offs",
+    "FA Trophy",
+    "FA Cup"
+   ],
+   "answer": 2,
+   "fact": "O Mansfield chegou à final da FA Trophy de 2011 em Wembley, onde perdeu 1-0 com o Darlington após prolongamento."
+  },
+  {
+   "theme": "Lendas",
+   "level": 3,
+   "q": "O recorde de que antigo treinador do Mansfield bateu Nigel Clough em novembro de 2026?",
+   "options": [
+    "Bill Dearden",
+    "Paul Cox",
+    "Raich Carter",
+    "Ian Greaves"
+   ],
+   "answer": 3,
+   "fact": "Em novembro de 2026, Nigel Clough tornou-se o treinador mais longevo do Mansfield em anos e jogos de liga, superando Ian Greaves."
+  },
+  {
+   "theme": "Palmarés",
+   "level": 2,
+   "q": "Em que época o Mansfield ganhou o título da Third Division?",
+   "options": [
+    "1976-77",
+    "1974-75",
+    "1985-86",
+    "1991-92"
+   ],
+   "answer": 0,
+   "fact": "O Mansfield ganhou o campeonato da Third Division em 1976-77 e subiu à Second Division."
+  },
+  {
+   "theme": "Palmarés",
+   "level": 2,
+   "q": "Que título de liga ganhou o Mansfield em 1974-75?",
+   "options": [
+    "Third Division",
+    "Fourth Division",
+    "Conference",
+    "Second Division"
+   ],
+   "answer": 1,
+   "fact": "O Mansfield ganhou a Fourth Division em 1974-75 e subiu à Third Division."
+  },
+  {
+   "theme": "Era moderna",
+   "level": 2,
+   "q": "Que empresário local se tornou dono do Mansfield em 2010 e comprou o estádio em 2012?",
+   "options": [
+    "Keith Haslam",
+    "Steve Evans",
+    "John Radford",
+    "Paul Cox"
+   ],
+   "answer": 2,
+   "fact": "John Radford comprou o Mansfield Town em 2010 e adquiriu Field Mill a Keith Haslam em 1 de março de 2012, uma data que os adeptos chamam Amber Day."
+  },
+  {
+   "theme": "Estádio e adeptos",
+   "level": 2,
+   "q": "O que celebram os adeptos do Mansfield todos os 1 de março como «Amber Day»?",
+   "options": [
+    "A subida do clube em 2013",
+    "O nascimento de Nigel Clough",
+    "O primeiro jogo em Field Mill",
+    "O clube a recomprar o seu estádio"
+   ],
+   "answer": 3,
+   "fact": "O Amber Day assinala 1 de março de 2012, quando John Radford comprou Field Mill de volta para o clube a Keith Haslam."
+  },
+  {
+   "theme": "Recordes e origens",
+   "level": 3,
+   "q": "Que cores usava o Mansfield na era Wesleyans antes de passar ao vermelho?",
+   "options": [
+    "Chocolate e azul-claro",
+    "Verde e branco",
+    "Preto e âmbar",
+    "Grená e azul"
+   ],
+   "answer": 0,
+   "fact": "Nos anos Wesleyans, o Mansfield jogava com camisolas chocolate e azul-claro, primeiro às riscas e depois partidas ao meio, antes de passar ao vermelho em 1910."
+  },
+  {
+   "theme": "História do clube",
+   "level": 3,
+   "q": "Em que secção da Third Division disputou o Mansfield a sua primeira época na Football League em 1931-32?",
+   "options": [
+    "Secção Norte",
+    "Secção Sul",
+    "Fourth Division",
+    "Second Division"
+   ],
+   "answer": 1,
+   "fact": "O Mansfield foi eleito para a Third Division South em 1931-32 e passou depois à Third Division North a partir de 1932-33."
+  },
+  {
+   "theme": "Recordes e origens",
+   "level": 3,
+   "q": "Que futuro treinador da Premier League vendeu o Mansfield ao Swindon Town em 1993 por um valor recorde do clube?",
+   "options": [
+    "Nigel Clough",
+    "Steve Evans",
+    "Colin Calderwood",
+    "Paul Cox"
+   ],
+   "answer": 2,
+   "fact": "O Mansfield vendeu o defesa Colin Calderwood ao Swindon Town em 1993 por um valor recorde do clube de 655.000 libras, incluindo prémios. Calderwood treinou mais tarde o Nottingham Forest e o Hibernian."
+  },
+  {
+   "theme": "Recordes e origens",
+   "level": 3,
+   "q": "Qual é a maior derrota do Mansfield Town na liga?",
+   "options": [
+    "7-0 em Chesterfield",
+    "9-0 em Notts County",
+    "6-0 em Lincoln City",
+    "8-1 em Walsall"
+   ],
+   "answer": 3,
+   "fact": "O Mansfield perdeu 8-1 em Walsall em 19 de janeiro de 1933, a sua derrota mais pesada."
+  },
+  {
+   "theme": "Lendas",
+   "level": 3,
+   "q": "Quem marcou sete golos num só jogo pelo Mansfield contra o Hartlepool United em janeiro de 1937?",
+   "options": [
+    "Ted Harston",
+    "Harry Johnson",
+    "Ken Wagstaff",
+    "Steve Wilkinson"
+   ],
+   "answer": 0,
+   "fact": "Ted Harston marcou sete golos no jogo do Mansfield contra o Hartlepool United em 23 de janeiro de 1937, um recorde do clube num só jogo."
+  },
+  {
+   "theme": "Palmarés",
+   "level": 3,
+   "q": "Qual é a melhor prestação do Mansfield Town na FA Cup?",
+   "options": [
+    "Meias-finais em 1951",
+    "Quartos de final em 1968-69",
+    "Quinta ronda em 2013",
+    "Quarta ronda em 1975"
+   ],
+   "answer": 1,
+   "fact": "O Mansfield chegou aos quartos de final da FA Cup em 1968-69, batendo o West Ham United por 3-0 na quinta ronda antes de perder com o Leicester City."
+  },
+  {
+   "theme": "Lendas",
+   "level": 3,
+   "q": "Que treinador levou o Mansfield à vitória na Associate Members' Cup de 1987?",
+   "options": [
+    "Bill Dearden",
+    "Paul Cox",
+    "Ian Greaves",
+    "Raich Carter"
+   ],
+   "answer": 2,
+   "fact": "Ian Greaves treinou o Mansfield de 1983 a 1989, ganhando a subida em 1985-86 e a Associate Members' Cup em 1987."
+  },
+  {
+   "theme": "Lendas",
+   "level": 3,
+   "q": "Que clube comprou em 1964 o avançado do Mansfield Ken Wagstaff, autor de 106 golos?",
+   "options": [
+    "Leeds United",
+    "Sheffield United",
+    "Nottingham Forest",
+    "Hull City"
+   ],
+   "answer": 3,
+   "fact": "Ken Wagstaff, segundo na lista de melhores marcadores de sempre do Mansfield com 106 golos, juntou-se ao Hull City em 1964."
+  },
+  {
+   "theme": "Glória nas taças",
+   "level": 3,
+   "q": "Que clube bateu o Mansfield por 2-0 na quarta ronda da FA Cup em 1929?",
+   "options": [
+    "Arsenal",
+    "Bolton Wanderers",
+    "Derby County",
+    "Wolverhampton Wanderers"
+   ],
+   "answer": 0,
+   "fact": "Em 1928-29 o Mansfield bateu o Wolverhampton Wanderers, da Second Division, antes de perder 2-0 em casa com o Arsenal, da First Division, na quarta ronda."
+  },
+  {
+   "theme": "Recordes e origens",
+   "level": 3,
+   "q": "Quem é o jogador mais jovem de sempre do Mansfield Town, com 15 anos e 351 dias em 1937?",
+   "options": [
+    "Rod Arnold",
+    "Cyril Poole",
+    "Sandy Pate",
+    "Ken Wagstaff"
+   ],
+   "answer": 1,
+   "fact": "Cyril Poole jogou pelo Mansfield contra o New Brighton em 27 de fevereiro de 1937, com 15 anos e 351 dias."
+  },
+  {
+   "theme": "História do clube",
+   "level": 3,
+   "q": "Em que época ganhou o Mansfield a subida à terceira divisão, antes de voltar a descer no ano seguinte?",
+   "options": [
+    "1991-92",
+    "1985-86",
+    "2001-02",
+    "1962-63"
+   ],
+   "answer": 2,
+   "fact": "O Mansfield terminou em terceiro na Division Three em 2001-02 para chegar à Division Two, mas desceu após uma época."
+  },
+  {
+   "theme": "Recordes e origens",
+   "level": 3,
+   "q": "Quantas vitórias consecutivas na liga registou o Mansfield na caminhada para o título da Conference de 2012-13?",
+   "options": [
+    "8",
+    "15",
+    "20",
+    "12"
+   ],
+   "answer": 3,
+   "fact": "O Mansfield ganhou 12 jogos de liga seguidos em 2012-13, um recorde do clube, a caminho do título da Conference Premier."
+  },
+  {
+   "theme": "Era moderna",
+   "level": 3,
+   "q": "Que vitória em abril de 2024 selou a subida do Mansfield à League One?",
+   "options": [
+    "2-1 em casa com o Accrington Stanley",
+    "1-0 em casa com o Wrexham",
+    "3-0 em casa com o Harrogate Town",
+    "2-1 em casa com o Port Vale"
+   ],
+   "answer": 0,
+   "fact": "O Mansfield bateu o Accrington Stanley por 2-1 no One Call Stadium em 16 de abril de 2024, com golos de George Maris e Stephen Quinn, para garantir o terceiro lugar."
+  },
+  {
+   "theme": "Estádio e adeptos",
+   "level": 3,
+   "q": "Desde que ano é Field Mill a casa do Mansfield Town?",
+   "options": [
+    "1897",
+    "1919",
+    "1910",
+    "1931"
+   ],
+   "answer": 1,
+   "fact": "Depois da Primeira Guerra Mundial, o Mansfield mudou-se para Field Mill, onde o clube joga desde então."
+  },
+  {
+   "theme": "Recordes e origens",
+   "level": 3,
+   "q": "Que recorde estabeleceu o Mansfield em 1950-51 como o primeiro clube da Football League a consegui-lo?",
+   "options": [
+    "100 golos de liga numa época",
+    "Dez jogos seguidos sem sofrer golos",
+    "Uma sequência de 23 jogos em casa na liga sem perder",
+    "Ganhar todos os jogos em casa"
+   ],
+   "answer": 2,
+   "fact": "Em 1950-51 o Mansfield tornou-se a primeira equipa da Football League a completar 23 jogos em casa na liga sem perder, embora não tenha subido."
+  },
+  {
+   "theme": "Recordes e origens",
+   "level": 3,
+   "q": "Quantos golos de liga marcou o Mansfield na época 1962-63, um recorde do clube?",
+   "options": [
+    "91",
+    "86",
+    "100",
+    "108"
+   ],
+   "answer": 3,
+   "fact": "O Mansfield marcou 108 golos de liga em 1962-63, o seu recorde numa época de liga, e subiu da Fourth Division."
+  },
+  {
+   "theme": "Glória nas taças",
+   "level": 3,
+   "q": "Que clube eliminou o Mansfield dos play-offs da League Two de 2019 nas grandes penalidades?",
+   "options": [
+    "Newport County",
+    "Tranmere Rovers",
+    "Forest Green Rovers",
+    "Exeter City"
+   ],
+   "answer": 0,
+   "fact": "O Mansfield perdeu a meia-final do play-off da League Two de 2019 com o Newport County nas grandes penalidades, depois de um empate 1-1 em Field Mill."
+  }
+ ]
+}

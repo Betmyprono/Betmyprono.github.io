@@ -1,0 +1,694 @@
+{
+ "id": "wolves",
+ "questions": [
+  {
+   "theme": "Identidade do clube",
+   "level": 1,
+   "q": "Qual é o estádio do Wolverhampton Wanderers?",
+   "options": [
+    "Molineux Stadium",
+    "Villa Park",
+    "The Hawthorns",
+    "Ricoh Arena"
+   ],
+   "answer": 0,
+   "fact": "Os Wolves jogam no Molineux desde 1889. O estádio tem o nome da família Molineux, proprietária do terreno, e tem hoje cerca de 31 750 lugares."
+  },
+  {
+   "theme": "Identidade do clube",
+   "level": 1,
+   "q": "Qual destas é a alcunha conhecida do Wolverhampton Wanderers?",
+   "options": [
+    "The Baggies",
+    "Wolves",
+    "The Bluebirds",
+    "The Foxes"
+   ],
+   "answer": 1,
+   "fact": "O clube é conhecido por todo o lado como os Wolves, abreviatura de Wolverhampton Wanderers. A equipa também é chamada os Old Gold pelas suas cores tradicionais."
+  },
+  {
+   "theme": "Identidade do clube",
+   "level": 1,
+   "q": "Quais são as cores tradicionais do Wolverhampton Wanderers em casa?",
+   "options": [
+    "Vermelho e branco",
+    "Grená e azul",
+    "Ouro velho e preto",
+    "Azul e branco"
+   ],
+   "answer": 2,
+   "fact": "Os Wolves jogam com camisolas ouro velho e calções pretos. O tom dourado distinto dá ao clube a outra alcunha, os Old Gold."
+  },
+  {
+   "theme": "Origens",
+   "level": 1,
+   "q": "Em que ano foi fundado o Wolverhampton Wanderers?",
+   "options": [
+    "1877",
+    "1888",
+    "1863",
+    "1901"
+   ],
+   "answer": 0,
+   "fact": "O clube foi fundado em 1877 como St Luke's. Adotou o nome Wolverhampton Wanderers em 1879 depois de se juntar ao Wanderers Cricket Club."
+  },
+  {
+   "theme": "Identidade do clube",
+   "level": 1,
+   "q": "Em que cidade inglesa jogam os Wolverhampton Wanderers?",
+   "options": [
+    "Birmingham",
+    "Wolverhampton",
+    "Leicester",
+    "Coventry"
+   ],
+   "answer": 1,
+   "fact": "Os Wolves têm sede em Wolverhampton, nos West Midlands, no coração do Black Country. O estádio fica perto do centro da cidade."
+  },
+  {
+   "theme": "Glória nas taças",
+   "level": 1,
+   "q": "Quantas FA Cups ganhou o Wolverhampton Wanderers?",
+   "options": [
+    "1",
+    "2",
+    "4",
+    "6"
+   ],
+   "answer": 2,
+   "fact": "Os Wolves ganharam quatro FA Cups: em 1893, 1908, 1949 e 1960. Os triunfos de 1949 e 1960 chegaram na época dourada do clube no pós-Segunda Guerra Mundial."
+  },
+  {
+   "theme": "Lendas",
+   "level": 1,
+   "q": "Quem é o melhor marcador de sempre do Wolverhampton Wanderers?",
+   "options": [
+    "John Richards",
+    "Derek Dougan",
+    "Kenny Hibbitt",
+    "Steve Bull"
+   ],
+   "answer": 3,
+   "fact": "Steve Bull marcou 306 golos em 561 jogos pelos Wolves entre 1986 e 1999. Chegou do rival local West Bromwich Albion e tornou-se uma lenda do clube."
+  },
+  {
+   "theme": "Adeptos e rivalidade",
+   "level": 1,
+   "q": "Como se chama o intenso dérbi local dos Wolves contra o West Bromwich Albion?",
+   "options": [
+    "Black Country derby",
+    "Second City derby",
+    "Merseyside derby",
+    "East Midlands derby"
+   ],
+   "answer": 0,
+   "fact": "Os Wolves e o West Bromwich Albion são ambos do Black Country, por isso os seus encontros são chamados o Black Country derby. A rivalidade remonta ao século XIX."
+  },
+  {
+   "theme": "Origens",
+   "level": 2,
+   "q": "Em que ano foram os Wolves membros fundadores da Football League?",
+   "options": [
+    "1888",
+    "1892",
+    "1877",
+    "1901"
+   ],
+   "answer": 0,
+   "fact": "Os Wolves foram um dos 12 membros fundadores da Football League em 1888, a primeira liga profissional do mundo. Já passaram por todas as quatro divisões profissionais inglesas."
+  },
+  {
+   "theme": "Glória nas taças",
+   "level": 2,
+   "q": "Que clube venceu o Wolverhampton Wanderers por 1-0 na final da FA Cup de 1893 para conquistar o primeiro grande troféu?",
+   "options": [
+    "Newcastle United",
+    "Leicester City",
+    "Everton",
+    "Blackburn Rovers"
+   ],
+   "answer": 2,
+   "fact": "Os Wolves venceram o Everton por 1-0 em Fallowfield, Manchester, em 1893, para erguer a FA Cup pela primeira vez. Foi a primeira grande conquista do clube."
+  },
+  {
+   "theme": "Glória nas taças",
+   "level": 2,
+   "q": "Que equipa venceu o Wolverhampton Wanderers por 3-1 na final da FA Cup de 1949, em Wembley?",
+   "options": [
+    "Blackburn Rovers",
+    "Leicester City",
+    "Newcastle United",
+    "Portsmouth"
+   ],
+   "answer": 1,
+   "fact": "Os Wolves venceram a final da FA Cup de 1949 por 3-1 contra o Leicester City em Wembley. Foi o terceiro triunfo do clube na FA Cup e o primeiro desde 1908."
+  },
+  {
+   "theme": "Lendas",
+   "level": 2,
+   "q": "Qual treinador levou o Wolverhampton Wanderers a três títulos da First Division nos anos 1950?",
+   "options": [
+    "Bill McGarry",
+    "Graham Turner",
+    "Stan Cullis",
+    "Jack Addenbrooke"
+   ],
+   "answer": 2,
+   "fact": "Stan Cullis treinou os Wolves entre 1948 e 1964. Levou o clube ao título da First Division em 1953-54, 1957-58 e 1958-59, além da FA Cup em 1949 e 1960."
+  },
+  {
+   "theme": "Lendas",
+   "level": 2,
+   "q": "Qual capitão dos Wolves e de Inglaterra foi o primeiro futebolista a atingir 100 internacionalizações?",
+   "options": [
+    "Billy Wright",
+    "Ron Flowers",
+    "Bert Williams",
+    "Johnny Hancocks"
+   ],
+   "answer": 0,
+   "fact": "Billy Wright alcançou a 100.ª internacionalização por Inglaterra contra a Escócia em abril de 1959. Terminou com 105 internacionalizações, 90 como capitão, e 541 jogos pelos Wolves."
+  },
+  {
+   "theme": "Noites europeias",
+   "level": 2,
+   "q": "Qual clube húngaro venceu o Wolverhampton Wanderers por 3-2 sob a luz dos holofotes do Molineux em dezembro de 1954?",
+   "options": [
+    "Ferencváros",
+    "Budapest Honvéd",
+    "Újpest",
+    "MTK Budapest"
+   ],
+   "answer": 1,
+   "fact": "Os Wolves viraram um 0-2 para vencer o Budapest Honvéd por 3-2 no Molineux num famoso amigável à luz dos holofotes. O Honvéd contava com estrelas húngaras como Ferenc Puskás e Sándor Kocsis, e o jogo ajudou a inspirar a Taça dos Campeões Europeus."
+  },
+  {
+   "theme": "Glória nas taças",
+   "level": 2,
+   "q": "Qual jogador dos Wolves marcou duas vezes na vitória sobre o Blackburn Rovers na final da FA Cup de 1960?",
+   "options": [
+    "Peter Broadbent",
+    "Johnny Hancocks",
+    "Norman Deeley",
+    "Derek Dougan"
+   ],
+   "answer": 2,
+   "fact": "Os Wolves venceram o Blackburn Rovers por 3-0 em Wembley em 1960, com Norman Deeley a marcar aos 67 e 88 minutos, depois de um autogolo ter aberto o marcador. Foi o quarto triunfo dos Wolves na FA Cup."
+  },
+  {
+   "theme": "Noites europeias",
+   "level": 2,
+   "q": "Que clube inglês venceu os Wolves por 3-2 no agregado na final da Taça UEFA de 1972?",
+   "options": [
+    "Arsenal",
+    "Manchester City",
+    "Liverpool",
+    "Tottenham Hotspur"
+   ],
+   "answer": 3,
+   "fact": "Os Wolves chegaram à primeira final da Taça UEFA em 1972, mas perderam por 3-2 no agregado para o Tottenham Hotspur. Os Spurs venceram a primeira mão por 2-1 no Molineux e empataram 1-1 na segunda mão em White Hart Lane."
+  },
+  {
+   "theme": "Época dourada",
+   "level": 3,
+   "q": "Em que época ganharam os Wolves o título da First Division pela primeira vez?",
+   "options": [
+    "1953-54",
+    "1949-50",
+    "1957-58",
+    "1958-59"
+   ],
+   "answer": 0,
+   "fact": "Os Wolves ganharam o primeiro título da First Division em 1953-54 com Stan Cullis. Somaram mais títulos em 1957-58 e 1958-59 e foram vice-campeões cinco vezes na mesma era."
+  },
+  {
+   "theme": "Recordes",
+   "level": 3,
+   "q": "Quem detém o recorde de jogos pelo Wolverhampton Wanderers?",
+   "options": [
+    "Billy Wright",
+    "Kenny Hibbitt",
+    "Steve Bull",
+    "Derek Parkin"
+   ],
+   "answer": 3,
+   "fact": "Derek Parkin disputou 609 jogos pelos Wolves entre 1968 e 1982. Kenny Hibbitt vem a seguir com 574, seguido de Steve Bull com 561 e Billy Wright com 541."
+  },
+  {
+   "theme": "Glória nas taças",
+   "level": 3,
+   "q": "Quem marcou o golo da vitória dos Wolves aos 85 minutos contra o Manchester City na final da Taça da Liga de 1974?",
+   "options": [
+    "Kenny Hibbitt",
+    "John Richards",
+    "Derek Dougan",
+    "David Wagstaffe"
+   ],
+   "answer": 1,
+   "fact": "John Richards marcou o golo decisivo aos 85 minutos na vitória dos Wolves por 2-1 sobre o Manchester City em Wembley. Kenny Hibbitt tinha aberto o marcador antes de Colin Bell empatar para o City."
+  },
+  {
+   "theme": "Glória nas taças",
+   "level": 3,
+   "q": "Qual jogador marcou o único golo dos Wolves na final da Taça da Liga de 1980 contra o Nottingham Forest?",
+   "options": [
+    "John Richards",
+    "Kenny Hibbitt",
+    "Andy Gray",
+    "Derek Dougan"
+   ],
+   "answer": 2,
+   "fact": "Andy Gray marcou aos 67 minutos na vitória dos Wolves por 1-0 sobre o Nottingham Forest em Wembley na final da Taça da Liga de 1980. Deu aos Wolves a segunda Taça da Liga, depois da vitória de 1974."
+  },
+  {
+   "theme": "Era moderna",
+   "level": 3,
+   "q": "Quantos pontos somaram os Wolves para ganhar o título do Championship em 2017-18?",
+   "options": [
+    "87",
+    "91",
+    "103",
+    "99"
+   ],
+   "answer": 3,
+   "fact": "Os Wolves ganharam o título do Championship em 2017-18 com 99 pontos, nove acima do segundo classificado, o Cardiff City. Garantiram a subida com quatro jornadas por disputar."
+  },
+  {
+   "theme": "Era moderna",
+   "level": 3,
+   "q": "Quem era o treinador principal dos Wolves quando ganharam o título do Championship em 2017-18?",
+   "options": [
+    "Bruno Lage",
+    "Nuno Espírito Santo",
+    "Julen Lopetegui",
+    "Vítor Pereira"
+   ],
+   "answer": 1,
+   "fact": "Nuno Espírito Santo assumiu o comando em maio de 2017 e levou os Wolves ao título do Championship com 99 pontos na sua primeira época. Depois guiou-os ao sétimo lugar da Premier League em 2018-19."
+  },
+  {
+   "theme": "Noites europeias",
+   "level": 3,
+   "q": "Qual clube espanhol eliminou os Wolves nos quartos de final da Liga Europa de 2019-20?",
+   "options": [
+    "Valencia",
+    "Real Betis",
+    "Villarreal",
+    "Sevilla"
+   ],
+   "answer": 3,
+   "fact": "O Sevilha venceu os Wolves por 1-0 num único jogo dos quartos de final em Duisburg, em agosto de 2020. O Sevilha acabou por vencer a competição, enquanto a caminhada dos Wolves incluiu uma vitória sobre o Olympiacos nos oitavos de final."
+  },
+  {
+   "theme": "Recordes",
+   "level": 3,
+   "q": "Em que época ganharam os Wolves o título da League One com um recorde do clube de 103 pontos?",
+   "options": [
+    "2008-09",
+    "2011-12",
+    "2014-15",
+    "2013-14"
+   ],
+   "answer": 3,
+   "fact": "Os Wolves ganharam a League One em 2013-14 com Kenny Jackett e 103 pontos, um recorde do clube. Chegou depois de duas descidas consecutivas terem levado o clube à terceira divisão."
+  },
+  {
+   "theme": "Lendas",
+   "level": 1,
+   "q": "Qual avançado dos Wolves jogou por Inglaterra no Mundial de 1990?",
+   "options": [
+    "Steve Bull",
+    "John Richards",
+    "Andy Gray",
+    "Kenny Hibbitt"
+   ],
+   "answer": 0,
+   "fact": "Steve Bull foi convocado por Inglaterra em 1989 enquanto jogava na Second Division pelos Wolves. Foi ao Mundial de 1990 e marcou quatro golos em 13 internacionalizações."
+  },
+  {
+   "theme": "Glória nas taças",
+   "level": 1,
+   "q": "Quantas Taças da Liga ganhou o Wolverhampton Wanderers?",
+   "options": [
+    "Nenhuma",
+    "Uma",
+    "Duas",
+    "Três"
+   ],
+   "answer": 2,
+   "fact": "Os Wolves ganharam a Taça da Liga em 1974 e 1980, ambas em Wembley. É o troféu mais recente do clube."
+  },
+  {
+   "theme": "Era moderna",
+   "level": 1,
+   "q": "De que país é a Fosun, a empresa que comprou os Wolves em 2016?",
+   "options": [
+    "China",
+    "Estados Unidos",
+    "Emirados Árabes Unidos",
+    "Índia"
+   ],
+   "answer": 0,
+   "fact": "A Fosun International é um conglomerado chinês. Comprou os Wolves em julho de 2016 e o clube regressou à Premier League sob a sua propriedade."
+  },
+  {
+   "theme": "Identidade do clube",
+   "level": 1,
+   "q": "Qual é o lema dos Wolves, que aparece no emblema do clube?",
+   "options": [
+    "Keep right on",
+    "Out of darkness cometh light",
+    "Fortune favours the brave",
+    "Audere est facere"
+   ],
+   "answer": 1,
+   "fact": "O lema 'Out of darkness cometh light' aparece no emblema dos Wolves. Está ligado ao lema latino da cidade e às cores ouro velho e preto do clube."
+  },
+  {
+   "theme": "Lendas",
+   "level": 1,
+   "q": "Qual guarda-redes dos Wolves jogou por Inglaterra nos anos 1950?",
+   "options": [
+    "Bert Williams",
+    "Ron Flowers",
+    "Bill Slater",
+    "Billy Wright"
+   ],
+   "answer": 0,
+   "fact": "Bert Williams foi guarda-redes dos Wolves entre 1945 e 1957 e jogou 24 vezes por Inglaterra. Defendeu a baliza na vitória da final da FA Cup de 1949."
+  },
+  {
+   "theme": "Lendas",
+   "level": 1,
+   "q": "Qual avançado dos Wolves formou uma dupla famosa com Steve Bull no final dos anos 1980 e início dos 1990?",
+   "options": [
+    "John Richards",
+    "Derek Dougan",
+    "Kevin Doyle",
+    "Andy Mutch"
+   ],
+   "answer": 3,
+   "fact": "Steve Bull e Andy Mutch eram conhecidos como 'The Bull and Mutch Show'. Marcaram os golos que levaram os Wolves da Fourth Division de volta a subir nas ligas."
+  },
+  {
+   "theme": "Glória nas taças",
+   "level": 1,
+   "q": "Em que ano ganharam os Wolves a FA Cup pela última vez?",
+   "options": [
+    "1949",
+    "1974",
+    "1960",
+    "1980"
+   ],
+   "answer": 2,
+   "fact": "Os Wolves venceram a FA Cup pela quarta vez em 1960, batendo o Blackburn Rovers por 3-0 em Wembley. Nunca mais a venceram."
+  },
+  {
+   "theme": "Glória nas taças",
+   "level": 2,
+   "q": "Qual treinador levou os Wolves ao título da Taça da Liga de 1980?",
+   "options": [
+    "John Barnwell",
+    "Stan Cullis",
+    "Bill McGarry",
+    "Graham Turner"
+   ],
+   "answer": 0,
+   "fact": "John Barnwell treinou os Wolves entre 1978 e 1982. A sua equipa venceu o Nottingham Forest por 1-0 na final da Taça da Liga de 1980."
+  },
+  {
+   "theme": "Recordes",
+   "level": 2,
+   "q": "Qual avançado dos Wolves marcou um recorde do clube de 52 golos na época 1987-88?",
+   "options": [
+    "Andy Mutch",
+    "John Richards",
+    "Steve Bull",
+    "Mel Eves"
+   ],
+   "answer": 2,
+   "fact": "Steve Bull marcou 52 golos em todas as competições em 1987-88, um recorde dos Wolves. Tinha chegado do West Bromwich Albion em 1986 por 20 mil libras."
+  },
+  {
+   "theme": "Época dourada",
+   "level": 2,
+   "q": "Em que época ganharam os Wolves o título da Fourth Division?",
+   "options": [
+    "1985-86",
+    "1987-88",
+    "1986-87",
+    "1988-89"
+   ],
+   "answer": 1,
+   "fact": "Os Wolves ganharam a Fourth Division em 1987-88, dois anos depois de terem caído na última divisão pela primeira vez. Também ganharam o título da Third Division em 1988-89."
+  },
+  {
+   "theme": "Lendas",
+   "level": 2,
+   "q": "Qual treinador levou os Wolves à subida em 1987-88 e ao título da Third Division em 1988-89?",
+   "options": [
+    "John Barnwell",
+    "Mick McCarthy",
+    "Sammy Chung",
+    "Graham Turner"
+   ],
+   "answer": 3,
+   "fact": "Graham Turner assumiu o clube em 1986 e reconstruiu os Wolves depois da queda para a Fourth Division. A sua jovem equipa, construída em torno de Steve Bull e Andy Mutch, voltou a subir até à Second Division."
+  },
+  {
+   "theme": "Lendas",
+   "level": 2,
+   "q": "A que clube contrataram os Wolves Andy Gray em 1979, por um valor então recorde britânico?",
+   "options": [
+    "Aston Villa",
+    "Everton",
+    "Manchester United",
+    "Nottingham Forest"
+   ],
+   "answer": 0,
+   "fact": "Andy Gray chegou aos Wolves vindos do Aston Villa em 1979 por 1,47 milhões de libras. Marcou o golo da vitória na final da Taça da Liga de 1980."
+  },
+  {
+   "theme": "Glória nas taças",
+   "level": 2,
+   "q": "Que troféu ganharam os Wolves em Wembley em 1988 ao bater o Burnley por 2-0?",
+   "options": [
+    "Taça da Liga",
+    "FA Trophy",
+    "Football League Trophy",
+    "Full Members Cup"
+   ],
+   "answer": 2,
+   "fact": "Os Wolves ganharam o Football League Trophy de 1988, então chamado Sherpa Van Trophy, batendo o Burnley por 2-0 em Wembley diante de mais de 80 mil adeptos."
+  },
+  {
+   "theme": "Era moderna",
+   "level": 2,
+   "q": "Qual treinador levou os Wolves ao título do Championship em 2008-09?",
+   "options": [
+    "Glenn Hoddle",
+    "Mick McCarthy",
+    "Dave Jones",
+    "Nuno Espírito Santo"
+   ],
+   "answer": 1,
+   "fact": "Mick McCarthy assumiu o comando em 2006 e levou os Wolves ao título do Championship em 2008-09, devolvendo o clube à Premier League depois de cinco anos."
+  },
+  {
+   "theme": "Era moderna",
+   "level": 2,
+   "q": "Qual avançado contrataram os Wolves ao Benfica em 2018, primeiro por empréstimo e depois em definitivo?",
+   "options": [
+    "Raúl Jiménez",
+    "Diogo Jota",
+    "Jonny Otto",
+    "Hélder Costa"
+   ],
+   "answer": 0,
+   "fact": "Raúl Jiménez chegou aos Wolves emprestado pelo Benfica em 2018 e assinou em definitivo em 2019. Tornou-se o melhor marcador do clube na Premier League."
+  },
+  {
+   "theme": "Noites europeias",
+   "level": 2,
+   "q": "Qual clube espanhol venceu o Wolverhampton Wanderers por 4-0 no Molineux na Liga Europa de 2019-20?",
+   "options": [
+    "Sevilla",
+    "Valencia",
+    "Getafe",
+    "Espanyol"
+   ],
+   "answer": 3,
+   "fact": "Os Wolves venceram o Espanyol por 4-0 no Molineux em fevereiro de 2020, com Diogo Jota a marcar um hat-trick. Ganharam a eliminatória por 6-3 no agregado."
+  },
+  {
+   "theme": "Era moderna",
+   "level": 2,
+   "q": "Qual treinador assumiu os Wolves em novembro de 2022?",
+   "options": [
+    "Bruno Lage",
+    "Vítor Pereira",
+    "Julen Lopetegui",
+    "Gary O'Neil"
+   ],
+   "answer": 2,
+   "fact": "Julen Lopetegui foi contratado em novembro de 2022 e afastou os Wolves dos problemas de despromoção em 2022-23. Saiu em agosto de 2023."
+  },
+  {
+   "theme": "Era moderna",
+   "level": 2,
+   "q": "A que clube venderam os Wolves Diogo Jota em 2020?",
+   "options": [
+    "Manchester City",
+    "Liverpool",
+    "Manchester United",
+    "Tottenham Hotspur"
+   ],
+   "answer": 1,
+   "fact": "Diogo Jota juntou-se ao Liverpool em setembro de 2020 por cerca de 41 milhões de libras. Tinha marcado 44 golos em 131 jogos pelos Wolves."
+  },
+  {
+   "theme": "Era moderna",
+   "level": 2,
+   "q": "A que clube venderam os Wolves Rúben Neves em 2023?",
+   "options": [
+    "Al-Hilal",
+    "Al-Nassr",
+    "Al-Ittihad",
+    "Al-Ahli"
+   ],
+   "answer": 0,
+   "fact": "Rúben Neves deixou os Wolves rumo ao Al-Hilal, na Arábia Saudita, em junho de 2023, depois de seis épocas no Molineux. Tinha chegado do Porto em 2017."
+  },
+  {
+   "theme": "Era moderna",
+   "level": 3,
+   "q": "Com quantos pontos ganharam os Wolves o título do Championship de 2008-09?",
+   "options": [
+    "86",
+    "94",
+    "90",
+    "99"
+   ],
+   "answer": 2,
+   "fact": "Os Wolves terminaram a época 2008-09 do Championship com 90 pontos, mais sete do que o segundo classificado, o Birmingham City."
+  },
+  {
+   "theme": "Época dourada",
+   "level": 3,
+   "q": "Quem foi capitão dos Wolves no título da First Division de 1953-54?",
+   "options": [
+    "Ron Flowers",
+    "Bill Slater",
+    "Eddie Stuart",
+    "Billy Wright"
+   ],
+   "answer": 3,
+   "fact": "Billy Wright foi capitão dos Wolves no primeiro título da liga em 1953-54. Fez 541 jogos pelo clube e somou 105 internacionalizações por Inglaterra."
+  },
+  {
+   "theme": "Noites europeias",
+   "level": 3,
+   "q": "Qual treinador levou os Wolves à final da Taça UEFA de 1972?",
+   "options": [
+    "Bill McGarry",
+    "Stan Cullis",
+    "Ronnie Allen",
+    "John Barnwell"
+   ],
+   "answer": 0,
+   "fact": "Bill McGarry treinou os Wolves entre 1968 e 1976. Levou-os à primeira final da Taça UEFA em 1972, onde perderam por 3-2 no agregado para o Tottenham Hotspur."
+  },
+  {
+   "theme": "Lendas",
+   "level": 3,
+   "q": "Quantos golos marcou Steve Bull nas suas 13 internacionalizações por Inglaterra?",
+   "options": [
+    "Dois",
+    "Quatro",
+    "Sete",
+    "Nove"
+   ],
+   "answer": 1,
+   "fact": "Steve Bull marcou quatro golos por Inglaterra em 13 jogos, incluindo um golo contra a Escócia em Wembley em 1989. Nunca jogou na primeira divisão."
+  },
+  {
+   "theme": "Glória nas taças",
+   "level": 3,
+   "q": "Qual guarda-redes dos Wolves jogou na final da FA Cup de 1949?",
+   "options": [
+    "Nigel Martyn",
+    "Phil Parkes",
+    "Bert Williams",
+    "Tim Flowers"
+   ],
+   "answer": 2,
+   "fact": "Bert Williams defendeu a baliza na vitória dos Wolves por 3-1 sobre o Leicester City na final da FA Cup de 1949. Era um dos principais guarda-redes do futebol inglês da sua época."
+  },
+  {
+   "theme": "Recordes",
+   "level": 3,
+   "q": "Em quantas épocas jogaram os Wolves na Premier League entre 2003 e 2012?",
+   "options": [
+    "Duas",
+    "Três",
+    "Quatro",
+    "Cinco"
+   ],
+   "answer": 2,
+   "fact": "Os Wolves jogaram na Premier League em 2003-04, 2009-10, 2010-11 e 2011-12. Desceram no final da época 2011-12."
+  },
+  {
+   "theme": "Era moderna",
+   "level": 3,
+   "q": "A que clube contrataram os Wolves Kevin Doyle em 2009?",
+   "options": [
+    "Reading",
+    "Sunderland",
+    "Coventry City",
+    "Hibernian"
+   ],
+   "answer": 0,
+   "fact": "Kevin Doyle chegou aos Wolves vindos do Reading em julho de 2009 por cerca de 6,5 milhões de libras, então um recorde do clube. Passou cinco épocas no Molineux."
+  },
+  {
+   "theme": "Glória nas taças",
+   "level": 3,
+   "q": "Que clube venceu o Wolverhampton Wanderers por 2-1 no Molineux nos quartos de final da FA Cup de 2018-19?",
+   "options": [
+    "Arsenal",
+    "Manchester United",
+    "Liverpool",
+    "Chelsea"
+   ],
+   "answer": 1,
+   "fact": "Os Wolves venceram o Manchester United por 2-1 nos quartos de final da FA Cup de 2018-19, com golos de Raúl Jiménez e Diogo Jota. Foi a primeira meia-final da FA Cup dos Wolves desde 1998."
+  },
+  {
+   "theme": "Glória nas taças",
+   "level": 3,
+   "q": "Que clube venceu os Wolves por 3-2 após prolongamento na meia-final da FA Cup de 2019?",
+   "options": [
+    "Watford",
+    "Manchester City",
+    "Brighton & Hove Albion",
+    "Crystal Palace"
+   ],
+   "answer": 0,
+   "fact": "O Watford venceu os Wolves por 3-2 em Wembley na meia-final de 2019, marcando duas vezes já no prolongamento para dar a volta a um 0-2."
+  },
+  {
+   "theme": "Era moderna",
+   "level": 3,
+   "q": "No final de que época deixou Nuno Espírito Santo os Wolves?",
+   "options": [
+    "2018-19",
+    "2019-20",
+    "2021-22",
+    "2020-21"
+   ],
+   "answer": 3,
+   "fact": "Nuno deixou os Wolves por acordo mútuo no final da época 2020-21, após quatro anos no comando. Tinha levado o clube do Championship aos quartos de final da Liga Europa."
+  }
+ ]
+}

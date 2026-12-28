@@ -1,0 +1,429 @@
+{
+  "id": "plymouth-argyle",
+  "questions": [
+    {
+      "theme": "Identidade do clube",
+      "level": 1,
+      "q": "Qual é o estádio do Plymouth Argyle?",
+      "options": ["Home Park", "Elm Park", "London Road", "Hillsborough"],
+      "answer": 0,
+      "fact": "O Plymouth joga em Home Park desde 1893. O recinto original foi destruído pelos bombardeamentos alemães na Segunda Guerra Mundial e mais tarde reconstruído."
+    },
+    {
+      "theme": "Identidade do clube",
+      "level": 1,
+      "q": "Qual é a alcunha do Plymouth Argyle?",
+      "options": ["The Owls", "The Posh", "The Pilgrims", "The Royals"],
+      "answer": 1,
+      "fact": "O Argyle é conhecido como The Pilgrims, por causa dos Peregrinos que partiram de Plymouth para o Novo Mundo em 1620. Também lhe chamam The Greens."
+    },
+    {
+      "theme": "Identidade do clube",
+      "level": 1,
+      "q": "Quais são as cores tradicionais do Plymouth Argyle em casa?",
+      "options": ["Encarnado e branco", "Grená e azul", "Verde e branco", "Azul e branco"],
+      "answer": 2,
+      "fact": "O Argyle joga com camisolas verdes e calções brancos, e é por isso que o clube tem a alcunha The Greens."
+    },
+    {
+      "theme": "Recordes e origens",
+      "level": 1,
+      "q": "Em que ano foi fundado o Plymouth Argyle?",
+      "options": ["1871", "1903", "1920", "1886"],
+      "answer": 3,
+      "fact": "O clube foi fundado em 1886 como Argyle Football Club. A primeira partida disputou-se a 16 de outubro de 1886 contra o Caxton, uma equipa da Cornualha."
+    },
+    {
+      "theme": "Identidade do clube",
+      "level": 1,
+      "q": "Em que condado fica Plymouth?",
+      "options": ["Devon", "Cornualha", "Somerset", "Dorset"],
+      "answer": 0,
+      "fact": "Plymouth é uma cidade portuária do Devon, na fronteira com a Cornualha."
+    },
+    {
+      "theme": "Identidade do clube",
+      "level": 1,
+      "q": "Que navio aparece no emblema do Plymouth Argyle?",
+      "options": ["Golden Hind", "Mayflower", "Cutty Sark", "HMS Victory"],
+      "answer": 1,
+      "fact": "O Mayflower transportou os Peregrinos de Plymouth para Massachusetts em 1620 e figura no emblema do clube."
+    },
+    {
+      "theme": "Identidade do clube",
+      "level": 1,
+      "q": "Como se chama a mascote do Plymouth Argyle?",
+      "options": ["Kop Cat", "Fred the Red", "Pilgrim Pete", "Deepdale Duck"],
+      "answer": 2,
+      "fact": "Pilgrim Pete é a mascote do Plymouth Argyle e uma presença habitual em Home Park nos dias de jogo."
+    },
+    {
+      "theme": "História do clube",
+      "level": 1,
+      "q": "Em que ano se tornou profissional o Plymouth Argyle?",
+      "options": ["1886", "1920", "1930", "1903"],
+      "answer": 3,
+      "fact": "O Argyle tornou-se profissional em 1903 e entrou na Southern League e na Western League como Plymouth Argyle."
+    },
+    {
+      "theme": "História do clube",
+      "level": 1,
+      "q": "Em que ano entrou o Plymouth na Football League?",
+      "options": ["1920", "1903", "1929", "1950"],
+      "answer": 0,
+      "fact": "O Plymouth foi clube fundador da Third Division da Football League em 1920."
+    },
+    {
+      "theme": "História do clube",
+      "level": 1,
+      "q": "Como se chamava a segunda divisão em que o Plymouth jogou de 2004 a 2010?",
+      "options": ["National League", "Championship", "League One", "League Two"],
+      "answer": 1,
+      "fact": "O Argyle passou seis épocas na Championship entre 2004-05 e 2009-10, antes de duas descidas consecutivas."
+    },
+    {
+      "theme": "Rivalidades",
+      "level": 1,
+      "q": "Qual é o principal rival do Plymouth Argyle no dérbi do Devon?",
+      "options": ["Bristol Rovers", "Plymouth Parkway", "Exeter City", "Torquay United"],
+      "answer": 2,
+      "fact": "O Exeter City é o principal rival do Argyle, e os jogos entre os dois clubes são conhecidos como o dérbi do Devon."
+    },
+    {
+      "theme": "Palmarés",
+      "level": 1,
+      "q": "Em que época ganhou o Plymouth o título da League One com 101 pontos?",
+      "options": ["2019-20", "2016-17", "2003-04", "2022-23"],
+      "answer": 3,
+      "fact": "O Argyle venceu a League One em 2022-23 com 101 pontos em 46 jogos e subiu à Championship."
+    },
+    {
+      "theme": "Palmarés",
+      "level": 1,
+      "q": "Que treinador levou o Plymouth ao título da League One de 2022-23?",
+      "options": ["Steven Schumacher", "Ryan Lowe", "Derek Adams", "Ian Holloway"],
+      "answer": 0,
+      "fact": "Steven Schumacher substituiu Ryan Lowe como treinador principal em dezembro de 2021 e levou o Argyle ao título em 2022-23."
+    },
+    {
+      "theme": "Era moderna",
+      "level": 1,
+      "q": "Em que competição venceu o Plymouth o Liverpool por 1-0 em Home Park em fevereiro de 2025?",
+      "options": ["Championship", "FA Cup", "EFL Cup", "EFL Trophy"],
+      "answer": 1,
+      "fact": "Um penálti de Ryan Hardie deu ao Argyle uma vitória por 1-0 sobre o líder da Premier League, o Liverpool, na quarta ronda da Taça de Inglaterra, a 9 de fevereiro de 2025."
+    },
+    {
+      "theme": "Estádio e adeptos",
+      "level": 1,
+      "q": "Que bancada de Home Park é a casa tradicional dos adeptos mais ruidosos do Argyle?",
+      "options": ["Barn Park End", "Lyndhurst Stand", "Devonport End", "Mayflower Stand"],
+      "answer": 2,
+      "fact": "O Devonport End é a bancada da casa em Home Park onde se juntam os adeptos mais ruidosos do Argyle."
+    },
+    {
+      "theme": "História do clube",
+      "level": 2,
+      "q": "Que treinador salvou o Plymouth da descida em 2000-01 e depois ganhou o título da Division Three em 2001-02?",
+      "options": ["Tony Waiters", "Neil Warnock", "Ian Holloway", "Paul Sturrock"],
+      "answer": 3,
+      "fact": "Paul Sturrock assumiu o comando em novembro de 2000 e levou o Argyle ao título da Division Three de 2001-02 com um recorde do clube de 102 pontos."
+    },
+    {
+      "theme": "Recordes e origens",
+      "level": 2,
+      "q": "Quantos pontos somou o Plymouth na época do título da Division Three de 2001-02, um recorde do clube?",
+      "options": ["102", "98", "101", "94"],
+      "answer": 0,
+      "fact": "O Argyle somou 102 pontos em 2001-02, em 46 jogos: 31 vitórias, 9 empates e 6 derrotas."
+    },
+    {
+      "theme": "Palmarés",
+      "level": 2,
+      "q": "Que divisão venceu o Plymouth em 2003-04, o seu quarto título da terceira categoria?",
+      "options": ["Fourth Division", "Second Division", "Third Division", "League Two"],
+      "answer": 1,
+      "fact": "O Argyle venceu a Second Division, então a terceira divisão, em 2003-04 e chegou à recém-batizada Championship."
+    },
+    {
+      "theme": "História do clube",
+      "level": 2,
+      "q": "Que treinador deixou o Plymouth para o Southampton em março de 2004, antes do fim da época do título?",
+      "options": ["Tony Pulis", "Dave Smith", "Paul Sturrock", "Bobby Williamson"],
+      "answer": 2,
+      "fact": "Paul Sturrock juntou-se ao Southampton em março de 2004. Bobby Williamson assumiu o comando e o Argyle acabou por ganhar o título da Second Division."
+    },
+    {
+      "theme": "Glória nas taças",
+      "level": 2,
+      "q": "Em que ano chegou o Plymouth às meias-finais da Taça de Inglaterra pela única vez?",
+      "options": ["1975", "2007", "1965", "1984"],
+      "answer": 3,
+      "fact": "Em 1983-84, o Argyle chegou pela primeira vez às meias-finais da Taça de Inglaterra enquanto jogava na Third Division."
+    },
+    {
+      "theme": "Glória nas taças",
+      "level": 2,
+      "q": "Que clube venceu o Plymouth por 1-0 na meia-final da Taça de Inglaterra de 1984, em Villa Park?",
+      "options": ["Watford", "Everton", "Liverpool", "Manchester United"],
+      "answer": 0,
+      "fact": "O Watford, treinado por Graham Taylor, venceu o Argyle por 1-0 em Villa Park na meia-final da Taça de Inglaterra de 1984."
+    },
+    {
+      "theme": "Glória nas taças",
+      "level": 2,
+      "q": "Que clube eliminou o Plymouth na meia-final da Taça da Liga de 1973-74?",
+      "options": ["Tottenham Hotspur", "Manchester City", "Leicester City", "Liverpool"],
+      "answer": 1,
+      "fact": "O Argyle empatou 1-1 em casa com o Manchester City na meia-final da Taça da Liga de 1973-74, mas perdeu o desempate por 2-0 em Maine Road."
+    },
+    {
+      "theme": "Glória nas taças",
+      "level": 2,
+      "q": "Que clube venceu o Plymouth na final do EFL Trophy de 2023, em Wembley?",
+      "options": ["Barnsley", "Oxford United", "Bolton Wanderers", "Wycombe Wanderers"],
+      "answer": 2,
+      "fact": "O Bolton Wanderers ganhou a final do EFL Trophy de 2023 em Wembley, e o Argyle ficou vice-campeão."
+    },
+    {
+      "theme": "Lendas",
+      "level": 2,
+      "q": "Que avançado do Plymouth marcou 145 golos em duas passagens e jogou na campanha da Taça de Inglaterra de 1984?",
+      "options": ["Sammy Black", "Paul Mariner", "Jack Cock", "Tommy Tynan"],
+      "answer": 3,
+      "fact": "Tommy Tynan marcou 145 golos em 310 jogos em duas passagens entre 1983 e 1990 e fez parte da campanha da Taça de Inglaterra de 1984."
+    },
+    {
+      "theme": "Lendas",
+      "level": 2,
+      "q": "Que avançado internacional inglês deixou o Plymouth pelo Ipswich Town em 1976 e ganhou depois a Taça de Inglaterra e a Taça UEFA com eles?",
+      "options": ["Paul Mariner", "Billy Rafferty", "Tommy Tynan", "Wilf Carter"],
+      "answer": 0,
+      "fact": "Paul Mariner juntou-se ao Ipswich Town em 1976 e ganhou a Taça de Inglaterra em 1978 e a Taça UEFA em 1981."
+    },
+    {
+      "theme": "Lendas",
+      "level": 2,
+      "q": "Que jogador do Plymouth fez 620 jogos entre 1978 e 1992, um recorde do clube?",
+      "options": ["Paul Wotton", "Kevin Hodges", "Sammy Black", "Johnny Hore"],
+      "answer": 1,
+      "fact": "Kevin Hodges fez 620 jogos e marcou 87 golos pelo Argyle, e foi mais tarde treinador do clube."
+    },
+    {
+      "theme": "Recordes e origens",
+      "level": 2,
+      "q": "Que avançado marcou 136 golos pelo Plymouth entre 1921 e 1934 mas nunca foi internacionalizado por Inglaterra?",
+      "options": ["Wilf Carter", "Maurice Tadman", "Jack Leslie", "Sammy Black"],
+      "answer": 2,
+      "fact": "Jack Leslie fez 401 jogos e marcou 136 golos pelo Argyle. Foi selecionado para Inglaterra em 1925, mas não jogou."
+    },
+    {
+      "theme": "Recordes e origens",
+      "level": 2,
+      "q": "O recorde de assistência do Plymouth em Home Park é de 43 596 pessoas, num jogo da Second Division de 1936 contra que clube?",
+      "options": ["Tottenham Hotspur", "Arsenal", "Charlton Athletic", "Aston Villa"],
+      "answer": 3,
+      "fact": "Uma multidão de 43 596 pessoas viu o Argyle defrontar o Aston Villa em Home Park a 10 de outubro de 1936, ainda hoje o recorde do clube."
+    },
+    {
+      "theme": "Recordes e origens",
+      "level": 2,
+      "q": "O Plymouth venceu o Millwall por 8-1 em Home Park em 1932, uma vitória recorde conjunta. Em que competição se disputou esse jogo?",
+      "options": ["Second Division", "FA Cup", "Third Division South", "League Cup"],
+      "answer": 0,
+      "fact": "O Argyle venceu o Millwall por 8-1 na Second Division a 16 de janeiro de 1932, ainda hoje a maior vitória conjunta do clube."
+    },
+    {
+      "theme": "História do clube",
+      "level": 2,
+      "q": "Que treinador levou o Plymouth a subir da Division Three em 1974-75?",
+      "options": ["Johnny Hore", "Tony Waiters", "Paul Sturrock", "Dave Smith"],
+      "answer": 1,
+      "fact": "Tony Waiters treinou o Argyle de 1974 a 1977. Em 1974-75, a sua equipa subiu à Division Two, com Paul Mariner e Billy Rafferty a marcar 46 golos entre os dois."
+    },
+    {
+      "theme": "História do clube",
+      "level": 2,
+      "q": "Que recordista de internacionalizações por Inglaterra foi nomeado jogador-treinador do Plymouth em 1991?",
+      "options": ["David Seaman", "Chris Woods", "Peter Shilton", "Ray Clemence"],
+      "answer": 2,
+      "fact": "Peter Shilton, 125 vezes internacional por Inglaterra, foi jogador-treinador do Argyle em 1991-92, época em que o clube desceu."
+    },
+    {
+      "theme": "História do clube",
+      "level": 2,
+      "q": "Que treinador ganhou o play-off da Third Division com o Plymouth na sua primeira época, em 1995-96?",
+      "options": ["Peter Shilton", "Ian Holloway", "Kevin Hodges", "Neil Warnock"],
+      "answer": 3,
+      "fact": "Neil Warnock assumiu o comando em 1995 e levou o Argyle à vitória na final do play-off da Third Division de 1996, em Wembley."
+    },
+    {
+      "theme": "História do clube",
+      "level": 2,
+      "q": "Que treinador levou o Argyle aos quartos de final da Taça de Inglaterra em 2007?",
+      "options": ["Ian Holloway", "Paul Sturrock", "Bobby Williamson", "Tony Pulis"],
+      "answer": 0,
+      "fact": "Ian Holloway treinou o Argyle de 2006 a 2007 e levou o clube aos quartos de final da Taça de Inglaterra em 2007."
+    },
+    {
+      "theme": "Era moderna",
+      "level": 2,
+      "q": "Que treinador principal esteve no comando do Plymouth até 31 de dezembro de 2024?",
+      "options": ["Ian Foster", "Wayne Rooney", "Miron Muslic", "Steven Schumacher"],
+      "answer": 1,
+      "fact": "Wayne Rooney foi nomeado treinador principal do Argyle no verão de 2024 e deixou o clube a 31 de dezembro de 2024. Miron Muslic assumiu a 10 de janeiro de 2025."
+    },
+    {
+      "theme": "Era moderna",
+      "level": 2,
+      "q": "Que antigo médio do Manchester United e de Inglaterra foi nomeado treinador principal do Plymouth em junho de 2025?",
+      "options": ["Michael Carrick", "Scott Parker", "Tom Cleverley", "Wayne Rooney"],
+      "answer": 2,
+      "fact": "Tom Cleverley foi nomeado treinador principal do Argyle a 13 de junho de 2025, depois de ter saído do Watford."
+    },
+    {
+      "theme": "Palmarés",
+      "level": 3,
+      "q": "Quantos títulos da terceira divisão ganhou o Plymouth, um recorde nesse escalão?",
+      "options": ["3", "4", "6", "5"],
+      "answer": 3,
+      "fact": "O Argyle ganhou cinco títulos da terceira divisão: 1929-30, 1951-52, 1958-59, 2003-04 e 2022-23."
+    },
+    {
+      "theme": "Era moderna",
+      "level": 3,
+      "q": "Que avançado do Plymouth marcou o penálti da vitória contra o Liverpool na Taça de Inglaterra em fevereiro de 2025?",
+      "options": ["Ryan Hardie", "Mustapha Bundu", "Morgan Whittaker", "Joe Edwards"],
+      "answer": 0,
+      "fact": "Ryan Hardie marcou de penálti e deu ao Argyle uma famosa vitória por 1-0 sobre o Liverpool em Home Park a 9 de fevereiro de 2025."
+    },
+    {
+      "theme": "Recordes e origens",
+      "level": 3,
+      "q": "Que avançado marcou um recorde do clube de 33 golos na liga na época 1926-27 da Third Division South?",
+      "options": ["Tommy Tynan", "Jack Cock", "Sammy Black", "Wilf Carter"],
+      "answer": 1,
+      "fact": "Jack Cock marcou 33 golos na liga em 1926-27, o máximo de um jogador do Plymouth numa só época."
+    },
+    {
+      "theme": "Estádio e adeptos",
+      "level": 3,
+      "q": "O que aconteceu ao terreno original de Home Park durante a Segunda Guerra Mundial?",
+      "options": ["Tornou-se uma pista de galgos", "Ficou inundado", "Foi destruído pelos bombardeamentos alemães", "Foi vendido à câmara municipal"],
+      "answer": 2,
+      "fact": "O Home Park original foi destruído pelos bombardeiros alemães durante o Blitz sobre Plymouth, e o recinto foi reconstruído depois da guerra."
+    },
+    {
+      "theme": "Glória nas taças",
+      "level": 3,
+      "q": "Que clube da Premier League venceu o Plymouth por 1-0 fora na terceira ronda da Taça de Inglaterra em janeiro de 2025?",
+      "options": ["Crystal Palace", "Fulham", "Everton", "Brentford"],
+      "answer": 3,
+      "fact": "O Argyle venceu o Brentford por 1-0 no Gtech Community Stadium na terceira ronda antes de eliminar o Liverpool em Home Park."
+    },
+    {
+      "theme": "Recordes e origens",
+      "level": 3,
+      "q": "Que extremo escocês que jogou no Plymouth de 1924 a 1938 é o melhor marcador de sempre do clube?",
+      "options": ["Sammy Black", "Jack Leslie", "Tommy Tynan", "Wilf Carter"],
+      "answer": 0,
+      "fact": "Sammy Black marcou mais golos do que qualquer outro jogador do Plymouth, ao longo de 14 épocas em Home Park entre 1924 e 1938."
+    },
+    {
+      "theme": "Recordes e origens",
+      "level": 3,
+      "q": "Que guarda-redes do Plymouth passou 1 103 minutos sem sofrer golos em 1978-79, um recorde da Football League na altura?",
+      "options": ["Shaka Hislop", "Steve Death", "Michael Cooper", "Luke McCormick"],
+      "answer": 1,
+      "fact": "Steve Death bateu um recorde da Football League em 1978-79 ao manter a baliza inviolável durante 1 103 minutos."
+    },
+    {
+      "theme": "Glória nas taças",
+      "level": 3,
+      "q": "O Plymouth esteve em vantagem por 1-0 fora antes de perder por 3-1 com que clube na quinta ronda da Taça de Inglaterra em março de 2025?",
+      "options": ["Liverpool", "Newcastle United", "Manchester City", "Manchester United"],
+      "answer": 2,
+      "fact": "O Argyle adiantou-se de forma surpreendente no Etihad Stadium em março de 2025 antes de perder por 3-1 com o Manchester City na quinta ronda da Taça de Inglaterra."
+    },
+    {
+      "theme": "História do clube",
+      "level": 3,
+      "q": "Que empresário se tornou acionista maioritário do Plymouth Argyle em 2018?",
+      "options": ["James Brent", "Dan McCauley", "Paul Stapleton", "Simon Hallett"],
+      "answer": 3,
+      "fact": "Simon Hallett tornou-se acionista maioritário do Plymouth Argyle em 2018 e mais tarde foi também presidente do clube."
+    },
+    {
+      "theme": "História do clube",
+      "level": 3,
+      "q": "Em 1963, o Argyle disputou um jogo de aquecimento antes de uma corrida ciclística internacional em que país, visto por 100 000 adeptos?",
+      "options": ["Polónia", "França", "Espanha", "Itália"],
+      "answer": 0,
+      "fact": "Na primavera de 1963, o Argyle fez uma digressão pela Polónia como aquecimento para uma corrida ciclística internacional, e 100 000 espetadores viram-no jogar."
+    },
+    {
+      "theme": "Recordes e origens",
+      "level": 3,
+      "q": "Quantas épocas consecutivas terminou o Plymouth em segundo na Third Division South sem conseguir subir?",
+      "options": ["5", "6", "3", "4"],
+      "answer": 1,
+      "fact": "O Argyle terminou em segundo na Third Division South seis épocas seguidas, de 1921-22 a 1926-27, sem subir."
+    },
+    {
+      "theme": "Recordes e origens",
+      "level": 3,
+      "q": "Que clube venceu o Plymouth por 7-0 em Home Park a 3 de janeiro de 2004 para igualar o recorde de vitórias do clube?",
+      "options": ["Hartlepool United", "Exeter City", "Chesterfield", "Millwall"],
+      "answer": 2,
+      "fact": "O Argyle venceu o Chesterfield por 7-0 na Second Division a 3 de janeiro de 2004 e igualou o seu recorde de vitórias."
+    },
+    {
+      "theme": "História do clube",
+      "level": 3,
+      "q": "Quantas épocas passou o Plymouth na Championship entre 2004 e 2010?",
+      "options": ["3", "4", "8", "6"],
+      "answer": 3,
+      "fact": "O Argyle jogou seis épocas na Championship, de 2004-05 a 2009-10, antes de duas descidas consecutivas."
+    },
+    {
+      "theme": "Palmarés",
+      "level": 3,
+      "q": "Que clube ficou em segundo lugar atrás do Plymouth na League One em 2022-23?",
+      "options": ["Ipswich Town", "Sheffield Wednesday", "Barnsley", "Bolton Wanderers"],
+      "answer": 0,
+      "fact": "O Ipswich Town terminou em segundo na League One em 2022-23 com 98 pontos, cinco atrás do campeão Argyle."
+    },
+    {
+      "theme": "Recordes e origens",
+      "level": 3,
+      "q": "Quantas vitórias na liga somou o Plymouth na época do título da League One com 101 pontos?",
+      "options": ["29", "31", "28", "33"],
+      "answer": 1,
+      "fact": "O Argyle venceu 31 dos 46 jogos da League One em 2022-23, empatou 8 e perdeu 7."
+    },
+    {
+      "theme": "Lendas",
+      "level": 3,
+      "q": "Que guarda-redes foi o titular habitual do Argyle na época do título da League One de 2022-23?",
+      "options": ["Luke McCormick", "James Bittner", "Michael Cooper", "Romain Larrieu"],
+      "answer": 2,
+      "fact": "Michael Cooper, formado na academia do Argyle, esteve na baliza na conquista do título de 2022-23 antes de se juntar ao Sheffield United em 2024."
+    },
+    {
+      "theme": "Lendas",
+      "level": 3,
+      "q": "Que produto da academia do Argyle fez 491 jogos em duas passagens entre 1995 e 2015?",
+      "options": ["Kevin Hodges", "Joe Edwards", "Johnny Williams", "Paul Wotton"],
+      "answer": 3,
+      "fact": "Paul Wotton fez 491 jogos pelo Argyle em duas passagens entre 1995 e 2015."
+    },
+    {
+      "theme": "Era moderna",
+      "level": 3,
+      "q": "Que treinador foi nomeado em junho de 2019 e levou o Plymouth de volta à League One em 2019-20?",
+      "options": ["Ryan Lowe", "Derek Adams", "Steven Schumacher", "John Sheridan"],
+      "answer": 0,
+      "fact": "Ryan Lowe levou o Argyle a subir na sua primeira época, terminando em terceiro na League Two em 2019-20."
+    }
+  ]
+}

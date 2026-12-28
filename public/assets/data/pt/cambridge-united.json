@@ -1,0 +1,429 @@
+{
+ "id": "cambridge-united",
+ "questions": [
+  {
+   "theme": "Identidade do clube",
+   "level": 1,
+   "q": "Qual é a alcunha do Cambridge United?",
+   "options": ["The U's", "The Brewers", "The Ravens", "The Imps"],
+   "answer": 0,
+   "fact": "O Cambridge United é conhecido como os U's, abreviatura de United."
+  },
+  {
+   "theme": "Identidade do clube",
+   "level": 1,
+   "q": "Em que ano foi fundado o Cambridge United?",
+   "options": ["1879", "1892", "1904", "1912"],
+   "answer": 3,
+   "fact": "O clube foi fundado em 1912 como Abbey United, com o nome do bairro da Abadia de Cambridge."
+  },
+  {
+   "theme": "Identidade do clube",
+   "level": 1,
+   "q": "Qual era o nome original do Cambridge United?",
+   "options": ["Cambridge Rovers", "Abbey Wanderers", "Abbey United", "Cambridge Town"],
+   "answer": 2,
+   "fact": "O clube jogou como Abbey United até mudar o nome para Cambridge United em 1951."
+  },
+  {
+   "theme": "Identidade do clube",
+   "level": 1,
+   "q": "Qual é o estádio do Cambridge United?",
+   "options": ["Field Mill", "Abbey Stadium", "Priestfield Stadium", "Kingsmeadow"],
+   "answer": 1,
+   "fact": "O Cambridge United joga no Abbey Stadium, na Newmarket Road, desde 1932."
+  },
+  {
+   "theme": "Identidade do clube",
+   "level": 1,
+   "q": "Quais são as cores tradicionais do Cambridge United em casa?",
+   "options": ["Âmbar e preto", "Amarelo e preto", "Riscas vermelhas e brancas", "Grená e azul"],
+   "answer": 0,
+   "fact": "O Cambridge United usa tradicionalmente equipamentos em casa âmbar e pretos."
+  },
+  {
+   "theme": "Identidade do clube",
+   "level": 1,
+   "q": "Qual é o principal rival do Cambridge United no derby de Cambridgeshire?",
+   "options": ["Cambridge City", "Northampton Town", "Colchester United", "Peterborough United"],
+   "answer": 3,
+   "fact": "O Cambridge United e o Peterborough United disputam o derby de Cambridgeshire."
+  },
+  {
+   "theme": "História do clube",
+   "level": 1,
+   "q": "Em que ano mudou o Abbey United o nome para Cambridge United?",
+   "options": ["1949", "1970", "1951", "1912"],
+   "answer": 2,
+   "fact": "O clube passou a chamar-se Cambridge United em 1951, dois anos depois de se tornar profissional."
+  },
+  {
+   "theme": "História do clube",
+   "level": 1,
+   "q": "Em que ano se juntou o Cambridge United à Football League?",
+   "options": ["1978", "1970", "1958", "1962"],
+   "answer": 1,
+   "fact": "O Cambridge United juntou-se à Football League em 1970 depois de vencer a Southern League."
+  },
+  {
+   "theme": "Palmarés",
+   "level": 1,
+   "q": "Que troféu venceu o Cambridge United em Wembley em 2014?",
+   "options": ["FA Trophy", "FA Cup", "EFL Trophy", "FA Vase"],
+   "answer": 0,
+   "fact": "O Cambridge venceu a FA Trophy de 2013–14, batendo o Gosport Borough por 4–0 na final."
+  },
+  {
+   "theme": "Palmarés",
+   "level": 1,
+   "q": "Em que divisão venceu o Cambridge United em 1990–91?",
+   "options": ["Fourth Division", "Second Division", "Conference Premier", "Third Division"],
+   "answer": 3,
+   "fact": "O Cambridge venceu a Third Division de 1990–91 com John Beck e chegou à segunda divisão."
+  },
+  {
+   "theme": "História do clube",
+   "level": 1,
+   "q": "Quem orientou o Cambridge United na subida de regresso à Football League em 2014?",
+   "options": ["Ron Atkinson", "Mark Bonner", "Richard Money", "John Beck"],
+   "answer": 2,
+   "fact": "Richard Money era o treinador quando o Cambridge venceu a final do play-off da Conference Premier de 2014."
+  },
+  {
+   "theme": "Era moderna",
+   "level": 1,
+   "q": "Quem era o treinador do Cambridge United no final de 2026?",
+   "options": ["Grant McCann", "Neil Harris", "Gary Bowyer", "Karl Robinson"],
+   "answer": 1,
+   "fact": "Neil Harris regressou ao Cambridge United como treinador em 2025."
+  },
+  {
+   "theme": "Era moderna",
+   "level": 1,
+   "q": "Em que ano recomprou o Cambridge United o Abbey Stadium?",
+   "options": ["2022", "2002", "2014", "2019"],
+   "answer": 0,
+   "fact": "O Cambridge United recomprou o Abbey Stadium em setembro de 2022, vinte anos depois de o ter vendido."
+  },
+  {
+   "theme": "Glória nas taças",
+   "level": 1,
+   "q": "Qual clube da Premier League empatou 0–0 no Abbey Stadium na FA Cup de 2014–15?",
+   "options": ["Arsenal", "Liverpool", "Chelsea", "Manchester United"],
+   "answer": 3,
+   "fact": "O Cambridge empatou 0–0 com o Manchester United no Abbey na quarta ronda da FA Cup de 2014–15 e depois perdeu 3–0 no replay."
+  },
+  {
+   "theme": "Era moderna",
+   "level": 1,
+   "q": "Em que época venceu o Cambridge United a subida de regresso à League One?",
+   "options": ["2024–25", "2021–22", "2025–26", "2023–24"],
+   "answer": 2,
+   "fact": "O Cambridge United subiu da League Two em 2025–26, terminando em terceiro."
+  },
+  {
+   "theme": "História do clube",
+   "level": 2,
+   "q": "Em que ano se tornou profissional o Abbey United?",
+   "options": ["1958", "1949", "1912", "1932"],
+   "answer": 1,
+   "fact": "O clube tornou-se profissional em 1949 e adotou o nome Cambridge United em 1951."
+  },
+  {
+   "theme": "História do clube",
+   "level": 2,
+   "q": "Ron Atkinson treinou o Cambridge United de 1974 até que ano?",
+   "options": ["1978", "1980", "1984", "1970"],
+   "answer": 0,
+   "fact": "Ron Atkinson treinou o Cambridge United de 1974 a 1978, conquistando subidas consecutivas."
+  },
+  {
+   "theme": "História do clube",
+   "level": 2,
+   "q": "Em que ano chegou o Cambridge United à Second Division com Ron Atkinson?",
+   "options": ["1970", "1973", "1984", "1978"],
+   "answer": 3,
+   "fact": "O Cambridge conseguiu subidas consecutivas e chegou à Second Division em 1978, oito anos depois de entrar na Football League."
+  },
+  {
+   "theme": "Glória nas taças",
+   "level": 2,
+   "q": "Em que duas épocas chegou o Cambridge United aos quartos de final da FA Cup?",
+   "options": ["2001–02 e 2002–03", "2014–15 e 2016–17", "1989–90 e 1990–91", "1996–97 e 1997–98"],
+   "answer": 2,
+   "fact": "O Cambridge chegou aos quartos de final da FA Cup em 1989–90 e em 1990–91 com John Beck."
+  },
+  {
+   "theme": "Glória nas taças",
+   "level": 2,
+   "q": "Qual clube bateu o Cambridge United por 4–0 na quinta ronda da FA Cup de 1990–91?",
+   "options": ["Fleetwood Town", "Sheffield Wednesday", "Bristol City", "Coventry City"],
+   "answer": 1,
+   "fact": "O Cambridge venceu o Sheffield Wednesday por 4–0 no Abbey Stadium na quinta ronda da FA Cup de 1990–91."
+  },
+  {
+   "theme": "História do clube",
+   "level": 2,
+   "q": "Qual é a melhor classificação de sempre do Cambridge United na liga?",
+   "options": ["5.º na Second Division", "3.º na Second Division", "8.º na Second Division", "12.º na First Division"],
+   "answer": 0,
+   "fact": "O Cambridge terminou em 5.º na Second Division em 1991–92, chegando ao play-off de subida."
+  },
+  {
+   "theme": "Era moderna",
+   "level": 2,
+   "q": "Quantos golos na liga marcou Paul Mullin pelo Cambridge United em 2020–21?",
+   "options": ["24", "28", "36", "32"],
+   "answer": 3,
+   "fact": "Paul Mullin marcou 32 golos na liga em 2020–21, recorde do clube, e 34 em todas as competições."
+  },
+  {
+   "theme": "Era moderna",
+   "level": 2,
+   "q": "A que clube se juntou Paul Mullin depois de deixar o Cambridge United em 2021?",
+   "options": ["Tranmere Rovers", "Stockport County", "Wrexham", "Salford City"],
+   "answer": 2,
+   "fact": "Paul Mullin recusou um novo contrato com o Cambridge e juntou-se ao Wrexham em julho de 2021."
+  },
+  {
+   "theme": "Glória nas taças",
+   "level": 2,
+   "q": "Qual clube venceu o Cambridge United na final do Football League Trophy de 2001–02?",
+   "options": ["Brentford", "Blackpool", "Bristol City", "Port Vale"],
+   "answer": 1,
+   "fact": "O Blackpool venceu o Cambridge United por 4–1 na final do Football League Trophy de 2001–02 no Millennium Stadium."
+  },
+  {
+   "theme": "Glória nas taças",
+   "level": 2,
+   "q": "Qual foi o resultado da final do Football League Trophy de 2001–02?",
+   "options": ["1–4", "2–4", "1–2", "0–4"],
+   "answer": 0,
+   "fact": "O Cambridge perdeu 1–4 com o Blackpool em Cardiff na final do Football League Trophy de 2001–02."
+  },
+  {
+   "theme": "Era moderna",
+   "level": 2,
+   "q": "Qual clube bateu o Cambridge United na final do play-off da Conference Premier de 2014?",
+   "options": ["Halifax Town", "Grimsby Town", "Woking", "Gateshead"],
+   "answer": 3,
+   "fact": "O Cambridge venceu o Gateshead por 2–1 em Wembley na final do play-off da Conference Premier de 2014 e regressou à Football League."
+  },
+  {
+   "theme": "Glória nas taças",
+   "level": 2,
+   "q": "Qual clube bateu o Cambridge United por 4–0 na final da FA Trophy de 2014?",
+   "options": ["Grimsby Town", "Woking", "Gosport Borough", "Gateshead"],
+   "answer": 2,
+   "fact": "O Cambridge venceu o Gosport Borough por 4–0 em Wembley em março de 2014 e conquistou a FA Trophy pela primeira vez."
+  },
+  {
+   "theme": "Glória nas taças",
+   "level": 2,
+   "q": "Quem marcou dois golos na final da FA Trophy de 2014 pelo Cambridge United?",
+   "options": ["Ryan Bird", "Ryan Donaldson", "Luke Berry", "Liam Hughes"],
+   "answer": 1,
+   "fact": "Ryan Donaldson marcou dois golos na segunda parte da final da FA Trophy de 2014; Ryan Bird e Luke Berry também marcaram."
+  },
+  {
+   "theme": "Lendas",
+   "level": 2,
+   "q": "Dion Dublin jogou no Cambridge United de 1988 até que ano?",
+   "options": ["1992", "1986", "1994", "1996"],
+   "answer": 0,
+   "fact": "Dion Dublin juntou-se ao Cambridge United em agosto de 1988 e saiu para o Manchester United em 1992."
+  },
+  {
+   "theme": "Lendas",
+   "level": 2,
+   "q": "Em que ano foi Dion Dublin nomeado diretor do Cambridge United?",
+   "options": ["2015", "2018", "2024", "2021"],
+   "answer": 3,
+   "fact": "Dion Dublin, que marcou 73 golos pelos U's, foi nomeado para a direção do Cambridge United em julho de 2021."
+  },
+  {
+   "theme": "Lendas",
+   "level": 2,
+   "q": "Para que clube vendeu o Cambridge United Trevor Benjamin em 2000?",
+   "options": ["Nottingham Forest", "Aston Villa", "Leicester City", "Norwich City"],
+   "answer": 2,
+   "fact": "Trevor Benjamin, avançado do Cambridge de 1995 a 2000, juntou-se ao Leicester City em 2000."
+  },
+  {
+   "theme": "Lendas",
+   "level": 2,
+   "q": "Quem detém o recorde de jogos na liga pelo Cambridge United?",
+   "options": ["Trevor Benjamin", "Steve Spriggs", "Dion Dublin", "Paul Mullin"],
+   "answer": 1,
+   "fact": "Steve Spriggs fez 416 jogos na liga pelo Cambridge United entre 1975 e 1987."
+  },
+  {
+   "theme": "Estádio e adeptos",
+   "level": 2,
+   "q": "Em que ano se mudou o Cambridge United para o Abbey Stadium?",
+   "options": ["1932", "1912", "1923", "1951"],
+   "answer": 0,
+   "fact": "O Cambridge joga no Abbey Stadium desde 1932."
+  },
+  {
+   "theme": "Estádio e adeptos",
+   "level": 2,
+   "q": "Em que estrada fica o Abbey Stadium?",
+   "options": ["Milton Road", "Histon Road", "Chesterton Road", "Newmarket Road"],
+   "answer": 3,
+   "fact": "O Abbey Stadium fica na Newmarket Road, a cerca de duas milhas a leste do centro de Cambridge."
+  },
+  {
+   "theme": "Lendas",
+   "level": 2,
+   "q": "Qual avançado do Cambridge United marcou cinco golos num jogo contra o Exeter City em abril de 1994?",
+   "options": ["Trevor Benjamin", "John Taylor", "Steve Butler", "Dion Dublin"],
+   "answer": 2,
+   "fact": "Steve Butler marcou cinco golos num só jogo contra o Exeter City em abril de 1994, recorde do clube."
+  },
+  {
+   "theme": "Palmarés",
+   "level": 3,
+   "q": "Em que duas épocas terminou o Cambridge United como vice-campeão da League Two?",
+   "options": ["1990–91 e 1998–99", "1998–99 e 2020–21", "1996–97 e 2014–15", "2001–02 e 2007–08"],
+   "answer": 1,
+   "fact": "O Cambridge terminou em segundo na League Two em 1998–99 e novamente em 2020–21."
+  },
+  {
+   "theme": "Recordes e origens",
+   "level": 3,
+   "q": "Qual clube bateu o Cambridge United por 7–0 na League Two em abril de 2016?",
+   "options": ["Morecambe", "Weymouth", "Forest Green Rovers", "Luton Town"],
+   "answer": 0,
+   "fact": "O Cambridge venceu o Morecambe por 7–0 a 19 de abril de 2016, igualando o recorde de vitória na liga."
+  },
+  {
+   "theme": "Recordes e origens",
+   "level": 3,
+   "q": "Quantos golos na liga marcou o Cambridge United na época de 1976–77, recorde do clube?",
+   "options": ["72", "92", "101", "87"],
+   "answer": 3,
+   "fact": "O Cambridge marcou 87 golos na liga em 1976–77, quando venceu o título da Fourth Division."
+  },
+  {
+   "theme": "Recordes e origens",
+   "level": 3,
+   "q": "Quantos pontos na liga somou o Cambridge United em 1990–91, recorde do clube?",
+   "options": ["92", "96", "86", "78"],
+   "answer": 2,
+   "fact": "O Cambridge estabeleceu um recorde do clube de 86 pontos na liga em 1990–91, repetido em 2007–08 e 2008–09 na Conference."
+  },
+  {
+   "theme": "Recordes e origens",
+   "level": 3,
+   "q": "Qual clube bateu o Cambridge United por 0–7 na League Two em novembro de 2017?",
+   "options": ["Colchester United", "Luton Town", "Sunderland", "Peterborough United"],
+   "answer": 1,
+   "fact": "A pior derrota do Cambridge na liga foi por 0–7 no Luton Town em novembro de 2017."
+  },
+  {
+   "theme": "Recordes e origens",
+   "level": 3,
+   "q": "Quem se tornou o jogador mais jovem de sempre do Cambridge United em 2017, com 16 anos?",
+   "options": ["Ben Worman", "Dion Dublin", "Steve Spriggs", "Paul Mullin"],
+   "answer": 0,
+   "fact": "Ben Worman jogou contra o Peterborough United a 7 de novembro de 2017, com 16 anos."
+  },
+  {
+   "theme": "Glória nas taças",
+   "level": 3,
+   "q": "Até que ronda chegou o Cambridge United na FA Cup de 2014–15?",
+   "options": ["Terceira ronda", "Quinta ronda", "Quartos de final", "Quarta ronda"],
+   "answer": 3,
+   "fact": "O Cambridge chegou à quarta ronda em 2014–15, empatando 0–0 com o Manchester United em casa."
+  },
+  {
+   "theme": "Glória nas taças",
+   "level": 3,
+   "q": "Qual é a melhor prestação do Cambridge United na Taça da Liga?",
+   "options": ["Quarta ronda em 2001–02", "Terceira ronda em 2014–15", "Quartos de final em 1992–93", "Meias-finais em 1990–91"],
+   "answer": 2,
+   "fact": "O Cambridge chegou aos quartos de final da Taça da Liga em 1992–93."
+  },
+  {
+   "theme": "História do clube",
+   "level": 3,
+   "q": "Em que ano desceu o Cambridge United da Football League para a Conference?",
+   "options": ["2014", "2005", "2002", "2009"],
+   "answer": 1,
+   "fact": "O Cambridge perdeu o estatuto na Football League em 2005 e passou nove anos na Conference."
+  },
+  {
+   "theme": "Era moderna",
+   "level": 3,
+   "q": "Quem orientou o Cambridge United na subida em 2020–21?",
+   "options": ["Mark Bonner", "Neil Harris", "Richard Money", "Shaun Derry"],
+   "answer": 0,
+   "fact": "Mark Bonner levou o Cambridge à subida como vice-campeão da League Two em 2020–21."
+  },
+  {
+   "theme": "Era moderna",
+   "level": 3,
+   "q": "Em que lugar terminou o Cambridge United a League Two em 2024–25 antes de descer?",
+   "options": ["21.º", "22.º", "24.º", "23.º"],
+   "answer": 3,
+   "fact": "O Cambridge terminou em 23.º na League Two em 2024–25 e desceu."
+  },
+  {
+   "theme": "Era moderna",
+   "level": 3,
+   "q": "Quem era o presidente do Cambridge United em 2026?",
+   "options": ["Robin Stanton-Gleaves", "Wouter Gudde", "Paul Barry", "Terry Bramall"],
+   "answer": 2,
+   "fact": "Paul Barry detinha pouco mais de 75% do Cambridge United, com Mark Green com o restante."
+  },
+  {
+   "theme": "História do clube",
+   "level": 3,
+   "q": "Qual clube bateu o Cambridge United por 2–0 na final do play-off da Conference Premier de 2009?",
+   "options": ["Exeter City", "Torquay United", "Stevenage Borough", "Aldershot Town"],
+   "answer": 1,
+   "fact": "O Torquay United venceu o Cambridge por 2–0 em Wembley na final do play-off da Conference Premier de 2009."
+  },
+  {
+   "theme": "História do clube",
+   "level": 3,
+   "q": "Qual liga venceu o Cambridge United em 1968–69 e 1969–70?",
+   "options": ["Southern League", "Eastern Counties League", "Isthmian League", "Conference"],
+   "answer": 0,
+   "fact": "O Cambridge venceu títulos consecutivos da Southern League em 1968–69 e 1969–70 antes de entrar na Football League."
+  },
+  {
+   "theme": "Glória nas taças",
+   "level": 3,
+   "q": "Qual clube bateu o Cambridge United por 1–0 na primeira final do play-off da Football League em Wembley, em 1990?",
+   "options": ["Maidstone United", "Stockport County", "Burnley", "Chesterfield"],
+   "answer": 3,
+   "fact": "Dion Dublin marcou o único golo na vitória do Cambridge por 1–0 sobre o Chesterfield em Wembley a 26 de maio de 1990."
+  },
+  {
+   "theme": "Estádio e adeptos",
+   "level": 3,
+   "q": "Qual pub na Newmarket Road servia de escritórios e balneário dos visitantes ao Cambridge nos anos 1920?",
+   "options": ["The Railway Bell", "The Plough", "The Dog & Pheasant", "The Abbey Arms"],
+   "answer": 2,
+   "fact": "No campo das «Celery Trenches», o Cambridge usava o pub Dog & Pheasant como escritórios e balneário dos visitantes."
+  },
+  {
+   "theme": "Lendas",
+   "level": 3,
+   "q": "Qual antigo treinador do Cambridge United venceu mais tarde a FA Cup como treinador do Manchester United?",
+   "options": ["Chris Turner", "Ron Atkinson", "John Beck", "Bill Leivers"],
+   "answer": 1,
+   "fact": "Ron Atkinson treinou o Cambridge United de 1974 a 1978 e depois venceu duas vezes a FA Cup com o Manchester United."
+  },
+  {
+   "theme": "Lendas",
+   "level": 3,
+   "q": "Quantos golos marcou Dion Dublin pelo Cambridge United em todas as competições?",
+   "options": ["73", "52", "45", "90"],
+   "answer": 0,
+   "fact": "Dion Dublin marcou 73 golos em todas as competições pelo Cambridge United entre 1988 e 1992."
+  }
+ ]
+}

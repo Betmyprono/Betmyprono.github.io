@@ -1,0 +1,429 @@
+{
+  "id": "derby-county",
+  "questions": [
+    {
+      "theme": "Identidade do clube",
+      "level": 1,
+      "q": "Qual é a alcunha do Derby County?",
+      "options": ["The Owls", "The Magpies", "The Rams", "The Foxes"],
+      "answer": 2,
+      "fact": "O Derby County é conhecido como os Rams (carneiros), alcunha que vem do Derby Ram, o símbolo tradicional da cidade. O emblema do clube também tem um carneiro."
+    },
+    {
+      "theme": "Identidade do clube",
+      "level": 1,
+      "q": "Quais são as cores tradicionais do Derby County em casa?",
+      "options": ["Vermelho e branco às riscas", "Camisolas brancas e calções pretos", "Grená e azul", "Camisolas amarelas e calções verdes"],
+      "answer": 1,
+      "fact": "O equipamento clássico do Derby County em casa é camisola branca, calções pretos e meias brancas, combinação usada durante grande parte da sua história."
+    },
+    {
+      "theme": "Estádio e adeptos",
+      "level": 1,
+      "q": "Qual é o estádio do Derby County em casa desde 1997?",
+      "options": ["Pride Park Stadium", "The Baseball Ground", "Meadow Lane", "Filbert Street"],
+      "answer": 0,
+      "fact": "O Pride Park Stadium abriu em 1997, substituindo o Baseball Ground, que era a casa do Derby desde 1895."
+    },
+    {
+      "theme": "Estádio e adeptos",
+      "level": 1,
+      "q": "Que estádio deixou o Derby County em 1997?",
+      "options": ["Vicarage Road", "The Hawthorns", "Burnden Park", "The Baseball Ground"],
+      "answer": 3,
+      "fact": "O Baseball Ground foi a casa do Derby County de 1895 a 1997, quando o clube se mudou para o novo Pride Park Stadium."
+    },
+    {
+      "theme": "Recordes e origens",
+      "level": 1,
+      "q": "Em que ano foi fundado o Derby County?",
+      "options": ["1874", "1884", "1888", "1895"],
+      "answer": 1,
+      "fact": "O Derby County foi fundado em 1884 e tornou-se membro fundador da Football League em 1888."
+    },
+    {
+      "theme": "Rivalidades",
+      "level": 1,
+      "q": "Qual é o principal rival do Derby County nas East Midlands?",
+      "options": ["Nottingham Forest", "Leicester City", "Mansfield Town", "Chesterfield"],
+      "answer": 0,
+      "fact": "O Derby County e o Nottingham Forest disputam o derby das East Midlands, uma das rivalidades mais intensas do futebol inglês."
+    },
+    {
+      "theme": "Cultura e adeptos",
+      "level": 1,
+      "q": "Que canção tradicional está muito associada aos adeptos do Derby County?",
+      "options": ["Keep Right On", "On the Ball, City", "The Derby Ram", "Delilah"],
+      "answer": 2,
+      "fact": "«The Derby Ram» é uma canção popular tradicional sobre um carneiro gigante, adotada há muito tempo pelos adeptos do Derby County como hino do clube."
+    },
+    {
+      "theme": "Identidade do clube",
+      "level": 1,
+      "q": "Que animal aparece no emblema do Derby County e dá a alcunha ao clube?",
+      "options": ["Um leão", "Um canário", "Um pintarroxo", "Um carneiro"],
+      "answer": 3,
+      "fact": "O emblema do Derby County tem um carneiro, símbolo da cidade e origem da alcunha do clube, os Rams."
+    },
+    {
+      "theme": "Lendas",
+      "level": 2,
+      "q": "Quem é o melhor marcador de sempre do Derby County, com 332 golos?",
+      "options": ["Kevin Hector", "Jack Stamps", "Steve Bloomer", "Peter Doherty"],
+      "answer": 2,
+      "fact": "Steve Bloomer marcou 332 golos em 525 jogos em duas passagens pelo Derby County entre 1892 e 1913, um recorde do clube que ainda se mantém."
+    },
+    {
+      "theme": "Recordes e origens",
+      "level": 2,
+      "q": "Quem detém o recorde de jogos pelo Derby County em todas as competições, com 589?",
+      "options": ["Kevin Hector", "Roy McFarland", "Steve Bloomer", "Ron Webster"],
+      "answer": 0,
+      "fact": "Kevin Hector fez 589 jogos pelo Derby County em duas passagens entre 1966 e 1981, mais do que qualquer outro jogador na história do clube."
+    },
+    {
+      "theme": "Palmarés",
+      "level": 2,
+      "q": "Quantos títulos de liga venceu o Derby County?",
+      "options": ["4", "3", "1", "2"],
+      "answer": 3,
+      "fact": "O Derby County venceu o campeonato inglês duas vezes: em 1971-72 com Brian Clough e em 1974-75 com Dave Mackay."
+    },
+    {
+      "theme": "Glória nas taças",
+      "level": 2,
+      "q": "Em que ano venceu o Derby County a FA Cup pela única vez?",
+      "options": ["1937", "1946", "1953", "1967"],
+      "answer": 1,
+      "fact": "O Derby County venceu o Charlton Athletic por 4-1 após prolongamento na final da FA Cup de 1946 em Wembley, com Jack Stamps a marcar duas vezes."
+    },
+    {
+      "theme": "Recordes e origens",
+      "level": 2,
+      "q": "Em que ano foi o Derby County membro fundador da Football League?",
+      "options": ["1884", "1892", "1888", "1901"],
+      "answer": 2,
+      "fact": "O Derby County foi um dos doze membros fundadores da Football League quando a prova começou em 1888."
+    },
+    {
+      "theme": "Lendas",
+      "level": 2,
+      "q": "Que treinador levou o Derby County ao título da First Division em 1971-72?",
+      "options": ["Brian Clough", "Dave Mackay", "Arthur Cox", "Jim Smith"],
+      "answer": 0,
+      "fact": "Brian Clough, com Peter Taylor como adjunto, treinou o Derby County de 1967 a 1973 e venceu a First Division em 1971-72 depois do título da Second Division em 1968-69."
+    },
+    {
+      "theme": "Lendas",
+      "level": 2,
+      "q": "Que treinador levou o Derby County ao título da liga de 1974-75?",
+      "options": ["Brian Clough", "Tommy Docherty", "Billy Davies", "Dave Mackay"],
+      "answer": 3,
+      "fact": "Dave Mackay sucedeu a Brian Clough em 1973 e levou o Derby County ao campeonato da First Division em 1974-75."
+    },
+    {
+      "theme": "Era moderna",
+      "level": 2,
+      "q": "Que clube venceu o Derby County por 1-0 na final do play-off da Championship de 2007 para chegar à Premier League?",
+      "options": ["Leeds United", "West Bromwich Albion", "Wolverhampton Wanderers", "Aston Villa"],
+      "answer": 1,
+      "fact": "Stephen Pearson marcou o único golo em Wembley na vitória do Derby County de Billy Davies por 1-0 sobre o West Bromwich Albion na final do play-off da Championship de 2007."
+    },
+    {
+      "theme": "Glória nas taças",
+      "level": 3,
+      "q": "Quem marcou duas vezes pelo Derby County na final da FA Cup de 1946 contra o Charlton Athletic?",
+      "options": ["Peter Doherty", "Jack Stamps", "Reg Harrison", "Kevin Hector"],
+      "answer": 1,
+      "fact": "O Derby venceu por 4-1 após prolongamento em Wembley. Jack Stamps marcou duas vezes, Peter Doherty uma e Herbert Turner fez um autogolo; Turner marcou ainda um penálti para o Charlton, tornando-se o primeiro jogador a marcar pelas duas equipas numa final da FA Cup."
+    },
+    {
+      "theme": "Glória nas taças",
+      "level": 3,
+      "q": "Que clube venceu o Derby County por 6-0 na final da FA Cup de 1903, uma margem recorde da competição?",
+      "options": ["Sheffield United", "Aston Villa", "Newcastle United", "Bury"],
+      "answer": 3,
+      "fact": "O Bury venceu o Derby County por 6-0 em Crystal Palace em 1903, ainda a maior margem de vitória numa final da FA Cup. O Derby foi também finalista em 1898 e 1899."
+    },
+    {
+      "theme": "Noites europeias",
+      "level": 3,
+      "q": "Que clube italiano eliminou o Derby County nas meias-finais da Taça dos Campeões Europeus de 1972-73?",
+      "options": ["Juventus", "AC Milan", "Inter Milan", "Roma"],
+      "answer": 0,
+      "fact": "A Juventus venceu o Derby County por 3-1 em Turim e empatou 0-0 no Baseball Ground para ganhar a meia-final por 3-1 no total. Kevin Hector marcou o golo do Derby em Itália."
+    },
+    {
+      "theme": "Era moderna",
+      "level": 3,
+      "q": "Quantos pontos somou o Derby County na Premier League de 2007-08?",
+      "options": ["19", "15", "11", "23"],
+      "answer": 2,
+      "fact": "O Derby County venceu apenas uma vez em 38 jogos de liga em 2007-08, empatou oito e perdeu 29, terminando com 11 pontos, recorde negativo na era da Premier League."
+    },
+    {
+      "theme": "Era moderna",
+      "level": 3,
+      "q": "Que clube venceu o Derby County na final do play-off da Championship de 2014 em Wembley?",
+      "options": ["Hull City", "Queens Park Rangers", "Aston Villa", "West Ham United"],
+      "answer": 1,
+      "fact": "Bobby Zamora marcou aos 90 minutos para dar ao Queens Park Rangers uma vitória por 1-0 sobre o Derby County na final do play-off da Championship de 2014."
+    },
+    {
+      "theme": "Era moderna",
+      "level": 3,
+      "q": "Quem era o treinador do Derby County quando perdeu a final do play-off da Championship de 2019 com o Aston Villa?",
+      "options": ["Phillip Cocu", "Gary Rowett", "Steve McClaren", "Frank Lampard"],
+      "answer": 3,
+      "fact": "Frank Lampard levou o Derby County à final do play-off de 2019 na sua primeira época no cargo. O Derby venceu o Leeds United por 4-3 no total na meia-final antes de perder por 2-1 com o Aston Villa em Wembley."
+    },
+    {
+      "theme": "Era moderna",
+      "level": 3,
+      "q": "Quantos pontos ganhou o Derby County na época de subida da League One de 2023-24?",
+      "options": ["92", "85", "96", "101"],
+      "answer": 0,
+      "fact": "O Derby County de Paul Warne terminou em segundo lugar, atrás do Portsmouth, com um recorde do clube de 92 pontos, garantindo a subida direta com uma vitória por 2-0 sobre o Carlisle United em Pride Park em abril de 2024."
+    },
+    {
+      "theme": "Era moderna",
+      "level": 3,
+      "q": "Em que lugar terminou o Derby County na Championship de 2025-26?",
+      "options": ["6.º", "10.º", "8.º", "14.º"],
+      "answer": 2,
+      "fact": "O Derby County terminou em oitavo lugar na Championship de 2025-26 com 69 pontos sob o comando do treinador John Eustace, mesmo fora dos lugares de play-off."
+    },
+    {
+      "theme": "Identidade do clube",
+      "level": 1,
+      "q": "Em que cidade está sediado o Derby County?",
+      "options": ["Nottingham", "Leicester", "Derby", "Sheffield"],
+      "answer": 2,
+      "fact": "O Derby County joga na cidade de Derby, nas East Midlands."
+    },
+    {
+      "theme": "Estádio e adeptos",
+      "level": 1,
+      "q": "Para quantos adeptos tem capacidade o Pride Park Stadium?",
+      "options": ["23 000", "33 000", "43 000", "53 000"],
+      "answer": 1,
+      "fact": "O Pride Park Stadium abriu em 1997 e tem capacidade para cerca de 33 000 espectadores."
+    },
+    {
+      "theme": "Glória nas taças",
+      "level": 1,
+      "q": "Quantas FA Cups venceu o Derby County?",
+      "options": ["Uma", "Duas", "Três", "Quatro"],
+      "answer": 0,
+      "fact": "O Derby venceu a FA Cup uma vez, em 1946, quando bateu o Charlton Athletic por 4-1 em Wembley."
+    },
+    {
+      "theme": "Glória nas taças",
+      "level": 1,
+      "q": "Que taça venceu o Derby County em 1946?",
+      "options": ["Taça da Liga", "FA Cup", "Football League Trophy", "FA Charity Shield"],
+      "answer": 1,
+      "fact": "O Derby venceu o Charlton Athletic por 4-1 na final da FA Cup de 1946 em Wembley."
+    },
+    {
+      "theme": "Era moderna",
+      "level": 1,
+      "q": "Que antigo capitão do Manchester United e de Inglaterra jogou no Derby County de 2020 a 2022?",
+      "options": ["Michael Carrick", "Wayne Rooney", "Gary Neville", "Rio Ferdinand"],
+      "answer": 1,
+      "fact": "Wayne Rooney chegou ao Derby County em 2020 e tornou-se treinador em novembro de 2020 antes de sair em junho de 2022."
+    },
+    {
+      "theme": "Era moderna",
+      "level": 1,
+      "q": "Em que liga jogou o Derby County na época 2024-25?",
+      "options": ["Championship", "League One", "League Two", "Premier League"],
+      "answer": 0,
+      "fact": "O Derby County subiu da League One em 2024 e jogou na Championship em 2024-25."
+    },
+    {
+      "theme": "Era moderna",
+      "level": 1,
+      "q": "Que treinador levou o Derby County a subir da League One em 2024?",
+      "options": ["Liam Rosenior", "Wayne Rooney", "Paul Warne", "Frank Lampard"],
+      "answer": 2,
+      "fact": "Paul Warne treinou o Derby County de 2022 a 2025 e levou-o de volta à Championship em 2024."
+    },
+    {
+      "theme": "Palmarés",
+      "level": 2,
+      "q": "Em que ano venceu o Derby County o seu primeiro título de liga?",
+      "options": ["1969", "1972", "1975", "1979"],
+      "answer": 1,
+      "fact": "O Derby venceu a First Division em 1971-72 com Brian Clough. Voltou a ganhar em 1974-75."
+    },
+    {
+      "theme": "Glória nas taças",
+      "level": 2,
+      "q": "A quantas finais da FA Cup chegou o Derby County?",
+      "options": ["Duas", "Três", "Quatro", "Cinco"],
+      "answer": 2,
+      "fact": "O Derby chegou à final da FA Cup em 1898, 1899, 1903 e 1946. Só venceu em 1946."
+    },
+    {
+      "theme": "Lendas",
+      "level": 2,
+      "q": "Quem treinou o Derby County no título da Second Division de 1968-69?",
+      "options": ["Dave Mackay", "Brian Clough", "Harry Storer", "Tim Ward"],
+      "answer": 1,
+      "fact": "Brian Clough treinou o Derby de 1967 a 1973. Venceu a Second Division em 1968-69 e a First Division em 1971-72."
+    },
+    {
+      "theme": "Era moderna",
+      "level": 2,
+      "q": "Que treinador levou o Derby County à vitória na final do play-off da Championship de 2007?",
+      "options": ["Paul Jewell", "Billy Davies", "Jim Smith", "Steve McClaren"],
+      "answer": 1,
+      "fact": "Billy Davies orientou o Derby na vitória por 1-0 sobre o West Bromwich Albion em Wembley em maio de 2007."
+    },
+    {
+      "theme": "Era moderna",
+      "level": 2,
+      "q": "Quem marcou o golo da vitória do Derby County na final do play-off da Championship de 2007?",
+      "options": ["Steve Howard", "Giles Barnes", "Stephen Pearson", "Paul Peschisolido"],
+      "answer": 2,
+      "fact": "Stephen Pearson marcou aos 61 minutos na vitória do Derby por 1-0 sobre o West Bromwich Albion em Wembley."
+    },
+    {
+      "theme": "Lendas",
+      "level": 2,
+      "q": "Que defesa foi capitão do Derby County nos títulos de liga de 1972 e 1975?",
+      "options": ["Colin Todd", "Roy McFarland", "Dave Mackay", "Alan Hinton"],
+      "answer": 1,
+      "fact": "Roy McFarland foi capitão do Derby County no título da First Division de 1971-72 e de 1974-75."
+    },
+    {
+      "theme": "Era moderna",
+      "level": 2,
+      "q": "Que treinador levou o Derby County a subir à Premier League em 1996?",
+      "options": ["Arthur Cox", "Jim Smith", "Billy Davies", "Paul Jewell"],
+      "answer": 1,
+      "fact": "Jim Smith treinou o Derby de 1995 a 2001. A sua equipa terminou em segundo lugar da Division One em 1995-96 e chegou à Premier League."
+    },
+    {
+      "theme": "Era moderna",
+      "level": 2,
+      "q": "Que antigo selecionador de Inglaterra estava no comando do Derby County na final do play-off da Championship de 2014?",
+      "options": ["Frank Lampard", "Steve McClaren", "Nigel Clough", "Paul Clement"],
+      "answer": 1,
+      "fact": "Steve McClaren treinou o Derby de 2013 a 2015 e levou-o à final do play-off de 2014, perdida com o QPR."
+    },
+    {
+      "theme": "Era moderna",
+      "level": 2,
+      "q": "Quem comprou o Derby County à administração em 2022?",
+      "options": ["Mel Morris", "David Clowes", "Mike Ashley", "Peter Gadsby"],
+      "answer": 1,
+      "fact": "O empresário local David Clowes concluiu a compra do Derby County em julho de 2022, depois de o clube ter estado em administração."
+    },
+    {
+      "theme": "Estádio e adeptos",
+      "level": 2,
+      "q": "Em que ano se mudou o Derby County para o Baseball Ground?",
+      "options": ["1884", "1895", "1905", "1921"],
+      "answer": 1,
+      "fact": "O Derby County mudou-se para o Baseball Ground em 1895 e jogou lá até 1997."
+    },
+    {
+      "theme": "Lendas",
+      "level": 2,
+      "q": "Quantas internacionalizações somou Steve Bloomer por Inglaterra?",
+      "options": ["18", "23", "28", "33"],
+      "answer": 1,
+      "fact": "Steve Bloomer somou 23 internacionalizações por Inglaterra e marcou 28 golos. É o melhor marcador de sempre do Derby County, com 332 golos."
+    },
+    {
+      "theme": "Lendas",
+      "level": 2,
+      "q": "Que antigo capitão do Tottenham Hotspur chegou ao Derby County como jogador em 1968?",
+      "options": ["Danny Blanchflower", "Dave Mackay", "Jimmy Greaves", "Ron Henry"],
+      "answer": 1,
+      "fact": "Dave Mackay chegou ao Derby County vindo do Tottenham Hotspur em 1968. Mais tarde treinou o clube e levou-o ao título da liga de 1974-75."
+    },
+    {
+      "theme": "Glória nas taças",
+      "level": 3,
+      "q": "Que clube venceu o Derby County por 3-1 na final da FA Cup de 1898?",
+      "options": ["Sheffield United", "Nottingham Forest", "Bury", "Blackburn Rovers"],
+      "answer": 1,
+      "fact": "O Nottingham Forest venceu o Derby County por 3-1 em Crystal Palace na final da FA Cup de 1898. Steve Bloomer marcou o golo do Derby."
+    },
+    {
+      "theme": "Glória nas taças",
+      "level": 3,
+      "q": "Que clube venceu o Derby County por 4-1 na final da FA Cup de 1899?",
+      "options": ["Nottingham Forest", "Bury", "Sheffield United", "Aston Villa"],
+      "answer": 2,
+      "fact": "O Sheffield United deu a volta e venceu o Derby por 4-1 na final da FA Cup de 1899 em Crystal Palace."
+    },
+    {
+      "theme": "Era moderna",
+      "level": 3,
+      "q": "Que clube venceu o Derby County na única vitória deste na Premier League de 2007-08?",
+      "options": ["Sunderland", "Middlesbrough", "Newcastle United", "Wigan Athletic"],
+      "answer": 2,
+      "fact": "O Derby venceu o Newcastle United por 1-0 em Pride Park em setembro de 2007. Terminou a época com um recorde negativo de 11 pontos."
+    },
+    {
+      "theme": "Era moderna",
+      "level": 3,
+      "q": "Quantos pontos foram deduzidos ao Derby County na Championship de 2021-22?",
+      "options": ["9", "12", "15", "21"],
+      "answer": 3,
+      "fact": "O Derby foi penalizado com 12 pontos por entrar em administração e mais 9, num total de 21, e desceu à League One."
+    },
+    {
+      "theme": "Era moderna",
+      "level": 3,
+      "q": "Quem era o treinador do Derby County quando desceu da Premier League em 2008?",
+      "options": ["Billy Davies", "Paul Jewell", "Nigel Clough", "Steve McClaren"],
+      "answer": 1,
+      "fact": "Paul Jewell assumiu em novembro de 2007 e não conseguiu evitar a despromoção no fim da época 2007-08."
+    },
+    {
+      "theme": "Lendas",
+      "level": 3,
+      "q": "A que clube vendeu o Derby County Steve Bloomer em 1906?",
+      "options": ["Sunderland", "Middlesbrough", "Liverpool", "Notts County"],
+      "answer": 1,
+      "fact": "O Derby vendeu Steve Bloomer ao Middlesbrough em 1906. Ele regressou ao Baseball Ground em 1910."
+    },
+    {
+      "theme": "Lendas",
+      "level": 3,
+      "q": "Quantos golos marcou Steve Bloomer por Inglaterra em 23 internacionalizações?",
+      "options": ["18", "23", "28", "32"],
+      "answer": 2,
+      "fact": "Steve Bloomer marcou 28 golos em 23 jogos por Inglaterra, um recorde nacional na época."
+    },
+    {
+      "theme": "Era moderna",
+      "level": 3,
+      "q": "A que clube vendeu o Derby County Paulo Wanchope em 1999?",
+      "options": ["Manchester City", "West Ham United", "Leeds United", "Bolton Wanderers"],
+      "answer": 1,
+      "fact": "Paulo Wanchope saiu do Derby County para o West Ham United em 1999."
+    },
+    {
+      "theme": "Rivalidades",
+      "level": 3,
+      "q": "Como se chama o troféu disputado entre o Derby County e o Nottingham Forest desde 2007?",
+      "options": ["East Midlands Cup", "Brian Clough Trophy", "Derby Ram Trophy", "Clough-Mackay Trophy"],
+      "answer": 1,
+      "fact": "O Brian Clough Trophy é atribuído nos jogos entre o Derby County e o Nottingham Forest desde a época 2007-08."
+    },
+    {
+      "theme": "Era moderna",
+      "level": 3,
+      "q": "A que clube vendeu o Derby County Jeff Hendrick em 2016?",
+      "options": ["Crystal Palace", "Hull City", "Burnley", "Sheffield Wednesday"],
+      "answer": 2,
+      "fact": "Jeff Hendrick saiu do Derby County para o Burnley em agosto de 2016 depois de se destacar pela República da Irlanda no Euro 2016."
+    }
+  ]
+}

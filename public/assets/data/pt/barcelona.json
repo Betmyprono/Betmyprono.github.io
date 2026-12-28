@@ -1,0 +1,429 @@
+{
+  "id": "barcelona",
+  "questions": [
+    {
+      "theme": "Identidade do clube",
+      "level": 1,
+      "q": "Em que ano foi fundado o FC Barcelona?",
+      "options": ["1892", "1899", "1908", "1902"],
+      "answer": 1,
+      "fact": "O FC Barcelona foi fundado a 29 de novembro de 1899 por Joan Gamper e um grupo de futebolistas suíços, ingleses e catalães."
+    },
+    {
+      "theme": "Identidade do clube",
+      "level": 1,
+      "q": "Que cores usa o FC Barcelona em casa?",
+      "options": ["Azul e branco", "Azul e vermelho escuro", "Vermelho e branco", "Amarelo e vermelho"],
+      "answer": 1,
+      "fact": "As camisolas azuis e vermelho-escuras deram ao clube a alcunha de Blaugrana (blau significa azul e grana significa vermelho escuro em catalão)."
+    },
+    {
+      "theme": "Identidade do clube",
+      "level": 1,
+      "q": "O que significa o lema do clube 'Més que un club' em inglês?",
+      "options": ["Cidade de clubes", "O melhor clube", "Mais do que um clube", "Um clube para todos"],
+      "answer": 2,
+      "fact": "Més que un club é catalão para 'Mais do que um clube'. O presidente do clube, Narcís de Carreras, popularizou a frase em 1968."
+    },
+    {
+      "theme": "Identidade do clube",
+      "level": 1,
+      "q": "Como se chama o estádio do FC Barcelona?",
+      "options": ["Camp Nou", "San Mamés", "Santiago Bernabéu", "Mestalla"],
+      "answer": 0,
+      "fact": "O Camp Nou é a casa do Barcelona desde 1957. Desde 2022 chama-se oficialmente Spotify Camp Nou."
+    },
+    {
+      "theme": "Identidade do clube",
+      "level": 2,
+      "q": "Quem fundou o FC Barcelona em 1899?",
+      "options": ["Josep Sunyol", "Joan Gamper", "Santiago Bernabéu", "Herbert Kilpin"],
+      "answer": 1,
+      "fact": "Joan Gamper, nascido na Suíça, fundou o clube e foi também jogador e mais tarde presidente. O Troféu Joan Gamper tem o seu nome."
+    },
+    {
+      "theme": "Identidade do clube",
+      "level": 2,
+      "q": "Como se chama a famosa academia de formação do Barcelona?",
+      "options": ["Lezama", "La Fábrica", "Zubieta", "La Masia"],
+      "answer": 3,
+      "fact": "A La Masia começou como residência para jovens jogadores perto do Camp Nou. Lionel Messi, Xavi, Iniesta e Pep Guardiola passaram todos por lá."
+    },
+    {
+      "theme": "O estádio",
+      "level": 1,
+      "q": "Em que região de Espanha fica Barcelona?",
+      "options": ["Andaluzia", "Catalunha", "Galiza", "País Basco"],
+      "answer": 1,
+      "fact": "Barcelona é a capital da Catalunha, no nordeste de Espanha, e o catalão é usado a par do espanhol no clube."
+    },
+    {
+      "theme": "O estádio",
+      "level": 1,
+      "q": "O que significa 'Camp Nou' em catalão?",
+      "options": ["Grande estádio", "Campo velho", "Campo novo", "Campo azul"],
+      "answer": 2,
+      "fact": "Camp Nou significa 'Campo Novo'. O nome tornou-se oficial em 2000-01 depois de uma votação dos sócios do clube."
+    },
+    {
+      "theme": "O estádio",
+      "level": 2,
+      "q": "Em que ano abriu o Camp Nou?",
+      "options": ["1922", "1965", "1947", "1957"],
+      "answer": 3,
+      "fact": "O Camp Nou abriu a 24 de setembro de 1957 e tinha originalmente cerca de 93 000 adeptos."
+    },
+    {
+      "theme": "O estádio",
+      "level": 2,
+      "q": "Que estádio usava o Barcelona antes de se mudar para o Camp Nou?",
+      "options": ["RCDE Stadium", "Estadi de Sarrià", "Estadi Olímpic Lluís Companys", "Camp de Les Corts"],
+      "answer": 3,
+      "fact": "O Barcelona jogou no Camp de Les Corts de 1922 a 1957, ano em que o clube se mudou para o maior Camp Nou."
+    },
+    {
+      "theme": "O estádio",
+      "level": 3,
+      "q": "Como se chamava oficialmente o Camp Nou quando abriu em 1957?",
+      "options": ["Camp Nou", "Estadi del FC Barcelona", "Estadi de Catalunya", "Camp de la Masia"],
+      "answer": 1,
+      "fact": "Abriu como Estadi del FC Barcelona. Os sócios votaram a mudança de nome para Camp Nou em 2000-01."
+    },
+    {
+      "theme": "O estádio",
+      "level": 2,
+      "q": "Em que estádio disputou o Barcelona os jogos em casa da La Liga em 2023-24, enquanto o Camp Nou estava a ser reconstruído?",
+      "options": ["RCDE Stadium", "Estadi de Sarrià", "Camp de Les Corts", "Estadi Olímpic Lluís Companys"],
+      "answer": 3,
+      "fact": "O Barcelona jogou a temporada 2023-24 no Estadi Olímpic Lluís Companys, em Montjuïc, que acolheu os Jogos Olímpicos de 1992."
+    },
+    {
+      "theme": "Troféus e finais",
+      "level": 1,
+      "q": "Quantas Taças dos Campeões Europeus ou Ligas dos Campeões tinha o Barcelona ganho até ao final de 2024?",
+      "options": ["3", "5", "7", "4"],
+      "answer": 1,
+      "fact": "O Barcelona venceu a Taça dos Campeões Europeus em 1992, 2006, 2009, 2011 e 2015."
+    },
+    {
+      "theme": "Troféus e finais",
+      "level": 1,
+      "q": "Que competição ganhou o Barcelona mais vezes do que qualquer outra?",
+      "options": ["La Liga", "Copa del Rey", "Supercopa de España", "Champions League"],
+      "answer": 0,
+      "fact": "A La Liga é o troféu que o Barcelona levantou mais vezes, com 28 títulos até 2025."
+    },
+    {
+      "theme": "Troféus e finais",
+      "level": 2,
+      "q": "Em que ano ganhou o Barcelona a sua primeira Taça dos Campeões Europeus?",
+      "options": ["1986", "1996", "1989", "1992"],
+      "answer": 3,
+      "fact": "O Barcelona ganhou a Taça dos Campeões Europeus de 1992 em Wembley, batendo a Sampdoria por 1-0 após prolongamento."
+    },
+    {
+      "theme": "Troféus e finais",
+      "level": 2,
+      "q": "Que clube venceu o Barcelona na final da Taça dos Campeões Europeus de 1992?",
+      "options": ["Steaua Bucareste", "Porto", "AC Milan", "Sampdoria"],
+      "answer": 3,
+      "fact": "O livre de Ronald Koeman no prolongamento deu ao Barcelona uma vitória por 1-0 sobre a Sampdoria em Wembley."
+    },
+    {
+      "theme": "Troféus e finais",
+      "level": 2,
+      "q": "Em que ano completou o Barcelona a sua primeira tríplice coroa (La Liga, Copa del Rey e Champions League)?",
+      "options": ["2015", "2006", "2009", "2011"],
+      "answer": 2,
+      "fact": "A equipa de Pep Guardiola conquistou a tríplice coroa em 2008-09, batendo o Manchester United por 2-0 na final da Champions League em Roma."
+    },
+    {
+      "theme": "Troféus e finais",
+      "level": 3,
+      "q": "Em que temporada completou o Barcelona a tríplice coroa pela segunda vez?",
+      "options": ["2012-13", "2014-15", "2010-11", "2008-09"],
+      "answer": 1,
+      "fact": "O Barcelona de Luis Enrique venceu a La Liga, a Copa del Rey e a Champions League em 2014-15."
+    },
+    {
+      "theme": "Troféus e finais",
+      "level": 3,
+      "q": "Em que cidade ganhou o Barcelona a final da Champions League de 2015?",
+      "options": ["Paris", "Roma", "Berlim", "Londres"],
+      "answer": 2,
+      "fact": "O Barcelona bateu a Juventus por 3-1 em Berlim a 6 de junho de 2015, com golos de Rakitić, Suárez e Neymar."
+    },
+    {
+      "theme": "Troféus e finais",
+      "level": 2,
+      "q": "Quantas Copa del Rey tinha o Barcelona ganho até ao final de 2025?",
+      "options": ["32", "35", "27", "29"],
+      "answer": 0,
+      "fact": "O Barcelona bateu o Real Madrid por 3-2 na final de 2025 e levantou a sua 32.ª Copa del Rey."
+    },
+    {
+      "theme": "Noites europeias",
+      "level": 2,
+      "q": "Em que cidade ganhou o Barcelona a final da Champions League de 2006?",
+      "options": ["Roma", "Londres", "Atenas", "Paris"],
+      "answer": 3,
+      "fact": "O Barcelona bateu o Arsenal por 2-1 no Stade de France, em Paris, com golos tardios de Eto'o e Belletti."
+    },
+    {
+      "theme": "Noites europeias",
+      "level": 2,
+      "q": "Quem marcou o golo da vitória do Barcelona na final da Champions League de 2009, em Roma?",
+      "options": ["Lionel Messi", "Xavi", "Samuel Eto'o", "Andrés Iniesta"],
+      "answer": 0,
+      "fact": "Messi cabeceou o cruzamento de Xavi para fazer o 2-0 contra o Manchester United. Eto'o marcou o primeiro golo."
+    },
+    {
+      "theme": "Noites europeias",
+      "level": 3,
+      "q": "Quem marcou o primeiro golo do Barcelona na final da Champions League de 2011, em Wembley?",
+      "options": ["Pedro", "David Villa", "Lionel Messi", "Andrés Iniesta"],
+      "answer": 0,
+      "fact": "Pedro adiantou o Barcelona contra o Manchester United. Messi e Villa também marcaram na vitória por 3-1."
+    },
+    {
+      "theme": "Noites europeias",
+      "level": 3,
+      "q": "Que clube venceu o Barcelona na final da Champions League de 2015?",
+      "options": ["Juventus", "Paris Saint-Germain", "Real Madrid", "Bayern Munich"],
+      "answer": 0,
+      "fact": "O Barcelona bateu a Juventus por 3-1 em Berlim e conquistou a sua quinta Taça dos Campeões Europeus."
+    },
+    {
+      "theme": "Noites europeias",
+      "level": 3,
+      "q": "O Barcelona bateu o Paris Saint-Germain por 6-1 em 2017 depois de ter perdido a primeira mão. Qual foi o resultado da primeira mão?",
+      "options": ["3-0", "2-0", "4-0", "5-1"],
+      "answer": 2,
+      "fact": "O PSG venceu por 4-0 em Paris. O Barcelona ganhou depois por 6-1 no Camp Nou, marcando três vezes depois do minuto 88."
+    },
+    {
+      "theme": "Noites europeias",
+      "level": 3,
+      "q": "Quem marcou o golo do Barcelona ao minuto 95 que completou a reviravolta de 6-1 contra o PSG em 2017?",
+      "options": ["Neymar", "Lionel Messi", "Sergi Roberto", "Luis Suárez"],
+      "answer": 2,
+      "fact": "Sergi Roberto marcou a partir do passe de Neymar para fazer o 6-1. Neymar já tinha marcado duas vezes nos descontos."
+    },
+    {
+      "theme": "Noites europeias",
+      "level": 2,
+      "q": "Que clube italiano eliminou o Barcelona da Champions League em 2018 depois de perder a primeira mão por 4-1?",
+      "options": ["Napoli", "AS Roma", "Inter Milan", "Juventus"],
+      "answer": 1,
+      "fact": "A Roma venceu a segunda mão por 3-0 no Stadio Olimpico e passou graças aos golos fora, nos quartos de final de 2017-18."
+    },
+    {
+      "theme": "Noites europeias",
+      "level": 3,
+      "q": "Que clube alemão bateu o Barcelona por 8-2 nos quartos de final da Champions League de 2020?",
+      "options": ["Borussia Dortmund", "RB Leipzig", "Bayern Munich", "Bayer Leverkusen"],
+      "answer": 2,
+      "fact": "O Bayern Munich venceu por 8-2 em Lisboa, num quarto de final à porta fechada por causa da pandemia de COVID-19."
+    },
+    {
+      "theme": "Lendas",
+      "level": 1,
+      "q": "Quem é o melhor marcador de sempre do Barcelona?",
+      "options": ["Lionel Messi", "Luis Suárez", "César Rodríguez", "László Kubala"],
+      "answer": 0,
+      "fact": "Lionel Messi marcou 672 golos em 778 jogos pelo Barcelona entre 2004 e 2021."
+    },
+    {
+      "theme": "Lendas",
+      "level": 1,
+      "q": "Em que clube assinou Lionel Messi em 2021 depois de deixar o Barcelona?",
+      "options": ["Paris Saint-Germain", "Inter Miami", "Newell's Old Boys", "Manchester City"],
+      "answer": 0,
+      "fact": "Messi juntou-se ao Paris Saint-Germain em agosto de 2021 depois de o Barcelona não o poder manter segundo as regras salariais da La Liga. Mais tarde mudou-se para o Inter Miami em 2023."
+    },
+    {
+      "theme": "Lendas",
+      "level": 1,
+      "q": "Que avançado brasileiro jogou no Barcelona de 2003 a 2008 e ganhou a Bola de Ouro em 2005?",
+      "options": ["Romário", "Rivaldo", "Ronaldo", "Ronaldinho"],
+      "answer": 3,
+      "fact": "Ronaldinho ganhou a Bola de Ouro em 2005 e fez parte da equipa do Barcelona que venceu a Champions League em 2006."
+    },
+    {
+      "theme": "Lendas",
+      "level": 2,
+      "q": "Que jogador detém o recorde de mais jogos pelo Barcelona?",
+      "options": ["Andrés Iniesta", "Lionel Messi", "Xavi", "Sergio Busquets"],
+      "answer": 1,
+      "fact": "Messi disputou 778 jogos pelo Barcelona. Xavi é o seguinte, com 767, à frente de Busquets e Iniesta."
+    },
+    {
+      "theme": "Lendas",
+      "level": 2,
+      "q": "Que médio espanhol fez 767 jogos pelo Barcelona, só atrás de Lionel Messi?",
+      "options": ["Sergio Busquets", "Xavi", "Andrés Iniesta", "Pep Guardiola"],
+      "answer": 1,
+      "fact": "Xavi passou 17 temporadas na equipa principal do Barcelona e ganhou oito títulos da La Liga e quatro Champions Leagues."
+    },
+    {
+      "theme": "Lendas",
+      "level": 2,
+      "q": "Que avançado uruguaio ganhou a Bota de Ouro europeia de 2015-16 depois de marcar 40 golos na La Liga pelo Barcelona?",
+      "options": ["Sergio Agüero", "Karim Benzema", "Luis Suárez", "Edinson Cavani"],
+      "answer": 2,
+      "fact": "Luis Suárez marcou 59 golos em todas as competições em 2015-16 e ganhou a Bota de Ouro europeia pela segunda vez."
+    },
+    {
+      "theme": "Lendas",
+      "level": 3,
+      "q": "Que avançado nascido na Hungria marcou 194 golos pelo Barcelona nos anos 1950?",
+      "options": ["Zoltán Czibor", "Ferenc Puskás", "László Kubala", "Sándor Kocsis"],
+      "answer": 2,
+      "fact": "László Kubala marcou 194 golos em 281 jogos pelo Barcelona depois de se juntar ao clube em 1950."
+    },
+    {
+      "theme": "Lendas",
+      "level": 3,
+      "q": "Quem marcou o golo do Barcelona na final da Taça dos Campeões Europeus de 1992?",
+      "options": ["Hristo Stoichkov", "Txiki Begiristain", "Ronald Koeman", "Michael Laudrup"],
+      "answer": 2,
+      "fact": "Ronald Koeman marcou de livre no prolongamento contra a Sampdoria em Wembley."
+    },
+    {
+      "theme": "Lendas",
+      "level": 3,
+      "q": "Que avançado do Barcelona ganhou a Bola de Ouro em 1994?",
+      "options": ["Rivaldo", "Michael Laudrup", "Romário", "Hristo Stoichkov"],
+      "answer": 3,
+      "fact": "Hristo Stoichkov ganhou a Bola de Ouro de 1994 depois de ajudar o Barcelona a chegar à final da Champions League e a Bulgária às meias-finais do Campeonato do Mundo."
+    },
+    {
+      "theme": "Treinadores e ideias",
+      "level": 1,
+      "q": "Que treinador levou o Barcelona à tríplice coroa em 2008-09?",
+      "options": ["Pep Guardiola", "Luis Enrique", "Johan Cruyff", "Frank Rijkaard"],
+      "answer": 0,
+      "fact": "Pep Guardiola conquistou a tríplice coroa na sua primeira temporada como treinador do Barcelona."
+    },
+    {
+      "theme": "Treinadores e ideias",
+      "level": 1,
+      "q": "Que neerlandês treinou o 'Dream Team' do Barcelona que ganhou a primeira Taça dos Campeões Europeus em 1992?",
+      "options": ["Louis van Gaal", "Rinus Michels", "Frank Rijkaard", "Johan Cruyff"],
+      "answer": 3,
+      "fact": "Johan Cruyff treinou o Barcelona de 1988 a 1996 e ganhou quatro títulos consecutivos da La Liga entre 1991 e 1994."
+    },
+    {
+      "theme": "Treinadores e ideias",
+      "level": 2,
+      "q": "Que treinador levou o Barcelona à tríplice coroa em 2014-15?",
+      "options": ["Luis Enrique", "Ernesto Valverde", "Pep Guardiola", "Gerardo Martino"],
+      "answer": 0,
+      "fact": "Luis Enrique ganhou a tríplice coroa na sua primeira temporada no comando e depois juntou a Supertaça Europeia e o Mundial de Clubes ainda em 2015."
+    },
+    {
+      "theme": "Treinadores e ideias",
+      "level": 2,
+      "q": "Que treinador estava no comando quando o Barcelona ganhou a Champions League de 2006?",
+      "options": ["Pep Guardiola", "Louis van Gaal", "Johan Cruyff", "Frank Rijkaard"],
+      "answer": 3,
+      "fact": "Frank Rijkaard treinou o Barcelona de 2003 a 2008 e ganhou dois títulos da La Liga e a Champions League de 2006."
+    },
+    {
+      "theme": "Treinadores e ideias",
+      "level": 2,
+      "q": "Que treinador neerlandês passou três anos no Barcelona, de 1997 a 2000, e ganhou dois títulos da La Liga?",
+      "options": ["Louis van Gaal", "Frank Rijkaard", "Johan Cruyff", "Rinus Michels"],
+      "answer": 0,
+      "fact": "Louis van Gaal ganhou a La Liga em 1998 e 1999 com o Barcelona e regressou para uma segunda passagem em 2002-03."
+    },
+    {
+      "theme": "Treinadores e ideias",
+      "level": 3,
+      "q": "Quem era o treinador do Barcelona quando ganhou a La Liga em 2022-23?",
+      "options": ["Quique Setién", "Luis Enrique", "Xavi", "Ronald Koeman"],
+      "answer": 2,
+      "fact": "Xavi ganhou o seu primeiro título da La Liga como treinador em 2022-23, a sua primeira temporada completa no comando. Deixou o clube em 2024."
+    },
+    {
+      "theme": "Treinadores e ideias",
+      "level": 3,
+      "q": "Que treinador alemão assumiu o Barcelona em 2024?",
+      "options": ["Hansi Flick", "Jürgen Klopp", "Thomas Tuchel", "Julian Nagelsmann"],
+      "answer": 0,
+      "fact": "Hansi Flick, antigo treinador do Bayern Munich e da Alemanha, tornou-se treinador do Barcelona no verão de 2024."
+    },
+    {
+      "theme": "Recordes e números",
+      "level": 2,
+      "q": "Em que temporada marcou Lionel Messi 73 golos em todas as competições pelo Barcelona?",
+      "options": ["2008-09", "2009-10", "2014-15", "2011-12"],
+      "answer": 3,
+      "fact": "Messi marcou 73 golos em 60 jogos em 2011-12, incluindo 50 na La Liga."
+    },
+    {
+      "theme": "Recordes e números",
+      "level": 3,
+      "q": "Quantos golos marcou Ronaldo em todas as competições na sua única temporada no Barcelona, 1996-97?",
+      "options": ["52", "47", "41", "37"],
+      "answer": 1,
+      "fact": "Ronaldo marcou 47 golos em 49 jogos em 1996-97, incluindo o golo da vitória na final da Taça das Taças."
+    },
+    {
+      "theme": "Recordes e números",
+      "level": 3,
+      "q": "Que clube venceu o Barcelona por 1-0 na final da Taça das Taças de 1997?",
+      "options": ["Paris Saint-Germain", "Real Betis", "Fiorentina", "Arsenal"],
+      "answer": 1,
+      "fact": "Ronaldo marcou o único golo contra o Real Betis em Roterdão. Foi o quarto título do Barcelona na Taça das Taças."
+    },
+    {
+      "theme": "Recordes e números",
+      "level": 3,
+      "q": "Em que temporada ganhou o Barcelona o primeiro título da La Liga?",
+      "options": ["1927-28", "1930-31", "1928-29", "1932-33"],
+      "answer": 2,
+      "fact": "O Barcelona ganhou a primeira temporada da La Liga em 1928-29, terminando dois pontos acima do Real Madrid."
+    },
+    {
+      "theme": "Rivalidades e cultura",
+      "level": 1,
+      "q": "Qual é o nome espanhol do jogo entre o Real Madrid e o Barcelona?",
+      "options": ["El Clásico", "El Derbi Madrileño", "La Final", "El Gran Derbi"],
+      "answer": 0,
+      "fact": "El Clásico é um dos jogos de clubes mais vistos do mundo. O Real Madrid e o Barcelona são os dois clubes com mais sucesso do futebol espanhol."
+    },
+    {
+      "theme": "Rivalidades e cultura",
+      "level": 1,
+      "q": "Como se chama o hino oficial do Barcelona?",
+      "options": ["Hala Madrid y nada más", "El Cant del Barça", "You'll Never Walk Alone", "Glory Glory Man United"],
+      "answer": 1,
+      "fact": "El Cant del Barça foi escrito em 1974 para assinalar o 75.º aniversário do clube, com música de Manuel Valls."
+    },
+    {
+      "theme": "Rivalidades e cultura",
+      "level": 2,
+      "q": "Que rival da cidade enfrenta o Barcelona no Derbi Barceloní?",
+      "options": ["Girona", "Espanyol", "Valencia", "Atlético Madrid"],
+      "answer": 1,
+      "fact": "O RCD Espanyol é o rival local do Barcelona. O Espanyol mudou-se para o RCDE Stadium, em Cornellà de Llobregat, em 2009."
+    },
+    {
+      "theme": "Rivalidades e cultura",
+      "level": 3,
+      "q": "O que aparece no canto superior esquerdo do emblema do Barcelona?",
+      "options": ["Um leão dourado", "Um castelo branco", "Um touro negro", "Uma cruz vermelha de São Jorge"],
+      "answer": 3,
+      "fact": "O canto superior esquerdo mostra a cruz vermelha de São Jorge (Creu de Sant Jordi). O canto superior direito mostra as riscas vermelhas e amarelas da bandeira catalã."
+    },
+    {
+      "theme": "Rivalidades e cultura",
+      "level": 3,
+      "q": "Qual foi o resultado quando o Barcelona bateu o Real Madrid no Santiago Bernabéu em maio de 2009?",
+      "options": ["3-3", "5-0", "6-2", "4-0"],
+      "answer": 2,
+      "fact": "O Barcelona ganhou por 6-2 no Bernabéu em maio de 2009, com dois golos de Thierry Henry e um de Lionel Messi. A equipa de Pep Guardiola acabaria por ganhar a tríplice coroa."
+    }
+  ]
+}

@@ -1,0 +1,694 @@
+{
+  "id": "hull-city",
+  "questions": [
+    {
+      "theme": "Identidade do clube",
+      "level": 1,
+      "q": "Qual é o estádio do Hull City?",
+      "options": [
+        "MKM Stadium",
+        "Boothferry Park",
+        "Elland Road",
+        "Hillsborough"
+      ],
+      "answer": 0,
+      "fact": "O Hull City joga no MKM Stadium, inaugurado em 2002 como KC Stadium, desde que deixou Boothferry Park. O estádio é partilhado com o Hull FC, clube de râguebi league."
+    },
+    {
+      "theme": "Identidade do clube",
+      "level": 1,
+      "q": "Qual é a alcunha do Hull City?",
+      "options": [
+        "The Owls",
+        "The Tigers",
+        "The Blades",
+        "The Magpies"
+      ],
+      "answer": 1,
+      "fact": "O Hull City é conhecido como os Tigers, alcunha refletida nas suas cores âmbar e preto e no tigre do emblema do clube."
+    },
+    {
+      "theme": "Identidade do clube",
+      "level": 1,
+      "q": "Quais são as cores tradicionais do Hull City em casa?",
+      "options": [
+        "Vermelho e branco",
+        "Grená e azul",
+        "Âmbar e preto",
+        "Azul e branco"
+      ],
+      "answer": 2,
+      "fact": "O Hull City envergou riscas âmbar e pretas durante a maior parte da sua história, o que deu origem à identidade dos Tigers."
+    },
+    {
+      "theme": "Origens",
+      "level": 1,
+      "q": "Em que ano foi fundado o Hull City?",
+      "options": [
+        "1884",
+        "1890",
+        "1899",
+        "1904"
+      ],
+      "answer": 3,
+      "fact": "O Hull City foi fundado em 1904 e juntou-se à Football League um ano depois, em 1905."
+    },
+    {
+      "theme": "Identidade do clube",
+      "level": 1,
+      "q": "Em que cidade inglesa joga o Hull City?",
+      "options": [
+        "Kingston upon Hull",
+        "Leeds",
+        "Sheffield",
+        "Grimsby"
+      ],
+      "answer": 0,
+      "fact": "O Hull City tem sede em Kingston upon Hull, uma cidade portuária no estuário do Humber, em East Yorkshire."
+    },
+    {
+      "theme": "Estádio e adeptos",
+      "level": 1,
+      "q": "Qual foi o estádio do Hull City durante 56 anos antes da mudança em 2002?",
+      "options": [
+        "The Boulevard",
+        "Boothferry Park",
+        "Craven Park",
+        "Blundell Park"
+      ],
+      "answer": 1,
+      "fact": "Boothferry Park abriu em 1946 e foi a casa do Hull City até à mudança para o KC Stadium, hoje MKM Stadium, em 2002."
+    },
+    {
+      "theme": "Estádio e adeptos",
+      "level": 1,
+      "q": "Que ponte famosa perto de Hull abriu em 1981 e atravessa o estuário do Humber?",
+      "options": [
+        "Tower Bridge",
+        "Clifton Suspension Bridge",
+        "Humber Bridge",
+        "Forth Bridge"
+      ],
+      "answer": 2,
+      "fact": "A Humber Bridge abriu em 1981 e liga Hull ao North Lincolnshire, tornando-se um marco da cidade."
+    },
+    {
+      "theme": "Palmarés",
+      "level": 1,
+      "q": "Que título da liga ganhou o Hull City na temporada de 2020-21?",
+      "options": [
+        "Premier League",
+        "Championship",
+        "League Two",
+        "League One"
+      ],
+      "answer": 3,
+      "fact": "O Hull City ganhou o título da League One de 2020-21, sob Grant McCann, regressando de imediato à Championship depois da descida em 2020."
+    },
+    {
+      "theme": "Glória no play-off",
+      "level": 2,
+      "q": "Quem marcou o golo da vitória do Hull City na final do play-off da Championship de 2008, contra o Bristol City?",
+      "options": [
+        "Dean Windass",
+        "Fraizer Campbell",
+        "Nick Barmby",
+        "Matty Fryatt"
+      ],
+      "answer": 0,
+      "fact": "O avançado nascido em Hull, Dean Windass, rematou de primeira aos 38 minutos em Wembley para dar ao Hull uma vitória por 1-0 e o seu primeiro lugar de sempre no escalão principal."
+    },
+    {
+      "theme": "Glória no play-off",
+      "level": 2,
+      "q": "Qual clube bateu o Hull City por 1-0 na final do play-off da Championship de 2016?",
+      "options": [
+        "Sheffield United",
+        "Leeds United",
+        "Sheffield Wednesday",
+        "Middlesbrough"
+      ],
+      "answer": 2,
+      "fact": "O Hull City bateu o Sheffield Wednesday por 1-0 em Wembley em maio de 2016, graças a um remate colocado de Mohamed Diamé na segunda parte, garantindo o regresso imediato à Premier League."
+    },
+    {
+      "theme": "Treinadores",
+      "level": 2,
+      "q": "Que treinador levou o Hull City à Premier League através da final do play-off de 2008?",
+      "options": [
+        "Steve Bruce",
+        "Phil Brown",
+        "Nigel Pearson",
+        "Nick Barmby"
+      ],
+      "answer": 1,
+      "fact": "Phil Brown treinou o Hull City de 2006 a 2010. Subiu em 2008 e manteve o clube na Premier League em 2008-09."
+    },
+    {
+      "theme": "Finais de taças",
+      "level": 2,
+      "q": "Que treinador estava no comando do Hull City na campanha da final da FA Cup de 2014?",
+      "options": [
+        "Mike Phelan",
+        "Nigel Adkins",
+        "Leonid Slutsky",
+        "Steve Bruce"
+      ],
+      "answer": 3,
+      "fact": "Steve Bruce levou o Hull City à final da FA Cup de 2014, onde perdeu por 3-2, após prolongamento, com o Arsenal em Wembley."
+    },
+    {
+      "theme": "Finais de taças",
+      "level": 2,
+      "q": "Que defesa do Hull City marcou o primeiro golo da final da FA Cup de 2014?",
+      "options": [
+        "James Chester",
+        "Curtis Davies",
+        "Tom Huddlestone",
+        "Stephen Quinn"
+      ],
+      "answer": 0,
+      "fact": "James Chester adiantou o Hull nos primeiros quatro minutos em Wembley, e Curtis Davies fez o 2-0 nos primeiros oito minutos, antes de o Arsenal reagir e vencer por 3-2 após prolongamento."
+    },
+    {
+      "theme": "Lendas",
+      "level": 2,
+      "q": "Que lateral-esquerdo, mais tarde no Liverpool e na Escócia, jogou no Hull City de 2014 a 2017?",
+      "options": [
+        "Kieran Tierney",
+        "Andy Robertson",
+        "Aaron Cresswell",
+        "Leighton Baines"
+      ],
+      "answer": 1,
+      "fact": "O Hull City contratou Andy Robertson ao Dundee United em 2014 e vendeu-o ao Liverpool em 2017. Mais tarde ganhou a Premier League e a Liga dos Campeões em Anfield."
+    },
+    {
+      "theme": "Lendas",
+      "level": 2,
+      "q": "Que extremo do Hull City se juntou ao West Ham United em janeiro de 2020?",
+      "options": [
+        "Robert Snodgrass",
+        "Sam Clucas",
+        "Jarrod Bowen",
+        "Harry Maguire"
+      ],
+      "answer": 2,
+      "fact": "Jarrod Bowen saiu da academia do Hull City e juntou-se ao West Ham em janeiro de 2020. Mais tarde ajudou os Hammers a ganhar a Liga Conferência da Europa de 2023."
+    },
+    {
+      "theme": "Finais de taças",
+      "level": 2,
+      "q": "Em que ano chegou o Hull City à sua única final da FA Cup?",
+      "options": [
+        "2008",
+        "2010",
+        "2012",
+        "2014"
+      ],
+      "answer": 3,
+      "fact": "O Hull City chegou à final da FA Cup de 2014 depois de bater o Sheffield United por 5-3 na meia-final, e depois perdeu por 3-2, após prolongamento, com o Arsenal."
+    },
+    {
+      "theme": "Noites europeias",
+      "level": 3,
+      "q": "Que clube belga eliminou o Hull City na ronda de play-off da Liga Europa de 2014-15, pelos golos fora?",
+      "options": [
+        "Lokeren",
+        "Club Brugge",
+        "Anderlecht",
+        "Gent"
+      ],
+      "answer": 0,
+      "fact": "O Hull perdeu 1-0 em casa do Lokeren e venceu 2-1 em casa com dois golos de Robbie Brady, mas o Lokeren passou pelos golos fora depois de um resultado total de 2-2."
+    },
+    {
+      "theme": "Recordes",
+      "level": 3,
+      "q": "Quem detém o recorde do Hull City de mais jogos em todas as competições, com 579?",
+      "options": [
+        "George Maddison",
+        "Andy Davidson",
+        "Chris Chilton",
+        "Garreth Roberts"
+      ],
+      "answer": 1,
+      "fact": "Andy Davidson fez 579 jogos pelo Hull City entre 1952 e 1968, incluindo 520 jogos de liga, um recorde do clube."
+    },
+    {
+      "theme": "Recordes",
+      "level": 3,
+      "q": "Quem é o melhor marcador de sempre do Hull City, com 222 golos?",
+      "options": [
+        "Ken Wagstaff",
+        "Dean Windass",
+        "Chris Chilton",
+        "Andy Payton"
+      ],
+      "answer": 2,
+      "fact": "Chris Chilton marcou 222 golos pelo Hull City entre 1960 e 1971, incluindo 193 golos de liga, mais do que qualquer outro jogador na história do clube."
+    },
+    {
+      "theme": "Lendas",
+      "level": 3,
+      "q": "Que médio brasileiro marcou um famoso golo de longa distância para o Hull City no Arsenal em setembro de 2008?",
+      "options": [
+        "Jimmy Bullard",
+        "Robert Koren",
+        "Tom Cairney",
+        "Geovanni"
+      ],
+      "answer": 3,
+      "fact": "Geovanni chegou ao Hull City vindo do Manchester City em 2008. O seu remate de longe ajudou os Tigers a vencer por 2-1 no Arsenal em setembro, na primeira temporada do clube na Premier League."
+    },
+    {
+      "theme": "Era moderna",
+      "level": 3,
+      "q": "Quem era o treinador principal do Hull City durante a temporada de subida de 2025-26?",
+      "options": [
+        "Sergej Jakirović",
+        "Liam Rosenior",
+        "Grant McCann",
+        "Tim Walter"
+      ],
+      "answer": 0,
+      "fact": "O treinador bósnio Sergej Jakirović assumiu o comando no verão de 2025 e levou o Hull ao sexto lugar e à subida pelos play-offs na primeira temporada."
+    },
+    {
+      "theme": "Era moderna",
+      "level": 3,
+      "q": "Quem marcou o golo da vitória do Hull City no tempo de compensação na final do play-off da Championship de 2026, contra o Middlesbrough?",
+      "options": [
+        "Dean Windass",
+        "Oli McBurnie",
+        "Abel Hernández",
+        "Matty Fryatt"
+      ],
+      "answer": 1,
+      "fact": "Oli McBurnie marcou aos cinco minutos do tempo de compensação em Wembley para dar ao Hull City uma vitória por 1-0 sobre o Middlesbrough e o regresso à Premier League em 2026-27."
+    },
+    {
+      "theme": "Premier League",
+      "level": 3,
+      "q": "Em que temporada alcançou o Hull City a sua melhor classificação de sempre na Premier League, o 16.º lugar?",
+      "options": [
+        "2008-09",
+        "2010-11",
+        "2013-14",
+        "2016-17"
+      ],
+      "answer": 2,
+      "fact": "O Hull City terminou em 16.º na Premier League de 2013-14, sob Steve Bruce, a mesma temporada em que chegou à final da FA Cup."
+    },
+    {
+      "theme": "Premier League",
+      "level": 3,
+      "q": "Antes de regressar à Premier League em 2026, quantas temporadas tinha o Hull City disputado na competição?",
+      "options": [
+        "Duas",
+        "Três",
+        "Quatro",
+        "Cinco"
+      ],
+      "answer": 3,
+      "fact": "O Hull City tinha disputado cinco temporadas na Premier League: 2008-09, 2009-10, 2013-14, 2014-15 e 2016-17. A melhor classificação foi o 16.º lugar em 2013-14."
+    },
+    {
+      "theme": "Premier League",
+      "level": 1,
+      "q": "Em que ano jogou o Hull City pela primeira vez na Premier League?",
+      "options": [
+        "2005",
+        "2008",
+        "2010",
+        "2014"
+      ],
+      "answer": 1,
+      "fact": "O Hull City ganhou a final do play-off da Championship de 2008 e disputou a sua primeira temporada na Premier League em 2008-09."
+    },
+    {
+      "theme": "Glória no play-off",
+      "level": 1,
+      "q": "Qual clube bateu o Hull City por 1-0 na final do play-off da Championship de 2008?",
+      "options": [
+        "Sheffield United",
+        "Leeds United",
+        "Crystal Palace",
+        "Bristol City"
+      ],
+      "answer": 3,
+      "fact": "Dean Windass marcou o único golo em Wembley, quando o Hull bateu o Bristol City por 1-0 e chegou ao escalão principal pela primeira vez."
+    },
+    {
+      "theme": "Identidade do clube",
+      "level": 1,
+      "q": "Em que condado inglês está o Hull City?",
+      "options": [
+        "East Riding of Yorkshire",
+        "West Yorkshire",
+        "Lancashire",
+        "Norfolk"
+      ],
+      "answer": 0,
+      "fact": "O Hull City tem sede em Kingston upon Hull, no East Riding of Yorkshire, no estuário do Humber."
+    },
+    {
+      "theme": "Estádio e adeptos",
+      "level": 1,
+      "q": "Que desporto pratica o Hull FC, a outra equipa do MKM Stadium?",
+      "options": [
+        "Râguebi union",
+        "Críquete",
+        "Râguebi league",
+        "Basquetebol"
+      ],
+      "answer": 2,
+      "fact": "O Hull City partilha o MKM Stadium com o Hull FC, clube de râguebi league, e o estádio abriu em 2002."
+    },
+    {
+      "theme": "Identidade do clube",
+      "level": 1,
+      "q": "Junto a que rio foi construída Hull?",
+      "options": [
+        "O Tamisa",
+        "O Humber",
+        "O Mersey",
+        "O Tyne"
+      ],
+      "answer": 1,
+      "fact": "Hull fica na margem norte do estuário do Humber, e a Humber Bridge abriu em 1981."
+    },
+    {
+      "theme": "Estádio e adeptos",
+      "level": 1,
+      "q": "Em que ano se mudou o Hull City para o estádio hoje chamado MKM Stadium?",
+      "options": [
+        "1998",
+        "2000",
+        "2005",
+        "2002"
+      ],
+      "answer": 3,
+      "fact": "O Hull City deixou Boothferry Park e mudou-se para o novo KC Stadium, hoje MKM Stadium, em 2002."
+    },
+    {
+      "theme": "Glória no play-off",
+      "level": 1,
+      "q": "Quem marcou o golo do Hull City na final do play-off da Championship de 2016?",
+      "options": [
+        "Mohamed Diamé",
+        "Abel Hernández",
+        "Robert Snodgrass",
+        "Chuba Akpom"
+      ],
+      "answer": 0,
+      "fact": "O remate colocado de Mohamed Diamé deu ao Hull City uma vitória por 1-0 sobre o Sheffield Wednesday em Wembley, na final do play-off de 2016."
+    },
+    {
+      "theme": "Lendas",
+      "level": 2,
+      "q": "A que clube contratou o Hull City Dean Windass, herói da final do play-off de 2008?",
+      "options": [
+        "Middlesbrough",
+        "Sheffield Wednesday",
+        "Bradford City",
+        "Grimsby Town"
+      ],
+      "answer": 2,
+      "fact": "O Hull contratou Dean Windass, nascido na cidade, ao Bradford City em 2007, e o seu golo em Wembley fez os Tigers subir em 2008."
+    },
+    {
+      "theme": "Treinadores",
+      "level": 2,
+      "q": "Quem substituiu Phil Brown como treinador do Hull City em março de 2010?",
+      "options": [
+        "Nigel Pearson",
+        "Iain Dowie",
+        "Nick Barmby",
+        "Steve Bruce"
+      ],
+      "answer": 1,
+      "fact": "Iain Dowie assumiu os últimos nove jogos de 2009-10, mas o Hull City desceu da Premier League."
+    },
+    {
+      "theme": "Palmarés",
+      "level": 2,
+      "q": "Em que temporada terminou o Hull City em segundo na Championship, sob Steve Bruce?",
+      "options": [
+        "2010-11",
+        "2013-14",
+        "2015-16",
+        "2012-13"
+      ],
+      "answer": 3,
+      "fact": "O Hull City terminou em segundo na Championship de 2012-13, atrás do Cardiff City, e regressou à Premier League."
+    },
+    {
+      "theme": "Finais de taças",
+      "level": 2,
+      "q": "Que guarda-redes jogou pelo Hull City na final da FA Cup de 2014?",
+      "options": [
+        "Allan McGregor",
+        "Steve Harper",
+        "Eldin Jakupović",
+        "David Stockdale"
+      ],
+      "answer": 0,
+      "fact": "O guarda-redes escocês Allan McGregor jogou os 120 minutos completos da derrota por 3-2, após prolongamento, com o Arsenal na final da FA Cup de 2014."
+    },
+    {
+      "theme": "Treinadores",
+      "level": 2,
+      "q": "Que treinador português assumiu o comando do Hull City em janeiro de 2017?",
+      "options": [
+        "Carlos Carvalhal",
+        "José Mourinho",
+        "Marco Silva",
+        "Nuno Espírito Santo"
+      ],
+      "answer": 2,
+      "fact": "Marco Silva substituiu Mike Phelan em janeiro de 2017, mas o Hull City desceu da Premier League no final dessa temporada."
+    },
+    {
+      "theme": "Transferências",
+      "level": 2,
+      "q": "A que clube italiano contratou o Hull City Abel Hernández em 2014?",
+      "options": [
+        "Napoli",
+        "Palermo",
+        "Udinese",
+        "Lazio"
+      ],
+      "answer": 1,
+      "fact": "O Hull City contratou o avançado uruguaio Abel Hernández ao Palermo em agosto de 2014, por um valor recorde do clube."
+    },
+    {
+      "theme": "Transferências",
+      "level": 2,
+      "q": "A que clube contratou o Hull City Tom Huddlestone em 2013?",
+      "options": [
+        "Derby County",
+        "Aston Villa",
+        "Sunderland",
+        "Tottenham Hotspur"
+      ],
+      "answer": 3,
+      "fact": "O Hull City contratou o médio Tom Huddlestone ao Tottenham Hotspur em 2013."
+    },
+    {
+      "theme": "Finais de taças",
+      "level": 2,
+      "q": "Qual clube bateu o Hull City por 3-0 nos quartos de final da FA Cup de 2014?",
+      "options": [
+        "Sunderland",
+        "Everton",
+        "Manchester City",
+        "Liverpool"
+      ],
+      "answer": 0,
+      "fact": "O Hull City bateu o Sunderland por 3-0 no KC Stadium e chegou às meias-finais da FA Cup de 2014."
+    },
+    {
+      "theme": "Premier League",
+      "level": 2,
+      "q": "Em que lugar terminou o Hull City na sua primeira temporada na Premier League, em 2008-09?",
+      "options": [
+        "14.º",
+        "15.º",
+        "17.º",
+        "18.º"
+      ],
+      "answer": 2,
+      "fact": "O Hull City terminou em 17.º em 2008-09, com 35 pontos, e manteve-se na primeira temporada no escalão principal."
+    },
+    {
+      "theme": "Treinadores",
+      "level": 2,
+      "q": "Que antigo jogador do Hull City treinou o clube de novembro de 2011 a maio de 2012?",
+      "options": [
+        "Dean Windass",
+        "Nick Barmby",
+        "Andy Payton",
+        "Garreth Roberts"
+      ],
+      "answer": 1,
+      "fact": "Nick Barmby terminou a carreira de jogador no Hull City e depois treinou o clube na Championship até maio de 2012."
+    },
+    {
+      "theme": "Transferências",
+      "level": 2,
+      "q": "A que clube contratou o Hull City Harry Maguire em 2014?",
+      "options": [
+        "Sheffield Wednesday",
+        "Leeds United",
+        "Barnsley",
+        "Sheffield United"
+      ],
+      "answer": 3,
+      "fact": "O Hull City contratou o defesa Harry Maguire ao Sheffield United em 2014, e ele mais tarde passou para o Leicester City em 2017."
+    },
+    {
+      "theme": "Lendas",
+      "level": 2,
+      "q": "Quem marcou na estreia pelo Hull City na vitória por 2-1 sobre o Fulham na primeira jornada de 2008-09?",
+      "options": [
+        "Geovanni",
+        "Dean Windass",
+        "Caleb Folan",
+        "Nick Barmby"
+      ],
+      "answer": 0,
+      "fact": "Geovanni assinalou a estreia pelo Hull City com um golo, quando os Tigers venceram o Fulham por 2-1 no primeiro jogo da sua história na Premier League, em agosto de 2008."
+    },
+    {
+      "theme": "Era moderna",
+      "level": 3,
+      "q": "Quem foi presidente do Hull City de 2007 a 2010, durante a ascensão do clube à Premier League?",
+      "options": [
+        "Adam Pearson",
+        "Assem Allam",
+        "Paul Duffen",
+        "Ehab Allam"
+      ],
+      "answer": 2,
+      "fact": "Paul Duffen foi presidente do Hull City de 2007 a 2010, um período que incluiu a vitória no play-off de 2008 e duas temporadas no escalão principal."
+    },
+    {
+      "theme": "Era moderna",
+      "level": 3,
+      "q": "Que empresário comprou o Hull City em dezembro de 2010 e mais tarde propôs mudar o nome do clube para Hull Tigers?",
+      "options": [
+        "Paul Duffen",
+        "Assem Allam",
+        "Adam Pearson",
+        "Acun Ilıcalı"
+      ],
+      "answer": 1,
+      "fact": "Assem Allam comprou o Hull City em dezembro de 2010, e a sua proposta de mudar o nome para Hull Tigers foi rejeitada pela FA em 2014."
+    },
+    {
+      "theme": "Era moderna",
+      "level": 3,
+      "q": "Que empresário turco concluiu a aquisição do Hull City em janeiro de 2022?",
+      "options": [
+        "Assem Allam",
+        "Ehab Allam",
+        "Cem Uzan",
+        "Acun Ilıcalı"
+      ],
+      "answer": 3,
+      "fact": "Acun Ilıcalı, produtor de televisão turco, comprou o Hull City à família Allam em janeiro de 2022."
+    },
+    {
+      "theme": "Transferências",
+      "level": 3,
+      "q": "A que clube contratou o Hull City o extremo escocês Robert Snodgrass em 2014?",
+      "options": [
+        "Norwich City",
+        "Leeds United",
+        "Sheffield United",
+        "Celtic"
+      ],
+      "answer": 0,
+      "fact": "O Hull City contratou Robert Snodgrass ao Norwich City em 2014, e ele mais tarde juntou-se ao West Ham United em 2017."
+    },
+    {
+      "theme": "Treinadores",
+      "level": 3,
+      "q": "Que treinador levou o Hull City à subida à Championship em 2004-05?",
+      "options": [
+        "Jan Mølby",
+        "Brian Little",
+        "Peter Taylor",
+        "Terry Dolan"
+      ],
+      "answer": 2,
+      "fact": "Peter Taylor treinou o Hull City de 2002 a 2006 e conseguiu a subida da League One como segundo classificado em 2004-05."
+    },
+    {
+      "theme": "Transferências",
+      "level": 3,
+      "q": "A que clube contratou o Hull City o defesa Michael Dawson em 2014?",
+      "options": [
+        "Nottingham Forest",
+        "Tottenham Hotspur",
+        "Derby County",
+        "Leeds United"
+      ],
+      "answer": 1,
+      "fact": "Michael Dawson chegou ao Hull City vindo do Tottenham Hotspur em 2014 e ficou sete anos no clube."
+    },
+    {
+      "theme": "Recordes",
+      "level": 3,
+      "q": "Que guarda-redes foi o titular habitual do Hull City na sua primeira temporada na Premier League?",
+      "options": [
+        "Matt Duke",
+        "Vito Mannone",
+        "Allan McGregor",
+        "Boaz Myhill"
+      ],
+      "answer": 3,
+      "fact": "O internacional galês Boaz Myhill foi o guarda-redes titular do Hull City durante a temporada de 2008-09 na Premier League."
+    },
+    {
+      "theme": "Lendas",
+      "level": 3,
+      "q": "Quem foi capitão do Hull City desde a quarta divisão até à Premier League?",
+      "options": [
+        "Ian Ashbee",
+        "Dean Windass",
+        "Nick Barmby",
+        "Andy Dawson"
+      ],
+      "answer": 0,
+      "fact": "O médio Ian Ashbee foi capitão do Hull City em subidas consecutivas da League Two até à Premier League."
+    },
+    {
+      "theme": "Premier League",
+      "level": 3,
+      "q": "Quantos pontos somou o Hull City na sua primeira temporada na Premier League, em 2008-09?",
+      "options": [
+        "32",
+        "38",
+        "35",
+        "40"
+      ],
+      "answer": 2,
+      "fact": "O Hull City terminou em 17.º com 35 pontos em 2008-09, um ponto acima da zona de despromoção."
+    },
+    {
+      "theme": "Lendas",
+      "level": 3,
+      "q": "A que clube contratou o Hull City Fraizer Campbell por empréstimo para 2007-08?",
+      "options": [
+        "Liverpool",
+        "Manchester United",
+        "Manchester City",
+        "Leeds United"
+      ],
+      "answer": 1,
+      "fact": "Fraizer Campbell marcou 15 golos na liga por empréstimo do Manchester United ao Hull City em 2007-08, ajudando os Tigers a subir."
+    }
+  ]
+}

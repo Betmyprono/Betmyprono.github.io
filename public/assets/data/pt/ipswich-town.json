@@ -1,0 +1,694 @@
+{
+ "id": "ipswich-town",
+ "questions": [
+  {
+   "theme": "Identidade do clube",
+   "level": 1,
+   "q": "Qual é o estádio onde o Ipswich Town joga em casa?",
+   "options": [
+    "Carrow Road",
+    "Portman Road",
+    "Layer Road",
+    "Stadium of Light"
+   ],
+   "answer": 1,
+   "fact": "O Portman Road abriu em 1884 e é a casa do Ipswich Town desde então. É o maior estádio de futebol de East Anglia."
+  },
+  {
+   "theme": "Identidade do clube",
+   "level": 1,
+   "q": "Qual é a alcunha principal do Ipswich Town?",
+   "options": [
+    "The Canaries",
+    "The Foxes",
+    "The Tractor Boys",
+    "The Bantams"
+   ],
+   "answer": 2,
+   "fact": "O Ipswich é conhecido como os Tractor Boys, uma referência ao passado agrícola de Suffolk. Também são chamados os Blues."
+  },
+  {
+   "theme": "Identidade do clube",
+   "level": 1,
+   "q": "Quais são as cores tradicionais do Ipswich Town em casa?",
+   "options": [
+    "Vermelho e branco",
+    "Grená e azul",
+    "Verde e amarelo",
+    "Azul e branco"
+   ],
+   "answer": 3,
+   "fact": "O Ipswich usa camisolas azuis com calções brancos durante a maior parte da sua história, o que lhe valeu a alcunha de Blues."
+  },
+  {
+   "theme": "Recordes e origens",
+   "level": 1,
+   "q": "Quem é o melhor marcador de sempre do Ipswich Town?",
+   "options": [
+    "Ray Crawford",
+    "Ted Phillips",
+    "Paul Mariner",
+    "John Wark"
+   ],
+   "answer": 0,
+   "fact": "Ray Crawford marcou 227 golos em 353 jogos em duas passagens pelo Portman Road, entre 1958 e 1963 e novamente entre 1966 e 1969."
+  },
+  {
+   "theme": "Glória nas taças",
+   "level": 1,
+   "q": "Em que ano é que o Ipswich Town venceu a FA Cup?",
+   "options": [
+    "1962",
+    "1978",
+    "1975",
+    "1981"
+   ],
+   "answer": 1,
+   "fact": "O Ipswich venceu o Arsenal por 1-0 em Wembley em 1978, com Roger Osborne a marcar o único golo da final."
+  },
+  {
+   "theme": "Glória nas taças e na Europa",
+   "level": 1,
+   "q": "Em que ano é que o Ipswich Town venceu a Taça UEFA?",
+   "options": [
+    "1973",
+    "1978",
+    "1981",
+    "1984"
+   ],
+   "answer": 2,
+   "fact": "O Ipswich de Bobby Robson venceu o AZ Alkmaar por 5-4 no agregado na final da Taça UEFA de 1981, ganhando 3-0 em casa e perdendo 4-2 fora."
+  },
+  {
+   "theme": "Lendas",
+   "level": 1,
+   "q": "Quem orientou o Ipswich Town até ao título da First Division em 1961-62?",
+   "options": [
+    "Bobby Robson",
+    "Bill McGarry",
+    "Jackie Milburn",
+    "Alf Ramsey"
+   ],
+   "answer": 3,
+   "fact": "Alf Ramsey levou o Ipswich ao título da liga na sua primeira época na primeira divisão. Mais tarde orientou Inglaterra até à glória no Mundial de 1966."
+  },
+  {
+   "theme": "Lendas",
+   "level": 1,
+   "q": "Quem era o treinador do Ipswich Town na conquista da FA Cup em 1978 e da Taça UEFA em 1981?",
+   "options": [
+    "Bobby Robson",
+    "Alf Ramsey",
+    "John Lyall",
+    "George Burley"
+   ],
+   "answer": 0,
+   "fact": "Bobby Robson orientou o Ipswich entre 1969 e 1982, conquistando a Texaco Cup, a FA Cup e a Taça UEFA antes de assumir o cargo de selecionador de Inglaterra."
+  },
+  {
+   "theme": "Origens do clube",
+   "level": 2,
+   "q": "Em que ano é que o Ipswich Town entrou na Football League?",
+   "options": [
+    "1920",
+    "1946",
+    "1938",
+    "1878"
+   ],
+   "answer": 2,
+   "fact": "O Ipswich entrou na Football League em 1938 e começou na Division Three South. O primeiro jogo na liga foi uma vitória por 4-2 sobre o Southend United."
+  },
+  {
+   "theme": "Origens do clube",
+   "level": 2,
+   "q": "O Ipswich Town venceu o título da First Division em 1961-62. Em que divisão tinha jogado na época anterior?",
+   "options": [
+    "Southern League",
+    "Third Division",
+    "First Division",
+    "Second Division"
+   ],
+   "answer": 3,
+   "fact": "O Ipswich venceu a Second Division em 1960-61 com Alf Ramsey e depois venceu a First Division logo à primeira tentativa."
+  },
+  {
+   "theme": "Glória nas taças",
+   "level": 2,
+   "q": "Quem marcou o único golo da vitória do Ipswich Town sobre o Arsenal na final da FA Cup de 1978?",
+   "options": [
+    "John Wark",
+    "Paul Mariner",
+    "Mick Mills",
+    "Roger Osborne"
+   ],
+   "answer": 3,
+   "fact": "Roger Osborne marcou o único golo em Wembley quando o Ipswich venceu o Arsenal por 1-0 e conquistou a FA Cup pela primeira vez."
+  },
+  {
+   "theme": "Glória nas taças e na Europa",
+   "level": 2,
+   "q": "Qual foi o clube neerlandês que o Ipswich Town venceu na final da Taça UEFA de 1981?",
+   "options": [
+    "Ajax",
+    "AZ Alkmaar",
+    "PSV Eindhoven",
+    "Feyenoord"
+   ],
+   "answer": 1,
+   "fact": "O Ipswich venceu o AZ Alkmaar por 5-4 no agregado em 1981. Ganhou a primeira mão por 3-0 no Portman Road e perdeu a segunda por 4-2 em Amesterdão."
+  },
+  {
+   "theme": "Recordes e origens",
+   "level": 2,
+   "q": "Quem detém o recorde de jogos pelo Ipswich Town, com 741 partidas?",
+   "options": [
+    "John Wark",
+    "Mick Mills",
+    "Kevin Beattie",
+    "George Burley"
+   ],
+   "answer": 1,
+   "fact": "Mick Mills jogou 741 partidas pelo Ipswich entre 1966 e 1982 e foi capitão nos títulos da FA Cup de 1978 e da Taça UEFA de 1981."
+  },
+  {
+   "theme": "Recordes e origens",
+   "level": 2,
+   "q": "Quantos golos na liga marcou Ted Phillips na época 1956-57, um recorde do clube?",
+   "options": [
+    "31",
+    "36",
+    "41",
+    "45"
+   ],
+   "answer": 2,
+   "fact": "Ted Phillips marcou 41 golos na liga na Division Three South em 1956-57, um recorde do clube numa única época."
+  },
+  {
+   "theme": "Glória nas taças",
+   "level": 2,
+   "q": "Que competição venceu o Ipswich Town em 1973 ao bater o Norwich City por 4-2 no agregado?",
+   "options": [
+    "Texaco Cup",
+    "Anglo-Italian Cup",
+    "Watney Cup",
+    "League Cup"
+   ],
+   "answer": 0,
+   "fact": "O Ipswich venceu o Norwich City por 2-1 no Carrow Road na final da Texaco Cup de 1973, garantindo o triunfo por 4-2 no agregado."
+  },
+  {
+   "theme": "Era moderna",
+   "level": 2,
+   "q": "Que treinador levou o Ipswich Town a duas subidas consecutivas, da League One à Premier League, em 2023 e 2024?",
+   "options": [
+    "Paul Cook",
+    "Mick McCarthy",
+    "Kieran McKenna",
+    "Roy Keane"
+   ],
+   "answer": 2,
+   "fact": "Kieran McKenna assumiu o comando em dezembro de 2021 e levou o Ipswich a subir da League One em 2023 e a sair do Championship em 2024, pondo fim a 22 anos sem futebol na primeira divisão."
+  },
+  {
+   "theme": "Estádio e adeptos",
+   "level": 3,
+   "q": "Qual é o recorde de espectadores do Ipswich Town em casa, no Portman Road?",
+   "options": [
+    "38 010",
+    "35 142",
+    "30 311",
+    "41 200"
+   ],
+   "answer": 0,
+   "fact": "38 010 espectadores assistiram ao Ipswich–Leeds United na sexta ronda da FA Cup a 8 de março de 1975."
+  },
+  {
+   "theme": "Glória nas taças e na Europa",
+   "level": 3,
+   "q": "Na primeira mão da final da Taça UEFA de 1981, qual jogador do Ipswich marcou o primeiro golo de penálti na vitória por 3-0 sobre o AZ Alkmaar?",
+   "options": [
+    "Frans Thijssen",
+    "Paul Mariner",
+    "John Wark",
+    "Arnold Mühren"
+   ],
+   "answer": 2,
+   "fact": "John Wark marcou de penálti aos 28 minutos na primeira mão, e Frans Thijssen e Paul Mariner marcaram na segunda parte na vitória por 3-0 no Portman Road."
+  },
+  {
+   "theme": "Glória nas taças e na Europa",
+   "level": 3,
+   "q": "O Ipswich Town venceu o Floriana por 14-1 no agregado na ronda preliminar da Taça dos Campeões Europeus de 1962-63. Qual foi o resultado na segunda mão em casa?",
+   "options": [
+    "10-0",
+    "7-0",
+    "9-1",
+    "8-0"
+   ],
+   "answer": 0,
+   "fact": "O Ipswich venceu a segunda mão por 10-0 no Portman Road a 25 de setembro de 1962, recorde do clube numa competição europeia. Ray Crawford marcou cinco golos."
+  },
+  {
+   "theme": "Glória nas taças e na Europa",
+   "level": 3,
+   "q": "Qual clube italiano eliminou o Ipswich Town na primeira ronda da Taça dos Campeões Europeus de 1962-63?",
+   "options": [
+    "Juventus",
+    "AC Milan",
+    "Inter Milan",
+    "Fiorentina"
+   ],
+   "answer": 1,
+   "fact": "O AC Milan venceu a primeira mão por 3-0 em San Siro e perdeu por 2-1 no Portman Road, mas passou por 4-2 no agregado e acabou por vencer a competição."
+  },
+  {
+   "theme": "Recordes e origens",
+   "level": 3,
+   "q": "Qual jogador do Ipswich Town marcou cinco golos na liga num só jogo contra o Southampton em fevereiro de 1981, um recorde do clube?",
+   "options": [
+    "Paul Mariner",
+    "Alan Brazil",
+    "John Wark",
+    "Eric Gates"
+   ],
+   "answer": 1,
+   "fact": "Alan Brazil marcou cinco golos na liga contra o Southampton em fevereiro de 1981, um recorde do clube num único jogo da liga."
+  },
+  {
+   "theme": "Lendas",
+   "level": 3,
+   "q": "Quem era o guarda-redes do Ipswich Town nas finais da FA Cup de 1978 e da Taça UEFA de 1981?",
+   "options": [
+    "Richard Wright",
+    "Laurie Sivell",
+    "David Best",
+    "Paul Cooper"
+   ],
+   "answer": 3,
+   "fact": "Paul Cooper foi o guarda-redes do Ipswich nas duas finais. Chegou ao clube do Birmingham City, primeiro por empréstimo e depois em definitivo."
+  },
+  {
+   "theme": "Recordes e origens",
+   "level": 3,
+   "q": "Quem foi o primeiro jogador do Ipswich Town a ser internacional por Inglaterra?",
+   "options": [
+    "Ray Crawford",
+    "Mick Mills",
+    "Ted Phillips",
+    "Kevin Beattie"
+   ],
+   "answer": 0,
+   "fact": "O avançado Ray Crawford foi o primeiro jogador do Ipswich Town a representar Inglaterra na categoria sénior. É também o melhor marcador de sempre do clube, com 227 golos."
+  },
+  {
+   "theme": "Era moderna",
+   "level": 3,
+   "q": "O Ipswich Town garantiu o regresso imediato à Premier League na última jornada do Championship de 2025-26 com uma vitória por 3-0 sobre que clube?",
+   "options": [
+    "Millwall",
+    "Oxford United",
+    "Sheffield United",
+    "Queens Park Rangers"
+   ],
+   "answer": 3,
+   "fact": "O Ipswich bateu o Queens Park Rangers por 3-0 no Portman Road a 2 de maio de 2026 para terminar em segundo no Championship, depois da despromoção da Premier League em 2024-25."
+  },
+  {
+   "theme": "Identidade do clube",
+   "level": 1,
+   "q": "Em que condado inglês fica Ipswich?",
+   "options": [
+    "Norfolk",
+    "Suffolk",
+    "Essex",
+    "Cambridgeshire"
+   ],
+   "answer": 1,
+   "fact": "Ipswich é a sede do condado de Suffolk, em East Anglia."
+  },
+  {
+   "theme": "Rivalidade",
+   "level": 1,
+   "q": "Qual é o principal rival do Ipswich Town no derby de East Anglia?",
+   "options": [
+    "Colchester United",
+    "Cambridge United",
+    "Norwich City",
+    "Peterborough United"
+   ],
+   "answer": 2,
+   "fact": "O Ipswich e o Norwich City disputam o derby de East Anglia, a maior rivalidade da região."
+  },
+  {
+   "theme": "Títulos",
+   "level": 1,
+   "q": "Quantos títulos da liga inglesa ganhou o Ipswich Town?",
+   "options": [
+    "Um",
+    "Dois",
+    "Três",
+    "Quatro"
+   ],
+   "answer": 0,
+   "fact": "O Ipswich venceu o campeonato inglês uma vez, em 1961-62, na sua primeira época na primeira divisão."
+  },
+  {
+   "theme": "Era moderna",
+   "level": 1,
+   "q": "De que liga saiu o Ipswich Town promovido em 2022-23?",
+   "options": [
+    "League Two",
+    "League One",
+    "Championship",
+    "National League"
+   ],
+   "answer": 1,
+   "fact": "O Ipswich terminou em segundo na League One em 2022-23 com 98 pontos e depois terminou em segundo no Championship em 2023-24 para chegar à Premier League."
+  },
+  {
+   "theme": "Era moderna",
+   "level": 1,
+   "q": "A que clube é que o Ipswich Town contratou o avançado Liam Delap em 2024?",
+   "options": [
+    "Manchester United",
+    "Manchester City",
+    "Liverpool",
+    "Chelsea"
+   ],
+   "answer": 1,
+   "fact": "Liam Delap chegou ao Ipswich vindo do Manchester City em julho de 2024 e marcou 12 golos na Premier League na sua primeira época."
+  },
+  {
+   "theme": "Títulos",
+   "level": 1,
+   "q": "Quantas FA Cups ganhou o Ipswich Town?",
+   "options": [
+    "Duas",
+    "Uma",
+    "Três",
+    "Quatro"
+   ],
+   "answer": 1,
+   "fact": "O Ipswich ganhou a FA Cup uma vez, batendo o Arsenal por 1-0 na final de 1978."
+  },
+  {
+   "theme": "Era moderna",
+   "level": 1,
+   "q": "Em que lugar terminou o Ipswich Town a Premier League de 2024-25?",
+   "options": [
+    "17.º",
+    "18.º",
+    "19.º",
+    "20.º"
+   ],
+   "answer": 2,
+   "fact": "O Ipswich terminou em 19.º com 22 pontos em 2024-25 e desceu ao Championship."
+  },
+  {
+   "theme": "Recordes e origens",
+   "level": 2,
+   "q": "Antes do regresso em 2024, qual tinha sido a última época do Ipswich Town na Premier League?",
+   "options": [
+    "1998-99",
+    "2001-02",
+    "2005-06",
+    "1994-95"
+   ],
+   "answer": 1,
+   "fact": "O Ipswich terminou em 18.º e desceu em 2001-02, e só voltou à Premier League em 2024-25."
+  },
+  {
+   "theme": "Glória nas taças",
+   "level": 2,
+   "q": "Quem foi capitão do Ipswich Town na final da FA Cup de 1978?",
+   "options": [
+    "Mick Mills",
+    "Roger Osborne",
+    "Paul Mariner",
+    "John Wark"
+   ],
+   "answer": 0,
+   "fact": "Mick Mills foi capitão do Ipswich na vitória por 1-0 sobre o Arsenal na final da FA Cup de 1978 e também ergueu a Taça UEFA em 1981."
+  },
+  {
+   "theme": "Lendas",
+   "level": 2,
+   "q": "A que clube é que o Ipswich Town contratou John Wark?",
+   "options": [
+    "Dundee United",
+    "Celtic",
+    "Rangers",
+    "Heart of Midlothian"
+   ],
+   "answer": 0,
+   "fact": "Bobby Robson levou o médio escocês John Wark do Dundee United para o Ipswich, e Wark tornou-se um dos maiores jogadores da história do clube."
+  },
+  {
+   "theme": "Lendas",
+   "level": 2,
+   "q": "A que clube vendeu o Ipswich Town John Wark em 1984?",
+   "options": [
+    "Everton",
+    "Liverpool",
+    "Manchester United",
+    "Celtic"
+   ],
+   "answer": 1,
+   "fact": "John Wark juntou-se ao Liverpool em 1984 depois de nove anos no Portman Road e mais tarde regressou ao Ipswich para uma segunda passagem."
+  },
+  {
+   "theme": "Glória nas taças",
+   "level": 2,
+   "q": "Que clube venceu o Ipswich Town por 4-2 na final do play-off da Division One em 2000?",
+   "options": [
+    "Barnsley",
+    "Bolton Wanderers",
+    "Birmingham City",
+    "Wolverhampton Wanderers"
+   ],
+   "answer": 0,
+   "fact": "O Ipswich venceu o Barnsley por 4-2 em Wembley a 29 de maio de 2000, o último jogo oficial no antigo estádio de Wembley, e regressou à Premier League."
+  },
+  {
+   "theme": "Era moderna",
+   "level": 2,
+   "q": "Quem orientou o Ipswich Town até ao quinto lugar na Premier League de 2000-01?",
+   "options": [
+    "George Burley",
+    "Joe Royle",
+    "John Lyall",
+    "Jim Magilton"
+   ],
+   "answer": 0,
+   "fact": "George Burley devolveu o Ipswich à Premier League em 2000 e levou-o ao quinto lugar em 2000-01, garantindo um lugar na Taça UEFA e o prémio de Treinador da Época."
+  },
+  {
+   "theme": "Lendas",
+   "level": 2,
+   "q": "Qual avançado do Ipswich Town marcou 19 golos na Premier League em 2000-01?",
+   "options": [
+    "James Scowcroft",
+    "Marcus Stewart",
+    "Martijn Reuser",
+    "Matt Holland"
+   ],
+   "answer": 1,
+   "fact": "Marcus Stewart marcou 19 golos na liga em 2000-01, apenas atrás de Jimmy Floyd Hasselbaink na tabela de marcadores da Premier League."
+  },
+  {
+   "theme": "Era moderna",
+   "level": 2,
+   "q": "A que clube é que o Ipswich Town contratou Omari Hutchinson em definitivo em 2024?",
+   "options": [
+    "Chelsea",
+    "Arsenal",
+    "Tottenham Hotspur",
+    "West Ham United"
+   ],
+   "answer": 0,
+   "fact": "O Ipswich contratou Omari Hutchinson ao Chelsea em junho de 2024 por um valor recorde do clube, depois de ele ter estado emprestado no Portman Road na época 2023-24."
+  },
+  {
+   "theme": "Glória nas taças",
+   "level": 2,
+   "q": "Que clube venceu o Ipswich Town na meia-final da FA Cup de 1978?",
+   "options": [
+    "Liverpool",
+    "West Bromwich Albion",
+    "Leeds United",
+    "Manchester United"
+   ],
+   "answer": 1,
+   "fact": "O Ipswich venceu o West Bromwich Albion por 3-1 em Highbury na meia-final da FA Cup de 1978, com golos de Brian Talbot, Mick Mills e John Wark."
+  },
+  {
+   "theme": "Estádio e adeptos",
+   "level": 2,
+   "q": "Qual é a lotação aproximada do Portman Road?",
+   "options": [
+    "Cerca de 22 000",
+    "Cerca de 29 700",
+    "Cerca de 35 000",
+    "Cerca de 38 000"
+   ],
+   "answer": 1,
+   "fact": "O Portman Road tem cerca de 29 700 lugares depois das obras, e o recorde de assistência é de 38 010 em 1975."
+  },
+  {
+   "theme": "Lendas",
+   "level": 2,
+   "q": "Que dois internacionais neerlandeses jogaram pelo Ipswich Town no início dos anos 1980?",
+   "options": [
+    "Frans Thijssen e Arnold Mühren",
+    "Johan Cruyff e Ruud Gullit",
+    "Marco van Basten e Frank Rijkaard",
+    "Dennis Bergkamp e Marc Overmars"
+   ],
+   "answer": 0,
+   "fact": "Frans Thijssen e Arnold Mühren chegaram ao Ipswich no final dos anos 1970 e ajudaram a equipa de Bobby Robson a vencer a Taça UEFA em 1981."
+  },
+  {
+   "theme": "Era moderna",
+   "level": 2,
+   "q": "Quem era o treinador do Ipswich Town na primeira época da Premier League, em 1992-93?",
+   "options": [
+    "John Lyall",
+    "Bobby Ferguson",
+    "George Burley",
+    "Bobby Robson"
+   ],
+   "answer": 0,
+   "fact": "John Lyall conduziu o Ipswich de volta à primeira divisão como campeão da Division Two em 1991-92 e orientou o clube na primeira época da Premier League."
+  },
+  {
+   "theme": "Lendas",
+   "level": 3,
+   "q": "Durante quanto tempo foi Bobby Robson treinador do Ipswich Town?",
+   "options": [
+    "9 anos",
+    "11 anos",
+    "13 anos",
+    "15 anos"
+   ],
+   "answer": 2,
+   "fact": "Bobby Robson orientou o Ipswich entre 1969 e 1982, vencendo a FA Cup em 1978 e a Taça UEFA em 1981 antes de se tornar selecionador de Inglaterra."
+  },
+  {
+   "theme": "Glória nas taças e na Europa",
+   "level": 3,
+   "q": "Quantos golos marcou John Wark em todas as competições na época 1980-81?",
+   "options": [
+    "26",
+    "31",
+    "36",
+    "41"
+   ],
+   "answer": 2,
+   "fact": "John Wark marcou 36 golos em 1980-81, incluindo 14 na Taça UEFA, e foi eleito Jogador do Ano da PFA."
+  },
+  {
+   "theme": "Lendas",
+   "level": 3,
+   "q": "Qual capitão do Ipswich Town liderou Inglaterra no Mundial de 1982?",
+   "options": [
+    "Mick Mills",
+    "Terry Butcher",
+    "Bryan Robson",
+    "Peter Shilton"
+   ],
+   "answer": 0,
+   "fact": "Mick Mills foi capitão de Inglaterra no Mundial de 1982, em Espanha, e somou 42 internacionalizações."
+  },
+  {
+   "theme": "Era moderna",
+   "level": 3,
+   "q": "Qual guarda-redes do Ipswich Town se juntou ao Arsenal em 2001?",
+   "options": [
+    "Kelvin Davis",
+    "Richard Wright",
+    "Paul Cooper",
+    "James Pullen"
+   ],
+   "answer": 1,
+   "fact": "Richard Wright saiu da formação do Ipswich, defendeu um penálti na final do play-off de 2000 e juntou-se ao Arsenal em 2001."
+  },
+  {
+   "theme": "Era moderna",
+   "level": 3,
+   "q": "Quem era o treinador do Ipswich Town quando o clube desceu da Premier League em 1994-95?",
+   "options": [
+    "John Lyall",
+    "George Burley",
+    "Bobby Ferguson",
+    "John Duncan"
+   ],
+   "answer": 1,
+   "fact": "George Burley substituiu John Lyall em dezembro de 1994, não conseguiu evitar a despromoção em 1994-95 e mais tarde levou o Ipswich de volta à Premier League em 2000."
+  },
+  {
+   "theme": "Recordes e origens",
+   "level": 3,
+   "q": "Em quantas épocas jogou o Ipswich Town na Premier League, até 2024-25 inclusive?",
+   "options": [
+    "Quatro",
+    "Cinco",
+    "Seis",
+    "Sete"
+   ],
+   "answer": 2,
+   "fact": "O Ipswich jogou na Premier League em 1992-93, 1993-94, 1994-95, 2000-01, 2001-02 e 2024-25."
+  },
+  {
+   "theme": "Glória nas taças",
+   "level": 3,
+   "q": "Quem orientava o Ipswich Town quando o clube venceu a Texaco Cup em 1973?",
+   "options": [
+    "Bobby Robson",
+    "Alf Ramsey",
+    "John Lyall",
+    "Bobby Ferguson"
+   ],
+   "answer": 0,
+   "fact": "O Ipswich de Bobby Robson venceu o Norwich City por 4-2 no agregado na final da Texaco Cup de 1973, o primeiro troféu do seu mandato."
+  },
+  {
+   "theme": "Lendas",
+   "level": 3,
+   "q": "Qual jogador do Ipswich Town venceu o prémio de Jogador do Ano da PFA em 1981?",
+   "options": [
+    "John Wark",
+    "Paul Mariner",
+    "Mick Mills",
+    "Frans Thijssen"
+   ],
+   "answer": 0,
+   "fact": "John Wark venceu o prémio de Jogador do Ano da PFA depois de marcar 36 golos a partir do meio-campo na época 1980-81."
+  },
+  {
+   "theme": "Títulos",
+   "level": 3,
+   "q": "Qual é a melhor classificação do Ipswich Town na Premier League?",
+   "options": [
+    "3.º",
+    "4.º",
+    "5.º",
+    "6.º"
+   ],
+   "answer": 2,
+   "fact": "O Ipswich terminou em quinto na Premier League de 2000-01, a sua melhor classificação desde o início da competição em 1992."
+  },
+  {
+   "theme": "Recordes e origens",
+   "level": 3,
+   "q": "Que clube terminou acima do Ipswich Town, em segundo lugar, na First Division de 1980-81?",
+   "options": [
+    "Liverpool",
+    "Aston Villa",
+    "Everton",
+    "Nottingham Forest"
+   ],
+   "answer": 1,
+   "fact": "O Aston Villa venceu o título da First Division em 1980-81, com o Ipswich em segundo e a vencer a Taça UEFA na mesma época."
+  }
+ ]
+}

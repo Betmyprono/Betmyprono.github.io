@@ -1,0 +1,434 @@
+{
+ "id": "exeter-city",
+ "questions": [
+  {
+   "theme": "Identidade do clube",
+   "level": 1,
+   "q": "Qual é o estádio do Exeter City?",
+   "options": ["St James Park", "Home Park", "St Mary's Stadium", "The Valley"],
+   "answer": 0,
+   "fact": "O Exeter City joga em St James Park desde a fundação do clube, em 1901."
+  },
+  {
+   "theme": "Identidade do clube",
+   "level": 1,
+   "q": "Qual é a principal alcunha do Exeter City?",
+   "options": ["The Grecians", "The Pilgrims", "The Gulls", "The Cobblers"],
+   "answer": 0,
+   "fact": "O Exeter City é conhecido como os Grecians. A origem da alcunha ainda é discutida."
+  },
+  {
+   "theme": "Identidade do clube",
+   "level": 1,
+   "q": "Em que ano foi fundado o Exeter City?",
+   "options": ["1885", "1901", "1892", "1910"],
+   "answer": 1,
+   "fact": "O Exeter City foi fundado em 1901, a partir do Exeter United e do St Sidwell's United."
+  },
+  {
+   "theme": "Identidade do clube",
+   "level": 1,
+   "q": "Quais são as cores tradicionais do Exeter City em casa?",
+   "options": ["Vinho e azul", "Vermelho e branco às riscas", "Verde e branco", "Amarelo e verde"],
+   "answer": 1,
+   "fact": "O Exeter enverga camisolas às riscas vermelhas e brancas desde 1910, depois de trocar o verde e branco."
+  },
+  {
+   "theme": "Identidade do clube",
+   "level": 1,
+   "q": "Em que condado inglês está sediado o Exeter City?",
+   "options": ["Devon", "Cornwall", "Somerset", "Dorset"],
+   "answer": 0,
+   "fact": "O Exeter City está sediado em Exeter, no condado de Devon, no sudoeste de Inglaterra."
+  },
+  {
+   "theme": "Identidade do clube",
+   "level": 1,
+   "q": "Quem é dono do Exeter City desde 2003?",
+   "options": ["The Supporters' Trust", "Uma sociedade de capital privado", "O município local", "A Universidade de Exeter"],
+   "answer": 0,
+   "fact": "O Exeter City Supporters' Trust é dono do clube desde 2003."
+  },
+  {
+   "theme": "Estádio e adeptos",
+   "level": 1,
+   "q": "Como se chama a grande bancada coberta de St James Park?",
+   "options": ["The Big Bank", "The Kop", "The Holte End", "The Trent End"],
+   "answer": 0,
+   "fact": "The Big Bank é a grande bancada coberta atrás de uma das balizas de St James Park."
+  },
+  {
+   "theme": "Palmarés",
+   "level": 1,
+   "q": "Que título de liga venceu o Exeter City em 1989–90?",
+   "options": ["Fourth Division", "Third Division", "League One", "Conference"],
+   "answer": 0,
+   "fact": "O Exeter venceu o título da Fourth Division em 1989–90, com o treinador Terry Cooper."
+  },
+  {
+   "theme": "Palmarés",
+   "level": 1,
+   "q": "Quantas vezes o Exeter City chegou aos quartos de final da FA Cup?",
+   "options": ["1", "2", "3", "4"],
+   "answer": 1,
+   "fact": "O Exeter chegou aos quartos de final da FA Cup duas vezes: em 1930–31 e em 1980–81."
+  },
+  {
+   "theme": "Recordes e origens",
+   "level": 1,
+   "q": "Em que ano o Exeter City jogou pela primeira vez na Football League?",
+   "options": ["1920", "1904", "1931", "1958"],
+   "answer": 0,
+   "fact": "O Exeter tornou-se um dos fundadores da Football League Third Division em 1920."
+  },
+  {
+   "theme": "Recordes e origens",
+   "level": 1,
+   "q": "A que liga se juntou o Exeter City em 1904?",
+   "options": ["Southern League", "Football League", "Western League", "Isthmian League"],
+   "answer": 0,
+   "fact": "O Exeter juntou-se à Division One da Southern League em 1904."
+  },
+  {
+   "theme": "Era moderna",
+   "level": 1,
+   "q": "Em que ano o Exeter City regressou à Football League depois da Conference?",
+   "options": ["2003", "2007", "2008", "2010"],
+   "answer": 2,
+   "fact": "O Exeter regressou à Football League em 2008, depois de cinco temporadas na Conference."
+  },
+  {
+   "theme": "Era moderna",
+   "level": 1,
+   "q": "Quem marcou o golo do Exeter City na final do play-off da Conference de 2008?",
+   "options": ["Rob Edwards", "Ryan Harley", "Jamie Cureton", "Adam Stansfield"],
+   "answer": 0,
+   "fact": "Rob Edwards marcou o único golo na vitória do Exeter sobre o Cambridge United por 1–0 em Wembley, em 2008."
+  },
+  {
+   "theme": "Glória na Taça",
+   "level": 1,
+   "q": "Que clube da Premier League empatou 0–0 com o Exeter City em Old Trafford na FA Cup de 2005?",
+   "options": ["Liverpool", "Arsenal", "Manchester United", "Chelsea"],
+   "answer": 2,
+   "fact": "O Exeter empatou 0–0 em Old Trafford na terceira eliminatória da FA Cup em janeiro de 2005, antes de perder o desempate."
+  },
+  {
+   "theme": "Estádio e adeptos",
+   "level": 1,
+   "q": "Qual é a capacidade aproximada de St James Park?",
+   "options": ["8,720", "5,300", "12,000", "6,500"],
+   "answer": 0,
+   "fact": "St James Park tem uma capacidade de cerca de 8,720."
+  },
+  {
+   "theme": "Era moderna",
+   "level": 2,
+   "q": "Que treinador regressou ao Exeter City para uma segunda passagem em março de 2026?",
+   "options": ["Matt Taylor", "Gary Caldwell", "Paul Tisdale", "Dan Green"],
+   "answer": 0,
+   "fact": "Matt Taylor regressou como treinador do Exeter em março de 2026, depois da saída de Gary Caldwell."
+  },
+  {
+   "theme": "História do clube",
+   "level": 2,
+   "q": "Que treinador esteve no comando do Exeter City durante doze anos, até 2018?",
+   "options": ["Paul Tisdale", "Matt Taylor", "Terry Cooper", "Alan Ball"],
+   "answer": 0,
+   "fact": "Paul Tisdale treinou o Exeter de 2006 a 2018 e levou o clube da Conference à League One."
+  },
+  {
+   "theme": "História do clube",
+   "level": 2,
+   "q": "Que treinador levou o Exeter City ao título da Fourth Division em 1989–90?",
+   "options": ["Terry Cooper", "Alan Ball", "Bobby Saxton", "Paul Tisdale"],
+   "answer": 0,
+   "fact": "Terry Cooper levou o Exeter ao título da Fourth Division em 1989–90."
+  },
+  {
+   "theme": "Glória na Taça",
+   "level": 2,
+   "q": "Que clube venceu o Exeter City num desempate em St James Park nos quartos de final da FA Cup de 1931?",
+   "options": ["Sunderland", "Arsenal", "Aston Villa", "Everton"],
+   "answer": 0,
+   "fact": "O Sunderland venceu o Exeter num desempate em St James Park nos quartos de final da FA Cup de 1931."
+  },
+  {
+   "theme": "Recordes e origens",
+   "level": 2,
+   "q": "O recorde de assistência do Exeter City em casa, 20,984, foi fixado contra que clube em 1931?",
+   "options": ["Sunderland", "Leeds United", "Tottenham Hotspur", "Wolverhampton Wanderers"],
+   "answer": 0,
+   "fact": "O recorde de assistência em St James Park foi de 20,984, no desempate da FA Cup com o Sunderland em 1931."
+  },
+  {
+   "theme": "Recordes e origens",
+   "level": 2,
+   "q": "A maior vitória do Exeter City na FA Cup, 14–0 em 1908, foi contra que clube?",
+   "options": ["Weymouth", "Torquay United", "Plymouth Argyle", "Exeter United"],
+   "answer": 0,
+   "fact": "O Exeter venceu o Weymouth por 14–0 nas eliminatórias da FA Cup de 1908–09, com James 'Daisy' Bell a marcar seis."
+  },
+  {
+   "theme": "Glória na Taça",
+   "level": 2,
+   "q": "Até que eliminatória da FA Cup chegou o Exeter City em 1980–81?",
+   "options": ["Quartos de final", "Meias-finais", "Quarta eliminatória", "Terceira eliminatória"],
+   "answer": 0,
+   "fact": "O Exeter chegou aos quartos de final da FA Cup em 1980–81, a sua melhor campanha a par na competição."
+  },
+  {
+   "theme": "História do clube",
+   "level": 2,
+   "q": "Porque foi invulgar a despromoção do Exeter City em 2003?",
+   "options": [
+    "Foi o primeiro clube despromovido automaticamente sem terminar no último lugar",
+    "Foi o primeiro clube castigado com perda de pontos por razões financeiras",
+    "Foi o primeiro clube a demitir-se da liga",
+    "Foi o primeiro clube despromovido depois de um play-off"
+   ],
+   "answer": 0,
+   "fact": "Em 2003, o Exeter tornou-se o primeiro clube despromovido automaticamente sem terminar no último lugar da liga."
+  },
+  {
+   "theme": "Glória na Taça",
+   "level": 2,
+   "q": "Que clube venceu o Exeter City na final do play-off da Conference de 2007?",
+   "options": ["Morecambe", "Cambridge United", "Oxford United", "Torquay United"],
+   "answer": 0,
+   "fact": "O Morecambe venceu o Exeter por 2–1 na final do play-off da Conference de 2007, em Wembley."
+  },
+  {
+   "theme": "Lendas",
+   "level": 2,
+   "q": "Quem é o melhor marcador de sempre do Exeter City?",
+   "options": ["Tony Kellow", "Adam Stansfield", "Alan Banks", "Fred Whitlow"],
+   "answer": 0,
+   "fact": "Tony Kellow é o melhor marcador de sempre do Exeter City, um herói do final dos anos 1970 e início dos anos 1980."
+  },
+  {
+   "theme": "Lendas",
+   "level": 2,
+   "q": "Quem detém o recorde de jogos na liga do Exeter City, com 495?",
+   "options": ["Arnold Mitchell", "Tony Kellow", "Dick Pym", "John Delve"],
+   "answer": 0,
+   "fact": "Arnold Mitchell disputou 495 jogos na liga pelo Exeter entre 1952 e 1966."
+  },
+  {
+   "theme": "Lendas",
+   "level": 2,
+   "q": "Que prémio venceu Ollie Watkins pela temporada 2016–17 no Exeter City?",
+   "options": ["EFL Young Player of the Season", "League Two Golden Boot", "EFL Player of the Season", "PFA Team of the Year"],
+   "answer": 0,
+   "fact": "Ollie Watkins foi eleito EFL Young Player of the Season de 2016–17 enquanto estava no Exeter."
+  },
+  {
+   "theme": "Lendas",
+   "level": 2,
+   "q": "Que número de camisola o Exeter City retirou após a morte de Adam Stansfield em 2010?",
+   "options": ["9", "10", "7", "11"],
+   "answer": 0,
+   "fact": "O Exeter retirou a camisola número 9 depois de Adam Stansfield ter morrido de cancro em agosto de 2010."
+  },
+  {
+   "theme": "História do clube",
+   "level": 2,
+   "q": "Que estrela da música pop foi nomeada diretor honorário do Exeter City em 2002?",
+   "options": ["Michael Jackson", "Elton John", "Rod Stewart", "Sting"],
+   "answer": 0,
+   "fact": "O cantor pop Michael Jackson foi nomeado diretor honorário do Exeter City em 2002."
+  },
+  {
+   "theme": "Lendas",
+   "level": 2,
+   "q": "Que clube comprou o guarda-redes Dick Pym ao Exeter City por £5,000 em 1921?",
+   "options": ["Bolton Wanderers", "Manchester United", "Aston Villa", "Sunderland"],
+   "answer": 0,
+   "fact": "Dick Pym juntou-se ao Bolton Wanderers em 1921. Os £5,000 ajudaram o Exeter a comprar St James Park."
+  },
+  {
+   "theme": "Glória na Taça",
+   "level": 2,
+   "q": "Que clube da Premier League empatou 2–2 com o Exeter City na FA Cup em janeiro de 2016?",
+   "options": ["Liverpool", "Manchester United", "Arsenal", "Chelsea"],
+   "answer": 0,
+   "fact": "O Exeter empatou 2–2 em casa com o Liverpool na terceira eliminatória da FA Cup em janeiro de 2016."
+  },
+  {
+   "theme": "Era moderna",
+   "level": 2,
+   "q": "Quem foi o melhor marcador do Exeter City na liga em 2025–26?",
+   "options": ["Jayden Wareham", "Sam Nombe", "Jevani Brown", "Alex Fisher"],
+   "answer": 0,
+   "fact": "Jayden Wareham foi o melhor marcador do Exeter na liga em 2025–26, a temporada em que o clube desceu."
+  },
+  {
+   "theme": "Era moderna",
+   "level": 2,
+   "q": "Que treinador levou o Exeter City à subida como vice-campeão da League Two em 2021–22?",
+   "options": ["Matt Taylor", "Paul Tisdale", "Kevin Nicholson", "Gary Caldwell"],
+   "answer": 0,
+   "fact": "Matt Taylor levou o Exeter à subida como vice-campeão da League Two em 2021–22."
+  },
+  {
+   "theme": "Era moderna",
+   "level": 2,
+   "q": "Que treinador o Exeter City contratou em outubro de 2022?",
+   "options": ["Gary Caldwell", "Matt Taylor", "Paul Tisdale", "Dan Green"],
+   "answer": 0,
+   "fact": "Gary Caldwell foi nomeado treinador do Exeter em outubro de 2022 e ficou no clube até fevereiro de 2026."
+  },
+  {
+   "theme": "Estádio e adeptos",
+   "level": 2,
+   "q": "Que tipo de bancada é o Big Bank em St James Park?",
+   "options": ["Uma bancada coberta em pé", "Uma bancada com lugares sentados", "Uma bancada descoberta em pé", "Uma bancada temporária"],
+   "answer": 0,
+   "fact": "O Big Bank em St James Park é uma bancada coberta em pé e uma das imagens mais famosas da League Two."
+  },
+  {
+   "theme": "História do clube",
+   "level": 3,
+   "q": "Qual foi o resultado quando o Brasil disputou o seu primeiro jogo de sempre, contra o Exeter City, em julho de 1914?",
+   "options": ["Brasil 2–0 Exeter City", "Brasil 3–3 Exeter City", "Exeter City 2–0 Brasil", "Brasil 3–1 Exeter City"],
+   "answer": 0,
+   "fact": "O Brasil disputou o seu primeiro jogo de sempre contra o Exeter City a 21 de julho de 1914, vencendo por 2–0 no Rio de Janeiro."
+  },
+  {
+   "theme": "História do clube",
+   "level": 3,
+   "q": "Que dois países o Exeter City visitou na digressão do verão de 1914?",
+   "options": ["Argentina e Brasil", "Uruguai e Brasil", "Brasil e Chile", "Argentina e Uruguai"],
+   "answer": 0,
+   "fact": "A digressão do Exeter pela América do Sul em 1914 incluiu jogos na Argentina e no Brasil."
+  },
+  {
+   "theme": "Recordes e origens",
+   "level": 3,
+   "q": "Que clube venceu o Exeter City por 9–0 na liga em 1948?",
+   "options": ["Notts County", "Northampton Town", "Plymouth Argyle", "Torquay United"],
+   "answer": 0,
+   "fact": "A pior derrota do Exeter na liga foi 0–9 contra o Notts County em 1948. Também perdeu 0–9 com o Northampton Town em 1958."
+  },
+  {
+   "theme": "Glória na Taça",
+   "level": 3,
+   "q": "A derrota do Exeter City por 10–1 com o Manchester City em janeiro de 2026 foi em que competição?",
+   "options": ["FA Cup", "EFL Cup", "EFL Trophy", "League One"],
+   "answer": 0,
+   "fact": "O Exeter perdeu por 10–1 em casa do Manchester City na terceira eliminatória da FA Cup a 10 de janeiro de 2026."
+  },
+  {
+   "theme": "Glória na Taça",
+   "level": 3,
+   "q": "Quem marcou o golo do Exeter City na derrota por 10–1 na FA Cup em casa do Manchester City em 2026?",
+   "options": ["George Birch", "Jayden Wareham", "Jake Doyle-Hayes", "Jack Fitzwater"],
+   "answer": 0,
+   "fact": "George Birch marcou um golo de longa distância para o Exeter na derrota por 10–1 na FA Cup em casa do Manchester City em 2026."
+  },
+  {
+   "theme": "História do clube",
+   "level": 3,
+   "q": "Em que ano o Exeter City desceu da Football League para a Conference?",
+   "options": ["2003", "2001", "2005", "2007"],
+   "answer": 0,
+   "fact": "O Exeter desceu da Football League para a Conference em 2003."
+  },
+  {
+   "theme": "Glória na Taça",
+   "level": 3,
+   "q": "Quem ganhou o desempate da terceira eliminatória da FA Cup de 2005 entre o Exeter City e o Manchester United?",
+   "options": ["Manchester United", "Exeter City", "O empate foi a segundo desempate", "Nenhum, foi repetido outra vez"],
+   "answer": 0,
+   "fact": "O Manchester United venceu o desempate da terceira eliminatória da FA Cup de 2005 com o Exeter, após o 0–0 em Old Trafford."
+  },
+  {
+   "theme": "Era moderna",
+   "level": 3,
+   "q": "Em 2017, o Exeter City vendeu Ollie Watkins a que clube?",
+   "options": ["Brentford", "Aston Villa", "Brighton & Hove Albion", "Southampton"],
+   "answer": 0,
+   "fact": "O Exeter vendeu Ollie Watkins ao Brentford em 2017 por um valor recorde do clube."
+  },
+  {
+   "theme": "Era moderna",
+   "level": 3,
+   "q": "Quanto emprestou o Supporters' Trust ao Exeter City em 2024–25 para manter o clube à tona?",
+   "options": ["£100,000", "£300,000", "£600,000", "£1.2 milhões"],
+   "answer": 2,
+   "fact": "O Supporters' Trust emprestou £600,000 ao Exeter City em 2024–25, depois de o clube ter gasto em excesso."
+  },
+  {
+   "theme": "Era moderna",
+   "level": 3,
+   "q": "Que treinador deixou o Exeter City em fevereiro de 2026, na temporada em que o clube desceu?",
+   "options": ["Gary Caldwell", "Matt Taylor", "Dan Green", "Kevin Nicholson"],
+   "answer": 0,
+   "fact": "Gary Caldwell deixou o Exeter em fevereiro de 2026, antes da despromoção do clube à League Two."
+  },
+  {
+   "theme": "Recordes e origens",
+   "level": 3,
+   "q": "Quantas vitórias na liga fora de casa registou o Exeter City em 2016–17, recorde do clube?",
+   "options": ["9", "11", "13", "15"],
+   "answer": 2,
+   "fact": "O Exeter estabeleceu um recorde do clube com 13 vitórias na liga fora de casa na temporada 2016–17."
+  },
+  {
+   "theme": "Lendas",
+   "level": 3,
+   "q": "Que jogador do Exeter City foi eleito o favorito de sempre dos adeptos num inquérito da PFA de 2007?",
+   "options": ["Alan Banks", "Tony Kellow", "Adam Stansfield", "Arnold Mitchell"],
+   "answer": 0,
+   "fact": "Alan Banks foi eleito o jogador favorito de sempre dos adeptos do Exeter num inquérito da PFA de 2007."
+  },
+  {
+   "theme": "História do clube",
+   "level": 3,
+   "q": "Em que temporada o Exeter City terminou vice-campeão da Third Division South, a sua melhor classificação na liga?",
+   "options": ["1930–31", "1932–33", "1946–47", "1958–59"],
+   "answer": 1,
+   "fact": "O Exeter terminou vice-campeão da Third Division South em 1932–33."
+  },
+  {
+   "theme": "Identidade do clube",
+   "level": 3,
+   "q": "Quem era o presidente do Exeter City em 2026?",
+   "options": ["Wilf Walsh", "Nick Hawker", "Richard Pym", "Laurence Overend"],
+   "answer": 0,
+   "fact": "Wilf Walsh era o presidente do Exeter City em 2026."
+  },
+  {
+   "theme": "História do clube",
+   "level": 3,
+   "q": "Em que data o Brasil defrontou o Exeter City no Rio de Janeiro?",
+   "options": ["21 de julho de 1914", "14 de junho de 1914", "21 de julho de 1920", "10 de setembro de 1904"],
+   "answer": 0,
+   "fact": "O jogo Brasil–Exeter City realizou-se a 21 de julho de 1914 no Estádio das Laranjeiras."
+  },
+  {
+   "theme": "Glória na Taça",
+   "level": 3,
+   "q": "Em que temporada o Exeter City chegou pela primeira vez aos quartos de final da FA Cup?",
+   "options": ["1930–31", "1910–11", "1948–49", "1980–81"],
+   "answer": 0,
+   "fact": "O Exeter chegou aos quartos de final da FA Cup pela primeira vez na temporada 1930–31."
+  },
+  {
+   "theme": "História do clube",
+   "level": 3,
+   "q": "Quantas temporadas passou o Exeter City na Conference entre 2003 e 2008?",
+   "options": ["3", "4", "5", "6"],
+   "answer": 2,
+   "fact": "O Exeter passou cinco temporadas na Conference antes de regressar à Football League em 2008."
+  },
+  {
+   "theme": "História do clube",
+   "level": 3,
+   "q": "Quem era o treinador do Exeter City quando perdeu a final do play-off da League Two de 2017 com o Blackpool?",
+   "options": ["Paul Tisdale", "Matt Taylor", "Gary Caldwell", "Terry Cooper"],
+   "answer": 0,
+   "fact": "Paul Tisdale era o treinador do Exeter quando perdeu por 2–1 com o Blackpool na final do play-off da League Two de 2017."
+  }
+ ]
+}

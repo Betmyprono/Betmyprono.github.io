@@ -1,0 +1,694 @@
+{
+  "id": "crystal-palace",
+  "questions": [
+    {
+      "theme": "Estádio e adeptos",
+      "level": 1,
+      "q": "Qual é o estádio do Crystal Palace?",
+      "options": [
+        "The Valley",
+        "Vicarage Road",
+        "Selhurst Park",
+        "Craven Cottage"
+      ],
+      "answer": 2,
+      "fact": "Selhurst Park, em South Norwood, é a casa do Crystal Palace desde 1924."
+    },
+    {
+      "theme": "Identidade do clube",
+      "level": 1,
+      "q": "Qual é a principal alcunha do Crystal Palace?",
+      "options": [
+        "The Seagulls",
+        "The Eagles",
+        "The Bees",
+        "The Hammers"
+      ],
+      "answer": 1,
+      "fact": "O Palace tem a alcunha de Águias desde 1973, quando o treinador Malcolm Allison importou a ideia do clube português Benfica."
+    },
+    {
+      "theme": "Identidade do clube",
+      "level": 1,
+      "q": "Quais são as cores tradicionais do Crystal Palace em casa?",
+      "options": [
+        "Raias vermelhas e azuis",
+        "Grená e azul-céu",
+        "Raias pretas e brancas",
+        "Todo de branco"
+      ],
+      "answer": 0,
+      "fact": "O Palace passou do grená e azul para as riscas vermelhas e azuis em 1973, e as cores ficaram no clube desde então."
+    },
+    {
+      "theme": "Identidade do clube",
+      "level": 1,
+      "q": "Em que cidade está sediado o Crystal Palace?",
+      "options": [
+        "Birmingham",
+        "Brighton",
+        "Londres",
+        "Nottingham"
+      ],
+      "answer": 2,
+      "fact": "O Crystal Palace é um clube do sul de Londres, sediado no borough de Croydon, em Selhurst Park."
+    },
+    {
+      "theme": "Estádio e adeptos",
+      "level": 1,
+      "q": "Que canção dos The Dave Clark Five é o hino do Crystal Palace?",
+      "options": [
+        "Hey Jude",
+        "Sweet Caroline",
+        "Wonderwall",
+        "Glad All Over"
+      ],
+      "answer": 3,
+      "fact": "O êxito «Glad All Over» dos The Dave Clark Five é tocado em Selhurst Park antes do apito inicial e cantado pelos adeptos do Palace durante os jogos."
+    },
+    {
+      "theme": "Rivalidade",
+      "level": 1,
+      "q": "Qual é o principal rival do Crystal Palace no dérbi M23?",
+      "options": [
+        "Charlton Athletic",
+        "Millwall",
+        "Fulham",
+        "Brighton & Hove Albion"
+      ],
+      "answer": 3,
+      "fact": "A rivalidade com o Brighton & Hove Albion chama-se dérbi M23, por causa da autoestrada que liga o sul de Londres à costa sul."
+    },
+    {
+      "theme": "Lendas",
+      "level": 1,
+      "q": "Que avançado do Crystal Palace marcou 117 golos pelo clube antes de se juntar ao Arsenal em 1991?",
+      "options": [
+        "Mark Bright",
+        "Dougie Freedman",
+        "Ian Wright",
+        "Andrew Johnson"
+      ],
+      "answer": 2,
+      "fact": "Ian Wright chegou ao Palace vindo do Greenwich Borough em 1985 e marcou 117 golos em 277 jogos antes de se mudar para o Arsenal."
+    },
+    {
+      "theme": "Glória na Taça",
+      "level": 1,
+      "q": "Que grande troféu venceu o Crystal Palace pela primeira vez em maio de 2025?",
+      "options": [
+        "FA Cup",
+        "EFL Cup",
+        "Liga Europa da UEFA",
+        "FA Community Shield"
+      ],
+      "answer": 0,
+      "fact": "O Palace de Oliver Glasner venceu o Manchester City por 1-0 em Wembley a 17 de maio de 2025 e levantou a FA Cup, o primeiro grande troféu do clube."
+    },
+    {
+      "theme": "Origens e história",
+      "level": 2,
+      "q": "Em que ano foi fundado o clube profissional Crystal Palace?",
+      "options": [
+        "1886",
+        "1924",
+        "1905",
+        "1919"
+      ],
+      "answer": 2,
+      "fact": "O Crystal Palace FC foi fundado a 10 de setembro de 1905 e tornou-se profissional nesse ano. O emblema de 2022 restaurou 1861, o ano de uma equipa anterior do Palace ligada ao mesmo recinto."
+    },
+    {
+      "theme": "Origens e história",
+      "level": 2,
+      "q": "Em que ano se mudou o Crystal Palace para Selhurst Park?",
+      "options": [
+        "1931",
+        "1924",
+        "1919",
+        "1948"
+      ],
+      "answer": 1,
+      "fact": "Selhurst Park abriu em 1924 e tem sido a casa do Crystal Palace desde então."
+    },
+    {
+      "theme": "Identidade do clube",
+      "level": 2,
+      "q": "Que treinador mudou a alcunha do Palace para as Águias em 1973?",
+      "options": [
+        "Steve Coppell",
+        "Malcolm Allison",
+        "Terry Venables",
+        "Bert Head"
+      ],
+      "answer": 1,
+      "fact": "Malcolm Allison assumiu em 1973 e mudou a alcunha de Glaziers para Eagles, inspirado no Benfica. Também mudou o equipamento para riscas vermelhas e azuis."
+    },
+    {
+      "theme": "Lendas",
+      "level": 2,
+      "q": "Que treinador levou o Crystal Palace ao título da Second Division em 1978-79?",
+      "options": [
+        "Terry Venables",
+        "Alan Mullery",
+        "Malcolm Allison",
+        "Steve Coppell"
+      ],
+      "answer": 0,
+      "fact": "Terry Venables treinou o Palace de 1976 a 1980. A sua equipa jovem e ofensiva venceu a Second Division em 1978-79 e ficou conhecida como «Team of the Eighties»."
+    },
+    {
+      "theme": "Glória na Taça",
+      "level": 2,
+      "q": "Quem marcou duas vezes pelo Crystal Palace no 3-3 com o Manchester United na final da FA Cup de 1990?",
+      "options": [
+        "Mark Bright",
+        "John Salako",
+        "Geoff Thomas",
+        "Ian Wright"
+      ],
+      "answer": 3,
+      "fact": "Ian Wright marcou duas vezes e Gary O'Reilly uma, enquanto o Palace empatou 3-3 com o Manchester United em Wembley. O United venceu a repetição por 1-0."
+    },
+    {
+      "theme": "Glória na Taça",
+      "level": 2,
+      "q": "Que troféu venceu o Crystal Palace em 1991 ao vencer o Everton por 4-1 após prolongamento em Wembley?",
+      "options": [
+        "Full Members Cup",
+        "EFL Cup",
+        "Taça Anglo-Italiana",
+        "FA Charity Shield"
+      ],
+      "answer": 0,
+      "fact": "O Palace venceu o Everton por 4-1 após prolongamento a 7 de abril de 1991 e ganhou a Full Members Cup, também conhecida como Zenith Data Systems Cup. Ian Wright marcou duas vezes no prolongamento."
+    },
+    {
+      "theme": "Era moderna",
+      "level": 2,
+      "q": "Quem marcou o único golo na vitória do Crystal Palace sobre o Sheffield Wednesday na final do play-off da First Division de 1997?",
+      "options": [
+        "Dougie Freedman",
+        "David Hopkin",
+        "Neil Shipperley",
+        "Kevin Phillips"
+      ],
+      "answer": 1,
+      "fact": "David Hopkin marcou o único golo na vitória do Palace por 1-0 sobre o Sheffield Wednesday na final do play-off da First Division de 1997, em Wembley."
+    },
+    {
+      "theme": "Glória na Taça",
+      "level": 2,
+      "q": "Quem marcou o golo do Crystal Palace na vitória por 1-0 sobre o Manchester City na final da FA Cup de 2025?",
+      "options": [
+        "Ismaïla Sarr",
+        "Eberechi Eze",
+        "Marc Guéhi",
+        "Adam Wharton"
+      ],
+      "answer": 1,
+      "fact": "Eberechi Eze, um rapaz da terra, marcou aos 16 minutos em Wembley. O guarda-redes Dean Henderson defendeu um penálti de Omar Marmoush e o Palace aguentou o 1-0 até 17 de maio de 2025."
+    },
+    {
+      "theme": "Recordes",
+      "level": 3,
+      "q": "Quem detém o recorde de mais jogos pelo Crystal Palace, com 660?",
+      "options": [
+        "Jim Cannon",
+        "Terry Long",
+        "Julián Speroni",
+        "Wilfried Zaha"
+      ],
+      "answer": 0,
+      "fact": "O defesa central escocês Jim Cannon fez 660 jogos pelo Palace entre 1973 e 1988, um recorde do clube."
+    },
+    {
+      "theme": "Recordes",
+      "level": 3,
+      "q": "Quem é o melhor marcador de sempre do Crystal Palace, com 165 golos?",
+      "options": [
+        "Peter Simpson",
+        "Ted Smith",
+        "Ian Wright",
+        "Mark Bright"
+      ],
+      "answer": 0,
+      "fact": "Peter Simpson marcou 165 golos pelo Palace entre 1929 e 1935, incluindo um recorde do clube de 54 numa época, em 1930-31."
+    },
+    {
+      "theme": "Glória na Taça",
+      "level": 3,
+      "q": "Que guarda-redes defendeu o penálti de Omar Marmoush na final da FA Cup de 2025?",
+      "options": [
+        "Vicente Guaita",
+        "Sam Johnstone",
+        "Dean Henderson",
+        "Julián Speroni"
+      ],
+      "answer": 2,
+      "fact": "Dean Henderson defendeu o penálti de Omar Marmoush na primeira parte e manteve a baliza a zeros na vitória do Palace por 1-0 sobre o Manchester City na final da FA Cup de 2025."
+    },
+    {
+      "theme": "Glória na Taça",
+      "level": 3,
+      "q": "Quem foi capitão do Crystal Palace na final da FA Cup de 2025?",
+      "options": [
+        "Mile Jedinak",
+        "Joel Ward",
+        "Tyrick Mitchell",
+        "Marc Guéhi"
+      ],
+      "answer": 3,
+      "fact": "Marc Guéhi foi capitão da equipa de Oliver Glasner na final da FA Cup de 2025, levando o Palace à vitória por 1-0 sobre o Manchester City e levantando o troféu com Joel Ward."
+    },
+    {
+      "theme": "Glória europeia",
+      "level": 3,
+      "q": "Que clube espanhol venceu o Crystal Palace por 1-0 na final da Liga Conferência da UEFA de 2026?",
+      "options": [
+        "Real Betis",
+        "Rayo Vallecano",
+        "Villarreal",
+        "Girona"
+      ],
+      "answer": 1,
+      "fact": "O Palace venceu o Rayo Vallecano por 1-0 em Leipzig a 27 de maio de 2026 e venceu a Liga Conferência da UEFA na sua primeira campanha europeia, o primeiro troféu europeu do clube."
+    },
+    {
+      "theme": "Glória europeia",
+      "level": 3,
+      "q": "Quem marcou o golo da vitória do Crystal Palace na final da Liga Conferência da UEFA de 2026?",
+      "options": [
+        "Eberechi Eze",
+        "Ismaïla Sarr",
+        "Adam Wharton",
+        "Jean-Philippe Mateta"
+      ],
+      "answer": 3,
+      "fact": "Jean-Philippe Mateta marcou aos 51 minutos da final da Liga Conferência da UEFA de 2026, aproveitando uma recarga depois de um remate de Adam Wharton defendido."
+    },
+    {
+      "theme": "Lendas",
+      "level": 3,
+      "q": "Que jovem formado na academia do Crystal Palace fez 458 jogos pelo clube e marcou 90 golos?",
+      "options": [
+        "Michael Olise",
+        "Eberechi Eze",
+        "Victor Moses",
+        "Wilfried Zaha"
+      ],
+      "answer": 3,
+      "fact": "Wilfried Zaha formou-se na academia do Palace e fez 458 jogos nas suas passagens pelo clube, marcando 90 golos entre 2010 e 2023."
+    },
+    {
+      "theme": "Estádio e adeptos",
+      "level": 3,
+      "q": "Qual é o recorde de assistência em Selhurst Park, fixado contra o Burnley em 1979?",
+      "options": [
+        "38 774",
+        "44 036",
+        "51 482",
+        "36 214"
+      ],
+      "answer": 2,
+      "fact": "Um recorde de 51 482 pessoas assistiu à vitória do Palace por 2-0 sobre o Burnley em Selhurst Park a 11 de maio de 1979, que garantiu o título da Second Division."
+    },
+    {
+      "theme": "Estádio e adeptos",
+      "level": 1,
+      "q": "Que bancada de Selhurst Park acolhe os adeptos mais ruidosos do Crystal Palace?",
+      "options": [
+        "Arthur Wait Stand",
+        "Whitehorse Lane Stand",
+        "Main Stand",
+        "Holmesdale Road Stand"
+      ],
+      "answer": 3,
+      "fact": "A Holmesdale Road Stand, atrás de uma das balizas, é a parte mais ruidosa de Selhurst Park e a casa dos Holmesdale Fanatics."
+    },
+    {
+      "theme": "Identidade do clube",
+      "level": 1,
+      "q": "Qual era a alcunha do Crystal Palace antes de se tornar as Águias?",
+      "options": [
+        "The Glaziers",
+        "The Robins",
+        "The Lions",
+        "The Irons"
+      ],
+      "answer": 0,
+      "fact": "O Palace era conhecido como the Glaziers, numa referência ao edifício de vidro da Grande Exposição, antes de Malcolm Allison os rebatizar como Eagles em 1973."
+    },
+    {
+      "theme": "Identidade do clube",
+      "level": 1,
+      "q": "Em que borough de Londres fica Selhurst Park?",
+      "options": [
+        "Lambeth",
+        "Croydon",
+        "Lewisham",
+        "Bromley"
+      ],
+      "answer": 1,
+      "fact": "Selhurst Park fica no London Borough of Croydon, no sul de Londres."
+    },
+    {
+      "theme": "Estádio e adeptos",
+      "level": 1,
+      "q": "Qual é a capacidade aproximada de Selhurst Park?",
+      "options": [
+        "Cerca de 18 000",
+        "Cerca de 32 000",
+        "Cerca de 25 500",
+        "Cerca de 40 000"
+      ],
+      "answer": 2,
+      "fact": "Selhurst Park tem lugar para cerca de 25 500 espetadores, o que o torna um dos estádios mais pequenos da Premier League."
+    },
+    {
+      "theme": "Palmarés",
+      "level": 1,
+      "q": "Em que ano disputou o Crystal Palace a sua primeira final da FA Cup?",
+      "options": [
+        "1983",
+        "1995",
+        "2004",
+        "1990"
+      ],
+      "answer": 3,
+      "fact": "O Palace chegou à sua primeira final da FA Cup em 1990, empatando 3-3 com o Manchester United antes de perder a repetição por 1-0."
+    },
+    {
+      "theme": "Palmarés",
+      "level": 1,
+      "q": "Que clube venceu o Crystal Palace na final da FA Cup de 2016?",
+      "options": [
+        "Manchester United",
+        "Manchester City",
+        "Liverpool",
+        "Chelsea"
+      ],
+      "answer": 0,
+      "fact": "O Manchester United venceu o Palace por 2-1 após prolongamento em Wembley a 21 de maio de 2016, com Jesse Lingard a marcar o golo da vitória."
+    },
+    {
+      "theme": "Estádio e adeptos",
+      "level": 1,
+      "q": "Em que rua fica a entrada principal de Selhurst Park?",
+      "options": [
+        "Holmesdale Road",
+        "Whitehorse Lane",
+        "Park Road",
+        "Selhurst Road"
+      ],
+      "answer": 1,
+      "fact": "A entrada principal de Selhurst Park fica na Whitehorse Lane, em South Norwood."
+    },
+    {
+      "theme": "Glória na Taça",
+      "level": 2,
+      "q": "Quem marcou o golo do Crystal Palace na final da FA Cup de 2016?",
+      "options": [
+        "Yannick Bolasie",
+        "Wilfried Zaha",
+        "Jason Puncheon",
+        "Mile Jedinak"
+      ],
+      "answer": 2,
+      "fact": "Jason Puncheon deu a vantagem ao Palace aos 78 minutos, mas Juan Mata empatou e Jesse Lingard marcou o golo da vitória no prolongamento."
+    },
+    {
+      "theme": "Origens e história",
+      "level": 2,
+      "q": "Que clube partilhou Selhurst Park com o Crystal Palace de 1991 a 2003?",
+      "options": [
+        "Charlton Athletic",
+        "Millwall",
+        "Brentford",
+        "Wimbledon"
+      ],
+      "answer": 3,
+      "fact": "O Wimbledon disputou os seus jogos em casa em Selhurst Park de 1991 a 2003, partilhando o estádio com o Palace."
+    },
+    {
+      "theme": "Era moderna",
+      "level": 2,
+      "q": "Que treinador levou o Crystal Palace à subida através do play-off em 2004?",
+      "options": [
+        "Iain Dowie",
+        "Steve Coppell",
+        "Alan Pardew",
+        "Neil Warnock"
+      ],
+      "answer": 0,
+      "fact": "Iain Dowie assumiu em dezembro de 2003 e levou o Palace à vitória por 1-0 sobre o West Ham United na final do play-off da First Division de 2004."
+    },
+    {
+      "theme": "Glória na Taça",
+      "level": 2,
+      "q": "Quem marcou o golo da vitória do Palace na final do play-off da First Division de 2004?",
+      "options": [
+        "Andrew Johnson",
+        "Neil Shipperley",
+        "Dougie Freedman",
+        "Wayne Routledge"
+      ],
+      "answer": 1,
+      "fact": "Neil Shipperley marcou o único golo na vitória do Palace por 1-0 sobre o West Ham United no Millennium Stadium a 29 de maio de 2004."
+    },
+    {
+      "theme": "Era moderna",
+      "level": 2,
+      "q": "Que treinador levou o Crystal Palace à subida através do play-off em 2013?",
+      "options": [
+        "Dougie Freedman",
+        "Tony Pulis",
+        "Ian Holloway",
+        "Alan Pardew"
+      ],
+      "answer": 2,
+      "fact": "Ian Holloway assumiu em novembro de 2012 e levou o Palace à vitória por 1-0 sobre o Watford na final do play-off da Championship de 2013."
+    },
+    {
+      "theme": "Era moderna",
+      "level": 2,
+      "q": "Quem marcou o penálti decisivo do Palace na final do play-off da Championship de 2013?",
+      "options": [
+        "Glenn Murray",
+        "Mile Jedinak",
+        "Yannick Bolasie",
+        "Kevin Phillips"
+      ],
+      "answer": 3,
+      "fact": "Kevin Phillips marcou de penálti no prolongamento na vitória do Palace por 1-0 sobre o Watford em Wembley a 27 de maio de 2013."
+    },
+    {
+      "theme": "Lendas",
+      "level": 2,
+      "q": "Quantos golos na Premier League marcou Andrew Johnson pelo Crystal Palace em 2004-05?",
+      "options": [
+        "21",
+        "15",
+        "18",
+        "24"
+      ],
+      "answer": 0,
+      "fact": "Andrew Johnson marcou 21 golos na Premier League em 2004-05, o segundo melhor total da divisão, atrás de Thierry Henry."
+    },
+    {
+      "theme": "Glória na Taça",
+      "level": 2,
+      "q": "Que treinador levou o Crystal Palace à final da FA Cup de 2016?",
+      "options": [
+        "Tony Pulis",
+        "Alan Pardew",
+        "Neil Warnock",
+        "Sam Allardyce"
+      ],
+      "answer": 1,
+      "fact": "Alan Pardew assumiu em janeiro de 2015 e levou o Palace à final da FA Cup de 2016, onde perdeu por 2-1 com o Manchester United após prolongamento."
+    },
+    {
+      "theme": "Era moderna",
+      "level": 2,
+      "q": "Que treinador manteve o Crystal Palace na Premier League em 2016-17 depois de assumir em dezembro de 2016?",
+      "options": [
+        "Frank de Boer",
+        "Roy Hodgson",
+        "Sam Allardyce",
+        "Alan Pardew"
+      ],
+      "answer": 2,
+      "fact": "Sam Allardyce substituiu Alan Pardew em dezembro de 2016 e guiou o Palace ao 14.º lugar e à permanência antes de sair no fim da época."
+    },
+    {
+      "theme": "Transferências",
+      "level": 2,
+      "q": "Que avançado belga se juntou ao Crystal Palace vindo do Liverpool em 2016 por um valor recorde do clube?",
+      "options": [
+        "Romelu Lukaku",
+        "Michy Batshuayi",
+        "Divock Origi",
+        "Christian Benteke"
+      ],
+      "answer": 3,
+      "fact": "Christian Benteke juntou-se ao Palace vindo do Liverpool em agosto de 2016 por cerca de 27 milhões de libras, um recorde do clube na altura."
+    },
+    {
+      "theme": "Transferências",
+      "level": 2,
+      "q": "De que clube regressou Wilfried Zaha ao Crystal Palace em definitivo em fevereiro de 2015?",
+      "options": [
+        "Manchester United",
+        "Tottenham Hotspur",
+        "Chelsea",
+        "Arsenal"
+      ],
+      "answer": 0,
+      "fact": "Zaha juntou-se ao Manchester United em 2013 e regressou ao Palace por empréstimo em 2014 antes de tornar a transferência definitiva em fevereiro de 2015."
+    },
+    {
+      "theme": "Recordes e estatísticas",
+      "level": 2,
+      "q": "Que guarda-redes fez 405 jogos pelo Crystal Palace entre 2004 e 2019?",
+      "options": [
+        "Wayne Hennessey",
+        "Julián Speroni",
+        "Vicente Guaita",
+        "Gábor Király"
+      ],
+      "answer": 1,
+      "fact": "Julián Speroni chegou ao Palace vindo do Dundee em 2004 e fez 405 jogos antes de sair em 2019."
+    },
+    {
+      "theme": "Origens e história",
+      "level": 3,
+      "q": "Em que ano subiu o Crystal Palace à primeira divisão pela primeira vez?",
+      "options": [
+        "1959",
+        "1964",
+        "1969",
+        "1974"
+      ],
+      "answer": 2,
+      "fact": "O Palace terminou em segundo na Second Division em 1968-69 e chegou à First Division pela primeira vez."
+    },
+    {
+      "theme": "Treinadores",
+      "level": 3,
+      "q": "Que treinador levou o Crystal Palace à First Division pela primeira vez em 1969?",
+      "options": [
+        "Dick Graham",
+        "Arthur Rowe",
+        "Terry Venables",
+        "Bert Head"
+      ],
+      "answer": 3,
+      "fact": "Bert Head treinou o Palace de 1966 a 1973 e levou-o à First Division em 1969."
+    },
+    {
+      "theme": "Transferências",
+      "level": 3,
+      "q": "A que clube contratou o Crystal Palace Cheick Doucouré em 2022?",
+      "options": [
+        "Lens",
+        "Lille",
+        "Lyon",
+        "Marseille"
+      ],
+      "answer": 0,
+      "fact": "Cheick Doucouré juntou-se ao Palace vindo do RC Lens em julho de 2022 e foi eleito Jogador da Época do clube no primeiro ano."
+    },
+    {
+      "theme": "Transferências",
+      "level": 3,
+      "q": "A que clube contratou o Crystal Palace Joachim Andersen em 2021?",
+      "options": [
+        "Fulham",
+        "Lyon",
+        "Monaco",
+        "Marseille"
+      ],
+      "answer": 1,
+      "fact": "Joachim Andersen passou 2020-21 emprestado ao Fulham pelo Lyon e depois juntou-se ao Palace em definitivo, vindo do Lyon, em 2021."
+    },
+    {
+      "theme": "Transferências",
+      "level": 3,
+      "q": "A que clube contratou o Crystal Palace Eberechi Eze em 2020?",
+      "options": [
+        "Millwall",
+        "Reading",
+        "Queens Park Rangers",
+        "Charlton Athletic"
+      ],
+      "answer": 2,
+      "fact": "Eberechi Eze juntou-se ao Palace vindo do Queens Park Rangers em agosto de 2020 por cerca de 17 milhões de libras."
+    },
+    {
+      "theme": "Transferências",
+      "level": 3,
+      "q": "A que clube contratou o Crystal Palace Michael Olise em 2021?",
+      "options": [
+        "Leeds United",
+        "Southampton",
+        "Watford",
+        "Reading"
+      ],
+      "answer": 3,
+      "fact": "Michael Olise juntou-se ao Palace vindo do Reading em julho de 2021 por cerca de 8 milhões de libras."
+    },
+    {
+      "theme": "Transferências",
+      "level": 3,
+      "q": "A que clube contratou o Crystal Palace Marc Guéhi em 2021?",
+      "options": [
+        "Chelsea",
+        "Arsenal",
+        "Fulham",
+        "West Ham United"
+      ],
+      "answer": 0,
+      "fact": "Marc Guéhi juntou-se ao Palace vindo do Chelsea em julho de 2021, depois de um empréstimo ao Swansea City."
+    },
+    {
+      "theme": "Transferências",
+      "level": 3,
+      "q": "A que clube contratou o Crystal Palace Adam Wharton em fevereiro de 2024?",
+      "options": [
+        "Burnley",
+        "Blackburn Rovers",
+        "Preston North End",
+        "Bolton Wanderers"
+      ],
+      "answer": 1,
+      "fact": "Adam Wharton juntou-se ao Palace vindo do Blackburn Rovers em fevereiro de 2024 por um valor inicial de cerca de 18 milhões de libras."
+    },
+    {
+      "theme": "Transferências",
+      "level": 3,
+      "q": "A que clube contratou o Crystal Palace Jean-Philippe Mateta?",
+      "options": [
+        "RB Leipzig",
+        "Borussia Mönchengladbach",
+        "Mainz 05",
+        "Werder Bremen"
+      ],
+      "answer": 2,
+      "fact": "Mateta chegou ao Palace por empréstimo do Mainz 05 em janeiro de 2021 e a transferência tornou-se definitiva em 2022."
+    },
+    {
+      "theme": "Transferências",
+      "level": 3,
+      "q": "A que clube vendeu o Crystal Palace Michael Olise em 2024?",
+      "options": [
+        "Chelsea",
+        "Manchester United",
+        "Paris Saint-Germain",
+        "Bayern Munich"
+      ],
+      "answer": 3,
+      "fact": "Michael Olise juntou-se ao Bayern Munich vindo do Crystal Palace em julho de 2024 por cerca de 50 milhões de libras."
+    }
+  ]
+}

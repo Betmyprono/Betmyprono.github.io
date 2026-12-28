@@ -1,0 +1,429 @@
+{
+  "id": "bayer-leverkusen",
+  "questions": [
+    {
+      "theme": "Identidade do clube",
+      "level": 1,
+      "q": "Em que cidade alemã tem sede o Bayer Leverkusen?",
+      "options": ["Leverkusen", "Colónia", "Düsseldorf", "Dortmund"],
+      "answer": 0,
+      "fact": "Leverkusen situa-se no Reno, entre Colónia e Düsseldorf, na Renânia do Norte-Vestfália."
+    },
+    {
+      "theme": "Identidade do clube",
+      "level": 1,
+      "q": "Quais são as cores principais do Bayer Leverkusen?",
+      "options": ["Amarelo e preto", "Azul e branco", "Verde e branco", "Vermelho e preto"],
+      "answer": 3,
+      "fact": "O Leverkusen joga de vermelho e preto, e essas cores aparecem no emblema do clube ao lado da cruz Bayer."
+    },
+    {
+      "theme": "Identidade do clube",
+      "level": 1,
+      "q": "Por que alcunha é conhecido o Bayer Leverkusen?",
+      "options": ["Die Wölfe", "Die Geißböcke", "Die Werkself", "Die Knappen"],
+      "answer": 2,
+      "fact": "'Die Werkself' significa a equipa da fábrica, porque o clube foi fundado por trabalhadores da empresa química Bayer."
+    },
+    {
+      "theme": "Identidade do clube",
+      "level": 1,
+      "q": "Que empresa fundou e é proprietária do Bayer Leverkusen?",
+      "options": ["ThyssenKrupp", "Bayer", "BASF", "Siemens"],
+      "answer": 1,
+      "fact": "A Bayer, empresa de produtos químicos e farmacêuticos, fundou o clube em 1904 e ainda é a sua proprietária."
+    },
+    {
+      "theme": "O estádio",
+      "level": 1,
+      "q": "Como se chama o estádio do Bayer Leverkusen?",
+      "options": ["BayArena", "Signal Iduna Park", "RheinEnergieStadion", "Veltins-Arena"],
+      "answer": 0,
+      "fact": "O Leverkusen joga no BayArena desde 1958, quando abriu como Ulrich-Haberland-Stadion."
+    },
+    {
+      "theme": "Troféus",
+      "level": 1,
+      "q": "Em que liga alemã joga o Bayer Leverkusen?",
+      "options": ["2. Bundesliga", "Regionalliga", "3. Liga", "Bundesliga"],
+      "answer": 3,
+      "fact": "O Leverkusen subiu à Bundesliga pela primeira vez em 1979 e manteve-se na primeira divisão desde então."
+    },
+    {
+      "theme": "Troféus",
+      "level": 1,
+      "q": "Em que ano ganhou o Bayer Leverkusen a Bundesliga pela primeira vez?",
+      "options": ["2020", "2022", "2024", "2014"],
+      "answer": 2,
+      "fact": "O Leverkusen ganhou a Bundesliga de 2023-24 sem perder um único jogo."
+    },
+    {
+      "theme": "Recordes e cultura",
+      "level": 1,
+      "q": "Quantos pontos somou o Leverkusen na sua época invicta de 2023-24 na Bundesliga?",
+      "options": ["92", "90", "84", "88"],
+      "answer": 1,
+      "fact": "O Leverkusen venceu 28 e empatou 6 dos 34 jogos da liga em 2023-24 para terminar com 90 pontos."
+    },
+    {
+      "theme": "Recordes e cultura",
+      "level": 1,
+      "q": "Quantos jogos da Bundesliga perdeu o Leverkusen na época 2023-24?",
+      "options": ["Nenhum", "Um", "Dois", "Três"],
+      "answer": 0,
+      "fact": "O Leverkusen tornou-se o primeiro clube da Bundesliga a terminar uma época inteira sem perder."
+    },
+    {
+      "theme": "Troféus",
+      "level": 1,
+      "q": "Que troféu europeu ganhou o Leverkusen em 1988?",
+      "options": ["Taça dos Clubes Campeões Europeus", "Taça das Taças", "Taça Intercontinental", "Taça UEFA"],
+      "answer": 3,
+      "fact": "O Leverkusen venceu o Espanyol nas grandes penalidades na final da Taça UEFA de 1988, depois de recuperar uma desvantagem de 3-0 na primeira mão."
+    },
+    {
+      "theme": "Identidade do clube",
+      "level": 1,
+      "q": "Que rio corre junto a Leverkusen?",
+      "options": ["O Elba", "O Main", "O Reno", "O Danúbio"],
+      "answer": 2,
+      "fact": "O Leverkusen fica no Reno, que o separa de Colónia, na margem oposta."
+    },
+    {
+      "theme": "Rivalidades",
+      "level": 1,
+      "q": "Que clube vizinho de Colónia é o principal rival local do Leverkusen?",
+      "options": ["Schalke 04", "1. FC Köln", "Fortuna Düsseldorf", "Borussia Mönchengladbach"],
+      "answer": 1,
+      "fact": "Os encontros à beira do Reno entre o Leverkusen e o 1. FC Köln são um dos dérbis mais coloridos da Bundesliga."
+    },
+    {
+      "theme": "Identidade do clube",
+      "level": 1,
+      "q": "Que símbolo aparece no emblema do Leverkusen e nas camisolas?",
+      "options": ["A cruz Bayer", "Um lobo vermelho", "Um cavalo branco", "Uma folha de carvalho"],
+      "answer": 0,
+      "fact": "A cruz Bayer, o logótipo da empresa, está no centro do emblema do Leverkusen."
+    },
+    {
+      "theme": "Troféus",
+      "level": 1,
+      "q": "Que clube venceu o Leverkusen por 1-0 na final da DFB-Pokal de 2024?",
+      "options": ["VfB Stuttgart", "RB Leipzig", "Bayern de Munique", "1. FC Kaiserslautern"],
+      "answer": 3,
+      "fact": "Granit Xhaka marcou o único golo na vitória do Leverkusen sobre o Kaiserslautern, em Berlim, para completar a dobradinha."
+    },
+    {
+      "theme": "Troféus",
+      "level": 1,
+      "q": "Que clube espanhol venceu o Leverkusen por 2-1 na final da Champions League de 2002?",
+      "options": ["Valencia", "Deportivo La Coruña", "Real Madrid", "Barcelona"],
+      "answer": 2,
+      "fact": "O voleio de Zinedine Zidane deu ao Real Madrid a vitória por 2-1 em Glasgow, em 2002."
+    },
+    {
+      "theme": "Identidade do clube",
+      "level": 2,
+      "q": "Em que ano foi fundado o Bayer Leverkusen?",
+      "options": ["1912", "1904", "1899", "1907"],
+      "answer": 1,
+      "fact": "O clube desportivo da Bayer foi fundado em 1904, e a secção de futebol cresceu até se tornar o clube profissional de hoje."
+    },
+    {
+      "theme": "Identidade do clube",
+      "level": 2,
+      "q": "Em que estado alemão (Bundesland) fica Leverkusen?",
+      "options": ["Renânia do Norte-Vestfália", "Baviera", "Baixa Saxónia", "Hesse"],
+      "answer": 0,
+      "fact": "O Leverkusen é uma cidade da Renânia do Norte-Vestfália, perto de Colónia."
+    },
+    {
+      "theme": "Troféus",
+      "level": 2,
+      "q": "Em que ano ficou o Leverkusen em segundo lugar na Bundesliga, na DFB-Pokal e na Champions League?",
+      "options": ["1999", "2004", "2009", "2002"],
+      "answer": 3,
+      "fact": "Em 2001-02 o Leverkusen ficou em segundo lugar nas três competições, ganhando a alcunha indesejada de 'Neverkusen'."
+    },
+    {
+      "theme": "Troféus",
+      "level": 2,
+      "q": "Que clube venceu o Leverkusen na final da DFB-Pokal de 1993?",
+      "options": ["Bayern de Munique", "VfB Stuttgart", "Hertha Berlin", "Werder Bremen"],
+      "answer": 2,
+      "fact": "O Leverkusen ganhou a final de 1993 por 1-0 contra o Hertha Berlin, então na segunda divisão."
+    },
+    {
+      "theme": "Troféus",
+      "level": 2,
+      "q": "Antes de 2024, em que ano tinha o Leverkusen ganho o último título importante?",
+      "options": ["2009", "1993", "1988", "2002"],
+      "answer": 1,
+      "fact": "A DFB-Pokal de 1993 foi o último título do Leverkusen antes da dobradinha de 2023-24."
+    },
+    {
+      "theme": "O estádio",
+      "level": 2,
+      "q": "Aproximadamente quantos adeptos podem assistir aos jogos em casa do Leverkusen no BayArena?",
+      "options": ["30 000", "20 000", "40 000", "50 000"],
+      "answer": 0,
+      "fact": "O BayArena tem cerca de 30 000 espectadores, o que o torna um dos estádios mais pequenos da Bundesliga."
+    },
+    {
+      "theme": "O estádio",
+      "level": 2,
+      "q": "Em que ano reabriu o BayArena reconstruído?",
+      "options": ["2002", "2005", "2012", "2009"],
+      "answer": 3,
+      "fact": "O BayArena foi reconstruído e reabriu em 2009, aumentando a capacidade e acrescentando um hotel e uma escola."
+    },
+    {
+      "theme": "Noites europeias",
+      "level": 2,
+      "q": "Que clube italiano venceu o Leverkusen por 3-0 na final da Liga Europa de 2024?",
+      "options": ["Inter de Milão", "Fiorentina", "Atalanta", "Roma"],
+      "answer": 2,
+      "fact": "Ademola Lookman marcou um hat-trick em Dublin e a Atalanta acabou com a série de 51 jogos sem perder do Leverkusen."
+    },
+    {
+      "theme": "Noites europeias",
+      "level": 2,
+      "q": "Que clube italiano venceu o Leverkusen na meia-final da Liga Europa de 2022-23?",
+      "options": ["AC Milan", "Roma", "Juventus", "Lazio"],
+      "answer": 1,
+      "fact": "A Roma venceu a meia-final por 1-0 no total, com José Mourinho."
+    },
+    {
+      "theme": "Noites europeias",
+      "level": 2,
+      "q": "Que clube inglês eliminou o Leverkusen na meia-final da Champions League de 2002?",
+      "options": ["Manchester United", "Arsenal", "Liverpool", "Leeds United"],
+      "answer": 0,
+      "fact": "O Leverkusen empatou 2-2 em Old Trafford e 1-1 em casa para chegar à final de 2002 pelos golos fora."
+    },
+    {
+      "theme": "Treinadores",
+      "level": 2,
+      "q": "Que treinador levou o Leverkusen à dobradinha Bundesliga e DFB-Pokal em 2023-24?",
+      "options": ["Gerardo Seoane", "Peter Bosz", "Heiko Herrlich", "Xabi Alonso"],
+      "answer": 3,
+      "fact": "Xabi Alonso assumiu em outubro de 2022 e ganhou a Bundesliga e a DFB-Pokal em 2023-24."
+    },
+    {
+      "theme": "Treinadores",
+      "level": 2,
+      "q": "Que treinador alemão levou o Leverkusen à final da Champions League de 2002?",
+      "options": ["Bert van Marwijk", "Rudi Völler", "Klaus Toppmöller", "Christoph Daum"],
+      "answer": 2,
+      "fact": "O Leverkusen de Toppmöller chegou à final de 2002, mas perdeu por 2-1 com o Real Madrid."
+    },
+    {
+      "theme": "Treinadores",
+      "level": 3,
+      "q": "Que treinador alemão levou o Leverkusen à final da DFB-Pokal de 2009?",
+      "options": ["Sami Hyypiä", "Bruno Labbadia", "Michael Skibbe", "Jupp Heynckes"],
+      "answer": 1,
+      "fact": "O Leverkusen de Labbadia perdeu a final de 2009 por 1-0 com o Werder Bremen, em Berlim."
+    },
+    {
+      "theme": "Lendas",
+      "level": 2,
+      "q": "Que guarda-redes alemão chegou ao Leverkusen vindo do Stuttgart em 2011 e mais tarde assinou pelo Arsenal?",
+      "options": ["Bernd Leno", "René Adler", "Timo Hildebrand", "Roman Weidenfeller"],
+      "answer": 0,
+      "fact": "Leno fez 304 jogos na Bundesliga pelo Leverkusen antes de passar ao Arsenal em 2018."
+    },
+    {
+      "theme": "Lendas",
+      "level": 2,
+      "q": "Que guarda-redes alemão, vice-campeão do mundo em 2002, jogou no Leverkusen de 2002 a 2007?",
+      "options": ["Oliver Kahn", "Jens Lehmann", "Frank Rost", "Hans-Jörg Butt"],
+      "answer": 3,
+      "fact": "Butt estava na baliza do Leverkusen na final da Champions League de 2002 e mais tarde passou ao Bayern de Munique."
+    },
+    {
+      "theme": "Lendas",
+      "level": 2,
+      "q": "Que avançado sul-coreano chegou ao Leverkusen vindo do Hamburgo em 2013 e mais tarde jogou no Tottenham Hotspur?",
+      "options": ["Koo Ja-cheol", "Hwang Hee-chan", "Son Heung-min", "Lee Chung-yong"],
+      "answer": 2,
+      "fact": "Son marcou 41 golos em todas as competições pelo Leverkusen antes de passar ao Tottenham em 2015."
+    },
+    {
+      "theme": "Lendas",
+      "level": 2,
+      "q": "Que avançado alemão saiu da academia do Leverkusen e passou ao Chelsea em 2020?",
+      "options": ["Leroy Sané", "Kai Havertz", "Timo Werner", "Julian Brandt"],
+      "answer": 1,
+      "fact": "Havertz marcou 46 golos pelo Leverkusen e mais tarde marcou o golo da vitória na final da Champions League de 2021 pelo Chelsea."
+    },
+    {
+      "theme": "Lendas",
+      "level": 2,
+      "q": "Que lateral-esquerdo espanhol chegou ao Leverkusen vindo do Benfica em 2023?",
+      "options": ["Álex Grimaldo", "Marc Cucurella", "Juan Miranda", "Sergio Reguilón"],
+      "answer": 0,
+      "fact": "Grimaldo foi um criador essencial na época invicta de 2023-24 do Leverkusen."
+    },
+    {
+      "theme": "Recordes e cultura",
+      "level": 2,
+      "q": "Que avançado alemão marcou 21 golos na Bundesliga pelo Leverkusen em 2013-14, terminando como melhor marcador ex aequo?",
+      "options": ["André Schürrle", "Sidney Sam", "Patrick Helmes", "Stefan Kießling"],
+      "answer": 3,
+      "fact": "Kießling marcou 21 golos na liga em 2013-14 e é o melhor marcador de sempre do Leverkusen na era moderna."
+    },
+    {
+      "theme": "Recordes e cultura",
+      "level": 2,
+      "q": "Que extremo do Leverkusen marcou aos nove segundos contra o Borussia Dortmund em 2014, o golo mais rápido da Bundesliga na altura?",
+      "options": ["André Schürrle", "Sidney Sam", "Karim Bellarabi", "Julian Brandt"],
+      "answer": 2,
+      "fact": "Bellarabi marcou aos nove segundos no Signal Iduna Park em agosto de 2014, o golo mais rápido da Bundesliga na altura."
+    },
+    {
+      "theme": "Rivalidades",
+      "level": 2,
+      "q": "Por que alcunha é conhecido o rival do Leverkusen, o 1. FC Köln?",
+      "options": ["Die Fohlen", "Die Geißböcke", "Die Roten Teufel", "Die Werkself"],
+      "answer": 1,
+      "fact": "'Die Geißböcke' significa os bodes, numa referência ao bode mascote Hennes."
+    },
+    {
+      "theme": "Identidade do clube",
+      "level": 3,
+      "q": "Em que ano disputou o Leverkusen a sua primeira época na Bundesliga?",
+      "options": ["1979", "1975", "1984", "1988"],
+      "answer": 0,
+      "fact": "O Leverkusen subiu em 1979 e joga na Bundesliga desde então."
+    },
+    {
+      "theme": "Troféus",
+      "level": 3,
+      "q": "Quem marcou o golo do Leverkusen na final da DFB-Pokal de 1993?",
+      "options": ["Andreas Thom", "Paulo Sérgio", "Bernd Schuster", "Ulf Kirsten"],
+      "answer": 3,
+      "fact": "Ulf Kirsten marcou o único golo na vitória do Leverkusen por 1-0 sobre o Hertha Berlin em 1993."
+    },
+    {
+      "theme": "Treinadores",
+      "level": 3,
+      "q": "Que treinador levou o Leverkusen ao título da Taça UEFA de 1988?",
+      "options": ["Christoph Daum", "Reinhard Saftig", "Erich Ribbeck", "Klaus Toppmöller"],
+      "answer": 2,
+      "fact": "Ribbeck treinou o Leverkusen de 1985 a 1988 e mais tarde orientou a seleção alemã."
+    },
+    {
+      "theme": "Troféus",
+      "level": 3,
+      "q": "Que clube venceu o Leverkusen por 4-2 na final da DFB-Pokal de 2020?",
+      "options": ["Eintracht Frankfurt", "Bayern de Munique", "RB Leipzig", "VfB Stuttgart"],
+      "answer": 1,
+      "fact": "O Bayern ganhou a final de 2020 em Berlim com um golo tardio de Robert Lewandowski."
+    },
+    {
+      "theme": "Noites europeias",
+      "level": 3,
+      "q": "Quem marcou o golo da vitória do Real Madrid na final da Champions League de 2002 contra o Leverkusen?",
+      "options": ["Zinedine Zidane", "Luís Figo", "Raúl", "Fernando Morientes"],
+      "answer": 0,
+      "fact": "O voleio de pé esquerdo de Zidane em Glasgow é um dos golos mais famosos da história das finais da Champions League."
+    },
+    {
+      "theme": "Troféus",
+      "level": 3,
+      "q": "Que guarda-redes capitaneou o Leverkusen na dobradinha Bundesliga e DFB-Pokal de 2023-24?",
+      "options": ["Bernd Leno", "Jonathan Tah", "Granit Xhaka", "Lukas Hradecky"],
+      "answer": 3,
+      "fact": "O guarda-redes finlandês Lukas Hradecky é capitão do Leverkusen desde 2021."
+    },
+    {
+      "theme": "Noites europeias",
+      "level": 3,
+      "q": "Que avançado do Leverkusen marcou duas vezes nos descontos para vencer o Qarabağ por 3-2 na Liga Europa de 2023-24?",
+      "options": ["Florian Wirtz", "Jonas Hofmann", "Patrik Schick", "Victor Boniface"],
+      "answer": 2,
+      "fact": "Patrik Schick marcou aos 92 e aos 97 minutos para completar uma reviravolta notável nos oitavos de final."
+    },
+    {
+      "theme": "Troféus",
+      "level": 3,
+      "q": "Como ganhou o Leverkusen a DFL-Supercup de 2024 após um empate 2-2 com o VfB Stuttgart?",
+      "options": ["No cara ou coroa", "Nas grandes penalidades", "No prolongamento", "Pelos golos fora"],
+      "answer": 1,
+      "fact": "O Leverkusen ganhou a DFL-Supercup de 2024 por 4-3 nas grandes penalidades, após um empate 2-2 em Leverkusen."
+    },
+    {
+      "theme": "Noites europeias",
+      "level": 3,
+      "q": "Que clube alemão eliminou o Leverkusen da Champions League de 2024-25 nos oitavos de final?",
+      "options": ["Bayern de Munique", "Borussia Dortmund", "RB Leipzig", "VfB Stuttgart"],
+      "answer": 0,
+      "fact": "O Bayern venceu o Leverkusen por 3-0 em casa e 2-0 fora para chegar aos quartos de final."
+    },
+    {
+      "theme": "Lendas",
+      "level": 3,
+      "q": "Que defesa e extremo neerlandês chegou ao Leverkusen em 2023 e mais tarde passou ao Liverpool em 2025?",
+      "options": ["Denzel Dumfries", "Micky van de Ven", "Ryan Gravenberch", "Jeremie Frimpong"],
+      "answer": 3,
+      "fact": "Frimpong chegou ao Leverkusen vindo do Celtic em 2021 e fez parte da equipa campeã em 2023-24."
+    },
+    {
+      "theme": "Recordes e cultura",
+      "level": 3,
+      "q": "Quantos golos marcou o Leverkusen nos seus 34 jogos da Bundesliga em 2023-24?",
+      "options": ["84", "95", "89", "79"],
+      "answer": 2,
+      "fact": "O Leverkusen marcou 89 golos e sofreu apenas 24 na época invicta."
+    },
+    {
+      "theme": "Recordes e cultura",
+      "level": 3,
+      "q": "Em que cidade foi disputada a final da DFB-Pokal de 2024?",
+      "options": ["Hamburgo", "Berlim", "Munique", "Dortmund"],
+      "answer": 1,
+      "fact": "O Leverkusen venceu o Kaiserslautern por 1-0 no Olympiastadion de Berlim a 25 de maio de 2024."
+    },
+    {
+      "theme": "Lendas",
+      "level": 3,
+      "q": "Que avançado nigeriano chegou ao Leverkusen vindo do Union Saint-Gilloise em 2023?",
+      "options": ["Victor Boniface", "Ademola Lookman", "Terem Moffi", "Taiwo Awoniyi"],
+      "answer": 0,
+      "fact": "Boniface ajudou o Leverkusen a ganhar a dobradinha de 2023-24 e foi eleito Revelação da Época da Bundesliga."
+    },
+    {
+      "theme": "Lendas",
+      "level": 3,
+      "q": "Que defesa-central brasileiro ganhou o Mundial de 2002 e jogou no Leverkusen de 2001 a 2009?",
+      "options": ["Juan", "Edmílson", "Roqué Júnior", "Lúcio"],
+      "answer": 3,
+      "fact": "Lúcio marcou na final da Champions League de 2002 e levantou o Mundial com o Brasil dois meses depois."
+    },
+    {
+      "theme": "Treinadores",
+      "level": 3,
+      "q": "Que treinador neerlandês orientava o Leverkusen quando este chegou aos quartos de final da Liga Europa de 2019-20?",
+      "options": ["Heiko Herrlich", "Hannes Wolf", "Peter Bosz", "Roger Schmidt"],
+      "answer": 2,
+      "fact": "Bosz treinou o Leverkusen de 2017 a 2021 e levou-o aos quartos de final da Liga Europa de 2019-20."
+    },
+    {
+      "theme": "Lendas",
+      "level": 3,
+      "q": "Que médio argentino chegou ao Leverkusen vindo do River Plate em janeiro de 2020?",
+      "options": ["Giovani Lo Celso", "Exequiel Palacios", "Nicolás Domínguez", "Guido Rodríguez"],
+      "answer": 1,
+      "fact": "Palacios chegou ao Leverkusen em janeiro de 2020 e mais tarde ganhou o Mundial com a Argentina em 2022."
+    },
+    {
+      "theme": "Noites europeias",
+      "level": 3,
+      "q": "Que clube italiano venceu o Leverkusen na meia-final da Liga Europa de 2023-24?",
+      "options": ["Roma", "Atalanta", "AC Milan", "Lazio"],
+      "answer": 0,
+      "fact": "O Leverkusen empatou 2-2 em Roma e venceu 2-0 em casa para chegar à final da Liga Europa de 2024."
+    }
+  ]
+}

@@ -1,0 +1,694 @@
+{
+  "id": "millwall",
+  "questions": [
+    {
+      "theme": "Estádio e casa",
+      "level": 1,
+      "q": "Qual é o estádio do Millwall?",
+      "options": [
+        "The Valley",
+        "The Den",
+        "The New Lawn",
+        "The Withdean"
+      ],
+      "answer": 1,
+      "fact": "O Millwall joga no The Den, em Bermondsey, desde 1993, quando deixou o antigo Den, em New Cross."
+    },
+    {
+      "theme": "Identidade do clube",
+      "level": 1,
+      "q": "Qual é a alcunha do Millwall?",
+      "options": [
+        "Tigers",
+        "Blades",
+        "Lions",
+        "Canaries"
+      ],
+      "answer": 2,
+      "fact": "O Millwall tem a alcunha de Lions, e o seu emblema tem um leão, uma homenagem aos trabalhadores escoceses que fundaram o clube."
+    },
+    {
+      "theme": "Identidade do clube",
+      "level": 1,
+      "q": "Quais são as cores tradicionais do Millwall em casa?",
+      "options": [
+        "Azul e branco",
+        "Vermelho e branco",
+        "Grená e azul",
+        "Amarelo e verde"
+      ],
+      "answer": 0,
+      "fact": "O equipamento tradicional do Millwall em casa é azul e branco, cores ligadas aos fundadores escoceses do clube."
+    },
+    {
+      "theme": "Estádio e casa",
+      "level": 1,
+      "q": "Em que zona de Londres ficava o antigo Den do Millwall?",
+      "options": [
+        "Bermondsey",
+        "Islington",
+        "Fulham",
+        "New Cross"
+      ],
+      "answer": 3,
+      "fact": "O Millwall jogou no antigo Den, em New Cross, de 1910 a 1993, quando o clube se mudou para um novo estádio em Bermondsey."
+    },
+    {
+      "theme": "Origens",
+      "level": 1,
+      "q": "Em que ano foi fundado o clube com o nome de Millwall Rovers?",
+      "options": [
+        "1878",
+        "1895",
+        "1885",
+        "1905"
+      ],
+      "answer": 2,
+      "fact": "O Millwall Rovers foi fundado em 1885 por trabalhadores da fábrica de conservas J.T. Morton, na Isle of Dogs."
+    },
+    {
+      "theme": "Origens",
+      "level": 1,
+      "q": "Os trabalhadores da fábrica de que empresa fundaram o Millwall Rovers?",
+      "options": [
+        "Tate & Lyle",
+        "J.T. Morton",
+        "Cadbury",
+        "Fry's"
+      ],
+      "answer": 1,
+      "fact": "A J.T. Morton era uma empresa de Aberdeen que abriu uma fábrica de conservas em Millwall Dock e atraiu muitos trabalhadores escoceses para a zona."
+    },
+    {
+      "theme": "Adeptos e cultura",
+      "level": 1,
+      "q": "Que canção é o famoso hino do Millwall tocado antes dos jogos em casa?",
+      "options": [
+        "You'll Never Walk Alone",
+        "Blue Moon",
+        "Bubbles",
+        "Let 'Em Come"
+      ],
+      "answer": 3,
+      "fact": "'Let 'Em Come' é um famoso hino do Millwall, e os adeptos do clube também cantam 'No One Likes Us, We Don't Care'."
+    },
+    {
+      "theme": "Recordes",
+      "level": 1,
+      "q": "Quem é o melhor marcador de sempre do Millwall, com 138 golos?",
+      "options": [
+        "Neil Harris",
+        "Teddy Sheringham",
+        "Steve Morison",
+        "Tim Cahill"
+      ],
+      "answer": 0,
+      "fact": "Neil Harris marcou 138 golos em duas passagens, batendo o recorde de 111 de Teddy Sheringham em janeiro de 2009."
+    },
+    {
+      "theme": "Estádio e casa",
+      "level": 2,
+      "q": "Em que ano se mudou o Millwall para o atual Den, em Bermondsey?",
+      "options": [
+        "1988",
+        "1990",
+        "1993",
+        "1997"
+      ],
+      "answer": 2,
+      "fact": "O clube deixou o antigo Den, em New Cross, e mudou-se para o novo Den, em Bermondsey, em 1993."
+    },
+    {
+      "theme": "Recordes",
+      "level": 2,
+      "q": "Quem tem o recorde de jogos do Millwall, com 596?",
+      "options": [
+        "Keith Stevens",
+        "Barry Kitchener",
+        "Harry Cripps",
+        "Neil Harris"
+      ],
+      "answer": 1,
+      "fact": "O defesa central Barry Kitchener alinhou 596 vezes pelo Millwall entre 1966 e 1982, mais do que qualquer outro jogador."
+    },
+    {
+      "theme": "Glória nas taças",
+      "level": 2,
+      "q": "Que clube venceu o Millwall na meia-final da FA Cup de 2004?",
+      "options": [
+        "Manchester United",
+        "Arsenal",
+        "Chelsea",
+        "Sunderland"
+      ],
+      "answer": 3,
+      "fact": "O Millwall de Dennis Wise venceu o Sunderland por 1-0 em Old Trafford a 4 de abril de 2004 e chegou à sua primeira final da FA Cup."
+    },
+    {
+      "theme": "Glória nas taças",
+      "level": 2,
+      "q": "Que equipa venceu o Millwall na final da FA Cup de 2004?",
+      "options": [
+        "Arsenal",
+        "Chelsea",
+        "Manchester United",
+        "Liverpool"
+      ],
+      "answer": 2,
+      "fact": "O Manchester United ganhou por 3-0 no Millennium Stadium, em Cardiff, a 22 de maio de 2004, com Ruud van Nistelrooy a marcar duas vezes."
+    },
+    {
+      "theme": "Europa",
+      "level": 2,
+      "q": "Que clube húngaro eliminou o Millwall da Taça UEFA de 2004-05?",
+      "options": [
+        "Ferencváros",
+        "Honvéd",
+        "Újpest",
+        "MTK Budapest"
+      ],
+      "answer": 0,
+      "fact": "O Millwall perdeu por 4-2 no conjunto com o Ferencváros na primeira ronda da Taça UEFA de 2004-05, a sua primeira participação europeia."
+    },
+    {
+      "theme": "Era moderna",
+      "level": 2,
+      "q": "Que treinador levou o Millwall à subida através da final do play-off da League One de 2017?",
+      "options": [
+        "Kenny Jackett",
+        "Neil Harris",
+        "Ian Holloway",
+        "Steve Morison"
+      ],
+      "answer": 1,
+      "fact": "Neil Harris era o treinador do Millwall quando este venceu o Bradford City por 1-0 em Wembley, na final do play-off da League One de 2017."
+    },
+    {
+      "theme": "Era moderna",
+      "level": 2,
+      "q": "Que clube venceu o Millwall na final do play-off da League One de 2010?",
+      "options": [
+        "Leeds United",
+        "Stockport County",
+        "Huddersfield Town",
+        "Swindon Town"
+      ],
+      "answer": 3,
+      "fact": "O Millwall venceu o Swindon Town por 1-0 em Wembley em 2010, com o capitão Paul Robinson a marcar o único golo."
+    },
+    {
+      "theme": "Lendas",
+      "level": 2,
+      "q": "Que médio do Millwall chegou ao Everton em 2004 e brilhou depois pela Austrália em três Mundiais?",
+      "options": [
+        "Tim Cahill",
+        "Steve Morison",
+        "Neil Harris",
+        "Paul Robinson"
+      ],
+      "answer": 0,
+      "fact": "Tim Cahill chegou ao Everton vindo do Millwall em 2004 e marcou depois nos Mundiais de 2006, 2010 e 2014 pela Austrália."
+    },
+    {
+      "theme": "Origens e recordes",
+      "level": 3,
+      "q": "Que treinador levou o Millwall ao título da Second Division de 1987-88 e à subida ao escalão principal?",
+      "options": [
+        "George Graham",
+        "Kenny Jackett",
+        "John Docherty",
+        "Dennis Wise"
+      ],
+      "answer": 2,
+      "fact": "John Docherty assumiu em 1986 e ganhou o título da Second Division em 1987-88, confirmado com uma vitória por 1-0 em Hull City. É o único treinador que levou o Millwall ao escalão principal."
+    },
+    {
+      "theme": "Recordes",
+      "level": 3,
+      "q": "Qual foi a melhor classificação de sempre do Millwall no escalão principal?",
+      "options": [
+        "3.º",
+        "10.º",
+        "6.º",
+        "15.º"
+      ],
+      "answer": 1,
+      "fact": "O Millwall terminou em 10.º lugar na First Division em 1988-89, na sua primeira temporada no escalão principal, antes de ser despromovido em 1989-90."
+    },
+    {
+      "theme": "Era moderna",
+      "level": 3,
+      "q": "Que clube venceu o Millwall na final do play-off da League One de 2009?",
+      "options": [
+        "Scunthorpe United",
+        "Swindon Town",
+        "Barnsley",
+        "Bradford City"
+      ],
+      "answer": 0,
+      "fact": "O Scunthorpe United venceu por 3-2 em Wembley em 2009. O Millwall tinha perdido cinco campanhas de play-off consecutivas antes de subir em 2010."
+    },
+    {
+      "theme": "Era moderna",
+      "level": 3,
+      "q": "Que clube venceu o Millwall por 3-1 na final do play-off da League One de 2016?",
+      "options": [
+        "Bradford City",
+        "Scunthorpe United",
+        "Hull City",
+        "Barnsley"
+      ],
+      "answer": 3,
+      "fact": "O Barnsley venceu o Millwall por 3-1 em Wembley a 29 de maio de 2016; o Millwall voltou à final um ano depois e ganhou."
+    },
+    {
+      "theme": "Era moderna",
+      "level": 3,
+      "q": "Quem marcou o golo da vitória do Millwall aos 85 minutos na final do play-off da League One de 2017 contra o Bradford City?",
+      "options": [
+        "Lee Gregory",
+        "Steve Morison",
+        "Aiden O'Brien",
+        "Byron Webster"
+      ],
+      "answer": 1,
+      "fact": "Steve Morison marcou aos 85 minutos na vitória do Millwall sobre o Bradford City por 1-0 em Wembley, a 20 de maio de 2017."
+    },
+    {
+      "theme": "Glória nas taças",
+      "level": 3,
+      "q": "Que suplente do Millwall se tornou o jogador mais jovem a jogar uma final da FA Cup, com 17 anos e 119 dias, em 2004?",
+      "options": [
+        "Cherno Samba",
+        "Peter Sweeney",
+        "Curtis Weston",
+        "Marvin Elliott"
+      ],
+      "answer": 2,
+      "fact": "Curtis Weston entrou no lugar de Dennis Wise na final de 2004 contra o Manchester United, batendo um recorde que durava há 125 anos."
+    },
+    {
+      "theme": "Era moderna",
+      "level": 3,
+      "q": "Quantos pontos somou o Millwall na temporada 2025-26 da Championship, em que terminou em terceiro?",
+      "options": [
+        "83",
+        "84",
+        "79",
+        "95"
+      ],
+      "answer": 0,
+      "fact": "O Millwall terminou em terceiro em 2025-26 com 83 pontos, com Alex Neil, a um ponto do segundo classificado Ipswich Town, e perdeu com o Hull City nas meias-finais do play-off."
+    },
+    {
+      "theme": "Glória nas taças",
+      "level": 3,
+      "q": "Em que estádio jogou o Millwall a final da FA Cup de 2004?",
+      "options": [
+        "Wembley Stadium",
+        "Old Trafford",
+        "Villa Park",
+        "Millennium Stadium"
+      ],
+      "answer": 3,
+      "fact": "A final de 2004 realizou-se no Millennium Stadium, em Cardiff, enquanto Wembley era reconstruído. O Millwall perdeu por 3-0 com o Manchester United."
+    },
+    {
+      "theme": "Identidade do clube",
+      "level": 1,
+      "q": "Qual é o principal rival londrino do Millwall?",
+      "options": [
+        "Tottenham Hotspur",
+        "West Ham United",
+        "Charlton Athletic",
+        "Crystal Palace"
+      ],
+      "answer": 1,
+      "fact": "Millwall e West Ham United têm uma rivalidade feroz enraizada nas docas do leste de Londres."
+    },
+    {
+      "theme": "Estádio e casa",
+      "level": 1,
+      "q": "Em que rua ficava o antigo Den do Millwall, em New Cross?",
+      "options": [
+        "New Cross Road",
+        "Old Kent Road",
+        "Cold Blow Lane",
+        "Bermondsey Lane"
+      ],
+      "answer": 2,
+      "fact": "O antigo Den ficava na Cold Blow Lane, em New Cross, e foi a casa do Millwall de 1910 a 1993."
+    },
+    {
+      "theme": "Adeptos e cultura",
+      "level": 1,
+      "q": "Que cântico sobre a reputação do Millwall cantam os seus adeptos?",
+      "options": [
+        "Come On You Lions",
+        "Let's Go Lions",
+        "We Are The Famous Millwall",
+        "No One Likes Us, We Don't Care"
+      ],
+      "answer": 3,
+      "fact": "No One Likes Us, We Don't Care é o cântico mais associado aos adeptos do Millwall."
+    },
+    {
+      "theme": "Origens",
+      "level": 1,
+      "q": "J.T. Morton, a empresa que fundou o Millwall Rovers, tinha sede em que cidade escocesa?",
+      "options": [
+        "Aberdeen",
+        "Glasgow",
+        "Edimburgo",
+        "Dundee"
+      ],
+      "answer": 0,
+      "fact": "A J.T. Morton era uma empresa de conservas sediada em Aberdeen que abriu uma fábrica na Isle of Dogs."
+    },
+    {
+      "theme": "Lendas",
+      "level": 1,
+      "q": "Que futuro avançado da seleção inglesa marcou 111 golos pelo Millwall antes de chegar ao Nottingham Forest em 1991?",
+      "options": [
+        "Steve Claridge",
+        "Teddy Sheringham",
+        "Tony Cascarino",
+        "Neil Harris"
+      ],
+      "answer": 1,
+      "fact": "Teddy Sheringham marcou 111 golos pelo Millwall e jogou depois no Tottenham, no Manchester United e na seleção inglesa."
+    },
+    {
+      "theme": "Origens e recordes",
+      "level": 1,
+      "q": "Em que temporada jogou o Millwall no escalão principal do futebol inglês pela primeira vez?",
+      "options": [
+        "1993-94",
+        "2001-02",
+        "1988-89",
+        "1978-79"
+      ],
+      "answer": 2,
+      "fact": "O Millwall jogou na First Division pela primeira vez em 1988-89 e terminou em 10.º lugar."
+    },
+    {
+      "theme": "Europa",
+      "level": 1,
+      "q": "Em que competição europeia jogou o Millwall pela primeira vez em 2004-05?",
+      "options": [
+        "Liga dos Campeões",
+        "Taça das Taças",
+        "Taça Intertoto",
+        "Taça UEFA"
+      ],
+      "answer": 3,
+      "fact": "A campanha do Millwall até à final da FA Cup de 2004 deu-lhe a primeira participação europeia, na Taça UEFA de 2004-05."
+    },
+    {
+      "theme": "Origens",
+      "level": 2,
+      "q": "Em que ano foi o Millwall membro fundador da Southern League?",
+      "options": [
+        "1894",
+        "1888",
+        "1902",
+        "1920"
+      ],
+      "answer": 0,
+      "fact": "O Millwall Athletic foi membro fundador da Southern League em 1894 e ganhou o seu título em 1895 e 1896."
+    },
+    {
+      "theme": "Origens",
+      "level": 2,
+      "q": "O Millwall entrou na Football League em 1920 como membro fundador de que divisão?",
+      "options": [
+        "First Division",
+        "Third Division South",
+        "Second Division",
+        "Third Division North"
+      ],
+      "answer": 1,
+      "fact": "O Millwall foi membro fundador da Football League Third Division South em 1920, depois de deixar a Southern League."
+    },
+    {
+      "theme": "Recordes",
+      "level": 2,
+      "q": "Em que temporada ganhou o Millwall o título da Third Division South e marcou um recorde de 87 golos em casa na liga?",
+      "options": [
+        "1961-62",
+        "1987-88",
+        "1927-28",
+        "1936-37"
+      ],
+      "answer": 2,
+      "fact": "O Millwall ganhou o título da Third Division South em 1927-28 e marcou 87 golos em casa no campeonato, um recorde inglês."
+    },
+    {
+      "theme": "Glória nas taças",
+      "level": 2,
+      "q": "Que campeão inglês em título venceu o Millwall por 3-1 na terceira eliminatória da FA Cup de 1926-27?",
+      "options": [
+        "Arsenal",
+        "Everton",
+        "Newcastle United",
+        "Huddersfield Town"
+      ],
+      "answer": 3,
+      "fact": "O Millwall venceu o Huddersfield Town, campeão da First Division em título, por 3-1 no antigo Den em janeiro de 1927."
+    },
+    {
+      "theme": "Glória nas taças",
+      "level": 2,
+      "q": "Que treinador levou o Millwall à Football League Group Cup em 1983, vencendo o Lincoln City na final?",
+      "options": [
+        "George Graham",
+        "John Docherty",
+        "Mick McCarthy",
+        "Billy Bonds"
+      ],
+      "answer": 0,
+      "fact": "George Graham treinou o Millwall de 1983 a 1986 e ganhou a Football League Group Cup de 1983, vencendo o Lincoln City na final."
+    },
+    {
+      "theme": "Origens e recordes",
+      "level": 2,
+      "q": "Que treinador orientou o Millwall durante 392 jogos entre 1966 e 1974, o terceiro mais na história do clube?",
+      "options": [
+        "Charlie Hewitt",
+        "Benny Fenton",
+        "Billy Gray",
+        "Mick McCarthy"
+      ],
+      "answer": 1,
+      "fact": "Benny Fenton treinou o Millwall de 1966 a 1974, incluindo a longa série invicta em casa do clube nos anos 60."
+    },
+    {
+      "theme": "Era moderna",
+      "level": 2,
+      "q": "Que treinador levou o Millwall à vitória na final do play-off da League One de 2010?",
+      "options": [
+        "Gary Rowett",
+        "Ian Holloway",
+        "Kenny Jackett",
+        "Neil Harris"
+      ],
+      "answer": 2,
+      "fact": "Kenny Jackett treinou o Millwall de 2007 a 2013 e ganhou a final do play-off da League One de 2010 contra o Swindon Town."
+    },
+    {
+      "theme": "Era moderna",
+      "level": 2,
+      "q": "Que antigo médio do Chelsea e da seleção inglesa foi jogador-treinador do Millwall de 2003 a 2005?",
+      "options": [
+        "Gus Poyet",
+        "Steve Claridge",
+        "Mark McGhee",
+        "Dennis Wise"
+      ],
+      "answer": 3,
+      "fact": "Dennis Wise assumiu em outubro de 2003 e levou o Millwall à final da FA Cup de 2004 na sua primeira temporada."
+    },
+    {
+      "theme": "Era moderna",
+      "level": 2,
+      "q": "Que antigo treinador do Stoke City assumiu o Millwall em outubro de 2019?",
+      "options": [
+        "Gary Rowett",
+        "Alex Neil",
+        "Joe Edwards",
+        "Ian Holloway"
+      ],
+      "answer": 0,
+      "fact": "Gary Rowett substituiu Neil Harris em outubro de 2019 e treinou o Millwall até outubro de 2023."
+    },
+    {
+      "theme": "Glória nas taças",
+      "level": 2,
+      "q": "Que clube da Premier League eliminou o Millwall nos quartos de final da FA Cup de 2018-19 nas grandes penalidades?",
+      "options": [
+        "Bournemouth",
+        "Brighton & Hove Albion",
+        "Everton",
+        "Leicester City"
+      ],
+      "answer": 1,
+      "fact": "O Millwall perdeu com o Brighton & Hove Albion nas grandes penalidades nos quartos de final da FA Cup de 2019, no The Den."
+    },
+    {
+      "theme": "Glória nas taças",
+      "level": 2,
+      "q": "Que clube venceu o Millwall por 2-0 na meia-final da FA Cup de 2013 em Wembley?",
+      "options": [
+        "Arsenal",
+        "Chelsea",
+        "Wigan Athletic",
+        "Manchester City"
+      ],
+      "answer": 2,
+      "fact": "O Wigan Athletic venceu o Millwall por 2-0 em Wembley na meia-final de 2013 e acabou por ganhar a FA Cup."
+    },
+    {
+      "theme": "Recordes",
+      "level": 2,
+      "q": "A que clube foi o Millwall buscar o avançado Tom Bradshaw em 2018, por um valor recorde do clube?",
+      "options": [
+        "Walsall",
+        "Sheffield United",
+        "Rotherham United",
+        "Barnsley"
+      ],
+      "answer": 3,
+      "fact": "O Millwall contratou o avançado Tom Bradshaw ao Barnsley em 2018 por um valor recorde do clube."
+    },
+    {
+      "theme": "Recordes",
+      "level": 3,
+      "q": "Contra que clube jogou o Millwall perante o seu recorde de assistência de 48 762 no antigo Den em 1937?",
+      "options": [
+        "Derby County",
+        "Sunderland",
+        "Aston Villa",
+        "Tottenham Hotspur"
+      ],
+      "answer": 0,
+      "fact": "O recorde de assistência do Millwall, 48 762, foi contra o Derby County na quinta eliminatória da FA Cup de 1937, no antigo Den."
+    },
+    {
+      "theme": "Origens e recordes",
+      "level": 3,
+      "q": "Que treinador foi o mais duradouro do Millwall, com 571 jogos entre 1918 e 1933?",
+      "options": [
+        "Kenny Jackett",
+        "Bob Hunter",
+        "Charlie Hewitt",
+        "Benny Fenton"
+      ],
+      "answer": 1,
+      "fact": "Bob Hunter treinou o Millwall durante 571 jogos desde 1918 até à sua morte, em 1933."
+    },
+    {
+      "theme": "Era moderna",
+      "level": 3,
+      "q": "Que treinador levou o Millwall à subida como campeão da Division Two em 2000-01?",
+      "options": [
+        "Kenny Jackett",
+        "Billy Bonds",
+        "Mark McGhee",
+        "Dennis Wise"
+      ],
+      "answer": 2,
+      "fact": "O Millwall de Mark McGhee ganhou a Division Two em 2000-01 com um recorde do clube de 93 pontos, com Neil Harris a marcar 27 golos na liga."
+    },
+    {
+      "theme": "Europa",
+      "level": 3,
+      "q": "Quem marcou os dois golos do Millwall no confronto da Taça UEFA de 2004-05 com o Ferencváros?",
+      "options": [
+        "Tim Cahill",
+        "Neil Harris",
+        "Steve Morison",
+        "Dennis Wise"
+      ],
+      "answer": 3,
+      "fact": "O jogador-treinador Dennis Wise marcou os dois golos do Millwall na derrota por 4-2 no conjunto frente ao Ferencváros, na Taça UEFA de 2004-05."
+    },
+    {
+      "theme": "Era moderna",
+      "level": 3,
+      "q": "Que melhor marcador histórico do Millwall regressou como treinador principal em fevereiro de 2024 para uma terceira passagem?",
+      "options": [
+        "Neil Harris",
+        "Gary Rowett",
+        "Joe Edwards",
+        "Kenny Jackett"
+      ],
+      "answer": 0,
+      "fact": "Neil Harris substituiu Joe Edwards em fevereiro de 2024 e levou o Millwall ao 13.º lugar na Championship."
+    },
+    {
+      "theme": "Recordes",
+      "level": 3,
+      "q": "A maior vitória do Millwall nas taças foi por 7-0 em 1936 contra que clube?",
+      "options": [
+        "Kettering Town",
+        "Gateshead",
+        "Bath City",
+        "Cheltenham Town"
+      ],
+      "answer": 1,
+      "fact": "O Millwall venceu o Gateshead por 7-0 na FA Cup em 1936, a sua maior vitória nas taças."
+    },
+    {
+      "theme": "Recordes",
+      "level": 3,
+      "q": "O Millwall perdeu por 7-5 no antigo Den em 1930, num jogo com 12 golos, um recorde do clube, contra que clube?",
+      "options": [
+        "Brentford",
+        "West Ham United",
+        "Preston North End",
+        "Charlton Athletic"
+      ],
+      "answer": 2,
+      "fact": "O Millwall perdeu por 7-5 em casa com o Preston North End em 1930, num jogo com 12 golos, um recorde do clube."
+    },
+    {
+      "theme": "Era moderna",
+      "level": 3,
+      "q": "Que clube venceu o Millwall por 4-3 na última jornada da temporada 2022-23, quando o Millwall falhou os play-offs?",
+      "options": [
+        "Norwich City",
+        "Sheffield United",
+        "Luton Town",
+        "Blackburn Rovers"
+      ],
+      "answer": 3,
+      "fact": "O Millwall vencia por 3-1 mas perdeu 4-3 com o Blackburn Rovers no The Den em maio de 2023 e terminou em oitavo."
+    },
+    {
+      "theme": "Glória nas taças",
+      "level": 3,
+      "q": "Que clube da Premier League venceu o Millwall por 6-0 nos quartos de final da FA Cup de 2016-17?",
+      "options": [
+        "Tottenham Hotspur",
+        "Arsenal",
+        "Chelsea",
+        "Liverpool"
+      ],
+      "answer": 0,
+      "fact": "O Tottenham Hotspur venceu o Millwall por 6-0 nos quartos de final da FA Cup de 2017, em White Hart Lane."
+    },
+    {
+      "theme": "Origens e recordes",
+      "level": 3,
+      "q": "Quem foi contratado como o primeiro treinador profissional do Millwall em maio de 1911?",
+      "options": [
+        "George Saunders",
+        "Bert Lipsham",
+        "Bob Hunter",
+        "Charlie Hewitt"
+      ],
+      "answer": 1,
+      "fact": "Bert Lipsham treinou o Millwall de 1911 a 1918 como o primeiro treinador profissional do clube."
+    }
+  ]
+}

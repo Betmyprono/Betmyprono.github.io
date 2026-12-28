@@ -8,10 +8,11 @@ import { createLiveTracker, createMemoryStore, handleAnalyticsRequest } from "./
 const dataDir = fileURLToPath(new URL("./public/assets/data/", import.meta.url));
 const quizDir = fileURLToPath(new URL("./public/quiz/", import.meta.url));
 const quizEsDir = fileURLToPath(new URL("./public/es/quiz/", import.meta.url));
+const quizPtDir = fileURLToPath(new URL("./public/pt/quiz/", import.meta.url));
 
 async function loadBank(quizId, lang = "en") {
   if (!/^[a-z0-9-]+$/.test(quizId)) throw new Error("Bad quiz id");
-  const langDir = lang === "es" ? "es/" : "";
+  const langDir = lang === "es" ? "es/" : lang === "pt" ? "pt/" : "";
   return JSON.parse(readFileSync(`${dataDir}${langDir}${quizId}.json`, "utf8"));
 }
 
@@ -110,25 +111,31 @@ function cleanQuizUrls() {
       req.url = `/analytics/index.html${query}`;
       return true;
     }
-    const match = req.url.match(/^(\/es)?\/quiz\/([a-z0-9-]+)\/?(?:\?.*)?$/);
+    const match = req.url.match(/^(\/(?:es|pt))?\/quiz\/([a-z0-9-]+)\/?(?:\?.*)?$/);
     if (!match) return true;
-    const isEs = Boolean(match[1]);
+    const prefix = match[1] ? match[1].slice(1) : "";
+    const lang = prefix || "en";
     const slug = match[2];
-    const baseDir = isEs ? quizEsDir : quizDir;
-    const homeHref = isEs ? "/es/" : "/";
+    const baseDir = lang === "es" ? quizEsDir : lang === "pt" ? quizPtDir : quizDir;
+    const homeHref = lang === "en" ? "/" : `/${lang}/`;
     if (!existsSync(join(baseDir, slug, "index.html"))) {
+      const notFound = {
+        en: { title: "Quiz not found", body: "This quiz is no longer on the site.", link: "See all quizzes" },
+        es: { title: "Quiz no encontrado", body: "Este quiz ya no está en el sitio.", link: "Ver todos los quizzes" },
+        pt: { title: "Quiz não encontrado", body: "Este quiz já não está no site.", link: "Ver todos os quizzes" },
+      }[lang];
       res.statusCode = 404;
       res.setHeader("Content-Type", "text/html; charset=utf-8");
       res.end(
-        `<!doctype html><html lang="${isEs ? "es" : "en"}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>${isEs ? "Quiz no encontrado" : "Quiz not found"} — Three Lions Quiz</title></head>` +
+        `<!doctype html><html lang="${lang}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>${notFound.title} — Three Lions Quiz</title></head>` +
           '<body style="margin:0;min-height:100vh;display:grid;place-items:center;background:#0b1020;color:#fff5e4;font-family:system-ui,sans-serif;text-align:center">' +
-          `<main><p style="letter-spacing:.2em;text-transform:uppercase;font-size:.75rem;color:#f2c14e">Three Lions Quiz</p><h1>${isEs ? "Quiz no encontrado" : "Quiz not found"}</h1>` +
-          `<p>${isEs ? "Este quiz ya no está en el sitio." : "This quiz is no longer on the site."}</p><p><a href="${homeHref}" style="color:#f2c14e">${isEs ? "Ver todos los quizzes" : "See all quizzes"}</a></p></main></body></html>`,
+          `<main><p style="letter-spacing:.2em;text-transform:uppercase;font-size:.75rem;color:#f2c14e">Three Lions Quiz</p><h1>${notFound.title}</h1>` +
+          `<p>${notFound.body}</p><p><a href="${homeHref}" style="color:#f2c14e">${notFound.link}</a></p></main></body></html>`,
       );
       return false;
     }
     const query = req.url.includes("?") ? req.url.slice(req.url.indexOf("?")) : "";
-    req.url = `${isEs ? "/es" : ""}/quiz/${slug}/index.html${query}`;
+    req.url = `${prefix ? `/${prefix}` : ""}/quiz/${slug}/index.html${query}`;
     return true;
   };
   return {

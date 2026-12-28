@@ -1,0 +1,454 @@
+{
+  "id": "rangers",
+  "questions": [
+    {
+      "theme": "Identidade do clube",
+      "level": 1,
+      "q": "Em que cidade está sediado o Rangers FC?",
+      "options": ["Glasgow", "Edimburgo", "Aberdeen", "Dundee"],
+      "answer": 0,
+      "fact": "O Rangers está sediado em Glasgow e joga no Ibrox Stadium, na zona de Govan, desde que o atual estádio abriu em 1899."
+    },
+    {
+      "theme": "Identidade do clube",
+      "level": 1,
+      "q": "Qual é a cor tradicional da camisola do Rangers?",
+      "options": ["Vermelho", "Azul real", "Verde", "Amarelo"],
+      "answer": 1,
+      "fact": "O Rangers sempre usou camisolas azul real, razão pela qual tem a alcunha de the Light Blues."
+    },
+    {
+      "theme": "Identidade do clube",
+      "level": 1,
+      "q": "Qual destas é uma alcunha comum do Rangers?",
+      "options": ["The Bhoys", "The Dons", "The Light Blues", "The Jambos"],
+      "answer": 2,
+      "fact": "O Rangers é conhecido como the Light Blues, the Gers ou the Teddy Bears. The Bhoys é o Celtic, the Dons é o Aberdeen e the Jambos é o Hearts."
+    },
+    {
+      "theme": "Identidade do clube",
+      "level": 2,
+      "q": "Em que ano foi fundado o Rangers?",
+      "options": ["1867", "1888", "1890", "1872"],
+      "answer": 3,
+      "fact": "O Rangers foi fundado em março de 1872, o que o torna um dos clubes de futebol mais antigos da Escócia."
+    },
+    {
+      "theme": "Identidade do clube",
+      "level": 2,
+      "q": "Onde jogou o Rangers os seus primeiros jogos depois de ser fundado em 1872?",
+      "options": ["Ibrox", "Fleshers Haugh, em Glasgow Green", "Hampden Park", "Celtic Park"],
+      "answer": 1,
+      "fact": "Os fundadores jogaram os primeiros jogos no Fleshers Haugh, um espaço aberto em Glasgow Green, antes de o clube passar por vários recintos até se fixar no Ibrox."
+    },
+    {
+      "theme": "Identidade do clube",
+      "level": 2,
+      "q": "Que palavra aparece no emblema do Rangers ao lado do leão rampante?",
+      "options": ["Forward", "Progress", "Ready", "United"],
+      "answer": 2,
+      "fact": "O emblema do Rangers mostra um leão rampante e a palavra 'Ready'."
+    },
+    {
+      "theme": "Identidade do clube",
+      "level": 3,
+      "q": "Que quatro jovens são considerados os fundadores do Rangers em 1872?",
+      "options": [
+        "O irmão Walfrid e os seus amigos",
+        "Archibald Leitch e os seus filhos",
+        "Willie Waddell, John Greig e Ally McCoist",
+        "Moses McNeil, Peter McNeil, William McBeath e Peter Campbell"
+      ],
+      "answer": 3,
+      "fact": "Moses McNeil, o seu irmão Peter, William McBeath e Peter Campbell fundaram o clube em 1872."
+    },
+    {
+      "theme": "Ibrox Stadium",
+      "level": 1,
+      "q": "Como se chama o estádio do Rangers?",
+      "options": ["Ibrox Stadium", "Hampden Park", "Celtic Park", "Firhill Stadium"],
+      "answer": 0,
+      "fact": "O Rangers joga no Ibrox Stadium, inaugurado em 1899 e um dos maiores estádios de clubes da Escócia."
+    },
+    {
+      "theme": "Ibrox Stadium",
+      "level": 1,
+      "q": "Em que zona de Glasgow fica o Ibrox Stadium?",
+      "options": ["Maryhill", "Govan", "Partick", "Dennistoun"],
+      "answer": 1,
+      "fact": "O Ibrox fica em Govan, na margem sul do rio Clyde, em Glasgow."
+    },
+    {
+      "theme": "Ibrox Stadium",
+      "level": 1,
+      "q": "Qual é a capacidade aproximada do Ibrox Stadium hoje?",
+      "options": ["Cerca de 25 000", "Cerca de 75 000", "Cerca de 50 800", "Cerca de 100 000"],
+      "answer": 2,
+      "fact": "O Ibrox tem capacidade para 50 817 espectadores."
+    },
+    {
+      "theme": "Ibrox Stadium",
+      "level": 2,
+      "q": "Que famoso arquiteto de estádios desenhou a tribuna principal do Ibrox?",
+      "options": ["Walter Smith", "Bill Struth", "James Miller", "Archibald Leitch"],
+      "answer": 3,
+      "fact": "Archibald Leitch desenhou a tribuna principal de tijolo vermelho do Ibrox, que abriu em 1929."
+    },
+    {
+      "theme": "Ibrox Stadium",
+      "level": 2,
+      "q": "Qual é o recorde de assistência no Ibrox?",
+      "options": ["118 567", "90 412", "136 259", "149 415"],
+      "answer": 0,
+      "fact": "Uma multidão de 118 567 pessoas viu o Rangers receber o Celtic no Ibrox a 2 de janeiro de 1939."
+    },
+    {
+      "theme": "Ibrox Stadium",
+      "level": 3,
+      "q": "Quantos adeptos do Rangers morreram no desastre do Ibrox a 2 de janeiro de 1971?",
+      "options": ["26", "46", "66", "96"],
+      "answer": 2,
+      "fact": "Sessenta e seis pessoas morreram esmagadas na escada 13 no final de um jogo do Old Firm. O clube e os adeptos prestam homenagem às vítimas."
+    },
+    {
+      "theme": "Ibrox Stadium",
+      "level": 3,
+      "q": "Qual tribuna foi rebatizada em homenagem ao treinador mais longevo do Rangers?",
+      "options": ["The Govan Stand", "A tribuna principal Bill Struth", "The Copland Stand", "The Broomloan Stand"],
+      "answer": 1,
+      "fact": "A tribuna principal passou a chamar-se Bill Struth Main Stand em 2006, homenageando o treinador que liderou o Rangers de 1920 a 1954."
+    },
+    {
+      "theme": "Troféus e tripletos",
+      "level": 1,
+      "q": "Quantas vezes tinha o Rangers ganho o título da liga escocesa em 2026?",
+      "options": ["45", "50", "60", "55"],
+      "answer": 3,
+      "fact": "O Rangers ganhou 55 títulos de liga, apenas atrás dos 56 do Celtic depois da época 2025-26."
+    },
+    {
+      "theme": "Troféus e tripletos",
+      "level": 1,
+      "q": "Que taça nacional ganhou o Rangers um número recorde de vezes?",
+      "options": ["Taça da Escócia", "Taça da Liga escocesa", "Scottish Challenge Cup", "Drybrough Cup"],
+      "answer": 1,
+      "fact": "O Rangers ganhou a Taça da Liga escocesa 29 vezes, mais do que qualquer outro clube."
+    },
+    {
+      "theme": "Troféus e tripletos",
+      "level": 2,
+      "q": "Que clube dividiu com o Rangers o primeiro campeonato escocês da história, em 1890-91?",
+      "options": ["Dumbarton", "Celtic", "Hearts", "Hibernian"],
+      "answer": 0,
+      "fact": "O Dumbarton e o Rangers terminaram iguais em 1890-91 e foram declarados campeões conjuntos."
+    },
+    {
+      "theme": "Troféus e tripletos",
+      "level": 2,
+      "q": "Quantos tripletos nacionais ganhou o Rangers?",
+      "options": ["3", "5", "7", "9"],
+      "answer": 2,
+      "fact": "O Rangers ganhou a liga, a Taça da Escócia e a Taça da Liga na mesma época sete vezes, a primeira em 1948-49 e a última em 2002-03."
+    },
+    {
+      "theme": "Troféus e tripletos",
+      "level": 2,
+      "q": "Em que época ganhou o Rangers o seu 55.º título de liga, terminando a Premiership invicto?",
+      "options": ["2018-19", "2019-20", "2021-22", "2020-21"],
+      "answer": 3,
+      "fact": "O Rangers de Steven Gerrard ficou invicto em 2020-21, com 32 vitórias e 6 empates em 38 jogos de liga, para 102 pontos."
+    },
+    {
+      "theme": "Troféus e tripletos",
+      "level": 3,
+      "q": "Que treinador do Rangers levou o clube ao primeiro triplete nacional em 1948-49?",
+      "options": ["Bill Struth", "Scot Symon", "Willie Waddell", "Jock Wallace"],
+      "answer": 0,
+      "fact": "Bill Struth ganhou o primeiro dos sete tripletos do Rangers em 1948-49."
+    },
+    {
+      "theme": "Troféus e tripletos",
+      "level": 3,
+      "q": "Que troféu ganhou o Rangers a 13 de dezembro de 2026, batendo o Hibernian por 3-1 na final?",
+      "options": ["Taça da Escócia", "Scottish Challenge Cup", "Taça da Liga escocesa", "Liga Europa da UEFA"],
+      "answer": 2,
+      "fact": "O Rangers bateu o Hibernian por 3-1 no Hampden Park e venceu a Taça da Liga escocesa de 2026-27, o primeiro troféu de Derek McInnes no clube."
+    },
+    {
+      "theme": "Noites europeias",
+      "level": 1,
+      "q": "Que troféu europeu ganhou o Rangers em 1972?",
+      "options": ["Taça dos Campeões Europeus", "Taça UEFA", "Taça das Taças", "Taça das Feiras"],
+      "answer": 2,
+      "fact": "O Rangers ganhou a Taça das Taças de 1972, o seu único troféu europeu até à data."
+    },
+    {
+      "theme": "Noites europeias",
+      "level": 2,
+      "q": "Onde bateu o Rangers o Dínamo de Moscovo por 3-2 para ganhar a final da Taça das Taças de 1972?",
+      "options": ["Camp Nou, em Barcelona", "Hampden Park, em Glasgow", "San Siro, em Milão", "Estádio de Wembley, em Londres"],
+      "answer": 0,
+      "fact": "A final realizou-se no Camp Nou, em Barcelona, a 24 de maio de 1972, em vez do estádio de um dos finalistas."
+    },
+    {
+      "theme": "Noites europeias",
+      "level": 2,
+      "q": "Quem treinava o Rangers quando ganhou a Taça das Taças em 1972?",
+      "options": ["Bill Struth", "Jock Wallace", "Scot Symon", "Willie Waddell"],
+      "answer": 3,
+      "fact": "Willie Waddell, antigo jogador do Rangers, treinou a equipa de 1972 e mais tarde acompanhou a reconstrução do Ibrox."
+    },
+    {
+      "theme": "Noites europeias",
+      "level": 3,
+      "q": "Que clube alemão bateu o Rangers por 1-0 após prolongamento na final da Taça das Taças de 1967?",
+      "options": ["Borussia Dortmund", "Bayern de Munique", "Hamburgo", "Eintracht Frankfurt"],
+      "answer": 1,
+      "fact": "O Bayern de Munique ganhou a final de 1967 em Nuremberga graças a um golo de Franz Roth no prolongamento."
+    },
+    {
+      "theme": "Noites europeias",
+      "level": 3,
+      "q": "Quem marcou os golos do Rangers na final da Taça das Taças de 1972?",
+      "options": [
+        "John Greig e Alex MacDonald",
+        "Derek Parlane e Tommy McLean",
+        "Colin Stein e Willie Johnston",
+        "Davie Cooper e Ally McCoist"
+      ],
+      "answer": 2,
+      "fact": "Colin Stein marcou um golo e Willie Johnston marcou dois, na vitória do Rangers por 3-2 sobre o Dínamo de Moscovo em Barcelona."
+    },
+    {
+      "theme": "Noites europeias",
+      "level": 3,
+      "q": "Que clube russo bateu o Rangers por 2-0 na final da Taça UEFA de 2008, em Manchester?",
+      "options": ["CSKA de Moscovo", "Lokomotiv de Moscovo", "Spartak de Moscovo", "Zenit de São Petersburgo"],
+      "answer": 3,
+      "fact": "O Zenit de São Petersburgo ganhou a final da Taça UEFA de 2008, negando ao Rangers de Walter Smith um segundo troféu europeu."
+    },
+    {
+      "theme": "Noites europeias",
+      "level": 3,
+      "q": "Como perdeu o Rangers a final da Liga Europa de 2022 frente ao Eintracht Frankfurt, em Sevilha?",
+      "options": [
+        "Nas grandes penalidades após um empate 1-1",
+        "Por 2-3 após prolongamento",
+        "Por 0-1 no tempo regulamentar",
+        "Pela regra dos golos fora de casa"
+      ],
+      "answer": 0,
+      "fact": "Joe Aribo adiantou o Rangers, Rafael Borré empatou e o Eintracht venceu a decisão por 5-4 depois de Aaron Ramsey ver o seu remate defendido."
+    },
+    {
+      "theme": "Lendas",
+      "level": 1,
+      "q": "Quem é o maior goleador de sempre do Rangers?",
+      "options": ["John Greig", "Ally McCoist", "Willie Waddell", "Derek Johnstone"],
+      "answer": 1,
+      "fact": "Ally McCoist marcou 355 golos pelo Rangers entre 1983 e 1998."
+    },
+    {
+      "theme": "Lendas",
+      "level": 1,
+      "q": "Que lenda do Rangers é conhecida como 'The Greatest Ranger'?",
+      "options": ["Davie Cooper", "Andy Goram", "Jim Baxter", "John Greig"],
+      "answer": 3,
+      "fact": "John Greig, capitão da equipa que ganhou a Taça das Taças em 1972, foi eleito o Greatest Ranger pelos adeptos."
+    },
+    {
+      "theme": "Lendas",
+      "level": 2,
+      "q": "Que extremo dinamarquês chegou ao Rangers vindo da Fiorentina em 1994 e se tornou uma estrela da era dos nove títulos consecutivos?",
+      "options": ["Brian Laudrup", "Michael Laudrup", "Jesper Olsen", "Peter Schmeichel"],
+      "answer": 0,
+      "fact": "Brian Laudrup chegou ao Rangers em 1994 e ganhou três títulos de liga, uma Taça da Escócia e uma Taça da Liga no Ibrox."
+    },
+    {
+      "theme": "Lendas",
+      "level": 2,
+      "q": "Que médio inglês chegou ao Rangers vindo da Lazio em 1995?",
+      "options": ["David Platt", "Steve McManaman", "Paul Gascoigne", "Paul Ince"],
+      "answer": 2,
+      "fact": "Paul Gascoigne passou três épocas no Rangers e ajudou o clube a ganhar o título de liga de 1996-97."
+    },
+    {
+      "theme": "Lendas",
+      "level": 3,
+      "q": "Que futuro campeão do mundo passou a época 1997-98 no Rangers?",
+      "options": ["Andrea Pirlo", "Gennaro Gattuso", "Francesco Totti", "Fabio Cannavaro"],
+      "answer": 1,
+      "fact": "Gennaro Gattuso, que mais tarde ganhou o Mundial de 2006 com a Itália, jogou uma época no Ibrox antes de se juntar à Salernitana."
+    },
+    {
+      "theme": "Lendas",
+      "level": 3,
+      "q": "Que internacional inglês chegou ao Rangers vindo do Mónaco em 1990 e formou uma famosa dupla com Ally McCoist?",
+      "options": ["Gary Lineker", "Peter Beardsley", "Teddy Sheringham", "Mark Hateley"],
+      "answer": 3,
+      "fact": "Mark Hateley chegou ao Rangers vindo do Mónaco em 1990 e marcou com regularidade ao lado de Ally McCoist enquanto o clube dominava o início dos anos 90."
+    },
+    {
+      "theme": "Lendas",
+      "level": 3,
+      "q": "Que jogador neerlandês do Rangers, falecido em 2019, é lembrado através de uma fundação de caridade depois de ter vivido com esclerose lateral amiotrófica?",
+      "options": ["Ronald de Boer", "Arthur Numan", "Fernando Ricksen", "Giovanni van Bronckhorst"],
+      "answer": 2,
+      "fact": "Fernando Ricksen jogou no Rangers de 2000 a 2006 e mais tarde alertou para a esclerose lateral amiotrófica. Morreu em setembro de 2019."
+    },
+    {
+      "theme": "Treinadores",
+      "level": 1,
+      "q": "Que treinador liderou o Rangers de 1920 a 1954 e é o mais longevo do clube?",
+      "options": ["Scot Symon", "Jock Wallace", "Graeme Souness", "Bill Struth"],
+      "answer": 3,
+      "fact": "Bill Struth treinou o Rangers durante 34 anos e ganhou 18 títulos de liga."
+    },
+    {
+      "theme": "Treinadores",
+      "level": 2,
+      "q": "Que antigo jogador do Rangers se tornou jogador-treinador em 1986 e ajudou a lançar a era dos nove títulos consecutivos?",
+      "options": ["Graeme Souness", "Walter Smith", "John Greig", "Jock Wallace"],
+      "answer": 0,
+      "fact": "Graeme Souness chegou como jogador-treinador em abril de 1986 e transformou o Rangers, contratando vários internacionais ingleses."
+    },
+    {
+      "theme": "Treinadores",
+      "level": 2,
+      "q": "Que treinador levou o Rangers à final da Taça UEFA de 2008?",
+      "options": ["Alex McLeish", "Dick Advocaat", "Walter Smith", "Paul Le Guen"],
+      "answer": 2,
+      "fact": "Walter Smith levou o Rangers à final da Taça UEFA de 2008 na sua segunda passagem pelo clube. Ganhou 21 troféus importantes nas duas passagens."
+    },
+    {
+      "theme": "Treinadores",
+      "level": 3,
+      "q": "Que treinador do Rangers ganhou o triplete de 2002-03 na última jornada da época?",
+      "options": ["Dick Advocaat", "Alex McLeish", "Walter Smith", "Paul Le Guen"],
+      "answer": 1,
+      "fact": "O Rangers de Alex McLeish venceu o Dunfermline por 6-1 na última jornada e garantiu o triplete de 2002-03 pela diferença de golos."
+    },
+    {
+      "theme": "Treinadores",
+      "level": 3,
+      "q": "Que treinador estava no comando no 55.º título de liga, em 2020-21, antes de sair para o Aston Villa?",
+      "options": ["Steven Gerrard", "Giovanni van Bronckhorst", "Russell Martin", "Danny Röhl"],
+      "answer": 0,
+      "fact": "Steven Gerrard treinou o Rangers de 2018 a novembro de 2021, altura em que se juntou ao Aston Villa."
+    },
+    {
+      "theme": "Treinadores",
+      "level": 3,
+      "q": "Quem foi nomeado treinador do Rangers em junho de 2026 e ganhou a Taça da Liga em dezembro desse ano?",
+      "options": ["Danny Röhl", "Russell Martin", "Barry Ferguson", "Derek McInnes"],
+      "answer": 3,
+      "fact": "Derek McInnes chegou ao Rangers vindo do Hearts em junho de 2026 e ganhou a Taça da Liga escocesa de 2026-27 em dezembro."
+    },
+    {
+      "theme": "Old Firm e rivalidades",
+      "level": 1,
+      "q": "Que clube é o grande rival do Rangers no Old Firm?",
+      "options": ["Aberdeen", "Hearts", "Celtic", "Hibernian"],
+      "answer": 2,
+      "fact": "O Rangers e o Celtic, ambos de Glasgow, disputam o dérbi do Old Firm."
+    },
+    {
+      "theme": "Old Firm e rivalidades",
+      "level": 1,
+      "q": "Que clube ganhou a Premiership escocesa de 2025-26, terminando à frente do Hearts e do Rangers?",
+      "options": ["Celtic", "Aberdeen", "Hibernian", "Motherwell"],
+      "answer": 0,
+      "fact": "O Celtic bateu o Hearts por 3-1 na última jornada e ganhou um recorde de 56.º título da liga escocesa. O Rangers terminou em terceiro."
+    },
+    {
+      "theme": "Old Firm e rivalidades",
+      "level": 2,
+      "q": "O que aconteceu quando o Rangers defrontou o Celtic na final da Taça da Liga escocesa de 2024-25?",
+      "options": [
+        "O Rangers venceu por 2-1",
+        "O Rangers venceu nas grandes penalidades após um empate 0-0",
+        "O Celtic venceu por 1-0",
+        "O Celtic venceu por 5-4 nas grandes penalidades após um empate 3-3"
+      ],
+      "answer": 3,
+      "fact": "A final terminou 3-3 após prolongamento e o Celtic ganhou a decisão por 5-4 a 15 de dezembro de 2024."
+    },
+    {
+      "theme": "Old Firm e rivalidades",
+      "level": 2,
+      "q": "Que clube de Glasgow foi fundado pelo irmão Walfrid e partilha a cidade com o Rangers?",
+      "options": ["Partick Thistle", "Celtic", "Queen's Park", "Clyde"],
+      "answer": 1,
+      "fact": "O Celtic foi fundado em 1887 pelo irmão Walfrid no East End de Glasgow. Os dois clubes defrontaram-se pela primeira vez em 1888."
+    },
+    {
+      "theme": "Old Firm e rivalidades",
+      "level": 3,
+      "q": "Como terminou o quarto de final da Taça da Escócia de 2025-26 entre o Rangers e o Celtic, no Ibrox?",
+      "options": [
+        "O Celtic venceu por 4-2 nas grandes penalidades após um empate 0-0",
+        "O Rangers venceu por 2-1 após prolongamento",
+        "O Rangers venceu por 3-1 nas grandes penalidades",
+        "O Celtic venceu por 1-0"
+      ],
+      "answer": 0,
+      "fact": "O encontro terminou 0-0 após prolongamento a 8 de março de 2026, e o Celtic ganhou a decisão por 4-2 no Ibrox."
+    },
+    {
+      "theme": "Old Firm e rivalidades",
+      "level": 3,
+      "q": "Que outro clube de Glasgow, fundado em 1876, joga no Firhill Stadium?",
+      "options": ["Queen's Park", "Clyde", "Pollok", "Partick Thistle"],
+      "answer": 3,
+      "fact": "O Partick Thistle, fundado em 1876, joga no Firhill, no lado ocidental de Glasgow."
+    },
+    {
+      "theme": "Recordes e cultura do clube",
+      "level": 1,
+      "q": "Que hino famoso é cantado pelos adeptos do Rangers no Ibrox e fora de casa?",
+      "options": ["You'll Never Walk Alone", "Follow Follow", "The Fields of Athenry", "Flower of Scotland"],
+      "answer": 1,
+      "fact": "'Follow Follow' é o hino do Rangers, cantado pelos adeptos no Ibrox e nos jogos fora."
+    },
+    {
+      "theme": "Recordes e cultura do clube",
+      "level": 2,
+      "q": "Que canção de Tina Turner é tocada antes dos jogos do Rangers em casa, no Ibrox?",
+      "options": ["We Don't Need Another Hero", "What's Love Got to Do with It", "Simply the Best", "Private Dancer"],
+      "answer": 2,
+      "fact": "Os adeptos do Rangers adotaram 'Simply the Best' como hino do clube no início dos anos 90."
+    },
+    {
+      "theme": "Recordes e cultura do clube",
+      "level": 2,
+      "q": "Quem detém o recorde de mais jogos pelo Rangers?",
+      "options": ["John Greig", "Ally McCoist", "Sandy Jardine", "Davie Cooper"],
+      "answer": 0,
+      "fact": "John Greig fez 755 jogos pelo Rangers entre 1960 e 1978."
+    },
+    {
+      "theme": "Recordes e cultura do clube",
+      "level": 2,
+      "q": "Em que ano foi o Rangers colocado na Terceira Divisão escocesa depois da liquidação da empresa que geria o clube?",
+      "options": ["2009", "2010", "2014", "2012"],
+      "answer": 3,
+      "fact": "Depois da administração e da liquidação em 2012, o Rangers começou a época 2012-13 na Terceira Divisão e voltou à Premiership em 2016."
+    },
+    {
+      "theme": "Recordes e cultura do clube",
+      "level": 2,
+      "q": "Que capitão do Rangers dos anos 2000 regressou depois como treinador interino em 2025?",
+      "options": ["David Weir", "Barry Ferguson", "Lee McCulloch", "Steven Davis"],
+      "answer": 1,
+      "fact": "Barry Ferguson capitaneou o Rangers no triplete de 2002-03 e foi treinador interino de fevereiro a maio de 2025."
+    },
+    {
+      "theme": "Recordes e cultura do clube",
+      "level": 3,
+      "q": "Que troféu ganhou o Rangers em 2015-16 para regressar à Premiership escocesa?",
+      "options": ["A Taça da Escócia", "A Taça da Liga escocesa", "O Championship escocês", "A Scottish Challenge Cup"],
+      "answer": 2,
+      "fact": "O Rangers ganhou o Championship escocês de 2015-16 e regressou ao escalão principal depois de quatro épocas fora."
+    }
+  ]
+}

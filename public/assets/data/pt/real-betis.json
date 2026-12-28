@@ -1,0 +1,429 @@
+{
+  "id": "real-betis",
+  "questions": [
+    {
+      "theme": "Identidade do clube",
+      "level": 1,
+      "q": "Em que cidade joga o Real Betis?",
+      "options": ["Sevilha", "Madrid", "Valência", "Málaga"],
+      "answer": 0,
+      "fact": "O Real Betis tem sede em Sevilha, a capital da Andaluzia, no sul de Espanha."
+    },
+    {
+      "theme": "Identidade do clube",
+      "level": 1,
+      "q": "Quais são as cores tradicionais do Real Betis?",
+      "options": ["Vermelho e branco", "Azul e branco", "Amarelo e verde", "Verde e branco"],
+      "answer": 3,
+      "fact": "O Betis joga de camisola às riscas verdes e brancas e tem a alcunha de Los Verdiblancos."
+    },
+    {
+      "theme": "Identidade do clube",
+      "level": 1,
+      "q": "Qual é o nome oficial completo do clube?",
+      "options": ["Betis Sevilla FC", "Real Betis de Andalucía", "Real Betis Balompié", "Sevilla Balompié"],
+      "answer": 2,
+      "fact": "O clube chama-se Real Betis Balompié desde a fusão de 1914."
+    },
+    {
+      "theme": "Identidade do clube",
+      "level": 1,
+      "q": "O que significa a palavra «balompié» no nome do clube?",
+      "options": ["Clube desportivo", "Futebol", "Andebol", "Basquetebol"],
+      "answer": 1,
+      "fact": "«Balompié» é uma palavra espanhola para futebol, formada a partir de «balón» e «pie»."
+    },
+    {
+      "theme": "Identidade do clube",
+      "level": 2,
+      "q": "Em que ano foi fundado o Real Betis?",
+      "options": ["1907", "1890", "1902", "1914"],
+      "answer": 0,
+      "fact": "O Real Betis foi fundado a 12 de setembro de 1907 como Sevilla Balompié."
+    },
+    {
+      "theme": "Identidade do clube",
+      "level": 2,
+      "q": "Como se chamava o clube quando foi fundado em 1907?",
+      "options": ["Betis Football Club", "Real Betis Balompié", "Sevilla FC", "Sevilla Balompié"],
+      "answer": 3,
+      "fact": "Em 1914, o Sevilla Balompié fundiu-se com o Betis Football Club e passou a chamar-se Real Betis Balompié."
+    },
+    {
+      "theme": "Identidade do clube",
+      "level": 2,
+      "q": "Que cores usava o Sevilla Balompié quando foi fundado em 1907?",
+      "options": ["Vermelho e branco", "Preto e branco", "Branco e azul", "Verde e branco"],
+      "answer": 2,
+      "fact": "Os fundadores, um grupo de estudantes, escolheram o branco e o azul antes de o clube adotar o verde e branco depois de 1914."
+    },
+    {
+      "theme": "Identidade do clube",
+      "level": 2,
+      "q": "Que rei de Espanha concedeu ao clube o título «Real» em 1914?",
+      "options": ["Carlos III", "Afonso XIII", "Afonso XII", "Filipe V"],
+      "answer": 1,
+      "fact": "O rei Afonso XIII concedeu o título real em 1914, o mesmo ano da fusão."
+    },
+    {
+      "theme": "Identidade do clube",
+      "level": 2,
+      "q": "Com que clube se fundiu o Sevilla Balompié em 1914?",
+      "options": ["Betis Football Club", "Sevilla FC", "Recreativo Huelva", "Real Sociedad"],
+      "answer": 0,
+      "fact": "A fusão criou o Real Betis Balompié em dezembro de 1914."
+    },
+    {
+      "theme": "Identidade do clube",
+      "level": 3,
+      "q": "Quem fundou o Sevilla Balompié em 1907?",
+      "options": ["Engenheiros ferroviários britânicos", "Estivadores", "Oficiais do exército espanhol", "Estudantes da escola politécnica de Sevilha"],
+      "answer": 3,
+      "fact": "Um grupo de estudantes da Escuela Politécnica de Sevilha fundou o clube em setembro de 1907."
+    },
+    {
+      "theme": "Identidade do clube",
+      "level": 3,
+      "q": "Quem foi o primeiro presidente do Sevilla Balompié?",
+      "options": ["Manuel Ramos Asencio", "Benito Villamarín", "Alfonso del Castillo Ochoa", "José Gutiérrez"],
+      "answer": 2,
+      "fact": "Alfonso del Castillo Ochoa foi o primeiro presidente do clube; Manuel Ramos Asencio foi o primeiro capitão e também treinador."
+    },
+    {
+      "theme": "Estádio",
+      "level": 1,
+      "q": "Como se chama o estádio do Real Betis?",
+      "options": ["Estadio de La Rosaleda", "Estadio Benito Villamarín", "Estadio Ramón Sánchez-Pizjuán", "Estadio Nuevo Los Cármenes"],
+      "answer": 1,
+      "fact": "O Real Betis joga no Estadio Benito Villamarín, no bairro de Heliópolis, desde a sua abertura em 1929."
+    },
+    {
+      "theme": "Estádio",
+      "level": 1,
+      "q": "Em que bairro de Sevilha fica o estádio do Betis?",
+      "options": ["Heliópolis", "Nervión", "Triana", "Los Remedios"],
+      "answer": 0,
+      "fact": "O estádio situa-se na Avenida de Heliópolis, junto à Avenida de la Palmera."
+    },
+    {
+      "theme": "Estádio",
+      "level": 2,
+      "q": "Em que ano abriu o Estadio Benito Villamarín?",
+      "options": ["1914", "1936", "1958", "1929"],
+      "answer": 3,
+      "fact": "O estádio abriu a 17 de março de 1929 com um jogo entre Espanha e Portugal."
+    },
+    {
+      "theme": "Estádio",
+      "level": 2,
+      "q": "Que jogo de seleções inaugurou o estádio a 17 de março de 1929?",
+      "options": ["Espanha 2-0 Itália", "Espanha 4-1 França", "Espanha 5-0 Portugal", "Espanha 3-1 Brasil"],
+      "answer": 2,
+      "fact": "Espanha venceu Portugal por 5-0 à frente das novas bancadas do estádio em março de 1929."
+    },
+    {
+      "theme": "Estádio",
+      "level": 2,
+      "q": "Qual é a capacidade do Estadio Benito Villamarín?",
+      "options": ["Cerca de 70 500", "Cerca de 60 700", "Cerca de 43 900", "Cerca de 55 000"],
+      "answer": 1,
+      "fact": "A capacidade oficial do estádio é de 60 721 espectadores."
+    },
+    {
+      "theme": "Estádio",
+      "level": 2,
+      "q": "A seleção de que país disputou dois jogos do Mundial de 1982 no Benito Villamarín?",
+      "options": ["Brasil", "Argentina", "Itália", "Alemanha Federal"],
+      "answer": 0,
+      "fact": "O Brasil venceu a Escócia por 4-1 e a Nova Zelândia por 4-0 em Sevilha durante o Mundial de 1982."
+    },
+    {
+      "theme": "Estádio",
+      "level": 3,
+      "q": "Que antigo nome teve o estádio entre 1997 e 2010?",
+      "options": ["Estadio de Heliópolis", "Estadio de la Exposición", "Estadio de Nervión", "Estadio Manuel Ruiz de Lopera"],
+      "answer": 3,
+      "fact": "Foi rebatizado com o nome do presidente Manuel Ruiz de Lopera em 1997 e voltou a chamar-se Benito Villamarín em 2010."
+    },
+    {
+      "theme": "Estádio",
+      "level": 3,
+      "q": "O Brasil venceu a Escócia no Mundial de 1982, em Sevilha. Qual foi o resultado?",
+      "options": ["3-0", "5-2", "4-1", "2-1"],
+      "answer": 2,
+      "fact": "O Brasil venceu a Escócia por 4-1 a 18 de junho de 1982 no Benito Villamarín e, quatro dias depois, venceu a Nova Zelândia por 4-0."
+    },
+    {
+      "theme": "Estádio",
+      "level": 3,
+      "q": "Que resultado registou a Espanha contra Malta no Benito Villamarín em dezembro de 1983?",
+      "options": ["10-0", "12-1", "8-0", "9-1"],
+      "answer": 1,
+      "fact": "Espanha venceu Malta por 12-1 a 21 de dezembro de 1983 e qualificou-se para o Euro 1984."
+    },
+    {
+      "theme": "Estádio",
+      "level": 3,
+      "q": "Em que ano abriu a bancada Gol Sur reconstruída?",
+      "options": ["2017", "1982", "2000", "2011"],
+      "answer": 0,
+      "fact": "A nova Gol Sur abriu a 25 de agosto de 2017, com Sergio León a marcar o primeiro golo diante dela."
+    },
+    {
+      "theme": "Estádio",
+      "level": 3,
+      "q": "Que adversário visitou o Benito Villamarín no recorde de assistência do Betis, 59 916, em maio de 2024?",
+      "options": ["Sevilla", "Real Madrid", "Barcelona", "Real Sociedad"],
+      "answer": 3,
+      "fact": "O recorde de 59 916 espectadores assistiu ao Betis-Real Sociedad a 19 de maio de 2024."
+    },
+    {
+      "theme": "Troféus e títulos",
+      "level": 1,
+      "q": "Quantos títulos da La Liga ganhou o Real Betis?",
+      "options": ["2", "3", "1", "0"],
+      "answer": 2,
+      "fact": "O Betis ganhou a La Liga uma vez, na temporada de 1934-35."
+    },
+    {
+      "theme": "Troféus e títulos",
+      "level": 1,
+      "q": "Quantas Copas del Rey ganhou o Real Betis?",
+      "options": ["4", "3", "1", "2"],
+      "answer": 1,
+      "fact": "O Betis ganhou a Copa del Rey em 1977, 2005 e 2022."
+    },
+    {
+      "theme": "Troféus e títulos",
+      "level": 1,
+      "q": "Em que ano ganhou o Real Betis o seu único título da La Liga?",
+      "options": ["1935", "1955", "1985", "1995"],
+      "answer": 0,
+      "fact": "O Betis assegurou o título de 1934-35 a 28 de abril de 1935."
+    },
+    {
+      "theme": "Troféus e títulos",
+      "level": 1,
+      "q": "Que clube venceu o Real Betis na final da Copa del Rey de 2022?",
+      "options": ["Osasuna", "Sevilla", "Barcelona", "Valência"],
+      "answer": 3,
+      "fact": "O Betis empatou 1-1 com o Valência e venceu 5-4 nas grandes penalidades na Cartuja, em Sevilha."
+    },
+    {
+      "theme": "Troféus e títulos",
+      "level": 2,
+      "q": "Em que ano ganhou o Betis a sua primeira Copa del Rey?",
+      "options": ["1997", "2005", "1977", "1935"],
+      "answer": 2,
+      "fact": "O Betis ganhou a primeira edição chamada Copa del Rey a 25 de junho de 1977."
+    },
+    {
+      "theme": "Troféus e títulos",
+      "level": 2,
+      "q": "Que clube venceu o Betis por 2-1 após prolongamento na final da Copa del Rey de 2005?",
+      "options": ["Barcelona", "Osasuna", "Athletic Bilbao", "Valência"],
+      "answer": 1,
+      "fact": "O Betis venceu o Osasuna por 2-1 no Vicente Calderón a 11 de junho de 2005, com Dani a marcar o golo da vitória aos 114 minutos."
+    },
+    {
+      "theme": "Troféus e títulos",
+      "level": 2,
+      "q": "Quantos títulos da Segunda División ganhou o Real Betis?",
+      "options": ["7", "3", "5", "9"],
+      "answer": 0,
+      "fact": "O Betis ganhou a Segunda División sete vezes, a última em 2014-15."
+    },
+    {
+      "theme": "Troféus e títulos",
+      "level": 2,
+      "q": "Que clube venceu o Real Betis por 3-2 após prolongamento na final da Copa del Rey de 1997?",
+      "options": ["Valência", "Atlético Madrid", "Real Madrid", "Barcelona"],
+      "answer": 3,
+      "fact": "O Barcelona venceu o Betis por 3-2 no Santiago Bernabéu a 28 de junho de 1997."
+    },
+    {
+      "theme": "Troféus e títulos",
+      "level": 3,
+      "q": "Que clube venceu o Betis por 5-0 fora na última jornada de 1934-35 para ganhar a La Liga?",
+      "options": ["Athletic Bilbao", "Barcelona", "Racing Santander", "Real Madrid"],
+      "answer": 2,
+      "fact": "O Betis venceu 5-0 no Racing Santander a 28 de abril de 1935, com um hat-trick de Víctor Unamuno."
+    },
+    {
+      "theme": "Troféus e títulos",
+      "level": 3,
+      "q": "Quem marcou o golo da vitória do Betis no prolongamento da final da Copa del Rey de 2005?",
+      "options": ["Fernando", "Dani", "Ricardo Oliveira", "Joaquín"],
+      "answer": 1,
+      "fact": "Dani marcou aos 114 minutos no Vicente Calderón, depois de John Aloisi ter anulado o golo de Ricardo Oliveira."
+    },
+    {
+      "theme": "Troféus e títulos",
+      "level": 3,
+      "q": "Na desempate da final da Copa del Rey de 2022, que jogador do Valência falhou o único penálti?",
+      "options": ["Yunus Musah", "Carlos Soler", "Gonçalo Guedes", "José Luis Gayà"],
+      "answer": 0,
+      "fact": "Musah falhou o seu penálti, e Juan Miranda marcou o remate decisivo para dar ao Betis a vitória por 5-4 na desempate."
+    },
+    {
+      "theme": "Noites europeias",
+      "level": 2,
+      "q": "Que clube inglês venceu o Betis por 4-1 na final da Liga Conferência da UEFA de 2025?",
+      "options": ["Arsenal", "Liverpool", "Manchester United", "Chelsea"],
+      "answer": 3,
+      "fact": "O Chelsea deu a volta para vencer 4-1 em Wrocław a 28 de maio de 2025, na primeira final europeia do Betis."
+    },
+    {
+      "theme": "Noites europeias",
+      "level": 2,
+      "q": "Que clube venceu o Betis na meia-final da Liga Conferência de 2024-25?",
+      "options": ["Lazio", "Djurgården", "Fiorentina", "Roma"],
+      "answer": 2,
+      "fact": "O Betis venceu a Fiorentina por 4-3 no total, com Ez Abde a marcar o golo da vitória no prolongamento em Florença."
+    },
+    {
+      "theme": "Noites europeias",
+      "level": 2,
+      "q": "Quem marcou o golo do Betis na final da Liga Conferência de 2025?",
+      "options": ["Borja Iglesias", "Ez Abde", "Isco", "Antony"],
+      "answer": 1,
+      "fact": "Abdessamad Ezzalzouli, conhecido como Ez Abde, marcou aos nove minutos após um passe de Isco."
+    },
+    {
+      "theme": "Noites europeias",
+      "level": 3,
+      "q": "Que clube eliminou o Betis da Liga Europa da UEFA de 2025-26 nos quartos de final?",
+      "options": ["Braga", "Porto", "Benfica", "Sporting CP"],
+      "answer": 0,
+      "fact": "O Betis empatou em Braga e depois perdeu 2-4 na segunda mão dos quartos de final da Liga Europa de 2025-26."
+    },
+    {
+      "theme": "Noites europeias",
+      "level": 3,
+      "q": "Que clube venceu o Betis por 5-0 nos quartos de final da Copa del Rey de 2025-26?",
+      "options": ["Real Madrid", "Barcelona", "Athletic Club", "Atlético Madrid"],
+      "answer": 3,
+      "fact": "O Atlético Madrid venceu o Betis por 5-0 em fevereiro de 2026 para chegar às meias-finais da Copa del Rey."
+    },
+    {
+      "theme": "Noites europeias",
+      "level": 3,
+      "q": "Em que temporada jogou o Real Betis pela primeira vez na Taça dos Campeões Europeus ou na Liga dos Campeões?",
+      "options": ["2014-15", "2022-23", "2005-06", "1997-98"],
+      "answer": 2,
+      "fact": "O Betis tornou-se o primeiro clube andaluz a qualificar-se para a Liga dos Campeões depois de ganhar a Copa del Rey de 2005."
+    },
+    {
+      "theme": "Lendas",
+      "level": 1,
+      "q": "Que extremo é o jogador com mais jogos na história do Real Betis?",
+      "options": ["Denílson", "Joaquín", "Rubén Castro", "Rafael Gordillo"],
+      "answer": 1,
+      "fact": "Joaquín Sánchez, nascido em El Puerto de Santa María, disputou mais de 500 jogos pelo Betis e retirou-se em 2023."
+    },
+    {
+      "theme": "Lendas",
+      "level": 1,
+      "q": "Que avançado é o melhor marcador de sempre do Real Betis?",
+      "options": ["Rubén Castro", "Alfonso Pérez", "Joaquín", "Poli Rincón"],
+      "answer": 0,
+      "fact": "Rubén Castro é o melhor marcador de sempre do Betis, com 147 golos."
+    },
+    {
+      "theme": "Lendas",
+      "level": 2,
+      "q": "Que guarda-redes estava na baliza quando o Betis ganhou a Copa del Rey de 1977?",
+      "options": ["Joaquín Urquiaga", "Claudio Bravo", "Antonio Prats", "José Ramón Esnaola"],
+      "answer": 3,
+      "fact": "Esnaola defendeu o remate de Iríbar na desempate de 1977 e marcou um dos seus próprios penáltis, e o Betis venceu 8-7."
+    },
+    {
+      "theme": "Lendas",
+      "level": 2,
+      "q": "Que avançado marcou os dois golos do Betis no empate 2-2 da final da Copa del Rey de 1977?",
+      "options": ["Rubén Castro", "Alfonso Pérez", "Javi López", "Julio Cardeñosa"],
+      "answer": 2,
+      "fact": "Francisco Javier «Javi» López marcou aos 45 e aos 116 minutos contra o Athletic Bilbao."
+    },
+    {
+      "theme": "Lendas",
+      "level": 2,
+      "q": "Que lendário lateral-esquerdo do Betis rumou ao Real Madrid em 1985 antes de regressar ao clube em 1992?",
+      "options": ["Luis del Sol", "Rafael Gordillo", "Julio Cardeñosa", "José Ramón Esnaola"],
+      "answer": 1,
+      "fact": "Rafael Gordillo disputou 411 jogos pelo Betis e mais tarde ocupou vários cargos no clube."
+    },
+    {
+      "theme": "Lendas",
+      "level": 3,
+      "q": "Com quantos jogos na La Liga se retirou Joaquín, igualando Andoni Zubizarreta?",
+      "options": ["622", "600", "615", "650"],
+      "answer": 0,
+      "fact": "Joaquín disputou 622 jogos na La Liga pelo Betis, Valência e Málaga, igualando o recorde de Zubizarreta."
+    },
+    {
+      "theme": "Lendas",
+      "level": 3,
+      "q": "Em 1998, o Betis pagou um valor recorde mundial para contratar que brasileiro ao São Paulo?",
+      "options": ["Rivaldo", "Ronaldinho", "Roberto Carlos", "Denílson"],
+      "answer": 3,
+      "fact": "Denílson chegou ao Betis vindo do São Paulo em 1998 por cerca de 21,5 milhões de libras, então um recorde mundial."
+    },
+    {
+      "theme": "Treinadores",
+      "level": 1,
+      "q": "Que treinador chileno levou o Real Betis à Copa del Rey de 2022?",
+      "options": ["Pepe Mel", "Luis Aragonés", "Manuel Pellegrini", "Lorenzo Serra Ferrer"],
+      "answer": 2,
+      "fact": "Manuel Pellegrini, no comando desde 2020, levou o Betis à Copa del Rey de 2022."
+    },
+    {
+      "theme": "Treinadores",
+      "level": 2,
+      "q": "Que treinador levou o Betis ao título da Copa del Rey de 2005?",
+      "options": ["Patrick O'Connell", "Lorenzo Serra Ferrer", "Manuel Pellegrini", "Rafael Iriondo"],
+      "answer": 1,
+      "fact": "Lorenzo Serra Ferrer ganhou a Copa del Rey de 2005 e foi também treinador na derrota de 1997 na final frente ao Barcelona."
+    },
+    {
+      "theme": "Treinadores",
+      "level": 3,
+      "q": "Que treinador irlandês levou o Betis ao título da La Liga de 1934-35?",
+      "options": ["Patrick O'Connell", "Rafael Iriondo", "Lorenzo Serra Ferrer", "Luis Aragonés"],
+      "answer": 0,
+      "fact": "Patrick O'Connell, irlandês, orientou o Betis no título da La Liga de 1934-35."
+    },
+    {
+      "theme": "Treinadores",
+      "level": 3,
+      "q": "Em que ano assumiu Manuel Pellegrini o comando do Real Betis?",
+      "options": ["2016", "2018", "2022", "2020"],
+      "answer": 3,
+      "fact": "Pellegrini foi contratado em agosto de 2020 e levou o Betis à Copa del Rey de 2022 e à final da Liga Conferência de 2025."
+    },
+    {
+      "theme": "Cultura do clube",
+      "level": 1,
+      "q": "Qual é o principal rival do Real Betis em El Gran Derbi?",
+      "options": ["Cádiz", "Málaga", "Sevilla FC", "Real Madrid"],
+      "answer": 2,
+      "fact": "Os jogos entre o Real Betis e o Sevilla FC são conhecidos como El Gran Derbi, um dérbi de cidade em Sevilha."
+    },
+    {
+      "theme": "Cultura do clube",
+      "level": 1,
+      "q": "Que frase, que significa «Viva o Betis mesmo que perca», é o famoso lema do clube?",
+      "options": ["¡Forza Betis!", "¡Viva el Betis manque pierda!", "¡Hala Madrid!", "¡A por ellos!"],
+      "answer": 1,
+      "fact": "«¡Viva el Betis manque pierda!» significa «Viva o Betis mesmo que perca» e é cantado pelos adeptos do clube."
+    },
+    {
+      "theme": "Cultura do clube",
+      "level": 3,
+      "q": "A que antigo extremo do Betis e internacional espanhol deve o nome o centro de treinos do clube?",
+      "options": ["Luis del Sol", "Julio Cardeñosa", "Poli Rincón", "Rafael Gordillo"],
+      "answer": 0,
+      "fact": "O centro de treinos, Ciudad Deportiva Luis del Sol, foi batizado em 2010 em honra do antigo extremo conhecido como «Siete Pulmones» (sete pulmões)."
+    }
+  ]
+}

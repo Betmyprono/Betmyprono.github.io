@@ -1,0 +1,694 @@
+{
+  "id": "chelsea",
+  "questions": [
+    {
+      "theme": "Origens e estádios",
+      "level": 1,
+      "q": "Qual é o estádio que o Chelsea tem como casa desde a fundação do clube, em 1905?",
+      "options": [
+        "Stamford Bridge",
+        "Craven Cottage",
+        "Loftus Road",
+        "Selhurst Park"
+      ],
+      "answer": 0,
+      "fact": "Stamford Bridge abriu em 1877 e é a casa do Chelsea desde a fundação do clube, em 1905. Tem uma capacidade de cerca de 40 000 lugares."
+    },
+    {
+      "theme": "Origens e estádios",
+      "level": 1,
+      "q": "Qual é a alcunha tradicional do Chelsea?",
+      "options": [
+        "The Hammers",
+        "The Baggies",
+        "The Reds",
+        "The Blues"
+      ],
+      "answer": 3,
+      "fact": "O Chelsea é conhecido como os Blues devido às camisolas azul-reais. Os adeptos também cantam que são 'carefree'."
+    },
+    {
+      "theme": "Livro de recordes",
+      "level": 1,
+      "q": "Quem é o melhor marcador de sempre do Chelsea?",
+      "options": [
+        "Bobby Tambling",
+        "Didier Drogba",
+        "Frank Lampard",
+        "Peter Osgood"
+      ],
+      "answer": 2,
+      "fact": "Frank Lampard marcou 211 golos pelo Chelsea entre 2001 e 2014, batendo o recorde de 202 de Bobby Tambling em 2013."
+    },
+    {
+      "theme": "Taças e Europa",
+      "level": 1,
+      "q": "Quem marcou o penálti decisivo do Chelsea na desempate da final da Liga dos Campeões de 2012?",
+      "options": [
+        "Didier Drogba",
+        "Fernando Torres",
+        "Juan Mata",
+        "Salomon Kalou"
+      ],
+      "answer": 0,
+      "fact": "Didier Drogba marcou o penálti decisivo e o Chelsea venceu o Bayern de Munique por 4–3 nas grandes penalidades, depois de um empate 1–1 em Munique."
+    },
+    {
+      "theme": "Lendas e treinadores",
+      "level": 1,
+      "q": "Qual treinador levou o Chelsea ao primeiro título da Premier League em 2004–05?",
+      "options": [
+        "Claudio Ranieri",
+        "José Mourinho",
+        "Carlo Ancelotti",
+        "Avram Grant"
+      ],
+      "answer": 1,
+      "fact": "José Mourinho ganhou a Premier League na primeira época no Chelsea. A sua equipa manteve 25 jogos sem sofrer golos e sofreu apenas 15 golos no campeonato."
+    },
+    {
+      "theme": "Livro de recordes",
+      "level": 1,
+      "q": "Que equipa derrotou o Chelsea por 8–0 na última jornada da Premier League de 2009–10?",
+      "options": [
+        "Aston Villa",
+        "Sunderland",
+        "Wigan Athletic",
+        "Bolton Wanderers"
+      ],
+      "answer": 2,
+      "fact": "O Chelsea venceu o Wigan Athletic por 8–0 em Stamford Bridge e garantiu o título. É a maior vitória do clube na Premier League."
+    },
+    {
+      "theme": "Livro de recordes",
+      "level": 1,
+      "q": "Quantos títulos de campeão inglês tinha o Chelsea conquistado até ao fim da época 2024–25?",
+      "options": [
+        "Quatro",
+        "Cinco",
+        "Seis",
+        "Sete"
+      ],
+      "answer": 2,
+      "fact": "O Chelsea tinha conquistado seis títulos de campeão inglês: em 1955, 2005, 2006, 2010, 2015 e 2017. O primeiro foi na antiga First Division, antes de a Premier League começar em 1992."
+    },
+    {
+      "theme": "Taças e Europa",
+      "level": 1,
+      "q": "Em que ano ganhou o Chelsea a FA Cup pela primeira vez?",
+      "options": [
+        "1967",
+        "1997",
+        "2007",
+        "1970"
+      ],
+      "answer": 3,
+      "fact": "O Chelsea ganhou a FA Cup pela primeira vez em 1970, batendo o Leeds United por 2–1 após prolongamento, num jogo de desempate em Wembley."
+    },
+    {
+      "theme": "Lendas e treinadores",
+      "level": 2,
+      "q": "Qual treinador levou o Chelsea ao primeiro título de campeão em 1954–55?",
+      "options": [
+        "Ted Drake",
+        "Tommy Docherty",
+        "Dave Sexton",
+        "Ron Suart"
+      ],
+      "answer": 0,
+      "fact": "Ted Drake levou o Chelsea ao primeiro título de campeão em 1954–55. O seguinte chegou 50 anos depois, com José Mourinho, em 2005."
+    },
+    {
+      "theme": "Taças e Europa",
+      "level": 2,
+      "q": "Quem marcou o golo do empate do Chelsea na final da Liga dos Campeões de 2012?",
+      "options": [
+        "Juan Mata",
+        "Frank Lampard",
+        "Nicolas Anelka",
+        "Didier Drogba"
+      ],
+      "answer": 3,
+      "fact": "Didier Drogba cabeceou para a baliza um canto de Juan Mata aos 88 minutos, fazendo o 1–1. Depois marcou o penálti decisivo na desempate."
+    },
+    {
+      "theme": "Lendas e treinadores",
+      "level": 2,
+      "q": "Qual treinador levou o Chelsea ao título da Liga dos Campeões em 2020–21?",
+      "options": [
+        "Frank Lampard",
+        "Maurizio Sarri",
+        "Thomas Tuchel",
+        "Antonio Conte"
+      ],
+      "answer": 2,
+      "fact": "Thomas Tuchel substituiu Frank Lampard em janeiro de 2021 e ganhou a Liga dos Campeões na primeira época, batendo o Manchester City por 1–0 na final."
+    },
+    {
+      "theme": "Taças e Europa",
+      "level": 2,
+      "q": "Quem marcou o único golo do Chelsea na final da Liga dos Campeões de 2021 contra o Manchester City?",
+      "options": [
+        "Mason Mount",
+        "Kai Havertz",
+        "Timo Werner",
+        "Christian Pulisic"
+      ],
+      "answer": 1,
+      "fact": "Kai Havertz apareceu em profundidade e marcou aos 42 minutos, no Porto. Foi o seu primeiro golo na Liga dos Campeões pelo Chelsea."
+    },
+    {
+      "theme": "Taças e Europa",
+      "level": 2,
+      "q": "Qual foi o resultado da desempate da final da Liga dos Campeões de 2012?",
+      "options": [
+        "O Chelsea ganhou 4–2 nas grandes penalidades",
+        "O Chelsea ganhou 5–4 nas grandes penalidades",
+        "O Chelsea ganhou 4–3 nas grandes penalidades",
+        "O Chelsea ganhou 3–1 nas grandes penalidades"
+      ],
+      "answer": 2,
+      "fact": "O Chelsea venceu 4–3 nas grandes penalidades depois de um empate 1–1. Petr Čech defendeu os remates de Ivica Olić e Toni Kroos, e Bastian Schweinsteiger acertou no poste."
+    },
+    {
+      "theme": "Lendas e treinadores",
+      "level": 2,
+      "q": "A que clube contratou o Chelsea Eden Hazard em 2012?",
+      "options": [
+        "Lyon",
+        "Marseille",
+        "Anderlecht",
+        "Lille"
+      ],
+      "answer": 3,
+      "fact": "Eden Hazard chegou ao Chelsea vindo do Lille em junho de 2012. Ganhou dois títulos da Premier League e duas Ligas Europa em sete épocas em Londres."
+    },
+    {
+      "theme": "Taças e Europa",
+      "level": 2,
+      "q": "Que clube derrotou o Chelsea por 4–1 na final da Liga Conferência de 2025?",
+      "options": [
+        "Fiorentina",
+        "Real Betis",
+        "Olympiacos",
+        "Real Sociedad"
+      ],
+      "answer": 1,
+      "fact": "O Chelsea venceu o Real Betis por 4–1 em Wroclaw e conquistou a Liga Conferência de 2025. Tornou-se o primeiro clube a ganhar as três atuais competições europeias de clubes da UEFA."
+    },
+    {
+      "theme": "Taças e Europa",
+      "level": 2,
+      "q": "Que clube derrotou o Chelsea por 2–1 na final da Liga Europa de 2013?",
+      "options": [
+        "Porto",
+        "Benfica",
+        "Braga",
+        "Sporting CP"
+      ],
+      "answer": 1,
+      "fact": "O Chelsea venceu o Benfica por 2–1 em Amesterdão, com Branislav Ivanović a cabecear o golo da vitória nos descontos. Foi o primeiro clube inglês a ser campeão em simultâneo da Liga dos Campeões e da Liga Europa."
+    },
+    {
+      "theme": "Taças e Europa",
+      "level": 3,
+      "q": "Que clube derrotou o Chelsea na final da Taça das Taças de 1971?",
+      "options": [
+        "Barcelona",
+        "Benfica",
+        "Sporting CP",
+        "Real Madrid"
+      ],
+      "answer": 3,
+      "fact": "O Chelsea empatou 1–1 com o Real Madrid na primeira final, em Atenas, e ganhou o desempate por 2–1. Foi o primeiro troféu europeu do clube."
+    },
+    {
+      "theme": "Taças e Europa",
+      "level": 3,
+      "q": "Quem marcou o golo da vitória do Chelsea no prolongamento do desempate da final da FA Cup de 1970 contra o Leeds United?",
+      "options": [
+        "Peter Osgood",
+        "Ron Harris",
+        "David Webb",
+        "Charlie Cooke"
+      ],
+      "answer": 2,
+      "fact": "David Webb cabeceou para o golo da vitória aos 104 minutos e deu ao Chelsea uma vitória por 2–1 em Old Trafford. Peter Osgood tinha marcado o primeiro golo do Chelsea."
+    },
+    {
+      "theme": "Lendas e treinadores",
+      "level": 3,
+      "q": "Qual treinador levou o Chelsea à primeira vitória na Taça da Liga em 1965?",
+      "options": [
+        "Ted Drake",
+        "Tommy Docherty",
+        "Dave Sexton",
+        "Ron Suart"
+      ],
+      "answer": 1,
+      "fact": "O Chelsea de Tommy Docherty venceu o Leicester City por 3–2 no conjunto das duas mãos da final da Taça da Liga de 1965."
+    },
+    {
+      "theme": "Livro de recordes",
+      "level": 3,
+      "q": "Qual avançado do Chelsea marcou cinco golos numa vitória por 7–1 sobre o Wolverhampton Wanderers em agosto de 1958?",
+      "options": [
+        "Roy Bentley",
+        "Jimmy Greaves",
+        "Bobby Tambling",
+        "Peter Osgood"
+      ],
+      "answer": 1,
+      "fact": "Jimmy Greaves marcou cinco golos em Stamford Bridge ainda adolescente. Terminou a época 1958–59 como melhor marcador da First Division, com 33 golos."
+    },
+    {
+      "theme": "Livro de recordes",
+      "level": 3,
+      "q": "Quem tem o recorde de mais jogos do Chelsea em todas as competições?",
+      "options": [
+        "Ron Harris",
+        "Peter Bonetti",
+        "John Terry",
+        "Frank Lampard"
+      ],
+      "answer": 0,
+      "fact": "Ron Harris fez 795 jogos pelo Chelsea entre 1961 e 1980. O guarda-redes Peter Bonetti é segundo, com 729."
+    },
+    {
+      "theme": "Lendas e treinadores",
+      "level": 3,
+      "q": "Qual treinador levou o Chelsea ao doblete Premier League e FA Cup em 2009–10?",
+      "options": [
+        "Antonio Conte",
+        "Claudio Ranieri",
+        "Carlo Ancelotti",
+        "Roberto Di Matteo"
+      ],
+      "answer": 2,
+      "fact": "Carlo Ancelotti ganhou o doblete na primeira época no Chelsea. A sua equipa marcou 103 golos no campeonato e venceu o Portsmouth por 1–0 na final da FA Cup."
+    },
+    {
+      "theme": "Taças e Europa",
+      "level": 3,
+      "q": "Quem marcou o golo tardio da vitória do Chelsea na final da Liga Europa de 2013 contra o Benfica?",
+      "options": [
+        "Gary Cahill",
+        "John Terry",
+        "David Luiz",
+        "Branislav Ivanović"
+      ],
+      "answer": 3,
+      "fact": "Branislav Ivanović cabeceou para a baliza um canto no terceiro minuto dos descontos. O Chelsea tinha empatado anteriormente por Fernando Torres."
+    },
+    {
+      "theme": "Taças e Europa",
+      "level": 3,
+      "q": "Que clube derrotou o Chelsea por 1–0 na final da Taça das Taças de 1998?",
+      "options": [
+        "VfB Stuttgart",
+        "Real Betis",
+        "Mallorca",
+        "Vicenza"
+      ],
+      "answer": 0,
+      "fact": "Gianfranco Zola marcou o único golo em Estocolmo e o Chelsea ganhou a Taça das Taças em 1998. Foi o seu segundo troféu europeu."
+    },
+    {
+      "theme": "Origens e estádios",
+      "level": 1,
+      "q": "Em que ano foi fundado o Chelsea Football Club?",
+      "options": [
+        "1886",
+        "1892",
+        "1901",
+        "1905"
+      ],
+      "answer": 3,
+      "fact": "O Chelsea foi fundado a 10 de março de 1905 e juntou-se à Second Division ainda nesse ano."
+    },
+    {
+      "theme": "Origens e estádios",
+      "level": 1,
+      "q": "Em que bairro de Londres fica o Chelsea?",
+      "options": [
+        "Camden",
+        "Kensington and Chelsea",
+        "Wandsworth",
+        "Hammersmith and Fulham"
+      ],
+      "answer": 1,
+      "fact": "Stamford Bridge fica no Royal Borough of Kensington and Chelsea, no oeste de Londres."
+    },
+    {
+      "theme": "Adeptos e cultura",
+      "level": 1,
+      "q": "Qual é o hino mais conhecido do Chelsea?",
+      "options": [
+        "Blue is the Colour",
+        "You'll Never Walk Alone",
+        "Forever Blowing Bubbles",
+        "Glory Glory Man United"
+      ],
+      "answer": 0,
+      "fact": "Blue is the Colour foi lançado pelo plantel do Chelsea em 1972 e chegou ao quinto lugar das tabelas britânicas."
+    },
+    {
+      "theme": "Taças e Europa",
+      "level": 1,
+      "q": "Quem era o capitão do Chelsea quando ganhou a Liga dos Campeões de 2012?",
+      "options": [
+        "Frank Lampard",
+        "John Terry",
+        "Petr Čech",
+        "Didier Drogba"
+      ],
+      "answer": 1,
+      "fact": "John Terry estava suspenso para a final em Munique, mas ergueu o troféu como capitão do clube depois da vitória."
+    },
+    {
+      "theme": "Rivalidade",
+      "level": 1,
+      "q": "Qual é o rival local mais próximo do Chelsea?",
+      "options": [
+        "Arsenal",
+        "Tottenham Hotspur",
+        "Fulham",
+        "West Ham United"
+      ],
+      "answer": 2,
+      "fact": "O Fulham é o vizinho mais próximo do Chelsea, com o Craven Cottage a cerca de três quilómetros de Stamford Bridge, junto ao Tamisa."
+    },
+    {
+      "theme": "Taças e Europa",
+      "level": 1,
+      "q": "Qual competição europeia ganhou o Chelsea em 2013 e em 2019?",
+      "options": [
+        "Liga dos Campeões",
+        "Liga Europa",
+        "Liga Conferência",
+        "Taça das Taças"
+      ],
+      "answer": 1,
+      "fact": "O Chelsea ganhou a Liga Europa em 2013, com Rafael Benítez, e novamente em 2019, com Maurizio Sarri."
+    },
+    {
+      "theme": "Livro de recordes",
+      "level": 1,
+      "q": "Quantas Taças da Liga tinha o Chelsea ganho até 2024?",
+      "options": [
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "answer": 2,
+      "fact": "O Chelsea tinha ganho cinco Taças da Liga até 2024: em 1965, 1998, 2005, 2007 e 2015."
+    },
+    {
+      "theme": "Livro de recordes",
+      "level": 2,
+      "q": "Qual guarda-redes do Chelsea manteve 24 jogos sem sofrer golos na época 2004–05 da Premier League?",
+      "options": [
+        "Petr Čech",
+        "Carlo Cudicini",
+        "Mark Schwarzer",
+        "Thibaut Courtois"
+      ],
+      "answer": 0,
+      "fact": "Petr Čech manteve 24 jogos sem sofrer golos na primeira época no Chelsea, um recorde da Premier League numa só temporada."
+    },
+    {
+      "theme": "Taças e Europa",
+      "level": 2,
+      "q": "Que clube derrotou o Chelsea por 1–0 na final da FA Cup de 2018?",
+      "options": [
+        "Manchester United",
+        "Arsenal",
+        "Liverpool",
+        "Tottenham Hotspur"
+      ],
+      "answer": 0,
+      "fact": "Eden Hazard marcou de penálti e o Chelsea venceu o Manchester United por 1–0 em Wembley, na final da FA Cup de 2018."
+    },
+    {
+      "theme": "Taças e Europa",
+      "level": 2,
+      "q": "Que clube brasileiro derrotou o Chelsea por 2–1 após prolongamento na final do Mundial de Clubes de 2022?",
+      "options": [
+        "Palmeiras",
+        "Flamengo",
+        "Corinthians",
+        "Santos"
+      ],
+      "answer": 0,
+      "fact": "Kai Havertz marcou de penálti no fim do prolongamento e o Chelsea venceu o Palmeiras por 2–1 em Abu Dhabi, em fevereiro de 2022."
+    },
+    {
+      "theme": "Livro de recordes",
+      "level": 2,
+      "q": "Quantas FA Cups tinha o Chelsea ganho até 2024?",
+      "options": [
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "answer": 2,
+      "fact": "O Chelsea tinha ganho oito FA Cups até 2024, desde a primeira em 1970 até à mais recente em 2018."
+    },
+    {
+      "theme": "Taças e Europa",
+      "level": 2,
+      "q": "Quem marcou o segundo golo do Chelsea na final da FA Cup de 1997 contra o Middlesbrough?",
+      "options": [
+        "Eddie Newton",
+        "Gianfranco Zola",
+        "Roberto Di Matteo",
+        "Gianluca Vialli"
+      ],
+      "answer": 0,
+      "fact": "Eddie Newton marcou aos 83 minutos e fechou a vitória por 2–0 sobre o Middlesbrough, depois do golo de Roberto Di Matteo ao primeiro minuto."
+    },
+    {
+      "theme": "Lendas e treinadores",
+      "level": 2,
+      "q": "Qual treinador levou o Chelsea à Taça das Taças de 1998?",
+      "options": [
+        "Ruud Gullit",
+        "Gianluca Vialli",
+        "Glenn Hoddle",
+        "Claudio Ranieri"
+      ],
+      "answer": 1,
+      "fact": "Gianluca Vialli era treinador-jogador do Chelsea quando a equipa venceu o VfB Stuttgart por 1–0 na final da Taça das Taças de 1998."
+    },
+    {
+      "theme": "Taças e Europa",
+      "level": 2,
+      "q": "Que clube derrotou o Chelsea por 1–0 na final da FA Cup de 2000?",
+      "options": [
+        "Aston Villa",
+        "Middlesbrough",
+        "Newcastle United",
+        "Southampton"
+      ],
+      "answer": 0,
+      "fact": "Roberto Di Matteo marcou o único golo e o Chelsea venceu o Aston Villa por 1–0 em Wembley, na final da FA Cup de 2000."
+    },
+    {
+      "theme": "Taças e Europa",
+      "level": 2,
+      "q": "Quem marcou o golo da vitória do Chelsea na final da FA Cup de 2009?",
+      "options": [
+        "Frank Lampard",
+        "Didier Drogba",
+        "Nicolas Anelka",
+        "Florent Malouda"
+      ],
+      "answer": 0,
+      "fact": "Frank Lampard marcou o golo da vitória aos 72 minutos e o Chelsea venceu o Everton por 2–1, depois de Didier Drogba anular o golo madrugador de Louis Saha."
+    },
+    {
+      "theme": "Taças e Europa",
+      "level": 2,
+      "q": "Que clube de Londres derrotou o Chelsea por 4–1 na final da Liga Europa de 2019?",
+      "options": [
+        "Arsenal",
+        "Tottenham Hotspur",
+        "West Ham United",
+        "Fulham"
+      ],
+      "answer": 0,
+      "fact": "O Chelsea venceu o Arsenal por 4–1 em Baku, em maio de 2019, com dois golos de Eden Hazard e um de Olivier Giroud e outro de Pedro."
+    },
+    {
+      "theme": "Lendas e treinadores",
+      "level": 2,
+      "q": "Qual treinador levou o Chelsea ao título da Premier League em 2016–17?",
+      "options": [
+        "Antonio Conte",
+        "José Mourinho",
+        "Guus Hiddink",
+        "Rafael Benítez"
+      ],
+      "answer": 0,
+      "fact": "Antonio Conte ganhou a Premier League na primeira época no Chelsea, com um recorde de 30 vitórias em 38 jogos."
+    },
+    {
+      "theme": "Lendas e treinadores",
+      "level": 2,
+      "q": "A que clube contratou o Chelsea Didier Drogba em 2004?",
+      "options": [
+        "Lyon",
+        "Marseille",
+        "Lens",
+        "Monaco"
+      ],
+      "answer": 1,
+      "fact": "O Chelsea contratou Didier Drogba ao Marseille em julho de 2004, e ele marcou 164 golos pelo clube."
+    },
+    {
+      "theme": "Lendas e treinadores",
+      "level": 2,
+      "q": "A que clube contratou o Chelsea Frank Lampard em 2001?",
+      "options": [
+        "West Ham United",
+        "Tottenham Hotspur",
+        "Fulham",
+        "Charlton Athletic"
+      ],
+      "answer": 0,
+      "fact": "Frank Lampard chegou ao Chelsea vindo do West Ham United por 11 milhões de libras em 2001 e tornou-se o melhor marcador de sempre do clube."
+    },
+    {
+      "theme": "Taças e Europa",
+      "level": 3,
+      "q": "Que jogador do Chelsea marcou na final da Taça das Taças de 1971 e também no desempate?",
+      "options": [
+        "Peter Osgood",
+        "David Webb",
+        "Alan Hudson",
+        "Charlie Cooke"
+      ],
+      "answer": 0,
+      "fact": "Peter Osgood marcou no primeiro jogo, 1–1 contra o Real Madrid em Atenas, e voltou a marcar na vitória por 2–1 no desempate."
+    },
+    {
+      "theme": "Lendas e treinadores",
+      "level": 3,
+      "q": "Qual treinador levou o Chelsea à conquista da FA Cup de 1970?",
+      "options": [
+        "Ted Drake",
+        "Tommy Docherty",
+        "Ron Suart",
+        "Dave Sexton"
+      ],
+      "answer": 3,
+      "fact": "Dave Sexton orientou o Chelsea na FA Cup de 1970, batendo o Leeds United num desempate em Old Trafford."
+    },
+    {
+      "theme": "Livro de recordes",
+      "level": 3,
+      "q": "Que jogador do Chelsea marcou um recorde do clube de 41 golos no campeonato na época 1960–61?",
+      "options": [
+        "Bobby Tambling",
+        "Roy Bentley",
+        "Jimmy Greaves",
+        "Peter Osgood"
+      ],
+      "answer": 2,
+      "fact": "Jimmy Greaves marcou 41 golos no campeonato em 1960–61, um recorde do Chelsea, antes de rumar ao AC Milan em 1961."
+    },
+    {
+      "theme": "Livro de recordes",
+      "level": 3,
+      "q": "Qual guarda-redes do Chelsea fez 729 jogos pelo clube entre 1959 e 1979?",
+      "options": [
+        "Petr Čech",
+        "Peter Bonetti",
+        "Dimitri Kharine",
+        "Carlo Cudicini"
+      ],
+      "answer": 1,
+      "fact": "Peter Bonetti, apelidado de 'Cat', é segundo, atrás apenas de Ron Harris, na lista de mais jogos do Chelsea."
+    },
+    {
+      "theme": "Lendas e treinadores",
+      "level": 3,
+      "q": "Qual treinador levou o Chelsea à vitória na FA Cup de 1997, o primeiro grande troféu do clube desde 1970?",
+      "options": [
+        "Glenn Hoddle",
+        "Ruud Gullit",
+        "Gianluca Vialli",
+        "Claudio Ranieri"
+      ],
+      "answer": 1,
+      "fact": "Ruud Gullit tornou-se o primeiro treinador estrangeiro a ganhar a FA Cup quando o Chelsea venceu o Middlesbrough por 2–0 em 1997."
+    },
+    {
+      "theme": "Lendas e treinadores",
+      "level": 3,
+      "q": "Qual jogador do Chelsea ganhou o prémio PFA de Jogador do Ano em 2004–05?",
+      "options": [
+        "Frank Lampard",
+        "John Terry",
+        "Petr Čech",
+        "Claude Makélélé"
+      ],
+      "answer": 1,
+      "fact": "John Terry ganhou o prémio PFA de Jogador do Ano em 2004–05, o ano em que o Chelsea ganhou o primeiro título da Premier League."
+    },
+    {
+      "theme": "Taças e Europa",
+      "level": 3,
+      "q": "Que clube derrotou o Chelsea por 2–0 na final da Taça da Liga de 2015?",
+      "options": [
+        "Arsenal",
+        "Liverpool",
+        "Tottenham Hotspur",
+        "Manchester City"
+      ],
+      "answer": 2,
+      "fact": "O Chelsea venceu o Tottenham Hotspur por 2–0 em Wembley em 2015, com golos de John Terry e um autogolo de Kyle Walker."
+    },
+    {
+      "theme": "Taças e Europa",
+      "level": 3,
+      "q": "Quem marcou o golo do Chelsea na final da Liga dos Campeões de 2008 contra o Manchester United?",
+      "options": [
+        "Didier Drogba",
+        "Michael Ballack",
+        "Frank Lampard",
+        "Joe Cole"
+      ],
+      "answer": 2,
+      "fact": "Frank Lampard empatou pouco antes do intervalo em Moscovo, mas o Chelsea perdeu a desempate depois de John Terry escorregar."
+    },
+    {
+      "theme": "Taças e Europa",
+      "level": 3,
+      "q": "Que clube derrotou o Chelsea por 2–1 na final da FA Cup de 2012?",
+      "options": [
+        "Tottenham Hotspur",
+        "Everton",
+        "Arsenal",
+        "Liverpool"
+      ],
+      "answer": 3,
+      "fact": "O Chelsea venceu o Liverpool por 2–1 em Wembley em 2012, com golos de Ramires e Didier Drogba."
+    },
+    {
+      "theme": "Lendas e treinadores",
+      "level": 3,
+      "q": "Qual treinador levou o Chelsea ao título da Liga Europa de 2013?",
+      "options": [
+        "Roberto Di Matteo",
+        "Rafael Benítez",
+        "José Mourinho",
+        "Guus Hiddink"
+      ],
+      "answer": 1,
+      "fact": "Rafael Benítez assumiu em novembro de 2012 e levou o Chelsea à Liga Europa de 2013, batendo o Benfica por 2–1 na final."
+    }
+  ]
+}

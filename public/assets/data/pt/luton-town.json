@@ -1,0 +1,694 @@
+{
+ "id": "luton-town",
+ "questions": [
+  {
+   "theme": "Identidade do clube",
+   "level": 1,
+   "q": "Qual é o estádio do Luton Town?",
+   "options": [
+    "Kenilworth Road",
+    "Vicarage Road",
+    "Layer Road",
+    "Elm Park"
+   ],
+   "answer": 0,
+   "fact": "O Luton joga em Kenilworth Road desde 1905; o estádio tem capacidade para 12.056 espectadores."
+  },
+  {
+   "theme": "Identidade do clube",
+   "level": 1,
+   "q": "Qual é a alcunha do Luton Town?",
+   "options": [
+    "The Cobblers",
+    "The Hatters",
+    "The U's",
+    "The Shrimpers"
+   ],
+   "answer": 1,
+   "fact": "O nome Hatters reflete a história do fabrico de chapéus em Luton, uma atividade que remonta ao século XVII."
+  },
+  {
+   "theme": "Identidade do clube",
+   "level": 1,
+   "q": "Quais são as principais cores do Luton Town em casa?",
+   "options": [
+    "Grená e azul",
+    "Listas azuis e brancas",
+    "Laranja e branco",
+    "Amarelo e verde"
+   ],
+   "answer": 2,
+   "fact": "O Luton trocou o branco pelo equipamento laranja em 1973, e o laranja continua a ser a sua cor de assinatura."
+  },
+  {
+   "theme": "Identidade do clube",
+   "level": 1,
+   "q": "Em que ano foi fundado o Luton Town?",
+   "options": [
+    "1878",
+    "1895",
+    "1905",
+    "1885"
+   ],
+   "answer": 3,
+   "fact": "O Luton Town foi fundado em 11 de abril de 1885 e tornou-se profissional em 1890."
+  },
+  {
+   "theme": "Identidade do clube",
+   "level": 1,
+   "q": "Em que condado inglês fica Luton?",
+   "options": [
+    "Bedfordshire",
+    "Hertfordshire",
+    "Cambridgeshire",
+    "Essex"
+   ],
+   "answer": 0,
+   "fact": "Luton é a maior cidade de Bedfordshire, a cerca de 30 milhas a norte de Londres."
+  },
+  {
+   "theme": "Glória nas taças",
+   "level": 1,
+   "q": "Em que ano o Luton Town ganhou a League Cup ao derrotar o Arsenal por 3-2?",
+   "options": [
+    "1978",
+    "1988",
+    "1990",
+    "1994"
+   ],
+   "answer": 1,
+   "fact": "O Luton ganhou a final da League Cup de 1988 em Wembley com um golo de Brian Stein ao minuto 90."
+  },
+  {
+   "theme": "Era moderna",
+   "level": 1,
+   "q": "Em que época o Luton Town jogou pela primeira vez na Premier League?",
+   "options": [
+    "2019-20",
+    "2021-22",
+    "2023-24",
+    "2024-25"
+   ],
+   "answer": 2,
+   "fact": "O Luton chegou à Premier League pela primeira vez em 2023 e desceu no final de 2023-24."
+  },
+  {
+   "theme": "Lendas",
+   "level": 1,
+   "q": "Que avançado do Luton marcou duas vezes na final da League Cup de 1988?",
+   "options": [
+    "Mick Harford",
+    "Ricky Hill",
+    "Danny Wilson",
+    "Brian Stein"
+   ],
+   "answer": 3,
+   "fact": "Brian Stein marcou aos 13 minutos e apontou o golo da vitória no último pontapé do jogo."
+  },
+  {
+   "theme": "Recordes e origens",
+   "level": 1,
+   "q": "Quantos golos marcou Joe Payne num só jogo pelo Luton em 1936?",
+   "options": [
+    "Sete",
+    "Dez",
+    "Oito",
+    "Cinco"
+   ],
+   "answer": 1,
+   "fact": "Joe Payne marcou 10 golos contra o Bristol Rovers em 13 de abril de 1936, um recorde da Football League."
+  },
+  {
+   "theme": "Estádio e adeptos",
+   "level": 1,
+   "q": "Que canção cantam os adeptos do Luton Town?",
+   "options": [
+    "We Are Luton Town",
+    "Blue Moon",
+    "You'll Never Walk Alone",
+    "When You're Smiling"
+   ],
+   "answer": 0,
+   "fact": "We Are Luton Town é um dos hinos mais queridos dos Hatters, cantado em casa e fora."
+  },
+  {
+   "theme": "Rivalidades",
+   "level": 1,
+   "q": "Qual é o principal rival do Luton Town?",
+   "options": [
+    "Stevenage",
+    "Northampton Town",
+    "Watford",
+    "Cambridge United"
+   ],
+   "answer": 2,
+   "fact": "O Luton e o Watford disputam um derby aceso entre Bedfordshire e Hertfordshire, embora o Luton tenha o melhor historial."
+  },
+  {
+   "theme": "Glória nas taças",
+   "level": 1,
+   "q": "Que troféu ganhou o Luton Town em 2009?",
+   "options": [
+    "League Cup",
+    "FA Trophy",
+    "Conference Premier",
+    "Football League Trophy"
+   ],
+   "answer": 3,
+   "fact": "O Luton bateu o Scunthorpe United na final do Football League Trophy de 2009 e voltou a ganhar a prova em 2026."
+  },
+  {
+   "theme": "História do clube",
+   "level": 1,
+   "q": "Que treinador levou o Luton Town à First Division como campeão da Second Division em 1981-82?",
+   "options": [
+    "Ray Harford",
+    "David Pleat",
+    "John Moore",
+    "Joe Kinnear"
+   ],
+   "answer": 1,
+   "fact": "David Pleat subiu o Luton em 1982 e manteve-o no escalão principal durante uma década."
+  },
+  {
+   "theme": "Estádio e adeptos",
+   "level": 1,
+   "q": "Que bancada do Kenilworth Road é a zona dos visitantes, com entrada entre filas de casas geminadas?",
+   "options": [
+    "Main Stand",
+    "David Preece Stand",
+    "Oak Road End",
+    "Kenilworth Stand"
+   ],
+   "answer": 2,
+   "fact": "Os adeptos visitantes entram no Oak Road End através de uma fila de casas geminadas, uma das imagens mais famosas do futebol inglês."
+  },
+  {
+   "theme": "Identidade do clube",
+   "level": 1,
+   "q": "Que comércio deu a alcunha ao Luton Town?",
+   "options": [
+    "Cerveja",
+    "Pesca",
+    "Fabrico de chapéus",
+    "Minas de carvão"
+   ],
+   "answer": 2,
+   "fact": "Luton era famosa pela trança de palha e pelo fabrico de chapéus, daí a alcunha Hatters e o chapéu de palha no emblema."
+  },
+  {
+   "theme": "História do clube",
+   "level": 2,
+   "q": "Em que época o Luton Town jogou pela primeira vez na First Division?",
+   "options": [
+    "1954-55",
+    "1973-74",
+    "1974-75",
+    "1955-56"
+   ],
+   "answer": 3,
+   "fact": "O Luton subiu como vice-campeão da Second Division em 1954-55 e disputou a sua primeira época no escalão principal em 1955-56."
+  },
+  {
+   "theme": "Glória nas taças",
+   "level": 2,
+   "q": "Quem era capitão do Luton e Jogador do Ano da FWA em 1959?",
+   "options": [
+    "Ron Baynham",
+    "Syd Owen",
+    "Tom Aherne",
+    "George Cummins"
+   ],
+   "answer": 1,
+   "fact": "Syd Owen capitaneou o Luton na final da FA Cup de 1959, perdida por 2-1 com o Nottingham Forest, e foi eleito Jogador do Ano."
+  },
+  {
+   "theme": "Glória nas taças",
+   "level": 2,
+   "q": "Quem bateu o Luton Town na final da League Cup de 1989?",
+   "options": [
+    "Arsenal",
+    "Liverpool",
+    "Nottingham Forest",
+    "Everton"
+   ],
+   "answer": 2,
+   "fact": "O Nottingham Forest venceu o Luton por 3-1 em Wembley, um ano depois de o Luton ter ganho a prova."
+  },
+  {
+   "theme": "História do clube",
+   "level": 2,
+   "q": "Que estádio deixou o Luton Town em 1905 para se mudar para Kenilworth Road?",
+   "options": [
+    "Dunstable Road",
+    "Dallow Lane",
+    "Bedford Road",
+    "Wardown Park"
+   ],
+   "answer": 0,
+   "fact": "O Luton mudou-se de Dunstable Road para Kenilworth Road quando o antigo estádio foi vendido para construção de casas em 1905."
+  },
+  {
+   "theme": "História do clube",
+   "level": 2,
+   "q": "A visita de que clube em 1985 levou o Luton a proibir os adeptos visitantes em Kenilworth Road?",
+   "options": [
+    "Chelsea",
+    "West Ham United",
+    "Cardiff City",
+    "Millwall"
+   ],
+   "answer": 3,
+   "fact": "Depois de graves incidentes no jogo com o Millwall em 1985, o presidente David Evans proibiu os adeptos visitantes em 1986-87."
+  },
+  {
+   "theme": "História do clube",
+   "level": 2,
+   "q": "O que instalou o Luton em Kenilworth Road em 1985?",
+   "options": [
+    "Aquecimento no subsolo",
+    "Relvado artificial",
+    "Uma pista de atletismo",
+    "Um telhado retrátil"
+   ],
+   "answer": 1,
+   "fact": "O relvado artificial do Luton foi usado de 1985 a 1991 e foi apelidado de «plastic pitch»."
+  },
+  {
+   "theme": "História do clube",
+   "level": 2,
+   "q": "O golo de quem em Maine Road, em maio de 1983, manteve o Luton na primeira divisão e despromoveu o Manchester City?",
+   "options": [
+    "Brian Stein",
+    "Ricky Hill",
+    "Raddy Antić",
+    "Paul Walsh"
+   ],
+   "answer": 2,
+   "fact": "O defesa jugoslavo Raddy Antić marcou o único golo, provocando a famosa dança de alegria de David Pleat pelo relvado."
+  },
+  {
+   "theme": "História do clube",
+   "level": 2,
+   "q": "Que treinador levou o Luton Town à sua melhor classificação de sempre na liga, o sétimo lugar em 1986-87?",
+   "options": [
+    "John Moore",
+    "David Pleat",
+    "Ray Harford",
+    "Joe Kinnear"
+   ],
+   "answer": 0,
+   "fact": "O Luton de John Moore terminou em sétimo na First Division em 1986-87, a melhor classificação de sempre do clube."
+  },
+  {
+   "theme": "História do clube",
+   "level": 2,
+   "q": "Que treinador estava no comando quando o Luton ganhou a League Cup em 1988?",
+   "options": [
+    "David Pleat",
+    "John Moore",
+    "Joe Kinnear",
+    "Ray Harford"
+   ],
+   "answer": 3,
+   "fact": "Ray Harford treinou o Luton de 1987 a 1990 e ganhou a League Cup na sua primeira época."
+  },
+  {
+   "theme": "Era moderna",
+   "level": 2,
+   "q": "Em que ano o Luton Town saiu da Football League para a Conference?",
+   "options": [
+    "2007",
+    "2009",
+    "2008",
+    "2010"
+   ],
+   "answer": 1,
+   "fact": "O Luton caiu da Championship em 2007 e da League One em 2008, e depois desceu da League Two em 2009."
+  },
+  {
+   "theme": "Era moderna",
+   "level": 2,
+   "q": "Que clube derrotou o Luton por 1-0 na FA Cup em janeiro de 2013 quando ainda era um clube fora da liga?",
+   "options": [
+    "Ipswich Town",
+    "Watford",
+    "Norwich City",
+    "Peterborough United"
+   ],
+   "answer": 2,
+   "fact": "O Luton, então na Conference, venceu no campo do Norwich City, da Premier League, o primeiro clube não profissional a bater um clube do escalão principal desde 1989."
+  },
+  {
+   "theme": "Era moderna",
+   "level": 2,
+   "q": "Que treinador levou o Luton Town ao título da Conference em 2013-14?",
+   "options": [
+    "John Still",
+    "Nathan Jones",
+    "Gary Brabin",
+    "Paul Buckle"
+   ],
+   "answer": 0,
+   "fact": "John Still garantiu o título da Conference Premier com três jornadas de antecedência, pondo fim a cinco anos no futebol não profissional."
+  },
+  {
+   "theme": "Era moderna",
+   "level": 2,
+   "q": "Que treinador levou o Luton Town de volta à Premier League em 2023?",
+   "options": [
+    "Nathan Jones",
+    "Mick Harford",
+    "Jack Wilshere",
+    "Rob Edwards"
+   ],
+   "answer": 3,
+   "fact": "Rob Edwards assumiu em 2022 e conduziu o Luton através dos play-offs da Championship de 2023."
+  },
+  {
+   "theme": "Era moderna",
+   "level": 2,
+   "q": "Como bateu o Luton Town o Coventry City na final do play-off da Championship de 2023?",
+   "options": [
+    "Prolongamento",
+    "Grandes penalidades",
+    "Uma repetição",
+    "Golo de ouro"
+   ],
+   "answer": 1,
+   "fact": "Depois de um empate 1-1 em Wembley, o Luton ganhou a tanda de penáltis por 6-5 e chegou à Premier League pela primeira vez."
+  },
+  {
+   "theme": "Era moderna",
+   "level": 2,
+   "q": "Que clube derrotou o Luton fora em setembro de 2023 para a sua primeira vitória na Premier League?",
+   "options": [
+    "Burnley",
+    "Sheffield United",
+    "Everton",
+    "Wolverhampton Wanderers"
+   ],
+   "answer": 2,
+   "fact": "O Luton venceu 2-1 em Goodison Park em 30 de setembro de 2023, a sua primeira vitória na Premier League."
+  },
+  {
+   "theme": "Era moderna",
+   "level": 2,
+   "q": "Que treinador principal contratou o Luton Town em outubro de 2025?",
+   "options": [
+    "Jack Wilshere",
+    "Matt Bloomfield",
+    "Nathan Jones",
+    "Rob Edwards"
+   ],
+   "answer": 0,
+   "fact": "Jack Wilshere assumiu em 13 de outubro de 2025, depois de Matt Bloomfield ter sido despedido."
+  },
+  {
+   "theme": "Era moderna",
+   "level": 2,
+   "q": "Que troféu ganhou o Luton Town em abril de 2026 ao vencer o Stockport County por 3-1?",
+   "options": [
+    "League Cup",
+    "FA Trophy",
+    "Título da League One",
+    "EFL Trophy"
+   ],
+   "answer": 3,
+   "fact": "O Luton ganhou o EFL Trophy pela segunda vez, acrescentando a final de 2026 ao sucesso de 2009."
+  },
+  {
+   "theme": "Rivalidades",
+   "level": 2,
+   "q": "Que clube disputa o derby Bedfordshire-Hertfordshire com o Luton Town?",
+   "options": [
+    "Stevenage",
+    "Watford",
+    "Barnet",
+    "Wycombe Wanderers"
+   ],
+   "answer": 1,
+   "fact": "O Watford é o rival mais feroz do Luton, embora o Luton tenha o melhor historial nos confrontos diretos em mais de 120 jogos."
+  },
+  {
+   "theme": "Lendas",
+   "level": 2,
+   "q": "Que jogador do Luton Town conquistou 58 internacionalizações pela Irlanda do Norte enquanto estava no clube?",
+   "options": [
+    "Steve Foster",
+    "David Preece",
+    "Mal Donaghy",
+    "Ricky Hill"
+   ],
+   "answer": 2,
+   "fact": "Mal Donaghy é o internacional mais internacionalizado do Luton, com 58 internacionalizações pela Irlanda do Norte entre 1982 e 1992."
+  },
+  {
+   "theme": "Recordes e origens",
+   "level": 2,
+   "q": "Quem detém o recorde de mais jogos pelo Luton Town, com 562?",
+   "options": [
+    "Bob Morton",
+    "Fred Hawkes",
+    "Gordon Turner",
+    "Brian Stein"
+   ],
+   "answer": 0,
+   "fact": "Bob Morton jogou 562 partidas pelo Luton, incluindo 495 na Football League."
+  },
+  {
+   "theme": "História do clube",
+   "level": 3,
+   "q": "Que clube derrotou o Luton Town por 15-0 na FA Cup em 1914, a sua maior vitória?",
+   "options": [
+    "Great Yarmouth Town",
+    "Bristol Rovers",
+    "Crystal Palace",
+    "Dartford"
+   ],
+   "answer": 0,
+   "fact": "O Luton venceu 15-0 na FA Cup em 21 de novembro de 1914, a sua maior vitória de sempre."
+  },
+  {
+   "theme": "História do clube",
+   "level": 3,
+   "q": "Qual foi o resultado quando Joe Payne marcou dez golos pelo Luton contra o Bristol Rovers em 1936?",
+   "options": [
+    "10-0",
+    "11-0",
+    "12-0",
+    "13-0"
+   ],
+   "answer": 2,
+   "fact": "O Luton bateu o Bristol Rovers por 12-0 em 13 de abril de 1936, e os 10 golos de Payne continuam a ser um recorde da Football League."
+  },
+  {
+   "theme": "História do clube",
+   "level": 3,
+   "q": "O recorde de assistência em casa do Luton, de 30.069, foi fixado contra que clube em 1959?",
+   "options": [
+    "Wolverhampton Wanderers",
+    "Blackpool",
+    "Manchester United",
+    "Bolton Wanderers"
+   ],
+   "answer": 1,
+   "fact": "O recorde foi fixado num jogo da FA Cup contra o Blackpool em 4 de março de 1959."
+  },
+  {
+   "theme": "Era moderna",
+   "level": 3,
+   "q": "Em que ano o Luton perdeu com o Huddersfield Town na meia-final do play-off da Championship?",
+   "options": [
+    "2019",
+    "2020",
+    "2023",
+    "2022"
+   ],
+   "answer": 3,
+   "fact": "O Huddersfield ganhou a meia-final de 2022 por 2-1 no total."
+  },
+  {
+   "theme": "Era moderna",
+   "level": 3,
+   "q": "Que clube derrotou o Luton Town na última jornada da época 2024-25 e o enviou para a League One?",
+   "options": [
+    "West Bromwich Albion",
+    "Coventry City",
+    "Middlesbrough",
+    "Derby County"
+   ],
+   "answer": 0,
+   "fact": "O Luton perdeu 5-3 em West Brom e terminou em 22.º lugar, com os mesmos pontos do Hull City mas pior diferença de golos."
+  },
+  {
+   "theme": "Era moderna",
+   "level": 3,
+   "q": "Em que lugar terminou o Luton Town na League One em 2025-26?",
+   "options": [
+    "3.º",
+    "5.º",
+    "7.º",
+    "10.º"
+   ],
+   "answer": 2,
+   "fact": "O Luton terminou em sétimo, apesar de uma série de 12 jogos sem perder no final da época, e ganhou o EFL Trophy em abril de 2026."
+  },
+  {
+   "theme": "Lendas",
+   "level": 3,
+   "q": "Que avançado do Luton marcou duas vezes na final da League Cup de 1988, incluindo o golo da vitória ao minuto 90?",
+   "options": [
+    "Mick Harford",
+    "Brian Stein",
+    "Paul Walsh",
+    "Ricky Hill"
+   ],
+   "answer": 1,
+   "fact": "Brian Stein marcou aos 13 minutos e novamente aos 90; Danny Wilson cabeceou o outro golo do Luton."
+  },
+  {
+   "theme": "Lendas",
+   "level": 3,
+   "q": "Que guarda-redes do Luton defendeu o penálti de Nigel Winterburn na final da League Cup de 1988?",
+   "options": [
+    "Andy Dibble",
+    "Les Sealey",
+    "Ron Baynham",
+    "Mark Prudhoe"
+   ],
+   "answer": 0,
+   "fact": "O guarda-redes suplente Andy Dibble defendeu a grande penalidade quando o Luton perdia por 1-2, lançando a reviravolta."
+  },
+  {
+   "theme": "História do clube",
+   "level": 3,
+   "q": "Que clube derrotou o Luton Town na meia-final do play-off da Championship de 2023?",
+   "options": [
+    "Coventry City",
+    "Middlesbrough",
+    "Norwich City",
+    "Sunderland"
+   ],
+   "answer": 3,
+   "fact": "O Luton bateu o Sunderland por 3-2 no total e chegou à final do play-off de 2023."
+  },
+  {
+   "theme": "História do clube",
+   "level": 3,
+   "q": "Em que época o Luton Town ganhou a Fourth Division como campeão?",
+   "options": [
+    "1967-68",
+    "1958-59",
+    "1965-66",
+    "1969-70"
+   ],
+   "answer": 0,
+   "fact": "Allan Brown treinou o Luton até ao título da Fourth Division em 1967-68."
+  },
+  {
+   "theme": "História do clube",
+   "level": 3,
+   "q": "Que treinador levou o Luton Town à subida como vice-campeão da League Two em 2018?",
+   "options": [
+    "John Still",
+    "Mick Harford",
+    "Nathan Jones",
+    "Rob Edwards"
+   ],
+   "answer": 2,
+   "fact": "Nathan Jones subiu o Luton em 2018 antes de sair para o Stoke City em janeiro de 2019; Mick Harford completou depois o título da League One."
+  },
+  {
+   "theme": "História do clube",
+   "level": 3,
+   "q": "Em que ano entrou o Luton Town pela primeira vez na Football League?",
+   "options": [
+    "1888",
+    "1897",
+    "1900",
+    "1920"
+   ],
+   "answer": 1,
+   "fact": "O Luton entrou na Football League na época 1897-98, saiu em 1900 e regressou em 1920."
+  },
+  {
+   "theme": "Recordes e origens",
+   "level": 3,
+   "q": "Que jogador do Luton foi o primeiro a ser internacionalizado por Inglaterra enquanto estava no clube, em 1907?",
+   "options": [
+    "Joe Payne",
+    "Syd Owen",
+    "Mal Donaghy",
+    "Robert Hawkes"
+   ],
+   "answer": 3,
+   "fact": "O extremo esquerdo Robert Hawkes jogou por Inglaterra contra a Irlanda em Goodison Park em 16 de fevereiro de 1907."
+  },
+  {
+   "theme": "História do clube",
+   "level": 3,
+   "q": "Em que época deixou o Luton Town a First Division depois da sua longa permanência nos anos 1980?",
+   "options": [
+    "1991-92",
+    "1990-91",
+    "1992-93",
+    "1994-95"
+   ],
+   "answer": 0,
+   "fact": "O Luton desceu da First Division no final de 1991-92 e só regressou ao escalão principal em 2023."
+  },
+  {
+   "theme": "Recordes e origens",
+   "level": 3,
+   "q": "Que clube comprou o lateral do Luton James Justin em 2019 por um valor recorde do clube?",
+   "options": [
+    "Leeds United",
+    "Leicester City",
+    "Brighton & Hove Albion",
+    "Southampton"
+   ],
+   "answer": 1,
+   "fact": "O Leicester City contratou James Justin, nascido em Luton, em 28 de junho de 2019, pelo valor mais alto de sempre recebido pelo Luton."
+  },
+  {
+   "theme": "Estádio e adeptos",
+   "level": 3,
+   "q": "Como se chama o local previsto para o novo estádio do Luton Town?",
+   "options": [
+    "Power Court",
+    "Wardown Park",
+    "Stockwood Park",
+    "Vauxhall Way"
+   ],
+   "answer": 0,
+   "fact": "O Luton planeia sair de Kenilworth Road para um novo estádio em Power Court, no centro da cidade."
+  },
+  {
+   "theme": "História do clube",
+   "level": 3,
+   "q": "Que clube eliminou o Luton na meia-final do play-off da League Two de 2016-17 por 6-5 no total?",
+   "options": [
+    "Exeter City",
+    "Blackpool",
+    "Carlisle United",
+    "Mansfield Town"
+   ],
+   "answer": 1,
+   "fact": "O Blackpool bateu o Luton por 6-5 no total numa meia-final extraordinária em 2017."
+  },
+  {
+   "theme": "Lendas",
+   "level": 3,
+   "q": "Qual destes jogadores do Luton Town marcou mais de 100 golos pelo clube?",
+   "options": [
+    "James Justin",
+    "Mal Donaghy",
+    "Bob Morton",
+    "Steve Howard"
+   ],
+   "answer": 3,
+   "fact": "Steve Howard é um dos seis jogadores com mais de 100 golos pelo Luton, ao lado de Brian Stein e Gordon Turner."
+  }
+ ]
+}

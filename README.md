@@ -1,8 +1,8 @@
 # Three Lions Quiz
 
 A football quiz site with an England-inspired look: 130 quizzes, 6815
-questions, four formats and four game modes. The site is available in English
-and in Spanish (all 130 quizzes and the whole interface are translated). All twenty Premier League clubs,
+questions, four formats and four game modes. The site is available in English,
+in Spanish and in Portuguese (all 130 quizzes and the whole interface are translated). All twenty Premier League clubs,
 all twenty-four Championship clubs, all twenty-four League One clubs, all twenty-four League Two clubs, the eleven amateur clubs (South Liverpool,
 Moorside Rangers, Heaton Stannington, Abbey Hey, Headingley AFC, Maltby Main, AFC Totton, Romsey Town, Fordingbridge Turks, Wareham Rangers and Lyndhurst), Boca Juniors in South America and the twenty-three European clubs from
 seven countries have 53 questions; the Boxing Day quiz and the Manchester City scorers quiz (Football culture) have 30, and the England quiz has 24.
@@ -10,9 +10,11 @@ seven countries have 53 questions; the Boxing Day quiz and the Manchester City s
 ## What is inside
 
   - `/` — English hub page with tabs for Premier League, Championship, League One, League Two, Amateur Club, Europe, South America and Three Lions. The Europe tab has one sub-tab per country (Spain, Portugal, France, Italy, Germany, Netherlands, Scotland); the South America tab opens with Boca Juniors.
-- `/es/` — Spanish hub page (same tabs and countries). A flag button in the top bar switches between English and Spanish on the hub and on every quiz page.
+- `/es/` — Spanish hub page (same tabs and countries).
+- `/pt/` — Portuguese hub page (same tabs and countries). Three flag buttons in the top bar (English, Español, Português) switch language on the hub and on every quiz page.
 - `/quiz/<slug>/` — one playable quiz per club or competition (English).
 - `/es/quiz/<slug>/` — the Spanish version of each quiz.
+- `/pt/quiz/<slug>/` — the Portuguese version of each quiz.
 - Four formats, each with its own difficulty mix:
   - Warm-up: 8 questions, 25 s, 5 easy / 3 medium.
   - Starter: 10 questions, 20 s, 3 easy / 4 medium / 3 expert.
@@ -33,11 +35,14 @@ seven countries have 53 questions; the Boxing Day quiz and the Manchester City s
 - Every answer comes with a short fact, and the result screen has a full answer
   sheet. Online results include the room ranking and the answer sheet.
 
-Question banks are JSON files in `public/assets/data/` (English) and
-`public/assets/data/es/` (Spanish). Site metadata, colours and copy live in
-`scripts/site-data.mjs`. Spanish static copy lives in `scripts/site-data-es.mjs`
-and `scripts/es-meta/<slug>.json`. Online rooms load the bank in the language
-sent by the client (`lang: "es"`), so Spanish rooms ask Spanish questions.
+Question banks are JSON files in `public/assets/data/` (English),
+`public/assets/data/es/` (Spanish) and `public/assets/data/pt/` (Portuguese).
+Site metadata, colours and copy live in `scripts/site-data.mjs`. Spanish static
+copy lives in `scripts/site-data-es.mjs` and `scripts/es-meta/<slug>.json`;
+Portuguese static copy lives in `scripts/site-data-pt.mjs` and
+`scripts/pt-meta/<slug>.json`. Online rooms load the bank in the language sent
+by the client (`lang: "es"` or `lang: "pt"`), so Spanish and Portuguese rooms
+ask questions in that language.
 
 ## Run locally
 
@@ -71,15 +76,19 @@ the room code filled in.
 ## Edit the quiz content
 
 1. Change a question bank in `public/assets/data/<slug>.json`. For the Spanish
-   version, change `public/assets/data/es/<slug>.json` as well; keep the same
-   order, levels and answer indices.
-2. Change titles, colours or poster text in `scripts/site-data.mjs` (English)
-   and `scripts/es-meta/<slug>.json` (Spanish).
+   and Portuguese versions, change `public/assets/data/es/<slug>.json` and
+   `public/assets/data/pt/<slug>.json` as well; keep the same order, levels and
+   answer indices.
+2. Change titles, colours or poster text in `scripts/site-data.mjs` (English),
+   `scripts/es-meta/<slug>.json` (Spanish) and `scripts/pt-meta/<slug>.json`
+   (Portuguese).
 3. Run `bun run pages` (or `bun run dev` / `bun run build`) to regenerate the
-   English and Spanish static HTML. The generator checks that every bank has at
-   least 20 valid questions with four options and a valid answer index.
-4. Run `node scripts/validate-es.mjs` to compare the Spanish banks with the
-   English ones (same count, levels and answer indices, translated text).
+   English, Spanish and Portuguese static HTML. The generator checks that every
+   bank has at least 20 valid questions with four options and a valid answer
+   index.
+4. Run `node scripts/validate-es.mjs` and `node scripts/validate-pt.mjs` to
+   compare the Spanish and Portuguese banks with the English ones (same count,
+   levels and answer indices, translated text).
 
 All quizzes are unofficial, fan-made and not linked to the FA, the Premier
 League, the EFL or any club.

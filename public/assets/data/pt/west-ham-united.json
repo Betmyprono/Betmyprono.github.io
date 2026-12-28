@@ -1,0 +1,694 @@
+{
+ "id": "west-ham-united",
+ "questions": [
+  {
+   "theme": "Identidade do clube",
+   "level": 1,
+   "q": "Qual é o estádio do West Ham United desde 2016?",
+   "options": [
+    "London Stadium",
+    "The Den",
+    "Carrow Road",
+    "Vitality Stadium"
+   ],
+   "answer": 0,
+   "fact": "O West Ham mudou-se do Boleyn Ground para o London Stadium em 2016. O estádio foi construído para os Jogos Olímpicos de Londres de 2012."
+  },
+  {
+   "theme": "Identidade do clube",
+   "level": 1,
+   "q": "Qual destas é uma alcunha famosa do West Ham United?",
+   "options": [
+    "The Toffees",
+    "The Seagulls",
+    "The Magpies",
+    "The Hammers"
+   ],
+   "answer": 3,
+   "fact": "O West Ham é conhecido como os Hammers e os Irons, uma referência às raízes do clube nos Thames Ironworks."
+  },
+  {
+   "theme": "Identidade do clube",
+   "level": 1,
+   "q": "Que canção cantam os adeptos do West Ham antes de cada jogo em casa?",
+   "options": [
+    "You'll Never Walk Alone",
+    "I'm Forever Blowing Bubbles",
+    "Glory, Glory Tottenham Hotspur",
+    "Blue Moon"
+   ],
+   "answer": 1,
+   "fact": "I'm Forever Blowing Bubbles é o hino do West Ham há décadas. Os adeptos cantam-no no London Stadium e nos jogos fora."
+  },
+  {
+   "theme": "Identidade do clube",
+   "level": 1,
+   "q": "Quais são as cores tradicionais do West Ham United em casa?",
+   "options": [
+    "Vermelho e branco",
+    "Preto e branco",
+    "Grená e azul-céu",
+    "Azul-rei"
+   ],
+   "answer": 2,
+   "fact": "O West Ham joga com camisolas grená e mangas azul-céu. As cores estão associadas ao clube desde os tempos dos Thames Ironworks."
+  },
+  {
+   "theme": "Glória nas taças e na Europa",
+   "level": 1,
+   "q": "Que troféu europeu venceu o West Ham em 2023?",
+   "options": [
+    "A Liga dos Campeões",
+    "A Liga Europa",
+    "A Liga Conferência Europa",
+    "A Taça das Taças"
+   ],
+   "answer": 2,
+   "fact": "O West Ham venceu a Fiorentina por 2-1 na final da Liga Conferência Europa de 2023, em Praga. Foi o primeiro grande troféu desde 1980."
+  },
+  {
+   "theme": "Lendas",
+   "level": 1,
+   "q": "Qual defesa do West Ham capitaneou Inglaterra até à glória no Mundial de 1966?",
+   "options": [
+    "Geoff Hurst",
+    "Martin Peters",
+    "Billy Bonds",
+    "Bobby Moore"
+   ],
+   "answer": 3,
+   "fact": "Bobby Moore foi capitão de Inglaterra na final do Mundial de 1966, em Wembley. Passou a maior parte da carreira no West Ham e é um dos maiores ícones do clube."
+  },
+  {
+   "theme": "Lendas",
+   "level": 1,
+   "q": "Qual avançado do West Ham marcou um hat-trick na final do Mundial de 1966?",
+   "options": [
+    "Martin Peters",
+    "Bobby Moore",
+    "Trevor Brooking",
+    "Geoff Hurst"
+   ],
+   "answer": 3,
+   "fact": "Geoff Hurst marcou três vezes na vitória de Inglaterra sobre a Alemanha Federal por 4-2 em Wembley. Continua a ser o único jogador a marcar um hat-trick numa final de um Mundial masculino."
+  },
+  {
+   "theme": "Estádio e adeptos",
+   "level": 1,
+   "q": "Qual era o nome do estádio do West Ham antes do London Stadium?",
+   "options": [
+    "The Den",
+    "Boleyn Ground",
+    "Griffin Park",
+    "Highbury"
+   ],
+   "answer": 1,
+   "fact": "O Boleyn Ground, habitualmente chamado Upton Park, foi a casa do West Ham de 1904 a 2016."
+  },
+  {
+   "theme": "Recordes e origens",
+   "level": 2,
+   "q": "Em que ano foi fundado o West Ham, como Thames Ironworks?",
+   "options": [
+    "1886",
+    "1895",
+    "1900",
+    "1905"
+   ],
+   "answer": 1,
+   "fact": "O clube nasceu em 1895 como a equipa da fábrica de construção naval Thames Ironworks. Foi refundado como West Ham United em 1900."
+  },
+  {
+   "theme": "Glória nas taças e na Europa",
+   "level": 2,
+   "q": "Quantas FA Cups ganhou o West Ham United?",
+   "options": [
+    "Uma",
+    "Duas",
+    "Três",
+    "Quatro"
+   ],
+   "answer": 2,
+   "fact": "O West Ham ganhou a FA Cup em 1964, 1975 e 1980. Foi também finalista vencido em 1923 e 2006."
+  },
+  {
+   "theme": "Glória nas taças e na Europa",
+   "level": 2,
+   "q": "Que clube venceu o West Ham na final da FA Cup de 1964?",
+   "options": [
+    "Bolton Wanderers",
+    "Fulham",
+    "Preston North End",
+    "Arsenal"
+   ],
+   "answer": 2,
+   "fact": "O West Ham venceu por 3-2 em Wembley, com Ronnie Boyce a marcar o golo da vitória já perto do fim. Foi o primeiro grande troféu do clube."
+  },
+  {
+   "theme": "Glória nas taças e na Europa",
+   "level": 2,
+   "q": "Que clube venceu o West Ham na final da FA Cup de 1980?",
+   "options": [
+    "Liverpool",
+    "Fulham",
+    "Bolton Wanderers",
+    "Arsenal"
+   ],
+   "answer": 3,
+   "fact": "Trevor Brooking marcou o único golo, de cabeça, na vitória do West Ham por 1-0 sobre o Arsenal. O West Ham estava na Second Division nessa época."
+  },
+  {
+   "theme": "Era moderna",
+   "level": 2,
+   "q": "Qual treinador levou o West Ham ao título da Liga Conferência Europa de 2023?",
+   "options": [
+    "Sam Allardyce",
+    "Slaven Bilić",
+    "David Moyes",
+    "Manuel Pellegrini"
+   ],
+   "answer": 2,
+   "fact": "David Moyes conduziu o West Ham à vitória por 2-1 sobre a Fiorentina em Praga. Foi o primeiro grande troféu da sua carreira de treinador."
+  },
+  {
+   "theme": "Era moderna",
+   "level": 2,
+   "q": "Quem marcou o golo da vitória do West Ham na final da Liga Conferência Europa de 2023?",
+   "options": [
+    "Saïd Benrahma",
+    "Jarrod Bowen",
+    "Michail Antonio",
+    "Lucas Paquetá"
+   ],
+   "answer": 1,
+   "fact": "Jarrod Bowen marcou aos 90 minutos depois de receber um passe de Lucas Paquetá. Saïd Benrahma tinha antes adiantado o West Ham de penálti."
+  },
+  {
+   "theme": "Lendas",
+   "level": 2,
+   "q": "Qual médio do West Ham marcou o segundo golo de Inglaterra na final do Mundial de 1966?",
+   "options": [
+    "Martin Peters",
+    "Bobby Moore",
+    "Geoff Hurst",
+    "Alan Ball"
+   ],
+   "answer": 0,
+   "fact": "Martin Peters adiantou Inglaterra por 2-1 aos 78 minutos em Wembley. Era um de três jogadores do West Ham na equipa de Inglaterra, com Bobby Moore e Geoff Hurst."
+  },
+  {
+   "theme": "Recordes e origens",
+   "level": 2,
+   "q": "Quem detém o recorde de jogos pelo West Ham United?",
+   "options": [
+    "Bobby Moore",
+    "Trevor Brooking",
+    "Mark Noble",
+    "Billy Bonds"
+   ],
+   "answer": 3,
+   "fact": "Billy Bonds jogou 799 partidas pelo West Ham entre 1967 e 1988. Mais tarde foi também treinador do clube."
+  },
+  {
+   "theme": "Recordes e origens",
+   "level": 3,
+   "q": "Quem é o melhor marcador de sempre do West Ham United?",
+   "options": [
+    "Geoff Hurst",
+    "Vic Watson",
+    "Tony Cottee",
+    "Jimmy Ruffell"
+   ],
+   "answer": 1,
+   "fact": "Vic Watson marcou 326 golos pelo West Ham entre 1920 e 1935. Geoff Hurst é o seguinte na lista, com 249 golos."
+  },
+  {
+   "theme": "Glória nas taças e na Europa",
+   "level": 3,
+   "q": "Quem marcou os dois golos na vitória do West Ham por 2-0 sobre o 1860 Munich na final da Taça das Taças de 1965?",
+   "options": [
+    "Alan Sealey",
+    "Geoff Hurst",
+    "Johnny Byrne",
+    "Martin Peters"
+   ],
+   "answer": 0,
+   "fact": "Alan Sealey marcou duas vezes em Wembley na conquista da Taça das Taças de 1965 pelo West Ham. Foi o primeiro troféu europeu do clube."
+  },
+  {
+   "theme": "Glória nas taças e na Europa",
+   "level": 3,
+   "q": "Quem marcou os dois golos na vitória do West Ham por 2-0 sobre o Fulham na final da FA Cup de 1975?",
+   "options": [
+    "Alan Taylor",
+    "Trevor Brooking",
+    "Bryan Robson",
+    "Billy Bonds"
+   ],
+   "answer": 0,
+   "fact": "Alan Taylor, contratado ao Rochdale a meio da época, marcou duas vezes em Wembley. O West Ham tornou-se o último clube a vencer a FA Cup com uma equipa de jogadores nascidos em Inglaterra."
+  },
+  {
+   "theme": "Glória nas taças e na Europa",
+   "level": 3,
+   "q": "Que clube venceu o West Ham na primeira final da FA Cup disputada em Wembley, em 1923?",
+   "options": [
+    "Bolton Wanderers",
+    "Preston North End",
+    "Sheffield United",
+    "Derby County"
+   ],
+   "answer": 0,
+   "fact": "O Bolton venceu por 2-0 na primeira final em Wembley. O jogo ficou conhecido como a final do Cavalo Branco, por causa do cavalo da polícia que ajudou a limpar o relvado."
+  },
+  {
+   "theme": "Lendas",
+   "level": 3,
+   "q": "Qual treinador levou o West Ham às vitórias na FA Cup em 1975 e 1980?",
+   "options": [
+    "Ron Greenwood",
+    "Harry Redknapp",
+    "Billy Bonds",
+    "John Lyall"
+   ],
+   "answer": 3,
+   "fact": "John Lyall orientou o West Ham entre 1974 e 1989. A sua equipa venceu a FA Cup em 1975 e 1980 e terminou em terceiro na First Division em 1985-86."
+  },
+  {
+   "theme": "Era moderna",
+   "level": 3,
+   "q": "Que clube contratou Declan Rice ao West Ham por cerca de 105 milhões de libras em 2023?",
+   "options": [
+    "Chelsea",
+    "Manchester City",
+    "Arsenal",
+    "Manchester United"
+   ],
+   "answer": 2,
+   "fact": "Declan Rice saiu do West Ham para o Arsenal em julho de 2023. Um mês antes tinha sido capitão na conquista da Liga Conferência Europa."
+  },
+  {
+   "theme": "Glória nas taças e na Europa",
+   "level": 3,
+   "q": "Quem marcou o golo do empate do Liverpool nos descontos da final da FA Cup de 2006 contra o West Ham?",
+   "options": [
+    "Steven Gerrard",
+    "Xabi Alonso",
+    "Luis García",
+    "Djibril Cissé"
+   ],
+   "answer": 0,
+   "fact": "Steven Gerrard fez o 3-3 nos descontos no Millennium Stadium. O Liverpool acabou por vencer o desempate por grandes penalidades por 3-1."
+  },
+  {
+   "theme": "Era moderna",
+   "level": 3,
+   "q": "Quem marcou o único golo da vitória do West Ham sobre o Preston North End na final do play-off do Championship de 2005?",
+   "options": [
+    "Teddy Sheringham",
+    "Bobby Zamora",
+    "Marlon Harewood",
+    "Ricardo Vaz Tê"
+   ],
+   "answer": 1,
+   "fact": "Bobby Zamora marcou aos 57 minutos no Millennium Stadium. A vitória devolveu o West Ham à Premier League depois de duas épocas na segunda divisão."
+  },
+  {
+   "theme": "Identidade do clube",
+   "level": 1,
+   "q": "Qual destas é outra alcunha do West Ham United?",
+   "options": [
+    "The Irons",
+    "The Baggies",
+    "The Potters",
+    "The Seagulls"
+   ],
+   "answer": 0,
+   "fact": "O West Ham é chamado os Hammers e os Irons. Os Irons vêm das raízes do clube nos Thames Ironworks."
+  },
+  {
+   "theme": "Identidade do clube",
+   "level": 1,
+   "q": "Em que borough de Londres fica o London Stadium do West Ham?",
+   "options": [
+    "Camden",
+    "Islington",
+    "Newham",
+    "Hackney"
+   ],
+   "answer": 2,
+   "fact": "O London Stadium fica em Stratford, no borough de Newham, no leste de Londres."
+  },
+  {
+   "theme": "Adeptos e rivalidade",
+   "level": 1,
+   "q": "Qual clube do sul de Londres é o rival mais antigo do West Ham, numa rixa que começou nos tempos dos Thames Ironworks?",
+   "options": [
+    "Millwall",
+    "Charlton Athletic",
+    "Crystal Palace",
+    "Fulham"
+   ],
+   "answer": 0,
+   "fact": "O West Ham e o Millwall defrontaram-se pela primeira vez como equipas das fábricas Thames Ironworks e Millwall Iron Works. A rivalidade continua a ser uma das mais intensas do futebol inglês."
+  },
+  {
+   "theme": "Glória nas taças e na Europa",
+   "level": 1,
+   "q": "Quantas Taças da Liga ganhou o West Ham United?",
+   "options": [
+    "Uma",
+    "Nenhuma",
+    "Duas",
+    "Três"
+   ],
+   "answer": 1,
+   "fact": "O West Ham nunca ganhou a Taça da Liga. Foi finalista vencido em 1966 e 1981."
+  },
+  {
+   "theme": "Glória nas taças e na Europa",
+   "level": 1,
+   "q": "Em que ano é que o West Ham ganhou a primeira FA Cup?",
+   "options": [
+    "1964",
+    "1954",
+    "1975",
+    "1980"
+   ],
+   "answer": 0,
+   "fact": "O West Ham ganhou a primeira FA Cup em 1964, batendo o Preston North End por 3-2 em Wembley. Voltou a ganhar a taça em 1975 e 1980."
+  },
+  {
+   "theme": "Estádio e adeptos",
+   "level": 1,
+   "q": "Que grande evento desportivo decorreu no atual estádio do West Ham antes de o clube para lá se mudar?",
+   "options": [
+    "Os Jogos Olímpicos de 2012",
+    "Os Jogos da Commonwealth de 2014",
+    "O Campeonato Europeu de 1996",
+    "Os Jogos da Commonwealth de 2002"
+   ],
+   "answer": 0,
+   "fact": "O London Stadium foi construído como Estádio Olímpico para Londres 2012. O West Ham mudou-se para lá como inquilino em 2016."
+  },
+  {
+   "theme": "Identidade do clube",
+   "level": 1,
+   "q": "Qual é o nome da famosa formação de jovens do West Ham, conhecida por lançar internacionais por Inglaterra?",
+   "options": [
+    "The Hammers School",
+    "The Irons Institute",
+    "The West Ham Way",
+    "The Academy of Football"
+   ],
+   "answer": 3,
+   "fact": "A formação do West Ham é conhecida como a Academy of Football. Lançou jogadores como Bobby Moore, Geoff Hurst, Trevor Brooking, Rio Ferdinand e Frank Lampard."
+  },
+  {
+   "theme": "Glória nas taças e na Europa",
+   "level": 2,
+   "q": "Em que ano é que o West Ham ganhou a Taça das Taças?",
+   "options": [
+    "1964",
+    "1965",
+    "1975",
+    "1980"
+   ],
+   "answer": 1,
+   "fact": "O West Ham venceu o 1860 Munich por 2-0 em Wembley em maio de 1965 para ganhar a Taça das Taças, o seu primeiro troféu europeu."
+  },
+  {
+   "theme": "Lendas",
+   "level": 2,
+   "q": "Qual jogador do West Ham ganhou a Bola de Ouro em 1970?",
+   "options": [
+    "Geoff Hurst",
+    "Martin Peters",
+    "Trevor Brooking",
+    "Bobby Moore"
+   ],
+   "answer": 3,
+   "fact": "Bobby Moore ganhou a Bola de Ouro de 1970 depois de ser capitão do West Ham e de Inglaterra. Continua a ser o único defesa inglês a vencer o prémio."
+  },
+  {
+   "theme": "Lendas",
+   "level": 2,
+   "q": "Qual treinador levou o West Ham à subida à Premier League através dos play-offs de 2012?",
+   "options": [
+    "Sam Allardyce",
+    "Slaven Bilić",
+    "Alan Curbishley",
+    "Gianfranco Zola"
+   ],
+   "answer": 0,
+   "fact": "Sam Allardyce assumiu o comando em 2011 e devolveu o West Ham à Premier League à primeira tentativa, batendo o Blackpool por 2-1 na final do play-off de 2012."
+  },
+  {
+   "theme": "Glória nas taças e na Europa",
+   "level": 2,
+   "q": "Quem era o treinador do West Ham na final da FA Cup de 2006?",
+   "options": [
+    "Harry Redknapp",
+    "Alan Curbishley",
+    "Alan Pardew",
+    "Glenn Roeder"
+   ],
+   "answer": 2,
+   "fact": "Alan Pardew orientou o West Ham entre 2003 e 2006. A sua equipa perdeu a final da FA Cup de 2006 para o Liverpool nas grandes penalidades, depois de um empate 3-3."
+  },
+  {
+   "theme": "Era moderna",
+   "level": 2,
+   "q": "Que clube venceu o West Ham na final do play-off do Championship de 2012?",
+   "options": [
+    "Cardiff City",
+    "Blackpool",
+    "Reading",
+    "Birmingham City"
+   ],
+   "answer": 1,
+   "fact": "O West Ham venceu o Blackpool por 2-1 em Wembley em maio de 2012. Ricardo Vaz Tê marcou o golo da vitória já perto do fim."
+  },
+  {
+   "theme": "Era moderna",
+   "level": 2,
+   "q": "Qual jogador do West Ham marcou o golo da vitória na final do play-off do Championship de 2012?",
+   "options": [
+    "Carlton Cole",
+    "Kevin Nolan",
+    "Jack Collison",
+    "Ricardo Vaz Tê"
+   ],
+   "answer": 3,
+   "fact": "Ricardo Vaz Tê marcou aos 87 minutos para dar ao West Ham uma vitória por 2-1 sobre o Blackpool em Wembley."
+  },
+  {
+   "theme": "Glória nas taças e na Europa",
+   "level": 2,
+   "q": "Qual capitão do West Ham ergueu o troféu da Liga Conferência Europa de 2023?",
+   "options": [
+    "Declan Rice",
+    "Mark Noble",
+    "Michail Antonio",
+    "Aaron Cresswell"
+   ],
+   "answer": 0,
+   "fact": "Declan Rice foi capitão do West Ham na vitória por 2-1 sobre a Fiorentina em Praga, em junho de 2023. Um mês depois juntou-se ao Arsenal."
+  },
+  {
+   "theme": "Recordes e origens",
+   "level": 2,
+   "q": "Qual avançado do West Ham marcou 249 golos pelo clube, apenas atrás de Vic Watson?",
+   "options": [
+    "Martin Peters",
+    "Tony Cottee",
+    "Geoff Hurst",
+    "Iain Dowie"
+   ],
+   "answer": 2,
+   "fact": "Geoff Hurst marcou 249 golos em 411 jogos pelo West Ham entre 1959 e 1972. Só Vic Watson, com 326, marcou mais."
+  },
+  {
+   "theme": "Recordes e origens",
+   "level": 2,
+   "q": "Em que ano desceu o West Ham da Premier League pela primeira vez?",
+   "options": [
+    "2003",
+    "2001",
+    "2007",
+    "2011"
+   ],
+   "answer": 0,
+   "fact": "O West Ham desceu no final da época 2002-03, depois de dez anos na Premier League. Só regressou em 2005."
+  },
+  {
+   "theme": "Glória nas taças e na Europa",
+   "level": 2,
+   "q": "Que troféu europeu venceu o West Ham em 1999 com Harry Redknapp?",
+   "options": [
+    "Taça UEFA",
+    "Taça das Taças",
+    "Taça Intertoto da UEFA",
+    "Supertaça Europeia"
+   ],
+   "answer": 2,
+   "fact": "O West Ham ganhou a Taça Intertoto da UEFA em 1999, que lhe deu um lugar na Taça UEFA. Foi o seu primeiro troféu europeu desde 1965."
+  },
+  {
+   "theme": "Lendas",
+   "level": 2,
+   "q": "A que clube contratou o West Ham Paolo Di Canio em 1999?",
+   "options": [
+    "Sheffield Wednesday",
+    "Charlton Athletic",
+    "Celtic",
+    "Lazio"
+   ],
+   "answer": 0,
+   "fact": "Paolo Di Canio chegou ao West Ham vindo do Sheffield Wednesday em janeiro de 1999. Tornou-se um favorito dos adeptos em quatro épocas no Upton Park."
+  },
+  {
+   "theme": "Recordes e origens",
+   "level": 2,
+   "q": "A que clube vendeu o West Ham Frank Lampard em 2001?",
+   "options": [
+    "Manchester City",
+    "Chelsea",
+    "Arsenal",
+    "Tottenham Hotspur"
+   ],
+   "answer": 1,
+   "fact": "Frank Lampard deixou o West Ham rumo ao Chelsea em 2001 por cerca de 11 milhões de libras. Tornou-se mais tarde o melhor marcador de sempre do Chelsea."
+  },
+  {
+   "theme": "Glória nas taças e na Europa",
+   "level": 3,
+   "q": "Quem marcou o primeiro golo no antigo estádio de Wembley, na final da FA Cup de 1923 entre o West Ham e o Bolton?",
+   "options": [
+    "Vic Watson",
+    "Billy Paynter",
+    "David Jack",
+    "George Kay"
+   ],
+   "answer": 2,
+   "fact": "David Jack marcou o primeiro golo em Wembley na vitória do Bolton por 2-0 sobre o West Ham em abril de 1923. O jogo ficou conhecido como a final do Cavalo Branco."
+  },
+  {
+   "theme": "Glória nas taças e na Europa",
+   "level": 3,
+   "q": "Que clube venceu o West Ham por 4-2 na final da Taça das Taças de 1976?",
+   "options": [
+    "Anderlecht",
+    "Bayern Munich",
+    "AC Milan",
+    "Eintracht Frankfurt"
+   ],
+   "answer": 0,
+   "fact": "O Anderlecht venceu o West Ham por 4-2 na final de 1976, em Bruxelas. O West Ham tinha eliminado vários adversários fortes até à sua segunda final europeia."
+  },
+  {
+   "theme": "Recordes e origens",
+   "level": 3,
+   "q": "A que clube vendeu o West Ham Rio Ferdinand em 2000?",
+   "options": [
+    "Manchester United",
+    "Chelsea",
+    "Newcastle United",
+    "Leeds United"
+   ],
+   "answer": 3,
+   "fact": "Rio Ferdinand juntou-se ao Leeds United em novembro de 2000, vindo do West Ham, por 18 milhões de libras, então um recorde mundial para um defesa."
+  },
+  {
+   "theme": "Glória nas taças e na Europa",
+   "level": 3,
+   "q": "Qual clube alemão eliminou o West Ham nas meias-finais da Liga Europa de 2021-22?",
+   "options": [
+    "Rangers",
+    "Eintracht Frankfurt",
+    "RB Leipzig",
+    "Lyon"
+   ],
+   "answer": 1,
+   "fact": "O Eintracht Frankfurt venceu o West Ham por 1-0 no London Stadium e por 2-1 em Frankfurt para ganhar a meia-final de 2022 por 3-1 no agregado. O Frankfurt acabou por vencer o troféu."
+  },
+  {
+   "theme": "Recordes e origens",
+   "level": 3,
+   "q": "Em que época terminou o West Ham em terceiro na First Division com John Lyall?",
+   "options": [
+    "1983-84",
+    "1987-88",
+    "1985-86",
+    "1990-91"
+   ],
+   "answer": 2,
+   "fact": "O West Ham terminou em terceiro na First Division em 1985-86 com 82 pontos, a sua melhor classificação na liga até então. O Liverpool venceu o título."
+  },
+  {
+   "theme": "Lendas",
+   "level": 3,
+   "q": "Qual avançado do West Ham venceu o prémio de Jovem Jogador do Ano da PFA em 1986?",
+   "options": [
+    "Tony Cottee",
+    "Frank McAvennie",
+    "Paul Ince",
+    "Steve Potts"
+   ],
+   "answer": 0,
+   "fact": "Tony Cottee venceu o prémio de Jovem Jogador do Ano da PFA em 1986, aos 20 anos. Continua a ser um dos melhores marcadores da história do West Ham."
+  },
+  {
+   "theme": "Glória nas taças e na Europa",
+   "level": 3,
+   "q": "Qual guarda-redes defendeu a baliza do West Ham na vitória sobre o Arsenal na final da FA Cup de 1980?",
+   "options": [
+    "Luděk Mikloško",
+    "Mervyn Day",
+    "Shaka Hislop",
+    "Phil Parkes"
+   ],
+   "answer": 3,
+   "fact": "Phil Parkes chegou ao West Ham vindo do QPR em 1979 por 565 mil libras, então um valor recorde para um guarda-redes. Não sofreu golos na final da FA Cup de 1980."
+  },
+  {
+   "theme": "Era moderna",
+   "level": 3,
+   "q": "Quem orientou o West Ham na última época no Boleyn Ground, em 2015-16?",
+   "options": [
+    "Sam Allardyce",
+    "Slaven Bilić",
+    "David Moyes",
+    "Alan Pardew"
+   ],
+   "answer": 1,
+   "fact": "Slaven Bilić assumiu o comando em 2015 e levou o West Ham ao sétimo lugar em 2015-16, a última época no Upton Park antes da mudança para o London Stadium."
+  },
+  {
+   "theme": "Glória nas taças e na Europa",
+   "level": 3,
+   "q": "Que clube venceu o West Ham na meia-final da Liga Conferência Europa de 2022-23?",
+   "options": [
+    "AZ Alkmaar",
+    "Fiorentina",
+    "Basel",
+    "Gent"
+   ],
+   "answer": 0,
+   "fact": "O West Ham venceu o AZ Alkmaar por 2-1 em casa e por 1-0 nos Países Baixos para ganhar a meia-final de 2023 por 3-1 no agregado."
+  },
+  {
+   "theme": "Glória nas taças e na Europa",
+   "level": 3,
+   "q": "Quem marcou o primeiro golo do West Ham, de penálti, na final da Liga Conferência Europa de 2023?",
+   "options": [
+    "Jarrod Bowen",
+    "Michail Antonio",
+    "Saïd Benrahma",
+    "Lucas Paquetá"
+   ],
+   "answer": 2,
+   "fact": "Saïd Benrahma adiantou o West Ham de penálti no início da segunda parte. Jarrod Bowen marcou o golo da vitória aos 90 minutos."
+  }
+ ]
+}

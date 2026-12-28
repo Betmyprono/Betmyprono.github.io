@@ -1,0 +1,434 @@
+{
+ "id": "fleetwood-town",
+ "questions": [
+  {
+   "theme": "Identidade do clube",
+   "level": 1,
+   "q": "Qual é o estádio do Fleetwood Town?",
+   "options": ["Highbury Stadium", "Bloomfield Road", "Vale Park", "Gresty Road"],
+   "answer": 0,
+   "fact": "O Fleetwood Town joga em Highbury Stadium, em Fleetwood, Lancashire."
+  },
+  {
+   "theme": "Identidade do clube",
+   "level": 1,
+   "q": "Qual é a principal alcunha do Fleetwood Town?",
+   "options": ["The Cod Army", "The Seasiders", "The Mariners", "The Shrimpers"],
+   "answer": 0,
+   "fact": "Os adeptos e o clube do Fleetwood Town são conhecidos como os Cod Army."
+  },
+  {
+   "theme": "Identidade do clube",
+   "level": 1,
+   "q": "Em que ano foi fundado o clube original do Fleetwood?",
+   "options": ["1889", "1908", "1928", "1997"],
+   "answer": 1,
+   "fact": "O clube original do Fleetwood foi fundado em 1908, embora o clube atual date de uma refundação em 1997."
+  },
+  {
+   "theme": "Identidade do clube",
+   "level": 1,
+   "q": "Quais são as cores do Fleetwood Town em casa?",
+   "options": ["Camisolas vermelhas com mangas brancas", "Azul e branco às riscas", "Amarelo e preto", "Verde e branco"],
+   "answer": 0,
+   "fact": "O Fleetwood joga em casa com camisolas vermelhas de mangas brancas e calções brancos."
+  },
+  {
+   "theme": "Identidade do clube",
+   "level": 1,
+   "q": "Em que condado inglês está sediado o Fleetwood Town?",
+   "options": ["Lancashire", "Yorkshire", "Cumbria", "Merseyside"],
+   "answer": 0,
+   "fact": "Fleetwood é uma cidade costeira de Lancashire, na costa do Fylde."
+  },
+  {
+   "theme": "Identidade do clube",
+   "level": 1,
+   "q": "Que cidade costeira representa o Fleetwood Town?",
+   "options": ["Fleetwood", "Blackpool", "Morecambe", "Cleethorpes"],
+   "answer": 0,
+   "fact": "O Fleetwood Town representa a cidade de Fleetwood, na ponta norte da costa do Fylde, em Lancashire."
+  },
+  {
+   "theme": "Identidade do clube",
+   "level": 1,
+   "q": "Em que ano foi refundado o atual clube Fleetwood Town?",
+   "options": ["1976", "1977", "1997", "2002"],
+   "answer": 2,
+   "fact": "O clube atual foi formado em 1997 como Fleetwood Wanderers antes de adotar o nome Fleetwood Town em 2002."
+  },
+  {
+   "theme": "Estádio e adeptos",
+   "level": 1,
+   "q": "Highbury Stadium fica ao lado de que parque em Fleetwood?",
+   "options": ["Memorial Park", "Stanley Park", "Victoria Park", "Moor Park"],
+   "answer": 0,
+   "fact": "O Highbury Stadium fica ao lado do Memorial Park, em Fleetwood."
+  },
+  {
+   "theme": "Estádio e adeptos",
+   "level": 1,
+   "q": "Qual é a capacidade aproximada do Highbury Stadium?",
+   "options": ["3,200", "5,327", "8,500", "11,000"],
+   "answer": 1,
+   "fact": "O Highbury Stadium tem uma capacidade de cerca de 5,327, com 2,672 lugares sentados."
+  },
+  {
+   "theme": "Palmarés",
+   "level": 1,
+   "q": "Que liga venceu o Fleetwood Town em 2011–12 para chegar à Football League?",
+   "options": ["Conference North", "Conference National", "League Two", "Northern Premier League"],
+   "answer": 1,
+   "fact": "O Fleetwood venceu a Conference National em 2011–12 e chegou à Football League pela primeira vez."
+  },
+  {
+   "theme": "Palmarés",
+   "level": 1,
+   "q": "Que clube o Fleetwood Town venceu na final do play-off da League Two de 2014?",
+   "options": ["Burton Albion", "York City", "Southend United", "Cambridge United"],
+   "answer": 0,
+   "fact": "O Fleetwood venceu o Burton Albion por 1–0 em Wembley na final do play-off da League Two de 2014."
+  },
+  {
+   "theme": "Palmarés",
+   "level": 1,
+   "q": "Que clube o Fleetwood Town venceu na final do play-off da Conference North de 2010?",
+   "options": ["Alfreton Town", "Droylsden", "Southport", "Barrow"],
+   "answer": 0,
+   "fact": "O Fleetwood venceu o Alfreton Town por 2–1 na final do play-off da Conference North de 2010."
+  },
+  {
+   "theme": "Era moderna",
+   "level": 1,
+   "q": "Em que ano o Fleetwood Town jogou pela primeira vez na Football League?",
+   "options": ["2010", "2011", "2012", "2014"],
+   "answer": 2,
+   "fact": "O Fleetwood disputou a sua primeira temporada na Football League em 2012–13, depois de vencer a Conference."
+  },
+  {
+   "theme": "Era moderna",
+   "level": 1,
+   "q": "Que treinador levou o Fleetwood Town ao título da Conference em 2011–12?",
+   "options": ["Micky Mellon", "Graham Alexander", "Uwe Rösler", "Joey Barton"],
+   "answer": 0,
+   "fact": "Micky Mellon levou o Fleetwood ao título da Conference National em 2011–12."
+  },
+  {
+   "theme": "Glória na Taça",
+   "level": 1,
+   "q": "O Fleetwood Town chegou aos quartos de final de que taça em 2026–27?",
+   "options": ["Carabao Cup", "FA Cup", "EFL Trophy", "FA Vase"],
+   "answer": 0,
+   "fact": "O Fleetwood chegou aos quartos de final da Carabao Cup de 2026–27, a melhor prestação de sempre do clube na competição."
+  },
+  {
+   "theme": "História do clube",
+   "level": 2,
+   "q": "O clube original do Fleetwood fechou em 1976 e foi refundado como Fleetwood Town em que ano?",
+   "options": ["1976", "1977", "1982", "1997"],
+   "answer": 1,
+   "fact": "O Fleetwood Town foi restabelecido em 1977, depois de o clube anterior ter fechado em 1976."
+  },
+  {
+   "theme": "História do clube",
+   "level": 2,
+   "q": "O Fleetwood foi vice-campeão da FA Vase de 1984–85, perdendo por 3–1 em Wembley com que clube?",
+   "options": ["Halesowen Town", "Bishop Auckland", "Matlock Town", "Alfreton Town"],
+   "answer": 0,
+   "fact": "O Fleetwood perdeu por 3–1 com o Halesowen Town na final da FA Vase de 1984–85, em Wembley."
+  },
+  {
+   "theme": "Glória na Taça",
+   "level": 2,
+   "q": "Em que ano o Fleetwood Town venceu o Arsenal nas grandes penalidades na Carabao Cup?",
+   "options": ["2024", "2025", "2026", "2023"],
+   "answer": 2,
+   "fact": "O Fleetwood venceu o Arsenal por 5–3 nas grandes penalidades, após um empate 1–1 no Highbury Stadium, a 27 de outubro de 2026."
+  },
+  {
+   "theme": "Glória na Taça",
+   "level": 2,
+   "q": "Quantos penáltis marcou o Fleetwood Town na sua vitória por grandes penalidades sobre o Arsenal em 2026?",
+   "options": ["3", "4", "5", "6"],
+   "answer": 2,
+   "fact": "O Fleetwood converteu todos os cinco penáltis, com Conor Haughey a marcar o decisivo."
+  },
+  {
+   "theme": "Glória na Taça",
+   "level": 2,
+   "q": "Que guarda-redes do Fleetwood defendeu o penálti de Bruno Guimarães na decisão por grandes penalidades contra o Arsenal em 2026?",
+   "options": ["Jay Lynch", "Jordan Pickford", "Thimothée Lo-Tutala", "David Button"],
+   "answer": 0,
+   "fact": "Jay Lynch defendeu o penálti de Bruno Guimarães e o Fleetwood venceu o Arsenal por 5–3 nas grandes penalidades em outubro de 2026."
+  },
+  {
+   "theme": "Glória na Taça",
+   "level": 2,
+   "q": "Quem marcou o golo do Fleetwood Town no empate 1–1 com o Arsenal em outubro de 2026?",
+   "options": ["Aaron Loupalo-Bi", "Mark Helm", "Ched Evans", "Ronan Coughlan"],
+   "answer": 0,
+   "fact": "Aaron Loupalo-Bi adiantou o Fleetwood aos 21 minutos, antes de Viktor Gyökeres empatar."
+  },
+  {
+   "theme": "Era moderna",
+   "level": 2,
+   "q": "Quem era o treinador principal do Fleetwood Town durante a campanha na Carabao Cup de 2026–27?",
+   "options": ["Matt Lawlor", "Pete Wild", "Charlie Adam", "Scott Brown"],
+   "answer": 0,
+   "fact": "Matt Lawlor era o treinador principal do Fleetwood, depois de ter ficado com o cargo a título definitivo em março de 2026."
+  },
+  {
+   "theme": "Era moderna",
+   "level": 2,
+   "q": "Que clube venceu o Fleetwood Town por 4–0 nos quartos de final da Carabao Cup de 2026–27?",
+   "options": ["Everton", "Liverpool", "Manchester City", "Newcastle United"],
+   "answer": 0,
+   "fact": "O Everton venceu por 4–0 no Highbury Stadium a 17 de dezembro de 2026 e terminou com a campanha do Fleetwood na taça."
+  },
+  {
+   "theme": "Era moderna",
+   "level": 2,
+   "q": "Quem foi o melhor marcador do Fleetwood Town na liga em 2025–26?",
+   "options": ["Mark Helm", "Ronan Coughlan", "Jayden Stockley", "Ched Evans"],
+   "answer": 0,
+   "fact": "Mark Helm marcou 10 golos na liga em 2025–26, o melhor marcador do Fleetwood na liga nessa temporada."
+  },
+  {
+   "theme": "Era moderna",
+   "level": 2,
+   "q": "Onde terminou o Fleetwood Town na League Two em 2025–26?",
+   "options": ["9.º", "12.º", "15.º", "18.º"],
+   "answer": 2,
+   "fact": "O Fleetwood terminou em 15.º na League Two em 2025–26, com 61 pontos."
+  },
+  {
+   "theme": "Lendas",
+   "level": 2,
+   "q": "Que futuro avançado de Inglaterra jogou no Fleetwood Town em 2011–12 antes de se juntar ao Leicester City?",
+   "options": ["Jamie Vardy", "Charlie Austin", "Rickie Lambert", "Grant Holt"],
+   "answer": 0,
+   "fact": "Jamie Vardy marcou com regularidade pelo Fleetwood em 2011–12 antes de se juntar ao Leicester City em maio de 2012."
+  },
+  {
+   "theme": "Lendas",
+   "level": 2,
+   "q": "Quem marcou o golo da vitória do Fleetwood Town na final do play-off da League Two de 2014?",
+   "options": ["Antoni Sarcevic", "Jamie Vardy", "David Ball", "Matty Blair"],
+   "answer": 0,
+   "fact": "O livre de Antoni Sarcevic deu ao Fleetwood a vitória por 1–0 sobre o Burton Albion na final do play-off de 2014."
+  },
+  {
+   "theme": "Lendas",
+   "level": 2,
+   "q": "Quem era o treinador do Fleetwood Town na vitória da final do play-off da League Two de 2014?",
+   "options": ["Graham Alexander", "Micky Mellon", "Uwe Rösler", "Joey Barton"],
+   "answer": 0,
+   "fact": "Graham Alexander era o treinador do Fleetwood quando o clube subiu à League One em 2014."
+  },
+  {
+   "theme": "História do clube",
+   "level": 2,
+   "q": "A melhor classificação do Fleetwood Town na liga, 4.º na League One em 2016–17, foi com que treinador?",
+   "options": ["Uwe Rösler", "Graham Alexander", "Joey Barton", "Simon Grayson"],
+   "answer": 0,
+   "fact": "Uwe Rösler levou o Fleetwood ao 4.º lugar na League One em 2016–17, a melhor classificação de sempre do clube na liga."
+  },
+  {
+   "theme": "História do clube",
+   "level": 2,
+   "q": "Em que divisão terminou o Fleetwood Town em 4.º em 2016–17?",
+   "options": ["League One", "Championship", "League Two", "Conference"],
+   "answer": 0,
+   "fact": "O Fleetwood terminou em 4.º na League One em 2016–17, antes de perder com o Bradford City nas meias-finais do play-off."
+  },
+  {
+   "theme": "História do clube",
+   "level": 2,
+   "q": "Em que ano o Fleetwood Town desceu da League One para a League Two?",
+   "options": ["2022", "2023", "2024", "2025"],
+   "answer": 2,
+   "fact": "O Fleetwood desceu à League Two no final da temporada 2023–24."
+  },
+  {
+   "theme": "Estádio e adeptos",
+   "level": 2,
+   "q": "A Parkside Stand do Highbury Stadium foi concluída em que ano?",
+   "options": ["2007", "2011", "2014", "2018"],
+   "answer": 1,
+   "fact": "A Parkside Stand foi concluída na primavera de 2011 e aberta na totalidade em abril desse ano."
+  },
+  {
+   "theme": "História do clube",
+   "level": 2,
+   "q": "O centro de treinos Poolfoot Farm do Fleetwood foi inaugurado em 2016 por que lenda do Manchester United?",
+   "options": ["Sir Alex Ferguson", "Sir Bobby Charlton", "Gary Neville", "Ryan Giggs"],
+   "answer": 0,
+   "fact": "Sir Alex Ferguson inaugurou oficialmente o centro de treinos Poolfoot Farm, de £8 milhões, em abril de 2016."
+  },
+  {
+   "theme": "História do clube",
+   "level": 2,
+   "q": "Que treinador foi despedido pelo Fleetwood Town em janeiro de 2026 antes de Matt Lawlor assumir?",
+   "options": ["Pete Wild", "Charlie Adam", "Scott Brown", "Lee Johnson"],
+   "answer": 0,
+   "fact": "Pete Wild foi despedido a 25 de janeiro de 2026 e Matt Lawlor assumiu como treinador principal interino."
+  },
+  {
+   "theme": "História do clube",
+   "level": 2,
+   "q": "Que treinador estava no comando quando o Fleetwood Town desceu da League One em 2024?",
+   "options": ["Charlie Adam", "Scott Brown", "Lee Johnson", "Pete Wild"],
+   "answer": 0,
+   "fact": "Charlie Adam era o treinador principal do Fleetwood quando o clube desceu da League One em 2024."
+  },
+  {
+   "theme": "Glória na Taça",
+   "level": 3,
+   "q": "A melhor campanha do Fleetwood Town na FA Cup foi em 2022–23, quando chegou a que eliminatória?",
+   "options": ["Terceira eliminatória", "Quarta eliminatória", "Quinta eliminatória", "Quartos de final"],
+   "answer": 2,
+   "fact": "O Fleetwood chegou à quinta eliminatória da FA Cup em 2022–23, a melhor prestação de sempre do clube na competição."
+  },
+  {
+   "theme": "Identidade do clube",
+   "level": 3,
+   "q": "Qual é a alcunha tradicional do Fleetwood Town além dos Cod Army?",
+   "options": ["The Fishermen", "The Seasiders", "The Tangerines", "The Shrimps"],
+   "answer": 0,
+   "fact": "A alcunha tradicional do Fleetwood é os Fishermen, uma referência à história piscatória da cidade."
+  },
+  {
+   "theme": "História do clube",
+   "level": 3,
+   "q": "Que estádio o Fleetwood deixou em 1939 para se mudar para Highbury Stadium?",
+   "options": ["North Euston Ground", "Bloomfield Road", "Deacon Road", "Park Avenue"],
+   "answer": 0,
+   "fact": "O Fleetwood jogou no North Euston Ground até se mudar para Highbury Stadium em 1939."
+  },
+  {
+   "theme": "Recordes e origens",
+   "level": 3,
+   "q": "A maior vitória do Fleetwood Town, 13–0, foi contra que clube?",
+   "options": ["Oldham Town", "Oldham Athletic", "Matlock Town", "Halesowen Town"],
+   "answer": 0,
+   "fact": "A maior vitória do Fleetwood é 13–0 contra o Oldham Town."
+  },
+  {
+   "theme": "Recordes e origens",
+   "level": 3,
+   "q": "Em que ano o Fleetwood Town se mudou para Highbury Stadium?",
+   "options": ["1908", "1928", "1939", "1950"],
+   "answer": 2,
+   "fact": "O Fleetwood mudou-se para Highbury Stadium, ao lado do Memorial Park, em 1939."
+  },
+  {
+   "theme": "História do clube",
+   "level": 3,
+   "q": "O Fleetwood foi um dos fundadores de que liga em 1968?",
+   "options": ["Northern Premier League", "North West Counties League", "Conference North", "Lancashire Combination"],
+   "answer": 0,
+   "fact": "O Fleetwood foi um dos fundadores da Northern Premier League em 1968."
+  },
+  {
+   "theme": "História do clube",
+   "level": 3,
+   "q": "Em que temporada o clube original do Fleetwood venceu a Lancashire Combination?",
+   "options": ["1908–09", "1923–24", "1933–34", "1946–47"],
+   "answer": 1,
+   "fact": "O clube original do Fleetwood venceu a Lancashire Combination em 1923–24."
+  },
+  {
+   "theme": "História do clube",
+   "level": 3,
+   "q": "Que título venceu o Fleetwood Wanderers em 1998–99?",
+   "options": [
+    "North West Counties League First Division",
+    "Northern Premier League",
+    "Conference North",
+    "Lancashire League"
+   ],
+   "answer": 0,
+   "fact": "O Fleetwood Wanderers venceu o título da North West Counties League First Division em 1998–99."
+  },
+  {
+   "theme": "Era moderna",
+   "level": 3,
+   "q": "Qual foi o resultado quando o Fleetwood Town venceu o Burton Albion na final do play-off da League Two de 2014?",
+   "options": ["1–0", "2–0", "2–1", "3–2"],
+   "answer": 0,
+   "fact": "O Fleetwood venceu o Burton Albion por 1–0 em Wembley na final do play-off da League Two de 2014."
+  },
+  {
+   "theme": "Era moderna",
+   "level": 3,
+   "q": "Em que estádio se disputou a final do play-off da League Two de 2014?",
+   "options": ["Wembley Stadium", "Old Trafford", "Millennium Stadium", "Villa Park"],
+   "answer": 0,
+   "fact": "O Fleetwood venceu o Burton Albion por 1–0 no Wembley Stadium na final do play-off de 2014."
+  },
+  {
+   "theme": "Glória na Taça",
+   "level": 3,
+   "q": "Em que data o Fleetwood Town venceu o Arsenal nas grandes penalidades na Carabao Cup?",
+   "options": ["27 de outubro de 2026", "17 de dezembro de 2026", "27 de outubro de 2025", "5 de novembro de 2026"],
+   "answer": 0,
+   "fact": "O Fleetwood venceu o Arsenal por 5–3 nas grandes penalidades, após um empate 1–1 no Highbury Stadium, a 27 de outubro de 2026."
+  },
+  {
+   "theme": "Glória na Taça",
+   "level": 3,
+   "q": "Quem marcou o primeiro golo do Everton na vitória por 4–0 em casa do Fleetwood Town em dezembro de 2026?",
+   "options": ["James Tarkowski", "Thierno Barry", "Tyrique George", "Jordan Pickford"],
+   "answer": 0,
+   "fact": "James Tarkowski adiantou o Everton aos 26 minutos da vitória por 4–0 na Carabao Cup em Highbury."
+  },
+  {
+   "theme": "Glória na Taça",
+   "level": 3,
+   "q": "Quantos golos marcou Thierno Barry pelo Everton em Highbury Stadium em dezembro de 2026?",
+   "options": ["1", "2", "3", "4"],
+   "answer": 1,
+   "fact": "Thierno Barry marcou dois golos em seis minutos no início da segunda parte da vitória por 4–0 do Everton em Fleetwood."
+  },
+  {
+   "theme": "Identidade do clube",
+   "level": 3,
+   "q": "Quem era o presidente do Fleetwood Town em 2026?",
+   "options": ["Jamie Pilley", "Andy Pilley", "Steve Curwood", "Brad Galinson"],
+   "answer": 0,
+   "fact": "Jamie Pilley assumiu o cargo de dono e presidente do Fleetwood em maio de 2024, depois do pai Andy."
+  },
+  {
+   "theme": "História do clube",
+   "level": 3,
+   "q": "Andy Pilley, antigo presidente do Fleetwood, foi condenado a prisão em 2023 por quantos anos?",
+   "options": ["5", "8", "13", "20"],
+   "answer": 2,
+   "fact": "Andy Pilley foi condenado a 13 anos de prisão em julho de 2023 por crimes de fraude relacionados com contratos de energia empresariais."
+  },
+  {
+   "theme": "Estádio e adeptos",
+   "level": 3,
+   "q": "Que clube é o principal rival local do Fleetwood Town na costa do Fylde?",
+   "options": ["Blackpool", "Preston North End", "Morecambe", "Wigan Athletic"],
+   "answer": 0,
+   "fact": "O Fleetwood tem uma rivalidade crescente com os vizinhos da costa do Fylde, o Blackpool, conhecida como o dérbi da costa do Fylde."
+  },
+  {
+   "theme": "Glória na Taça",
+   "level": 3,
+   "q": "Em que eliminatória terminou a campanha do Fleetwood Town na Carabao Cup de 2026–27?",
+   "options": ["Terceira eliminatória", "Quarta eliminatória", "Quartos de final", "Meias-finais"],
+   "answer": 2,
+   "fact": "A campanha do Fleetwood na Carabao Cup de 2026–27 terminou nos quartos de final, com uma derrota em casa por 0–4 frente ao Everton."
+  },
+  {
+   "theme": "Glória na Taça",
+   "level": 3,
+   "q": "A vitória do Fleetwood Town sobre o Arsenal nas grandes penalidades em outubro de 2026 foi em que eliminatória da Carabao Cup?",
+   "options": ["Primeira eliminatória", "Segunda eliminatória", "Oitavos de final", "Quartos de final"],
+   "answer": 2,
+   "fact": "O Fleetwood venceu o Arsenal nos oitavos de final da Carabao Cup de 2026–27 e chegou aos quartos de final pela primeira vez."
+  }
+ ]
+}

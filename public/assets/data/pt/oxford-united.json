@@ -1,0 +1,429 @@
+{
+  "id": "oxford-united",
+  "questions": [
+    {
+      "theme": "Identidade do clube",
+      "level": 1,
+      "q": "Qual é a alcunha do Oxford United?",
+      "options": ["The U's", "The Dons", "The Stags", "The Magpies"],
+      "answer": 0,
+      "fact": "O Oxford United é conhecido como os U's, abreviatura de United, e também como os Yellows pelas suas cores."
+    },
+    {
+      "theme": "Identidade do clube",
+      "level": 1,
+      "q": "Qual é o estádio do Oxford United?",
+      "options": ["Manor Ground", "Kassam Stadium", "Meadow Lane", "Field Mill"],
+      "answer": 1,
+      "fact": "O Oxford United joga no Kassam Stadium desde 2001, depois de ter deixado o Manor Ground."
+    },
+    {
+      "theme": "Recordes e origens",
+      "level": 1,
+      "q": "Em que ano foi fundado o Oxford United?",
+      "options": ["1960", "1962", "1893", "1889"],
+      "answer": 2,
+      "fact": "O Oxford United foi fundado a 27 de outubro de 1893 como Headington FC, numa reunião no Britannia Inn, em Headington."
+    },
+    {
+      "theme": "Recordes e origens",
+      "level": 1,
+      "q": "Com que nome foi fundado o Oxford United em 1893?",
+      "options": ["Oxford City", "Cowley United", "Osney Town", "Headington"],
+      "answer": 3,
+      "fact": "O clube nasceu como Headington FC, formado por jogadores de críquete locais, e só adotou o nome Oxford United em 1960."
+    },
+    {
+      "theme": "História do clube",
+      "level": 1,
+      "q": "Em que ano passou o Headington a chamar-se Oxford United?",
+      "options": ["1960", "1893", "1962", "1986"],
+      "answer": 0,
+      "fact": "O clube passou a chamar-se Oxford United em 1960 para ganhar mais visibilidade, dois anos antes de entrar na Football League."
+    },
+    {
+      "theme": "Identidade do clube",
+      "level": 1,
+      "q": "Quais são as cores tradicionais do Oxford United?",
+      "options": ["Encarnado e branco", "Amarelo e azul", "Riscas pretas e brancas", "Grená e azul"],
+      "answer": 1,
+      "fact": "O Oxford United joga com camisolas amarelas e detalhes azuis, e é por isso que lhe chamam os Yellows."
+    },
+    {
+      "theme": "Identidade do clube",
+      "level": 1,
+      "q": "Que rio atravessa Oxford?",
+      "options": ["O Trent", "O Severn", "O Tamisa", "O Mersey"],
+      "answer": 2,
+      "fact": "Oxford fica nas margens do Tamisa, conhecido localmente como Isis, que passa junto às faculdades da universidade."
+    },
+    {
+      "theme": "Era moderna",
+      "level": 1,
+      "q": "Em que divisão joga o Oxford United na época 2026-27?",
+      "options": ["Championship", "League Two", "National League", "League One"],
+      "answer": 3,
+      "fact": "O Oxford United desceu da Championship no final de 2025-26, depois de duas épocas na segunda divisão."
+    },
+    {
+      "theme": "Rivalidades",
+      "level": 1,
+      "q": "Quem são os principais rivais do Oxford United?",
+      "options": ["Swindon Town", "Reading", "Northampton Town", "Luton Town"],
+      "answer": 0,
+      "fact": "A maior rivalidade do Oxford United é com o Swindon Town, com o Reading também visto como um rival local."
+    },
+    {
+      "theme": "Glória nas taças",
+      "level": 1,
+      "q": "Que clube venceu o Oxford United por 3-0 na final da Taça da Liga de 1986?",
+      "options": ["Everton", "Queens Park Rangers", "Liverpool", "Tottenham Hotspur"],
+      "answer": 1,
+      "fact": "O Oxford United venceu o Queens Park Rangers por 3-0 em Wembley a 20 de abril de 1986 e ganhou a Taça da Liga, então chamada Milk Cup."
+    },
+    {
+      "theme": "Palmarés",
+      "level": 1,
+      "q": "Em que ano ganhou o Oxford United a Taça da Liga?",
+      "options": ["1984", "1988", "1986", "1994"],
+      "answer": 2,
+      "fact": "O Oxford United venceu a Taça da Liga em 1985-86, o seu único grande troféu até hoje."
+    },
+    {
+      "theme": "Lendas",
+      "level": 1,
+      "q": "Quem é o melhor marcador de sempre do Oxford United?",
+      "options": ["Ron Atkinson", "John Aldridge", "James Constable", "Graham Atkinson"],
+      "answer": 3,
+      "fact": "Graham Atkinson marcou 107 golos pelo Oxford United entre 1959 e 1974, um recorde do clube."
+    },
+    {
+      "theme": "Lendas",
+      "level": 1,
+      "q": "Quem tem o recorde de jogos pelo Oxford United?",
+      "options": ["Ron Atkinson", "Graham Atkinson", "John Shuker", "Joey Beauchamp"],
+      "answer": 0,
+      "fact": "Ron Atkinson fez 560 jogos pelo Oxford United entre 1959 e 1971 antes de se tornar um treinador famoso."
+    },
+    {
+      "theme": "Lendas",
+      "level": 1,
+      "q": "Que treinador levou o Oxford United à vitória na Taça da Liga de 1986?",
+      "options": ["Jim Smith", "Maurice Evans", "Denis Smith", "Mark Lawrenson"],
+      "answer": 1,
+      "fact": "Maurice Evans, que tinha sido adjunto de Jim Smith, orientou o Oxford United na final da Taça da Liga de 1986 frente ao Queens Park Rangers."
+    },
+    {
+      "theme": "Era moderna",
+      "level": 1,
+      "q": "Quem foi nomeado treinador principal do Oxford United em junho de 2026?",
+      "options": ["Des Buckingham", "Gary Rowett", "Aaron Ramsey", "Liam Manning"],
+      "answer": 2,
+      "fact": "Aaron Ramsey, antigo médio do Arsenal, da Juventus e do País de Gales, foi nomeado treinador principal do Oxford United em junho de 2026."
+    },
+    {
+      "theme": "Estádio e adeptos",
+      "level": 2,
+      "q": "Qual é a lotação do Kassam Stadium?",
+      "options": ["Cerca de 10 000", "Cerca de 19 800", "Cerca de 30 500", "Cerca de 12 500"],
+      "answer": 3,
+      "fact": "O Kassam Stadium é um recinto só com lugares sentados e tem uma lotação de 12 500."
+    },
+    {
+      "theme": "Estádio e adeptos",
+      "level": 2,
+      "q": "Em que ano se mudou o Oxford United para o Kassam Stadium?",
+      "options": ["2001", "1997", "2005", "1993"],
+      "answer": 0,
+      "fact": "O Oxford United mudou-se para o Kassam Stadium em 2001, depois de 76 anos no Manor Ground."
+    },
+    {
+      "theme": "Estádio e adeptos",
+      "level": 2,
+      "q": "Qual era o estádio do Oxford United antes do Kassam Stadium?",
+      "options": ["Cowley Park", "Manor Ground", "Headington Road", "Iffley Road"],
+      "answer": 1,
+      "fact": "O Oxford United jogou no Manor Ground, em London Road, de 1925 a 2001."
+    },
+    {
+      "theme": "Estádio e adeptos",
+      "level": 2,
+      "q": "O que tem o Kassam Stadium de invulgar em comparação com a maioria dos estádios ingleses?",
+      "options": ["Tem relva sintética", "Não tem holofotes", "Tem apenas três bancadas", "É partilhado com o Oxford City"],
+      "answer": 2,
+      "fact": "O Kassam Stadium tem apenas três bancadas: a quarta nunca foi construída, e o estádio ficou aberto numa das extremidades."
+    },
+    {
+      "theme": "História do clube",
+      "level": 2,
+      "q": "Em que ano entrou o Oxford United na Football League?",
+      "options": ["1893", "1960", "1968", "1962"],
+      "answer": 3,
+      "fact": "O Oxford United foi eleito para a Fourth Division em 1962, ocupando o lugar deixado pelo Accrington Stanley."
+    },
+    {
+      "theme": "Lendas",
+      "level": 2,
+      "q": "Que treinador levou o Oxford United a promoções consecutivas como campeão em 1984 e 1985?",
+      "options": ["Jim Smith", "Maurice Evans", "Arthur Turner", "Denis Smith"],
+      "answer": 0,
+      "fact": "Jim Smith treinou o Oxford United de 1981 a 1985 e venceu a Third Division em 1984 e a Second Division em 1985."
+    },
+    {
+      "theme": "Palmarés",
+      "level": 2,
+      "q": "Que título ganhou o Oxford United em 1984-85 para chegar à First Division?",
+      "options": ["Third Division", "Second Division", "Fourth Division", "Southern League"],
+      "answer": 1,
+      "fact": "O Oxford United ganhou a Second Division em 1984-85, um ano depois de vencer a Third Division, e chegou à primeira divisão pela primeira vez."
+    },
+    {
+      "theme": "História do clube",
+      "level": 2,
+      "q": "Em que época jogou o Oxford United na First Division pela primeira vez?",
+      "options": ["1983-84", "1984-85", "1985-86", "1987-88"],
+      "answer": 2,
+      "fact": "O Oxford United jogou na First Division de 1985-86 a 1987-88, depois de subir da Third Division em duas épocas."
+    },
+    {
+      "theme": "Glória nas taças",
+      "level": 2,
+      "q": "Quem marcou o primeiro golo do Oxford United na final da Taça da Liga de 1986?",
+      "options": ["Ray Houghton", "Jeremy Charles", "John Aldridge", "Trevor Hebberd"],
+      "answer": 3,
+      "fact": "Trevor Hebberd abriu o marcador na final da Taça da Liga de 1986, Ray Houghton fez o 2-0 e Jeremy Charles marcou o terceiro."
+    },
+    {
+      "theme": "História do clube",
+      "level": 2,
+      "q": "Que empresário comprou o Oxford United em 1982 e morreu em 1991?",
+      "options": ["Robert Maxwell", "Robin Herd", "Firoz Kassam", "Nick Merry"],
+      "answer": 0,
+      "fact": "Robert Maxwell salvou o Oxford United em 1982 e financiou a subida à First Division. Após a sua morte em 1991, o clube enfrentou problemas financeiros."
+    },
+    {
+      "theme": "História do clube",
+      "level": 2,
+      "q": "Em que ano desceu o Oxford United da Football League para a Conference?",
+      "options": ["2001", "2006", "2010", "1994"],
+      "answer": 1,
+      "fact": "O Oxford United caiu para a Conference National em 2006, após 44 anos na Football League, e foi o primeiro vencedor de um grande troféu a descer da liga."
+    },
+    {
+      "theme": "Glória nas taças",
+      "level": 2,
+      "q": "Que clube venceu o Oxford United por 3-1 na final do play-off da Conference de 2010?",
+      "options": ["Luton Town", "Rushden & Diamonds", "York City", "Wimbledon"],
+      "answer": 2,
+      "fact": "O Oxford United venceu o York City por 3-1 em Wembley na final do play-off da Conference de 2010, diante de uma assistência recorde de 42 669 pessoas, e regressou à Football League."
+    },
+    {
+      "theme": "Era moderna",
+      "level": 2,
+      "q": "Que treinador levou o Oxford United a subir da League Two em 2015-16?",
+      "options": ["Chris Wilder", "Pep Clotet", "Karl Robinson", "Michael Appleton"],
+      "answer": 3,
+      "fact": "Michael Appleton subiu o Oxford United à League One em 2015-16, após terminar em segundo na League Two."
+    },
+    {
+      "theme": "Glória nas taças",
+      "level": 2,
+      "q": "Que clube venceu o Oxford United por 3-2 na final do Football League Trophy de 2016?",
+      "options": ["Barnsley", "Coventry City", "Bristol City", "Southend United"],
+      "answer": 0,
+      "fact": "O Oxford United perdeu por 3-2 com o Barnsley em Wembley na final do Football League Trophy de 2016."
+    },
+    {
+      "theme": "Glória nas taças",
+      "level": 2,
+      "q": "Que clube venceu o Oxford United por 2-1 na final do EFL Trophy de 2017?",
+      "options": ["Barnsley", "Coventry City", "Luton Town", "Exeter City"],
+      "answer": 1,
+      "fact": "O Oxford United perdeu por 2-1 com o Coventry City em Wembley na final do EFL Trophy de 2017, um ano depois de perder a final de 2016."
+    },
+    {
+      "theme": "Era moderna",
+      "level": 2,
+      "q": "Que clube venceu o Oxford United por 2-0 na final do play-off da League One de 2024?",
+      "options": ["Peterborough United", "Barnsley", "Bolton Wanderers", "Lincoln City"],
+      "answer": 2,
+      "fact": "O Oxford United venceu o Bolton Wanderers por 2-0 em Wembley a 18 de maio de 2024 e subiu à Championship."
+    },
+    {
+      "theme": "Era moderna",
+      "level": 2,
+      "q": "Quem marcou os dois golos na vitória do Oxford United na final do play-off de 2024?",
+      "options": ["Rúben Rodrigues", "Cameron Brannagan", "Mark Harris", "Josh Murphy"],
+      "answer": 3,
+      "fact": "Josh Murphy marcou duas vezes na primeira parte e o Oxford United venceu o Bolton Wanderers por 2-0 em Wembley, em maio de 2024."
+    },
+    {
+      "theme": "Era moderna",
+      "level": 2,
+      "q": "A promoção do Oxford United em 2024 pôs fim a quantos anos fora da segunda divisão?",
+      "options": ["25", "15", "35", "45"],
+      "answer": 0,
+      "fact": "O Oxford United regressou à segunda divisão em 2024 pela primeira vez desde 1999, ao fim de 25 anos de ausência."
+    },
+    {
+      "theme": "Era moderna",
+      "level": 2,
+      "q": "O que aconteceu ao Oxford United no final da época 2025-26?",
+      "options": ["Subiu à Premier League", "Desceu da Championship", "Desceu à League Two", "Ganhou o EFL Trophy"],
+      "answer": 1,
+      "fact": "O Oxford United desceu de novo à League One no final de 2025-26, depois de duas épocas na Championship."
+    },
+    {
+      "theme": "Estádio e adeptos",
+      "level": 2,
+      "q": "O que recebeu o Oxford United como aprovação final em fevereiro de 2026?",
+      "options": ["Apenas um novo centro de treinos", "Uma nova bancada principal no Kassam", "Um novo estádio com 16 000 lugares", "Uma partilha de estádio com o Oxford City"],
+      "answer": 2,
+      "fact": "Em fevereiro de 2026, o Oxford United recebeu aprovação final para um novo estádio totalmente elétrico com 16 000 lugares, no terreno Triangle, perto de Oxford Parkway."
+    },
+    {
+      "theme": "Glória nas taças",
+      "level": 3,
+      "q": "Porque é que o Oxford United não jogou na Taça UEFA em 1986-87 depois de ganhar a Taça da Liga?",
+      "options": ["O Oxford recusou participar", "A competição foi cancelada", "Ficou sorteado com o Liverpool", "Os clubes ingleses estavam proibidos de jogar na Europa após o Heysel"],
+      "answer": 3,
+      "fact": "Como vencedor da Taça da Liga, o Oxford United teria qualificado-se para a Taça UEFA de 1986-87, mas os clubes ingleses estavam proibidos de competir na Europa após a tragédia do Heysel."
+    },
+    {
+      "theme": "Era moderna",
+      "level": 3,
+      "q": "Que empresários indonésios compraram o Oxford United em 2022?",
+      "options": ["Erick Thohir e Anindya Bakrie", "Firoz Kassam e Nick Merry", "Darryl Eales e Mark Ashton", "Sumrith Thanakarnjanasuth e Kelvin Thomas"],
+      "answer": 0,
+      "fact": "Erick Thohir e Anindya Bakrie tornaram-se proprietários do Oxford United em setembro de 2022."
+    },
+    {
+      "theme": "Estádio e adeptos",
+      "level": 3,
+      "q": "Contra que clube bateu o Oxford United o recorde de assistência do Kassam Stadium, 12 243, em 2006?",
+      "options": ["Swindon Town", "Leyton Orient", "Reading", "Preston North End"],
+      "answer": 1,
+      "fact": "O recorde do Kassam Stadium, com 12 243 espetadores, foi fixado no último dia da época 2005-06 frente ao Leyton Orient, o último jogo do clube na Football League antes da despromoção."
+    },
+    {
+      "theme": "Recordes e origens",
+      "level": 3,
+      "q": "Qual foi a maior vitória do Oxford United, 9-1 na Taça de Inglaterra em 1995?",
+      "options": ["Contra o Swindon Town", "Contra o Barrow", "Contra o Dorchester Town", "Contra o Leyton Orient"],
+      "answer": 2,
+      "fact": "O Oxford United venceu o Dorchester Town por 9-1 na primeira ronda da Taça de Inglaterra a 11 de novembro de 1995, a sua maior vitória de sempre."
+    },
+    {
+      "theme": "Recordes e origens",
+      "level": 3,
+      "q": "Contra que clube alcançou o Oxford United a maior vitória na liga, 7-0?",
+      "options": ["Dorchester Town", "Swindon Town", "Leyton Orient", "Barrow"],
+      "answer": 3,
+      "fact": "A maior vitória do Oxford United na liga foi por 7-0 contra o Barrow, na Fourth Division."
+    },
+    {
+      "theme": "Recordes e origens",
+      "level": 3,
+      "q": "Que dois clubes venceram o Oxford United por 7-0 fora, a maior derrota de sempre?",
+      "options": ["Sunderland e Wigan Athletic", "Swindon Town e Reading", "Liverpool e Everton", "Sunderland e Swindon Town"],
+      "answer": 0,
+      "fact": "A maior derrota do Oxford United foi por 7-0 fora, no Sunderland em 1998 e no Wigan Athletic em 2017."
+    },
+    {
+      "theme": "Recordes e origens",
+      "level": 3,
+      "q": "Quem marcou um recorde de 30 golos na liga pelo Oxford United em 1984-85?",
+      "options": ["Graham Atkinson", "John Aldridge", "Bud Houghton", "James Constable"],
+      "answer": 1,
+      "fact": "John Aldridge marcou 30 golos na liga em 1984-85, um recorde do clube, antes de se juntar ao Liverpool em 1987."
+    },
+    {
+      "theme": "Lendas",
+      "level": 3,
+      "q": "Que dois jogadores do Oxford United se juntaram ao Liverpool em 1987?",
+      "options": ["Trevor Hebberd e Jeremy Charles", "Graham Atkinson e Ron Atkinson", "John Aldridge e Ray Houghton", "Joey Beauchamp e James Constable"],
+      "answer": 2,
+      "fact": "O Liverpool contratou John Aldridge e depois Ray Houghton ao Oxford United em 1987, depois de ambos terem brilhado na conquista da Taça da Liga de 1986."
+    },
+    {
+      "theme": "Recordes e origens",
+      "level": 3,
+      "q": "A que clube vendeu o Oxford United Kemar Roofe por um valor recorde em 2016?",
+      "options": ["Reading", "Swindon Town", "Sheffield Wednesday", "Leeds United"],
+      "answer": 3,
+      "fact": "O Oxford United vendeu Kemar Roofe ao Leeds United em julho de 2016 por cerca de 3 milhões de libras, um recorde do clube."
+    },
+    {
+      "theme": "Lendas",
+      "level": 3,
+      "q": "Que extremo local fez 375 jogos e marcou 77 golos pelo Oxford United?",
+      "options": ["Joey Beauchamp", "Ray Houghton", "Jeremy Charles", "Josh Murphy"],
+      "answer": 0,
+      "fact": "Joey Beauchamp, nascido em Oxford, jogou 375 partidas pelo clube da sua cidade e marcou 77 golos, tornando-se um ídolo dos adeptos."
+    },
+    {
+      "theme": "Recordes e origens",
+      "level": 3,
+      "q": "Em 1964, o Oxford United tornou-se no primeiro clube da Fourth Division a chegar à sexta ronda da Taça de Inglaterra. O que lhe aconteceu então?",
+      "options": ["Chegou à final", "Venceu o Chesterfield e outros clubes antes de perder com o Preston North End", "Venceu o Arsenal nos quartos de final", "Ganhou a Taça de Inglaterra"],
+      "answer": 1,
+      "fact": "Em 1963-64, o Oxford United tornou-se no primeiro clube da Fourth Division a alcançar a sexta ronda da Taça de Inglaterra, perdendo com o Preston North End diante de uma assistência recorde de 22 750 pessoas no Manor Ground."
+    },
+    {
+      "theme": "Estádio e adeptos",
+      "level": 3,
+      "q": "Contra que clube empatou o Oxford United o recorde de assistência do Manor Ground, 22 750, em 1964?",
+      "options": ["Swindon Town", "Arsenal", "Preston North End", "Leicester City"],
+      "answer": 2,
+      "fact": "O recorde do Manor Ground, com 22 750 pessoas, foi fixado a 29 de fevereiro de 1964 num jogo da sexta ronda da Taça de Inglaterra contra o Preston North End."
+    },
+    {
+      "theme": "Lendas",
+      "level": 3,
+      "q": "Que treinador esteve mais de uma década no Oxford United a partir de 1958 e o levou à Football League?",
+      "options": ["Jim Smith", "Maurice Evans", "Denis Smith", "Arthur Turner"],
+      "answer": 3,
+      "fact": "Arthur Turner treinou o Oxford United de 1958 a 1969, venceu títulos consecutivos na Southern League e conseguiu a eleição para a Football League em 1962."
+    },
+    {
+      "theme": "Palmarés",
+      "level": 3,
+      "q": "Em que época ganhou o Oxford United o título da Third Division?",
+      "options": ["1967-68", "1964-65", "1983-84", "1984-85"],
+      "answer": 0,
+      "fact": "O Oxford United venceu o campeonato da Third Division em 1967-68, três anos depois de subir da Fourth Division."
+    },
+    {
+      "theme": "Era moderna",
+      "level": 3,
+      "q": "Que clube venceu o Oxford United por 2-1 na final do play-off da League One de 2020?",
+      "options": ["Portsmouth", "Wycombe Wanderers", "Fleetwood Town", "Rotherham United"],
+      "answer": 1,
+      "fact": "O Oxford United perdeu a final do play-off da League One de 2020 por 2-1 com o Wycombe Wanderers, em Wembley."
+    },
+    {
+      "theme": "Recordes e origens",
+      "level": 3,
+      "q": "Quantos jogos durou a maior série sem derrotas do Oxford United na liga, em 1984?",
+      "options": ["12 jogos", "15 jogos", "20 jogos", "25 jogos"],
+      "answer": 2,
+      "fact": "O Oxford United ficou 20 jogos consecutivos sem perder na liga em 1984 a caminho do título da Second Division."
+    },
+    {
+      "theme": "Recordes e origens",
+      "level": 3,
+      "q": "Quem marcou um recorde de 43 golos pelo Oxford United na época 1961-62?",
+      "options": ["Graham Atkinson", "John Aldridge", "Ron Atkinson", "Bud Houghton"],
+      "answer": 3,
+      "fact": "Bud Houghton marcou 43 golos em 1961-62, recorde ainda hoje de uma só época no Oxford United."
+    },
+    {
+      "theme": "Lendas",
+      "level": 3,
+      "q": "Quantas internacionalizações ganhou Aaron Ramsey pelo País de Gales antes de ser treinador do Oxford United?",
+      "options": ["86", "56", "76", "96"],
+      "answer": 0,
+      "fact": "Aaron Ramsey somou 86 internacionalizações pelo País de Gales e jogou no Arsenal, na Juventus e no Cardiff City antes de assumir o Oxford United em junho de 2026."
+    }
+  ]
+}

@@ -1,0 +1,429 @@
+{
+  "id": "reading",
+  "questions": [
+    {
+      "theme": "Identidade do clube",
+      "level": 1,
+      "q": "Qual é o estádio do Reading?",
+      "options": ["Select Car Leasing Stadium", "Elm Park", "Deepdale", "Home Park"],
+      "answer": 0,
+      "fact": "O Reading mudou-se para o Madejski Stadium em 1998. O recinto passou a chamar-se Select Car Leasing Stadium em 2021."
+    },
+    {
+      "theme": "Identidade do clube",
+      "level": 1,
+      "q": "Qual é a alcunha do Reading?",
+      "options": ["The Pilgrims", "The Royals", "The Biscuitmen", "The Posh"],
+      "answer": 1,
+      "fact": "O Reading tem a alcunha The Royals, por causa do Royal County of Berkshire. Outrora era conhecido como The Biscuitmen, por causa da fábrica de bolachas da cidade."
+    },
+    {
+      "theme": "Identidade do clube",
+      "level": 1,
+      "q": "Quais são as cores tradicionais do Reading em casa?",
+      "options": ["Grená e azul", "Verde e branco", "Azul e branco às riscas", "Riscas encarnadas e brancas"],
+      "answer": 2,
+      "fact": "O Reading usa há muito tempo camisolas azuis e brancas às riscas, as cores do emblema do clube."
+    },
+    {
+      "theme": "Recordes e origens",
+      "level": 1,
+      "q": "Em que ano foi fundado o Reading?",
+      "options": ["1886", "1895", "1920", "1871"],
+      "answer": 3,
+      "fact": "O Reading Football Club foi fundado no dia de Natal de 1871, nas Bridge Street Rooms, na cidade."
+    },
+    {
+      "theme": "Identidade do clube",
+      "level": 1,
+      "q": "Em que condado fica Reading?",
+      "options": ["Berkshire", "Hampshire", "Surrey", "Oxfordshire"],
+      "answer": 0,
+      "fact": "Reading é a maior cidade do Berkshire, o Royal County of Berkshire."
+    },
+    {
+      "theme": "Identidade do clube",
+      "level": 1,
+      "q": "Que empresa de bolachas deu ao Reading a antiga alcunha The Biscuitmen?",
+      "options": ["Fox's", "Huntley & Palmers", "McVitie's", "Crawford's"],
+      "answer": 1,
+      "fact": "A Huntley & Palmers tinha uma enorme fábrica de bolachas em Reading, e daí veio a antiga alcunha do clube, The Biscuitmen."
+    },
+    {
+      "theme": "Estádio e adeptos",
+      "level": 1,
+      "q": "Como se chamava o estádio do Reading durante 102 anos, entre 1896 e 1998?",
+      "options": ["Caversham", "Bearwood Park", "Elm Park", "Coley Park"],
+      "answer": 2,
+      "fact": "O Reading jogou em Elm Park de 1896 a 1998, ano em que o clube se mudou para o Madejski Stadium."
+    },
+    {
+      "theme": "História do clube",
+      "level": 1,
+      "q": "Em que ano se mudou o Reading para o estádio atual?",
+      "options": ["1996", "2001", "2004", "1998"],
+      "answer": 3,
+      "fact": "O Madejski Stadium abriu a 22 de agosto de 1998 com uma vitória por 3-0 sobre o Luton Town."
+    },
+    {
+      "theme": "História do clube",
+      "level": 1,
+      "q": "Qual é a melhor classificação do Reading na liga, alcançada em 2006-07?",
+      "options": ["8.º na Premier League", "6.º na Premier League", "10.º na Premier League", "4.º na Premier League"],
+      "answer": 0,
+      "fact": "O Reading terminou em oitavo com 55 pontos em 2006-07, na sua primeira época na Premier League."
+    },
+    {
+      "theme": "Palmarés",
+      "level": 1,
+      "q": "Que treinador levou o Reading ao título da Championship de 2005-06?",
+      "options": ["Brendan Rodgers", "Steve Coppell", "Alan Pardew", "Brian McDermott"],
+      "answer": 1,
+      "fact": "Steve Coppell treinou o Reading de 2003 a 2009 e levou-o ao título da Championship em 2005-06."
+    },
+    {
+      "theme": "Palmarés",
+      "level": 1,
+      "q": "Com quantos pontos bateu o Reading o recorde na Championship de 2005-06?",
+      "options": ["98", "105", "106", "100"],
+      "answer": 2,
+      "fact": "O Reading somou 106 pontos em 2005-06, um recorde para uma época de liga profissional em Inglaterra na altura."
+    },
+    {
+      "theme": "Palmarés",
+      "level": 1,
+      "q": "Que troféu ganhou o Reading em Wembley em 1988?",
+      "options": ["FA Cup", "League Cup", "EFL Trophy", "Simod Cup"],
+      "answer": 3,
+      "fact": "O Reading ganhou a Simod Cup de 1987-88, também chamada Full Members Cup, batendo o Luton Town em Wembley."
+    },
+    {
+      "theme": "Glória nas taças",
+      "level": 1,
+      "q": "Que clube venceu o Reading por 2-1 após prolongamento na meia-final da Taça de Inglaterra de 2015, em Wembley?",
+      "options": ["Arsenal", "Aston Villa", "Liverpool", "Chelsea"],
+      "answer": 0,
+      "fact": "O Arsenal venceu o Reading por 2-1 após prolongamento em Wembley, na meia-final da Taça de Inglaterra de 2014-15."
+    },
+    {
+      "theme": "Estádio e adeptos",
+      "level": 1,
+      "q": "Que bancada do estádio do Reading tem o nome do antigo presidente do clube?",
+      "options": ["Maiwand Stand", "Sir John Madejski Stand", "Steve Coppell Stand", "Robin Friday Stand"],
+      "answer": 1,
+      "fact": "Em 2021, a Bancada East passou a chamar-se Sir John Madejski Stand, em homenagem ao antigo presidente."
+    },
+    {
+      "theme": "Identidade do clube",
+      "level": 1,
+      "q": "Que animal aparece no emblema do Reading ao lado de uma coroa?",
+      "options": ["Coruja", "Veado", "Leão", "Águia"],
+      "answer": 2,
+      "fact": "O emblema do Reading inclui o Leão de Maiwand, uma famosa estátua de Reading, e uma coroa pelo Royal County of Berkshire."
+    },
+    {
+      "theme": "História do clube",
+      "level": 2,
+      "q": "Que presidente deu o nome ao estádio quando este abriu em 1998?",
+      "options": ["Dai Yongge", "Rob Couhig", "Tommy Burns", "Sir John Madejski"],
+      "answer": 3,
+      "fact": "Sir John Madejski tornou-se presidente do Reading em 1990 e o novo estádio recebeu o seu nome em 1998."
+    },
+    {
+      "theme": "História do clube",
+      "level": 2,
+      "q": "Que futuro treinador do West Ham e do Newcastle deixou o Reading em setembro de 2003?",
+      "options": ["Alan Pardew", "Steve Coppell", "Brian McDermott", "Brendan Rodgers"],
+      "answer": 0,
+      "fact": "Alan Pardew treinou o Reading de 1999 a 2003 antes de se juntar ao West Ham United."
+    },
+    {
+      "theme": "História do clube",
+      "level": 2,
+      "q": "Em que ano subiu o Reading pela primeira vez à Premier League?",
+      "options": ["2012", "2006", "2002", "1995"],
+      "answer": 1,
+      "fact": "O Reading ganhou a Championship em 2005-06 e chegou ao principal escalão pela primeira vez na sua história."
+    },
+    {
+      "theme": "História do clube",
+      "level": 2,
+      "q": "Que clube venceu o Reading por 2-1 após prolongamento na final do play-off da First Division de 1995, em Wembley?",
+      "options": ["Sunderland", "Crystal Palace", "Bolton Wanderers", "Leicester City"],
+      "answer": 2,
+      "fact": "O Bolton Wanderers venceu o Reading por 2-1 após prolongamento em Wembley, na final do play-off da First Division de 1995."
+    },
+    {
+      "theme": "História do clube",
+      "level": 2,
+      "q": "Que clube eliminou o Reading na meia-final do play-off da Championship de 2009, horas antes de Steve Coppell se demitir?",
+      "options": ["Sheffield United", "Birmingham City", "Preston North End", "Burnley"],
+      "answer": 3,
+      "fact": "O Burnley venceu o Reading na meia-final do play-off de 2009, e Steve Coppell demitiu-se horas depois da segunda mão."
+    },
+    {
+      "theme": "História do clube",
+      "level": 2,
+      "q": "Que futuro treinador do Liverpool foi nomeado treinador do Reading em junho de 2009?",
+      "options": ["Brendan Rodgers", "Steve Coppell", "Brian McDermott", "Nigel Adkins"],
+      "answer": 0,
+      "fact": "Brendan Rodgers treinou o Reading de junho a dezembro de 2009 e mais tarde chegou ao Liverpool."
+    },
+    {
+      "theme": "História do clube",
+      "level": 2,
+      "q": "Que treinador levou o Reading ao título da Championship de 2011-12 e à subida à Premier League?",
+      "options": ["Steve Coppell", "Brian McDermott", "Brendan Rodgers", "Jaap Stam"],
+      "answer": 1,
+      "fact": "Brian McDermott assumiu o comando em dezembro de 2009 e ganhou o título da Championship em 2011-12."
+    },
+    {
+      "theme": "História do clube",
+      "level": 2,
+      "q": "Que antigo defesa do Manchester United e dos Países Baixos levou o Reading à final do play-off de 2017?",
+      "options": ["Paul Clement", "José Gomes", "Jaap Stam", "Nigel Adkins"],
+      "answer": 2,
+      "fact": "Jaap Stam treinou o Reading de 2016 a 2018 e levou o clube à final do play-off da Championship de 2016-17."
+    },
+    {
+      "theme": "História do clube",
+      "level": 2,
+      "q": "Que clube venceu o Reading nas grandes penalidades na final do play-off da Championship de 2017?",
+      "options": ["Fulham", "Aston Villa", "Middlesbrough", "Huddersfield Town"],
+      "answer": 3,
+      "fact": "A final de 2017 terminou 0-0 após prolongamento e o Huddersfield Town ganhou a desempate por 4-3."
+    },
+    {
+      "theme": "Lendas",
+      "level": 2,
+      "q": "Que avançado irlandês marcou 13 golos na Premier League na primeira época do Reading no principal escalão, em 2006-07?",
+      "options": ["Kevin Doyle", "Shane Long", "Leroy Lita", "Dave Kitson"],
+      "answer": 0,
+      "fact": "Kevin Doyle foi o melhor marcador do Reading na liga em 2006-07, com 13 golos na Premier League."
+    },
+    {
+      "theme": "Lendas",
+      "level": 2,
+      "q": "Que guarda-redes norte-americano foi o titular do Reading na época 2006-07 da Premier League?",
+      "options": ["Ali Al-Habsi", "Marcus Hahnemann", "Adam Federici", "Alex McCarthy"],
+      "answer": 1,
+      "fact": "Marcus Hahnemann jogou todos os jogos da liga pelo Reading em 2006-07 e fez parte da seleção dos Estados Unidos no Mundial de 2006."
+    },
+    {
+      "theme": "Lendas",
+      "level": 2,
+      "q": "Que produto da academia trocou o Reading pelo Crystal Palace em 2021 antes de rumar ao Bayern de Munique?",
+      "options": ["Ovie Ejaria", "Danny Loader", "Michael Olise", "John Swift"],
+      "answer": 2,
+      "fact": "Michael Olise formou-se na academia do Reading e juntou-se ao Crystal Palace em 2021 antes de se mudar para o Bayern de Munique em 2024."
+    },
+    {
+      "theme": "Lendas",
+      "level": 2,
+      "q": "Que avançado marcou 41 golos em 1983-84 e é o melhor marcador de sempre do Reading?",
+      "options": ["Ronnie Blackman", "Jamie Cureton", "Kevin Doyle", "Trevor Senior"],
+      "answer": 3,
+      "fact": "Trevor Senior marcou 41 golos em 1983-84, o máximo de um jogador do Reading numa só época."
+    },
+    {
+      "theme": "Lendas",
+      "level": 2,
+      "q": "Quem foi eleito Jogador do Milénio do Reading pelos adeptos em 1999?",
+      "options": ["Robin Friday", "Trevor Senior", "Steve Death", "Shaka Hislop"],
+      "answer": 0,
+      "fact": "Robin Friday, o avançado irreverente que jogou no Reading de 1974 a 1976, liderou a votação dos adeptos para Jogador do Milénio em 1999."
+    },
+    {
+      "theme": "Recordes e origens",
+      "level": 2,
+      "q": "Que guarda-redes fez 537 jogos pelo Reading entre 1969 e 1982?",
+      "options": ["Martin Hicks", "Steve Death", "Shaka Hislop", "Marcus Hahnemann"],
+      "answer": 1,
+      "fact": "Steve Death fez 537 jogos pelo Reading e não sofreu golos em 26 partidas na época 1978-79."
+    },
+    {
+      "theme": "Recordes e origens",
+      "level": 2,
+      "q": "Que defesa fez um recorde do clube de 603 jogos pelo Reading entre 1978 e 1991?",
+      "options": ["Steve Death", "Michael Gilkes", "Martin Hicks", "Dick Spiers"],
+      "answer": 2,
+      "fact": "Martin Hicks fez 603 jogos em todas as competições pelo Reading, incluindo 500 na liga."
+    },
+    {
+      "theme": "História do clube",
+      "level": 2,
+      "q": "O Reading perdeu por 7-4 com que clube em setembro de 2007, num jogo com recorde de golos na Premier League?",
+      "options": ["Tottenham Hotspur", "Arsenal", "Manchester United", "Portsmouth"],
+      "answer": 3,
+      "fact": "O Portsmouth venceu o Reading por 7-4 a 29 de setembro de 2007. O Reading perdeu também por 6-4 com o Tottenham Hotspur mais tarde nessa época."
+    },
+    {
+      "theme": "Palmarés",
+      "level": 2,
+      "q": "Em que época terminou o Reading em segundo na terceira divisão e regressou à segunda com Alan Pardew?",
+      "options": ["2001-02", "1993-94", "2005-06", "2011-12"],
+      "answer": 0,
+      "fact": "O Reading terminou em segundo na Division Two em 2001-02 e regressou à Division One."
+    },
+    {
+      "theme": "História do clube",
+      "level": 2,
+      "q": "Que antigo proprietário vendeu o Reading à Redwood Holdings em maio de 2025?",
+      "options": ["Todd Trosclair", "Dai Yongge", "Sir John Madejski", "Rob Couhig"],
+      "answer": 1,
+      "fact": "Dai Yongge era acionista maioritário desde 2017. A Redwood Holdings, detida por Rob Couhig e Todd Trosclair, concluiu a compra a 14 de maio de 2025."
+    },
+    {
+      "theme": "Glória nas taças",
+      "level": 2,
+      "q": "Que treinador levou o Reading à meia-final da Taça de Inglaterra de 2014-15?",
+      "options": ["Nigel Adkins", "Paul Ince", "Steve Clarke", "Jaap Stam"],
+      "answer": 2,
+      "fact": "Steve Clarke assumiu o comando em dezembro de 2014 e levou o Reading à meia-final da Taça de Inglaterra em Wembley, em 2015."
+    },
+    {
+      "theme": "Recordes e origens",
+      "level": 3,
+      "q": "Quem tem o recorde de golos na liga do Reading, com 158 entre 1947 e 1954?",
+      "options": ["Trevor Senior", "Jimmy Wheeler", "Jamie Cureton", "Ronnie Blackman"],
+      "answer": 3,
+      "fact": "Ronnie Blackman marcou 158 golos na liga pelo Reading, incluindo 39 na época 1951-52 da Division Three South."
+    },
+    {
+      "theme": "Recordes e origens",
+      "level": 3,
+      "q": "Em que época ganhou o Reading os primeiros 13 jogos da liga, um arranque recorde no futebol inglês?",
+      "options": ["1985-86", "2005-06", "1978-79", "1993-94"],
+      "answer": 0,
+      "fact": "O Reading ganhou os primeiros 13 jogos da liga na época 1985-86 da Third Division, um recorde na altura."
+    },
+    {
+      "theme": "Recordes e origens",
+      "level": 3,
+      "q": "Quem fundou o Reading Football Club em 1871?",
+      "options": ["Charles Dickens", "Joseph Edward Sydenham", "Sir John Madejski", "Alan Pardew"],
+      "answer": 1,
+      "fact": "O Reading Football Club foi fundado a 25 de dezembro de 1871 por Joseph Edward Sydenham e outros homens locais nas Bridge Street Rooms."
+    },
+    {
+      "theme": "Glória nas taças",
+      "level": 3,
+      "q": "Que clube venceu o Reading na final da Simod Cup de 1988, em Wembley?",
+      "options": ["Coventry City", "Wimbledon", "Luton Town", "Oxford United"],
+      "answer": 2,
+      "fact": "O Reading venceu o Luton Town em Wembley e ganhou a Simod Cup de 1988, também conhecida como Full Members Cup."
+    },
+    {
+      "theme": "Recordes e origens",
+      "level": 3,
+      "q": "Qual foi o recorde de assistência do Reading em Elm Park, fixado em 1927 contra o Brentford?",
+      "options": ["24 184", "43 596", "30 096", "33 042"],
+      "answer": 3,
+      "fact": "Uma multidão de 33 042 pessoas viu o Reading vencer o Brentford por 1-0 em Elm Park em 1927, o recorde de assistência do recinto."
+    },
+    {
+      "theme": "Recordes e origens",
+      "level": 3,
+      "q": "Qual é o recorde de assistência no estádio atual do Reading, fixado contra o Everton em novembro de 2012?",
+      "options": ["24 184", "24 161", "33 042", "20 000"],
+      "answer": 0,
+      "fact": "O recorde de assistência do Madejski Stadium é de 24 184 pessoas, no jogo da Premier League com o Everton a 17 de novembro de 2012."
+    },
+    {
+      "theme": "História do clube",
+      "level": 3,
+      "q": "Que clube venceu o Reading por 6-4 em White Hart Lane em dezembro de 2007?",
+      "options": ["Arsenal", "Tottenham Hotspur", "Portsmouth", "Manchester United"],
+      "answer": 1,
+      "fact": "O Tottenham Hotspur venceu o Reading por 6-4 a 29 de dezembro de 2007, outro dos jogos com mais golos na Premier League."
+    },
+    {
+      "theme": "Glória nas taças",
+      "level": 3,
+      "q": "O Reading perdeu por 5-7 após prolongamento com que clube na Taça da Liga em outubro de 2012, o jogo com mais golos da história da competição?",
+      "options": ["Liverpool", "Manchester City", "Arsenal", "Chelsea"],
+      "answer": 2,
+      "fact": "O Arsenal venceu por 7-5 após prolongamento em Reading, em outubro de 2012, a partida da Taça da Liga com mais golos de sempre."
+    },
+    {
+      "theme": "Glória nas taças",
+      "level": 3,
+      "q": "Que avançado do Arsenal marcou os dois golos contra o Reading na meia-final da Taça de Inglaterra de 2015?",
+      "options": ["Theo Walcott", "Olivier Giroud", "Mesut Özil", "Alexis Sánchez"],
+      "answer": 3,
+      "fact": "Alexis Sánchez marcou duas vezes e o Arsenal venceu o Reading por 2-1 após prolongamento na meia-final da Taça de Inglaterra de 2015."
+    },
+    {
+      "theme": "Estádio e adeptos",
+      "level": 3,
+      "q": "Que clube venceu o Reading por 3-0 no primeiro jogo no novo estádio, em agosto de 1998?",
+      "options": ["Luton Town", "Norwich City", "Brentford", "Oxford United"],
+      "answer": 0,
+      "fact": "O Reading inaugurou o Madejski Stadium a 22 de agosto de 1998 com uma vitória por 3-0 sobre o Luton Town."
+    },
+    {
+      "theme": "Estádio e adeptos",
+      "level": 3,
+      "q": "Que clube defrontou o Reading no último jogo oficial em Elm Park, em maio de 1998?",
+      "options": ["Crystal Palace", "Norwich City", "Luton Town", "Barnsley"],
+      "answer": 1,
+      "fact": "O Reading perdeu por 1-0 com o Norwich City em Elm Park a 3 de maio de 1998, no último jogo oficial no antigo recinto."
+    },
+    {
+      "theme": "Recordes e origens",
+      "level": 3,
+      "q": "Quantos golos marcou o Reading na época de 106 pontos na Championship de 2005-06?",
+      "options": ["88", "94", "99", "106"],
+      "answer": 2,
+      "fact": "O Reading marcou 99 golos na liga e perdeu apenas duas vezes a caminho dos 106 pontos em 2005-06."
+    },
+    {
+      "theme": "Recordes e origens",
+      "level": 3,
+      "q": "Que jogador do Reading se tornou o mais jovem de sempre a estrear-se pelo clube, com 16 anos e 49 dias, em abril de 2003?",
+      "options": ["Michael Olise", "Danny Loader", "Jem Karacan", "Peter Castle"],
+      "answer": 3,
+      "fact": "Peter Castle entrou contra o Watford a 30 de abril de 2003, com 16 anos e 49 dias, um recorde do Reading."
+    },
+    {
+      "theme": "História do clube",
+      "level": 3,
+      "q": "Contra que clube disputou o Reading o seu primeiro jogo na Football League, em agosto de 1920?",
+      "options": ["Newport County", "Swansea Town", "Cardiff City", "Plymouth Argyle"],
+      "answer": 0,
+      "fact": "O Reading defrontou o Newport, no sul do País de Gales, no seu primeiro jogo na Football League em agosto de 1920, como clube fundador da Third Division."
+    },
+    {
+      "theme": "Palmarés",
+      "level": 3,
+      "q": "Que título ganhou o Reading em 1925-26?",
+      "options": ["FA Cup", "Third Division South", "Second Division", "Fourth Division"],
+      "answer": 1,
+      "fact": "O Reading ganhou o título da Third Division South em 1925-26."
+    },
+    {
+      "theme": "Glória nas taças",
+      "level": 3,
+      "q": "Em que ano chegou o Reading às meias-finais da Taça de Inglaterra pela primeira vez?",
+      "options": ["1988", "1947", "1927", "2015"],
+      "answer": 2,
+      "fact": "O Reading chegou pela primeira vez às meias-finais da Taça de Inglaterra em 1926-27 e voltou às últimas quatro equipas em 2014-15."
+    },
+    {
+      "theme": "Palmarés",
+      "level": 3,
+      "q": "Que taça ganhou o Reading em 1938 ao vencer o Bristol City numa final a duas mãos?",
+      "options": ["London War Cup", "Simod Cup", "FA Trophy", "Third Division South Cup"],
+      "answer": 3,
+      "fact": "O Reading ganhou a Third Division South Cup em 1937-38, batendo o Bristol City na final a duas mãos."
+    },
+    {
+      "theme": "Palmarés",
+      "level": 3,
+      "q": "Que taça da guerra ganhou o Reading em 1941 ao vencer o Brentford por 3-2 em Stamford Bridge?",
+      "options": ["London War Cup", "Football League War Cup", "FA Cup", "Simod Cup"],
+      "answer": 0,
+      "fact": "O Reading venceu o Brentford por 3-2 em Stamford Bridge e ganhou a London War Cup de 1941."
+    }
+  ]
+}

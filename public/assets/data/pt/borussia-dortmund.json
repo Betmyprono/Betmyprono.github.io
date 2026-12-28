@@ -1,0 +1,429 @@
+{
+  "id": "borussia-dortmund",
+  "questions": [
+    {
+      "theme": "Identidade do clube",
+      "level": 1,
+      "q": "Em que cidade alemã tem sede o Borussia Dortmund?",
+      "options": ["Dortmund", "Munique", "Gelsenkirchen", "Leverkusen"],
+      "answer": 0,
+      "fact": "Dortmund é uma cidade da região do Ruhr, na Renânia do Norte-Vestfália, no oeste da Alemanha."
+    },
+    {
+      "theme": "Identidade do clube",
+      "level": 1,
+      "q": "Quais são as cores principais do Borussia Dortmund?",
+      "options": ["Vermelho e branco", "Azul e branco", "Verde e branco", "Amarelo e preto"],
+      "answer": 3,
+      "fact": "As camisolas amarelas com calções pretos do Dortmund valeram-lhe a alcunha de 'Die Schwarzgelben'."
+    },
+    {
+      "theme": "Identidade do clube",
+      "level": 1,
+      "q": "Por que alcunha é conhecido o Borussia Dortmund em inglês?",
+      "options": ["Os Azuis Reais", "Os Bávaros", "Os Pretos e Amarelos", "Os Diabos Vermelhos"],
+      "answer": 2,
+      "fact": "'Die Schwarzgelben' traduz-se por os Pretos e Amarelos, pelas cores do equipamento do clube."
+    },
+    {
+      "theme": "Identidade do clube",
+      "level": 1,
+      "q": "O que significa o '09' no nome do Borussia Dortmund?",
+      "options": ["O bairro de Dortmund", "O ano de fundação do clube", "O número de sócios fundadores", "O primeiro número de camisola do clube"],
+      "answer": 1,
+      "fact": "O Borussia Dortmund foi fundado a 19 de dezembro de 1909."
+    },
+    {
+      "theme": "Identidade do clube",
+      "level": 1,
+      "q": "O que significa o 'B' em BVB?",
+      "options": ["Ballspielverein", "Borussia", "Bundesliga", "Bergwerk"],
+      "answer": 0,
+      "fact": "BVB significa Ballspielverein Borussia 09 e.V. Dortmund, o nome completo registado do clube."
+    },
+    {
+      "theme": "O estádio",
+      "level": 1,
+      "q": "Que bancada do estádio do Dortmund é conhecida como a 'Muralha Amarela'?",
+      "options": ["Nordtribüne", "Osttribüne", "Haupttribüne", "Südtribüne (Bancada Sul)"],
+      "answer": 3,
+      "fact": "A Südtribüne tem cerca de 25 000 adeptos de pé e é uma das maiores bancadas do futebol mundial."
+    },
+    {
+      "theme": "O estádio",
+      "level": 1,
+      "q": "Por que nome patrocinado é conhecido o estádio do Dortmund?",
+      "options": ["RheinEnergieStadion", "BayArena", "Signal Iduna Park", "Veltins-Arena"],
+      "answer": 2,
+      "fact": "O recinto foi construído como Westfalenstadion e chama-se Signal Iduna Park desde 2005."
+    },
+    {
+      "theme": "Troféus",
+      "level": 1,
+      "q": "Em que liga alemã joga o Borussia Dortmund?",
+      "options": ["3. Liga", "Bundesliga", "2. Bundesliga", "Regionalliga"],
+      "answer": 1,
+      "fact": "O Dortmund foi membro fundador da Bundesliga em 1963 e já foi campeão oito vezes."
+    },
+    {
+      "theme": "Troféus",
+      "level": 1,
+      "q": "Quantos títulos da Bundesliga tinha o Borussia Dortmund ganho no final de 2012?",
+      "options": ["Oito", "Cinco", "Sete", "Dez"],
+      "answer": 0,
+      "fact": "O oitavo título da Bundesliga do Dortmund chegou em 2011-12, com Jürgen Klopp."
+    },
+    {
+      "theme": "Troféus",
+      "level": 1,
+      "q": "Em que ano ganhou o Borussia Dortmund a Champions League?",
+      "options": ["1996", "1998", "2002", "1997"],
+      "answer": 3,
+      "fact": "O Dortmund venceu a Juventus por 3-1 em Munique na final da Champions League de 1997."
+    },
+    {
+      "theme": "Treinadores",
+      "level": 1,
+      "q": "Que treinador levou o Dortmund a dois títulos consecutivos da Bundesliga em 2011 e 2012?",
+      "options": ["Thomas Tuchel", "Matthias Sammer", "Jürgen Klopp", "Ottmar Hitzfeld"],
+      "answer": 2,
+      "fact": "Klopp treinou o Dortmund de 2008 a 2015 e também o levou à final da Champions League de 2013."
+    },
+    {
+      "theme": "Lendas",
+      "level": 1,
+      "q": "Para que clube passou Robert Lewandowski quando deixou o Dortmund em 2014?",
+      "options": ["Real Madrid", "Barcelona", "Bayern de Munique", "Juventus"],
+      "answer": 2,
+      "fact": "Lewandowski saiu do Dortmund para o Bayern de Munique a custo zero em 2014 e ganhou a Bundesliga em cada uma das oito épocas."
+    },
+    {
+      "theme": "Lendas",
+      "level": 1,
+      "q": "Que avançado alemão marcou duas vezes pelo Dortmund na final da Champions League de 1997?",
+      "options": ["Karl-Heinz Riedle", "Stéphane Chapuisat", "Andreas Möller", "Lars Ricken"],
+      "answer": 0,
+      "fact": "Riedle marcou dois golos de cabeça na primeira parte em Munique, na vitória do Dortmund por 3-1 sobre a Juventus."
+    },
+    {
+      "theme": "Rivalidades",
+      "level": 1,
+      "q": "Que clube é o principal rival do Borussia Dortmund no Revierderby?",
+      "options": ["VfL Bochum", "MSV Duisburg", "Rot-Weiss Essen", "Schalke 04"],
+      "answer": 3,
+      "fact": "O Dortmund e o Schalke 04, de Gelsenkirchen, disputam o Revierderby, uma das maiores rivalidades da Alemanha."
+    },
+    {
+      "theme": "Recordes e cultura",
+      "level": 1,
+      "q": "Como se chama o jogo da Bundesliga entre o Bayern de Munique e o Borussia Dortmund?",
+      "options": ["Das Derby", "Der Pokalklassiker", "Der Klassiker", "Der Revierderby"],
+      "answer": 2,
+      "fact": "'Der Klassiker' é o nome dado pela imprensa alemã aos encontros entre o Bayern e o Dortmund."
+    },
+    {
+      "theme": "Identidade do clube",
+      "level": 2,
+      "q": "O que significa o lema do Dortmund 'Echte Liebe' em inglês?",
+      "options": ["Um só coração", "Amor verdadeiro", "Futebol verdadeiro", "Trabalho honesto"],
+      "answer": 1,
+      "fact": "'Echte Liebe' faz parte da identidade e da imagem do clube desde os anos 2000."
+    },
+    {
+      "theme": "Identidade do clube",
+      "level": 2,
+      "q": "Em que estado alemão (Bundesland) fica Dortmund?",
+      "options": ["Renânia do Norte-Vestfália", "Baviera", "Baixa Saxónia", "Hesse"],
+      "answer": 0,
+      "fact": "Dortmund fica na região do Ruhr, na Renânia do Norte-Vestfália, o estado mais populoso da Alemanha."
+    },
+    {
+      "theme": "Identidade do clube",
+      "level": 2,
+      "q": "Que ano aparece no emblema do Dortmund ao lado de 'BVB'?",
+      "options": ["08", "05", "12", "09"],
+      "answer": 3,
+      "fact": "O emblema diz 'BVB 09', numa referência à fundação do clube em 1909."
+    },
+    {
+      "theme": "O estádio",
+      "level": 2,
+      "q": "Aproximadamente quantos adeptos podem assistir a um jogo da Bundesliga no estádio do Dortmund?",
+      "options": ["68 000", "95 000", "81 000", "55 000"],
+      "answer": 2,
+      "fact": "O Signal Iduna Park tem capacidade para 81 365 adeptos nos jogos da Bundesliga, o que o torna o maior estádio da Alemanha."
+    },
+    {
+      "theme": "O estádio",
+      "level": 2,
+      "q": "Quantos lugares de pé tem aproximadamente a Muralha Amarela (Südtribüne) nos dias de jogo?",
+      "options": ["40 000", "25 000", "10 000", "15 000"],
+      "answer": 1,
+      "fact": "A Südtribüne tem cerca de 24 500 adeptos de pé, que criam a famosa 'Muralha Amarela' antes do pontapé de saída."
+    },
+    {
+      "theme": "Troféus",
+      "level": 2,
+      "q": "Que clube venceu o Dortmund por 5-2 na final da DFB-Pokal de 2012?",
+      "options": ["Bayern de Munique", "Schalke 04", "RB Leipzig", "VfB Stuttgart"],
+      "answer": 0,
+      "fact": "Robert Lewandowski marcou um hat-trick na vitória do Dortmund por 5-2 sobre o Bayern, em Berlim, em 2012."
+    },
+    {
+      "theme": "Troféus",
+      "level": 2,
+      "q": "Que clube venceu o Dortmund por 4-1 na final da DFB-Pokal de 2021?",
+      "options": ["Bayer Leverkusen", "Eintracht Frankfurt", "Wolfsburg", "RB Leipzig"],
+      "answer": 3,
+      "fact": "O Dortmund ganhou a final de 2021 em Berlim, com Jadon Sancho e Erling Haaland a marcarem duas vezes cada."
+    },
+    {
+      "theme": "Troféus",
+      "level": 2,
+      "q": "Que clube espanhol venceu o Dortmund por 2-0 na final da Champions League de 2024, em Wembley?",
+      "options": ["Atlético de Madrid", "Sevilla", "Real Madrid", "Barcelona"],
+      "answer": 2,
+      "fact": "Dani Carvajal e Vinícius Júnior marcaram na segunda parte e o Real Madrid ganhou a sua 15.ª Taça dos Clubes Campeões Europeus."
+    },
+    {
+      "theme": "Noites europeias",
+      "level": 2,
+      "q": "Em que cidade foi disputada a final da Champions League de 1997?",
+      "options": ["Amesterdão", "Munique", "Madrid", "Milão"],
+      "answer": 1,
+      "fact": "O Dortmund venceu a Juventus por 3-1 no Olympiastadion de Munique, na final de 1997."
+    },
+    {
+      "theme": "Noites europeias",
+      "level": 2,
+      "q": "Que clube italiano venceu o Dortmund por 3-1 na final da Champions League de 1997?",
+      "options": ["Juventus", "AC Milan", "Inter de Milão", "Fiorentina"],
+      "answer": 0,
+      "fact": "Karl-Heinz Riedle marcou duas vezes e Lars Ricken juntou a terceira, com o Dortmund a surpreender a Juventus, então campeã em título."
+    },
+    {
+      "theme": "Noites europeias",
+      "level": 2,
+      "q": "Quem marcou o golo do Dortmund na final da Champions League de 2013 contra o Bayern?",
+      "options": ["Marco Reus", "Robert Lewandowski", "Jakub Błaszczykowski", "İlkay Gündoğan"],
+      "answer": 3,
+      "fact": "Gündoğan marcou de penálti na segunda parte, mas Arjen Robben decidiu para o Bayern aos 89 minutos."
+    },
+    {
+      "theme": "Noites europeias",
+      "level": 2,
+      "q": "Que clube venceu o Dortmund por 4-1 na primeira mão da meia-final da Champions League de 2013?",
+      "options": ["Manchester United", "Chelsea", "Real Madrid", "Barcelona"],
+      "answer": 2,
+      "fact": "Robert Lewandowski marcou os quatro golos frente ao Real Madrid no Signal Iduna Park."
+    },
+    {
+      "theme": "Treinadores",
+      "level": 2,
+      "q": "Que treinador levou o Dortmund ao título da Champions League de 1997?",
+      "options": ["Udo Lattek", "Ottmar Hitzfeld", "Jürgen Klopp", "Matthias Sammer"],
+      "answer": 1,
+      "fact": "Hitzfeld treinou o Dortmund de 1991 a 1997 e mais tarde ganhou a Champions League com o Bayern de Munique."
+    },
+    {
+      "theme": "Treinadores",
+      "level": 2,
+      "q": "Que treinador sucedeu a Jürgen Klopp como treinador do Dortmund em 2015?",
+      "options": ["Thomas Tuchel", "Peter Bosz", "Lucien Favre", "Edin Terzić"],
+      "answer": 0,
+      "fact": "Tuchel treinou o Dortmund de 2015 a 2017 e ganhou a DFB-Pokal na segunda época."
+    },
+    {
+      "theme": "Treinadores",
+      "level": 2,
+      "q": "Que treinador levou o Dortmund à vitória na final da DFB-Pokal de 2021?",
+      "options": ["Marco Rose", "Peter Stöger", "Niko Kovač", "Edin Terzić"],
+      "answer": 3,
+      "fact": "Terzić, adepto do Dortmund desde sempre, assumiu em dezembro de 2020 e ganhou a taça em maio de 2021."
+    },
+    {
+      "theme": "Lendas",
+      "level": 2,
+      "q": "Que médio do Dortmund passou toda a carreira no clube e mais tarde foi diretor desportivo?",
+      "options": ["Lars Ricken", "Matthias Sammer", "Michael Zorc", "Sebastian Kehl"],
+      "answer": 2,
+      "fact": "Zorc fez mais de 500 jogos pelo Dortmund entre 1984 e 1998 e foi diretor desportivo de 1998 a 2022."
+    },
+    {
+      "theme": "Lendas",
+      "level": 2,
+      "q": "Que extremo inglês chegou ao Dortmund vindo do Manchester City em 2017?",
+      "options": ["Ademola Lookman", "Jadon Sancho", "Jude Bellingham", "Jamie Gittens"],
+      "answer": 1,
+      "fact": "Sancho chegou ao Dortmund com 17 anos e tornou-se um dos melhores jovens da Bundesliga antes de passar ao Manchester United."
+    },
+    {
+      "theme": "Lendas",
+      "level": 2,
+      "q": "Que avançado norueguês chegou ao Dortmund vindo do Red Bull Salzburg em janeiro de 2020?",
+      "options": ["Erling Haaland", "Alexander Sørloth", "Joshua Zirkzee", "Niclas Füllkrug"],
+      "answer": 0,
+      "fact": "Haaland marcou 86 golos em 89 jogos pelo Dortmund antes de passar ao Manchester City em 2022."
+    },
+    {
+      "theme": "Rivalidades",
+      "level": 2,
+      "q": "Por que alcunha é conhecido o rival do Dortmund, o Schalke 04?",
+      "options": ["Die Bayern", "Die Werkself", "Die Wölfe", "Die Knappen"],
+      "answer": 3,
+      "fact": "'Die Knappen' significa os mineiros, numa referência às raízes do Schalke na indústria do carvão de Gelsenkirchen."
+    },
+    {
+      "theme": "Recordes e cultura",
+      "level": 2,
+      "q": "Que avançado gabonês marcou 31 golos na Bundesliga pelo Dortmund na época 2016-17?",
+      "options": ["Michy Batshuayi", "Paco Alcácer", "Pierre-Emerick Aubameyang", "Ciro Immobile"],
+      "answer": 2,
+      "fact": "Aubameyang marcou 31 golos na liga em 2016-17 e foi eleito Jogador da Época da Bundesliga."
+    },
+    {
+      "theme": "Identidade do clube",
+      "level": 3,
+      "q": "Em que data foi fundado o Borussia Dortmund?",
+      "options": ["5 de março de 1909", "19 de dezembro de 1909", "1 de janeiro de 1909", "19 de dezembro de 1900"],
+      "answer": 1,
+      "fact": "Um grupo de jovens futebolistas reuniu-se na taberna Zum Wildschütz, em Dortmund, e fundou o clube a 19 de dezembro de 1909."
+    },
+    {
+      "theme": "Troféus",
+      "level": 3,
+      "q": "Que clube venceu o Dortmund na final de 1956 para ganhar o primeiro campeonato alemão?",
+      "options": ["Karlsruher SC", "1. FC Köln", "Hamburger SV", "Rot-Weiss Essen"],
+      "answer": 0,
+      "fact": "O Dortmund venceu o Karlsruher SC por 4-2 em 1956 para ganhar o primeiro título nacional."
+    },
+    {
+      "theme": "Troféus",
+      "level": 3,
+      "q": "Que clube venceu o Dortmund por 2-0 na final da DFB-Pokal de 1965 para ganhar a taça pela primeira vez?",
+      "options": ["FC Schalke 04", "1. FC Nürnberg", "Bayern de Munique", "Alemannia Aachen"],
+      "answer": 3,
+      "fact": "O Dortmund ganhou a primeira DFB-Pokal em 1965, vencendo o Alemannia Aachen por 2-0 em Hamburgo."
+    },
+    {
+      "theme": "Troféus",
+      "level": 3,
+      "q": "Que clube inglês venceu o Dortmund por 2-1 após prolongamento na final da Taça das Taças de 1966?",
+      "options": ["West Ham United", "Manchester United", "Liverpool", "Leeds United"],
+      "answer": 2,
+      "fact": "O Dortmund venceu o Liverpool no Hampden Park em 1966 para ganhar o primeiro troféu europeu."
+    },
+    {
+      "theme": "O estádio",
+      "level": 3,
+      "q": "Que final da UEFA foi disputada no Westfalenstadion do Dortmund em maio de 2001?",
+      "options": ["Supertaça Europeia", "Final da Taça UEFA", "Final da Champions League", "Final da Taça das Taças"],
+      "answer": 1,
+      "fact": "O Liverpool venceu o Alavés por 5-4 com um golo de ouro no Westfalenstadion, na final da Taça UEFA de 2001."
+    },
+    {
+      "theme": "Noites europeias",
+      "level": 3,
+      "q": "Quem marcou o terceiro golo do Dortmund na final da Champions League de 1997 poucos segundos depois de entrar?",
+      "options": ["Lars Ricken", "Andreas Möller", "Stéphane Chapuisat", "Michael Zorc"],
+      "answer": 0,
+      "fact": "Ricken marcou com quase o primeiro toque, 16 segundos depois de entrar em campo em Munique."
+    },
+    {
+      "theme": "Noites europeias",
+      "level": 3,
+      "q": "Quem capitaneou o Dortmund na final da Champions League de 1997?",
+      "options": ["Michael Zorc", "Andreas Möller", "Stefan Reuter", "Matthias Sammer"],
+      "answer": 3,
+      "fact": "Sammer, vencedor da Bola de Ouro de 1996, levou o Dortmund à Taça dos Clubes Campeões Europeus de 1997 antes de se tornar treinador do clube."
+    },
+    {
+      "theme": "Noites europeias",
+      "level": 3,
+      "q": "Quem marcou dois golos nos descontos pelo Dortmund para vencer o Málaga por 3-2 nos quartos de final da Champions League de 2013?",
+      "options": ["Neven Subotić", "Sven Bender", "Felipe Santana", "Mats Hummels"],
+      "answer": 2,
+      "fact": "Os dois golos tardios de Felipe Santana no Signal Iduna Park levaram o Dortmund às meias-finais de forma dramática."
+    },
+    {
+      "theme": "Noites europeias",
+      "level": 3,
+      "q": "Que clube inglês venceu o Dortmund por 4-3 em Anfield nos quartos de final da Liga Europa de 2015-16?",
+      "options": ["West Ham United", "Liverpool", "Manchester United", "Tottenham Hotspur"],
+      "answer": 1,
+      "fact": "O Dortmund vencia por 2-0 e 3-2 antes de Dejan Lovren marcar o golo da vitória do Liverpool nos descontos."
+    },
+    {
+      "theme": "Noites europeias",
+      "level": 3,
+      "q": "Que clube neerlandês venceu o Dortmund por 3-2 na final da Taça UEFA de 2002, em Roterdão?",
+      "options": ["Feyenoord", "Ajax", "PSV Eindhoven", "AZ Alkmaar"],
+      "answer": 0,
+      "fact": "O Feyenoord ganhou a final da Taça UEFA de 2002 no seu próprio estádio De Kuip, contra o Dortmund."
+    },
+    {
+      "theme": "Treinadores",
+      "level": 3,
+      "q": "Que treinador levou o Dortmund ao título da Taça das Taças em 1966?",
+      "options": ["Hermann Eppenhoff", "Ottmar Hitzfeld", "Udo Lattek", "Willi Multhaup"],
+      "answer": 3,
+      "fact": "Multhaup treinou o Dortmund de 1963 a 1965 e novamente em 1966, ganhando a Taça das Taças."
+    },
+    {
+      "theme": "Treinadores",
+      "level": 3,
+      "q": "Que antigo capitão do Dortmund treinou o clube até ao título da Bundesliga de 2001-02?",
+      "options": ["Bert van Marwijk", "Thomas Doll", "Matthias Sammer", "Michael Skibbe"],
+      "answer": 2,
+      "fact": "Sammer assumiu em 2000 e levou o Dortmund ao título da Bundesliga em 2002."
+    },
+    {
+      "theme": "Lendas",
+      "level": 3,
+      "q": "Que extremo do Dortmund, alcunhado 'Stan', marcou o golo da vitória no prolongamento da final da Taça das Taças de 1966?",
+      "options": ["Alfred Schmidt", "Reinhard Libuda", "Siegfried Held", "Lothar Emmerich"],
+      "answer": 1,
+      "fact": "O golo de Libuda aos 107 minutos deu ao Dortmund a vitória por 2-1 sobre o Liverpool no Hampden Park."
+    },
+    {
+      "theme": "Lendas",
+      "level": 3,
+      "q": "Que defesa ganhou o Mundial de 2014 com a Alemanha e viveu dois períodos no Dortmund?",
+      "options": ["Mats Hummels", "Jerome Boateng", "Benedikt Hoewedes", "Shkodran Mustafi"],
+      "answer": 0,
+      "fact": "Mats Hummels formou-se na academia do Bayern, afirmou-se no Dortmund de 2009 a 2016, regressou em 2019 e saiu para a Roma em 2024. Foi titular na final do Mundial de 2014 pela Alemanha."
+    },
+    {
+      "theme": "Recordes e cultura",
+      "level": 3,
+      "q": "Em que ano disputou o Dortmund a sua primeira época na Bundesliga?",
+      "options": ["1962", "1965", "1970", "1963"],
+      "answer": 3,
+      "fact": "O Dortmund foi um dos dezasseis clubes fundadores da Bundesliga em 1963-64."
+    },
+    {
+      "theme": "Recordes e cultura",
+      "level": 3,
+      "q": "Como se chama o museu do Borussia Dortmund no Signal Iduna Park?",
+      "options": ["Westfalenmuseum", "Gelbe Wand Museum", "Borusseum", "BVB Museum"],
+      "answer": 2,
+      "fact": "O Borusseum abriu em 2008 e conta a história do clube de 1909 até hoje."
+    },
+    {
+      "theme": "Recordes e cultura",
+      "level": 3,
+      "q": "Para que torneio foi originalmente construído o Westfalenstadion?",
+      "options": ["O Mundial de 2006", "O Mundial de 1974", "Os Jogos Olímpicos de 1972", "O Europeu de 1988"],
+      "answer": 1,
+      "fact": "Construído para o Mundial de 1974, o estádio recebeu jogos do Mundial em 1974 e 2006."
+    },
+    {
+      "theme": "Recordes e cultura",
+      "level": 3,
+      "q": "Quantos golos na Bundesliga marcou Robert Lewandowski pelo Dortmund na época 2011-12?",
+      "options": ["22", "18", "25", "30"],
+      "answer": 0,
+      "fact": "Lewandowski marcou 22 golos na liga em 2011-12, depois 24 pelo Dortmund em 2012-13 antes de passar ao Bayern em 2014."
+    }
+  ]
+}

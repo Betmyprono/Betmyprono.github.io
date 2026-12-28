@@ -1,0 +1,694 @@
+{
+  "id": "brentford",
+  "questions": [
+    {
+      "theme": "Identidade do clube",
+      "level": 1,
+      "q": "Que alcunha é que o Brentford FC tem?",
+      "options": [
+        "The Bees",
+        "The Seagulls",
+        "The Foxes",
+        "The Hammers"
+      ],
+      "answer": 0,
+      "fact": "O Brentford tem a alcunha de The Bees (As Abelhas) e uma abelha ocupa um lugar de destaque no emblema do clube."
+    },
+    {
+      "theme": "Identidade do clube",
+      "level": 1,
+      "q": "Quais são as cores tradicionais do Brentford em casa?",
+      "options": [
+        "Grená e azul",
+        "Raias vermelhas e brancas",
+        "Todo de branco",
+        "Raias azuis e brancas"
+      ],
+      "answer": 1,
+      "fact": "O Brentford usa tradicionalmente uma camisola às riscas vermelhas e brancas em casa, normalmente com calções pretos."
+    },
+    {
+      "theme": "Estádio e adeptos",
+      "level": 1,
+      "q": "Onde é que o Brentford joga os seus jogos em casa?",
+      "options": [
+        "Griffin Park",
+        "Craven Cottage",
+        "Gtech Community Stadium",
+        "Loftus Road"
+      ],
+      "answer": 2,
+      "fact": "O Brentford mudou-se para o Gtech Community Stadium, perto de Kew Bridge, em 2020. Tem capacidade para cerca de 17 250 adeptos."
+    },
+    {
+      "theme": "Estádio e adeptos",
+      "level": 1,
+      "q": "Qual foi o estádio do Brentford em casa de 1904 a 2020?",
+      "options": [
+        "Griffin Park",
+        "The Den",
+        "Kingsmeadow",
+        "Brisbane Road"
+      ],
+      "answer": 0,
+      "fact": "Griffin Park foi a casa do Brentford durante mais de um século, de 1904 até o clube se mudar para o novo estádio em 2020."
+    },
+    {
+      "theme": "Estádio e adeptos",
+      "level": 1,
+      "q": "Quantos pubs havia nos quatro cantos de Griffin Park?",
+      "options": [
+        "Um",
+        "Dois",
+        "Três",
+        "Quatro"
+      ],
+      "answer": 3,
+      "fact": "Griffin Park era famoso por ter um pub em cada um dos seus quatro cantos: The Griffin, The Princess Royal, The Brook e The New Inn."
+    },
+    {
+      "theme": "Recordes e origens",
+      "level": 1,
+      "q": "Em que ano foi fundado o Brentford FC?",
+      "options": [
+        "1863",
+        "1878",
+        "1904",
+        "1889"
+      ],
+      "answer": 3,
+      "fact": "O Brentford Football Club foi fundado a 10 de outubro de 1889. O clube tornou-se profissional em 1904 e entrou na Football League em 1920."
+    },
+    {
+      "theme": "Adeptos e cultura",
+      "level": 1,
+      "q": "Que canção dos Beatles cantam tradicionalmente os adeptos do Brentford antes dos jogos?",
+      "options": [
+        "Let It Be",
+        "Yellow Submarine",
+        "Hey Jude",
+        "Twist and Shout"
+      ],
+      "answer": 2,
+      "fact": "Os adeptos do Brentford cantam «Hey Jude» dos Beatles antes do apito inicial, uma tradição que passou de Griffin Park para o Gtech Community Stadium."
+    },
+    {
+      "theme": "Identidade do clube",
+      "level": 1,
+      "q": "Em que zona de Londres fica o Brentford?",
+      "options": [
+        "Oeste de Londres",
+        "Norte de Londres",
+        "Sul de Londres",
+        "Leste de Londres"
+      ],
+      "answer": 0,
+      "fact": "Brentford é um bairro do oeste de Londres, na margem norte do rio Tamisa, perto de Kew Bridge."
+    },
+    {
+      "theme": "Era moderna",
+      "level": 2,
+      "q": "Quem era o treinador principal do Brentford quando venceu a final do play-off da Championship de 2020–21?",
+      "options": [
+        "Dean Smith",
+        "Mark Warburton",
+        "Thomas Frank",
+        "Uwe Rösler"
+      ],
+      "answer": 2,
+      "fact": "Thomas Frank assumiu o comando em outubro de 2018 e levou o Brentford à Premier League em 2021, antes de sair para o Tottenham Hotspur em 2025."
+    },
+    {
+      "theme": "Era moderna",
+      "level": 2,
+      "q": "Que clube venceu o Brentford por 2–0 na final do play-off da Championship de 2020–21?",
+      "options": [
+        "Fulham",
+        "Bournemouth",
+        "Barnsley",
+        "Swansea City"
+      ],
+      "answer": 3,
+      "fact": "O Brentford venceu o Swansea City por 2–0 em Wembley a 29 de maio de 2021, com golos de Ivan Toney e Emiliano Marcondes, para regressar à primeira divisão após 74 anos."
+    },
+    {
+      "theme": "Era moderna",
+      "level": 2,
+      "q": "O Brentford assinalou a sua estreia na Premier League a 13 de agosto de 2021 com uma vitória por 2–0 sobre que clube?",
+      "options": [
+        "Chelsea",
+        "West Ham United",
+        "Tottenham Hotspur",
+        "Arsenal"
+      ],
+      "answer": 3,
+      "fact": "Sergi Canós e Christian Nørgaard marcaram e o Brentford venceu o Arsenal por 2–0 no Gtech Community Stadium no seu primeiro jogo na primeira divisão desde 1947."
+    },
+    {
+      "theme": "Lendas",
+      "level": 2,
+      "q": "Que avançado do Brentford marcou 31 golos na Championship na época 2020–21?",
+      "options": [
+        "Ollie Watkins",
+        "Ivan Toney",
+        "Neal Maupay",
+        "Bryan Mbeumo"
+      ],
+      "answer": 1,
+      "fact": "Ivan Toney chegou do Peterborough United em 2020 e marcou 31 golos na liga em 2020–21, um recorde numa Championship de 46 jogos, antes de marcar na final do play-off."
+    },
+    {
+      "theme": "Lendas",
+      "level": 2,
+      "q": "Que trio de avançados do Brentford ficou conhecido como «BMW»?",
+      "options": [
+        "Benrahma, Maupay, Watkins",
+        "Benrahma, Mbeumo, Watkins",
+        "Baptiste, Maupay, Watkins",
+        "Benrahma, Marcondes, Watkins"
+      ],
+      "answer": 0,
+      "fact": "Saïd Benrahma, Neal Maupay e Ollie Watkins formaram uma frente de ataque prolífica em 2018–19 e os três jogaram mais tarde na Premier League."
+    },
+    {
+      "theme": "História e origens",
+      "level": 2,
+      "q": "Que treinador levou o Brentford ao título da Second Division em 1934–35?",
+      "options": [
+        "Ron Greenwood",
+        "Malcolm Macdonald",
+        "Phil Holder",
+        "Harry Curtis"
+      ],
+      "answer": 3,
+      "fact": "Harry Curtis treinou o Brentford de 1926 a 1949. Venceu o título da Third Division South em 1932–33 e o da Second Division em 1934–35."
+    },
+    {
+      "theme": "Era moderna",
+      "level": 2,
+      "q": "Que treinador do Brentford deixou o clube rumo ao Aston Villa em fevereiro de 2018?",
+      "options": [
+        "Mark Warburton",
+        "Uwe Rösler",
+        "Dean Smith",
+        "Lee Carsley"
+      ],
+      "answer": 2,
+      "fact": "Dean Smith treinou o Brentford de outubro de 2015 a fevereiro de 2018, quando saiu para assumir o Aston Villa."
+    },
+    {
+      "theme": "Era moderna",
+      "level": 2,
+      "q": "Que rival do oeste de Londres venceu o Brentford por 2–1 após prolongamento na final do play-off da Championship de 2020?",
+      "options": [
+        "Queens Park Rangers",
+        "Fulham",
+        "Swansea City",
+        "Aston Villa"
+      ],
+      "answer": 1,
+      "fact": "O Fulham venceu o Brentford por 2–1 em Wembley a 4 de agosto de 2020, com Joe Bryan a marcar duas vezes no prolongamento antes de Henrik Dalsgaard reduzir."
+    },
+    {
+      "theme": "Recordes e origens",
+      "level": 3,
+      "q": "Quem detém o recorde de mais jogos oficiais pelo Brentford, com 559?",
+      "options": [
+        "Jamie Bates",
+        "Ken Coote",
+        "Peter Gelson",
+        "Kevin O'Connor"
+      ],
+      "answer": 1,
+      "fact": "Ken Coote fez 559 jogos oficiais pelo Brentford ao longo de 15 épocas desde 1949, um recorde do clube que ainda se mantém."
+    },
+    {
+      "theme": "Recordes e origens",
+      "level": 3,
+      "q": "Quem é o melhor marcador de sempre do Brentford, com 163 golos?",
+      "options": [
+        "Ivan Toney",
+        "Ollie Watkins",
+        "Jim Towers",
+        "George Francis"
+      ],
+      "answer": 2,
+      "fact": "Jim Towers marcou 163 golos em 282 jogos entre 1954 e 1961. George Francis é segundo na lista, com 136."
+    },
+    {
+      "theme": "História e origens",
+      "level": 3,
+      "q": "Qual foi a melhor classificação do Brentford na primeira divisão, alcançada em 1935–36?",
+      "options": [
+        "1.º",
+        "3.º",
+        "5.º",
+        "8.º"
+      ],
+      "answer": 2,
+      "fact": "O Brentford terminou em quinto na First Division em 1935–36, a sua primeira época na primeira divisão, um recorde do clube que ainda se mantém."
+    },
+    {
+      "theme": "Lendas",
+      "level": 3,
+      "q": "Que futuro treinador de Inglaterra jogou no Brentford de 1949 a 1952?",
+      "options": [
+        "Ron Greenwood",
+        "Alf Ramsey",
+        "Bobby Robson",
+        "Terry Venables"
+      ],
+      "answer": 0,
+      "fact": "Ron Greenwood jogou no Brentford entre 1949 e 1952 antes de se juntar ao Chelsea. Mais tarde treinou o West Ham United e a seleção de Inglaterra de 1977 a 1982."
+    },
+    {
+      "theme": "Era moderna",
+      "level": 3,
+      "q": "A que clube da Saudi Pro League se juntou Ivan Toney em 2024, vindo do Brentford?",
+      "options": [
+        "Al-Hilal",
+        "Al-Nassr",
+        "Al-Ahli",
+        "Al-Ittihad"
+      ],
+      "answer": 2,
+      "fact": "Ivan Toney juntou-se ao Al-Ahli em agosto de 2024 depois de marcar 72 golos em 141 jogos pelo Brentford."
+    },
+    {
+      "theme": "Campanhas na Taça",
+      "level": 3,
+      "q": "Que clube eliminou o Brentford na meia-final da Taça da Liga (EFL Cup) de 2020–21?",
+      "options": [
+        "Manchester City",
+        "Tottenham Hotspur",
+        "Leicester City",
+        "Manchester United"
+      ],
+      "answer": 1,
+      "fact": "O Tottenham Hotspur venceu o Brentford por 2–0 no Tottenham Hotspur Stadium a 5 de janeiro de 2021, com golos de Moussa Sissoko e Son Heung-min."
+    },
+    {
+      "theme": "Identidade do clube",
+      "level": 3,
+      "q": "Que proprietário do Brentford também é dono do clube dinamarquês FC Midtjylland?",
+      "options": [
+        "Tony Bloom",
+        "Matthew Benham",
+        "Ron Noades",
+        "David Sullivan"
+      ],
+      "answer": 1,
+      "fact": "Matthew Benham é dono do Brentford e do clube dinamarquês FC Midtjylland. A sua abordagem de recrutamento baseada em dados tornou-se uma marca da ascensão do Brentford."
+    },
+    {
+      "theme": "Premier League",
+      "level": 3,
+      "q": "Qual é a melhor classificação do Brentford na Premier League?",
+      "options": [
+        "5.º",
+        "7.º",
+        "11.º",
+        "9.º"
+      ],
+      "answer": 3,
+      "fact": "O Brentford terminou em nono em 2022–23 e igualou essa classificação em 2025–26. A sua melhor classificação de sempre na primeira divisão foi o quinto lugar em 1935–36."
+    },
+    {
+      "theme": "Identidade do clube",
+      "level": 1,
+      "q": "Que inseto aparece no emblema do Brentford?",
+      "options": [
+        "Uma vespa",
+        "Uma abelha",
+        "Uma formiga",
+        "Um escaravelho"
+      ],
+      "answer": 1,
+      "fact": "Uma abelha aparece no emblema do Brentford há décadas, de acordo com a alcunha do clube, The Bees."
+    },
+    {
+      "theme": "Identidade do clube",
+      "level": 1,
+      "q": "Em que borough de Londres fica o Brentford?",
+      "options": [
+        "Camden",
+        "Lewisham",
+        "Hounslow",
+        "Greenwich"
+      ],
+      "answer": 2,
+      "fact": "O Brentford fica no London Borough of Hounslow, na margem norte do rio Tamisa."
+    },
+    {
+      "theme": "Rivalidade",
+      "level": 1,
+      "q": "Que clube, com sede em Craven Cottage, é um rival do Brentford no oeste de Londres?",
+      "options": [
+        "Reading",
+        "Wycombe Wanderers",
+        "AFC Wimbledon",
+        "Fulham"
+      ],
+      "answer": 3,
+      "fact": "O Fulham é vizinho do Brentford ao longo do Tamisa, no oeste de Londres, e os jogos entre os dois clubes são dérbis locais."
+    },
+    {
+      "theme": "Estádio e adeptos",
+      "level": 1,
+      "q": "Em que ano é que o Brentford se mudou para o Gtech Community Stadium?",
+      "options": [
+        "2020",
+        "2016",
+        "2018",
+        "2022"
+      ],
+      "answer": 0,
+      "fact": "O Brentford deixou Griffin Park e mudou-se para o Gtech Community Stadium em 2020."
+    },
+    {
+      "theme": "História e origens",
+      "level": 1,
+      "q": "Em que ano disputou o Brentford o seu último jogo na First Division antes de regressar à primeira divisão em 2021?",
+      "options": [
+        "1939",
+        "1947",
+        "1954",
+        "1962"
+      ],
+      "answer": 1,
+      "fact": "O Brentford desceu da First Division em 1947 e só regressou à primeira divisão em 2021."
+    },
+    {
+      "theme": "Identidade do clube",
+      "level": 1,
+      "q": "Que rio corre perto do estádio do Brentford?",
+      "options": [
+        "O Mersey",
+        "O Tyne",
+        "O Tamisa",
+        "O Severn"
+      ],
+      "answer": 2,
+      "fact": "O Gtech Community Stadium situa-se perto da margem norte do rio Tamisa, junto a Kew Bridge."
+    },
+    {
+      "theme": "História e origens",
+      "level": 1,
+      "q": "Que divisão venceu o Brentford em 1932-33?",
+      "options": [
+        "Second Division",
+        "First Division",
+        "Southern League",
+        "Third Division South"
+      ],
+      "answer": 3,
+      "fact": "O Brentford venceu a Third Division South em 1932-33, o primeiro título de liga da história do clube."
+    },
+    {
+      "theme": "Era moderna",
+      "level": 2,
+      "q": "Quem marcou o primeiro golo de sempre do Brentford na Premier League?",
+      "options": [
+        "Sergi Canós",
+        "Ivan Toney",
+        "Bryan Mbeumo",
+        "Rico Henry"
+      ],
+      "answer": 0,
+      "fact": "Sergi Canós marcou aos 22 minutos contra o Arsenal a 13 de agosto de 2021, o primeiro golo do Brentford na Premier League."
+    },
+    {
+      "theme": "História e origens",
+      "level": 2,
+      "q": "Que defesa central contratou o Brentford ao Barnsley em 2019?",
+      "options": [
+        "Ben Mee",
+        "Ethan Pinnock",
+        "Nathan Collins",
+        "Kristoffer Ajer"
+      ],
+      "answer": 1,
+      "fact": "Ethan Pinnock chegou ao Brentford vindo do Barnsley em 2019 e mais tarde tornou-se internacional pela Jamaica."
+    },
+    {
+      "theme": "Era moderna",
+      "level": 2,
+      "q": "Em que mês de 2022 venceu o Brentford por 4-1 no Chelsea?",
+      "options": [
+        "Janeiro",
+        "Agosto",
+        "Abril",
+        "Outubro"
+      ],
+      "answer": 2,
+      "fact": "O Brentford venceu por 4-1 em Stamford Bridge a 2 de abril de 2022, a sua primeira vitória ali desde 1939."
+    },
+    {
+      "theme": "Lendas",
+      "level": 2,
+      "q": "Que defesa sueco foi capitão do Brentford na final do play-off da Championship de 2021?",
+      "options": [
+        "Henrik Dalsgaard",
+        "Christian Nørgaard",
+        "Kristoffer Ajer",
+        "Pontus Jansson"
+      ],
+      "answer": 3,
+      "fact": "Pontus Jansson, que chegou do Leeds United em 2019, foi capitão do Brentford na vitória sobre o Swansea City na final do play-off de 2021."
+    },
+    {
+      "theme": "Transferências",
+      "level": 2,
+      "q": "Que extremo do Brentford se juntou ao West Ham United por empréstimo em outubro de 2020?",
+      "options": [
+        "Saïd Benrahma",
+        "Ollie Watkins",
+        "Bryan Mbeumo",
+        "Emiliano Marcondes"
+      ],
+      "answer": 0,
+      "fact": "Saïd Benrahma juntou-se ao West Ham United por empréstimo em outubro de 2020 e a transferência tornou-se definitiva em janeiro de 2021."
+    },
+    {
+      "theme": "Recordes e estatísticas",
+      "level": 2,
+      "q": "Quantos golos na Championship marcou Ollie Watkins em 2019-20?",
+      "options": [
+        "21",
+        "26",
+        "24",
+        "29"
+      ],
+      "answer": 1,
+      "fact": "Ollie Watkins marcou 26 golos na liga em 2019-20 antes de se juntar ao Aston Villa em setembro."
+    },
+    {
+      "theme": "Campanhas na Taça",
+      "level": 2,
+      "q": "Que clube eliminou o Brentford da Taça da Liga (EFL Cup) nos quartos de final de 2021-22?",
+      "options": [
+        "Liverpool",
+        "Arsenal",
+        "Chelsea",
+        "Tottenham Hotspur"
+      ],
+      "answer": 2,
+      "fact": "O Chelsea venceu o Brentford por 2-0 no Gtech Community Stadium a 22 de dezembro de 2021 e chegou às meias-finais."
+    },
+    {
+      "theme": "História e origens",
+      "level": 2,
+      "q": "Que treinador levou o Brentford ao título da League Two em 2008-09?",
+      "options": [
+        "Martin Allen",
+        "Uwe Rösler",
+        "Dean Smith",
+        "Andy Scott"
+      ],
+      "answer": 3,
+      "fact": "Andy Scott treinou o Brentford de 2007 a 2011 e venceu o título da League Two em 2008-09."
+    },
+    {
+      "theme": "Era moderna",
+      "level": 2,
+      "q": "Quem foi nomeado treinador principal do Brentford em junho de 2025 depois de Thomas Frank sair para o Tottenham Hotspur?",
+      "options": [
+        "Keith Andrews",
+        "Lee Carsley",
+        "Justin Cochrane",
+        "Sam Allardyce"
+      ],
+      "answer": 0,
+      "fact": "Keith Andrews foi nomeado treinador principal do Brentford em junho de 2025 depois de Thomas Frank se juntar ao Tottenham Hotspur."
+    },
+    {
+      "theme": "Transferências",
+      "level": 2,
+      "q": "Que avançado do Brentford se juntou ao Manchester United em julho de 2025?",
+      "options": [
+        "Yoane Wissa",
+        "Bryan Mbeumo",
+        "Kevin Schade",
+        "Igor Thiago"
+      ],
+      "answer": 1,
+      "fact": "Bryan Mbeumo juntou-se ao Manchester United em julho de 2025 depois de seis anos no Brentford."
+    },
+    {
+      "theme": "Transferências",
+      "level": 2,
+      "q": "A que clube contratou o Brentford o defesa Nathan Collins em 2023?",
+      "options": [
+        "Burnley",
+        "Leeds United",
+        "Wolverhampton Wanderers",
+        "Stoke City"
+      ],
+      "answer": 2,
+      "fact": "Nathan Collins juntou-se ao Brentford vindo do Wolverhampton Wanderers em julho de 2023 por um valor recorde do clube."
+    },
+    {
+      "theme": "História e origens",
+      "level": 2,
+      "q": "Que treinador levou o Brentford ao título da Third Division em 1991-92?",
+      "options": [
+        "Ron Noades",
+        "Harry Curtis",
+        "Micky Adams",
+        "Phil Holder"
+      ],
+      "answer": 3,
+      "fact": "Phil Holder levou o Brentford ao título da Third Division em 1991-92, o último título de liga do clube antes de 2021."
+    },
+    {
+      "theme": "Recordes e origens",
+      "level": 3,
+      "q": "Que contratação do Brentford ao Club Brugge em 2024 se tornou a mais cara do clube?",
+      "options": [
+        "Igor Thiago",
+        "Kevin Schade",
+        "Nathan Collins",
+        "Fábio Carvalho"
+      ],
+      "answer": 0,
+      "fact": "O Brentford contratou o avançado brasileiro Igor Thiago ao Club Brugge em julho de 2024 por um valor de cerca de 30 milhões de libras, segundo se noticiou."
+    },
+    {
+      "theme": "Transferências",
+      "level": 3,
+      "q": "A que clube vendeu o Brentford Ollie Watkins em setembro de 2020?",
+      "options": [
+        "West Ham United",
+        "Aston Villa",
+        "Southampton",
+        "Brighton & Hove Albion"
+      ],
+      "answer": 1,
+      "fact": "Ollie Watkins juntou-se ao Aston Villa em setembro de 2020 por um valor recorde do clube de cerca de 28 milhões de libras, que podia chegar aos 33 milhões."
+    },
+    {
+      "theme": "Palmarés",
+      "level": 3,
+      "q": "Que prémio ganhou Ivan Toney pela sua época 2020-21?",
+      "options": [
+        "PFA Young Player of the Year",
+        "Premier League Golden Boot",
+        "EFL Championship Player of the Season",
+        "FWA Footballer of the Year"
+      ],
+      "answer": 2,
+      "fact": "Ivan Toney foi eleito EFL Championship Player of the Season de 2020-21 depois de marcar 31 golos na liga."
+    },
+    {
+      "theme": "Grandes jogos",
+      "level": 3,
+      "q": "Quem marcou o terceiro golo do Brentford na vitória por 4-0 sobre o Manchester United a 13 de agosto de 2022?",
+      "options": [
+        "Josh Dasilva",
+        "Mathias Jensen",
+        "Bryan Mbeumo",
+        "Ben Mee"
+      ],
+      "answer": 3,
+      "fact": "Ben Mee marcou de cabeça o terceiro golo do Brentford na estreia em casa; Josh Dasilva, Mathias Jensen e Bryan Mbeumo fizeram os outros."
+    },
+    {
+      "theme": "Recordes e estatísticas",
+      "level": 3,
+      "q": "Quantos golos na Premier League marcou Ivan Toney em 2022-23?",
+      "options": [
+        "20",
+        "15",
+        "18",
+        "23"
+      ],
+      "answer": 0,
+      "fact": "Ivan Toney marcou 20 golos em 33 jogos na Premier League em 2022-23."
+    },
+    {
+      "theme": "Campanhas na Taça",
+      "level": 3,
+      "q": "Que clube venceu o Brentford na final do play-off da League One de 2013 em Wembley?",
+      "options": [
+        "Swindon Town",
+        "Yeovil Town",
+        "Leyton Orient",
+        "Walsall"
+      ],
+      "answer": 1,
+      "fact": "O Yeovil Town venceu o Brentford por 2-1 em Wembley a 19 de maio de 2013 e subiu à Championship."
+    },
+    {
+      "theme": "Recordes e origens",
+      "level": 3,
+      "q": "Quantos golos marcou Ivan Toney em 141 jogos pelo Brentford?",
+      "options": [
+        "56",
+        "64",
+        "72",
+        "81"
+      ],
+      "answer": 2,
+      "fact": "Ivan Toney marcou 72 golos em 141 jogos pelo Brentford antes de se juntar ao Al-Ahli em 2024."
+    },
+    {
+      "theme": "Transferências",
+      "level": 3,
+      "q": "A que clube contratou o Brentford o guarda-redes Mark Flekken em 2023?",
+      "options": [
+        "Borussia Mönchengladbach",
+        "Mainz 05",
+        "VfB Stuttgart",
+        "SC Freiburg"
+      ],
+      "answer": 3,
+      "fact": "Mark Flekken juntou-se ao Brentford vindo do SC Freiburg em 2023."
+    },
+    {
+      "theme": "Premier League",
+      "level": 3,
+      "q": "Quantos pontos somou o Brentford na sua primeira época na Premier League, 2021-22?",
+      "options": [
+        "46",
+        "38",
+        "43",
+        "51"
+      ],
+      "answer": 0,
+      "fact": "O Brentford terminou em 13.º lugar com 46 pontos na sua primeira época na Premier League, 2021-22."
+    },
+    {
+      "theme": "Era moderna",
+      "level": 3,
+      "q": "Que jogador do Brentford marcou duas vezes na vitória por 4-1 no Chelsea em abril de 2022?",
+      "options": [
+        "Christian Eriksen",
+        "Vitaly Janelt",
+        "Ivan Toney",
+        "Yoane Wissa"
+      ],
+      "answer": 1,
+      "fact": "Vitaly Janelt marcou duas vezes em Stamford Bridge; Christian Eriksen e Yoane Wissa fizeram os outros golos do Brentford."
+    }
+  ]
+}

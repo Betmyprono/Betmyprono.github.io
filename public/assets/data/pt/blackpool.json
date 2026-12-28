@@ -1,0 +1,429 @@
+{
+ "id": "blackpool",
+ "questions": [
+  {
+   "theme": "Identidade do clube",
+   "level": 1,
+   "q": "Qual destas é uma alcunha do Blackpool?",
+   "options": ["The Seasiders", "The Bantams", "The Tykes", "The Dons"],
+   "answer": 0,
+   "fact": "O Blackpool é conhecido como os Seasiders e os Tangerines, dois nomes que refletem a localização à beira-mar da cidade e as camisolas laranjas do clube."
+  },
+  {
+   "theme": "Identidade do clube",
+   "level": 1,
+   "q": "Qual é a cor tradicional do Blackpool em casa?",
+   "options": ["Azul e amarelo", "Tangerina", "Grená e âmbar", "Vermelho"],
+   "answer": 1,
+   "fact": "O Blackpool usou tangerina pela primeira vez em 1923-24 e manteve-a como cor de assinatura, com calções brancos e meias tangerina ou azul-marinho."
+  },
+  {
+   "theme": "Identidade do clube",
+   "level": 1,
+   "q": "Qual é o estádio do Blackpool?",
+   "options": ["Ewood Park", "Oakwell", "Bloomfield Road", "Deepdale"],
+   "answer": 2,
+   "fact": "O Blackpool joga em Bloomfield Road, na costa de Fylde, desde o início dos anos 1900."
+  },
+  {
+   "theme": "Recordes e origens",
+   "level": 1,
+   "q": "Quando foi fundado o Blackpool Football Club?",
+   "options": ["26 de julho de 1877", "13 de maio de 1896", "1 de maio de 1901", "26 de julho de 1887"],
+   "answer": 3,
+   "fact": "O Blackpool Football Club foi fundado a 26 de julho de 1887 numa reunião no pub Stanley Arms, na cidade."
+  },
+  {
+   "theme": "Palmarés",
+   "level": 1,
+   "q": "Em que ano o Blackpool venceu a FA Cup?",
+   "options": ["1953", "1948", "1951", "1971"],
+   "answer": 0,
+   "fact": "O Blackpool venceu a sua única FA Cup em 1953, batendo o Bolton Wanderers por 4-3 na famosa 'Final Matthews'."
+  },
+  {
+   "theme": "Glória nas taças",
+   "level": 1,
+   "q": "Que clube venceu o Blackpool por 4-3 na final da FA Cup de 1953?",
+   "options": ["West Bromwich Albion", "Bolton Wanderers", "Newcastle United", "Manchester United"],
+   "answer": 1,
+   "fact": "O Blackpool deu a volta a um 3-1 e venceu o Bolton Wanderers por 4-3 em Wembley na final da FA Cup de 1953."
+  },
+  {
+   "theme": "Lendas",
+   "level": 1,
+   "q": "Que extremo do Blackpool deu o nome à final da FA Cup de 1953?",
+   "options": ["Jimmy Armfield", "Bill Perry", "Stanley Matthews", "Stan Mortensen"],
+   "answer": 2,
+   "fact": "A final de 1953 é chamada a 'Final Matthews', por Stanley Matthews, que finalmente ganhou uma FA Cup aos 38 anos."
+  },
+  {
+   "theme": "Lendas",
+   "level": 1,
+   "q": "Que avançado do Blackpool marcou um hat-trick na final da FA Cup de 1953?",
+   "options": ["Stanley Matthews", "Jackie Mudie", "Bill Perry", "Stan Mortensen"],
+   "answer": 3,
+   "fact": "Stan Mortensen marcou três golos na final de 1953, o único hat-trick numa final da FA Cup em Wembley."
+  },
+  {
+   "theme": "Era moderna",
+   "level": 1,
+   "q": "Em que ano o Blackpool subiu à Premier League?",
+   "options": ["2010", "2007", "2012", "2021"],
+   "answer": 0,
+   "fact": "O Blackpool bateu o Cardiff City por 3-2 na final do play-off da Championship de 2010 em Wembley e chegou à Premier League pela primeira vez."
+  },
+  {
+   "theme": "Lendas",
+   "level": 1,
+   "q": "Que treinador levou o Blackpool à Premier League em 2010?",
+   "options": ["Gary Bowyer", "Ian Holloway", "Simon Grayson", "Neil Critchley"],
+   "answer": 1,
+   "fact": "Ian Holloway foi contratado em maio de 2009 e levou o Blackpool à Premier League na sua primeira época no comando."
+  },
+  {
+   "theme": "História do clube",
+   "level": 1,
+   "q": "Quantas épocas passou o Blackpool na Premier League?",
+   "options": ["Três", "Cinco", "Uma", "Duas"],
+   "answer": 2,
+   "fact": "O Blackpool passou uma época na Premier League, 2010-11, e desceu no último dia da competição."
+  },
+  {
+   "theme": "Era moderna",
+   "level": 1,
+   "q": "Quem comprou o Blackpool em junho de 2019, terminando com 32 anos de propriedade da família Oyston?",
+   "options": ["Karl Oyston", "Owen Oyston", "Ian Holloway", "Simon Sadler"],
+   "answer": 3,
+   "fact": "O empresário Simon Sadler, nascido em Blackpool, comprou 96,2% das ações do clube a 13 de junho de 2019."
+  },
+  {
+   "theme": "Rivalidades",
+   "level": 1,
+   "q": "Qual é o principal rival histórico do Blackpool?",
+   "options": ["Preston North End", "Fleetwood Town", "Blackburn Rovers", "Burnley"],
+   "answer": 0,
+   "fact": "A rivalidade de longa data do Blackpool com o Preston North End remonta aos primeiros anos da Football League."
+  },
+  {
+   "theme": "Era moderna",
+   "level": 1,
+   "q": "Em que divisão jogou o Blackpool na época 2026-27?",
+   "options": ["Premier League", "EFL League One", "EFL Championship", "EFL League Two"],
+   "answer": 1,
+   "fact": "O Blackpool disputou a época 2026-27 na EFL League One, o terceiro escalão do futebol inglês."
+  },
+  {
+   "theme": "Era moderna",
+   "level": 1,
+   "q": "Que antigo defesa do Manchester United foi nomeado treinador do Blackpool em setembro de 2024?",
+   "options": ["Michael Appleton", "Stephen Dobbie", "Steve Bruce", "Neil Critchley"],
+   "answer": 2,
+   "fact": "Steve Bruce foi nomeado treinador do Blackpool a 3 de setembro de 2024."
+  },
+  {
+   "theme": "Palmarés",
+   "level": 2,
+   "q": "Que clube venceu o Blackpool por 3-2 na final do play-off da Championship de 2010?",
+   "options": ["Swansea City", "Nottingham Forest", "Bristol City", "Cardiff City"],
+   "answer": 3,
+   "fact": "O Blackpool bateu o Cardiff City por 3-2 em Wembley a 22 de maio de 2010 e subiu à Premier League."
+  },
+  {
+   "theme": "Lendas",
+   "level": 2,
+   "q": "Quem marcou o golo da vitória do Blackpool na final do play-off da Championship de 2010?",
+   "options": ["Brett Ormerod", "Charlie Adam", "Gary Taylor-Fletcher", "DJ Campbell"],
+   "answer": 0,
+   "fact": "Brett Ormerod marcou nos descontos da primeira parte para colocar o Blackpool em vantagem por 3-2, depois dos golos de Charlie Adam e Gary Taylor-Fletcher."
+  },
+  {
+   "theme": "História do clube",
+   "level": 2,
+   "q": "A que clube contratou o Blackpool o médio Charlie Adam em 2009?",
+   "options": ["Aberdeen", "Rangers", "Celtic", "Hibernian"],
+   "answer": 1,
+   "fact": "O Blackpool contratou Charlie Adam ao Rangers em agosto de 2009 por um valor recorde do clube, e ele foi destaque na época da subida."
+  },
+  {
+   "theme": "Palmarés",
+   "level": 2,
+   "q": "Que clube venceu o Blackpool por 2-1 na final do play-off da League One de 2021?",
+   "options": ["Sunderland", "Oxford United", "Lincoln City", "Exeter City"],
+   "answer": 2,
+   "fact": "O Blackpool bateu o Lincoln City por 2-1 em Wembley a 30 de maio de 2021 e regressou à Championship depois de seis anos ausente."
+  },
+  {
+   "theme": "Lendas",
+   "level": 2,
+   "q": "Quem marcou os dois golos do Blackpool na final do play-off da League One de 2021?",
+   "options": ["Jerry Yates", "Charlie Adam", "Jerry Yates e Kenny Dougall", "Kenny Dougall"],
+   "answer": 3,
+   "fact": "O médio australiano Kenny Dougall marcou duas vezes e deu a volta ao marcador na vitória do Blackpool por 2-1 sobre o Lincoln City na final de 2021."
+  },
+  {
+   "theme": "Palmarés",
+   "level": 2,
+   "q": "Que clube venceu o Blackpool por 2-1 na final do play-off da League Two de 2017?",
+   "options": ["Exeter City", "Lincoln City", "Wycombe Wanderers", "Carlisle United"],
+   "answer": 0,
+   "fact": "O Blackpool bateu o Exeter City por 2-1 em Wembley em maio de 2017, com golos de Brad Potts e Mark Cullen."
+  },
+  {
+   "theme": "Recordes e origens",
+   "level": 2,
+   "q": "Quantas finais do play-off venceu o Blackpool, um recorde no futebol inglês?",
+   "options": ["Sete", "Seis", "Quatro", "Cinco"],
+   "answer": 1,
+   "fact": "O Blackpool venceu seis finais do play-off: em 1992, 2001, 2007, 2010, 2017 e 2021."
+  },
+  {
+   "theme": "Recordes e origens",
+   "level": 2,
+   "q": "Em que foi o Blackpool a primeira equipa a conseguir através dos três escalões da Football League?",
+   "options": ["Vencer a FA Cup", "Ficar invicto em casa", "Subir através dos play-offs", "Chegar à Premier League"],
+   "answer": 2,
+   "fact": "O Blackpool foi a primeira equipa a subir através de todos os escalões da Football League pelo sistema de play-offs."
+  },
+  {
+   "theme": "Palmarés",
+   "level": 2,
+   "q": "Que clube venceu o Blackpool por 2-0 na final do play-off da League One de 2007?",
+   "options": ["Swansea City", "Leyton Orient", "Scunthorpe United", "Yeovil Town"],
+   "answer": 3,
+   "fact": "O Blackpool bateu o Yeovil Town por 2-0 em Wembley a 27 de maio de 2007 e chegou à Championship pela primeira vez em 29 anos."
+  },
+  {
+   "theme": "Palmarés",
+   "level": 2,
+   "q": "Em que ano venceu o Blackpool a final do play-off que o tirou do último escalão pela primeira vez?",
+   "options": ["2001", "1992", "2007", "2017"],
+   "answer": 0,
+   "fact": "O Blackpool subiu pelos play-offs em 2001, regressando à Division Two e iniciando a subida de volta pelas ligas."
+  },
+  {
+   "theme": "Glória nas taças",
+   "level": 2,
+   "q": "Que dois clubes venceram o Blackpool nas finais da FA Cup de 1948 e 1951?",
+   "options": ["Aston Villa e Newcastle United", "Manchester United e Newcastle United", "Newcastle United e Bolton Wanderers", "Manchester United e Bolton Wanderers"],
+   "answer": 1,
+   "fact": "O Blackpool perdeu a final de 1948 para o Manchester United e a de 1951 para o Newcastle United antes de vencer a taça em 1953."
+  },
+  {
+   "theme": "Palmarés",
+   "level": 2,
+   "q": "Qual foi a melhor classificação de sempre do Blackpool na liga?",
+   "options": ["Terceiro na Premier League em 2011", "Vice-campeão da Championship em 2010", "Vice-campeão da First Division em 1955-56", "Campeão de Inglaterra em 1953"],
+   "answer": 2,
+   "fact": "O Blackpool foi vice-campeão da First Division atrás do Manchester United em 1955-56, a sua melhor posição de sempre na liga."
+  },
+  {
+   "theme": "Palmarés",
+   "level": 2,
+   "q": "Que título de liga venceu o Blackpool?",
+   "options": ["A First Division em 1956", "A Third Division em 2001", "A Championship em 2010", "A Second Division em 1929-30"],
+   "answer": 3,
+   "fact": "O único título de liga do Blackpool surgiu em 1929-30, quando venceu a Second Division sob o comando de Harry Evans."
+  },
+  {
+   "theme": "Lendas",
+   "level": 2,
+   "q": "Quem detém o recorde de jogos do Blackpool na Football League, com 569?",
+   "options": ["Jimmy Armfield", "Jimmy Hampson", "Stanley Matthews", "Stan Mortensen"],
+   "answer": 0,
+   "fact": "Jimmy Armfield passou toda a carreira na liga no Blackpool, de 1954 a 1971, somando 43 internacionalizações pela Inglaterra."
+  },
+  {
+   "theme": "Lendas",
+   "level": 2,
+   "q": "Quem é o melhor marcador de sempre do Blackpool, com 252 golos?",
+   "options": ["Stanley Matthews", "Jimmy Hampson", "Stan Mortensen", "Jimmy Armfield"],
+   "answer": 1,
+   "fact": "Jimmy Hampson marcou 252 golos pelo Blackpool entre 1927 e 1938, incluindo 40 na época 1928-29."
+  },
+  {
+   "theme": "Lendas",
+   "level": 2,
+   "q": "Que treinador serviu o Blackpool durante 23 anos, de 1935 a 1958?",
+   "options": ["Ron Suart", "Bob Stokoe", "Joe Smith", "Ian Holloway"],
+   "answer": 2,
+   "fact": "Joe Smith é o treinador mais longevo do Blackpool. Levou o clube à FA Cup de 1953 e ao segundo lugar em 1955-56."
+  },
+  {
+   "theme": "Era moderna",
+   "level": 2,
+   "q": "Em que estádio ficou confirmada a descida do Blackpool da Premier League no último dia de 2010-11?",
+   "options": ["Anfield", "Bloomfield Road", "Ewood Park", "Old Trafford"],
+   "answer": 3,
+   "fact": "O Blackpool perdeu 4-2 em casa dos campeões Manchester United a 22 de maio de 2011, exatamente um ano depois da subida, e desceu."
+  },
+  {
+   "theme": "História do clube",
+   "level": 2,
+   "q": "Durante quantos anos a família Oyston foi dona do Blackpool antes de o vender a Simon Sadler em 2019?",
+   "options": ["32 anos", "22 anos", "17 anos", "40 anos"],
+   "answer": 0,
+   "fact": "A família Oyston foi dona do Blackpool de 1987 até junho de 2019, um período de 32 anos marcado por protestos dos adeptos nos últimos anos."
+  },
+  {
+   "theme": "Palmarés",
+   "level": 2,
+   "q": "Quantas vezes venceu o Blackpool o EFL Trophy?",
+   "options": ["Quatro", "Duas", "Uma", "Três"],
+   "answer": 1,
+   "fact": "O Blackpool venceu o Football League Trophy em 2001-02 e 2003-04."
+  },
+  {
+   "theme": "Rivalidades",
+   "level": 2,
+   "q": "Que clube, vizinho da costa de Fylde, se tornou um rival moderno do Blackpool?",
+   "options": ["Blackburn Rovers", "Bolton Wanderers", "Fleetwood Town", "Preston North End"],
+   "answer": 2,
+   "fact": "O Blackpool e o Fleetwood Town, da mesma costa de Fylde, criaram uma forte rivalidade desde a ascensão do Fleetwood pelas ligas."
+  },
+  {
+   "theme": "Era moderna",
+   "level": 3,
+   "q": "O Blackpool venceu o seu primeiro jogo na Premier League por 4-0 a 14 de agosto de 2010. Em que estádio?",
+   "options": ["Ewood Park, Blackburn", "Goodison Park, Liverpool", "Bloomfield Road, Blackpool", "The DW Stadium, Wigan"],
+   "answer": 3,
+   "fact": "O Blackpool venceu o Wigan Athletic por 4-0 fora na estreia na Premier League e liderou brevemente toda a pirâmide do futebol inglês."
+  },
+  {
+   "theme": "Glória nas taças",
+   "level": 3,
+   "q": "Que clube venceu o Blackpool nas grandes penalidades na final do play-off da Fourth Division de 1992?",
+   "options": ["Scunthorpe United", "Torquay United", "Exeter City", "Hartlepool United"],
+   "answer": 0,
+   "fact": "A final de 1992 terminou 1-1 após prolongamento e o Blackpool venceu 4-3 nas grandes penalidades para subir do quarto escalão."
+  },
+  {
+   "theme": "Glória nas taças",
+   "level": 3,
+   "q": "Quem marcou o golo da vitória do Blackpool ao minuto 89 na final da FA Cup de 1953?",
+   "options": ["Jimmy Armfield", "Bill Perry", "Stan Mortensen", "Stanley Matthews"],
+   "answer": 1,
+   "fact": "Bill Perry marcou o quarto golo do Blackpool ao minuto 89 e completou a reviravolta para 4-3 sobre o Bolton Wanderers."
+  },
+  {
+   "theme": "Era moderna",
+   "level": 3,
+   "q": "Que grande clube venceu o Blackpool em casa e fora na época 2010-11 da Premier League?",
+   "options": ["Arsenal", "Chelsea", "Liverpool", "Manchester United"],
+   "answer": 2,
+   "fact": "O Blackpool venceu o Liverpool por 2-1 em Anfield em outubro de 2010 e por 2-1 em Bloomfield Road em janeiro de 2011."
+  },
+  {
+   "theme": "Estádio e adeptos",
+   "level": 3,
+   "q": "O jogo do Blackpool na Championship contra que clube foi abandonado em maio de 2015 após um protesto de adeptos no relvado?",
+   "options": ["Preston North End", "Burnley", "Fleetwood Town", "Huddersfield Town"],
+   "answer": 3,
+   "fact": "Centenas de adeptos do Blackpool invadiram o relvado ao minuto 48 frente ao Huddersfield Town a 2 de maio de 2015, em protesto contra a propriedade Oyston."
+  },
+  {
+   "theme": "Identidade do clube",
+   "level": 3,
+   "q": "Em que época vestiu o Blackpool camisolas tangerina pela primeira vez?",
+   "options": ["1923-24", "1939-40", "1948-49", "1919-20"],
+   "answer": 0,
+   "fact": "O Blackpool vestiu tangerina pela primeira vez em 1923-24. Depois de experiências com riscas azuis, fixou a tangerina de vez em 1939."
+  },
+  {
+   "theme": "Recordes e origens",
+   "level": 3,
+   "q": "Com que clube local se fundiu o Blackpool antes de se instalar em Bloomfield Road?",
+   "options": ["Lytham", "South Shore", "Fleetwood Town", "Blackpool Park"],
+   "answer": 1,
+   "fact": "O Blackpool fundiu-se com o South Shore em 1900 e mudou-se para Bloomfield Road, que é a casa do clube desde então."
+  },
+  {
+   "theme": "Glória nas taças",
+   "level": 3,
+   "q": "Que clube italiano venceu o Blackpool por 2-1 na final da Taça Anglo-Italiana de 1971?",
+   "options": ["Roma", "Fiorentina", "Bologna", "Pisa"],
+   "answer": 2,
+   "fact": "O Blackpool bateu o Bologna por 2-1 a 12 de junho de 1971 e venceu a Taça Anglo-Italiana, sem o já retirado Jimmy Armfield."
+  },
+  {
+   "theme": "Recordes e origens",
+   "level": 3,
+   "q": "A vitória do Blackpool no play-off de 2007 devolveu o clube ao segundo escalão depois de quantos anos?",
+   "options": ["19 anos", "39 anos", "9 anos", "29 anos"],
+   "answer": 3,
+   "fact": "O Blackpool não jogava no segundo escalão desde 1977-78, um intervalo de 29 anos, e 2006-07 foi a sua 100.ª época na Football League."
+  },
+  {
+   "theme": "História do clube",
+   "level": 3,
+   "q": "O Blackpool sofreu descidas consecutivas em 2015 e 2016. Em que divisão caiu em 2016?",
+   "options": ["EFL League Two", "EFL League One", "The National League", "The Championship"],
+   "answer": 0,
+   "fact": "O Blackpool desceu da Championship em 2015 e da League One em 2016, chegando ao quarto escalão pela primeira vez em 15 anos."
+  },
+  {
+   "theme": "Era moderna",
+   "level": 3,
+   "q": "A vitória em casa de que clube sobre o Blackpool confirmou a descida deste da Championship em abril de 2023?",
+   "options": ["Huddersfield Town", "Millwall", "Preston North End", "Sunderland"],
+   "answer": 1,
+   "fact": "O Blackpool desceu da Championship após uma derrota em casa frente ao Millwall a 28 de abril de 2023."
+  },
+  {
+   "theme": "Lendas",
+   "level": 3,
+   "q": "Que médio da República da Irlanda ganhou a primeira internacionalização enquanto jogava no Blackpool em 2008?",
+   "options": ["David Vaughan", "Keith Southern", "Wes Hoolahan", "Charlie Adam"],
+   "answer": 2,
+   "fact": "Wes Hoolahan recebeu a primeira internacionalização pela República da Irlanda em 2008 enquanto jogava no Blackpool."
+  },
+  {
+   "theme": "Era moderna",
+   "level": 3,
+   "q": "Para que clube deixou Ian Holloway o Blackpool em novembro de 2012?",
+   "options": ["Leicester City", "Queens Park Rangers", "Millwall", "Crystal Palace"],
+   "answer": 3,
+   "fact": "Ian Holloway deixou o Blackpool a 3 de novembro de 2012 para se tornar treinador do Crystal Palace."
+  },
+  {
+   "theme": "Glória nas taças",
+   "level": 3,
+   "q": "Qual foi o resultado agregado do Blackpool frente ao Nottingham Forest na meia-final do play-off da Championship de 2010?",
+   "options": ["6-4", "3-2", "5-3", "4-3"],
+   "answer": 0,
+   "fact": "O Blackpool venceu o Nottingham Forest por 2-1 em casa e por 4-3 fora, ganhando a meia-final por 6-4 no total."
+  },
+  {
+   "theme": "Recordes e origens",
+   "level": 3,
+   "q": "A 10.ª vitória consecutiva do Blackpool em 2006-07, recorde do clube, selou a subida a que divisão?",
+   "options": ["Division Two", "The Championship", "The Premier League", "League One"],
+   "answer": 1,
+   "fact": "Uma vitória por 2-0 em 2006-07 deu ao Blackpool um recorde de 10 vitórias seguidas e a subida à Championship depois de 29 anos ausente."
+  },
+  {
+   "theme": "Lendas",
+   "level": 3,
+   "q": "Que lenda do Blackpool fez parte do plantel inglês do Mundial de 1966 mas não jogou no torneio?",
+   "options": ["Stan Mortensen", "Jimmy Hampson", "Jimmy Armfield", "Stanley Matthews"],
+   "answer": 2,
+   "fact": "Jimmy Armfield fez parte do plantel de Sir Alf Ramsey no Mundial de 1966 mas não jogou, já que George Cohen era o lateral direito de Inglaterra."
+  },
+  {
+   "theme": "Lendas",
+   "level": 3,
+   "q": "Que treinador levou o Blackpool à vitória na final do play-off da League Two de 2017?",
+   "options": ["Ian Holloway", "Neil McDonald", "Simon Grayson", "Gary Bowyer"],
+   "answer": 3,
+   "fact": "Gary Bowyer foi contratado em junho de 2016 e levou o Blackpool de volta à League One em 2017."
+  },
+  {
+   "theme": "Estádio e adeptos",
+   "level": 3,
+   "q": "Qual foi a assistência na final do play-off da Championship de 2010 vencida pelo Blackpool?",
+   "options": ["82 244", "50 947", "57 956", "23 380"],
+   "answer": 0,
+   "fact": "82 244 espetadores viram o Blackpool bater o Cardiff City por 3-2 em Wembley a 22 de maio de 2010."
+  }
+ ]
+}

@@ -1,0 +1,429 @@
+{
+  "id": "manchester-city",
+  "questions": [
+    {
+      "theme": "Origens e identidade",
+      "level": 1,
+      "q": "Em que ano foi fundado o Manchester City?",
+      "options": ["1878", "1880", "1885", "1894"],
+      "answer": 1,
+      "fact": "O Manchester City foi fundado em 1880 como St. Mark's (West Gorton). O clube tornou-se Ardwick AFC em 1887 e depois Manchester City a 16 de abril de 1894."
+    },
+    {
+      "theme": "Origens e identidade",
+      "level": 1,
+      "q": "Com que nome foi o clube fundado em 1880?",
+      "options": ["St. Mark's (West Gorton)", "Ardwick AFC", "Manchester City", "Newton Heath"],
+      "answer": 0,
+      "fact": "O clube foi fundado em 1880 na zona de West Gorton, em Manchester, como St. Mark's (West Gorton), antes de se tornar Ardwick AFC em 1887."
+    },
+    {
+      "theme": "Origens e identidade",
+      "level": 1,
+      "q": "Em que ano adotou o clube o nome Manchester City?",
+      "options": ["1880", "1887", "1894", "1902"],
+      "answer": 2,
+      "fact": "A 16 de abril de 1894, o Ardwick AFC passou a chamar-se Manchester City. O clube adotou também a camisola azul-celeste, que continua a ser a sua marca."
+    },
+    {
+      "theme": "Maine Road e Etihad Stadium",
+      "level": 1,
+      "q": "Em que estádio joga o Manchester City em casa?",
+      "options": ["Old Trafford", "Maine Road", "Etihad Stadium", "Anfield"],
+      "answer": 2,
+      "fact": "O Etihad Stadium, no leste de Manchester, é a casa do City desde 2003. Chamava-se City of Manchester Stadium e tem o nome Etihad desde 2011."
+    },
+    {
+      "theme": "Maine Road e Etihad Stadium",
+      "level": 1,
+      "q": "Em que estádio jogou o Manchester City de 1923 a 2003?",
+      "options": ["Highbury", "Maine Road", "Villa Park", "Goodison Park"],
+      "answer": 1,
+      "fact": "Maine Road, em Moss Side, abriu em 1923. O City jogou lá 80 anos antes de se mudar para o City of Manchester Stadium em 2003."
+    },
+    {
+      "theme": "Premier League e palmarés",
+      "level": 1,
+      "q": "Quantos títulos da liga inglesa tinha o Manchester City ganho depois da época 2025–26?",
+      "options": ["8", "9", "10", "11"],
+      "answer": 2,
+      "fact": "O City ganhou dez títulos da liga inglesa: 1937, 1968, 2012, 2014, 2018, 2019, 2021, 2022, 2023 e 2024. O último título da Premier League chegou em 2023–24."
+    },
+    {
+      "theme": "Taças nacionais",
+      "level": 1,
+      "q": "Quantas FA Cups tinha o Manchester City ganho depois da vitória de 2026?",
+      "options": ["6", "7", "8", "9"],
+      "answer": 2,
+      "fact": "O City ganhou oito FA Cups: em 1904, 1934, 1956, 1969, 2011, 2019, 2023 e 2026. A mais recente chegou com uma vitória por 1–0 sobre o Chelsea a 16 de maio de 2026."
+    },
+    {
+      "theme": "Taças nacionais",
+      "level": 1,
+      "q": "Qual foi o resultado quando o Manchester City venceu o Watford na final da FA Cup de 2019?",
+      "options": ["3–0", "4–0", "6–0", "5–0"],
+      "answer": 2,
+      "fact": "A 18 de maio de 2019, em Wembley, o City goleou o Watford por 6–0. É a maior vitória numa final da FA Cup, a par do 6–0 do Bury em 1903, e o City completou o triplete nacional."
+    },
+    {
+      "theme": "Europa e Liga dos Campeões",
+      "level": 1,
+      "q": "Em que ano ganhou o Manchester City a sua primeira Liga dos Campeões?",
+      "options": ["2019", "2021", "2023", "2024"],
+      "answer": 2,
+      "fact": "A 10 de junho de 2023, em Istambul, o City venceu o Inter Milan por 1–0 na final e ganhou a sua primeira Liga dos Campeões. Nessa época, o clube completou também o triplete Premier League, FA Cup e Liga dos Campeões."
+    },
+    {
+      "theme": "Anos 1930–1970",
+      "level": 1,
+      "q": "Que guarda-redes alemão jogou os últimos 17 minutos da final da FA Cup de 1956 com o pescoço fraturado?",
+      "options": ["Frank Swift", "Bert Trautmann", "Joe Corrigan", "Peter Shilton"],
+      "answer": 1,
+      "fact": "A 5 de maio de 1956, em Wembley, Bert Trautmann lesionou-se no pescoço mas ficou em campo. O City venceu o Birmingham por 3–1 e ganhou a sua terceira FA Cup."
+    },
+    {
+      "theme": "Lendas do clube",
+      "level": 1,
+      "q": "Que avançado argentino marcou o golo decisivo aos 93 minutos que deu ao Manchester City o título de 2012 contra o QPR?",
+      "options": ["Carlos Tevez", "Pablo Zabaleta", "David Silva", "Sergio Agüero"],
+      "answer": 3,
+      "fact": "A 13 de maio de 2012, Sergio Agüero marcou aos 93 minutos para dar ao City uma vitória por 3–2 sobre o QPR na última jornada. O City era campeão inglês pela primeira vez desde 1968."
+    },
+    {
+      "theme": "Treinadores e direção",
+      "level": 1,
+      "q": "Quem é o treinador do Manchester City desde 29 de junho de 2026?",
+      "options": ["Pep Guardiola", "Enzo Maresca", "Mikel Arteta", "Roberto Mancini"],
+      "answer": 1,
+      "fact": "Enzo Maresca sucedeu a Pep Guardiola a 29 de junho de 2026, assinando um contrato de três anos. Antigo assistente de Guardiola no triplete de 2022–23, tinha treinado antes o Chelsea."
+    },
+    {
+      "theme": "Época 2026–27",
+      "level": 1,
+      "q": "Qual foi o resultado quando o Manchester City jogou com o Arsenal na Supertaça de Inglaterra de 2026?",
+      "options": ["0–1", "0–3", "1–2", "0–2"],
+      "answer": 1,
+      "fact": "A 16 de agosto de 2026, no Principality Stadium, em Cardiff, o Arsenal venceu o City por 3–0, com golos de Calafiori, Havertz e Ødegaard. Foi o primeiro jogo oficial de Enzo Maresca como treinador do City."
+    },
+    {
+      "theme": "Adeptos e cultura",
+      "level": 1,
+      "q": "Que alcunha é dada aos jogadores e adeptos do Manchester City?",
+      "options": ["The Red Devils", "The Citizens (ou Sky Blues)", "The Gunners", "The Toffees"],
+      "answer": 1,
+      "fact": "Os jogadores e adeptos do City são chamados Citizens, ou Cityzens, e Sky Blues por causa da camisola azul-celeste."
+    },
+    {
+      "theme": "Rivalidades",
+      "level": 1,
+      "q": "Contra que clube joga o Manchester City o dérbi de Manchester?",
+      "options": ["Liverpool", "Manchester United", "Everton", "Leeds United"],
+      "answer": 1,
+      "fact": "O dérbi de Manchester opõe o City ao Manchester United, os dois grandes clubes da cidade. O City venceu, nomeadamente, por 6–1 em Old Trafford a 23 de outubro de 2011."
+    },
+    {
+      "theme": "Maine Road e Etihad Stadium",
+      "level": 2,
+      "q": "Para que grande evento foi construído o City of Manchester Stadium?",
+      "options": ["Os Jogos Olímpicos de 2012", "Os Jogos da Commonwealth de 2002", "O Mundial de 1966", "O Euro 1996"],
+      "answer": 1,
+      "fact": "O estádio foi construído para os Jogos da Commonwealth de 2002, em Manchester. Foi depois adaptado ao futebol e tornou-se a casa do City em 2003."
+    },
+    {
+      "theme": "Maine Road e Etihad Stadium",
+      "level": 2,
+      "q": "Como se chama a bancada norte do Etihad Stadium desde maio de 2026?",
+      "options": ["The Sir Alex Ferguson Stand", "The Sir Bobby Charlton Stand", "The Pep Guardiola Stand", "The Bill Shankly Stand"],
+      "answer": 2,
+      "fact": "Em maio de 2026, o City anunciou que a bancada norte ampliada teria o nome de Pep Guardiola. A ampliação acrescentou mais de 7 000 lugares e levou a capacidade do estádio para mais de 61 000."
+    },
+    {
+      "theme": "Premier League e palmarés",
+      "level": 2,
+      "q": "Em que ano ganhou o Manchester City o seu primeiro título da Premier League?",
+      "options": ["2008", "2010", "2012", "2014"],
+      "answer": 2,
+      "fact": "A 13 de maio de 2012, o City ganhou a Premier League de 2011–12 graças ao golo de Sergio Agüero aos 93 minutos contra o QPR (3–2). Foi o seu primeiro título de liga desde 1968."
+    },
+    {
+      "theme": "Premier League e palmarés",
+      "level": 2,
+      "q": "Quantos pontos somou o Manchester City na sua época recorde de 2017–18 na Premier League?",
+      "options": ["95 pontos", "98 pontos", "100 pontos", "102 pontos"],
+      "answer": 2,
+      "fact": "Com 32 vitórias, 4 empates e 2 derrotas, o City chegou aos 100 pontos em 2017–18, um recorde da Premier League. A equipa marcou ainda 106 golos, outro recorde da competição."
+    },
+    {
+      "theme": "Premier League e palmarés",
+      "level": 2,
+      "q": "Em que época ganhou o Manchester City um quarto título consecutivo da liga inglesa?",
+      "options": ["2018–19", "2020–21", "2023–24", "2024–25"],
+      "answer": 2,
+      "fact": "Em 2023–24, o City tornou-se o primeiro clube masculino da história da liga inglesa a ganhar quatro títulos consecutivos (2021, 2022, 2023, 2024), com 91 pontos."
+    },
+    {
+      "theme": "Taças nacionais",
+      "level": 2,
+      "q": "Que equipa venceu o Manchester City por 2–0 na final da Taça da Liga de 2026?",
+      "options": ["Chelsea", "Arsenal", "Newcastle United", "Tottenham Hotspur"],
+      "answer": 1,
+      "fact": "A 22 de março de 2026, em Wembley, o City venceu o Arsenal por 2–0 com um bis de Nico O'Reilly e ganhou a sua nona Taça da Liga. Pep Guardiola tornou-se o primeiro treinador a ganhar a competição cinco vezes."
+    },
+    {
+      "theme": "Taças nacionais",
+      "level": 2,
+      "q": "Que jogador marcou o único golo da final da FA Cup de 2026, ganha por 1–0 contra o Chelsea?",
+      "options": ["Erling Haaland", "Phil Foden", "Antoine Semenyo", "Rayan Cherki"],
+      "answer": 2,
+      "fact": "A 16 de maio de 2026, em Wembley, Antoine Semenyo, contratado ao Bournemouth em janeiro, marcou com um remate certeiro aos 72 minutos e deu ao City a sua oitava FA Cup (1–0). Foi o 20.º grande troféu de Guardiola no clube."
+    },
+    {
+      "theme": "Europa e Liga dos Campeões",
+      "level": 2,
+      "q": "Quem marcou o único golo da final da Liga dos Campeões de 2023 contra o Inter Milan?",
+      "options": ["Kevin De Bruyne", "Rodri", "Erling Haaland", "İlkay Gündoğan"],
+      "answer": 1,
+      "fact": "Rodri marcou aos 68 minutos para vencer por 1–0 o Inter a 10 de junho de 2023, em Istambul. O City ganhou o primeiro triplete da sua história."
+    },
+    {
+      "theme": "Europa e Liga dos Campeões",
+      "level": 2,
+      "q": "Que clube venceu o Manchester City por 1–0 na final da Liga dos Campeões de 2021?",
+      "options": ["Liverpool", "Real Madrid", "Chelsea", "Bayern Munich"],
+      "answer": 2,
+      "fact": "A 29 de maio de 2021, no Porto, o Chelsea venceu por 1–0 graças a Kai Havertz. Foi a primeira final da Liga dos Campeões da história do City."
+    },
+    {
+      "theme": "Recordes e estatísticas",
+      "level": 2,
+      "q": "Quem é o melhor marcador de sempre do Manchester City?",
+      "options": ["Eric Brook", "Tommy Johnson", "Colin Bell", "Sergio Agüero"],
+      "answer": 3,
+      "fact": "Sergio Agüero marcou 260 golos em 390 jogos pelo City entre 2011 e 2021. Em dezembro de 2026, Erling Haaland é segundo com 178 golos em 216 jogos, à frente de Eric Brook (177)."
+    },
+    {
+      "theme": "Recordes e estatísticas",
+      "level": 2,
+      "q": "Quantos golos marcou Erling Haaland na Premier League em 2022–23?",
+      "options": ["30", "32", "36", "38"],
+      "answer": 2,
+      "fact": "Na primeira época em Inglaterra, Erling Haaland marcou 36 golos em 35 jogos da Premier League, um recorde para uma época de 38 jornadas. Marcou 52 golos em todas as competições."
+    },
+    {
+      "theme": "Treinadores e direção",
+      "level": 2,
+      "q": "Que grupo comprou o Manchester City em 2008?",
+      "options": ["Um consórcio americano liderado por Todd Boehly", "O Abu Dhabi United Group (xeque Mansour)", "O grupo INEOS de Jim Ratcliffe", "O fundo soberano do Catar (QSI)"],
+      "answer": 1,
+      "fact": "Em setembro de 2008, o Abu Dhabi United Group, liderado pelo xeque Mansour, comprou o City. O clube pertence atualmente ao City Football Group, presidido por Khaldoon Al Mubarak."
+    },
+    {
+      "theme": "Época 2025–26",
+      "level": 2,
+      "q": "Onde terminou o Manchester City na classificação final da Premier League de 2025–26?",
+      "options": ["2.º", "1.º", "3.º", "4.º"],
+      "answer": 0,
+      "fact": "O City terminou em segundo lugar com 78 pontos (23 vitórias, 9 empates, 6 derrotas), a sete pontos do campeão Arsenal (85 pontos)."
+    },
+    {
+      "theme": "Época 2025–26",
+      "level": 2,
+      "q": "Que dois troféus ganhou o Manchester City na época 2025–26?",
+      "options": ["A Premier League e a FA Cup", "A Liga dos Campeões e a Taça da Liga", "A Taça da Liga e a FA Cup", "A FA Cup e a Supertaça de Inglaterra"],
+      "answer": 2,
+      "fact": "O City fez a dobradinha nas taças nacionais em 2025–26: uma vitória por 2–0 sobre o Arsenal na final da Taça da Liga a 22 de março e depois uma vitória por 1–0 sobre o Chelsea na final da FA Cup a 16 de maio. Foi o 20.º grande troféu de Guardiola no City."
+    },
+    {
+      "theme": "Época 2025–26",
+      "level": 2,
+      "q": "Que jogador do Manchester City ganhou a Bota de Ouro da Premier League de 2025–26?",
+      "options": ["Antoine Semenyo", "Igor Thiago", "Cole Palmer", "Erling Haaland"],
+      "answer": 3,
+      "fact": "Erling Haaland foi o melhor marcador da Premier League de 2025–26 com 27 golos, a sua terceira Bota de Ouro em quatro épocas. Igor Thiago (Brentford) ficou em segundo com 22 golos e Antoine Semenyo em terceiro com 17."
+    },
+    {
+      "theme": "Época 2026–27",
+      "level": 2,
+      "q": "Qual foi o resultado do jogo do Manchester City contra o Chelsea a 12 de dezembro de 2026, no Etihad Stadium?",
+      "options": ["2–2", "3–3", "3–2", "1–1"],
+      "answer": 1,
+      "fact": "City e Chelsea empataram 3–3: Haaland (52.º minuto) e Iliman Ndiaye (62.º) tinham dado a volta ao jogo antes de golos de Morgan Rogers e Cole Palmer em rápida sucessão, e depois um autogolo de Levi Colwill aos 84 minutos. O City manteve o segundo lugar com 28 pontos após 15 jogos."
+    },
+    {
+      "theme": "Adeptos e cultura",
+      "level": 2,
+      "q": "Que canção é o hino não oficial do Manchester City, cantado pelos adeptos no Etihad Stadium?",
+      "options": ["Blue Moon", "You'll Never Walk Alone", "Glory Glory Man United", "Abide With Me"],
+      "answer": 0,
+      "fact": "Ao longo das décadas, 'Blue Moon' tornou-se o hino não oficial dos adeptos do City. A canção é regularmente cantada antes dos grandes jogos no Etihad Stadium."
+    },
+    {
+      "theme": "Rivalidades",
+      "level": 2,
+      "q": "Qual foi o resultado quando o Manchester City venceu o Manchester United em Old Trafford a 23 de outubro de 2011?",
+      "options": ["3–0", "4–1", "6–1", "5–0"],
+      "answer": 2,
+      "fact": "A 23 de outubro de 2011, o City goleou o Manchester United por 6–1 em Old Trafford, com um bis de Mario Balotelli e outro de Edin Džeko. O 'Why Always Me?' de Balotelli continua famoso."
+    },
+    {
+      "theme": "Transferências e era moderna",
+      "level": 2,
+      "q": "Que avançado argentino contratou o Manchester City ao Atlético Madrid em 2011?",
+      "options": ["Carlos Tevez", "Gonzalo Higuaín", "Sergio Agüero", "Ezequiel Lavezzi"],
+      "answer": 2,
+      "fact": "No verão de 2011, Sergio Agüero chegou do Atlético Madrid. Na primeira época, marcou o golo decisivo contra o QPR na última jornada e deu o título da Premier League ao City."
+    },
+    {
+      "theme": "Transferências e era moderna",
+      "level": 2,
+      "q": "Que guarda-redes italiano contratou o Manchester City ao Paris Saint-Germain a 2 de setembro de 2025?",
+      "options": ["Ederson", "Gianluigi Donnarumma", "Marco Carnesecchi", "Guglielmo Vicario"],
+      "answer": 1,
+      "fact": "Donnarumma assinou um contrato de cinco anos a 2 de setembro de 2025, no mesmo dia em que Ederson saiu para o Fenerbahçe. Na primeira época, jogou 43 encontros e manteve 15 jogos sem sofrer golos na Premier League, atrás de David Raya (19) na corrida à Luva de Ouro."
+    },
+    {
+      "theme": "Origens e identidade",
+      "level": 3,
+      "q": "Como se chamava o clube entre 1887 e 1894?",
+      "options": ["St. Mark's (West Gorton)", "Ardwick AFC", "Manchester United", "Newton Heath LYR"],
+      "answer": 1,
+      "fact": "Em 1887, o St. Mark's passou a Ardwick AFC. A 16 de abril de 1894, o clube passou a chamar-se Manchester City."
+    },
+    {
+      "theme": "Europa e Liga dos Campeões",
+      "level": 3,
+      "q": "Que competição europeia ganhou o Manchester City em 1970 ao vencer o Górnik Zabrze por 2–1 em Viena?",
+      "options": ["A Taça UEFA", "A Taça dos Vencedores de Taças", "A Liga dos Campeões", "A Supertaça Europeia"],
+      "answer": 1,
+      "fact": "A 29 de abril de 1970, o City venceu o clube polaco Górnik Zabrze por 2–1 em Viena, graças a Neil Young e Francis Lee. Foi o primeiro troféu europeu do clube, na mesma época da Taça da Liga."
+    },
+    {
+      "theme": "Anos 1930–1970",
+      "level": 3,
+      "q": "Em que ano ganhou o Manchester City o seu primeiro título da liga inglesa?",
+      "options": ["1904", "1956", "1937", "1968"],
+      "answer": 2,
+      "fact": "O City foi campeão da First Division em 1936–37. Foi o primeiro dos dez títulos da liga inglesa do clube."
+    },
+    {
+      "theme": "Anos 1930–1970",
+      "level": 3,
+      "q": "Que treinador levou o Manchester City ao título de liga de 1967–68?",
+      "options": ["Malcolm Allison", "Matt Busby", "Joe Mercer", "Brian Clough"],
+      "answer": 2,
+      "fact": "Joe Mercer treinou o City de 1965 a 1971, assistido por Malcolm Allison. O City foi campeão em 1968 depois de uma vitória por 4–3 em Newcastle na última jornada."
+    },
+    {
+      "theme": "Anos 1930–1970",
+      "level": 3,
+      "q": "Quem foi o capitão icónico do Manchester City nos sucessos de 1968, 1969 e 1970?",
+      "options": ["Colin Bell", "Mike Summerbee", "Francis Lee", "Tony Book"],
+      "answer": 3,
+      "fact": "Tony Book, que chegou do Bath City em 1966, foi capitão do City no título de liga de 1968, na FA Cup de 1969 e na Taça da Liga e na Taça dos Vencedores de Taças de 1970. Mais tarde tornou-se treinador do clube."
+    },
+    {
+      "theme": "Lendas do clube",
+      "level": 3,
+      "q": "Que capitão do Manchester City marcou o golo decisivo contra o Leicester a 6 de maio de 2019?",
+      "options": ["Nicolas Otamendi", "Vincent Kompany", "Aymeric Laporte", "Kyle Walker"],
+      "answer": 1,
+      "fact": "A 6 de maio de 2019, Vincent Kompany atirou de 25 jardas aos 70 minutos para dar ao City uma vitória por 1–0 sobre o Leicester, um resultado vital no triunfo de 2018–19."
+    },
+    {
+      "theme": "Lendas do clube",
+      "level": 3,
+      "q": "Que lendário médio do Manchester City tem a alcunha de 'King Colin'?",
+      "options": ["Mike Summerbee", "Francis Lee", "Colin Bell", "Tony Book"],
+      "answer": 2,
+      "fact": "Colin Bell, médio do City de 1966 a 1979, tinha a alcunha de 'King Colin' entre os adeptos. Uma bancada do Etihad Stadium tem o seu nome."
+    },
+    {
+      "theme": "Recordes e estatísticas",
+      "level": 3,
+      "q": "Que jogador detém o recorde de jogos pelo Manchester City em todas as competições?",
+      "options": ["Alan Oakes", "Mike Doyle", "Joe Corrigan", "David Silva"],
+      "answer": 0,
+      "fact": "Alan Oakes jogou 680 encontros pelo City entre 1959 e 1976, incluindo 565 na liga, o que continua a ser o recorde de jogos do clube."
+    },
+    {
+      "theme": "Recordes e estatísticas",
+      "level": 3,
+      "q": "Quantas assistências deu Kevin De Bruyne na Premier League em 2019–20?",
+      "options": ["16", "18", "20", "22"],
+      "answer": 2,
+      "fact": "Com 20 assistências em 2019–20, Kevin De Bruyne igualou o recorde de Thierry Henry numa só época da Premier League (20, em 2002–03)."
+    },
+    {
+      "theme": "Treinadores e direção",
+      "level": 3,
+      "q": "Quantos grandes troféus ganhou Pep Guardiola em dez anos como treinador do Manchester City?",
+      "options": ["14", "16", "20", "24"],
+      "answer": 2,
+      "fact": "Entre 2016 e 2026, Pep Guardiola ganhou 20 grandes troféus com o City, incluindo seis títulos da Premier League, a Liga dos Campeões de 2023 e o triplete de 2022–23. Deixou o clube em maio de 2026."
+    },
+    {
+      "theme": "Época 2025–26",
+      "level": 3,
+      "q": "Que clube eliminou o Manchester City nos oitavos de final da Liga dos Campeões de 2025–26?",
+      "options": ["Bayern Munich", "Real Madrid", "Inter Milan", "Barcelona"],
+      "answer": 1,
+      "fact": "Em março de 2026, o Real Madrid eliminou o City por 5–1 no total nos oitavos de final da Liga dos Campeões."
+    },
+    {
+      "theme": "Época 2026–27",
+      "level": 3,
+      "q": "Com quantas vitórias consecutivas começou o Manchester City a época 2026–27 da Premier League?",
+      "options": ["4", "7", "5", "9"],
+      "answer": 1,
+      "fact": "Em agosto–outubro de 2026, o City ganhou os primeiros sete jogos da Premier League com Enzo Maresca, incluindo fora de casa contra o Manchester United e o Liverpool. Maresca tornou-se o primeiro treinador a ganhar os primeiros sete jogos da Premier League à frente de um clube."
+    },
+    {
+      "theme": "Adeptos e cultura",
+      "level": 3,
+      "q": "Que celebração adotaram os adeptos do Manchester City depois do jogo da Liga Europa contra o Lech Poznań a 21 de outubro de 2010?",
+      "options": ["O bater de palmas viking", "A ola", "O Poznań", "O haka"],
+      "answer": 2,
+      "fact": "Nessa noite, os 6 000 adeptos do Lech Poznań iniciaram a sua celebração virando as costas ao relvado e saltando em uníssono. Os adeptos do City adotaram-na depois do hat-trick de Emmanuel Adebayor (3–1)."
+    },
+    {
+      "theme": "Rivalidades",
+      "level": 3,
+      "q": "Que jogador marcou o único golo da meia-final da FA Cup de 2011, ganha por 1–0 contra o Manchester United em Wembley?",
+      "options": ["Sergio Agüero", "Carlos Tevez", "Yaya Touré", "David Silva"],
+      "answer": 2,
+      "fact": "A 16 de abril de 2011, Yaya Touré marcou aos 52 minutos contra o Manchester United e levou o City à final da FA Cup. O City venceu depois o Stoke por 1–0 e ganhou o seu primeiro troféu desde 1976."
+    },
+    {
+      "theme": "Transferências e era moderna",
+      "level": 3,
+      "q": "Que defesa inglês contratou o Manchester City ao Crystal Palace em janeiro de 2026?",
+      "options": ["Levi Colwill", "Jarrad Branthwaite", "Fikayo Tomori", "Marc Guéhi"],
+      "answer": 3,
+      "fact": "A 19 de janeiro de 2026, Marc Guéhi, capitão do Crystal Palace e vencedor da FA Cup de 2025, juntou-se ao City. Marcou nomeadamente o golo do empate de cabeça na vitória por 2–1 sobre o Bournemouth a 23 de agosto de 2026."
+    },
+    {
+      "theme": "Números e curiosidades",
+      "level": 3,
+      "q": "Qual é a capacidade do Etihad Stadium depois da abertura da bancada Pep Guardiola em maio de 2026?",
+      "options": ["52 900 lugares", "61 038 lugares", "55 000 lugares", "68 000 lugares"],
+      "answer": 1,
+      "fact": "A ampliação da antiga bancada norte, em obras desde o final de 2023, acrescentou mais de 7 000 lugares e levou a capacidade do Etihad Stadium para 61 038. Foi inaugurada a 24 de maio de 2026, no último jogo de Guardiola."
+    },
+    {
+      "theme": "Números e curiosidades",
+      "level": 3,
+      "q": "A 10 de janeiro de 2026, qual foi o resultado quando o Manchester City venceu o Exeter City na FA Cup?",
+      "options": ["8–0", "9–0", "10–1", "11–0"],
+      "answer": 2,
+      "fact": "Na terceira eliminatória da FA Cup de 2025–26, o City venceu o Exeter City por 10–1 em casa, a sua maior vitória da época."
+    },
+    {
+      "theme": "Números e curiosidades",
+      "level": 3,
+      "q": "Que clube brasileiro venceu o Manchester City por 4–0 na final do Mundial de Clubes da FIFA em dezembro de 2023?",
+      "options": ["Palmeiras", "Fluminense", "Flamengo", "Botafogo"],
+      "answer": 1,
+      "fact": "A 22 de dezembro de 2023, em Jeddah, o City venceu o Fluminense por 4–0 (bis de Julián Álvarez, golo de Phil Foden e autogolo de Nino) e ganhou o seu primeiro Mundial de Clubes. O City tornou-se o primeiro clube inglês a deter em simultâneo a Liga dos Campeões, a Premier League, a FA Cup, a Supertaça Europeia e o Mundial de Clubes."
+    }
+  ]
+}

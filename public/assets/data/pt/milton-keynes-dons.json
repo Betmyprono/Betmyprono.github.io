@@ -1,0 +1,694 @@
+{
+ "id": "milton-keynes-dons",
+ "questions": [
+  {
+   "theme": "Identidade do clube",
+   "level": 1,
+   "q": "Qual é a alcunha do Milton Keynes Dons?",
+   "options": [
+    "The Dons",
+    "The Cows",
+    "The Magpies",
+    "The U's"
+   ],
+   "answer": 0,
+   "fact": "O MK Dons é conhecido como os Dons, uma alcunha herdada do Wimbledon, o clube de Londres que se mudou para Milton Keynes em 2004."
+  },
+  {
+   "theme": "Identidade do clube",
+   "level": 1,
+   "q": "Qual é o estádio do MK Dons?",
+   "options": [
+    "National Hockey Stadium",
+    "Stadium MK",
+    "Kassam Stadium",
+    "Field Mill"
+   ],
+   "answer": 1,
+   "fact": "O MK Dons joga no Stadium MK desde 2007. O estádio, com 30.500 lugares, foi construído para o clube em Denbigh, Milton Keynes."
+  },
+  {
+   "theme": "Recordes e origens",
+   "level": 1,
+   "q": "Em que ano foi fundado o Milton Keynes Dons?",
+   "options": [
+    "1889",
+    "2002",
+    "2004",
+    "1999"
+   ],
+   "answer": 2,
+   "fact": "O MK Dons foi fundado em 21 de junho de 2004, depois da mudança do Wimbledon para Milton Keynes, e o clube considera-se um novo clube desde 2006."
+  },
+  {
+   "theme": "Identidade do clube",
+   "level": 1,
+   "q": "De que cidade é o Milton Keynes Dons?",
+   "options": [
+    "Northampton",
+    "Luton",
+    "Cambridge",
+    "Milton Keynes"
+   ],
+   "answer": 3,
+   "fact": "O clube está sediado em Milton Keynes, Buckinghamshire, uma cidade nova famosa pelas suas estradas em grelha e rotundas."
+  },
+  {
+   "theme": "Identidade do clube",
+   "level": 1,
+   "q": "Qual é a cor tradicional da camisola do MK Dons em casa?",
+   "options": [
+    "Branco",
+    "Vermelho",
+    "Azul",
+    "Amarelo"
+   ],
+   "answer": 0,
+   "fact": "O MK Dons joga com camisolas brancas com apontamentos vermelhos e pretos, as cores adotadas quando o clube foi renomeado em 2004."
+  },
+  {
+   "theme": "Estádio e adeptos",
+   "level": 1,
+   "q": "Qual é a capacidade do Stadium MK?",
+   "options": [
+    "Cerca de 12.500",
+    "Cerca de 30.500",
+    "Cerca de 19.800",
+    "Cerca de 10.000"
+   ],
+   "answer": 1,
+   "fact": "O Stadium MK tem capacidade para 30.500 espectadores e é um dos maiores estádios das divisões inferiores inglesas."
+  },
+  {
+   "theme": "Era moderna",
+   "level": 1,
+   "q": "Em que divisão joga o MK Dons na época 2026-27?",
+   "options": [
+    "League Two",
+    "Championship",
+    "League One",
+    "National League"
+   ],
+   "answer": 2,
+   "fact": "O MK Dons subiu da League Two como vice-campeão em 2025-26 e regressou à League One."
+  },
+  {
+   "theme": "História do clube",
+   "level": 1,
+   "q": "Que clube de Londres se mudou para Milton Keynes para se tornar o MK Dons?",
+   "options": [
+    "Charlton Athletic",
+    "Crystal Palace",
+    "Millwall",
+    "Wimbledon"
+   ],
+   "answer": 3,
+   "fact": "O Wimbledon, fundado no sul de Londres em 1889, mudou-se para Milton Keynes em 2003-04 e foi renomeado Milton Keynes Dons em 2004."
+  },
+  {
+   "theme": "Estádio e adeptos",
+   "level": 1,
+   "q": "Que estádio usou o MK Dons antes de se mudar para o Stadium MK?",
+   "options": [
+    "National Hockey Stadium",
+    "Plough Lane",
+    "Selhurst Park",
+    "The County Ground"
+   ],
+   "answer": 0,
+   "fact": "O MK Dons jogou no National Hockey Stadium, um recinto convertido de hóquei no gelo, de 2004 a 2007."
+  },
+  {
+   "theme": "Identidade do clube",
+   "level": 1,
+   "q": "Que escultura famosa está em Milton Keynes e aparece nas imagens da cidade do clube?",
+   "options": [
+    "The Angel of the North",
+    "The Concrete Cows",
+    "The Iron Bridge",
+    "The White Horse"
+   ],
+   "answer": 1,
+   "fact": "As Concrete Cows, uma escultura de um rebanho de vacas de Liz Leyh, são o marco mais conhecido de Milton Keynes."
+  },
+  {
+   "theme": "Lendas",
+   "level": 1,
+   "q": "Que treinador levou o MK Dons ao título da League Two e ao EFL Trophy em 2007-08?",
+   "options": [
+    "Karl Robinson",
+    "Roberto Di Matteo",
+    "Paul Ince",
+    "Paul Warne"
+   ],
+   "answer": 2,
+   "fact": "Paul Ince treinou o MK Dons em 2007-08 e ganhou o título da League Two e o Football League Trophy na primeira época do clube no Stadium MK."
+  },
+  {
+   "theme": "Lendas",
+   "level": 1,
+   "q": "Quem detém o recorde de mais jogos pelo MK Dons?",
+   "options": [
+    "Izale McLeod",
+    "David Martin",
+    "Luke Chadwick",
+    "Dean Lewington"
+   ],
+   "answer": 3,
+   "fact": "Dean Lewington fez 917 jogos pelo MK Dons entre 2004 e 2025, incluindo 791 na liga."
+  },
+  {
+   "theme": "Lendas",
+   "level": 1,
+   "q": "Quem é o melhor marcador de sempre do MK Dons?",
+   "options": [
+    "Izale McLeod",
+    "Aaron Wilbraham",
+    "Dean Bowditch",
+    "Sam Baldock"
+   ],
+   "answer": 0,
+   "fact": "Izale McLeod marcou 71 golos pelo MK Dons em duas passagens, um recorde do clube."
+  },
+  {
+   "theme": "Era moderna",
+   "level": 1,
+   "q": "Como ganhou o MK Dons a subida em 2025-26?",
+   "options": [
+    "Como campeão da League Two",
+    "Como vice-campeão da League Two",
+    "Através dos play-offs",
+    "Como terceiro classificado"
+   ],
+   "answer": 1,
+   "fact": "O MK Dons terminou em segundo na League Two em 2025-26 com Paul Warne, subindo com um jogo de reserva mas perdendo o título para o Bromley."
+  },
+  {
+   "theme": "Lendas",
+   "level": 1,
+   "q": "Que jovem formado no MK Dons se juntou ao Tottenham Hotspur em 2015?",
+   "options": [
+    "Sam Baldock",
+    "Daniel Powell",
+    "Dele Alli",
+    "Alex Gilbey"
+   ],
+   "answer": 2,
+   "fact": "Dele Alli saiu da academia do MK Dons, jogou 88 partidas e marcou 24 golos antes de se juntar ao Tottenham em 2015."
+  },
+  {
+   "theme": "Estádio e adeptos",
+   "level": 2,
+   "q": "Em que ano abriu o Stadium MK?",
+   "options": [
+    "2004",
+    "2001",
+    "2010",
+    "2007"
+   ],
+   "answer": 3,
+   "fact": "O Stadium MK abriu em 18 de julho de 2007 com um amigável contra uma equipa jovem do Chelsea, e o MK Dons mudou-se para lá na época 2007-08."
+  },
+  {
+   "theme": "Estádio e adeptos",
+   "level": 2,
+   "q": "Que clube foi o adversário no primeiro jogo do Stadium MK em julho de 2007?",
+   "options": [
+    "Chelsea",
+    "Arsenal",
+    "Tottenham Hotspur",
+    "Liverpool"
+   ],
+   "answer": 0,
+   "fact": "Uma equipa jovem do Chelsea disputou o primeiro jogo no Stadium MK em 18 de julho de 2007, diante de uma multidão limitada."
+  },
+  {
+   "theme": "Glória nas taças",
+   "level": 2,
+   "q": "Que clube derrotou o MK Dons por 2-0 na final do Football League Trophy de 2008?",
+   "options": [
+    "Bristol City",
+    "Grimsby Town",
+    "Wigan Athletic",
+    "Stockport County"
+   ],
+   "answer": 1,
+   "fact": "O MK Dons bateu o Grimsby Town por 2-0 em Wembley em 30 de março de 2008 para ganhar o Football League Trophy, o seu primeiro troféu profissional."
+  },
+  {
+   "theme": "Palmarés",
+   "level": 2,
+   "q": "O MK Dons garantiu o título da League Two de 2007-08 com uma vitória por 2-1 em que clube?",
+   "options": [
+    "Chesterfield",
+    "Wycombe Wanderers",
+    "Bradford City",
+    "Barnet"
+   ],
+   "answer": 2,
+   "fact": "Golos de Jude Stirling e Lloyd Dyer deram ao MK Dons uma vitória por 2-1 em Bradford City que selou o título da League Two de 2007-08."
+  },
+  {
+   "theme": "Lendas",
+   "level": 2,
+   "q": "Que treinador levou o MK Dons à subida à Championship em 2015?",
+   "options": [
+    "Paul Ince",
+    "Roberto Di Matteo",
+    "Paul Tisdale",
+    "Karl Robinson"
+   ],
+   "answer": 3,
+   "fact": "Karl Robinson treinou o MK Dons de 2010 a 2016 e levou-o à Championship em 2015-16."
+  },
+  {
+   "theme": "Lendas",
+   "level": 2,
+   "q": "Que idade tinha Karl Robinson quando se tornou treinador do MK Dons em 2010?",
+   "options": [
+    "29",
+    "35",
+    "26",
+    "41"
+   ],
+   "answer": 0,
+   "fact": "Karl Robinson tinha 29 anos quando foi nomeado em maio de 2010, tornando-se o treinador mais jovem da Football League na altura."
+  },
+  {
+   "theme": "Glória nas taças",
+   "level": 2,
+   "q": "Que clube derrotou o MK Dons por 4-0 na League Cup em 2014?",
+   "options": [
+    "Manchester City",
+    "Manchester United",
+    "Arsenal",
+    "Liverpool"
+   ],
+   "answer": 1,
+   "fact": "O MK Dons bateu o Manchester United por 4-0 no Stadium MK na segunda ronda da League Cup em agosto de 2014, um dos resultados mais famosos do clube."
+  },
+  {
+   "theme": "Recordes e origens",
+   "level": 2,
+   "q": "Que clube derrotou o MK Dons por 7-0 em dezembro de 2014, um recorde do clube?",
+   "options": [
+    "Colchester United",
+    "Crewe Alexandra",
+    "Oldham Athletic",
+    "Yeovil Town"
+   ],
+   "answer": 2,
+   "fact": "O MK Dons bateu o Oldham Athletic por 7-0 em 20 de dezembro de 2014, o seu recorde, depois de ter vencido o Colchester United por 6-0."
+  },
+  {
+   "theme": "História do clube",
+   "level": 2,
+   "q": "Em que época jogou o MK Dons na Championship?",
+   "options": [
+    "2014-15",
+    "2016-17",
+    "2012-13",
+    "2015-16"
+   ],
+   "answer": 3,
+   "fact": "O MK Dons passou uma época na Championship, 2015-16, terminando em 23.º e regressando à League One."
+  },
+  {
+   "theme": "Lendas",
+   "level": 2,
+   "q": "Que futuro treinador do Chelsea começou a sua carreira de treinador no MK Dons em 2008?",
+   "options": [
+    "Roberto Di Matteo",
+    "André Villas-Boas",
+    "Frank Lampard",
+    "Avram Grant"
+   ],
+   "answer": 0,
+   "fact": "Roberto Di Matteo assumiu o seu primeiro cargo de treinador no MK Dons em julho de 2008, levou-os ao terceiro lugar na League One e mais tarde ganhou a Liga dos Campeões com o Chelsea."
+  },
+  {
+   "theme": "Recordes e origens",
+   "level": 2,
+   "q": "Quem marcou um recorde do clube de 24 golos pelo MK Dons na época 2006-07?",
+   "options": [
+    "Aaron Wilbraham",
+    "Izale McLeod",
+    "Dean Bowditch",
+    "Scott Twine"
+   ],
+   "answer": 1,
+   "fact": "Izale McLeod marcou 24 golos em 2006-07, a melhor marca numa só época na história do MK Dons."
+  },
+  {
+   "theme": "Recordes e origens",
+   "level": 2,
+   "q": "Que jogador do MK Dons marcou quatro golos num jogo na época 2021-22?",
+   "options": [
+    "Will Grigg",
+    "Mo Eisa",
+    "Scott Twine",
+    "Kieran Agard"
+   ],
+   "answer": 2,
+   "fact": "Scott Twine marcou quatro golos num jogo em 2021-22, igualando os quatro golos de Will Grigg em 2020-21."
+  },
+  {
+   "theme": "Estádio e adeptos",
+   "level": 2,
+   "q": "Contra que clube estabeleceu o MK Dons um recorde de assistência na liga de 23.456 em março de 2026?",
+   "options": [
+    "Tranmere Rovers",
+    "Bromley",
+    "Fleetwood Town",
+    "Harrogate Town"
+   ],
+   "answer": 3,
+   "fact": "23.456 espectadores viram o MK Dons jogar com o Harrogate Town no Stadium MK em 7 de março de 2026, um recorde para um jogo de liga ali."
+  },
+  {
+   "theme": "Lendas",
+   "level": 2,
+   "q": "Dean Lewington disputou o seu último jogo pelo MK Dons em maio de 2025 fora de casa, em que clube?",
+   "options": [
+    "Swindon Town",
+    "Northampton Town",
+    "Oxford United",
+    "Peterborough United"
+   ],
+   "answer": 0,
+   "fact": "Dean Lewington fez a sua 917.ª e última partida pelo MK Dons em 3 de maio de 2025, num empate 0-0 em Swindon Town."
+  },
+  {
+   "theme": "Recordes e origens",
+   "level": 2,
+   "q": "Qual é a maior derrota do MK Dons?",
+   "options": [
+    "0-7 contra o Manchester City",
+    "0-6 contra o Southampton",
+    "0-5 contra o Chelsea",
+    "0-6 contra o Liverpool"
+   ],
+   "answer": 1,
+   "fact": "O MK Dons perdeu 0-6 em casa com o Southampton em 23 de setembro de 2015 na League Cup, a sua derrota mais pesada."
+  },
+  {
+   "theme": "Lendas",
+   "level": 2,
+   "q": "Que treinador assumiu o MK Dons em abril de 2025 e levou-o à subida em 2026?",
+   "options": [
+    "Steve Evans",
+    "Karl Robinson",
+    "Paul Warne",
+    "Leam Richardson"
+   ],
+   "answer": 2,
+   "fact": "Paul Warne foi nomeado treinador principal do MK Dons em abril de 2025 e ganhou a subida da League Two em 2025-26."
+  },
+  {
+   "theme": "Era moderna",
+   "level": 2,
+   "q": "O MK Dons garantiu a subida em abril de 2026 com uma vitória sobre que clube?",
+   "options": [
+    "Morecambe",
+    "Accrington Stanley",
+    "Harrogate Town",
+    "Tranmere Rovers"
+   ],
+   "answer": 3,
+   "fact": "O MK Dons bateu o Tranmere Rovers no Stadium MK em 25 de abril de 2026 para garantir a subida à League One."
+  },
+  {
+   "theme": "Era moderna",
+   "level": 2,
+   "q": "Que clube bateu o MK Dons no título da League Two de 2025-26 na última jornada?",
+   "options": [
+    "Bromley",
+    "Barnet",
+    "York City",
+    "Chesterfield"
+   ],
+   "answer": 0,
+   "fact": "O MK Dons empatou 1-1 com o Fleetwood Town na última jornada, por isso o Bromley ficou com o título da League Two enquanto os Dons subiram como vice-campeões."
+  },
+  {
+   "theme": "Rivalidades",
+   "level": 2,
+   "q": "O MK Dons ganhou o primeiro confronto de liga com o AFC Wimbledon em dezembro de 2016 graças a um penálti de que jogador?",
+   "options": [
+    "Dean Lewington",
+    "Dean Bowditch",
+    "Alex Gilbey",
+    "Kieran Agard"
+   ],
+   "answer": 1,
+   "fact": "Dean Bowditch marcou um penálti aos 63 minutos e o MK Dons bateu o AFC Wimbledon por 1-0 no primeiro confronto de liga entre os clubes, em 10 de dezembro de 2016."
+  },
+  {
+   "theme": "Lendas",
+   "level": 3,
+   "q": "O famoso golo de calcanhar de Jon Otsemobor pelo MK Dons, o «Heel of God», foi marcado contra que clube?",
+   "options": [
+    "Peterborough United",
+    "Northampton Town",
+    "AFC Wimbledon",
+    "Luton Town"
+   ],
+   "answer": 2,
+   "fact": "Jon Otsemobor marcou de calcanhar no tempo de compensação para bater o AFC Wimbledon por 2-1, um golo que os adeptos do MK Dons chamam Heel of God."
+  },
+  {
+   "theme": "História do clube",
+   "level": 3,
+   "q": "Desde que ano é que o MK Dons se considera oficialmente um novo clube, sem história antes de 2004?",
+   "options": [
+    "2004",
+    "2007",
+    "2010",
+    "2006"
+   ],
+   "answer": 3,
+   "fact": "Em 2006 o MK Dons concordou em deixar de reivindicar a história do Wimbledon anterior a 2004 e em ser considerado um novo clube fundado em 2004."
+  },
+  {
+   "theme": "História do clube",
+   "level": 3,
+   "q": "Que promotor musical liderou o consórcio que mudou o Wimbledon para Milton Keynes?",
+   "options": [
+    "Pete Winkelman",
+    "Charles Koppel",
+    "Fahad Al-Ghanim",
+    "Sam Hammam"
+   ],
+   "answer": 0,
+   "fact": "Pete Winkelman liderou a Inter MK, o grupo que comprou o Wimbledon à administração em 2004 e o renomeou Milton Keynes Dons."
+  },
+  {
+   "theme": "História do clube",
+   "level": 3,
+   "q": "O Wimbledon, o clube que se tornou no MK Dons, ganhou a FA Cup em que ano?",
+   "options": [
+    "1986",
+    "1988",
+    "1990",
+    "1994"
+   ],
+   "answer": 1,
+   "fact": "O Wimbledon ganhou a final da FA Cup de 1988, batendo o Liverpool por 1-0 em Wembley com um cabeceamento de Lawrie Sanchez."
+  },
+  {
+   "theme": "Recordes e origens",
+   "level": 3,
+   "q": "Em que ano foi o Wimbledon eleito para a Football League?",
+   "options": [
+    "1962",
+    "1988",
+    "1977",
+    "1992"
+   ],
+   "answer": 2,
+   "fact": "O Wimbledon entrou na Football League em 1977 e subiu da Fourth Division à First Division em nove anos."
+  },
+  {
+   "theme": "Palmarés",
+   "level": 3,
+   "q": "Que taça de condado ganhou o MK Dons em 2006-07?",
+   "options": [
+    "Kent Senior Cup",
+    "Middlesex Charity Cup",
+    "Birmingham Senior Cup",
+    "Berks & Bucks Senior Cup"
+   ],
+   "answer": 3,
+   "fact": "O MK Dons ganhou a Berks & Bucks Senior Cup em 2006-07, a primeira honra do clube."
+  },
+  {
+   "theme": "Glória nas taças",
+   "level": 3,
+   "q": "Que clube pôs fim à melhor campanha do MK Dons na FA Cup, na quinta ronda, em fevereiro de 2013?",
+   "options": [
+    "Barnsley",
+    "Chelsea",
+    "Everton",
+    "Queens Park Rangers"
+   ],
+   "answer": 0,
+   "fact": "O MK Dons chegou à quinta ronda da FA Cup pela primeira vez em 2012-13, mas perdeu 3-1 em casa com o Barnsley em 16 de fevereiro de 2013."
+  },
+  {
+   "theme": "Glória nas taças",
+   "level": 3,
+   "q": "Que clube bateu o MK Dons nas grandes penalidades na meia-final do play-off da League One de 2009?",
+   "options": [
+    "Leeds United",
+    "Scunthorpe United",
+    "Millwall",
+    "Tranmere Rovers"
+   ],
+   "answer": 1,
+   "fact": "O MK Dons perdeu a meia-final do play-off da League One de 2009 com o Scunthorpe United nas grandes penalidades, no Stadium MK."
+  },
+  {
+   "theme": "Era moderna",
+   "level": 3,
+   "q": "Que clube bateu o MK Dons por 8-1 no total na meia-final do play-off da League Two de 2024?",
+   "options": [
+    "Sutton United",
+    "Stockport County",
+    "Crawley Town",
+    "Wrexham"
+   ],
+   "answer": 2,
+   "fact": "O Crawley Town bateu o MK Dons por 8-1 no total na meia-final do play-off de 2024, a maior derrota da história dos play-offs da EFL."
+  },
+  {
+   "theme": "Lendas",
+   "level": 3,
+   "q": "Quantos jogos dirigiu Karl Robinson o MK Dons?",
+   "options": [
+    "246",
+    "446",
+    "146",
+    "346"
+   ],
+   "answer": 3,
+   "fact": "Karl Robinson treinou o MK Dons de maio de 2010 a outubro de 2016, dirigindo 346 jogos."
+  },
+  {
+   "theme": "Recordes e origens",
+   "level": 3,
+   "q": "Quantos golos marcou Dele Alli nas suas 88 partidas pelo MK Dons?",
+   "options": [
+    "24",
+    "14",
+    "34",
+    "44"
+   ],
+   "answer": 0,
+   "fact": "Dele Alli marcou 24 golos em 88 jogos pelo MK Dons antes de se transferir para o Tottenham em 2015."
+  },
+  {
+   "theme": "Era moderna",
+   "level": 3,
+   "q": "Que clube vendeu Aaron Collins ao MK Dons por um valor recorde do clube em junho de 2025?",
+   "options": [
+    "Wigan Athletic",
+    "Bolton Wanderers",
+    "Charlton Athletic",
+    "Peterborough United"
+   ],
+   "answer": 1,
+   "fact": "O MK Dons bateu o seu recorde de transferências em junho de 2025 ao contratar o avançado Aaron Collins ao Bolton Wanderers."
+  },
+  {
+   "theme": "Estádio e adeptos",
+   "level": 3,
+   "q": "O Stadium MK recebeu quatro jogos, incluindo uma meia-final, de que torneio em 2022?",
+   "options": [
+    "UEFA Euro 2020",
+    "Rugby World Cup",
+    "UEFA Women's Euro",
+    "Champions League"
+   ],
+   "answer": 2,
+   "fact": "O Stadium MK recebeu quatro jogos do UEFA Women's Euro 2022, incluindo uma meia-final, bem como encontros do Rugby World Cup 2015."
+  },
+  {
+   "theme": "Estádio e adeptos",
+   "level": 3,
+   "q": "O National Hockey Stadium, a primeira casa do MK Dons, foi construído originalmente para que desporto?",
+   "options": [
+    "Rugby union",
+    "Atletismo",
+    "Corridas de galgos",
+    "Hóquei no gelo"
+   ],
+   "answer": 3,
+   "fact": "O National Hockey Stadium em Milton Keynes foi construído para hóquei no gelo e convertido para futebol enquanto o MK Dons esperava pelo Stadium MK."
+  },
+  {
+   "theme": "Recordes e origens",
+   "level": 3,
+   "q": "Quantos jogos de liga fez Dean Lewington pelo MK Dons?",
+   "options": [
+    "791",
+    "691",
+    "891",
+    "591"
+   ],
+   "answer": 0,
+   "fact": "Dean Lewington fez 791 jogos de liga e 917 no total pelo MK Dons, um recorde do clube."
+  },
+  {
+   "theme": "Identidade do clube",
+   "level": 3,
+   "q": "A que se refere o «Dons» em MK Dons?",
+   "options": [
+    "A uma universidade local",
+    "A antiga alcunha do Wimbledon",
+    "Aos fundadores da cidade",
+    "A uma raça de cavalo"
+   ],
+   "answer": 1,
+   "fact": "A alcunha Dons veio do Wimbledon, o clube que se mudou para Milton Keynes e foi renomeado MK Dons em 2004."
+  },
+  {
+   "theme": "Era moderna",
+   "level": 2,
+   "q": "Que clube bateu o MK Dons na última jornada de 2014-15 para garantir a subida à Championship?",
+   "options": [
+    "Colchester United",
+    "Rochdale",
+    "Yeovil Town",
+    "Leyton Orient"
+   ],
+   "answer": 2,
+   "fact": "O MK Dons bateu o Yeovil Town em 3 de maio de 2015 para terminar em segundo na League One e chegar à Championship pela primeira vez."
+  },
+  {
+   "theme": "História do clube",
+   "level": 3,
+   "q": "O primeiro jogo do MK Dons na Championship, em agosto de 2015, foi uma vitória por 4-1 fora em que clube?",
+   "options": [
+    "Barnsley",
+    "Doncaster Rovers",
+    "Sheffield Wednesday",
+    "Rotherham United"
+   ],
+   "answer": 3,
+   "fact": "O MK Dons estreou-se na Championship em 8 de agosto de 2015 com uma vitória por 4-1 em Rotherham United."
+  },
+  {
+   "theme": "Lendas",
+   "level": 3,
+   "q": "Que guarda-redes fez 274 jogos pelo MK Dons em duas passagens?",
+   "options": [
+    "David Martin",
+    "Willy Guéret",
+    "Lee Nicholls",
+    "Andrew Fisher"
+   ],
+   "answer": 0,
+   "fact": "David Martin fez 274 jogos pelo MK Dons entre 2004-06 e 2010-17, o recorde do clube para um guarda-redes."
+  }
+ ]
+}

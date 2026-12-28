@@ -1,0 +1,694 @@
+{
+  "id": "qpr",
+  "questions": [
+    {
+      "theme": "Identidade do clube",
+      "level": 1,
+      "q": "Qual é o estádio onde o Queens Park Rangers joga em casa?",
+      "options": [
+        "The Valley",
+        "Craven Cottage",
+        "Loftus Road",
+        "Griffin Park"
+      ],
+      "answer": 2,
+      "fact": "O Loftus Road, em Shepherd's Bush, é a casa do QPR desde 1917, exceto por uma passagem pelo White City Stadium no início dos anos 1930. A lotação atual é de cerca de 18 400."
+    },
+    {
+      "theme": "Identidade do clube",
+      "level": 1,
+      "q": "Quais são as cores tradicionais do QPR em casa?",
+      "options": [
+        "Azul e branco com riscas horizontais",
+        "Riscas vermelhas e brancas",
+        "Grená e azul-claro",
+        "Amarelo e verde"
+      ],
+      "answer": 0,
+      "fact": "O QPR é famoso pelas suas camisolas com riscas horizontais azuis e brancas, que deram ao clube a alcunha de Superhoops."
+    },
+    {
+      "theme": "Identidade do clube",
+      "level": 1,
+      "q": "Que alcunha pertence ao Queens Park Rangers?",
+      "options": [
+        "The Baggies",
+        "The Superhoops",
+        "The Blades",
+        "The Hornets"
+      ],
+      "answer": 1,
+      "fact": "O QPR é conhecido como os Superhoops, os Hoops ou simplesmente os R's, numa referência às riscas horizontais das suas camisolas."
+    },
+    {
+      "theme": "Identidade do clube",
+      "level": 1,
+      "q": "Em que ano foi fundado o Queens Park Rangers?",
+      "options": [
+        "1878",
+        "1895",
+        "1905",
+        "1882"
+      ],
+      "answer": 3,
+      "fact": "O clube foi fundado como Christchurch Rangers em 1882 e adotou o nome Queens Park Rangers depois de se fundir com o St Jude's Institute em 1886."
+    },
+    {
+      "theme": "Estádio e adeptos",
+      "level": 1,
+      "q": "Em que zona de Londres ocidental está sediado o clube?",
+      "options": [
+        "Bermondsey",
+        "Battersea",
+        "Shepherd's Bush",
+        "Brixton"
+      ],
+      "answer": 2,
+      "fact": "O Loftus Road fica em Shepherd's Bush, perto de White City. O nome do clube vem da vizinha Queen's Park, onde viviam muitos dos seus fundadores."
+    },
+    {
+      "theme": "Glória na Taça",
+      "level": 1,
+      "q": "Que troféu venceu o QPR em 1967?",
+      "options": [
+        "Taça da Liga",
+        "FA Cup",
+        "Taça das Taças",
+        "Título de liga"
+      ],
+      "answer": 0,
+      "fact": "O QPR venceu o West Bromwich Albion por 3-2 em Wembley na final da Taça da Liga de 1967, depois de ter estado a perder por 2-0. Continua a ser o seu único grande troféu."
+    },
+    {
+      "theme": "Rivalidades",
+      "level": 1,
+      "q": "Com que clube do oeste de Londres rivaliza o QPR?",
+      "options": [
+        "Manchester United",
+        "Chelsea",
+        "Leeds United",
+        "Aston Villa"
+      ],
+      "answer": 1,
+      "fact": "O QPR tem rivalidades no oeste de Londres com o Chelsea, o Fulham e o Brentford, sendo o Chelsea e o Fulham os vizinhos mais próximos."
+    },
+    {
+      "theme": "Cultura de adeptos",
+      "level": 1,
+      "q": "Que canção é tocada antes dos jogos do QPR em casa, no Loftus Road?",
+      "options": [
+        "You'll Never Walk Alone",
+        "Blue Moon",
+        "I'm Forever Blowing Bubbles",
+        "Papa's Got a Brand New Pigbag"
+      ],
+      "answer": 3,
+      "fact": "O tema instrumental 'Papa's Got a Brand New Pigbag', dos Pigbag, é tocado no Loftus Road para animar os adeptos antes do apito inicial."
+    },
+    {
+      "theme": "História do clube",
+      "level": 2,
+      "q": "Que treinador levou o QPR ao título da Third Division e à Taça da Liga em 1966-67?",
+      "options": [
+        "Terry Venables",
+        "Dave Sexton",
+        "Alec Stock",
+        "Gerry Francis"
+      ],
+      "answer": 2,
+      "fact": "Alec Stock treinou o QPR de 1965 a 1968. A sua equipa venceu o título da Third Division e a Taça da Liga na mesma época de 1966-67."
+    },
+    {
+      "theme": "Glória na Taça",
+      "level": 2,
+      "q": "Quem marcou o golo da vitória do QPR na final da Taça da Liga de 1967?",
+      "options": [
+        "Rodney Marsh",
+        "Mark Lazarus",
+        "Roger Morgan",
+        "Mike Keen"
+      ],
+      "answer": 1,
+      "fact": "Mark Lazarus marcou o golo da vitória ao minuto 81, depois de Roger Morgan e Rodney Marsh terem anulado os dois golos de Clive Clark pelo West Brom."
+    },
+    {
+      "theme": "História do clube",
+      "level": 2,
+      "q": "O QPR foi vice-campeão da First Division em 1975-76, a um ponto de que clube?",
+      "options": [
+        "Liverpool",
+        "Manchester City",
+        "Derby County",
+        "Leeds United"
+      ],
+      "answer": 0,
+      "fact": "O QPR de Dave Sexton terminou em segundo em 1975-76, a um ponto do campeão Liverpool. Continua a ser a melhor classificação de sempre do clube na liga."
+    },
+    {
+      "theme": "Lendas",
+      "level": 2,
+      "q": "Que médio do QPR somou 12 internacionalizações por Inglaterra, oito delas como capitão, enquanto esteve no clube?",
+      "options": [
+        "Stan Bowles",
+        "Rodney Marsh",
+        "Mike Keen",
+        "Gerry Francis"
+      ],
+      "answer": 3,
+      "fact": "Gerry Francis foi capitão da grande equipa do QPR de 1975-76 e somou 12 internacionalizações por Inglaterra, oito como capitão, durante o seu tempo no Loftus Road."
+    },
+    {
+      "theme": "Lendas",
+      "level": 2,
+      "q": "Que avançado do QPR, famoso pelo seu talento irreverente, se juntou ao Manchester City em 1972?",
+      "options": [
+        "Stan Bowles",
+        "Les Ferdinand",
+        "Rodney Marsh",
+        "Kevin Gallen"
+      ],
+      "answer": 2,
+      "fact": "Rodney Marsh juntou-se ao Manchester City em março de 1972, depois de seis anos no Loftus Road, onde se tornou um dos jogadores mais populares do clube."
+    },
+    {
+      "theme": "Glória na Taça",
+      "level": 2,
+      "q": "Quem era o treinador do QPR quando este perdeu a final da Taça da Liga de 1986 por 3-0 contra o Oxford United?",
+      "options": [
+        "Jim Smith",
+        "Terry Venables",
+        "Dave Sexton",
+        "Gerry Francis"
+      ],
+      "answer": 0,
+      "fact": "O QPR de Jim Smith perdeu por 3-0 com o Oxford United na final da Milk Cup de 1986, em Wembley, com golos de Trevor Hebberd, Ray Houghton e Jeremy Charles."
+    },
+    {
+      "theme": "Era moderna",
+      "level": 2,
+      "q": "Que jogador do QPR foi eleito Jogador do Ano da Championship em 2010-11?",
+      "options": [
+        "Charlie Austin",
+        "Adel Taarabt",
+        "Joey Barton",
+        "Clint Hill"
+      ],
+      "answer": 1,
+      "fact": "Adel Taarabt marcou 19 golos de liga e ganhou o prémio de Jogador do Ano da Championship quando o QPR venceu o título de 2010-11 sob as ordens de Neil Warnock."
+    },
+    {
+      "theme": "Era moderna",
+      "level": 2,
+      "q": "Quem marcou o golo da vitória ao cair do pano do QPR na final do play-off da Championship de 2014 contra o Derby County?",
+      "options": [
+        "Charlie Austin",
+        "Junior Hoilett",
+        "Matt Phillips",
+        "Bobby Zamora"
+      ],
+      "answer": 3,
+      "fact": "O suplente Bobby Zamora marcou ao minuto 90 em Wembley e deu ao QPR, reduzido a 10, uma vitória por 1-0. Gary O'Neil tinha sido expulso."
+    },
+    {
+      "theme": "Noites europeias",
+      "level": 3,
+      "q": "Na Taça UEFA de 1976-77, o QPR perdeu os quartos de final com o AEK Atenas nos penáltis, depois de que resultado agregado?",
+      "options": [
+        "2-2",
+        "3-3",
+        "4-4",
+        "1-1"
+      ],
+      "answer": 1,
+      "fact": "O QPR venceu em casa por 3-0, mas perdeu por 0-3 após prolongamento em Atenas. O AEK venceu depois a lotaria dos penáltis por 7-6 e passou às meias-finais."
+    },
+    {
+      "theme": "Glória na Taça",
+      "level": 3,
+      "q": "Quem marcou o golo do empate do QPR no 1-1 com o Tottenham na final da FA Cup de 1982?",
+      "options": [
+        "Terry Fenwick",
+        "Glenn Hoddle",
+        "Clive Allen",
+        "Simon Stainrod"
+      ],
+      "answer": 0,
+      "fact": "Terry Fenwick marcou de cabeça em Wembley ao minuto 115, depois de Glenn Hoddle ter adiantado o Tottenham no prolongamento. Um penálti de Hoddle decidiu o desempate (1-0)."
+    },
+    {
+      "theme": "Era moderna",
+      "level": 3,
+      "q": "Que avançado do QPR marcou 18 golos na Premier League em 2014-15, o quarto melhor registo da divisão?",
+      "options": [
+        "Adel Taarabt",
+        "Bobby Zamora",
+        "Charlie Austin",
+        "Loïc Rémy"
+      ],
+      "answer": 2,
+      "fact": "Charlie Austin marcou 18 golos em 35 jogos da Premier League em 2014-15, mas o QPR terminou no fundo da tabela e desceu."
+    },
+    {
+      "theme": "Premier League",
+      "level": 3,
+      "q": "O QPR foi fundador da Premier League em 1992-93 e terminou em quinto sob as ordens de que treinador?",
+      "options": [
+        "Ray Wilkins",
+        "Trevor Francis",
+        "Jim Smith",
+        "Gerry Francis"
+      ],
+      "answer": 3,
+      "fact": "Gerry Francis levou o QPR ao quinto lugar na primeira época da Premier League, tornando-o o melhor clube de Londres. Les Ferdinand marcou 20 golos de liga."
+    },
+    {
+      "theme": "Recordes",
+      "level": 3,
+      "q": "Qual é o recorde de assistência do QPR no Loftus Road, fixado contra o Leeds United em 1974?",
+      "options": [
+        "35 353",
+        "41 097",
+        "18 439",
+        "33 353"
+      ],
+      "answer": 0,
+      "fact": "Uma multidão de 35 353 pessoas viu o QPR defrontar o Leeds United a 27 de abril de 1974. A maior assistência do clube, 41 097, foi no White City, num jogo da FA Cup de 1932."
+    },
+    {
+      "theme": "Recordes",
+      "level": 3,
+      "q": "Que capitão do QPR fez um recorde do clube de 263 jogos consecutivos entre 1963 e 1968?",
+      "options": [
+        "Tony Ingham",
+        "Mike Keen",
+        "Ian Gillard",
+        "Terry Fenwick"
+      ],
+      "answer": 1,
+      "fact": "Mike Keen, capitão do QPR na Taça da Liga de 1967, jogou 263 partidas consecutivas entre dezembro de 1963 e setembro de 1968."
+    },
+    {
+      "theme": "Noites europeias",
+      "level": 3,
+      "q": "Que clube alemão o QPR eliminou pelos golos fora na Taça UEFA de 1976-77, a caminho dos quartos de final?",
+      "options": [
+        "Bayern Munich",
+        "Borussia Mönchengladbach",
+        "1. FC Köln",
+        "Hamburg"
+      ],
+      "answer": 2,
+      "fact": "O QPR venceu por 3-0 em casa e perdeu por 1-4 em Colónia, passando com um empate 4-4 pelos golos fora na terceira ronda da Taça UEFA de 1976-77."
+    },
+    {
+      "theme": "Premier League",
+      "level": 3,
+      "q": "Que jogador do QPR foi expulso na derrota por 3-2 com o Manchester City na última jornada da época 2011-12?",
+      "options": [
+        "Anton Ferdinand",
+        "Clint Hill",
+        "Jamie Mackie",
+        "Joey Barton"
+      ],
+      "answer": 3,
+      "fact": "Joey Barton foi expulso por dar uma cotovelada a Carlos Tevez. O QPR manteve-se na Premier League porque o Bolton Wanderers empatou em Stoke City nesse dia."
+    },
+    {
+      "theme": "Identidade do clube",
+      "level": 1,
+      "q": "Em que borough de Londres fica o estádio Loftus Road do QPR?",
+      "options": [
+        "Hammersmith and Fulham",
+        "Camden",
+        "Islington",
+        "Greenwich"
+      ],
+      "answer": 0,
+      "fact": "O Loftus Road fica em Shepherd's Bush, no borough londrino de Hammersmith and Fulham."
+    },
+    {
+      "theme": "Glória na Taça",
+      "level": 1,
+      "q": "Que clube venceu o QPR por 3-2 em Wembley para ganhar a Taça da Liga de 1967?",
+      "options": [
+        "West Ham United",
+        "Wolverhampton Wanderers",
+        "Aston Villa",
+        "West Bromwich Albion"
+      ],
+      "answer": 3,
+      "fact": "O QPR deu a volta a um 2-0 e venceu o West Bromwich Albion por 3-2 em Wembley em 1967. Continua a ser o único grande troféu do clube."
+    },
+    {
+      "theme": "Glória na Taça",
+      "level": 1,
+      "q": "Em que década venceu o QPR o seu único grande troféu?",
+      "options": [
+        "Anos 1970",
+        "Anos 1980",
+        "Anos 1960",
+        "Anos 1950"
+      ],
+      "answer": 2,
+      "fact": "O QPR venceu a Taça da Liga em 1967. Também perdeu duas grandes finais de taça, a FA Cup em 1982 e a Taça da Liga em 1986."
+    },
+    {
+      "theme": "Era moderna",
+      "level": 1,
+      "q": "Que título de liga venceu o QPR em 2010-11?",
+      "options": [
+        "Premier League",
+        "Championship",
+        "League One",
+        "League Two"
+      ],
+      "answer": 1,
+      "fact": "O QPR venceu o título da Championship de 2010-11 sob as ordens de Neil Warnock com 88 pontos, regressando à Premier League."
+    },
+    {
+      "theme": "Títulos e origens",
+      "level": 1,
+      "q": "Quantas FA Cups venceu o QPR?",
+      "options": [
+        "Nenhuma",
+        "Uma",
+        "Duas",
+        "Três"
+      ],
+      "answer": 0,
+      "fact": "O QPR nunca venceu a FA Cup. A sua melhor campanha terminou na final de 1982, onde perdeu o desempate por 1-0 com o Tottenham Hotspur."
+    },
+    {
+      "theme": "Glória na Taça",
+      "level": 1,
+      "q": "Em que divisão estava o QPR quando venceu a Taça da Liga de 1967?",
+      "options": [
+        "Second Division",
+        "First Division",
+        "Fourth Division",
+        "Third Division"
+      ],
+      "answer": 3,
+      "fact": "O QPR venceu o título da Third Division e a Taça da Liga na mesma época de 1966-67, sob as ordens de Alec Stock."
+    },
+    {
+      "theme": "Era moderna",
+      "level": 1,
+      "q": "Que antigo avançado do Liverpool se juntou ao QPR vindo da Lazio em 2012?",
+      "options": [
+        "Charlie Austin",
+        "Bobby Zamora",
+        "Djibril Cisse",
+        "Loic Remy"
+      ],
+      "answer": 2,
+      "fact": "Djibril Cisse assinou pelo QPR vindo da Lazio em janeiro de 2012. Marcou na estreia contra o Aston Villa."
+    },
+    {
+      "theme": "História do clube",
+      "level": 2,
+      "q": "Que futuro selecionador de Inglaterra jogou e treinou o QPR?",
+      "options": [
+        "Harry Redknapp",
+        "Terry Venables",
+        "Dave Sexton",
+        "Gerry Francis"
+      ],
+      "answer": 1,
+      "fact": "Terry Venables juntou-se ao QPR como jogador em 1969 e treinou o clube de 1980 a 1984. Mais tarde orientou Inglaterra no Euro 96."
+    },
+    {
+      "theme": "Lendas",
+      "level": 2,
+      "q": "Que clube contratou Les Ferdinand ao QPR em 1995?",
+      "options": [
+        "Newcastle United",
+        "Tottenham Hotspur",
+        "Chelsea",
+        "Arsenal"
+      ],
+      "answer": 0,
+      "fact": "Les Ferdinand juntou-se ao Newcastle United em 1995 por um valor reportado de 6 milhões de libras. Foi o melhor marcador do QPR durante várias épocas no Loftus Road."
+    },
+    {
+      "theme": "Recordes",
+      "level": 2,
+      "q": "Que guarda-redes fez um recorde do clube de 519 jogos pelo QPR entre 1970 e 1979?",
+      "options": [
+        "David Seaman",
+        "Jan Stejskal",
+        "Paddy Kenny",
+        "Phil Parkes"
+      ],
+      "answer": 3,
+      "fact": "Phil Parkes jogou 519 partidas pelo QPR antes de se juntar ao West Ham United em 1979. Era um dos melhores guarda-redes de Inglaterra na altura."
+    },
+    {
+      "theme": "História do clube",
+      "level": 2,
+      "q": "Que treinador levou o QPR ao segundo lugar da First Division em 1975-76?",
+      "options": [
+        "Alec Stock",
+        "Gordon Jago",
+        "Dave Sexton",
+        "Terry Venables"
+      ],
+      "answer": 2,
+      "fact": "Dave Sexton treinou o QPR de 1974 a 1977. A sua equipa terminou a um ponto do Liverpool em 1975-76, a melhor classificação de sempre do clube na liga."
+    },
+    {
+      "theme": "Era moderna",
+      "level": 2,
+      "q": "Que treinador levou o QPR à vitória na final do play-off da Championship de 2014?",
+      "options": [
+        "Ian Holloway",
+        "Harry Redknapp",
+        "Neil Warnock",
+        "Mark Hughes"
+      ],
+      "answer": 1,
+      "fact": "Harry Redknapp assumiu o comando em novembro de 2012 e devolveu o QPR à Premier League através do play-off de 2014."
+    },
+    {
+      "theme": "Era moderna",
+      "level": 2,
+      "q": "A que clube foi buscar o QPR o avançado Charlie Austin em 2013?",
+      "options": [
+        "Burnley",
+        "Swindon Town",
+        "Portsmouth",
+        "Bristol City"
+      ],
+      "answer": 0,
+      "fact": "O QPR contratou Charlie Austin ao Burnley em agosto de 2013. Marcou 18 golos na Premier League em 2014-15."
+    },
+    {
+      "theme": "Era moderna",
+      "level": 2,
+      "q": "A que clube foi buscar o QPR Adel Taarabt em definitivo em 2010?",
+      "options": [
+        "Arsenal",
+        "Chelsea",
+        "West Ham United",
+        "Tottenham Hotspur"
+      ],
+      "answer": 3,
+      "fact": "Adel Taarabt chegou primeiro ao QPR por empréstimo do Tottenham e assinou em definitivo em 2010. Ganhou o prémio de Jogador do Ano da Championship em 2010-11."
+    },
+    {
+      "theme": "Era moderna",
+      "level": 2,
+      "q": "A que clube foi buscar o QPR o guarda-redes Paddy Kenny em 2010?",
+      "options": [
+        "Nottingham Forest",
+        "Burnley",
+        "Sheffield United",
+        "Leeds United"
+      ],
+      "answer": 2,
+      "fact": "Paddy Kenny trocou o Sheffield United pelo QPR em 2010. Foi o guarda-redes habitual quando o QPR venceu a Championship em 2010-11."
+    },
+    {
+      "theme": "Era moderna",
+      "level": 2,
+      "q": "A que clube foi buscar o QPR o avançado Jamie Mackie em 2010?",
+      "options": [
+        "Exeter City",
+        "Plymouth Argyle",
+        "Derby County",
+        "Queens Park"
+      ],
+      "answer": 1,
+      "fact": "Jamie Mackie juntou-se ao QPR vindo do Plymouth Argyle em maio de 2010. Marcou na famosa derrota por 3-2 no Manchester City, em maio de 2012."
+    },
+    {
+      "theme": "Era moderna",
+      "level": 2,
+      "q": "Que médio sul-coreano trocou o Manchester United pelo QPR em 2012?",
+      "options": [
+        "Park Ji-sung",
+        "Lee Chung-yong",
+        "Ki Sung-yueng",
+        "Koo Ja-cheol"
+      ],
+      "answer": 0,
+      "fact": "Park Ji-sung trocou o Manchester United pelo QPR em julho de 2012. Tinha vencido quatro títulos da Premier League e a Liga dos Campeões com o United."
+    },
+    {
+      "theme": "Era moderna",
+      "level": 2,
+      "q": "A que clube foi buscar o QPR o médio Joey Barton em 2011?",
+      "options": [
+        "Manchester City",
+        "West Ham United",
+        "Burnley",
+        "Newcastle United"
+      ],
+      "answer": 3,
+      "fact": "Joey Barton juntou-se ao QPR vindo do Newcastle United a custo zero em agosto de 2011. Foi capitão do clube na época da Premier League de 2011-12."
+    },
+    {
+      "theme": "Era moderna",
+      "level": 2,
+      "q": "A que clube foi buscar o QPR o avançado Loic Remy em janeiro de 2013?",
+      "options": [
+        "Nice",
+        "Newcastle United",
+        "Marseille",
+        "Lyon"
+      ],
+      "answer": 2,
+      "fact": "Loic Remy assinou pelo QPR vindo do Marseille em janeiro de 2013. Marcou na estreia contra o West Ham United."
+    },
+    {
+      "theme": "Premier League",
+      "level": 3,
+      "q": "Quem marcou os dois golos do QPR na derrota por 3-2 no Manchester City na última jornada da época 2011-12?",
+      "options": [
+        "Jay Bothroyd e Heidar Helguson",
+        "Djibril Cisse e Jamie Mackie",
+        "Bobby Zamora e Charlie Austin",
+        "Adel Taarabt e Joey Barton"
+      ],
+      "answer": 1,
+      "fact": "Cisse e Mackie adiantaram o QPR para 2-1 no Etihad Stadium. O golo tardio de Sergio Aguero deu o título ao City, mas o QPR manteve-se na Premier League."
+    },
+    {
+      "theme": "Lendas",
+      "level": 3,
+      "q": "A que clube vendeu o QPR o extremo Trevor Sinclair em 1998?",
+      "options": [
+        "West Ham United",
+        "Manchester City",
+        "Newcastle United",
+        "Tottenham Hotspur"
+      ],
+      "answer": 0,
+      "fact": "Trevor Sinclair trocou o QPR pelo West Ham United em 1998. Mais tarde jogou por Inglaterra no Mundial de 2002."
+    },
+    {
+      "theme": "Recordes",
+      "level": 3,
+      "q": "Que lateral-esquerdo do QPR fez mais de 600 jogos pelo clube entre 1968 e 1982?",
+      "options": [
+        "Mike Keen",
+        "Tony Ingham",
+        "Terry Fenwick",
+        "Ian Gillard"
+      ],
+      "answer": 3,
+      "fact": "Ian Gillard fez 605 jogos pelo QPR. Fez parte das equipas que chegaram à final da FA Cup de 1982 e aos quartos de final da Taça UEFA de 1976-77."
+    },
+    {
+      "theme": "História do clube",
+      "level": 3,
+      "q": "Que treinador sucedeu a Terry Venables no QPR em 1984?",
+      "options": [
+        "Trevor Francis",
+        "Don Howe",
+        "Alan Mullery",
+        "Jim Smith"
+      ],
+      "answer": 2,
+      "fact": "Alan Mullery treinou o QPR de 1984 a 1985, depois de Terry Venables ter saído para o Barcelona. Venables tinha levado o QPR à final da FA Cup de 1982."
+    },
+    {
+      "theme": "História do clube",
+      "level": 3,
+      "q": "Que treinador do QPR estava no comando quando o clube desceu da Premier League em 1996?",
+      "options": [
+        "Trevor Francis",
+        "Ray Wilkins",
+        "Gerry Francis",
+        "Dave Sexton"
+      ],
+      "answer": 1,
+      "fact": "Ray Wilkins treinou o QPR de 1994 a 1996. O clube terminou em 19.º na Premier League de 1995-96 e desceu."
+    },
+    {
+      "theme": "Lendas",
+      "level": 3,
+      "q": "Que extremo do QPR se juntou ao Sheffield Wednesday em 1993?",
+      "options": [
+        "Andy Sinton",
+        "Trevor Sinclair",
+        "Dave Thomas",
+        "Wayne Fereday"
+      ],
+      "answer": 0,
+      "fact": "Andy Sinton trocou o Brentford pelo QPR em 1989 e tornou-se internacional inglês. Assinou pelo Sheffield Wednesday em 1993."
+    },
+    {
+      "theme": "Era moderna",
+      "level": 3,
+      "q": "A que clube foi buscar o QPR o médio Shaun Derry em 2010?",
+      "options": [
+        "Millwall",
+        "Charlton Athletic",
+        "Portsmouth",
+        "Crystal Palace"
+      ],
+      "answer": 3,
+      "fact": "Shaun Derry trocou o Crystal Palace pelo QPR em 2010. O médio foi peça-chave na equipa que venceu a Championship em 2010-11."
+    },
+    {
+      "theme": "Lendas",
+      "level": 3,
+      "q": "A que clube foi buscar o QPR o médio Akos Buzsaky em 2008?",
+      "options": [
+        "Portsmouth",
+        "Derby County",
+        "Plymouth Argyle",
+        "Ferencvaros"
+      ],
+      "answer": 2,
+      "fact": "O internacional húngaro Akos Buzsaky chegou ao QPR por empréstimo do Plymouth Argyle em 2008 e assinou em definitivo nesse verão."
+    },
+    {
+      "theme": "História do clube",
+      "level": 3,
+      "q": "Que treinador levou o QPR à subida da Division Two em 2003-04?",
+      "options": [
+        "John Gregory",
+        "Ian Holloway",
+        "Neil Warnock",
+        "Gary Waddock"
+      ],
+      "answer": 1,
+      "fact": "Ian Holloway treinou o QPR de 2001 a 2006. A sua equipa terminou em segundo na Division Two em 2003-04 e subiu à Championship."
+    },
+    {
+      "theme": "Lendas",
+      "level": 3,
+      "q": "A que clube foi buscar o QPR o extremo Dave Thomas em 1972?",
+      "options": [
+        "Burnley",
+        "Everton",
+        "Coventry City",
+        "Fulham"
+      ],
+      "answer": 0,
+      "fact": "Dave Thomas trocou o Burnley pelo QPR em 1972 e formou uma famosa parceria com Stan Bowles e Rodney Marsh."
+    }
+  ]
+}

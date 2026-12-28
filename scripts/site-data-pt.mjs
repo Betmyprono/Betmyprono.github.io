@@ -1,0 +1,85 @@
+// Portuguese site copy: static labels, categories, countries and formats.
+// Per-quiz Portuguese display copy lives in scripts/pt-meta/<slug>.json and the
+// Portuguese question banks live in public/assets/data/pt/<slug>.json.
+
+export const sitePt = {
+  name: "Three Lions Quiz",
+  shortName: "Three Lions Quiz",
+  tagline: "O quiz de futebol de Inglaterra",
+  description:
+    "Cento e trinta quizzes de futebol feitos por aficionados: Inglaterra, vinte clubes da Premier League, vinte e quatro da Championship, vinte e quatro da League One, vinte e quatro da League Two, onze clubes amadores, vinte e três gigantes europeus de sete países, o Boca Juniors na América do Sul e dois quizzes de Football culture. 6815 perguntas, quatro formatos e quatro modos de jogo.",
+};
+
+export const categoriesPt = [
+  {
+    id: "premier-league",
+    label: "Premier League",
+    aria: "Clubes da Premier League",
+    blurb: "Vinte clubes da primeira divisão inglesa. Escolhe o teu emblema e mostra o que sabes.",
+  },
+  {
+    id: "championship",
+    label: "Championship",
+    aria: "Clubes da Championship",
+    blurb: "Vinte e quatro clubes da segunda divisão. Escolhe o teu emblema e mostra o que sabes.",
+  },
+  {
+    id: "league-one",
+    label: "League One",
+    aria: "Clubes da League One",
+    blurb: "Vinte e quatro clubes da terceira divisão. Escolhe o teu emblema e mostra o que sabes.",
+  },
+  {
+    id: "league-two",
+    label: "League Two",
+    aria: "Clubes da League Two",
+    blurb: "Vinte e quatro clubes da quarta divisão. Escolhe o teu emblema e mostra o que sabes.",
+  },
+  {
+    id: "amateur-club",
+    label: "Futebol amador",
+    aria: "Clubes de futebol amador",
+    blurb: "Clubes semiprofissionais e das ligas não profissionais da pirâmide inglesa. Escolhe o teu emblema e mostra o que sabes.",
+  },
+  {
+    id: "europe",
+    label: "Europa",
+    aria: "Clubes europeus",
+    blurb: "Vinte e três gigantes de sete países. Escolhe um país, depois o teu clube, e mostra o que sabes.",
+  },
+  {
+    id: "south-america",
+    label: "América do Sul",
+    aria: "Clubes sul-americanos",
+    blurb: "Os gigantes da América do Sul. Começa pelo Boca Juniors e pelo rugido da Bombonera.",
+  },
+  {
+    id: "three-lions",
+    label: "Three Lions",
+    aria: "Three Lions e Inglaterra",
+    blurb: "A seleção, os grandes torneios e as noites que param o país.",
+  },
+  {
+    id: "culture-foot",
+    label: "Cultura futebolística",
+    aria: "Quizzes de cultura futebolística",
+    blurb: "As histórias, tradições e lendas à volta do jogo. Começa pelo Boxing Day e continua com os goleadores do Manchester City.",
+  },
+];
+
+export const europeCountriesPt = [
+  { id: "spain", label: "Espanha" },
+  { id: "portugal", label: "Portugal" },
+  { id: "france", label: "França" },
+  { id: "italy", label: "Itália" },
+  { id: "germany", label: "Alemanha" },
+  { id: "netherlands", label: "Países Baixos" },
+  { id: "scotland", label: "Escócia" },
+];
+
+export const formatsPt = [
+  { id: "warmup", name: "Aquecimento", count: 8, time: 25, dots: 1, mix: { 1: 5, 2: 3, 3: 0 } },
+  { id: "starter", name: "Arranque", count: 10, time: 20, dots: 2, mix: { 1: 3, 2: 4, 3: 3 } },
+  { id: "legend", name: "Lenda", count: 12, time: 15, dots: 3, mix: { 1: 1, 2: 4, 3: 7 } },
+  { id: "marathon", name: "Maratona", count: 30, time: 20, dots: 3, mix: { 1: 8, 2: 12, 3: 10 } },
+];

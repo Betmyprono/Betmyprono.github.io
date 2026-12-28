@@ -1,0 +1,429 @@
+{
+ "id": "leicester-city",
+ "questions": [
+  {
+   "theme": "Identidade do clube",
+   "level": 1,
+   "q": "Qual é o estádio do Leicester City?",
+   "options": ["King Power Stadium", "Filbert Street", "City Ground", "Villa Park"],
+   "answer": 0,
+   "fact": "O Leicester joga no King Power Stadium desde 2002, quando abriu como Walkers Stadium."
+  },
+  {
+   "theme": "Identidade do clube",
+   "level": 1,
+   "q": "Qual é a alcunha do Leicester City?",
+   "options": ["The Rams", "The Foxes", "The Magpies", "The Owls"],
+   "answer": 1,
+   "fact": "A alcunha Foxes vem da história da caça à raposa em Leicestershire, e uma raposa aparece no emblema do clube."
+  },
+  {
+   "theme": "Identidade do clube",
+   "level": 1,
+   "q": "Quais são as cores tradicionais do Leicester City em casa?",
+   "options": ["Grená e azul", "Vermelho e branco", "Azul e branco", "Preto e branco"],
+   "answer": 2,
+   "fact": "O Leicester usa camisolas azuis com calções brancos na maior parte da sua história."
+  },
+  {
+   "theme": "Recordes e origens",
+   "level": 1,
+   "q": "Em que ano foi fundado o Leicester City?",
+   "options": ["1884", "1892", "1905", "1919"],
+   "answer": 0,
+   "fact": "O clube foi fundado em 1884 como Leicester Fosse e adotou o nome Leicester City em 1919."
+  },
+  {
+   "theme": "Recordes e origens",
+   "level": 1,
+   "q": "Qual era o nome original do Leicester City?",
+   "options": ["Leicester United", "Leicester Nomads", "Leicester Wanderers", "Leicester Fosse"],
+   "answer": 3,
+   "fact": "O Leicester Fosse tinha o nome da Fosse Road e tornou-se Leicester City quando a cidade ganhou o estatuto de city em 1919."
+  },
+  {
+   "theme": "Glória nas taças",
+   "level": 1,
+   "q": "Qual foi o título vencido pelo Leicester City em 2015–16?",
+   "options": ["FA Cup", "Premier League", "Taça da Liga", "Liga dos Campeões"],
+   "answer": 1,
+   "fact": "O Leicester venceu a Premier League com odds de 5.000 para 1, terminando dez pontos à frente do Arsenal."
+  },
+  {
+   "theme": "Era moderna",
+   "level": 1,
+   "q": "Quem treinou o Leicester City na época do título de 2015–16?",
+   "options": ["Nigel Pearson", "Brendan Rodgers", "Claudio Ranieri", "Enzo Maresca"],
+   "answer": 2,
+   "fact": "Claudio Ranieri assumiu em 2015 e levou o Leicester ao título mais improvável da história do futebol inglês."
+  },
+  {
+   "theme": "Lendas",
+   "level": 1,
+   "q": "Qual avançado do Leicester venceu a Bota de Ouro da Premier League em 2015–16?",
+   "options": ["Jamie Vardy", "Sergio Agüero", "Harry Kane", "Romelu Lukaku"],
+   "answer": 0,
+   "fact": "Jamie Vardy marcou 24 golos na liga em 2015–16 e venceu a Bota de Ouro."
+  },
+  {
+   "theme": "Glória nas taças",
+   "level": 1,
+   "q": "Qual grande troféu venceu o Leicester City em maio de 2021 ao bater o Chelsea por 1–0?",
+   "options": ["Taça da Liga", "Football League Trophy", "Community Shield", "FA Cup"],
+   "answer": 3,
+   "fact": "Youri Tielemans marcou o único golo da final da FA Cup de 2021 em Wembley."
+  },
+  {
+   "theme": "Estádio e adeptos",
+   "level": 1,
+   "q": "Qual estádio deixou o Leicester City em 2002?",
+   "options": ["Filbert Street", "Victoria Park", "County Ground", "King Power Stadium"],
+   "answer": 0,
+   "fact": "O Leicester jogou em Filbert Street de 1891 até se mudar para o novo estádio em 2002."
+  },
+  {
+   "theme": "Era moderna",
+   "level": 1,
+   "q": "Qual clube bateu o Leicester City por 9–0 na Premier League em outubro de 2019?",
+   "options": ["Southampton", "Everton", "Aston Villa", "Bournemouth"],
+   "answer": 0,
+   "fact": "O Leicester venceu 9–0 em St Mary's, a maior vitória fora de casa da história da Premier League."
+  },
+  {
+   "theme": "Lendas",
+   "level": 1,
+   "q": "Qual guarda-redes do Leicester venceu o Mundial de 1966 com a Inglaterra?",
+   "options": ["Peter Shilton", "Kasper Schmeichel", "Gordon Banks", "Mark Wallington"],
+   "answer": 2,
+   "fact": "Gordon Banks jogou no Leicester de 1959 a 1967 e venceu o Mundial com a Inglaterra em 1966."
+  },
+  {
+   "theme": "Glória nas taças",
+   "level": 1,
+   "q": "Quantas Taças da Liga venceu o Leicester City entre 1964 e 2000?",
+   "options": ["Duas", "Três", "Quatro", "Uma"],
+   "answer": 1,
+   "fact": "O Leicester venceu a Taça da Liga em 1964, 1997 e 2000."
+  },
+  {
+   "theme": "Estádio e adeptos",
+   "level": 1,
+   "q": "Qual é o famoso hino do Leicester City?",
+   "options": ["You'll Never Walk Alone", "Blue Moon", "Abide With Me", "When You're Smiling"],
+   "answer": 3,
+   "fact": "When You're Smiling é tocada nos jogos em casa do Leicester antes do apito inicial há décadas."
+  },
+  {
+   "theme": "Era moderna",
+   "level": 1,
+   "q": "Qual divisão venceu o Leicester City em 2023–24?",
+   "options": ["Championship", "League One", "Premier League", "League Two"],
+   "answer": 0,
+   "fact": "O Leicester venceu a Championship com 97 pontos com Enzo Maresca e regressou à Premier League."
+  },
+  {
+   "theme": "Era moderna",
+   "level": 2,
+   "q": "Quantos pontos somou o Leicester City na época da Premier League de 2015–16?",
+   "options": ["71", "81", "86", "78"],
+   "answer": 1,
+   "fact": "O Leicester terminou com 81 pontos, dez à frente do segundo classificado, o Arsenal."
+  },
+  {
+   "theme": "Lendas",
+   "level": 2,
+   "q": "Qual extremo do Leicester foi eleito Jogador do Ano da PFA em 2016?",
+   "options": ["Jamie Vardy", "N'Golo Kanté", "Riyad Mahrez", "Wes Morgan"],
+   "answer": 2,
+   "fact": "Riyad Mahrez venceu o prémio da PFA depois de marcar 17 golos e dar 11 assistências na época do título."
+  },
+  {
+   "theme": "Lendas",
+   "level": 2,
+   "q": "Qual médio francês venceu a Premier League com o Leicester em 2016 e com o Chelsea um ano depois?",
+   "options": ["N'Golo Kanté", "Danny Drinkwater", "Adrien Silva", "Papy Mendy"],
+   "answer": 0,
+   "fact": "N'Golo Kanté juntou-se ao Chelsea em 2016 e voltou a vencer o título em 2016–17."
+  },
+  {
+   "theme": "Lendas",
+   "level": 2,
+   "q": "Quem marcou o golo da vitória do Leicester na final da FA Cup de 2021?",
+   "options": ["Kelechi Iheanacho", "Jamie Vardy", "James Maddison", "Youri Tielemans"],
+   "answer": 3,
+   "fact": "O remate de longe de Youri Tielemans bateu o guarda-redes do Chelsea Kepa Arrizabalaga em Wembley."
+  },
+  {
+   "theme": "Lendas",
+   "level": 2,
+   "q": "Qual capitão do Leicester ergueu o troféu da Premier League em 2016?",
+   "options": ["Kasper Schmeichel", "Wes Morgan", "Danny Drinkwater", "Robert Huth"],
+   "answer": 1,
+   "fact": "Wes Morgan, contratado ao Nottingham Forest em 2012, foi capitão da equipa campeã."
+  },
+  {
+   "theme": "História do clube",
+   "level": 2,
+   "q": "Qual treinador levou o Leicester City à subida como campeão da Championship em 2013–14?",
+   "options": ["Claudio Ranieri", "Enzo Maresca", "Nigel Pearson", "Brendan Rodgers"],
+   "answer": 2,
+   "fact": "A equipa de Nigel Pearson venceu a Championship com 102 pontos em 2013–14."
+  },
+  {
+   "theme": "História do clube",
+   "level": 2,
+   "q": "Qual treinador guiou o Leicester City à glória na FA Cup em 2021?",
+   "options": ["Brendan Rodgers", "Claude Puel", "Craig Shakespeare", "Dean Smith"],
+   "answer": 0,
+   "fact": "Brendan Rodgers treinou o Leicester de 2019 a 2023, vencendo a FA Cup e a Community Shield."
+  },
+  {
+   "theme": "Palmarés",
+   "level": 2,
+   "q": "Que recorde detém o Leicester City na segunda divisão inglesa?",
+   "options": ["Mais subidas", "Mais títulos da segunda divisão", "Mais pontos numa época", "Mais subidas via play-off"],
+   "answer": 1,
+   "fact": "O Leicester venceu a segunda divisão oito vezes, um recorde."
+  },
+  {
+   "theme": "Recordes e origens",
+   "level": 2,
+   "q": "Quem é o melhor marcador de sempre do Leicester City?",
+   "options": ["Arthur Rowley", "Gary Lineker", "Arthur Chandler", "Jamie Vardy"],
+   "answer": 2,
+   "fact": "Arthur Chandler marcou 273 golos pelo Leicester em 12 anos entre as guerras."
+  },
+  {
+   "theme": "Recordes e origens",
+   "level": 2,
+   "q": "Qual defesa do Leicester detém o recorde do clube com 600 jogos?",
+   "options": ["Graham Cross", "Adam Black", "Wes Morgan", "Steve Walsh"],
+   "answer": 0,
+   "fact": "Graham Cross jogou 600 partidas pelo Leicester entre 1960 e 1976."
+  },
+  {
+   "theme": "Recordes e origens",
+   "level": 2,
+   "q": "Quantos golos marcou Arthur Rowley na época de 1956–57, recorde do clube?",
+   "options": ["30", "36", "39", "44"],
+   "answer": 3,
+   "fact": "Arthur Rowley marcou 44 golos em 1956–57, o máximo de um jogador do Leicester numa época."
+  },
+  {
+   "theme": "Recordes e origens",
+   "level": 2,
+   "q": "O recorde de assistência do Leicester em casa, 47.298, ocorreu em Filbert Street contra que clube?",
+   "options": ["Arsenal", "Tottenham Hotspur", "Nottingham Forest", "Liverpool"],
+   "answer": 1,
+   "fact": "O recorde foi estabelecido num jogo da quinta ronda da FA Cup contra o Tottenham Hotspur em 1928."
+  },
+  {
+   "theme": "História do clube",
+   "level": 2,
+   "q": "Qual treinador levou o Leicester City à primeira vitória na Taça da Liga em 1964?",
+   "options": ["Martin O'Neill", "Brian Little", "Matt Gillies", "Gordon Milne"],
+   "answer": 2,
+   "fact": "Matt Gillies treinou o Leicester de 1958 a 1968 e venceu a Taça da Liga em 1964."
+  },
+  {
+   "theme": "História do clube",
+   "level": 2,
+   "q": "Qual treinador levou o Leicester City às vitórias na Taça da Liga em 1997 e 2000?",
+   "options": ["Martin O'Neill", "Brian Little", "Dave Bassett", "Micky Adams"],
+   "answer": 0,
+   "fact": "O Leicester de Martin O'Neill venceu a Taça da Liga em 1997 e 2000 e terminou no top ten."
+  },
+  {
+   "theme": "História do clube",
+   "level": 2,
+   "q": "Em que ano se mudou o Leicester City para o King Power Stadium?",
+   "options": ["1997", "2000", "2005", "2002"],
+   "answer": 3,
+   "fact": "O estádio abriu em 2002 como Walkers Stadium e foi rebatizado King Power Stadium em 2011."
+  },
+  {
+   "theme": "Palmarés",
+   "level": 2,
+   "q": "Em que época terminou o Leicester City como vice-campeão do principal campeonato?",
+   "options": ["2014–15", "1928–29", "1962–63", "2020–21"],
+   "answer": 1,
+   "fact": "O Leicester terminou em segundo atrás do The Wednesday em 1928–29, a sua melhor classificação até 2015–16."
+  },
+  {
+   "theme": "Era moderna",
+   "level": 2,
+   "q": "Qual treinador nomeou o Leicester City em junho de 2026?",
+   "options": ["Gary Rowett", "Ruud van Nistelrooy", "Russell Martin", "Enzo Maresca"],
+   "answer": 2,
+   "fact": "Russell Martin foi nomeado treinador do Leicester a 15 de junho de 2026 com um contrato de três anos."
+  },
+  {
+   "theme": "Era moderna",
+   "level": 2,
+   "q": "Qual treinador substituiu Enzo Maresca no Leicester City em 2024?",
+   "options": ["Steve Cooper", "Ruud van Nistelrooy", "Brendan Rodgers", "Martí Cifuentes"],
+   "answer": 0,
+   "fact": "Steve Cooper foi nomeado em junho de 2024 mas saiu em novembro de 2024."
+  },
+  {
+   "theme": "Rivalidades",
+   "level": 2,
+   "q": "Qual clube é o principal rival do Leicester City nas East Midlands?",
+   "options": ["Derby County", "Coventry City", "Aston Villa", "Nottingham Forest"],
+   "answer": 3,
+   "fact": "O Nottingham Forest é o principal rival do Leicester no derby das East Midlands."
+  },
+  {
+   "theme": "Recordes e origens",
+   "level": 2,
+   "q": "O Leicester Fosse tirou o nome original de que estrada?",
+   "options": ["Narborough Road", "Fosse Road", "London Road", "Wigston Road"],
+   "answer": 1,
+   "fact": "O clube jogava num campo junto à Fosse Road, que deu o nome ao clube original."
+  },
+  {
+   "theme": "História do clube",
+   "level": 3,
+   "q": "Em que ano chegou o Leicester City pela primeira vez a uma final da FA Cup?",
+   "options": ["1963", "1949", "1961", "1969"],
+   "answer": 1,
+   "fact": "O Leicester perdeu 3–1 com o Wolverhampton Wanderers na final da FA Cup de 1949."
+  },
+  {
+   "theme": "Era moderna",
+   "level": 3,
+   "q": "Quantos jogos em casa na liga perdeu o Leicester na época da Premier League de 2015–16?",
+   "options": ["Nenhum", "Dois", "Três", "Um"],
+   "answer": 3,
+   "fact": "O Leicester perdeu apenas uma vez em casa na época do título, 2–5 contra o Arsenal em setembro de 2015."
+  },
+  {
+   "theme": "Era moderna",
+   "level": 3,
+   "q": "Qual clube eliminou o Leicester nos quartos de final da Liga dos Campeões em 2017?",
+   "options": ["Real Madrid", "Sevilla", "Atlético Madrid", "Juventus"],
+   "answer": 2,
+   "fact": "O Atlético Madrid venceu o Leicester por 1–0 em casa e empatou 1–1 no King Power Stadium."
+  },
+  {
+   "theme": "Era moderna",
+   "level": 3,
+   "q": "Qual clube italiano venceu o Leicester na meia-final da Liga Europa de 2021–22?",
+   "options": ["Roma", "Fiorentina", "Lazio", "Inter de Milão"],
+   "answer": 0,
+   "fact": "A Roma venceu a meia-final por 2–1 no conjunto; o Leicester perdeu depois a meia-final da Conference League de 2022–23 com a Fiorentina."
+  },
+  {
+   "theme": "Era moderna",
+   "level": 3,
+   "q": "Quem bateu o Leicester City para vencer a Community Shield de 2021?",
+   "options": ["Chelsea", "Liverpool", "Arsenal", "Manchester City"],
+   "answer": 3,
+   "fact": "Kelechi Iheanacho marcou o único golo contra o Manchester City em Wembley."
+  },
+  {
+   "theme": "Lendas",
+   "level": 3,
+   "q": "Em quantos jogos consecutivos da Premier League marcou Jamie Vardy em 2015–16?",
+   "options": ["10", "11", "12", "13"],
+   "answer": 1,
+   "fact": "Vardy marcou em 11 jogos seguidos, batendo o recorde de dez de Ruud van Nistelrooy."
+  },
+  {
+   "theme": "História do clube",
+   "level": 3,
+   "q": "Qual treinador levou o Leicester City ao título da League One em 2008–09?",
+   "options": ["Ian Holloway", "Micky Adams", "Craig Levein", "Nigel Pearson"],
+   "answer": 3,
+   "fact": "Nigel Pearson levou o Leicester de volta à subida como campeão da League One em 2008–09."
+  },
+  {
+   "theme": "História do clube",
+   "level": 3,
+   "q": "Qual clube bateu o Leicester por 2–0 no primeiro jogo oficial no novo estádio em 2002?",
+   "options": ["Athletic Bilbao", "Coventry City", "Watford", "Derby County"],
+   "answer": 2,
+   "fact": "Depois de um empate amigável com o Athletic Bilbao, o Leicester venceu o Watford por 2–0 no primeiro jogo oficial."
+  },
+  {
+   "theme": "Era moderna",
+   "level": 3,
+   "q": "Que dedução de pontos teve o Leicester City em fevereiro de 2026?",
+   "options": ["6 pontos", "3 pontos", "10 pontos", "4 pontos"],
+   "answer": 0,
+   "fact": "Uma dedução de seis pontos por violação do PSR foi confirmada em fevereiro de 2026 e o recurso do Leicester falhou em abril."
+  },
+  {
+   "theme": "História do clube",
+   "level": 3,
+   "q": "Qual clube bateu o Leicester na final do play-off da First Division de 1996?",
+   "options": ["Derby County", "Bolton Wanderers", "Stoke City", "Crystal Palace"],
+   "answer": 3,
+   "fact": "Steve Claridge marcou o golo da vitória no prolongamento e o Leicester venceu o Crystal Palace por 2–1 em Wembley."
+  },
+  {
+   "theme": "História do clube",
+   "level": 3,
+   "q": "Qual clube bateu o Leicester na final do play-off da First Division de 1994?",
+   "options": ["Swindon Town", "Derby County", "Bolton Wanderers", "Crystal Palace"],
+   "answer": 1,
+   "fact": "O Leicester venceu o Derby County por 2–1 em Wembley e chegou à Premier League."
+  },
+  {
+   "theme": "Recordes e origens",
+   "level": 3,
+   "q": "Qual jogador do Leicester marcou o golo mais rápido da história do clube, após nove segundos, em 2006?",
+   "options": ["Jamie Vardy", "Emile Heskey", "Matty Fryatt", "Gary Lineker"],
+   "answer": 2,
+   "fact": "Matty Fryatt marcou após nove segundos contra o Preston North End em abril de 2006."
+  },
+  {
+   "theme": "História do clube",
+   "level": 3,
+   "q": "Qual treinador levou o Leicester aos quartos de final da Liga dos Campeões de 2016–17?",
+   "options": ["Claudio Ranieri", "Nigel Pearson", "Claude Puel", "Craig Shakespeare"],
+   "answer": 3,
+   "fact": "Craig Shakespeare substituiu Ranieri em fevereiro de 2017 e levou o Leicester aos quartos de final."
+  },
+  {
+   "theme": "Glória nas taças",
+   "level": 3,
+   "q": "Qual clube bateu o Leicester nas finais da FA Cup de 1961 e 1963?",
+   "options": ["Manchester United", "Tottenham Hotspur", "Wolverhampton Wanderers", "West Bromwich Albion"],
+   "answer": 1,
+   "fact": "O Tottenham Hotspur venceu o Leicester por 2–0 em 1961 e por 3–1 em 1963."
+  },
+  {
+   "theme": "Estádio e adeptos",
+   "level": 3,
+   "q": "Qual é a lotação do King Power Stadium?",
+   "options": ["28.000", "30.500", "32.259", "36.500"],
+   "answer": 2,
+   "fact": "O King Power Stadium tem capacidade para 32.259 adeptos, com planos aprovados para o ampliar para 40.000."
+  },
+  {
+   "theme": "Era moderna",
+   "level": 3,
+   "q": "Em que lugar terminou o Leicester City a Premier League em 2024–25 antes de descer?",
+   "options": ["19.º", "20.º", "17.º", "18.º"],
+   "answer": 3,
+   "fact": "O Leicester desceu pela segunda vez em três anos, terminando em 18.º com 25 pontos."
+  },
+  {
+   "theme": "Estádio e adeptos",
+   "level": 3,
+   "q": "Como se chamava a famosa bancada de dois andares de Filbert Street, construída em 1927?",
+   "options": ["The Kop", "The Double Decker", "The Spion Kop", "The Main Terrace"],
+   "answer": 1,
+   "fact": "A Double Decker existiu em Filbert Street até o estádio fechar em 2002."
+  },
+  {
+   "theme": "Recordes e origens",
+   "level": 3,
+   "q": "Qual jogador do Leicester marcou em oito jogos consecutivos em 1924–25?",
+   "options": ["Arthur Rowley", "Graham Cross", "Arthur Chandler", "Gary Lineker"],
+   "answer": 2,
+   "fact": "Arthur Chandler marcou em oito jogos da liga seguidos durante a época de 1924–25."
+  }
+ ]
+}

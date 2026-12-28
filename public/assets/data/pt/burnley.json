@@ -1,0 +1,429 @@
+{
+  "id": "burnley",
+  "questions": [
+    {
+      "theme": "Identidade do clube",
+      "level": 1,
+      "q": "Qual é o estádio do Burnley em casa?",
+      "options": ["Ewood Park", "Turf Moor", "Deepdale", "Valley Parade"],
+      "answer": 1,
+      "fact": "Turf Moor é a casa do Burnley desde 1883. O clube foi fundado em 1882."
+    },
+    {
+      "theme": "Identidade do clube",
+      "level": 1,
+      "q": "Qual é a alcunha do Burnley?",
+      "options": ["The Baggies", "The Blades", "The Clarets", "The Lilywhites"],
+      "answer": 2,
+      "fact": "O Burnley é conhecido como os Clarets por causa do seu equipamento grená e azul."
+    },
+    {
+      "theme": "Identidade do clube",
+      "level": 1,
+      "q": "Que cores usa o Burnley em casa?",
+      "options": ["Grená e azul", "Vermelho e branco", "Amarelo e verde", "Azul e branco"],
+      "answer": 0,
+      "fact": "O Burnley adotou o grená e azul em 1910, alegadamente em homenagem ao Aston Villa. Antes disso, o clube jogava de verde."
+    },
+    {
+      "theme": "Identidade do clube",
+      "level": 1,
+      "q": "Em que ano foi fundado o Burnley Football Club?",
+      "options": ["1875", "1888", "1905", "1882"],
+      "answer": 3,
+      "fact": "O Burnley foi fundado em 1882 depois de o Burnley Rovers ter trocado o râguebi pelo futebol. Foi membro fundador da Football League em 1888."
+    },
+    {
+      "theme": "Identidade do clube",
+      "level": 1,
+      "q": "Em que condado fica o Burnley?",
+      "options": ["Yorkshire", "Lancashire", "Cumbria", "Derbyshire"],
+      "answer": 1,
+      "fact": "O Burnley é uma cidade de mercado em Lancashire. O clube foi membro fundador da Football League em 1888."
+    },
+    {
+      "theme": "Rivalidades",
+      "level": 1,
+      "q": "Qual é o principal rival do Burnley no derby de East Lancashire?",
+      "options": ["Preston North End", "Bolton Wanderers", "Blackburn Rovers", "Blackpool"],
+      "answer": 2,
+      "fact": "O Burnley e o Blackburn Rovers disputam o derby de East Lancashire, uma das rivalidades locais mais antigas do futebol inglês."
+    },
+    {
+      "theme": "Campanhas nas taças",
+      "level": 1,
+      "q": "Que clube venceu o Burnley na final do play-off da Championship de 2009?",
+      "options": ["Sheffield United", "Leeds United", "Derby County", "Hull City"],
+      "answer": 0,
+      "fact": "Wade Elliott marcou o único golo em Wembley na vitória do Burnley por 1-0 sobre o Sheffield United, que valeu a subida à Premier League em 2009."
+    },
+    {
+      "theme": "Era moderna",
+      "level": 1,
+      "q": "Que treinador levou o Burnley ao título da Championship em 2022-23?",
+      "options": ["Sean Dyche", "Scott Parker", "Vincent Kompany", "Owen Coyle"],
+      "answer": 2,
+      "fact": "O Burnley de Vincent Kompany venceu a Championship de 2022-23 com 101 pontos e regressou à Premier League à primeira tentativa."
+    },
+    {
+      "theme": "Recordes e origens",
+      "level": 2,
+      "q": "Quem detém o recorde de jogos pela equipa principal do Burnley, com 569 partidas?",
+      "options": ["Jerry Dawson", "Alan Stevenson", "John Angus", "Jimmy McIlroy"],
+      "answer": 0,
+      "fact": "O guarda-redes Jerry Dawson fez 569 jogos pelo Burnley entre 1907 e 1929, mais do que qualquer outro jogador na história do clube."
+    },
+    {
+      "theme": "Recordes e origens",
+      "level": 2,
+      "q": "Quem é o melhor marcador de sempre do Burnley, com 188 golos?",
+      "options": ["Willie Irvine", "Jimmy McIlroy", "George Beel", "Ray Pointer"],
+      "answer": 2,
+      "fact": "George Beel marcou 188 golos pelo Burnley, um recorde do clube que ainda hoje se mantém."
+    },
+    {
+      "theme": "Recordes e origens",
+      "level": 2,
+      "q": "Que jogador do Burnley marcou o primeiro hat-trick da história da Football League, contra o Bolton em 1888?",
+      "options": ["Benny Cross", "William Tait", "Tom Nicol", "Alex McLardie"],
+      "answer": 1,
+      "fact": "William Tait marcou um hat-trick na vitória do Burnley por 4-3 no Bolton em 15 de setembro de 1888, o primeiro hat-trick da história da Football League."
+    },
+    {
+      "theme": "Estádio e adeptos",
+      "level": 2,
+      "q": "Qual é o recorde de assistência do Burnley em Turf Moor?",
+      "options": ["52 869", "48 000", "54 775", "60 000"],
+      "answer": 2,
+      "fact": "54 775 espectadores assistiram ao Burnley defrontar o Huddersfield Town num jogo da terceira ronda da FA Cup em Turf Moor em 23 de fevereiro de 1924."
+    },
+    {
+      "theme": "Glória nas taças",
+      "level": 2,
+      "q": "Que clube venceu o Burnley por 1-0 após prolongamento na final da FA Cup de 1947?",
+      "options": ["Charlton Athletic", "Derby County", "Wolverhampton Wanderers", "Blackpool"],
+      "answer": 0,
+      "fact": "O Burnley perdeu a final da FA Cup de 1947 por 1-0 após prolongamento com o Charlton Athletic em Wembley e nessa mesma época subiu da Second Division."
+    },
+    {
+      "theme": "Glória nas taças",
+      "level": 2,
+      "q": "Que clube venceu o Burnley por 3-1 na final da FA Cup de 1962?",
+      "options": ["Tottenham Hotspur", "Manchester United", "Liverpool", "West Ham United"],
+      "answer": 0,
+      "fact": "O Tottenham Hotspur venceu o Burnley por 3-1 em Wembley na final da FA Cup de 1962. Jimmy Robson marcou o golo do Burnley logo após o intervalo."
+    },
+    {
+      "theme": "Era moderna",
+      "level": 2,
+      "q": "Que treinador levou o Burnley ao sétimo lugar da Premier League em 2017-18?",
+      "options": ["Owen Coyle", "Sean Dyche", "Vincent Kompany", "Scott Parker"],
+      "answer": 1,
+      "fact": "O Burnley de Sean Dyche terminou em sétimo lugar em 2017-18, a melhor classificação do clube na Premier League, e qualificou-se para a Liga Europa."
+    },
+    {
+      "theme": "Recordes e origens",
+      "level": 2,
+      "q": "As cores de que clube inspiraram alegadamente o Burnley a trocar para o grená e azul em 1910?",
+      "options": ["West Ham United", "Aston Villa", "Manchester City", "Arsenal"],
+      "answer": 1,
+      "fact": "O Burnley trocou o verde pelo grená e azul em 1910, alegadamente em homenagem às cores do Aston Villa."
+    },
+    {
+      "theme": "Lendas",
+      "level": 3,
+      "q": "Willie Irvine partilhou o prémio de melhor marcador da First Division em 1965-66 com que avançado do Liverpool?",
+      "options": ["Roger Hunt", "Ian St John", "Kevin Keegan", "John Toshack"],
+      "answer": 0,
+      "fact": "Willie Irvine marcou 29 golos na liga em 1965-66, igualado com Roger Hunt, do Liverpool. Os 37 golos de Irvine em todas as competições nessa época são um recorde do clube que partilha com Jimmy Robson."
+    },
+    {
+      "theme": "Glória nas taças e Europa",
+      "level": 3,
+      "q": "Quem marcou duas vezes na vitória do Burnley por 3-1 sobre o Hamburgo em Turf Moor nos quartos de final da Taça dos Campeões Europeus de 1960-61?",
+      "options": ["Jimmy Robson", "John Connelly", "Ray Pointer", "Brian Pilkington"],
+      "answer": 3,
+      "fact": "Brian Pilkington marcou duas vezes e Jimmy Robson uma na vitória do Burnley por 3-1 sobre o Hamburgo na primeira mão. O Hamburgo venceu a segunda mão por 4-1 e passou às meias-finais."
+    },
+    {
+      "theme": "Glória nas taças",
+      "level": 3,
+      "q": "Quem marcou o golo do Burnley na final da FA Cup de 1962, o 100.º golo em finais da FA Cup em Wembley?",
+      "options": ["John Connelly", "Brian Pilkington", "Ray Pointer", "Jimmy Robson"],
+      "answer": 3,
+      "fact": "Jimmy Robson empatou logo após o intervalo na final de 1962, marcando o 100.º golo em finais da FA Cup em Wembley. O Tottenham Hotspur venceu por 3-1."
+    },
+    {
+      "theme": "Era moderna",
+      "level": 3,
+      "q": "Em que estádio garantiu o Burnley o título da Championship de 2022-23 com uma vitória por 1-0?",
+      "options": ["Turf Moor", "Maine Road", "Ewood Park", "Deepdale"],
+      "answer": 2,
+      "fact": "Manuel Benson marcou o único golo na vitória do Burnley por 1-0 sobre os rivais locais Blackburn Rovers em Ewood Park em 25 de abril de 2023, que selou o título da Championship."
+    },
+    {
+      "theme": "Glória nas taças",
+      "level": 3,
+      "q": "Quem marcou o golo da vitória do Burnley por 2-1 no Manchester City que garantiu o título da liga de 1959-60?",
+      "options": ["Brian Pilkington", "Trevor Meredith", "John Connelly", "Ray Pointer"],
+      "answer": 1,
+      "fact": "Trevor Meredith marcou o golo da vitória em Maine Road em 2 de maio de 1960, depois de Brian Pilkington também ter marcado. O Burnley nunca tinha liderado a tabela até esse último jogo."
+    },
+    {
+      "theme": "Era moderna",
+      "level": 3,
+      "q": "Quantos pontos somou o Burnley na Premier League de 2025-26?",
+      "options": ["24", "18", "32", "22"],
+      "answer": 3,
+      "fact": "O Burnley terminou em 19.º lugar na Premier League de 2025-26 com 22 pontos, venceu quatro jogos na liga e desceu de divisão."
+    },
+    {
+      "theme": "Glória nas taças e Europa",
+      "level": 3,
+      "q": "Que clube eliminou o Burnley no play-off da Liga Europa de 2018-19?",
+      "options": ["AC Milan", "Sevilla", "Besiktas", "Olympiacos"],
+      "answer": 3,
+      "fact": "O Olympiacos eliminou o Burnley no play-off da Liga Europa de 2018-19. Foi a primeira campanha europeia do Burnley desde os anos 60."
+    },
+    {
+      "theme": "Era moderna",
+      "level": 3,
+      "q": "Que guarda-redes do Burnley se tornou o guarda-redes britânico mais caro quando foi para o Manchester City em 2025?",
+      "options": ["Nick Pope", "Tom Heaton", "Arijanet Muric", "James Trafford"],
+      "answer": 3,
+      "fact": "O Manchester City pagou ao Burnley cerca de 31 milhões de libras por James Trafford em 2025, tornando-o o guarda-redes britânico mais caro da história."
+    },
+    {
+      "theme": "Palmarés",
+      "level": 1,
+      "q": "Quantas vezes foi o Burnley campeão de Inglaterra?",
+      "options": ["Uma", "Duas", "Três", "Quatro"],
+      "answer": 1,
+      "fact": "O Burnley venceu a First Division em 1920-21 e em 1959-60."
+    },
+    {
+      "theme": "Glória nas taças",
+      "level": 1,
+      "q": "Quantas FA Cups venceu o Burnley?",
+      "options": ["Duas", "Três", "Uma", "Quatro"],
+      "answer": 2,
+      "fact": "O Burnley venceu a FA Cup uma vez, em 1914, quando bateu o Liverpool por 1-0."
+    },
+    {
+      "theme": "Glória nas taças",
+      "level": 1,
+      "q": "Em que ano venceu o Burnley a FA Cup?",
+      "options": ["1904", "1914", "1924", "1934"],
+      "answer": 1,
+      "fact": "O Burnley venceu o Liverpool por 1-0 na final da FA Cup de 1914 em Crystal Palace."
+    },
+    {
+      "theme": "Era moderna",
+      "level": 1,
+      "q": "Em que competição europeia entrou o Burnley depois de acabar em 7.º na Premier League de 2017-18?",
+      "options": ["Liga dos Campeões", "Taça UEFA", "Liga Europa", "Taça das Taças"],
+      "answer": 2,
+      "fact": "O Burnley terminou em 7.º em 2017-18 e qualificou-se para a Liga Europa de 2018-19, a sua primeira campanha europeia desde 1967."
+    },
+    {
+      "theme": "Era moderna",
+      "level": 1,
+      "q": "Que liga venceu o Burnley em 2015-16?",
+      "options": ["League One", "Championship", "Premier League", "League Two"],
+      "answer": 1,
+      "fact": "O Burnley venceu a Championship em 2015-16 com Sean Dyche, com 93 pontos."
+    },
+    {
+      "theme": "Era moderna",
+      "level": 1,
+      "q": "Que guarda-redes defendeu a baliza do Burnley na época de 2017-18 da Premier League, em que o clube acabou em 7.º?",
+      "options": ["Tom Heaton", "Joe Hart", "Nick Pope", "Jordan Pickford"],
+      "answer": 2,
+      "fact": "Nick Pope foi o guarda-redes na maior parte de 2017-18 e ganhou um lugar na convocatória de Inglaterra para o Mundial de 2018."
+    },
+    {
+      "theme": "Recordes e origens",
+      "level": 1,
+      "q": "Em que ano se tornou o Burnley campeão de Inglaterra pela primeira vez?",
+      "options": ["1901", "1921", "1931", "1941"],
+      "answer": 1,
+      "fact": "O Burnley venceu o seu primeiro título da First Division em 1920-21. O segundo chegou em 1959-60."
+    },
+    {
+      "theme": "Campanhas nas taças",
+      "level": 2,
+      "q": "Quem marcou o único golo da final do play-off da Championship de 2009?",
+      "options": ["Chris Eagles", "Wade Elliott", "Martin Paterson", "Steven Fletcher"],
+      "answer": 1,
+      "fact": "Wade Elliott marcou na vitória do Burnley por 1-0 sobre o Sheffield United em Wembley em maio de 2009, que levou os Clarets à Premier League."
+    },
+    {
+      "theme": "Era moderna",
+      "level": 2,
+      "q": "Quem era o treinador do Burnley na vitória na final do play-off da Championship de 2009?",
+      "options": ["Brian Laws", "Steve Cotterill", "Owen Coyle", "Sean Dyche"],
+      "answer": 2,
+      "fact": "Owen Coyle levou o Burnley a subir em 2009. Deixou o clube para o Bolton Wanderers em janeiro de 2010."
+    },
+    {
+      "theme": "Era moderna",
+      "level": 2,
+      "q": "Que treinador levou o Burnley a subir em 2014 e ao título da Championship em 2016?",
+      "options": ["Sean Dyche", "Eddie Howe", "Vincent Kompany", "Brian Laws"],
+      "answer": 0,
+      "fact": "Sean Dyche treinou o Burnley de 2012 a 2022. Conquistou duas subidas e levou o clube ao 7.º lugar da Premier League em 2017-18."
+    },
+    {
+      "theme": "Era moderna",
+      "level": 2,
+      "q": "Quantos pontos somou o Burnley na época do título da Championship de 2022-23?",
+      "options": ["93", "95", "101", "106"],
+      "answer": 2,
+      "fact": "O Burnley venceu a Championship de 2022-23 com 101 pontos sob o comando de Vincent Kompany."
+    },
+    {
+      "theme": "Glória nas taças",
+      "level": 2,
+      "q": "Que clube venceu o Burnley na final da FA Cup de 1914?",
+      "options": ["Blackburn Rovers", "Liverpool", "Aston Villa", "Newcastle United"],
+      "answer": 1,
+      "fact": "O Burnley venceu o Liverpool por 1-0 na final da FA Cup de 1914 em Crystal Palace. Bert Freeman marcou o golo."
+    },
+    {
+      "theme": "Lendas",
+      "level": 2,
+      "q": "Que capitão do Burnley levou os Clarets ao título da liga de 1959-60?",
+      "options": ["Jimmy McIlroy", "Brian Miller", "Jimmy Adamson", "Ray Pointer"],
+      "answer": 2,
+      "fact": "Jimmy Adamson foi capitão do Burnley no título da First Division de 1959-60. Mais tarde treinou o clube."
+    },
+    {
+      "theme": "Lendas",
+      "level": 2,
+      "q": "Que treinador levou o Burnley ao título da liga de 1959-60?",
+      "options": ["Alan Brown", "Harry Potts", "Stan Ternent", "Cliff Britton"],
+      "answer": 1,
+      "fact": "Harry Potts treinou o Burnley de 1958 a 1970, incluindo o título da liga de 1959-60."
+    },
+    {
+      "theme": "Era moderna",
+      "level": 2,
+      "q": "A que clube vendeu o Burnley Kieran Trippier em 2015?",
+      "options": ["Manchester City", "Tottenham Hotspur", "Everton", "Newcastle United"],
+      "answer": 1,
+      "fact": "Kieran Trippier saiu do Burnley para o Tottenham Hotspur em junho de 2015."
+    },
+    {
+      "theme": "Era moderna",
+      "level": 2,
+      "q": "A que clube contratou o Burnley Chris Wood em 2017?",
+      "options": ["Leeds United", "Middlesbrough", "Sheffield United", "Hull City"],
+      "answer": 0,
+      "fact": "O Burnley contratou o avançado Chris Wood ao Leeds United em agosto de 2017."
+    },
+    {
+      "theme": "Era moderna",
+      "level": 2,
+      "q": "A que clube contratou o Burnley Tom Heaton em 2013?",
+      "options": ["Cardiff City", "Bristol City", "Preston North End", "Charlton Athletic"],
+      "answer": 1,
+      "fact": "O guarda-redes Tom Heaton chegou ao Burnley do Bristol City em 2013 e mais tarde foi capitão do clube."
+    },
+    {
+      "theme": "Era moderna",
+      "level": 2,
+      "q": "A que clube contratou o Burnley Nick Pope em 2016?",
+      "options": ["Bury", "Charlton Athletic", "Peterborough United", "Wycombe Wanderers"],
+      "answer": 1,
+      "fact": "O Burnley contratou Nick Pope ao Charlton Athletic em 2016. Ele veio a jogar por Inglaterra."
+    },
+    {
+      "theme": "Lendas",
+      "level": 2,
+      "q": "A que clube vendeu o Burnley Jimmy McIlroy em 1963?",
+      "options": ["Blackpool", "Stoke City", "Preston North End", "Everton"],
+      "answer": 1,
+      "fact": "Jimmy McIlroy deixou o Burnley para o Stoke City em 1963 depois de 13 anos em Turf Moor."
+    },
+    {
+      "theme": "Glória nas taças",
+      "level": 3,
+      "q": "Quem marcou o golo do Burnley na final da FA Cup de 1914?",
+      "options": ["Jerry Dawson", "Billy Nesbitt", "Bert Freeman", "Johnny Boyle"],
+      "answer": 2,
+      "fact": "Bert Freeman marcou o único golo na vitória do Burnley por 1-0 sobre o Liverpool na final da FA Cup de 1914."
+    },
+    {
+      "theme": "Glória nas taças",
+      "level": 3,
+      "q": "Onde se disputou a final da FA Cup de 1914?",
+      "options": ["Wembley Stadium", "Crystal Palace", "Old Trafford", "Villa Park"],
+      "answer": 1,
+      "fact": "A final de 1914 disputou-se em Crystal Palace, no sul de Londres, antes da inauguração de Wembley em 1923."
+    },
+    {
+      "theme": "Lendas",
+      "level": 3,
+      "q": "A que clube contratou o Burnley Jimmy McIlroy em 1950?",
+      "options": ["Linfield", "Glentoran", "Crusaders", "Cliftonville"],
+      "answer": 1,
+      "fact": "O Burnley contratou o avançado norte-irlandês Jimmy McIlroy ao Glentoran em 1950. Marcou 131 golos pelo clube."
+    },
+    {
+      "theme": "Recordes e origens",
+      "level": 3,
+      "q": "Quantos anos depois do primeiro título de liga venceu o Burnley o segundo?",
+      "options": ["29", "34", "39", "44"],
+      "answer": 2,
+      "fact": "O Burnley venceu a First Division em 1920-21 e voltou a ganhá-la em 1959-60, 39 anos depois."
+    },
+    {
+      "theme": "Glória nas taças e Europa",
+      "level": 3,
+      "q": "Em que competição europeia jogou o Burnley em 1960-61?",
+      "options": ["Taça das Taças", "Taça dos Campeões Europeus", "Taça UEFA", "Taça das Cidades com Feiras"],
+      "answer": 1,
+      "fact": "Como campeão inglês, o Burnley entrou na Taça dos Campeões Europeus de 1960-61. Chegou aos quartos de final, onde foi eliminado pelo Hamburgo."
+    },
+    {
+      "theme": "Era moderna",
+      "level": 3,
+      "q": "A que clube vendeu o Burnley Jay Rodriguez em 2012?",
+      "options": ["West Bromwich Albion", "Southampton", "Norwich City", "Aston Villa"],
+      "answer": 1,
+      "fact": "Jay Rodriguez saiu do Burnley para o Southampton em 2012."
+    },
+    {
+      "theme": "Era moderna",
+      "level": 3,
+      "q": "A que clube vendeu o Burnley Michael Keane em 2017?",
+      "options": ["Leicester City", "Everton", "Newcastle United", "West Ham United"],
+      "answer": 1,
+      "fact": "Michael Keane passou do Burnley para o Everton em julho de 2017."
+    },
+    {
+      "theme": "Era moderna",
+      "level": 3,
+      "q": "A que clube vendeu o Burnley Nick Pope em 2022?",
+      "options": ["Everton", "Newcastle United", "Nottingham Forest", "Aston Villa"],
+      "answer": 1,
+      "fact": "Nick Pope saiu do Burnley para o Newcastle United em junho de 2022."
+    },
+    {
+      "theme": "Era moderna",
+      "level": 3,
+      "q": "Que clube deixou Vincent Kompany ao sair do Burnley para treinar em 2024?",
+      "options": ["Borussia Dortmund", "Bayern Munich", "Ajax", "Barcelona"],
+      "answer": 1,
+      "fact": "Vincent Kompany deixou o Burnley para o Bayern Munich em maio de 2024 depois de uma época na Premier League."
+    },
+    {
+      "theme": "Era moderna",
+      "level": 3,
+      "q": "Quantos pontos somou o Burnley na Championship de 2024-25?",
+      "options": ["93", "97", "100", "104"],
+      "answer": 2,
+      "fact": "O Burnley terminou em 2.º lugar na Championship de 2024-25 com 100 pontos, sofrendo apenas 16 golos."
+    }
+  ]
+}

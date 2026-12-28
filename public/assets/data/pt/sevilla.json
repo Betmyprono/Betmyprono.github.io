@@ -1,0 +1,429 @@
+{
+  "id": "sevilla",
+  "questions": [
+    {
+      "theme": "Identidade do clube",
+      "level": 1,
+      "q": "Em que ano foi fundado o Sevilla FC?",
+      "options": ["1890", "1889", "1902", "1907"],
+      "answer": 0,
+      "fact": "O Sevilla FC foi fundado a 25 de janeiro de 1890 como Sevilla Foot-ball Club por residentes britânicos e espanhóis de Sevilha."
+    },
+    {
+      "theme": "Identidade do clube",
+      "level": 1,
+      "q": "Em que cidade joga o Sevilla FC?",
+      "options": ["Valência", "Madrid", "Málaga", "Sevilha"],
+      "answer": 3,
+      "fact": "O Sevilla FC tem sede em Sevilha, a capital da Andaluzia, no sul de Espanha."
+    },
+    {
+      "theme": "Identidade do clube",
+      "level": 1,
+      "q": "Quais são as cores tradicionais do Sevilla FC?",
+      "options": ["Verde e branco", "Amarelo e vermelho", "Branco e vermelho", "Azul e branco"],
+      "answer": 2,
+      "fact": "O Sevilla joga de camisola branca com detalhes vermelhos, calções brancos e meias pretas."
+    },
+    {
+      "theme": "Identidade do clube",
+      "level": 1,
+      "q": "O que significa a alcunha do Sevilla FC «Blanquirrojos»?",
+      "options": ["Os azuis e grenás", "Os brancos e vermelhos", "Os verdes e brancos", "Os amarelos e verdes"],
+      "answer": 1,
+      "fact": "As alcunhas do Sevilla incluem Blanquirrojos e Rojiblancos, ambas a referir o equipamento branco e vermelho do clube."
+    },
+    {
+      "theme": "Identidade do clube",
+      "level": 1,
+      "q": "Em que liga joga o Sevilla FC?",
+      "options": ["La Liga", "Segunda División", "Premier League", "Serie A"],
+      "answer": 0,
+      "fact": "O Sevilla joga na La Liga em todas as temporadas desde que subiu em 2001."
+    },
+    {
+      "theme": "Estádio",
+      "level": 1,
+      "q": "Como se chama o estádio do Sevilla FC?",
+      "options": ["Benito Villamarín", "Estadio de La Cartuja", "Santiago Bernabéu", "Ramón Sánchez-Pizjuán"],
+      "answer": 3,
+      "fact": "O Sevilla joga no Ramón Sánchez-Pizjuán, no bairro de Nervión, desde 1958."
+    },
+    {
+      "theme": "Estádio",
+      "level": 1,
+      "q": "Em que bairro de Sevilha se situa o Ramón Sánchez-Pizjuán?",
+      "options": ["Macarena", "Los Remedios", "Nervión", "Triana"],
+      "answer": 2,
+      "fact": "O estádio fica em Nervión e é frequentemente chamado «el Coliseo de Nervión»."
+    },
+    {
+      "theme": "Cultura do clube",
+      "level": 1,
+      "q": "Qual é o rival de cidade do Sevilla FC?",
+      "options": ["Málaga", "Real Betis", "Cádiz", "Granada"],
+      "answer": 1,
+      "fact": "Os jogos entre o Sevilla e o Real Betis chamam-se El Gran Derbi e dividem a cidade de Sevilha."
+    },
+    {
+      "theme": "Cultura do clube",
+      "level": 1,
+      "q": "Como se chama o dérbi entre o Sevilla e o Real Betis?",
+      "options": ["El Gran Derbi", "El Clásico", "El Derbi Madrileño", "El Derbi de la Plástica"],
+      "answer": 0,
+      "fact": "O Sevilla e o Real Betis disputam El Gran Derbi desde o início do século XX."
+    },
+    {
+      "theme": "Troféus e títulos",
+      "level": 1,
+      "q": "Quantos títulos da Taça UEFA ou da Liga Europa ganhou o Sevilla?",
+      "options": ["5", "6", "8", "7"],
+      "answer": 3,
+      "fact": "O Sevilla ganhou o troféu em 2006, 2007, 2014, 2015, 2016, 2020 e 2023, um recorde da prova."
+    },
+    {
+      "theme": "Troféus e títulos",
+      "level": 1,
+      "q": "Em que ano ganhou o Sevilla o seu único título da La Liga?",
+      "options": ["1948", "2007", "1946", "1935"],
+      "answer": 2,
+      "fact": "O Sevilla ganhou a La Liga de 1945-46, o seu único campeonato até hoje."
+    },
+    {
+      "theme": "Troféus e títulos",
+      "level": 1,
+      "q": "Quantas Copas del Rey ganhou o Sevilla?",
+      "options": ["7", "5", "3", "4"],
+      "answer": 1,
+      "fact": "O Sevilla venceu a Copa del Rey em 1935, 1939, 1948, 2007 e 2010."
+    },
+    {
+      "theme": "Troféus e títulos",
+      "level": 1,
+      "q": "Que troféu ganhou o Sevilla em 2006 ao vencer o Middlesbrough por 4-0?",
+      "options": ["A Taça UEFA", "A Liga dos Campeões da UEFA", "A Copa del Rey", "A Supertaça Europeia da UEFA"],
+      "answer": 0,
+      "fact": "O Sevilla venceu o Middlesbrough por 4-0 na final da Taça UEFA de 2006, em Eindhoven, o seu primeiro grande troféu desde 1948."
+    },
+    {
+      "theme": "Lendas",
+      "level": 1,
+      "q": "Que lenda do Sevilla detém o recorde do clube com 705 jogos oficiais?",
+      "options": ["Sergio Ramos", "José Antonio Reyes", "Ivan Rakitić", "Jesús Navas"],
+      "answer": 3,
+      "fact": "Jesús Navas disputou 705 jogos oficiais pelo Sevilla em duas passagens entre 2003 e 2024 e venceu o Mundial de 2010 com Espanha."
+    },
+    {
+      "theme": "Treinadores",
+      "level": 1,
+      "q": "Que treinador levou o Sevilla a três títulos consecutivos da Liga Europa entre 2014 e 2016?",
+      "options": ["Jorge Sampaoli", "Julen Lopetegui", "Unai Emery", "Juande Ramos"],
+      "answer": 2,
+      "fact": "Unai Emery treinou o Sevilla de 2013 a 2016 e ganhou a Liga Europa em 2014, 2015 e 2016."
+    },
+    {
+      "theme": "História",
+      "level": 2,
+      "q": "Contra que clube disputou o Sevilla o seu primeiro jogo registado, a 8 de março de 1890?",
+      "options": ["Athletic Club", "Huelva Recreation Club", "Real Betis", "Real Madrid"],
+      "answer": 1,
+      "fact": "O primeiro jogo registado do Sevilla foi contra o Huelva Recreation Club, o clube hoje conhecido como Recreativo de Huelva."
+    },
+    {
+      "theme": "Identidade do clube",
+      "level": 2,
+      "q": "Quem foi o primeiro presidente do Sevilla FC?",
+      "options": ["Edward Farquharson Johnston", "Hugo MacColl", "Isaías White", "Ramón Sánchez-Pizjuán"],
+      "answer": 0,
+      "fact": "O engenheiro escocês Edward Farquharson Johnston foi o primeiro presidente, Hugo MacColl o capitão e Isaías White o secretário."
+    },
+    {
+      "theme": "História",
+      "level": 2,
+      "q": "Em que ano foi o Sevilla FC formalmente registado segundo as normas espanholas?",
+      "options": ["1890", "1914", "1929", "1905"],
+      "answer": 3,
+      "fact": "O clube foi fundado em 1890, mas registado formalmente a 14 de outubro de 1905."
+    },
+    {
+      "theme": "Estádio",
+      "level": 2,
+      "q": "Em que ano abriu o Ramón Sánchez-Pizjuán?",
+      "options": ["1954", "1982", "1958", "1929"],
+      "answer": 2,
+      "fact": "O estádio abriu a 7 de setembro de 1958 com um amigável 3-3 contra o Real Jaén."
+    },
+    {
+      "theme": "Estádio",
+      "level": 2,
+      "q": "Que arquiteto desenhou o Ramón Sánchez-Pizjuán?",
+      "options": ["Luis Gutiérrez Soto", "Manuel Muñoz Monasterio", "Santiago Calatrava", "Rafael Moneo"],
+      "answer": 1,
+      "fact": "Manuel Muñoz Monasterio desenhou também o Santiago Bernabéu e o Mestalla."
+    },
+    {
+      "theme": "Estádio",
+      "level": 2,
+      "q": "Que equipa venceu o Sevilla por 4-2 no primeiro jogo oficial do Ramón Sánchez-Pizjuán, em 1958?",
+      "options": ["Real Betis", "Real Jaén", "Barcelona", "Atlético Madrid"],
+      "answer": 0,
+      "fact": "O Real Betis venceu por 4-2 num dérbi da liga a 21 de setembro de 1958, duas semanas depois do amigável de inauguração."
+    },
+    {
+      "theme": "Troféus e títulos",
+      "level": 2,
+      "q": "Em que ano ganhou o Sevilla a Supertaça Europeia ao vencer o Barcelona por 3-0?",
+      "options": ["2007", "2014", "2015", "2006"],
+      "answer": 3,
+      "fact": "O Sevilla venceu o Barcelona por 3-0 no Mónaco, em agosto de 2006, para ganhar a sua única Supertaça Europeia até à data."
+    },
+    {
+      "theme": "Troféus e títulos",
+      "level": 2,
+      "q": "Que clube venceu o Sevilla por 2-0 na final da Copa del Rey de 2010?",
+      "options": ["Barcelona", "Real Madrid", "Atlético Madrid", "Getafe"],
+      "answer": 2,
+      "fact": "O Sevilla venceu o Atlético Madrid por 2-0 no Camp Nou em 2010, com golos de Diego Capel e Jesús Navas."
+    },
+    {
+      "theme": "Troféus e títulos",
+      "level": 2,
+      "q": "Que clube venceu o Sevilla por 1-0 na final da Copa del Rey de 2007?",
+      "options": ["Valência", "Getafe", "Atlético Madrid", "Real Betis"],
+      "answer": 1,
+      "fact": "Frédéric Kanouté marcou o único golo aos 11 minutos, e o Sevilla venceu o Getafe no Santiago Bernabéu."
+    },
+    {
+      "theme": "Troféus e títulos",
+      "level": 2,
+      "q": "Quantas finais da Taça UEFA ou da Liga Europa perdeu o Sevilla?",
+      "options": ["Nenhuma", "1", "2", "3"],
+      "answer": 0,
+      "fact": "O Sevilla venceu as sete finais da Taça UEFA/Liga Europa que disputou, um registo perfeito na prova."
+    },
+    {
+      "theme": "Noites europeias",
+      "level": 2,
+      "q": "Que clube italiano derrotou o Sevilla nas grandes penalidades na final da Liga Europa de 2023?",
+      "options": ["Lazio", "Juventus", "Inter Milão", "Roma"],
+      "answer": 3,
+      "fact": "A final em Budapeste terminou 1-1 após prolongamento e o Sevilla venceu a desempate por 4-1."
+    },
+    {
+      "theme": "Noites europeias",
+      "level": 2,
+      "q": "Que guarda-redes do Sevilla defendeu dois penáltis na desempate da final da Liga Europa de 2023?",
+      "options": ["Beto", "Marko Dmitrović", "Yassine Bounou", "Andrés Palop"],
+      "answer": 2,
+      "fact": "Bounou, conhecido como Bono, defendeu os remates de Gianluca Mancini e Roger Ibañez na desempate."
+    },
+    {
+      "theme": "Noites europeias",
+      "level": 2,
+      "q": "Que avançado brasileiro fez de cabeça o primeiro golo do Sevilla aos 27 minutos da final da Taça UEFA de 2006?",
+      "options": ["Carlos Bacca", "Luís Fabiano", "Frédéric Kanouté", "Enzo Maresca"],
+      "answer": 1,
+      "fact": "Luís Fabiano abriu o marcador em Eindhoven, Enzo Maresca marcou dois e Kanouté fez o quarto."
+    },
+    {
+      "theme": "Noites europeias",
+      "level": 2,
+      "q": "Que avançado maliano marcou nas finais da Taça UEFA de 2006 e 2007?",
+      "options": ["Frédéric Kanouté", "Luís Fabiano", "Carlos Bacca", "Kevin Gameiro"],
+      "answer": 0,
+      "fact": "Kanouté marcou o quarto golo já perto do fim em 2006 e um golo no prolongamento na final de 2007, e ainda fez o golo da vitória na final da Copa del Rey de 2007."
+    },
+    {
+      "theme": "Lendas",
+      "level": 2,
+      "q": "Que guarda-redes marcou de cabeça nos descontos contra o Shakhtar Donetsk em 2007 e defendeu três penáltis na final?",
+      "options": ["Beto", "Yassine Bounou", "Sergio Rico", "Andrés Palop"],
+      "answer": 3,
+      "fact": "O famoso cabeceamento de Palop em março de 2007 ajudou o Sevilla a passar o Shakhtar; na final de Glasgow defendeu remates de Luis García, Jônatas e Marc Torrejón."
+    },
+    {
+      "theme": "Treinadores",
+      "level": 2,
+      "q": "Que treinador levou o Sevilla às vitórias na Taça UEFA de 2006 e 2007?",
+      "options": ["Joaquín Caparrós", "Jorge Sampaoli", "Juande Ramos", "Unai Emery"],
+      "answer": 2,
+      "fact": "Juande Ramos treinou o Sevilla de 2005 a 2007 e ganhou também a Supertaça Europeia de 2006 e a Copa del Rey de 2007."
+    },
+    {
+      "theme": "Treinadores",
+      "level": 2,
+      "q": "Que treinador chegou em março de 2023 e levou o Sevilla ao título da Liga Europa meses depois?",
+      "options": ["Quique Sánchez Flores", "José Luis Mendilibar", "Jorge Sampaoli", "Julen Lopetegui"],
+      "answer": 1,
+      "fact": "José Luis Mendilibar substituiu Jorge Sampaoli em março de 2023, ganhou a Liga Europa em maio e deixou o clube em outubro de 2023."
+    },
+    {
+      "theme": "Cultura do clube",
+      "level": 2,
+      "q": "Como se chama o mais antigo grupo ultras do Sevilla, que apoia a equipa a partir da Gol Norte?",
+      "options": ["Biris Norte", "Supporters Gol Sur", "Ultras Sur", "Frente Atlético"],
+      "answer": 0,
+      "fact": "O Biris Norte foi fundado em 1975 e tem o nome do avançado gambiano Biri Biri."
+    },
+    {
+      "theme": "Cultura do clube",
+      "level": 2,
+      "q": "Que artista espanhol compôs o hino do centenário do Sevilla em 2005?",
+      "options": ["Manuel Carrasco", "El Barrio", "Camarón de la Isla", "El Arrebato"],
+      "answer": 3,
+      "fact": "Javier Labandón, conhecido como El Arrebato, escreveu o hino do centenário, enquanto o hino oficial do clube data de 1983."
+    },
+    {
+      "theme": "Cultura do clube",
+      "level": 2,
+      "q": "Por que começaram os adeptos rivais a chamar «Palanganas» aos adeptos do Sevilla?",
+      "options": ["O primeiro presidente do clube vendia tigelas", "Os jogadores do Sevilla usavam bonés em forma de tigela", "As camisolas brancas com detalhes vermelhos pareciam tigelas brancas com um rebordo vermelho", "O primeiro estádio do clube tinha a forma de uma tigela"],
+      "answer": 2,
+      "fact": "Os rivais brincavam que o equipamento branco com uma linha vermelha na gola e nas mangas parecia as tigelas brancas com rebordo vermelho comuns na época."
+    },
+    {
+      "theme": "História",
+      "level": 3,
+      "q": "Que artista desenhou o emblema atual do Sevilla em 1921?",
+      "options": ["Antonio Susillo", "Pablo Rodríguez Blanco", "Juan Lafita", "Santiago del Campo"],
+      "answer": 1,
+      "fact": "Pablo Rodríguez Blanco desenhou o emblema atual, que substituiu um emblema redondo de Juan Lafita e celebrou o seu centenário em 2021."
+    },
+    {
+      "theme": "História",
+      "level": 3,
+      "q": "Que clube venceu o Sevilla por 11-1 na La Liga em 1940-41, na sua maior vitória no campeonato?",
+      "options": ["Barcelona", "Real Madrid", "Valência", "Real Oviedo"],
+      "answer": 0,
+      "fact": "O Sevilla venceu o Barcelona por 11-1 em 1940-41 e o Real Oviedo por 10-0 na temporada seguinte."
+    },
+    {
+      "theme": "História",
+      "level": 3,
+      "q": "Em casa de que clube fechou o Sevilla o título da La Liga de 1945-46 com um empate 1-1?",
+      "options": ["Real Madrid", "Atlético Madrid", "Athletic Bilbao", "Barcelona"],
+      "answer": 3,
+      "fact": "O Sevilla chegou a Les Corts com 35 pontos contra 34 do Barcelona; o empate 1-1 na última jornada deu o título ao Sevilla."
+    },
+    {
+      "theme": "Troféus e títulos",
+      "level": 3,
+      "q": "Em que temporada ganhou o Sevilla a Copa del Rey pela primeira vez?",
+      "options": ["1947-48", "2006-07", "1934-35", "1938-39"],
+      "answer": 2,
+      "fact": "O Sevilla ganhou a sua primeira Copa del Rey em 1935, vencendo o Sabadell por 3-0 na final."
+    },
+    {
+      "theme": "Troféus e títulos",
+      "level": 3,
+      "q": "Que clube venceu o Sevilla por 5-3 no Santiago Bernabéu para ganhar a Supercopa de España de 2007?",
+      "options": ["Valência", "Real Madrid", "Barcelona", "Atlético Madrid"],
+      "answer": 1,
+      "fact": "Depois de uma vitória em casa por 1-0, o Sevilla venceu 5-3 no Bernabéu, num total de 6-3, com um hat-trick de Frédéric Kanouté."
+    },
+    {
+      "theme": "Estádio",
+      "level": 3,
+      "q": "Que meia-final do Mundial de 1982 se disputou no Ramón Sánchez-Pizjuán?",
+      "options": ["França vs Alemanha Federal", "Itália vs Brasil", "Polónia vs Itália", "Espanha vs Inglaterra"],
+      "answer": 0,
+      "fact": "O jogo terminou 3-3 após prolongamento e a Alemanha Federal venceu 5-4 nas grandes penalidades, na primeira desempate por penáltis de um Mundial."
+    },
+    {
+      "theme": "Estádio",
+      "level": 3,
+      "q": "Que dois clubes disputaram a final da Taça dos Campeões Europeus de 1986 no Ramón Sánchez-Pizjuán?",
+      "options": ["Real Madrid e Liverpool", "Juventus e Porto", "AC Milan e Benfica", "Barcelona e Steaua Bucareste"],
+      "answer": 3,
+      "fact": "O Steaua Bucareste venceu o Barcelona nas grandes penalidades após um 0-0, com o guarda-redes Helmuth Duckadam a defender os quatro penáltis do Barcelona."
+    },
+    {
+      "theme": "Estádio",
+      "level": 3,
+      "q": "Que artista criou o mosaico da fachada da tribuna principal do Sánchez-Pizjuán para o Mundial de 1982?",
+      "options": ["Juan Lafita", "Antonio Susillo", "Santiago del Campo", "Pablo Rodríguez Blanco"],
+      "answer": 2,
+      "fact": "Santiago del Campo criou o mosaico monumental durante a remodelação de 1982, que também acrescentou uma cobertura à tribuna principal."
+    },
+    {
+      "theme": "Noites europeias",
+      "level": 3,
+      "q": "Que clube venceu o Sevilla por 3-2 na final da Liga Europa de 2015, em Varsóvia?",
+      "options": ["Metalist Kharkiv", "Dnipro Dnipropetrovsk", "Shakhtar Donetsk", "Dynamo Kyiv"],
+      "answer": 1,
+      "fact": "Carlos Bacca marcou duas vezes (31', 73') e Grzegorz Krychowiak uma, e o Sevilla venceu o Dnipro por 3-2 em Varsóvia."
+    },
+    {
+      "theme": "Noites europeias",
+      "level": 3,
+      "q": "Que jogador do Liverpool marcou o primeiro golo da final da Liga Europa de 2016?",
+      "options": ["Daniel Sturridge", "Philippe Coutinho", "Roberto Firmino", "Adam Lallana"],
+      "answer": 0,
+      "fact": "Daniel Sturridge marcou aos 35 minutos, mas o Sevilla respondeu com Kevin Gameiro e dois golos de Coke para vencer 3-1 em Basileia."
+    },
+    {
+      "theme": "Noites europeias",
+      "level": 3,
+      "q": "Que capitão do Sevilla marcou duas vezes na final da Liga Europa de 2016?",
+      "options": ["Jesús Navas", "Ivan Rakitić", "Éver Banega", "Coke"],
+      "answer": 3,
+      "fact": "Jorge Andújar Moreno, conhecido como Coke, marcou aos 64 e aos 70 minutos, e o Sevilla deu a volta para vencer o Liverpool por 3-1."
+    },
+    {
+      "theme": "Noites europeias",
+      "level": 3,
+      "q": "Em que cidade se disputou à porta fechada a final da Liga Europa de 2020 contra o Inter Milão?",
+      "options": ["Basileia", "Turim", "Colónia", "Gdańsk"],
+      "answer": 2,
+      "fact": "O Sevilla venceu o Inter por 3-2 em Colónia a 21 de agosto de 2020, com Luuk de Jong a marcar duas vezes e Romelu Lukaku a fazer um autogolo."
+    },
+    {
+      "theme": "Noites europeias",
+      "level": 3,
+      "q": "Quem marcou o penálti decisivo da desempate da final da Liga Europa de 2023 contra a Roma?",
+      "options": ["Youssef En-Nesyri", "Gonzalo Montiel", "Ivan Rakitić", "Lucas Ocampos"],
+      "answer": 1,
+      "fact": "Gonzalo Montiel converteu o penálti decisivo em Budapeste, tal como tinha marcado o penálti da vitória da Argentina na final do Mundial de 2022."
+    },
+    {
+      "theme": "Lendas",
+      "level": 3,
+      "q": "Que guarda-redes do Sevilla defendeu dois penáltis na desempate da final da Liga Europa de 2014 contra o Benfica?",
+      "options": ["Beto", "Andrés Palop", "Yassine Bounou", "Sergio Rico"],
+      "answer": 0,
+      "fact": "Beto defendeu remates de Óscar Cardozo e Rodrigo em Turim, e Kevin Gameiro marcou o penálti da vitória."
+    },
+    {
+      "theme": "Lendas",
+      "level": 3,
+      "q": "Que médio croata ganhou três vezes a Liga Europa pelo Sevilla em duas passagens?",
+      "options": ["Luka Modrić", "Mateo Kovačić", "Marcelo Brozović", "Ivan Rakitić"],
+      "answer": 3,
+      "fact": "Ivan Rakitić jogou no Sevilla de 2011 a 2014 e de novo de 2020 a 2024, ganhando as Ligas Europa de 2014, 2020 e 2023."
+    },
+    {
+      "theme": "Lendas",
+      "level": 3,
+      "q": "Que extremo do Sevilla marcou o golo do prolongamento contra o Schalke que levou o Sevilla à final da Taça UEFA de 2006?",
+      "options": ["Jesús Navas", "Diego Capel", "Antonio Puerta", "José Antonio Reyes"],
+      "answer": 2,
+      "fact": "Antonio Puerta marcou o único golo da segunda mão da meia-final de 2006 contra o Schalke; morreu em agosto de 2007, aos 22 anos."
+    },
+    {
+      "theme": "Lendas",
+      "level": 3,
+      "q": "Que avançado do Sevilla é o melhor marcador de sempre do clube, com 269 golos oficiais entre 1929 e 1946?",
+      "options": ["Jesús Navas", "Guillermo Campanal", "Juan Arza", "Luís Fabiano"],
+      "answer": 1,
+      "fact": "Guillermo Campanal, conhecido como Campanal I, ganhou as Copas del Rey de 1935 e 1939 e a La Liga de 1946 como jogador do Sevilla."
+    },
+    {
+      "theme": "Treinadores",
+      "level": 3,
+      "q": "Que treinador foi contratado em março de 2026 e levou o Sevilla ao quinto lugar da La Liga na pausa de inverno de 2026-27?",
+      "options": ["Luis García Plaza", "Matías Almeyda", "Quique Sánchez Flores", "José Luis Mendilibar"],
+      "answer": 0,
+      "fact": "Luis García Plaza substituiu Matías Almeyda a 24 de março de 2026 e tinha o Sevilla em quinto lugar, com 29 pontos em 17 jogos, em dezembro de 2026."
+    }
+  ]
+}

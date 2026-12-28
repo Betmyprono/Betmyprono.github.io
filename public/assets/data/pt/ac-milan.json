@@ -1,0 +1,429 @@
+{
+  "id": "ac-milan",
+  "questions": [
+    {
+      "theme": "Identidade do clube",
+      "level": 1,
+      "q": "Em que cidade joga o AC Milan?",
+      "options": ["Milão", "Turim", "Roma", "Nápoles"],
+      "answer": 0,
+      "fact": "O AC Milan está sediado em Milão, a capital da Lombardia, no norte de Itália."
+    },
+    {
+      "theme": "Identidade do clube",
+      "level": 1,
+      "q": "Que alcunha se usa para o AC Milan por causa das riscas vermelhas e pretas?",
+      "options": ["Bianconeri", "Rossoneri", "Nerazzurri", "Giallorossi"],
+      "answer": 1,
+      "fact": "Rossoneri significa «vermelhos e pretos». A Juventus é a Bianconeri e o Inter é o Nerazzurri."
+    },
+    {
+      "theme": "Identidade do clube",
+      "level": 1,
+      "q": "Em que ano foi fundado o AC Milan?",
+      "options": ["1897", "1902", "1899", "1908"],
+      "answer": 2,
+      "fact": "O inglês Herbert Kilpin e Alfred Edwards fundaram o clube em 1899."
+    },
+    {
+      "theme": "Identidade do clube",
+      "level": 1,
+      "q": "Quem foi o fundador inglês e primeiro capitão do AC Milan?",
+      "options": ["John Charles", "Herbert Chapman", "Fred Pentland", "Herbert Kilpin"],
+      "answer": 3,
+      "fact": "Herbert Kilpin, de Nottingham, ajudou a fundar o Milan em 1899 e foi o primeiro capitão do clube."
+    },
+    {
+      "theme": "Identidade do clube",
+      "level": 2,
+      "q": "O que significa a alcunha «Il Diavolo» do AC Milan?",
+      "options": ["O Diabo", "O Leão", "O Lobo", "O Dragão"],
+      "answer": 0,
+      "fact": "O Milan chama-se Il Diavolo e um diabo vermelho aparece no emblema do clube."
+    },
+    {
+      "theme": "Identidade do clube",
+      "level": 3,
+      "q": "A cruz vermelha no emblema do AC Milan representa que cidade?",
+      "options": ["Génova", "Milão", "Florença", "Bolonha"],
+      "answer": 1,
+      "fact": "A cruz vermelha sobre branco é o estandarte da cidade de Milão; o emblema mostra também o diabo e uma estrela."
+    },
+    {
+      "theme": "San Siro",
+      "level": 1,
+      "q": "Qual é o nome habitual do estádio do AC Milan?",
+      "options": ["Stadio Olimpico", "Stadio Artemio Franchi", "San Siro", "Stadio Diego Armando Maradona"],
+      "answer": 2,
+      "fact": "O estádio chama-se oficialmente Stadio Giuseppe Meazza, mas é conhecido como San Siro, o bairro onde fica."
+    },
+    {
+      "theme": "San Siro",
+      "level": 1,
+      "q": "O San Siro tem oficialmente o nome de que lenda do Inter?",
+      "options": ["Sandro Mazzola", "Giacinto Facchetti", "Luis Suárez", "Giuseppe Meazza"],
+      "answer": 3,
+      "fact": "O estádio passou a chamar-se Stadio Giuseppe Meazza em 1980. Meazza ganhou os Mundiais de 1934 e 1938 com Itália."
+    },
+    {
+      "theme": "San Siro",
+      "level": 2,
+      "q": "Em que ano abriu o San Siro?",
+      "options": ["1926", "1930", "1922", "1934"],
+      "answer": 0,
+      "fact": "O San Siro abriu em 1926 e foi construído pelo presidente do AC Milan Piero Pirelli."
+    },
+    {
+      "theme": "San Siro",
+      "level": 2,
+      "q": "Que outro clube partilha o San Siro com o AC Milan?",
+      "options": ["Juventus", "Inter de Milão", "Atalanta", "Monza"],
+      "answer": 1,
+      "fact": "O Inter joga no San Siro desde 1947 e os dois clubes partilham o estádio."
+    },
+    {
+      "theme": "San Siro",
+      "level": 2,
+      "q": "Que torneio recebeu o San Siro em 1990, incluindo o jogo de abertura?",
+      "options": ["Euro 1988", "Mundial de 1994", "Mundial de 1990", "Campeonato Europeu de 1980"],
+      "answer": 2,
+      "fact": "O San Siro recebeu o jogo de abertura do Mundial de 1990, no qual a Argentina perdeu 1-0 com os Camarões."
+    },
+    {
+      "theme": "San Siro",
+      "level": 3,
+      "q": "Que presidente do AC Milan construiu o San Siro em 1926?",
+      "options": ["Silvio Berlusconi", "Andrea Rizzoli", "Giuseppe Meazza", "Piero Pirelli"],
+      "answer": 3,
+      "fact": "O magnata dos pneus Piero Pirelli construiu o estádio; o clube foi seu dono até o vender à câmara de Milão em 1935."
+    },
+    {
+      "theme": "Glória europeia",
+      "level": 1,
+      "q": "Quantas Taças dos Campeões Europeus ou Ligas dos Campeões ganhou o AC Milan?",
+      "options": ["7", "5", "9", "6"],
+      "answer": 0,
+      "fact": "O Milan ganhou sete: 1963, 1969, 1989, 1990, 1994, 2003 e 2007, um recorde italiano."
+    },
+    {
+      "theme": "Glória europeia",
+      "level": 1,
+      "q": "Em que cidade ganhou o Milan a final da Liga dos Campeões de 2007?",
+      "options": ["Istambul", "Atenas", "Manchester", "Viena"],
+      "answer": 1,
+      "fact": "O Milan venceu o Liverpool por 2-1 em Atenas a 23 de maio de 2007."
+    },
+    {
+      "theme": "Glória europeia",
+      "level": 1,
+      "q": "Que clube venceu o Milan na final da Liga dos Campeões de 2007?",
+      "options": ["Arsenal", "Bayern de Munique", "Liverpool", "Ajax"],
+      "answer": 2,
+      "fact": "Filippo Inzaghi marcou duas vezes quando o Milan venceu o Liverpool por 2-1 em Atenas, dois anos depois da final de 2005."
+    },
+    {
+      "theme": "Glória europeia",
+      "level": 3,
+      "q": "Que clube venceu o Milan por 2-1 em Wembley para ganhar a sua primeira Taça dos Campeões Europeus em 1963?",
+      "options": ["Real Madrid", "Inter de Milão", "Ajax", "Benfica"],
+      "answer": 3,
+      "fact": "O Milan venceu o detentor do título Benfica por 2-1 em Wembley a 22 de maio de 1963 e tornou-se o primeiro clube italiano a ganhar a Taça dos Campeões Europeus."
+    },
+    {
+      "theme": "Glória europeia",
+      "level": 3,
+      "q": "Quem marcou os dois golos do Milan na final da Taça dos Campeões Europeus de 1963?",
+      "options": ["José Altafini", "Gunnar Nordahl", "Gianni Rivera", "Cesare Maldini"],
+      "answer": 0,
+      "fact": "José Altafini, nascido no Brasil, marcou duas vezes ao Benfica em Wembley."
+    },
+    {
+      "theme": "Glória europeia",
+      "level": 2,
+      "q": "Que clube venceu o Milan nos penáltis na final da Liga dos Campeões de 2005, depois de o Milan ter estado a ganhar 3-0 ao intervalo?",
+      "options": ["Arsenal", "Liverpool", "Manchester United", "Chelsea"],
+      "answer": 1,
+      "fact": "O Liverpool recuperou de uma desvantagem de 3-0 para empatar 3-3 em Istambul e ganhou a desempate por 3-2."
+    },
+    {
+      "theme": "Glória europeia",
+      "level": 2,
+      "q": "Que treinador levou o Milan aos títulos da Liga dos Campeões de 2003 e 2007?",
+      "options": ["Fabio Capello", "Arrigo Sacchi", "Carlo Ancelotti", "Massimiliano Allegri"],
+      "answer": 2,
+      "fact": "Carlo Ancelotti ganhou a Liga dos Campeões duas vezes como treinador do Milan, em 2003 e 2007, depois de a ter ganho duas vezes como jogador, em 1989 e 1990."
+    },
+    {
+      "theme": "Glória europeia",
+      "level": 2,
+      "q": "Que clube neerlandês venceu o Milan por 1-0 na final da Liga dos Campeões de 1995?",
+      "options": ["PSV Eindhoven", "Feyenoord", "AZ Alkmaar", "Ajax"],
+      "answer": 3,
+      "fact": "O Ajax venceu o Milan por 1-0 em Viena em 1995, com Patrick Kluivert a marcar aos 85 minutos."
+    },
+    {
+      "theme": "Domínio italiano",
+      "level": 1,
+      "q": "Quantos títulos da Serie A ganhou o AC Milan?",
+      "options": ["19", "18", "16", "20"],
+      "answer": 0,
+      "fact": "O Milan ganhou 19 Scudetti, o mais recente em 2022."
+    },
+    {
+      "theme": "Domínio italiano",
+      "level": 2,
+      "q": "Em que ano ganhou o Milan a Serie A pela última vez?",
+      "options": ["2011", "2022", "2016", "2020"],
+      "answer": 1,
+      "fact": "O Milan ganhou o título da Serie A de 2021-22 com Stefano Pioli, garantindo-o na última jornada em Sassuolo."
+    },
+    {
+      "theme": "Domínio italiano",
+      "level": 2,
+      "q": "Quantas Taças de Itália ganhou o AC Milan?",
+      "options": ["3", "7", "5", "9"],
+      "answer": 2,
+      "fact": "O Milan ganhou a Taça de Itália cinco vezes: 1967, 1972, 1973, 1977 e 2003."
+    },
+    {
+      "theme": "Domínio italiano",
+      "level": 2,
+      "q": "Quantas Supertaças italianas ganhou o AC Milan?",
+      "options": ["4", "6", "10", "8"],
+      "answer": 3,
+      "fact": "O Milan ganhou oito Supertaças italianas, a última em janeiro de 2025 contra o Inter."
+    },
+    {
+      "theme": "Domínio italiano",
+      "level": 2,
+      "q": "Em que época ganhou o AC Milan o seu primeiro campeonato italiano?",
+      "options": ["1900-01", "1899-1900", "1905-06", "1906-07"],
+      "answer": 0,
+      "fact": "O Milan ganhou o seu primeiro título italiano em 1901, dois anos depois de o clube ser fundado."
+    },
+    {
+      "theme": "Domínio italiano",
+      "level": 3,
+      "q": "Que clube venceu o Milan por 6-3 no total na final da Taça de Itália de 2003?",
+      "options": ["Lazio", "Roma", "Juventus", "Inter"],
+      "answer": 1,
+      "fact": "O Milan venceu a Roma por 6-3 no total na final de 2003, a sua primeira Taça de Itália desde 1977."
+    },
+    {
+      "theme": "Domínio italiano",
+      "level": 3,
+      "q": "Em quantos jogos da Serie A esteve o Milan invicto na época de 1991-92?",
+      "options": ["30", "32", "34", "38"],
+      "answer": 2,
+      "fact": "O Milan de Capello terminou invicto a Serie A de 1991-92, com 34 jogos, 22 vitórias e 12 empates."
+    },
+    {
+      "theme": "Domínio italiano",
+      "level": 2,
+      "q": "Que clube venceu o Milan nos penáltis na Supertaça italiana de 2016 em Doha?",
+      "options": ["Inter", "Roma", "Napoli", "Juventus"],
+      "answer": 3,
+      "fact": "O jogo terminou 1-1 após prolongamento e o Milan ganhou 4-3 nos penáltis a 23 de dezembro de 2016."
+    },
+    {
+      "theme": "Lendas",
+      "level": 1,
+      "q": "Que capitão do Milan, filho de Cesare, vestiu a camisola número 3 durante 25 épocas?",
+      "options": ["Paolo Maldini", "Franco Baresi", "Alessandro Nesta", "Mauro Tassotti"],
+      "answer": 0,
+      "fact": "Paolo Maldini jogou 902 jogos pelo Milan entre 1984 e 2009, ganhando cinco Taças dos Campeões Europeus e sete títulos da Serie A."
+    },
+    {
+      "theme": "Lendas",
+      "level": 1,
+      "q": "Que avançado neerlandês ganhou três Bolas de Ouro a jogar no Milan?",
+      "options": ["Ruud Gullit", "Marco van Basten", "Frank Rijkaard", "Dennis Bergkamp"],
+      "answer": 1,
+      "fact": "Marco van Basten ganhou a Bola de Ouro em 1988, 1989 e 1992 e marcou duas vezes na final da Taça dos Campeões Europeus de 1989."
+    },
+    {
+      "theme": "Lendas",
+      "level": 1,
+      "q": "Que médio do Milan ganhou a Bola de Ouro em 2007?",
+      "options": ["Ronaldinho", "Andrea Pirlo", "Kaká", "Clarence Seedorf"],
+      "answer": 2,
+      "fact": "Kaká foi o melhor marcador da Liga dos Campeões de 2006-07 e ganhou a Bola de Ouro de 2007 antes de rumar ao Real Madrid em 2009."
+    },
+    {
+      "theme": "Lendas",
+      "level": 3,
+      "q": "Que avançado sueco é o melhor marcador de sempre do AC Milan?",
+      "options": ["Gunnar Gren", "Kurt Hamrin", "Zlatan Ibrahimović", "Gunnar Nordahl"],
+      "answer": 3,
+      "fact": "Gunnar Nordahl marcou 221 golos pelo Milan e ganhou cinco vezes o prémio de melhor marcador da Serie A."
+    },
+    {
+      "theme": "Lendas",
+      "level": 2,
+      "q": "Que defesa do Milan vestiu a camisola número 6, retirada depois de deixar o clube em 1997?",
+      "options": ["Franco Baresi", "Paolo Maldini", "Alessandro Costacurta", "Filippo Galli"],
+      "answer": 0,
+      "fact": "Franco Baresi jogou 719 jogos pelo Milan, ganhou três Taças dos Campeões Europeus e levantou o Mundial de 1982 com Itália."
+    },
+    {
+      "theme": "Lendas",
+      "level": 2,
+      "q": "Quem marcou o penálti decisivo do Milan na final da Liga dos Campeões de 2003?",
+      "options": ["Filippo Inzaghi", "Andriy Shevchenko", "Rivaldo", "Kaká"],
+      "answer": 1,
+      "fact": "Shevchenko marcou o pontapé decisivo quando o Milan venceu a Juventus por 3-2 nos penáltis após um 0-0 em Old Trafford; ganhou a Bola de Ouro de 2004."
+    },
+    {
+      "theme": "Lendas",
+      "level": 2,
+      "q": "De que clube contratou o Milan Andrea Pirlo em 2001?",
+      "options": ["Juventus", "Roma", "Inter", "Atalanta"],
+      "answer": 2,
+      "fact": "Pirlo chegou ao Milan vindo do rival Inter em 2001 e ganhou duas Ligas dos Campeões e dois títulos da Serie A pelo clube."
+    },
+    {
+      "theme": "Lendas",
+      "level": 3,
+      "q": "Quem marcou os dois primeiros golos do Milan na vitória por 4-0 sobre o Barcelona na final da Liga dos Campeões de 1994?",
+      "options": ["Dejan Savićević", "Marcel Desailly", "Zvonimir Boban", "Daniele Massaro"],
+      "answer": 3,
+      "fact": "Daniele Massaro marcou aos 22 e aos 45 minutos em Atenas; Savićević e Desailly juntaram mais dois na segunda parte."
+    },
+    {
+      "theme": "Treinadores",
+      "level": 1,
+      "q": "Que treinador levou o Milan a duas Taças dos Campeões Europeus seguidas em 1989 e 1990?",
+      "options": ["Arrigo Sacchi", "Fabio Capello", "Nereo Rocco", "Giovanni Trapattoni"],
+      "answer": 0,
+      "fact": "Arrigo Sacchi treinou o Milan de 1987 a 1991, ganhando a Taça dos Campeões Europeus em 1989 e 1990 e o título da Serie A de 1988."
+    },
+    {
+      "theme": "Treinadores",
+      "level": 2,
+      "q": "Que treinador levou o Milan ao título da Liga dos Campeões de 1994 e a 58 jogos sem perder na liga?",
+      "options": ["Arrigo Sacchi", "Fabio Capello", "Carlo Ancelotti", "Alberto Zaccheroni"],
+      "answer": 1,
+      "fact": "Fabio Capello treinou o Milan de 1991 a 1996, ganhando quatro títulos da Serie A e a Taça dos Campeões Europeus de 1994."
+    },
+    {
+      "theme": "Treinadores",
+      "level": 2,
+      "q": "Que treinador orientou o Milan na sua primeira Taça dos Campeões Europeus, em 1963?",
+      "options": ["Nils Liedholm", "Giovanni Trapattoni", "Nereo Rocco", "Arrigo Sacchi"],
+      "answer": 2,
+      "fact": "Nereo Rocco, conhecido como «El Paròn», levou o Milan às Taças dos Campeões Europeus de 1963 e 1969."
+    },
+    {
+      "theme": "Treinadores",
+      "level": 2,
+      "q": "Que treinador ganhou o título da Serie A na sua primeira época no Milan, em 2010-11?",
+      "options": ["Carlo Ancelotti", "Clarence Seedorf", "Filippo Inzaghi", "Massimiliano Allegri"],
+      "answer": 3,
+      "fact": "Massimiliano Allegri chegou do Cagliari em 2010 e ganhou a Serie A e a Supertaça na primeira época, antes de sair para a Juventus em 2014."
+    },
+    {
+      "theme": "Treinadores",
+      "level": 3,
+      "q": "Que treinador português ganhou a Supertaça italiana em janeiro de 2025, semanas depois de assumir o Milan?",
+      "options": ["Sérgio Conceição", "Paulo Fonseca", "José Mourinho", "Rui Vitória"],
+      "answer": 0,
+      "fact": "Sérgio Conceição substituiu Paulo Fonseca em dezembro de 2024 e venceu o Inter por 3-2 em Riade a 6 de janeiro de 2025."
+    },
+    {
+      "theme": "Treinadores",
+      "level": 3,
+      "q": "Quem era o treinador principal do Milan no início da época de 2026-27?",
+      "options": ["Massimiliano Allegri", "Rúben Amorim", "Gennaro Gattuso", "Stefano Pioli"],
+      "answer": 1,
+      "fact": "Depois de ter terminado em quinto em 2025-26 com Massimiliano Allegri, o Milan contratou Rúben Amorim para 2026-27."
+    },
+    {
+      "theme": "Rivaldades e cultura",
+      "level": 1,
+      "q": "Como se chama o derby entre o AC Milan e o Inter?",
+      "options": ["Derby della Mole", "Derby di Roma", "Derby della Madonnina", "Derby d'Italia"],
+      "answer": 2,
+      "fact": "O derby tem o nome da estátua da Madonnina no topo da catedral de Milão. O Derby della Mole é o derby de Turim."
+    },
+    {
+      "theme": "Rivaldades e cultura",
+      "level": 2,
+      "q": "Que hino é tocado no San Siro antes dos jogos em casa do Milan?",
+      "options": ["Forza Milan", "Rossoneri siamo noi", "Oh Milan", "Milan, Milan"],
+      "answer": 3,
+      "fact": "«Milan, Milan», também conhecido como Inno Milan, é o hino do clube e é cantado pelos adeptos no San Siro."
+    },
+    {
+      "theme": "Rivaldades e cultura",
+      "level": 2,
+      "q": "Que primeiro-ministro italiano foi dono do AC Milan de 1986 a 2017?",
+      "options": ["Silvio Berlusconi", "Romano Prodi", "Matteo Renzi", "Giulio Andreotti"],
+      "answer": 0,
+      "fact": "Silvio Berlusconi comprou o Milan em 1986; com ele o clube ganhou cinco Taças dos Campeões Europeus e oito títulos da Serie A."
+    },
+    {
+      "theme": "Rivaldades e cultura",
+      "level": 3,
+      "q": "Que empresa americana de investimento se tornou acionista maioritária do AC Milan em 2022?",
+      "options": ["Elliott Management", "RedBird Capital Partners", "Fosun International", "Suning"],
+      "answer": 1,
+      "fact": "A RedBird Capital Partners concluiu a aquisição à Elliott Management em agosto de 2022."
+    },
+    {
+      "theme": "Rivaldades e cultura",
+      "level": 3,
+      "q": "Que clube venceu o Milan na meia-final da Liga dos Campeões de 2023?",
+      "options": ["Juventus", "Napoli", "Inter de Milão", "Real Madrid"],
+      "answer": 2,
+      "fact": "O Inter ganhou a meia-final por 2-0 e 1-0 em maio de 2023; os dois rivais também se tinham encontrado na meia-final de 2003."
+    },
+    {
+      "theme": "Rivaldades e cultura",
+      "level": 3,
+      "q": "Que bancada do San Siro ocupam os ultras do AC Milan?",
+      "options": ["Curva Nord", "Curva Est", "Curva Ovest", "Curva Sud"],
+      "answer": 3,
+      "fact": "Os adeptos organizados do Milan estão na Curva Sud, enquanto os do Inter estão na Curva Nord."
+    },
+    {
+      "theme": "Recordes e momentos difíceis",
+      "level": 3,
+      "q": "Que clube venceu o Milan por 1-0 na final da Liga dos Campeões de 1993?",
+      "options": ["Marselha", "Barcelona", "Porto", "Sampdoria"],
+      "answer": 0,
+      "fact": "O Marselha venceu o Milan por 1-0 em Munique em 1993, com Basile Boli a marcar o único golo."
+    },
+    {
+      "theme": "Recordes e momentos difíceis",
+      "level": 3,
+      "q": "Que clube venceu o Milan por 1-0 na final da Taça dos Campeões Europeus de 1990?",
+      "options": ["Porto", "Benfica", "Barcelona", "Bayern de Munique"],
+      "answer": 1,
+      "fact": "Frank Rijkaard marcou o único golo em Viena quando o Milan revalidou a Taça dos Campeões Europeus."
+    },
+    {
+      "theme": "Recordes e momentos difíceis",
+      "level": 3,
+      "q": "Que clube italiano venceu o Milan nos penáltis na final da Liga dos Campeões de 2003?",
+      "options": ["Inter", "Roma", "Juventus", "Lazio"],
+      "answer": 2,
+      "fact": "A final toda italiana em Old Trafford terminou 0-0 e o Milan ganhou a desempate por 3-2."
+    },
+    {
+      "theme": "Recordes e momentos difíceis",
+      "level": 3,
+      "q": "Que clube romeno derrotou o Milan por 4-0 na final da Taça dos Campeões Europeus de 1989?",
+      "options": ["Dinamo Bucareste", "Rapid Bucareste", "CFR Cluj", "Steaua Bucareste"],
+      "answer": 3,
+      "fact": "O Milan venceu o Steaua Bucareste por 4-0 em Barcelona em 1989, com Ruud Gullit e Marco van Basten a marcarem duas vezes cada."
+    },
+    {
+      "theme": "Recordes e momentos difíceis",
+      "level": 3,
+      "q": "Que avançado do Milan foi o melhor marcador da Serie A com 24 golos em 2003-04?",
+      "options": ["Andriy Shevchenko", "Filippo Inzaghi", "Kaká", "Jon Dahl Tomasson"],
+      "answer": 0,
+      "fact": "Os 24 golos de Shevchenko na liga ajudaram o Milan a ganhar o Scudetto de 2003-04; ele ganhou a Bola de Ouro de 2004."
+    }
+  ]
+}

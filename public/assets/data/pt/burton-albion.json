@@ -1,0 +1,429 @@
+{
+ "id": "burton-albion",
+ "questions": [
+  {
+   "theme": "Identidade do clube",
+   "level": 1,
+   "q": "Qual é a alcunha do Burton Albion?",
+   "options": ["The Brewers", "The U's", "The Ravens", "The Potters"],
+   "answer": 0,
+   "fact": "O Burton Albion é conhecido como os Brewers, devido ao património cervejeiro de Burton upon Trent."
+  },
+  {
+   "theme": "Identidade do clube",
+   "level": 1,
+   "q": "Em que ano foi fundado o Burton Albion?",
+   "options": ["1879", "1892", "1912", "1950"],
+   "answer": 3,
+   "fact": "O Burton Albion foi fundado a 6 de julho de 1950 e juntou-se à Birmingham & District League."
+  },
+  {
+   "theme": "Identidade do clube",
+   "level": 1,
+   "q": "Qual é o estádio do Burton Albion?",
+   "options": ["Vale Park", "Field Mill", "Pirelli Stadium", "Eton Park"],
+   "answer": 2,
+   "fact": "O Burton Albion joga no Pirelli Stadium, na Princess Way, desde 2005."
+  },
+  {
+   "theme": "Identidade do clube",
+   "level": 1,
+   "q": "Quais são as cores tradicionais do Burton Albion em casa?",
+   "options": ["Âmbar e preto", "Amarelo e preto", "Riscas vermelhas e brancas", "Grená e azul"],
+   "answer": 1,
+   "fact": "O Burton Albion veste amarelo e preto, e os seus adeptos são conhecidos como o Yellow and Black Army."
+  },
+  {
+   "theme": "Identidade do clube",
+   "level": 1,
+   "q": "Em que cidade joga o Burton Albion?",
+   "options": ["Burton upon Trent", "Burton Joyce", "Burton Latimer", "Burton-in-Kendal"],
+   "answer": 0,
+   "fact": "O Burton Albion tem sede em Burton upon Trent, Staffordshire, uma cidade famosa pelas suas cervejeiras."
+  },
+  {
+   "theme": "História do clube",
+   "level": 1,
+   "q": "Em que ano se mudou o Burton Albion para o Pirelli Stadium?",
+   "options": ["1958", "1998", "2009", "2005"],
+   "answer": 3,
+   "fact": "O Pirelli Stadium foi construído em 2005, substituindo o Eton Park como casa do clube."
+  },
+  {
+   "theme": "História do clube",
+   "level": 1,
+   "q": "Qual foi o estádio que o Burton Albion abandonou em 2005?",
+   "options": ["Deepdale", "Field Mill", "Eton Park", "Belle Vue"],
+   "answer": 2,
+   "fact": "O Eton Park abriu em 1958 e foi a casa do Burton até à mudança para o Pirelli Stadium em 2005."
+  },
+  {
+   "theme": "Palmarés",
+   "level": 1,
+   "q": "Qual foi a liga que o Burton Albion venceu em 2008–09?",
+   "options": ["Southern League", "Conference", "League Two", "Northern Premier League"],
+   "answer": 1,
+   "fact": "O Burton venceu a Conference em 2008–09 sob Nigel Clough e chegou pela primeira vez à Football League."
+  },
+  {
+   "theme": "Palmarés",
+   "level": 1,
+   "q": "Qual foi o título que o Burton Albion venceu em 2014–15?",
+   "options": ["League Two", "League One", "Conference", "FA Trophy"],
+   "answer": 0,
+   "fact": "O Burton venceu o título da League Two de 2014–15 com Jimmy Floyd Hasselbaink."
+  },
+  {
+   "theme": "Glória nas taças",
+   "level": 1,
+   "q": "Qual clube da Premier League empatou 0–0 com o Burton em casa na FA Cup de 2005–06?",
+   "options": ["Arsenal", "Liverpool", "Chelsea", "Manchester United"],
+   "answer": 3,
+   "fact": "O Burton empatou 0–0 com o Manchester United na terceira ronda da FA Cup de 2005–06, antes de perder 5–0 o replay em Old Trafford."
+  },
+  {
+   "theme": "Glória nas taças",
+   "level": 1,
+   "q": "Qual clube bateu o Burton por 2–1 na terceira ronda da FA Cup de 2010–11?",
+   "options": ["Leicester City", "Nottingham Forest", "Middlesbrough", "Derby County"],
+   "answer": 2,
+   "fact": "O Burton eliminou o Middlesbrough, da Championship, da FA Cup de 2010–11 com uma vitória por 2–1 no Pirelli Stadium."
+  },
+  {
+   "theme": "Era moderna",
+   "level": 1,
+   "q": "Quem era o treinador do Burton Albion no final de 2026?",
+   "options": ["Karl Robinson", "Gary Bowyer", "Neil Harris", "Grant McCann"],
+   "answer": 1,
+   "fact": "Gary Bowyer era o treinador do Burton Albion, com Pat Lyons como treinador adjunto."
+  },
+  {
+   "theme": "Era moderna",
+   "level": 1,
+   "q": "Qual grupo é dono do Burton Albion?",
+   "options": ["Nordic Football Group", "Fenway Sports Group", "City Football Group", "777 Partners"],
+   "answer": 0,
+   "fact": "O Burton Albion pertence ao Nordic Football Group."
+  },
+  {
+   "theme": "Era moderna",
+   "level": 1,
+   "q": "Em que divisão jogou o Burton Albion em 2016–17 e 2017–18?",
+   "options": ["League One", "League Two", "Premier League", "Championship"],
+   "answer": 3,
+   "fact": "O Burton passou duas épocas na Championship depois da subida em 2016 e desceu em 2018."
+  },
+  {
+   "theme": "Glória nas taças",
+   "level": 1,
+   "q": "Qual clube enfrentou o Burton Albion na quarta ronda da FA Cup de 2025–26?",
+   "options": ["Aston Villa", "Leicester City", "West Ham United", "Burnley"],
+   "answer": 2,
+   "fact": "O Burton chegou à quarta ronda da FA Cup em 2025–26, onde defrontou o West Ham United."
+  },
+  {
+   "theme": "História do clube",
+   "level": 2,
+   "q": "Onde jogou o Burton Albion as primeiras partidas depois de ser fundado em 1950?",
+   "options": ["Belle Vue", "Lloyds Foundry ground", "Eton Park", "Pirelli Stadium"],
+   "answer": 1,
+   "fact": "O Albion começou no Lloyds Foundry ground, em Wellington Street, antes de se mudar para o Eton Park em 1958."
+  },
+  {
+   "theme": "História do clube",
+   "level": 2,
+   "q": "Em que época se juntou o Burton Albion pela primeira vez à Southern League?",
+   "options": ["1958–59", "1950–51", "1965–66", "1979–80"],
+   "answer": 0,
+   "fact": "O Burton juntou-se à Southern League em 1958–59, depois de oito anos na Birmingham & District League."
+  },
+  {
+   "theme": "Palmarés",
+   "level": 2,
+   "q": "Qual liga venceu o Burton Albion em 2001–02, marcando 106 golos?",
+   "options": ["Conference", "Southern League", "League Two", "Northern Premier League"],
+   "answer": 3,
+   "fact": "O Burton venceu a Northern Premier League de 2001–02 por 15 pontos, marcando 106 golos, e subiu à Conference."
+  },
+  {
+   "theme": "História do clube",
+   "level": 2,
+   "q": "Em que ano se tornou Nigel Clough jogador-treinador do Burton Albion?",
+   "options": ["2009", "2015", "1998", "2001"],
+   "answer": 2,
+   "fact": "Nigel Clough foi nomeado jogador-treinador do Burton Albion em outubro de 1998."
+  },
+  {
+   "theme": "Lendas",
+   "level": 2,
+   "q": "Em que ano deixou Nigel Clough o Burton Albion pelo Derby County?",
+   "options": ["2020", "2009", "1998", "2015"],
+   "answer": 1,
+   "fact": "Clough deixou o Burton pelo Derby County em janeiro de 2009, depois de 709 jogos na primeira passagem como treinador."
+  },
+  {
+   "theme": "Era moderna",
+   "level": 2,
+   "q": "Contra quem perdeu o Burton Albion a final do play-off da League Two de 2014?",
+   "options": ["Fleetwood Town", "Cambridge United", "Southend United", "York City"],
+   "answer": 0,
+   "fact": "O Fleetwood Town venceu o Burton por 1–0 em Wembley na final do play-off da League Two de 2014."
+  },
+  {
+   "theme": "Era moderna",
+   "level": 2,
+   "q": "Qual foi o resultado da final do play-off da League Two de 2014?",
+   "options": ["1–0", "0–2", "1–2", "0–1"],
+   "answer": 3,
+   "fact": "O Fleetwood Town venceu por 1–0 em Wembley a 26 de maio de 2014, com um livre de Antoni Sarcevic."
+  },
+  {
+   "theme": "Era moderna",
+   "level": 2,
+   "q": "Quem orientou o Burton Albion até ao título da League Two em 2014–15?",
+   "options": ["Gary Rowett", "Gary Bowyer", "Jimmy Floyd Hasselbaink", "Nigel Clough"],
+   "answer": 2,
+   "fact": "Jimmy Floyd Hasselbaink assumiu em novembro de 2014 e levou o Burton ao título da League Two de 2014–15."
+  },
+  {
+   "theme": "Glória nas taças",
+   "level": 2,
+   "q": "Qual clube enfrentou o Burton Albion na meia-final da EFL Cup de 2018–19?",
+   "options": ["Tottenham Hotspur", "Manchester City", "Liverpool", "Chelsea"],
+   "answer": 1,
+   "fact": "O Burton chegou à meia-final da EFL Cup de 2018–19, onde perdeu com o Manchester City."
+  },
+  {
+   "theme": "Glória nas taças",
+   "level": 2,
+   "q": "Qual foi o resultado da primeira mão da meia-final da EFL Cup de 2018–19 em casa do Manchester City?",
+   "options": ["9–0", "6–0", "7–0", "5–0"],
+   "answer": 0,
+   "fact": "O Manchester City venceu o Burton por 9–0 na primeira mão, a 9 de janeiro de 2019, e ganhou a segunda por 1–0."
+  },
+  {
+   "theme": "Glória nas taças",
+   "level": 2,
+   "q": "Qual clube da Premier League venceu o Burton na EFL Cup de 2019–20 antes de perder com o Leicester City?",
+   "options": ["Brighton & Hove Albion", "Southampton", "Norwich City", "AFC Bournemouth"],
+   "answer": 3,
+   "fact": "O Burton derrotou o AFC Bournemouth na EFL Cup de 2019–20 antes de perder 3–1 em casa com o Leicester City na quarta ronda."
+  },
+  {
+   "theme": "Recordes e origens",
+   "level": 2,
+   "q": "Quem marcou um recorde do clube de 59 golos pelo Burton Albion na época de 1965–66?",
+   "options": ["Lucas Akins", "Billy Kee", "Stan Round", "Shaun Harrad"],
+   "answer": 2,
+   "fact": "Stan Round marcou 59 golos em 1965–66, o máximo numa época de qualquer jogador do Burton Albion."
+  },
+  {
+   "theme": "Recordes e origens",
+   "level": 2,
+   "q": "Quem marcou um recorde do clube de 21 golos na Football League pelo Burton Albion em 2009–10?",
+   "options": ["Billy Kee", "Shaun Harrad", "Stan Round", "Greg Pearson"],
+   "answer": 1,
+   "fact": "Shaun Harrad marcou 21 golos na Football League em 2009–10, a primeira época do Burton na EFL."
+  },
+  {
+   "theme": "Estádio e adeptos",
+   "level": 2,
+   "q": "Qual é a lotação do Pirelli Stadium do Burton Albion?",
+   "options": ["6.912", "7.953", "10.789", "15.231"],
+   "answer": 0,
+   "fact": "O Pirelli Stadium tem capacidade para 6.912 adeptos, com 2.034 lugares na Bancada Sul (Principal)."
+  },
+  {
+   "theme": "Estádio e adeptos",
+   "level": 2,
+   "q": "O recorde de assistência do Burton no Pirelli Stadium foi contra que clube em agosto de 2016?",
+   "options": ["Nottingham Forest", "Aston Villa", "Wolverhampton Wanderers", "Derby County"],
+   "answer": 3,
+   "fact": "6.746 espetadores assistiram ao jogo da Championship contra o Derby County a 26 de agosto de 2016."
+  },
+  {
+   "theme": "Recordes e origens",
+   "level": 2,
+   "q": "Qual é o resultado da maior vitória da história do Burton Albion?",
+   "options": ["11–1", "13–1", "12–1", "10–0"],
+   "answer": 2,
+   "fact": "O Burton venceu o Coalville Town por 12–1 na Birmingham Senior Cup a 6 de setembro de 1954."
+  },
+  {
+   "theme": "Palmarés",
+   "level": 2,
+   "q": "Qual clube venceu o Burton Albion na final da FA Trophy de 1986–87 depois de um replay?",
+   "options": ["Nuneaton Borough", "Kidderminster Harriers", "Tamworth", "Stafford Rangers"],
+   "answer": 1,
+   "fact": "O Burton perdeu a final da FA Trophy de 1986–87 para o Kidderminster Harriers depois de um replay."
+  },
+  {
+   "theme": "Glória nas taças",
+   "level": 2,
+   "q": "Quem foi o adversário do Burton Albion na quarta ronda da FA Cup de 2010–11?",
+   "options": ["Burnley", "West Ham United", "Leicester City", "Manchester United"],
+   "answer": 0,
+   "fact": "O Burton chegou à quarta ronda da FA Cup em 2010–11, onde perdeu com o Burnley."
+  },
+  {
+   "theme": "Era moderna",
+   "level": 2,
+   "q": "Em que ano desceu o Burton Albion da Championship?",
+   "options": ["2016", "2020", "2022", "2018"],
+   "answer": 3,
+   "fact": "O Burton desceu da Championship no final da época de 2017–18, depois de dois anos na segunda divisão."
+  },
+  {
+   "theme": "Identidade do clube",
+   "level": 2,
+   "q": "Qual indústria local deu ao Burton Albion a alcunha de Brewers?",
+   "options": ["Cerâmica", "Fabrico de automóveis", "Cerveja", "Mineração de carvão"],
+   "answer": 2,
+   "fact": "Burton upon Trent é famosa pelas suas cervejeiras, que deram ao clube a alcunha de Brewers."
+  },
+  {
+   "theme": "Lendas",
+   "level": 3,
+   "q": "Quem foi o primeiro treinador do Burton Albion em 1950?",
+   "options": ["Peter Taylor", "Donald MacPhail", "Nigel Clough", "Neil Warnock"],
+   "answer": 1,
+   "fact": "Donald MacPhail treinou o Burton Albion de 1950 a 1951, a primeira época do clube."
+  },
+  {
+   "theme": "Lendas",
+   "level": 3,
+   "q": "Neil Warnock treinou o Burton Albion de 1981 até que ano?",
+   "options": ["1986", "1989", "1990", "1994"],
+   "answer": 0,
+   "fact": "Neil Warnock foi treinador do Burton Albion de janeiro de 1981 a fevereiro de 1986."
+  },
+  {
+   "theme": "Lendas",
+   "level": 3,
+   "q": "Peter Taylor treinou o Burton Albion entre 1962 e que ano?",
+   "options": ["1958", "1970", "1975", "1965"],
+   "answer": 3,
+   "fact": "Peter Taylor foi treinador do Burton Albion de 1962 a 1965."
+  },
+  {
+   "theme": "História do clube",
+   "level": 3,
+   "q": "Para que liga se mudou o Burton Albion em 1979, depois de deixar a Southern League?",
+   "options": ["Isthmian League", "Midland League", "Northern Premier League", "Conference"],
+   "answer": 2,
+   "fact": "O Burton passou de 1979 a 1987 na Northern Premier League antes de regressar à Southern League."
+  },
+  {
+   "theme": "História do clube",
+   "level": 3,
+   "q": "Em que época regressou o Burton Albion à Premier Division da Southern League?",
+   "options": ["2001–02", "1987–88", "1979–80", "1991–92"],
+   "answer": 1,
+   "fact": "O Burton voltou à Premier Division da Southern League em 1987–88."
+  },
+  {
+   "theme": "História do clube",
+   "level": 3,
+   "q": "O Burton garantiu o título da Conference de 2008–09 na última jornada, apesar de ter perdido 2–1 em casa de que clube?",
+   "options": ["Torquay United", "Cambridge United", "Exeter City", "York City"],
+   "answer": 0,
+   "fact": "O Burton perdeu 2–1 no Torquay United na última jornada, mas ainda assim venceu o título da Conference de 2008–09."
+  },
+  {
+   "theme": "Glória nas taças",
+   "level": 3,
+   "q": "Qual clube bateu o Burton por 3–2 no Pirelli nos oitavos de final da EFL Cup de 2018–19?",
+   "options": ["Aston Villa", "Burnley", "Middlesbrough", "Nottingham Forest"],
+   "answer": 3,
+   "fact": "O Burton venceu o Nottingham Forest por 3–2 no Pirelli Stadium e chegou aos quartos de final da EFL Cup de 2018–19."
+  },
+  {
+   "theme": "Glória nas taças",
+   "level": 3,
+   "q": "Qual clube da Premier League bateu o Burton por 2–1 no Pirelli na terceira ronda da EFL Cup de 2018–19?",
+   "options": ["Nottingham Forest", "Middlesbrough", "Burnley", "Aston Villa"],
+   "answer": 2,
+   "fact": "O Burton venceu o Burnley por 2–1 em casa na terceira ronda da EFL Cup de 2018–19."
+  },
+  {
+   "theme": "Glória nas taças",
+   "level": 3,
+   "q": "Qual clube da Championship bateu o Burton por 1–0 em casa na segunda ronda da EFL Cup de 2018–19?",
+   "options": ["Derby County", "Aston Villa", "Nottingham Forest", "Middlesbrough"],
+   "answer": 1,
+   "fact": "O Burton venceu o Aston Villa por 1–0 no Pirelli Stadium na segunda ronda da EFL Cup de 2018–19."
+  },
+  {
+   "theme": "Glória nas taças",
+   "level": 3,
+   "q": "Quem marcou o golo do Burton na vitória por 1–0 sobre o Aston Villa na segunda ronda da EFL Cup de 2018–19?",
+   "options": ["Liam Boyce", "Jake Hesketh", "John Brayford", "Kyle McFadzean"],
+   "answer": 0,
+   "fact": "Liam Boyce marcou aos 52 minutos e deu ao Burton uma vitória por 1–0 sobre o Aston Villa em agosto de 2018."
+  },
+  {
+   "theme": "Era moderna",
+   "level": 3,
+   "q": "Sob que treinador completou o Burton uma série recorde de seis vitórias consecutivas na EFL em 2021?",
+   "options": ["Nigel Clough", "Dino Maamria", "Jake Buxton", "Jimmy Floyd Hasselbaink"],
+   "answer": 3,
+   "fact": "Depois de regressar em janeiro de 2021, Jimmy Floyd Hasselbaink inspirou uma série recorde do clube de seis vitórias seguidas na EFL."
+  },
+  {
+   "theme": "Recordes e origens",
+   "level": 3,
+   "q": "Qual é a melhor classificação de sempre do Burton Albion na liga?",
+   "options": ["24.º na Championship", "12.º na League One", "20.º na Championship", "14.º na Championship"],
+   "answer": 2,
+   "fact": "A melhor classificação do Burton na liga é o 20.º lugar na Championship em 2016–17."
+  },
+  {
+   "theme": "História do clube",
+   "level": 3,
+   "q": "A que liga se juntou o Burton Albion depois de ser fundado em 1950?",
+   "options": ["Northern Premier League", "Birmingham & District League", "Southern League", "Midland League"],
+   "answer": 1,
+   "fact": "A primeira liga do Burton foi a Birmingham & District League, onde jogou até 1958."
+  },
+  {
+   "theme": "Recordes e origens",
+   "level": 3,
+   "q": "Qual foi a pior derrota registada do Burton Albion?",
+   "options": ["10–0 com o Barnet", "12–1 com o Coalville Town", "9–0 com o Manchester City", "8–0 com o Derby County"],
+   "answer": 0,
+   "fact": "A pior derrota do Burton foi por 10–0 contra o Barnet."
+  },
+  {
+   "theme": "Palmarés",
+   "level": 3,
+   "q": "Quantas vezes venceu o Burton Albion a Taça da Southern League?",
+   "options": ["1", "2", "4", "3"],
+   "answer": 3,
+   "fact": "O Burton venceu a Taça da Southern League em 1963–64, 1996–97 e 1999–2000."
+  },
+  {
+   "theme": "Lendas",
+   "level": 3,
+   "q": "Em quantos jogos esteve Nigel Clough ao comando nas duas passagens como treinador do Burton?",
+   "options": ["Mais de 500", "Mais de 1200", "Mais de 900", "Mais de 300"],
+   "answer": 2,
+   "fact": "Nigel Clough treinou o Burton em 709 jogos na primeira passagem e 228 na segunda, ultrapassando os 900 no total."
+  },
+  {
+   "theme": "História do clube",
+   "level": 3,
+   "q": "Em que data foi fundado o Burton Albion?",
+   "options": ["6 de julho de 1958", "6 de julho de 1950", "1 de janeiro de 1950", "14 de maio de 1951"],
+   "answer": 1,
+   "fact": "O Burton Albion foi fundado a 6 de julho de 1950."
+  },
+  {
+   "theme": "Era moderna",
+   "level": 3,
+   "q": "Qual clube bateu o Burton Albion por 5–2 para a sua primeira vitória de sempre na Football League em 2009?",
+   "options": ["Morecambe", "Barnet", "Aldershot Town", "Bury"],
+   "answer": 0,
+   "fact": "A primeira vitória do Burton na Football League foi por 5–2 contra o Morecambe no Pirelli Stadium em agosto de 2009."
+  }
+ ]
+}

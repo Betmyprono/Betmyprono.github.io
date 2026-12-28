@@ -1,0 +1,694 @@
+{
+  "id": "fulham",
+  "questions": [
+    {
+      "theme": "Identidade do clube",
+      "level": 1,
+      "q": "Qual é o estádio do Fulham?",
+      "options": [
+        "Craven Cottage",
+        "Stamford Bridge",
+        "Loftus Road",
+        "The Valley"
+      ],
+      "answer": 0,
+      "fact": "O Fulham joga em Craven Cottage, nas margens do Tamisa, desde 1896, o que faz dele um dos estádios de futebol profissional mais antigos de Londres."
+    },
+    {
+      "theme": "Identidade do clube",
+      "level": 1,
+      "q": "Qual é a principal alcunha do Fulham?",
+      "options": [
+        "The Toffees",
+        "The Cottagers",
+        "The Bees",
+        "The Eagles"
+      ],
+      "answer": 1,
+      "fact": "O Fulham é conhecido como the Cottagers por causa de Craven Cottage, o seu estádio. Também é chamado the Whites."
+    },
+    {
+      "theme": "Identidade do clube",
+      "level": 1,
+      "q": "Quais são as cores tradicionais do Fulham em casa?",
+      "options": [
+        "Raias vermelhas e brancas",
+        "Grená e azul-céu",
+        "Camisolas brancas com calções pretos",
+        "Todo de azul"
+      ],
+      "answer": 2,
+      "fact": "O Fulham usa há muito camisolas brancas com calções pretos, razão pela qual os adeptos também chamam à equipa the Whites."
+    },
+    {
+      "theme": "Identidade do clube",
+      "level": 1,
+      "q": "Craven Cottage fica nas margens de que rio?",
+      "options": [
+        "O Mersey",
+        "O Tyne",
+        "O Trent",
+        "O Tamisa"
+      ],
+      "answer": 3,
+      "fact": "Craven Cottage situa-se junto ao rio Tamisa, no oeste de Londres, com a Putney End virada para o rio."
+    },
+    {
+      "theme": "Recordes e origens",
+      "level": 1,
+      "q": "Quem é o recordista de jogos do Fulham?",
+      "options": [
+        "Johnny Haynes",
+        "Bobby Moore",
+        "George Cohen",
+        "Eddie Lowe"
+      ],
+      "answer": 0,
+      "fact": "Johnny Haynes fez 658 jogos pelo Fulham entre 1952 e 1970 e marcou 158 golos, a partir do meio-campo e do ataque."
+    },
+    {
+      "theme": "Recordes e origens",
+      "level": 1,
+      "q": "Quem é o melhor marcador de sempre do Fulham?",
+      "options": [
+        "Aleksandar Mitrović",
+        "Gordon Davies",
+        "Johnny Haynes",
+        "Clint Dempsey"
+      ],
+      "answer": 1,
+      "fact": "O avançado galês Gordon Davies marcou 178 golos pelo Fulham nas duas passagens por Craven Cottage."
+    },
+    {
+      "theme": "Glória na Taça e na Europa",
+      "level": 1,
+      "q": "Que clube venceu o Fulham por 2-0 na final da FA Cup de 1975?",
+      "options": [
+        "Arsenal",
+        "Liverpool",
+        "West Ham United",
+        "Manchester United"
+      ],
+      "answer": 2,
+      "fact": "Alan Taylor marcou duas vezes em Wembley na vitória do West Ham sobre o Fulham, da Second Division. Bobby Moore jogou pelo Fulham contra o seu antigo clube."
+    },
+    {
+      "theme": "Identidade do clube",
+      "level": 1,
+      "q": "Em que cidade está sediado o Fulham?",
+      "options": [
+        "Birmingham",
+        "Leeds",
+        "Bristol",
+        "Londres"
+      ],
+      "answer": 3,
+      "fact": "O Fulham fica no oeste de Londres, no borough de Hammersmith and Fulham, na margem norte do Tamisa."
+    },
+    {
+      "theme": "Recordes e origens",
+      "level": 2,
+      "q": "Em que ano foi fundado o Fulham?",
+      "options": [
+        "1875",
+        "1879",
+        "1886",
+        "1892"
+      ],
+      "answer": 1,
+      "fact": "O Fulham foi fundado em 1879 como Fulham St Andrew's Church Sunday School e é o clube de futebol profissional mais antigo de Londres."
+    },
+    {
+      "theme": "Era moderna",
+      "level": 2,
+      "q": "Quem treinou o Fulham quando venceu o título da First Division em 2000-01 e chegou à Premier League pela primeira vez?",
+      "options": [
+        "Kevin Keegan",
+        "Chris Coleman",
+        "Roy Hodgson",
+        "Jean Tigana"
+      ],
+      "answer": 3,
+      "fact": "Jean Tigana levou o Fulham ao título da Division One em 2000-01. O clube terminou em 13.º na sua primeira época na Premier League, 2001-02."
+    },
+    {
+      "theme": "Glória na Taça e na Europa",
+      "level": 2,
+      "q": "Na Liga Europa de 2009-10, que clube italiano venceu o Fulham por 4-1 em Craven Cottage depois de perder por 3-1 na primeira mão?",
+      "options": [
+        "Juventus",
+        "AC Milan",
+        "Inter Milan",
+        "Roma"
+      ],
+      "answer": 0,
+      "fact": "O Fulham deu a volta a uma desvantagem de 3-1 no conjunto e venceu a segunda mão por 4-1, com Clint Dempsey a picar a bola sobre Gianluigi Buffon num famoso triunfo por 5-4."
+    },
+    {
+      "theme": "Glória na Taça e na Europa",
+      "level": 2,
+      "q": "Quem era o treinador do Fulham durante a caminhada até à final da Liga Europa de 2010?",
+      "options": [
+        "Chris Coleman",
+        "Roy Hodgson",
+        "Mark Hughes",
+        "Martin Jol"
+      ],
+      "answer": 1,
+      "fact": "Roy Hodgson assumiu em dezembro de 2007, manteve o Fulham na liga em 2007-08, levou-o ao sétimo lugar em 2008-09 e depois à final da Liga Europa de 2010."
+    },
+    {
+      "theme": "Glória na Taça e na Europa",
+      "level": 2,
+      "q": "Que clube venceu o Fulham por 2-1 após prolongamento na final da Liga Europa de 2010?",
+      "options": [
+        "Porto",
+        "Benfica",
+        "Atlético Madrid",
+        "Sevilla"
+      ],
+      "answer": 2,
+      "fact": "Diego Forlán marcou o golo da vitória aos 116 minutos, em Hamburgo, depois de Simon Davies ter empatado para o Fulham."
+    },
+    {
+      "theme": "Era moderna",
+      "level": 2,
+      "q": "Quem marcou o golo do Fulham na vitória sobre o Aston Villa na final do play-off da Championship de 2018?",
+      "options": [
+        "Ryan Sessegnon",
+        "Stefan Johansen",
+        "Aleksandar Mitrović",
+        "Tom Cairney"
+      ],
+      "answer": 3,
+      "fact": "Tom Cairney marcou aos 23 minutos em Wembley na vitória do Fulham por 1-0 sobre o Aston Villa, que devolveu o clube à Premier League."
+    },
+    {
+      "theme": "Era moderna",
+      "level": 2,
+      "q": "Quem treinou o Fulham até ao título da Championship em 2021-22?",
+      "options": [
+        "Marco Silva",
+        "Scott Parker",
+        "Slaviša Jokanović",
+        "Claudio Ranieri"
+      ],
+      "answer": 0,
+      "fact": "O Fulham de Marco Silva marcou 106 golos na liga e venceu o título com estilo, com Aleksandar Mitrović a marcar um recorde da Championship de 43 golos."
+    },
+    {
+      "theme": "Estádio e adeptos",
+      "level": 2,
+      "q": "Que bancada de Craven Cottage tem o nome do recordista de jogos do Fulham e é um edifício classificado de Grau II?",
+      "options": [
+        "Riverside Stand",
+        "Hammersmith End",
+        "Johnny Haynes Stand",
+        "Putney End"
+      ],
+      "answer": 2,
+      "fact": "A Johnny Haynes Stand foi construída em 1905, com um projeto de Archibald Leitch, e mais tarde recebeu o nome do recordista de jogos do clube."
+    },
+    {
+      "theme": "Lendas",
+      "level": 3,
+      "q": "Em 1961, Johnny Haynes tornou-se o primeiro futebolista inglês a receber quanto por semana?",
+      "options": [
+        "50 £",
+        "75 £",
+        "100 £",
+        "150 £"
+      ],
+      "answer": 2,
+      "fact": "Haynes era o capitão e a estrela criativa do Fulham, e o seu salário de 100 libras por semana fê-lo o primeiro futebolista inglês a atingir esse valor."
+    },
+    {
+      "theme": "Lendas",
+      "level": 3,
+      "q": "Quem treinou o Fulham da Second Division até à final da FA Cup de 1975?",
+      "options": [
+        "Bobby Campbell",
+        "Alec Stock",
+        "Vic Buckingham",
+        "Malcolm Macdonald"
+      ],
+      "answer": 1,
+      "fact": "Alec Stock foi treinador do Fulham de 1972 a 1976. A sua equipa da Second Division chegou à final de 1975 mas perdeu por 2-0 com o West Ham United."
+    },
+    {
+      "theme": "Glória na Taça e na Europa",
+      "level": 3,
+      "q": "Quantos jogos disputou o Fulham da Second Division para chegar à final da FA Cup de 1975, um recorde da competição?",
+      "options": [
+        "8",
+        "9",
+        "10",
+        "11"
+      ],
+      "answer": 3,
+      "fact": "O Fulham precisou de 11 jogos, incluindo repetições, para chegar a Wembley em 1975, onde o West Ham United o venceu por 2-0."
+    },
+    {
+      "theme": "Lendas",
+      "level": 3,
+      "q": "Bobby Moore juntou-se ao Fulham em 1974 vindo de que clube?",
+      "options": [
+        "Tottenham Hotspur",
+        "Arsenal",
+        "West Ham United",
+        "Chelsea"
+      ],
+      "answer": 2,
+      "fact": "Moore deixou o West Ham United rumo ao Fulham em 1974 e jogou na final da FA Cup de 1975 contra o seu antigo clube."
+    },
+    {
+      "theme": "Era moderna",
+      "level": 3,
+      "q": "Quem marcou os dois golos do Fulham na vitória sobre o Brentford na final do play-off da Championship de 2020?",
+      "options": [
+        "Tom Cairney",
+        "Aleksandar Mitrović",
+        "Bobby Decordova-Reid",
+        "Joe Bryan"
+      ],
+      "answer": 3,
+      "fact": "O lateral-esquerdo Joe Bryan marcou um livre de 40 metros no prolongamento e fez o segundo depois de uma tabela com Aleksandar Mitrović na vitória por 2-1."
+    },
+    {
+      "theme": "Glória na Taça e na Europa",
+      "level": 3,
+      "q": "Que clube italiano venceu o Fulham por 5-3 no conjunto na final da Taça Intertoto de 2002?",
+      "options": [
+        "Bologna",
+        "Fiorentina",
+        "Parma",
+        "Lazio"
+      ],
+      "answer": 0,
+      "fact": "O Fulham ganhou a Taça Intertoto da UEFA de 2002 ao vencer o Bologna por 5-3 em duas mãos, e depois chegou à terceira eliminatória da Taça UEFA."
+    },
+    {
+      "theme": "Estádio e adeptos",
+      "level": 3,
+      "q": "Qual é o recorde de assistência do Fulham em Craven Cottage?",
+      "options": [
+        "32 450",
+        "41 200",
+        "49 335",
+        "55 000"
+      ],
+      "answer": 2,
+      "fact": "49 335 pessoas assistiram ao jogo do Fulham com o Millwall em Craven Cottage a 8 de outubro de 1938, um recorde do estádio."
+    },
+    {
+      "theme": "Recordes e origens",
+      "level": 3,
+      "q": "O Fulham mudou-se para Craven Cottage em que ano?",
+      "options": [
+        "1889",
+        "1896",
+        "1905",
+        "1919"
+      ],
+      "answer": 1,
+      "fact": "O Fulham mudou-se para Craven Cottage em 1896 depois de jogar em vários outros estádios, e o clube ficou lá desde então."
+    },
+    {
+      "theme": "Estádio e adeptos",
+      "level": 1,
+      "q": "Que bancada de Craven Cottage é tradicionalmente o setor dos adeptos do Fulham em casa?",
+      "options": [
+        "Hammersmith End",
+        "Putney End",
+        "Riverside Stand",
+        "Johnny Haynes Stand"
+      ],
+      "answer": 0,
+      "fact": "A Hammersmith End é a bancada onde ficam os adeptos mais ruidosos do Fulham, enquanto os adeptos visitantes ocupam habitualmente a Putney End."
+    },
+    {
+      "theme": "Identidade do clube",
+      "level": 1,
+      "q": "Qual é o clube de futebol profissional mais antigo de Londres?",
+      "options": [
+        "Chelsea",
+        "Fulham",
+        "Queens Park Rangers",
+        "Millwall"
+      ],
+      "answer": 1,
+      "fact": "O Fulham foi fundado em 1879 como equipa de escola dominical de uma igreja, o que o torna o clube profissional mais antigo de Londres."
+    },
+    {
+      "theme": "Palmarés",
+      "level": 1,
+      "q": "Que divisão venceu o Fulham na época 2000-01?",
+      "options": [
+        "Premier League",
+        "First Division",
+        "Second Division",
+        "Third Division"
+      ],
+      "answer": 1,
+      "fact": "O Fulham venceu a antiga First Division, então o segundo escalão do futebol inglês, em 2000-01 sob Jean Tigana, e chegou à Premier League pela primeira vez."
+    },
+    {
+      "theme": "Glória na Taça e na Europa",
+      "level": 1,
+      "q": "Em que ano chegou o Fulham à final da Liga Europa?",
+      "options": [
+        "2007",
+        "2008",
+        "2009",
+        "2010"
+      ],
+      "answer": 3,
+      "fact": "O Fulham chegou à final da Liga Europa de 2010 sob Roy Hodgson, onde perdeu por 2-1 após prolongamento com o Atlético Madrid."
+    },
+    {
+      "theme": "Identidade do clube",
+      "level": 1,
+      "q": "Como se chama a mascote do Fulham?",
+      "options": [
+        "Billy the Badger",
+        "Harry the Hornet",
+        "Hartley the Owl",
+        "Bertie the Bee"
+      ],
+      "answer": 0,
+      "fact": "Billy the Badger é a mascote do Fulham e aparece em Craven Cottage nos dias de jogo."
+    },
+    {
+      "theme": "Estádio e adeptos",
+      "level": 1,
+      "q": "Que nova bancada de Craven Cottage abriu em 2022?",
+      "options": [
+        "Riverside Stand",
+        "Hammersmith End",
+        "Putney End",
+        "Johnny Haynes Stand"
+      ],
+      "answer": 0,
+      "fact": "A Riverside Stand reconstruída abriu em 2022 e estende-se ao longo do lado do estádio junto ao rio Tamisa."
+    },
+    {
+      "theme": "Recordes e origens",
+      "level": 1,
+      "q": "Qual é a melhor classificação do Fulham na Premier League?",
+      "options": [
+        "4.º",
+        "5.º",
+        "7.º",
+        "10.º"
+      ],
+      "answer": 2,
+      "fact": "O Fulham terminou em sétimo na Premier League de 2008-09 sob Roy Hodgson, a sua melhor classificação na primeira divisão."
+    },
+    {
+      "theme": "Estádio e adeptos",
+      "level": 2,
+      "q": "Onde jogou o Fulham em casa em 2002-03 e 2003-04 enquanto Craven Cottage era remodelado?",
+      "options": [
+        "Loftus Road",
+        "Selhurst Park",
+        "The Valley",
+        "Wembley Stadium"
+      ],
+      "answer": 0,
+      "fact": "O Fulham partilhou o Loftus Road com o Queens Park Rangers durante duas épocas enquanto Craven Cottage era remodelado."
+    },
+    {
+      "theme": "Glória na Taça e na Europa",
+      "level": 2,
+      "q": "Que clube alemão venceu o Fulham nas meias-finais da Liga Europa de 2009-10?",
+      "options": [
+        "Bayern Munich",
+        "Hamburger SV",
+        "Wolfsburg",
+        "Werder Bremen"
+      ],
+      "answer": 1,
+      "fact": "O Fulham empatou 0-0 em Hamburgo e venceu a segunda mão em casa por 2-1, eliminando o Hamburger SV por 2-1 no conjunto e chegando à final."
+    },
+    {
+      "theme": "Glória na Taça e na Europa",
+      "level": 2,
+      "q": "Que clube alemão venceu o Fulham nos quartos de final da Liga Europa de 2009-10?",
+      "options": [
+        "Wolfsburg",
+        "Hamburger SV",
+        "Borussia Dortmund",
+        "Schalke 04"
+      ],
+      "answer": 0,
+      "fact": "O Fulham eliminou o Wolfsburg por 3-1 no conjunto, vencendo 2-1 em Craven Cottage e 1-0 fora."
+    },
+    {
+      "theme": "Treinadores",
+      "level": 2,
+      "q": "Quem era o treinador do Fulham quando venceu a Taça Intertoto de 2002?",
+      "options": [
+        "Kevin Keegan",
+        "Jean Tigana",
+        "Chris Coleman",
+        "Roy Hodgson"
+      ],
+      "answer": 1,
+      "fact": "Jean Tigana foi treinador do Fulham de 2000 a 2003, e o clube venceu a Taça Intertoto de 2002 durante o seu mandato."
+    },
+    {
+      "theme": "Transferências",
+      "level": 2,
+      "q": "A que clube contratou o Fulham o avançado Aleksandar Mitrović em 2018?",
+      "options": [
+        "Newcastle United",
+        "Anderlecht",
+        "Partizan",
+        "Nottingham Forest"
+      ],
+      "answer": 0,
+      "fact": "Mitrović chegou primeiro ao Fulham por empréstimo do Newcastle United em janeiro de 2018 e assinou em definitivo nesse verão."
+    },
+    {
+      "theme": "Glória na Taça e na Europa",
+      "level": 2,
+      "q": "Quem era o guarda-redes do Fulham na final da Liga Europa de 2010?",
+      "options": [
+        "Edwin van der Sar",
+        "Mark Schwarzer",
+        "Antti Niemi",
+        "Kasey Keller"
+      ],
+      "answer": 1,
+      "fact": "O guarda-redes australiano Mark Schwarzer jogou todos os encontros da caminhada do Fulham até à final da Liga Europa de 2010."
+    },
+    {
+      "theme": "Treinadores",
+      "level": 2,
+      "q": "Quem treinou o Fulham na vitória na final do play-off da Championship de 2018?",
+      "options": [
+        "Marco Silva",
+        "Slaviša Jokanović",
+        "Scott Parker",
+        "Felix Magath"
+      ],
+      "answer": 1,
+      "fact": "Slaviša Jokanović levou o Fulham à vitória por 1-0 sobre o Aston Villa em Wembley na final do play-off de 2018, devolvendo o clube à Premier League."
+    },
+    {
+      "theme": "Treinadores",
+      "level": 2,
+      "q": "Quem treinou o Fulham na final do play-off da Championship de 2020?",
+      "options": [
+        "Scott Parker",
+        "Marco Silva",
+        "Claudio Ranieri",
+        "Slaviša Jokanović"
+      ],
+      "answer": 0,
+      "fact": "O Fulham de Scott Parker venceu o Brentford por 2-1 após prolongamento em Wembley em 2020 e voltou à Premier League."
+    },
+    {
+      "theme": "Identidade do clube",
+      "level": 2,
+      "q": "Que empresário foi dono do Fulham durante a subida do terceiro escalão à Premier League?",
+      "options": [
+        "Mohamed Al-Fayed",
+        "Roman Abramovich",
+        "Jack Walker",
+        "Dave Whelan"
+      ],
+      "answer": 0,
+      "fact": "Mohamed Al-Fayed comprou o Fulham em 1997 e financiou a subida da Division Two à Premier League em quatro anos."
+    },
+    {
+      "theme": "Transferências",
+      "level": 2,
+      "q": "A que clube contratou o Fulham o médio Tom Cairney em 2015?",
+      "options": [
+        "Hull City",
+        "Leeds United",
+        "Blackburn Rovers",
+        "Nottingham Forest"
+      ],
+      "answer": 2,
+      "fact": "O Fulham contratou Tom Cairney ao Blackburn Rovers em 2015, e ele foi mais tarde capitão do clube na subida."
+    },
+    {
+      "theme": "Glória na Taça e na Europa",
+      "level": 2,
+      "q": "Que jogador do Fulham marcou aos 25 segundos na segunda mão em Wolfsburg, nos quartos de final da Liga Europa de 2009-10?",
+      "options": [
+        "Bobby Zamora",
+        "Damien Duff",
+        "Zoltán Gera",
+        "Clint Dempsey"
+      ],
+      "answer": 0,
+      "fact": "Bobby Zamora marcou aos 25 segundos em Wolfsburg em abril de 2010, na vitória do Fulham por 1-0 que o levou às meias-finais."
+    },
+    {
+      "theme": "Rivalidade",
+      "level": 2,
+      "q": "Qual é o principal rival do Fulham no oeste de Londres?",
+      "options": [
+        "Chelsea",
+        "Arsenal",
+        "Tottenham Hotspur",
+        "West Ham United"
+      ],
+      "answer": 0,
+      "fact": "A principal rivalidade do Fulham é com o Chelsea, seu vizinho próximo no oeste de Londres; também tem rivalidades locais com o Queens Park Rangers e o Brentford."
+    },
+    {
+      "theme": "Glória na Taça e na Europa",
+      "level": 3,
+      "q": "Quem foi capitão do Fulham na final da Liga Europa de 2010?",
+      "options": [
+        "Danny Murphy",
+        "Tom Cairney",
+        "Bobby Zamora",
+        "Brede Hangeland"
+      ],
+      "answer": 0,
+      "fact": "O médio Danny Murphy foi capitão do Fulham na final da Liga Europa de 2010, em Hamburgo."
+    },
+    {
+      "theme": "Recordes e origens",
+      "level": 3,
+      "q": "A que clube vendeu o Fulham o extremo Harvey Elliott em 2019?",
+      "options": [
+        "Chelsea",
+        "Arsenal",
+        "Manchester City",
+        "Liverpool"
+      ],
+      "answer": 3,
+      "fact": "O Fulham vendeu o adolescente Harvey Elliott ao Liverpool em julho de 2019; ele tinha-se estreado na equipa principal com 15 anos."
+    },
+    {
+      "theme": "Transferências",
+      "level": 3,
+      "q": "A que clube contratou o Fulham o guarda-redes Edwin van der Sar em 2001?",
+      "options": [
+        "Ajax",
+        "Juventus",
+        "Inter Milan",
+        "Manchester United"
+      ],
+      "answer": 1,
+      "fact": "Edwin van der Sar juntou-se ao Fulham vindo da Juventus em 2001 e passou quatro épocas em Craven Cottage antes de se mudar para o Manchester United."
+    },
+    {
+      "theme": "Transferências",
+      "level": 3,
+      "q": "A que clube contratou o Fulham o avançado Louis Saha em 2000?",
+      "options": [
+        "Metz",
+        "Lyon",
+        "Paris Saint-Germain",
+        "Monaco"
+      ],
+      "answer": 0,
+      "fact": "Louis Saha chegou ao Fulham vindo do Metz em 2000, primeiro por empréstimo e depois em definitivo, e tornou-se um avançado fundamental na subida à Premier League."
+    },
+    {
+      "theme": "Transferências",
+      "level": 3,
+      "q": "A que clube contratou o Fulham o médio João Palhinha em 2022?",
+      "options": [
+        "Braga",
+        "Porto",
+        "Sporting CP",
+        "Benfica"
+      ],
+      "answer": 2,
+      "fact": "O Fulham contratou João Palhinha ao Sporting CP no verão de 2022, e ele tornou-se um dos melhores médios da Premier League."
+    },
+    {
+      "theme": "Transferências",
+      "level": 3,
+      "q": "A que clube vendeu o Fulham Aleksandar Mitrović em 2023?",
+      "options": [
+        "Al-Nassr",
+        "Al-Ittihad",
+        "Al-Ahli",
+        "Al-Hilal"
+      ],
+      "answer": 3,
+      "fact": "O Fulham vendeu Aleksandar Mitrović ao clube saudita Al-Hilal no verão de 2023, depois de seis anos em Craven Cottage."
+    },
+    {
+      "theme": "Transferências",
+      "level": 3,
+      "q": "A que clube contratou o Fulham o guarda-redes Bernd Leno em 2022?",
+      "options": [
+        "Arsenal",
+        "Bayer Leverkusen",
+        "Stuttgart",
+        "Schalke 04"
+      ],
+      "answer": 0,
+      "fact": "O Fulham contratou o guarda-redes alemão Bernd Leno ao Arsenal em agosto de 2022, e ele tornou-se a primeira escolha do clube."
+    },
+    {
+      "theme": "Transferências",
+      "level": 3,
+      "q": "A que clube vendeu o Fulham o defesa Chris Smalling em 2010?",
+      "options": [
+        "Arsenal",
+        "Manchester City",
+        "Manchester United",
+        "Chelsea"
+      ],
+      "answer": 2,
+      "fact": "O Fulham vendeu Chris Smalling ao Manchester United em julho de 2010, depois de ele ter saído da academia do clube."
+    },
+    {
+      "theme": "Transferências",
+      "level": 3,
+      "q": "A que clube contratou o Fulham o defesa Chris Coleman em 1997?",
+      "options": [
+        "Blackburn Rovers",
+        "Crystal Palace",
+        "Swansea City",
+        "Chelsea"
+      ],
+      "answer": 0,
+      "fact": "Chris Coleman juntou-se ao Fulham vindo do Blackburn Rovers em 1997 e treinou mais tarde o clube de 2003 a 2007."
+    },
+    {
+      "theme": "Transferências",
+      "level": 3,
+      "q": "A que clube contratou o Fulham o médio Mousa Dembélé em 2010?",
+      "options": [
+        "AZ Alkmaar",
+        "Anderlecht",
+        "Ajax",
+        "Club Brugge"
+      ],
+      "answer": 0,
+      "fact": "O Fulham contratou o médio belga Mousa Dembélé ao AZ Alkmaar em agosto de 2010; ele mudou-se mais tarde para o Tottenham Hotspur em 2012."
+    }
+  ]
+}
