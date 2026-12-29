@@ -6,7 +6,7 @@ export const site = {
   shortName: "Three Lions Quiz",
   tagline: "The England football quiz",
   description:
-    "One hundred and forty-two fan-made football quizzes: England, twenty Premier League clubs, twenty-four Championship clubs, twenty-four League One clubs, twenty-four League Two clubs, eleven amateur clubs, twenty-six European giants from seven countries, Boca Juniors, River Plate, Independiente, Flamengo, Palmeiras, Corinthians, São Paulo and Santos in Latin America, E.C. Maresia in the Amateur tab for Brazil and three Football culture quizzes. 7428 questions, four formats and four ways to play.",
+    "One hundred and forty-three fan-made football quizzes: England, twenty Premier League clubs, twenty-four Championship clubs, twenty-four League One clubs, twenty-four League Two clubs, eleven amateur clubs, twenty-six European giants from seven countries, Boca Juniors, River Plate, Independiente, Flamengo, Palmeiras, Corinthians, São Paulo, Santos and Peñarol in Latin America, E.C. Maresia in the Amateur tab for Brazil and three Football culture quizzes. 7481 questions, four formats and four ways to play.",
   url: "https://betmyprono.github.io",
   // The Cloudflare Worker on Freebuff serves rooms, visits and analytics.
   apiBase: "https://football-quizz-threelions.freebuff.site",
@@ -89,6 +89,7 @@ export const southAmericaCountries = [
       { id: "amateur", label: "Amateur" },
     ],
   },
+  { id: "uruguay", label: "Uruguay" },
 ];
 
 export const formats = [
@@ -3950,6 +3951,41 @@ export const quizzes = [
     },
     footerName: "E.C. Maresia",
     song: "Vai, Caramujo!",
+  },
+  {
+    slug: "penarol",
+    category: "south-america",
+    country: "uruguay",
+    navLabel: "Peñarol",
+    badge: "Peñarol",
+    cardTitle: "The ultimate Peñarol quiz",
+    heroTop: "The ultimate quiz",
+    heroAccent: "for Peñarol",
+    since: "1891",
+    kicker: "Since 1891 · 53 questions",
+    shortLead:
+      "From the railway yards of Villa Peñarol to the Estadio Campeón del Siglo: 53 questions on the Manyas, five Copas Libertadores, Obdulio Varela, Fernando Morena, the Clásico and the landmarks of Montevideo.",
+    lead:
+      "From 1891 to today: <strong>53 questions</strong> to find out if you really know Peñarol. Play solo, in a duel, with 3 or 4 mates in Multi, or open an online room and play from your own phones.",
+    cta: "the Peñarol quiz",
+    scribble: "Vamos Peñarol!",
+    posterTag: "100% yellow & black",
+    posterStamp: "EST. 1891 · MONTEVIDEO, URUGUAY",
+    heroStats: [
+      { value: "5", label: "Copa Libertadores" },
+      { value: "3", label: "Intercontinental Cups" },
+    ],
+    imageAlt:
+      "Retro illustrated poster of the Estadio Campeón del Siglo in Montevideo seen from above, matching the photo: a stadium with two tiers of yellow and black striped seats, PEÑAROL letters across the far upper stand and 1891 across the lower stand, a green pitch, a grey and white concrete facade with a tall dark central tower and a wide brown parking esplanade in front, fields, trees and low houses with red roofs around; behind, Montevideo landmarks such as the Palacio Salvo tower, the Palacio Legislativo dome, the Teatro Solís, the Puerta de la Ciudadela and a vintage yellow and black train; in front, a cheerful little railway worker mascot in a yellow and black cap and scarf holding a vintage brown leather football, the yellow and black striped Peñarol crest with 1891, a vintage leather football, a yellow and black scarf, gold trophies and stars and a yellow ribbon that reads VAMOS PEÑAROL!",
+    colors: {
+      primary: "#f5c400",
+      deep: "#0d0b07",
+      accent: "#f2c14e",
+      hi: "#fff0a8",
+      on: "#111111",
+    },
+    footerName: "Club Atlético Peñarol",
+    song: "Himno del Club Atlético Peñarol",
   },
   {
     slug: "barcelona",

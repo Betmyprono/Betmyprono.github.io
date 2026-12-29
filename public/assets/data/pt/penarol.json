@@ -1,0 +1,694 @@
+{
+  "id": "penarol",
+  "questions": [
+    {
+      "theme": "Origens ferroviárias",
+      "level": 1,
+      "q": "Em que ano foi fundado o Peñarol?",
+      "options": [
+        "1891",
+        "1900",
+        "1905",
+        "1913"
+      ],
+      "answer": 0,
+      "fact": "O Peñarol foi fundado a 28 de setembro de 1891 como CURCC, e o clube continua a considerar 1891 como o seu ano de nascimento."
+    },
+    {
+      "theme": "Origens ferroviárias",
+      "level": 1,
+      "q": "Qual era o nome original do clube em 1891?",
+      "options": [
+        "Club Atlético Peñarol",
+        "Montevideo Football Club",
+        "Uruguay Railway Athletic",
+        "Central Uruguay Railway Cricket Club (CURCC)"
+      ],
+      "answer": 3,
+      "fact": "O clube nasceu como Central Uruguay Railway Cricket Club, a secção desportiva da companhia ferroviária britânica."
+    },
+    {
+      "theme": "Origens ferroviárias",
+      "level": 1,
+      "q": "Quais são as cores tradicionais do Peñarol?",
+      "options": [
+        "Azul e branco",
+        "Verde e branco",
+        "Amarelo e preto",
+        "Vermelho e branco"
+      ],
+      "answer": 2,
+      "fact": "O amarelo e o preto são as cores do clube desde os tempos do CURCC."
+    },
+    {
+      "theme": "Origens ferroviárias",
+      "level": 2,
+      "q": "Quem fundou o clube que se tornou no Peñarol em 1891?",
+      "options": [
+        "Comerciantes de carvão do porto",
+        "Trabalhadores da Central Uruguay Railway",
+        "Estivadores do porto de Montevideo",
+        "Estudantes da Universidade da República"
+      ],
+      "answer": 1,
+      "fact": "O CURCC foi criado por empregados da companhia Central Uruguay Railway, na sua maioria trabalhadores britânicos."
+    },
+    {
+      "theme": "Origens ferroviárias",
+      "level": 2,
+      "q": "Em que ano o clube adotou o nome Club Atlético Peñarol?",
+      "options": [
+        "1913",
+        "1900",
+        "1918",
+        "1928"
+      ],
+      "answer": 0,
+      "fact": "Em 1913, o CURCC passou a chamar-se Club Atlético Peñarol, numa referência ao bairro de Villa Peñarol, em Montevideo."
+    },
+    {
+      "theme": "Origens ferroviárias",
+      "level": 2,
+      "q": "Que desporto aparecia no primeiro nome do clube ao lado do futebol?",
+      "options": [
+        "Râguebi",
+        "Ténis",
+        "Basquetebol",
+        "Críquete"
+      ],
+      "answer": 3,
+      "fact": "O CURCC era um clube de críquete que também jogava futebol, e o nome manteve-se até 1913."
+    },
+    {
+      "theme": "Origens ferroviárias",
+      "level": 3,
+      "q": "Segundo os rivais do Peñarol, em que ano nasceu realmente o clube?",
+      "options": [
+        "1900",
+        "1930",
+        "1913",
+        "1891"
+      ],
+      "answer": 2,
+      "fact": "O Nacional defende que o CURCC era outro clube e que o Peñarol foi fundado em 1913, enquanto o Peñarol, a AUF e a FIFA reconhecem 28 de setembro de 1891."
+    },
+    {
+      "theme": "O Campeón del Siglo",
+      "level": 1,
+      "q": "Qual é o nome do estádio do Peñarol inaugurado em 2016?",
+      "options": [
+        "Estadio José Pedro Damiani",
+        "Estadio Campeón del Siglo",
+        "Estadio Centenario",
+        "Estadio Gran Parque Central"
+      ],
+      "answer": 1,
+      "fact": "O Estadio Campeón del Siglo é o estádio próprio do Peñarol, inaugurado a 28 de março de 2016."
+    },
+    {
+      "theme": "O Campeón del Siglo",
+      "level": 1,
+      "q": "O Estadio Centenario, um famoso estádio de Montevideo, foi construído para que torneio?",
+      "options": [
+        "O Mundial de 1930",
+        "O Mundial de 1950",
+        "A Copa Libertadores de 1960",
+        "Os Jogos Olímpicos de 1928"
+      ],
+      "answer": 0,
+      "fact": "O Estadio Centenario abriu a 18 de julho de 1930 para o primeiro Mundial e recebeu a final a 30 de julho de 1930."
+    },
+    {
+      "theme": "O Campeón del Siglo",
+      "level": 1,
+      "q": "Em que ano o Peñarol inaugurou o Estadio Campeón del Siglo?",
+      "options": [
+        "2006",
+        "2010",
+        "2020",
+        "2016"
+      ],
+      "answer": 3,
+      "fact": "O Peñarol jogou no Estadio Centenario e no antigo campo de Las Acacias antes de abrir o Campeón del Siglo em 2016."
+    },
+    {
+      "theme": "O Campeón del Siglo",
+      "level": 2,
+      "q": "Quantos espetadores pode receber o Estadio Campeón del Siglo?",
+      "options": [
+        "60 000",
+        "80 000",
+        "40 000",
+        "20 000"
+      ],
+      "answer": 2,
+      "fact": "O Campeón del Siglo é um estádio só com lugares sentados e tem capacidade para cerca de 40 005 adeptos."
+    },
+    {
+      "theme": "O Campeón del Siglo",
+      "level": 3,
+      "q": "Qual é o nome da torre que simboliza o Estadio Centenario?",
+      "options": [
+        "Torre de la Rambla",
+        "Torre de los Homenajes",
+        "Torre de las Américas",
+        "Torre del Puerto"
+      ],
+      "answer": 1,
+      "fact": "A Torre de los Homenajes é a torre alta do Estadio Centenario e um dos símbolos do futebol de Montevideo."
+    },
+    {
+      "theme": "O Campeón del Siglo",
+      "level": 3,
+      "q": "Quem projetou o Estadio Centenario?",
+      "options": [
+        "Juan Antonio Scasso",
+        "Mario Palanti",
+        "José Belloni",
+        "Víctor Meano"
+      ],
+      "answer": 0,
+      "fact": "O arquiteto Juan Antonio Scasso desenhou o Estadio Centenario, aberto em 1930 para o Mundial."
+    },
+    {
+      "theme": "O Campeón del Siglo",
+      "level": 3,
+      "q": "O que homenageia o nome Campeón del Siglo?",
+      "options": [
+        "A primeira Copa Libertadores do Peñarol, em 1960",
+        "O ano de fundação do clube",
+        "A equipa feminina do Peñarol",
+        "O estatuto do Peñarol como clube campeão do século XX no Uruguai"
+      ],
+      "answer": 3,
+      "fact": "O nome recorda o lugar do Peñarol como o clube uruguaio mais vitorioso do século XX."
+    },
+    {
+      "theme": "Monumentos de Montevideo",
+      "level": 1,
+      "q": "Que edifício de Montevideo é a sede do parlamento do Uruguai?",
+      "options": [
+        "Teatro Solís",
+        "Mercado del Puerto",
+        "Palacio Legislativo",
+        "Palacio Salvo"
+      ],
+      "answer": 2,
+      "fact": "O Palacio Legislativo foi inaugurado em 1925 e é construído em mármore uruguaio."
+    },
+    {
+      "theme": "Monumentos de Montevideo",
+      "level": 1,
+      "q": "Ao longo de que estuário corre a famosa Rambla de Montevideo?",
+      "options": [
+        "Río Santa Lucía",
+        "Río de la Plata",
+        "Río Uruguay",
+        "Río Negro"
+      ],
+      "answer": 1,
+      "fact": "A Rambla é uma longa marginal ribeirinha junto ao Río de la Plata, com cerca de 22 quilómetros de ponta a ponta."
+    },
+    {
+      "theme": "Monumentos de Montevideo",
+      "level": 2,
+      "q": "Que torre de 1928 em Montevideo foi desenhada pelo arquiteto Mario Palanti?",
+      "options": [
+        "Palacio Salvo",
+        "Palacio Legislativo",
+        "Teatro Solís",
+        "Edificio Mercosur"
+      ],
+      "answer": 0,
+      "fact": "O Palacio Salvo fica na Plaza Independencia e foi outrora o edifício mais alto da América do Sul."
+    },
+    {
+      "theme": "Monumentos de Montevideo",
+      "level": 2,
+      "q": "Que porta colonial marca a entrada da cidade antiga de Montevideo?",
+      "options": [
+        "Puerta del Puerto",
+        "Puerta de la Rambla",
+        "Puerta del Parque",
+        "Puerta de la Ciudadela"
+      ],
+      "answer": 3,
+      "fact": "A Puerta de la Ciudadela é o último portal que resta da cidadela colonial de Montevideo."
+    },
+    {
+      "theme": "Monumentos de Montevideo",
+      "level": 2,
+      "q": "Que mercado de ferro de 1868 junto ao porto de Montevideo é famoso pela carne grelhada?",
+      "options": [
+        "Mercado Modelo",
+        "Mercado de la Abundancia",
+        "Mercado del Puerto",
+        "Mercado Agrícola"
+      ],
+      "answer": 2,
+      "fact": "O Mercado del Puerto é um mercado em ferro fundido famoso pelas grelhas de churrasco."
+    },
+    {
+      "theme": "Monumentos de Montevideo",
+      "level": 2,
+      "q": "Que teatro de Montevideo abriu em 1856 e tem o nome de um explorador espanhol?",
+      "options": [
+        "Teatro Verdi",
+        "Teatro Solís",
+        "Teatro El Galpón",
+        "Teatro Municipal"
+      ],
+      "answer": 1,
+      "fact": "O Teatro Solís é o teatro mais antigo de Montevideo e tem o nome do navegador Juan Díaz de Solís."
+    },
+    {
+      "theme": "Monumentos de Montevideo",
+      "level": 3,
+      "q": "Quem esculpiu 'La Carreta', o famoso monumento da carroça de bois no Parque Batlle?",
+      "options": [
+        "José Belloni",
+        "José Luis Zorrilla de San Martín",
+        "Antonio Pena",
+        "Edmundo Prati"
+      ],
+      "answer": 0,
+      "fact": "O escultor José Belloni criou La Carreta, um dos monumentos mais queridos de Montevideo."
+    },
+    {
+      "theme": "Reis da Libertadores",
+      "level": 1,
+      "q": "Quantas Copas Libertadores ganhou o Peñarol?",
+      "options": [
+        "3",
+        "4",
+        "6",
+        "5"
+      ],
+      "answer": 3,
+      "fact": "O Peñarol ganhou a Copa Libertadores em 1960, 1961, 1966, 1982 e 1987."
+    },
+    {
+      "theme": "Reis da Libertadores",
+      "level": 1,
+      "q": "Que clube paraguaio o Peñarol venceu na primeira final da Copa Libertadores, em 1960?",
+      "options": [
+        "Guaraní",
+        "Libertad",
+        "Olimpia",
+        "Cerro Porteño"
+      ],
+      "answer": 2,
+      "fact": "O Peñarol ganhou a primeira Copa Libertadores de sempre em 1960 ao bater o Olimpia de Assunção na final."
+    },
+    {
+      "theme": "Reis da Libertadores",
+      "level": 2,
+      "q": "Que clube espanhol o Peñarol venceu por 2–0 em casa e por 2–0 fora para ganhar a Taça Intercontinental de 1966?",
+      "options": [
+        "Valencia",
+        "Real Madrid",
+        "Barcelona",
+        "Atlético Madrid"
+      ],
+      "answer": 1,
+      "fact": "O Peñarol ganhou a Taça Intercontinental de 1966 com duas vitórias por 2–0 sobre o Real Madrid, uma em Montevideo e outra em Madrid."
+    },
+    {
+      "theme": "Reis da Libertadores",
+      "level": 2,
+      "q": "Que clube inglês o Peñarol venceu por 2–0 em Tóquio na Taça Intercontinental de 1982?",
+      "options": [
+        "Aston Villa",
+        "Liverpool",
+        "Nottingham Forest",
+        "Everton"
+      ],
+      "answer": 0,
+      "fact": "O Peñarol bateu o Aston Villa por 2–0 em Tóquio e conquistou a Taça Intercontinental de 1982."
+    },
+    {
+      "theme": "Reis da Libertadores",
+      "level": 3,
+      "q": "Que clube brasileiro o Peñarol venceu na final da Copa Libertadores de 1961?",
+      "options": [
+        "Santos",
+        "Flamengo",
+        "São Paulo",
+        "Palmeiras"
+      ],
+      "answer": 3,
+      "fact": "O Peñarol ganhou a Copa Libertadores de 1961 frente ao Palmeiras e depois bateu o Benfica para a Taça Intercontinental."
+    },
+    {
+      "theme": "Reis da Libertadores",
+      "level": 3,
+      "q": "Que clube chileno o Peñarol venceu na final da Copa Libertadores de 1982?",
+      "options": [
+        "Universidad de Chile",
+        "Unión Española",
+        "Cobreloa",
+        "Colo-Colo"
+      ],
+      "answer": 2,
+      "fact": "O Peñarol venceu o Cobreloa, do Chile, na final de 1982 e conquistou a sua quarta Copa Libertadores."
+    },
+    {
+      "theme": "Reis da Libertadores",
+      "level": 3,
+      "q": "Que clube colombiano perdeu com o Peñarol na final da Copa Libertadores de 1987?",
+      "options": [
+        "Millonarios",
+        "América de Cali",
+        "Atlético Nacional",
+        "Deportivo Cali"
+      ],
+      "answer": 1,
+      "fact": "O Peñarol bateu o América de Cali na final de 1987, com Diego Aguirre a marcar o golo decisivo no Centenario."
+    },
+    {
+      "theme": "Reis da Libertadores",
+      "level": 3,
+      "q": "Que clube argentino o Peñarol venceu na final da Copa Libertadores de 1966?",
+      "options": [
+        "River Plate",
+        "Boca Juniors",
+        "Independiente",
+        "Racing Club"
+      ],
+      "answer": 0,
+      "fact": "O Peñarol venceu o River Plate na final de 1966 e ganhou depois a Taça Intercontinental frente ao Real Madrid."
+    },
+    {
+      "theme": "Reis da Libertadores",
+      "level": 3,
+      "q": "O Peñarol perdeu a primeira mão da Intercontinental de 1961 por 1–0 em Lisboa e ganhou a segunda por 5–0 em casa. Quem era o campeão europeu?",
+      "options": [
+        "Real Madrid",
+        "AC Milan",
+        "Barcelona",
+        "Benfica"
+      ],
+      "answer": 3,
+      "fact": "O Peñarol venceu o Benfica por 5–0 em Montevideo depois de perder por 1–0 em Lisboa, conquistando a Taça Intercontinental de 1961 por 5–1 no conjunto das duas mãos."
+    },
+    {
+      "theme": "Ídolos aurinegros",
+      "level": 1,
+      "q": "Que lendário jogador do Peñarol e do Uruguai foi capitão da equipa campeã do Mundial de 1950 e era conhecido como 'El Negro Jefe'?",
+      "options": [
+        "Alcides Ghiggia",
+        "Diego Forlán",
+        "Obdulio Varela",
+        "Juan Alberto Schiaffino"
+      ],
+      "answer": 2,
+      "fact": "Obdulio Varela jogou no Peñarol de 1943 a 1955 e liderou o Uruguai como capitão até ao título mundial de 1950."
+    },
+    {
+      "theme": "Ídolos aurinegros",
+      "level": 1,
+      "q": "Que avançado do Peñarol marcou o golo do empate do Uruguai na final do Mundial de 1950 e brilhou depois no AC Milan?",
+      "options": [
+        "Pedro Rocha",
+        "Juan Alberto Schiaffino",
+        "Alcides Ghiggia",
+        "Obdulio Varela"
+      ],
+      "answer": 1,
+      "fact": "Juan Alberto Schiaffino, 'Pepe', jogou no Peñarol de 1943 a 1954 antes de rumar ao AC Milan."
+    },
+    {
+      "theme": "Ídolos aurinegros",
+      "level": 1,
+      "q": "Que extremo do Peñarol marcou o golo da vitória do Uruguai por 2–1 sobre o Brasil na final do Mundial de 1950?",
+      "options": [
+        "Alcides Ghiggia",
+        "Juan Alberto Schiaffino",
+        "Obdulio Varela",
+        "Luis Cubilla"
+      ],
+      "answer": 0,
+      "fact": "Alcides Ghiggia fez o 2–1 no Maracanã em 1950, no golo que ficou conhecido como Maracanazo."
+    },
+    {
+      "theme": "Ídolos aurinegros",
+      "level": 2,
+      "q": "Que avançado equatoriano é o melhor marcador de sempre da Copa Libertadores, com 54 golos?",
+      "options": [
+        "Pedro Rocha",
+        "Juan Joya",
+        "Diego Aguirre",
+        "Alberto Spencer"
+      ],
+      "answer": 3,
+      "fact": "Alberto Spencer, 'Cabeza Mágica', marcou 54 golos na Copa Libertadores, a maioria pelo Peñarol entre 1960 e 1970."
+    },
+    {
+      "theme": "Ídolos aurinegros",
+      "level": 2,
+      "q": "Quem é o melhor marcador de sempre do Peñarol?",
+      "options": [
+        "Pedro Rocha",
+        "Diego Forlán",
+        "Fernando Morena",
+        "Antonio Pacheco"
+      ],
+      "answer": 2,
+      "fact": "Fernando Morena marcou pelo Peñarol de 1973 a 1983 e é o melhor marcador de sempre do clube e da liga uruguaia."
+    },
+    {
+      "theme": "Ídolos aurinegros",
+      "level": 2,
+      "q": "Que guarda-redes do Peñarol era o titular do Uruguai no Mundial de 1970?",
+      "options": [
+        "Fabián Carini",
+        "Ladislao Mazurkiewicz",
+        "Roque Máspoli",
+        "Fernando Muslera"
+      ],
+      "answer": 1,
+      "fact": "Ladislao Mazurkiewicz defendeu a baliza do Uruguai nos Mundiais de 1966 e 1970 e foi uma estrela do Peñarol nos anos 60."
+    },
+    {
+      "theme": "Ídolos aurinegros",
+      "level": 2,
+      "q": "Que vencedor da Bola de Ouro do Mundial de 2010 jogou no Peñarol em 2015 e foi campeão da liga em 2015-16?",
+      "options": [
+        "Diego Forlán",
+        "Luis Suárez",
+        "Edinson Cavani",
+        "Sebastián Abreu"
+      ],
+      "answer": 0,
+      "fact": "Diego Forlán, Bola de Ouro do Mundial de 2010, chegou ao Peñarol em 2015, ganhou o título de 2015-16 e saiu em 2016."
+    },
+    {
+      "theme": "Ídolos aurinegros",
+      "level": 3,
+      "q": "Que guarda-redes do Peñarol defendeu a baliza do Uruguai na final do Mundial de 1950?",
+      "options": [
+        "Ladislao Mazurkiewicz",
+        "Fernando Muslera",
+        "Fabián Carini",
+        "Roque Máspoli"
+      ],
+      "answer": 3,
+      "fact": "Roque Máspoli defendeu a baliza no Maracanazo de 1950 e treinou mais tarde o Peñarol na conquista da Copa Libertadores de 1966."
+    },
+    {
+      "theme": "Ídolos aurinegros",
+      "level": 3,
+      "q": "Que jogador formado no Peñarol foi contratado pela Juventus em 1997?",
+      "options": [
+        "Edinson Cavani",
+        "Luis Suárez",
+        "Marcelo Zalayeta",
+        "Diego Forlán"
+      ],
+      "answer": 2,
+      "fact": "Marcelo Zalayeta saiu da formação do Peñarol e assinou pela Juventus em 1997."
+    },
+    {
+      "theme": "Ídolos aurinegros",
+      "level": 3,
+      "q": "Que jogador formado no Peñarol passou para o Benfica em 2007 e defendeu o Uruguai no Mundial de 2010?",
+      "options": [
+        "Diego Godín",
+        "Maxi Pereira",
+        "Diego Forlán",
+        "Edinson Cavani"
+      ],
+      "answer": 1,
+      "fact": "Maxi Pereira trocou o Peñarol pelo Benfica em 2007 e foi lateral-direito do Uruguai no Mundial de 2010."
+    },
+    {
+      "theme": "Treinadores, presidentes e o Clássico",
+      "level": 1,
+      "q": "Que clube de Montevideo é o grande rival do Peñarol no Clássico?",
+      "options": [
+        "Nacional",
+        "Defensor Sporting",
+        "Montevideo Wanderers",
+        "Danubio"
+      ],
+      "answer": 0,
+      "fact": "Peñarol contra Nacional é o Clásico uruguaio, o maior dérbi do futebol do Uruguai."
+    },
+    {
+      "theme": "Treinadores, presidentes e o Clássico",
+      "level": 2,
+      "q": "Que presidente do Peñarol, no cargo durante décadas, deu o nome ao antigo estádio do clube, o Estadio Contador José Pedro Damiani?",
+      "options": [
+        "Juan Pedro Damiani",
+        "Ignacio Ruglio",
+        "Washington Cataldi",
+        "José Pedro Damiani"
+      ],
+      "answer": 3,
+      "fact": "José Pedro Damiani dirigiu o Peñarol durante décadas e o antigo campo de Las Acacias recebeu o seu nome."
+    },
+    {
+      "theme": "Treinadores, presidentes e o Clássico",
+      "level": 2,
+      "q": "Qual é o nome do estádio do Nacional?",
+      "options": [
+        "Estadio José Pedro Damiani",
+        "Estadio Luis Franzini",
+        "Estadio Gran Parque Central",
+        "Estadio Campeón del Siglo"
+      ],
+      "answer": 2,
+      "fact": "O Gran Parque Central é um dos estádios mais antigos do mundo e recebeu jogos do Mundial de 1930."
+    },
+    {
+      "theme": "Treinadores, presidentes e o Clássico",
+      "level": 2,
+      "q": "Que jogador do Peñarol marcou o golo decisivo na final da Copa Libertadores de 1987 contra o América de Cali?",
+      "options": [
+        "Antonio Pacheco",
+        "Diego Aguirre",
+        "Fernando Morena",
+        "Pablo Bengoechea"
+      ],
+      "answer": 1,
+      "fact": "Diego Aguirre, mais tarde treinador do Peñarol, marcou no Estadio Centenario e deu ao clube a Copa Libertadores de 1987."
+    },
+    {
+      "theme": "Treinadores, presidentes e o Clássico",
+      "level": 3,
+      "q": "Qual foi o resultado da final do Mundial de 1930 no Estadio Centenario?",
+      "options": [
+        "Uruguai 4–2 Argentina",
+        "Uruguai 2–1 Argentina",
+        "Uruguai 3–0 Argentina",
+        "Uruguai 4–1 Argentina"
+      ],
+      "answer": 0,
+      "fact": "O Uruguai venceu a Argentina por 4–2 a 30 de julho de 1930, na primeira final de um Mundial, disputada no Centenario."
+    },
+    {
+      "theme": "Treinadores, presidentes e o Clássico",
+      "level": 3,
+      "q": "Que treinador levou o Peñarol à Copa Libertadores de 1987 e foi mais tarde selecionador do Uruguai?",
+      "options": [
+        "Roque Máspoli",
+        "Hugo Bagnulo",
+        "Luis Cubilla",
+        "Óscar Tabárez"
+      ],
+      "answer": 3,
+      "fact": "Óscar Tabárez ganhou a Copa Libertadores de 1987 com o Peñarol e treinou a seleção do Uruguai de 2006 a 2021."
+    },
+    {
+      "theme": "Treinadores, presidentes e o Clássico",
+      "level": 3,
+      "q": "Que campeão do Mundial de 1950 treinou o Peñarol na conquista da Copa Libertadores de 1966?",
+      "options": [
+        "Juan Alberto Schiaffino",
+        "Alcides Ghiggia",
+        "Roque Máspoli",
+        "Obdulio Varela"
+      ],
+      "answer": 2,
+      "fact": "Roque Máspoli foi o guarda-redes do Uruguai em 1950 e treinou depois o Peñarol nas conquistas da Copa Libertadores e da Taça Intercontinental de 1966."
+    },
+    {
+      "theme": "Recordes e atualidade",
+      "level": 1,
+      "q": "Qual é a alcunha mais conhecida do Peñarol, como os 'dourados e negros'?",
+      "options": [
+        "Bohemios",
+        "Aurinegros",
+        "Albicelestes",
+        "Tricolores"
+      ],
+      "answer": 1,
+      "fact": "Aurinegros ('dourados e negros') é uma referência às cores amarelo e preto do clube."
+    },
+    {
+      "theme": "Recordes e atualidade",
+      "level": 2,
+      "q": "Que alcunha do Peñarol recorda o carvão que os ferroviários de Villa Peñarol manuseavam?",
+      "options": [
+        "Carboneros",
+        "Bohemios",
+        "Tricolores",
+        "Charrúas"
+      ],
+      "answer": 0,
+      "fact": "Carboneros ('carvoeiros') vem dos depósitos de carvão e dos trabalhadores do caminho de ferro em volta do local de nascimento do clube."
+    },
+    {
+      "theme": "Recordes e atualidade",
+      "level": 2,
+      "q": "Em que ano ganhou o Peñarol pela última vez a Copa Libertadores?",
+      "options": [
+        "1982",
+        "1995",
+        "2002",
+        "1987"
+      ],
+      "answer": 3,
+      "fact": "A quinta e mais recente Copa Libertadores do Peñarol chegou em 1987, contra o América de Cali."
+    },
+    {
+      "theme": "Recordes e atualidade",
+      "level": 2,
+      "q": "O Peñarol ganhou as duas primeiras Copas Libertadores seguidas, em 1960 e 1961. Que clube repetiu o feito em 1962 e 1963?",
+      "options": [
+        "Boca Juniors",
+        "Independiente",
+        "Santos",
+        "Flamengo"
+      ],
+      "answer": 2,
+      "fact": "O Santos, com Pelé, ganhou a Copa Libertadores em 1962 e 1963, dois anos depois dos títulos consecutivos do Peñarol."
+    },
+    {
+      "theme": "Recordes e atualidade",
+      "level": 3,
+      "q": "Que clube brasileiro eliminou o Peñarol nas meias-finais da Copa Libertadores de 2024?",
+      "options": [
+        "Atlético Mineiro",
+        "Botafogo",
+        "Palmeiras",
+        "Flamengo"
+      ],
+      "answer": 1,
+      "fact": "O Botafogo venceu o Peñarol nas meias-finais de 2024 e acabou por conquistar a Copa Libertadores."
+    },
+    {
+      "theme": "Recordes e atualidade",
+      "level": 3,
+      "q": "Que clube brasileiro venceu o Peñarol na final da Copa Libertadores de 2011?",
+      "options": [
+        "Santos",
+        "Flamengo",
+        "Corinthians",
+        "Internacional"
+      ],
+      "answer": 0,
+      "fact": "O Peñarol chegou à final de 2011 ao fim de 24 anos e perdeu com o Santos, cuja estrela era Neymar."
+    }
+  ]
+}
