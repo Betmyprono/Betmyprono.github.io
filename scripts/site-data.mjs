@@ -6,7 +6,7 @@ export const site = {
   shortName: "Three Lions Quiz",
   tagline: "The England football quiz",
   description:
-    "One hundred and thirty-seven fan-made football quizzes: England, twenty Premier League clubs, twenty-four Championship clubs, twenty-four League One clubs, twenty-four League Two clubs, eleven amateur clubs, twenty-three European giants from seven countries, Boca Juniors, River Plate, Flamengo, Palmeiras, Corinthians and São Paulo in South America, E.C. Maresia in the Amateur tab for Brazil and three Football culture quizzes. 7163 questions, four formats and four ways to play.",
+    "One hundred and thirty-eight fan-made football quizzes: England, twenty Premier League clubs, twenty-four Championship clubs, twenty-four League One clubs, twenty-four League Two clubs, eleven amateur clubs, twenty-three European giants from seven countries, Boca Juniors, River Plate, Flamengo, Palmeiras, Corinthians, São Paulo and Santos in South America, E.C. Maresia in the Amateur tab for Brazil and three Football culture quizzes. 7216 questions, four formats and four ways to play.",
   url: "https://betmyprono.github.io",
   // The Cloudflare Worker on Freebuff serves rooms, visits and analytics.
   apiBase: "https://football-quizz-threelions.freebuff.site",
@@ -53,7 +53,7 @@ export const categories = [
     id: "south-america",
     label: "South America",
     aria: "South American clubs",
-    blurb: "The giants of South America. Pick a country: Argentina's Boca Juniors and River Plate, or Brazil's Flamengo, Palmeiras, Corinthians and São Paulo, plus E.C. Maresia from Capão Redondo in the Amateur tab.",
+    blurb: "The giants of South America. Pick a country: Argentina's Boca Juniors and River Plate, or Brazil's Flamengo, Palmeiras, Corinthians, São Paulo and Santos, plus E.C. Maresia from Capão Redondo in the Amateur tab.",
   },
   {
     id: "three-lions",
@@ -3844,6 +3844,41 @@ export const quizzes = [
     },
     footerName: "São Paulo Futebol Clube",
     song: "Salve o Tricolor Paulista",
+  },
+  {
+    slug: "santos",
+    category: "south-america",
+    country: "brazil",
+    navLabel: "Santos",
+    badge: "Santos",
+    cardTitle: "The ultimate Santos quiz",
+    heroTop: "The ultimate quiz",
+    heroAccent: "for Santos",
+    since: "1912",
+    kicker: "Since 1912 · 53 questions",
+    shortLead:
+      "From the Clube Concórdia to the Vila, from Pelé's 1,091 goals to the crown above the crest: 53 questions on the Peixe, its two gold stars and the sea air of Santos.",
+    lead:
+      "From 1912 to today: <strong>53 questions</strong> to find out if you really know Santos. Play solo, in a duel, with 3 or 4 mates in Multi, or open an online room and play from your own phones.",
+    cta: "the Santos quiz",
+    scribble: "Sou Alvinegro!",
+    posterTag: "100% black & white",
+    posterStamp: "EST. 1912 · VILA BELMIRO, SANTOS",
+    heroStats: [
+      { value: "2", label: "World titles" },
+      { value: "8", label: "Brazilian league titles" },
+    ],
+    imageAlt:
+      "Retro illustrated poster of the Vila Belmiro stadium in Santos seen from above, inspired by an aerial photo: a rectangular stadium with rounded corners, white exterior walls with a dark lower band, a long main stand with a pale roof, open terraced stands around a vivid green pitch, a white scoreboard panel, surrounded by low houses with terracotta roofs, apartment towers, palm trees and an avenue with tiny cars and fans in black and white; behind, the green hill of Monte Serrat with its funicular and hilltop basilica, the clock tower of the Museu do Café, the cranes of the port of Santos, the beach of Gonzaga and the blue sea; in front, a cheerful whale mascot in a white Santos shirt and a black-and-white scarf holds a football, next to the black-and-white shield crest with S.F.C., two gold stars and a crown, a vintage leather football and a black-and-white scarf at the bottom left, black, white and gold stars and a ribbon that reads SOU ALVINEGRO!",
+    colors: {
+      primary: "#ededed",
+      deep: "#0b0b0b",
+      accent: "#e2b94a",
+      hi: "#fff4cf",
+      on: "#111111",
+    },
+    footerName: "Santos Futebol Clube",
+    song: "Sou Alvinegro da Vila Belmiro",
   },
   {
     slug: "maresia",

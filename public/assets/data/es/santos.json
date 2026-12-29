@@ -1,0 +1,694 @@
+{
+  "id": "santos",
+  "questions": [
+    {
+      "theme": "Nacido junto al mar",
+      "level": 1,
+      "q": "¿En qué fecha se fundó el Santos FC?",
+      "options": [
+        "14 de abril de 1910",
+        "25 de enero de 1912",
+        "14 de abril de 1912",
+        "14 de abril de 1914"
+      ],
+      "answer": 2,
+      "fact": "El Santos FC se fundó el domingo 14 de abril de 1912, en el Clube Concórdia de la Rua do Rosário (hoy Rua João Pessoa), en el centro de Santos. Los 39 socios fundadores firmaron el acta."
+    },
+    {
+      "theme": "Nacido junto al mar",
+      "level": 1,
+      "q": "¿Con qué colores jugó el Santos sus primeros partidos?",
+      "options": [
+        "Rojo y blanco",
+        "Azul, blanco y dorado",
+        "Verde y amarillo",
+        "Negro y blanco"
+      ],
+      "answer": 1,
+      "fact": "En abril de 1912 los fundadores eligieron el azul y el blanco con hilos dorados; el club pasó a su tradicional blanco y negro en marzo de 1913."
+    },
+    {
+      "theme": "Nacido junto al mar",
+      "level": 2,
+      "q": "¿Dónde se celebró la reunión que fundó el Santos?",
+      "options": [
+        "Clube Concórdia, en Santos",
+        "Praça da República, en São Paulo",
+        "El estadio Pacaembu",
+        "Vila Belmiro"
+      ],
+      "answer": 0,
+      "fact": "Treinta y nueve personas se reunieron en el salón del Clube Concórdia, en la antigua Rua do Rosário. Se eligió el nombre Santos Foot-Ball Club para representar a la ciudad."
+    },
+    {
+      "theme": "Nacido junto al mar",
+      "level": 2,
+      "q": "¿Quién fue el primer presidente del Santos?",
+      "options": [
+        "Sizino Patusca",
+        "Urbano Caldeira",
+        "Modesto Roma",
+        "Agnello Cícero de Oliveira"
+      ],
+      "answer": 0,
+      "fact": "Sizino Patusca dirigió el club en su primer año. Agnello Cícero de Oliveira era presidente en 1916, cuando se compró el terreno de Vila Belmiro."
+    },
+    {
+      "theme": "Nacido junto al mar",
+      "level": 2,
+      "q": "¿Cómo se llamaba el club al fundarse en 1912?",
+      "options": [
+        "Santos Foot-Ball Club",
+        "Santos Futebol Clube",
+        "Associação Esportiva Brasil",
+        "Concórdia Futebol Clube"
+      ],
+      "answer": 0,
+      "fact": "El club se fundó como Santos Foot-Ball Club, con la ortografía inglesa de la época. Los otros nombres se propusieron en la reunión antes de que ganara el de la ciudad."
+    },
+    {
+      "theme": "Nacido junto al mar",
+      "level": 1,
+      "q": "¿En qué año ganó el Santos su primer Campeonato Paulista?",
+      "options": [
+        "1913",
+        "1935",
+        "1955",
+        "1958"
+      ],
+      "answer": 1,
+      "fact": "El Santos ganó su primer título estatal en 1935. El de 1955, ante Taubaté, terminó con 20 años de espera e inspiró la canción Leão do Mar."
+    },
+    {
+      "theme": "Nacido junto al mar",
+      "level": 2,
+      "q": "¿Qué aficionados llamaron «Peixeiros» al Santos en 1933, un apodo que el club convirtió en orgullo?",
+      "options": [
+        "São Paulo da Floresta",
+        "Corinthians",
+        "Palmeiras",
+        "Portuguesa"
+      ],
+      "answer": 0,
+      "fact": "En el partido de 1933 en Vila Belmiro contra el São Paulo da Floresta, los aficionados santistas respondieron a las burlas con «Peixeiros, sim, com muita honra!» y nació el apodo Peixe."
+    },
+    {
+      "theme": "Nacido junto al mar",
+      "level": 3,
+      "q": "¿Cuántas personas asistieron a la reunión que fundó el Santos el 14 de abril de 1912?",
+      "options": [
+        "12",
+        "24",
+        "39",
+        "60"
+      ],
+      "answer": 2,
+      "fact": "Los 39 participantes se convirtieron en socios fundadores. La reunión se celebró en el Clube Concórdia y los colores del club se eligieron ese mismo día."
+    },
+    {
+      "theme": "El Peixe, la ballena y el escudo",
+      "level": 1,
+      "q": "¿Cuál es la mascota oficial del Santos según los estatutos del club?",
+      "options": [
+        "Un pez",
+        "Una ballena",
+        "Un delfín",
+        "Una gaviota"
+      ],
+      "answer": 1,
+      "fact": "Los estatutos del club nombran a la ballena como mascota oficial. El apodo Peixe (pez) es más antiguo y sigue en el corazón de los aficionados."
+    },
+    {
+      "theme": "El Peixe, la ballena y el escudo",
+      "level": 1,
+      "q": "¿Por qué apodo se conoce al Santos?",
+      "options": [
+        "O Peixe",
+        "O Urubu",
+        "O Porco",
+        "O Timão"
+      ],
+      "answer": 0,
+      "fact": "El Santos es O Peixe —el pez— y también el Alvinegro Praiano, el club blanquinegro de la costa."
+    },
+    {
+      "theme": "El Peixe, la ballena y el escudo",
+      "level": 2,
+      "q": "¿En qué año se creó el escudo actual del Santos?",
+      "options": [
+        "1912",
+        "1925",
+        "1935",
+        "1968"
+      ],
+      "answer": 1,
+      "fact": "El escudo con la banda S.F.C. y las rayas apareció en 1925 y se llevó por primera vez en la camiseta el 8 de agosto de 1926."
+    },
+    {
+      "theme": "El Peixe, la ballena y el escudo",
+      "level": 2,
+      "q": "¿Qué representan las dos estrellas doradas sobre el escudo del Santos?",
+      "options": [
+        "Las dos Copa Libertadores de 1962 y 1963",
+        "Los títulos mundiales de 1962 y 1963",
+        "Los títulos brasileños de 2002 y 2004",
+        "Los 1.000 goles de Pelé"
+      ],
+      "answer": 1,
+      "fact": "Las dos estrellas se añadieron en 1968 para celebrar las Copas Intercontinentales ganadas al Benfica (1962) y al Milan (1963)."
+    },
+    {
+      "theme": "El Peixe, la ballena y el escudo",
+      "level": 2,
+      "q": "¿Qué verso abre el himno oficial del Santos?",
+      "options": [
+        "Sou alvinegro da Vila Belmiro",
+        "Agora quem dá bola é o Santos",
+        "Nascer, viver e no Santos morrer",
+        "Santos, Santos, gol!"
+      ],
+      "answer": 0,
+      "fact": "Sou Alvinegro da Vila Belmiro fue escrita por Carlos Henrique Paganetto Roma en 1957 y se convirtió en himno oficial en 1996; «Nascer, viver e no Santos morrer» cierra la primera estrofa."
+    },
+    {
+      "theme": "El Peixe, la ballena y el escudo",
+      "level": 2,
+      "q": "¿Qué añadió el Santos sobre las estrellas de su escudo desde el 1 de enero de 2023?",
+      "options": [
+        "Una corona para Pelé",
+        "Una tercera estrella",
+        "Un ancla",
+        "Un balón"
+      ],
+      "answer": 0,
+      "fact": "Los estatutos aprobados en 2022 hicieron permanente la corona en las camisetas de todos los equipos, como homenaje a Pelé. Una corona ya había aparecido en la camiseta número 10 en 2019."
+    },
+    {
+      "theme": "Vila Belmiro, nuestra casa",
+      "level": 1,
+      "q": "¿En qué año se inauguró Vila Belmiro?",
+      "options": [
+        "1912",
+        "1916",
+        "1925",
+        "1933"
+      ],
+      "answer": 1,
+      "fact": "La Praça de Esportes del club se inauguró el 12 de octubre de 1916. El primer partido de Campeonato Paulista llegó el 22 de octubre: Santos 2-1 Ypiranga."
+    },
+    {
+      "theme": "Vila Belmiro, nuestra casa",
+      "level": 1,
+      "q": "¿Cuál es el nombre oficial de Vila Belmiro?",
+      "options": [
+        "Estádio Urbano Caldeira",
+        "Estádio Mário Filho",
+        "Estádio do Pacaembu",
+        "Estádio da Vila Operária"
+      ],
+      "answer": 0,
+      "fact": "El estadio pasó a llamarse Estádio Urbano Caldeira en 1933, en homenaje a un antiguo jugador, dirigente y entrenador del club."
+    },
+    {
+      "theme": "Vila Belmiro, nuestra casa",
+      "level": 2,
+      "q": "¿A qué rival venció el Santos por 2-1 en el primer partido de Campeonato Paulista en Vila Belmiro?",
+      "options": [
+        "Corinthians",
+        "Palmeiras",
+        "Ypiranga",
+        "Portuguesa"
+      ],
+      "answer": 2,
+      "fact": "El 22 de octubre de 1916, Adolpho Millon Júnior marcó el primer gol del nuevo campo en la victoria por 2-1 sobre el Ypiranga."
+    },
+    {
+      "theme": "Vila Belmiro, nuestra casa",
+      "level": 2,
+      "q": "¿Cómo se llamaba el barrio de Vila Belmiro antes de tomar el nombre del estadio?",
+      "options": [
+        "Vila Operária",
+        "Vila Mariana",
+        "Vila Olímpia",
+        "Bom Retiro"
+      ],
+      "answer": 0,
+      "fact": "Cuando se compró el terreno en junio de 1916, la zona se conocía como Vila Operária. El estadio se inauguró el 12 de octubre de 1916."
+    },
+    {
+      "theme": "Vila Belmiro, nuestra casa",
+      "level": 2,
+      "q": "¿Cuántos goles marcó Pelé en Vila Belmiro?",
+      "options": [
+        "88",
+        "188",
+        "288",
+        "1.091"
+      ],
+      "answer": 2,
+      "fact": "Pelé marcó 288 goles en la Vila. El 2 de octubre de 1974 se despidió allí con una victoria por 2-0 sobre Ponte Preta, ante 20.258 espectadores."
+    },
+    {
+      "theme": "Vila Belmiro, nuestra casa",
+      "level": 3,
+      "q": "¿Qué rival fue el adversario del récord oficial de asistencia en Vila Belmiro, 31.662 espectadores el 15 de febrero de 1976?",
+      "options": [
+        "Corinthians",
+        "Palmeiras",
+        "São Paulo",
+        "Portuguesa"
+      ],
+      "answer": 1,
+      "fact": "El Centro de Memoria del Santos recoge 31.662 espectadores de pago el 15 de febrero de 1976 ante el Palmeiras como récord oficial en la Vila."
+    },
+    {
+      "theme": "Vila Belmiro, nuestra casa",
+      "level": 2,
+      "q": "¿Qué alberga el estadio Vila Belmiro para los visitantes, además del césped?",
+      "options": [
+        "El Memorial das Conquistas, el museo de trofeos del club",
+        "El Museu do Café",
+        "El Aquário Municipal",
+        "El hangar de remo del club"
+      ],
+      "answer": 0,
+      "fact": "El Memorial das Conquistas está dentro de Vila Belmiro y muestra los trofeos del club y experiencias interactivas. El Museu do Café está en el centro de la ciudad."
+    },
+    {
+      "theme": "Los años del Rey",
+      "level": 1,
+      "q": "¿En qué fecha jugó Pelé su primer partido con el Santos?",
+      "options": [
+        "7 de septiembre de 1956",
+        "19 de noviembre de 1969",
+        "2 de octubre de 1974",
+        "7 de septiembre de 1958"
+      ],
+      "answer": 0,
+      "fact": "Pelé debutó el 7 de septiembre de 1956 en un amistoso en Santo André. El Santos venció 7-1 al Corinthians de Santo André y Pelé marcó uno de los goles."
+    },
+    {
+      "theme": "Los años del Rey",
+      "level": 1,
+      "q": "¿Cuántos goles marcó Pelé con el Santos?",
+      "options": [
+        "643",
+        "991",
+        "1.091",
+        "1.365"
+      ],
+      "answer": 2,
+      "fact": "Pelé marcó 1.091 goles en 1.116 partidos con el Santos entre 1956 y 1974, según el Centro de Memória del club."
+    },
+    {
+      "theme": "Los años del Rey",
+      "level": 2,
+      "q": "¿Cuántos años tenía Pelé cuando jugó su primer partido con el Santos en 1956?",
+      "options": [
+        "15 años",
+        "16 años",
+        "17 años",
+        "18 años"
+      ],
+      "answer": 0,
+      "fact": "Edson Arantes do Nascimento llegó de Bauru en julio de 1956, con 15 años, y debutó en septiembre."
+    },
+    {
+      "theme": "Los años del Rey",
+      "level": 2,
+      "q": "El 19 de noviembre de 1969, en el Maracanã, Pelé marcó el gol celebrado como su 1.000.º. ¿Contra qué club?",
+      "options": [
+        "Flamengo",
+        "Vasco da Gama",
+        "Botafogo",
+        "Fluminense"
+      ],
+      "answer": 1,
+      "fact": "Pelé transformó un penalti ante Edgardo Andrada en la victoria por 2-1 del Santos sobre el Vasco. Sigue siendo el gol más famoso de su carrera."
+    },
+    {
+      "theme": "Los años del Rey",
+      "level": 2,
+      "q": "¿Cuántos goles marcó Pelé en la victoria por 11-0 sobre el Botafogo de Ribeirão Preto en noviembre de 1964?",
+      "options": [
+        "5",
+        "6",
+        "7",
+        "8"
+      ],
+      "answer": 3,
+      "fact": "Pelé marcó ocho goles el 21 de noviembre de 1964 en Vila Belmiro por el Campeonato Paulista; Pepe, Coutinho y Toninho Guerreiro marcaron los demás."
+    },
+    {
+      "theme": "Los años del Rey",
+      "level": 2,
+      "q": "El 2 de octubre de 1974, Pelé jugó su último partido oficial con el Santos. ¿Quién fue el rival en Vila Belmiro?",
+      "options": [
+        "Corinthians",
+        "Palmeiras",
+        "Ponte Preta",
+        "Portuguesa"
+      ],
+      "answer": 2,
+      "fact": "El Santos venció 2-0 a Ponte Preta ante 20.258 espectadores. Pelé se arrodilló en el césped llorando; marcaron Cláudio Adão y un gol en propia puerta de Geraldo."
+    },
+    {
+      "theme": "Los años del Rey",
+      "level": 2,
+      "q": "¿A qué club argentino venció el Santos en la final de la Copa Libertadores de 1963?",
+      "options": [
+        "River Plate",
+        "Boca Juniors",
+        "Racing Club",
+        "Independiente"
+      ],
+      "answer": 1,
+      "fact": "El Santos ganó 3-2 en el Maracanã y 2-1 en La Bombonera, con goles de Coutinho y Pelé en Buenos Aires."
+    },
+    {
+      "theme": "Títulos y copas",
+      "level": 1,
+      "q": "¿Cuántos títulos de Campeonato Paulista ha ganado el Santos?",
+      "options": [
+        "12",
+        "17",
+        "22",
+        "31"
+      ],
+      "answer": 2,
+      "fact": "El Santos ha ganado 22 títulos estatales, del primero en 1935 al último en 2016."
+    },
+    {
+      "theme": "Títulos y copas",
+      "level": 1,
+      "q": "¿Cuántos títulos de liga brasileña ha ganado el Santos?",
+      "options": [
+        "5",
+        "6",
+        "8",
+        "10"
+      ],
+      "answer": 2,
+      "fact": "El Santos ganó la Taça Brasil cinco veces seguidas (1961-1965), el Robertão en 1968 y el Brasileirão en 2002 y 2004: ocho en total."
+    },
+    {
+      "theme": "Títulos y copas",
+      "level": 1,
+      "q": "¿Cuántas Copa Libertadores ha ganado el Santos?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "answer": 2,
+      "fact": "El Santos ganó la Copa Libertadores en 1962, 1963 y 2011; el tercer título llegó 48 años después del segundo."
+    },
+    {
+      "theme": "Títulos y copas",
+      "level": 2,
+      "q": "¿Qué competición ganó el Santos cinco veces seguidas de 1961 a 1965?",
+      "options": [
+        "La Copa Libertadores",
+        "El Campeonato Paulista",
+        "La Taça Brasil",
+        "El Torneio Rio-São Paulo"
+      ],
+      "answer": 2,
+      "fact": "Cinco Taça Brasil consecutivas dieron al Santos cinco títulos de campeón de Brasil. El sexto llegó en 1968 con el Torneio Roberto Gomes Pedrosa."
+    },
+    {
+      "theme": "Títulos y copas",
+      "level": 2,
+      "q": "¿A qué club portugués venció el Santos en la Copa Intercontinental de 1962?",
+      "options": [
+        "Benfica",
+        "Porto",
+        "Sporting CP",
+        "Belenenses"
+      ],
+      "answer": 0,
+      "fact": "El Santos ganó 3-2 en el Maracanã y 5-2 en el Estádio da Luz de Lisboa, donde Pelé marcó un triplete."
+    },
+    {
+      "theme": "Títulos y copas",
+      "level": 3,
+      "q": "¿Quién marcó el único gol del Santos en el partido de desempate ganado 1-0 al Milan, que selló la Copa Intercontinental de 1963?",
+      "options": [
+        "Pelé",
+        "Pepe",
+        "Coutinho",
+        "Dalmo"
+      ],
+      "answer": 3,
+      "fact": "Dalmo marcó de penalti en el Maracanã el 16 de noviembre de 1963. Pelé, lesionado, se perdió los dos partidos de Río."
+    },
+    {
+      "theme": "Títulos y copas",
+      "level": 2,
+      "q": "¿A qué club venció el Santos por 3-0 en el desempate de la Copa Libertadores de 1962 para ser el primer brasileño campeón?",
+      "options": [
+        "Peñarol",
+        "Boca Juniors",
+        "River Plate",
+        "Palmeiras"
+      ],
+      "answer": 0,
+      "fact": "El desempate se jugó en el Monumental de Buenos Aires el 30 de agosto de 1962, tras una victoria para cada uno. Pelé marcó dos veces en el 3-0."
+    },
+    {
+      "theme": "Títulos y copas",
+      "level": 2,
+      "q": "¿A qué club venció el Santos por 2-1 en el Pacaembu el 22 de junio de 2011 para ganar su tercera Copa Libertadores?",
+      "options": [
+        "Boca Juniors",
+        "Peñarol",
+        "Universidad de Chile",
+        "Atlético Nacional"
+      ],
+      "answer": 1,
+      "fact": "Tras un 0-0 en Montevideo, Neymar y Danilo marcaron en la victoria por 2-1 ante Peñarol en São Paulo."
+    },
+    {
+      "theme": "Títulos y copas",
+      "level": 2,
+      "q": "¿A qué club venció el Santos en la final de la Copa do Brasil de 2010?",
+      "options": [
+        "Vitória",
+        "Bahia",
+        "Fluminense",
+        "Goiás"
+      ],
+      "answer": 0,
+      "fact": "El Santos ganó 2-0 en Vila Belmiro y perdió 2-1 en el Barradão, imponiéndose 3-2 en el global. Neymar fue el máximo goleador con 11 goles."
+    },
+    {
+      "theme": "Meninos da Vila y el Peixe moderno",
+      "level": 1,
+      "q": "¿En qué año descendió el Santos a la Série B por primera vez en su historia?",
+      "options": [
+        "2008",
+        "2019",
+        "2023",
+        "2024"
+      ],
+      "answer": 2,
+      "fact": "El Santos acabó 17.º en el Brasileirão de 2023 y bajó por primera vez. El club ganó la Série B en 2024 y volvió a la élite en 2025."
+    },
+    {
+      "theme": "Meninos da Vila y el Peixe moderno",
+      "level": 1,
+      "q": "¿Qué título ganó el Santos en 2024?",
+      "options": [
+        "La Copa do Brasil",
+        "El Campeonato Paulista",
+        "La Série B",
+        "La Copa Libertadores"
+      ],
+      "answer": 2,
+      "fact": "El Santos ganó el Campeonato Brasileiro Série B de 2024 y ascendió directamente a la Série A."
+    },
+    {
+      "theme": "Meninos da Vila y el Peixe moderno",
+      "level": 2,
+      "q": "¿Quién era el entrenador del equipo de los Meninos da Vila campeón del Brasileirão 2002?",
+      "options": [
+        "Emerson Leão",
+        "Vanderlei Luxemburgo",
+        "Muricy Ramalho",
+        "Telê Santana"
+      ],
+      "answer": 0,
+      "fact": "Emerson Leão llevó al título a un equipo de adolescentes, con Robinho y Diego, 18 años después del último gran trofeo del club."
+    },
+    {
+      "theme": "Meninos da Vila y el Peixe moderno",
+      "level": 2,
+      "q": "¿A qué club venció el Santos en la final del Brasileirão de 2002?",
+      "options": [
+        "Palmeiras",
+        "São Paulo",
+        "Corinthians",
+        "Cruzeiro"
+      ],
+      "answer": 2,
+      "fact": "Los dos partidos se jugaron en el Morumbi: el Santos ganó 2-0 y luego 3-2. Robinho y Diego eran las estrellas del equipo."
+    },
+    {
+      "theme": "Meninos da Vila y el Peixe moderno",
+      "level": 2,
+      "q": "¿Con qué entrenador ganó el Santos su octavo título brasileño en 2004?",
+      "options": [
+        "Emerson Leão",
+        "Vanderlei Luxemburgo",
+        "Muricy Ramalho",
+        "Paulo César Carpegiani"
+      ],
+      "answer": 1,
+      "fact": "Vanderlei Luxemburgo tomó el equipo en mayo de 2004 y lo llevó al título, sellado con un 2-1 al Vasco el 19 de diciembre. Era el primer Brasileirão del club por puntos."
+    },
+    {
+      "theme": "Meninos da Vila y el Peixe moderno",
+      "level": 2,
+      "q": "¿Qué delantero de 18 años fue el máximo goleador de la Copa do Brasil de 2010 con 11 goles?",
+      "options": [
+        "Ganso",
+        "Robinho",
+        "Neymar",
+        "André"
+      ],
+      "answer": 2,
+      "fact": "Neymar llevó al Santos a su primer título de Copa do Brasil junto a Ganso y Robinho, venciendo al Vitória por 3-2 en el global."
+    },
+    {
+      "theme": "Meninos da Vila y el Peixe moderno",
+      "level": 3,
+      "q": "¿Qué título ganó el primer equipo de los Meninos da Vila en 1978?",
+      "options": [
+        "El Campeonato Paulista",
+        "El Brasileirão",
+        "La Copa Libertadores",
+        "El Torneio Rio-São Paulo"
+      ],
+      "answer": 0,
+      "fact": "El apodo Meninos da Vila nació con el título de Campeonato Paulista de 1978, ganado al São Paulo. Robinho y Diego lo revivieron en 2002."
+    },
+    {
+      "theme": "Leyendas del Peixe",
+      "level": 1,
+      "q": "¿Qué portero del Santos fue campeón del mundo con Brasil en 1958 y 1962?",
+      "options": [
+        "Gilmar",
+        "Carlos Castilho",
+        "Cejas",
+        "Emerson Leão"
+      ],
+      "answer": 0,
+      "fact": "Gilmar jugó en el Santos de 1954 a 1969 y fue el portero de Brasil en los Mundiales de 1958 y 1962."
+    },
+    {
+      "theme": "Leyendas del Peixe",
+      "level": 1,
+      "q": "¿Qué centrocampista, campeón del mundo en 1958 y 1962, pasó toda su carrera en el Santos?",
+      "options": [
+        "Zito",
+        "Mengálvio",
+        "Lima",
+        "Clodoaldo"
+      ],
+      "answer": 0,
+      "fact": "Zito jugó en el Santos de 1952 a 1967 y formó un centro del campo célebre junto a Pelé; ganó los Mundiales de 1958 y 1962 con Brasil."
+    },
+    {
+      "theme": "Leyendas del Peixe",
+      "level": 2,
+      "q": "¿Qué extremo izquierdo, compañero de Pelé durante más de una década, es el segundo máximo goleador del Santos con 403 goles?",
+      "options": [
+        "Coutinho",
+        "Pepe",
+        "Dorval",
+        "Mengálvio"
+      ],
+      "answer": 1,
+      "fact": "Pepe jugó 741 partidos con el Santos entre 1954 y 1969 y marcó 403 goles, solo por detrás de Pelé."
+    },
+    {
+      "theme": "Leyendas del Peixe",
+      "level": 2,
+      "q": "¿Qué delantero del Santos, apodado «Mestre», marcó 368 goles con el club?",
+      "options": [
+        "Coutinho",
+        "Pepe",
+        "Dorval",
+        "Toninho Guerreiro"
+      ],
+      "answer": 0,
+      "fact": "Coutinho jugó en el Santos de 1958 a 1970 y es el tercer goleador del club con 368 goles; formó un dúo célebre con Pelé."
+    },
+    {
+      "theme": "Leyendas del Peixe",
+      "level": 2,
+      "q": "¿Qué lateral derecho elegante, campeón del mundo en 1970 y capitán, jugó en el Santos de 1965 a 1974?",
+      "options": [
+        "Djalma Santos",
+        "Carlos Alberto Torres",
+        "Cafu",
+        "Leandro"
+      ],
+      "answer": 1,
+      "fact": "Carlos Alberto Torres llegó al Santos en 1965 y levantó el Mundial de 1970 como capitán de Brasil."
+    },
+    {
+      "theme": "Leyendas del Peixe",
+      "level": 1,
+      "q": "¿Qué extremo salió de la cantera del Santos y fichó por el Real Madrid en 2019?",
+      "options": [
+        "Gabigol",
+        "Rodrygo",
+        "Ângelo Gabriel",
+        "Marcos Leonardo"
+      ],
+      "answer": 1,
+      "fact": "Rodrygo salió de la cantera del Santos y se incorporó al Real Madrid en 2019."
+    },
+    {
+      "theme": "Leyendas del Peixe",
+      "level": 2,
+      "q": "¿Quién ganó la Copa Libertadores de 2011 con el Santos con 19 años, fichó después por el Barcelona y regresó al club en 2025?",
+      "options": [
+        "Robinho",
+        "Neymar",
+        "Ganso",
+        "Diego"
+      ],
+      "answer": 1,
+      "fact": "Neymar salió de la cantera de la Vila, ganó la Libertadores de 2011, se unió al Barcelona en 2013 y regresó al Santos en 2025."
+    },
+    {
+      "theme": "Leyendas del Peixe",
+      "level": 3,
+      "q": "¿Quién era el entrenador del Santos en las conquistas de la Copa Intercontinental de 1962 y 1963?",
+      "options": [
+        "Telê Santana",
+        "Lula (Luiz Alonso Perez)",
+        "Antoninho",
+        "Pepe"
+      ],
+      "answer": 1,
+      "fact": "Lula, nacido Luiz Alonso Perez, dirigió al Peixe en las dos finales mundiales. Antoninho, Antônio Fernandes, entrenó después al campeón de la Recopa de 1968."
+    },
+    {
+      "theme": "Leyendas del Peixe",
+      "level": 2,
+      "q": "¿Qué jugador amplió la ventaja del Santos en la victoria por 2-1 sobre Peñarol en la final de la Copa Libertadores de 2011?",
+      "options": [
+        "Ganso",
+        "Danilo",
+        "Robinho",
+        "Elano"
+      ],
+      "answer": 1,
+      "fact": "Danilo amplió la ventaja en São Paulo tras el gol inicial de Neymar. El Santos venció 2-1 al Peñarol en el Pacaembu tras un 0-0 en Montevideo."
+    }
+  ]
+}
