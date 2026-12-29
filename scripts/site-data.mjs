@@ -6,7 +6,7 @@ export const site = {
   shortName: "Three Lions Quiz",
   tagline: "The England football quiz",
   description:
-    "One hundred and forty-two fan-made football quizzes: England, twenty Premier League clubs, twenty-four Championship clubs, twenty-four League One clubs, twenty-four League Two clubs, eleven amateur clubs, twenty-six European giants from seven countries, Boca Juniors, River Plate, Independiente, Flamengo, Palmeiras, Corinthians, São Paulo and Santos in South America, E.C. Maresia in the Amateur tab for Brazil and three Football culture quizzes. 7428 questions, four formats and four ways to play.",
+    "One hundred and forty-two fan-made football quizzes: England, twenty Premier League clubs, twenty-four Championship clubs, twenty-four League One clubs, twenty-four League Two clubs, eleven amateur clubs, twenty-six European giants from seven countries, Boca Juniors, River Plate, Independiente, Flamengo, Palmeiras, Corinthians, São Paulo and Santos in Latin America, E.C. Maresia in the Amateur tab for Brazil and three Football culture quizzes. 7428 questions, four formats and four ways to play.",
   url: "https://betmyprono.github.io",
   // The Cloudflare Worker on Freebuff serves rooms, visits and analytics.
   apiBase: "https://football-quizz-threelions.freebuff.site",
@@ -51,9 +51,9 @@ export const categories = [
   },
   {
     id: "south-america",
-    label: "South America",
-    aria: "South American clubs",
-    blurb: "The giants of South America. Pick a country: Argentina's Boca Juniors, River Plate and Independiente, or Brazil's Flamengo, Palmeiras, Corinthians, São Paulo and Santos, plus E.C. Maresia from Capão Redondo in the Amateur tab.",
+    label: "Latin America",
+    aria: "Latin American clubs",
+    blurb: "The giants of Latin America. Pick a country: Argentina's Boca Juniors, River Plate and Independiente, or Brazil's Flamengo, Palmeiras, Corinthians, São Paulo and Santos, plus E.C. Maresia from Capão Redondo in the Amateur tab.",
   },
   {
     id: "three-lions",

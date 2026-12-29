@@ -36,7 +36,7 @@
     });
   });
 
-  /* Country tabs inside panels that group clubs by country (Europe, South America). */
+  /* Country tabs inside panels that group clubs by country (Europe, Latin America). */
   const countryGroups = Array.from(document.querySelectorAll(".hub__country-tabs"));
 
   function activateCountry(scope, id, { focus = false } = {}) {

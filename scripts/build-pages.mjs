@@ -100,7 +100,7 @@ const STR = {
     hubKicker: "English football · 100% fan-made",
     hubH1: "The beautiful game,<span>club by club.</span>",
     hubLead: (n, q) =>
-      `One hundred and forty quizzes. ${q} questions. From Wembley to Anfield, from the Premier League and the Championship to League One, League Two, the amateur game, Europe's biggest clubs, Boca Juniors, River Plate, Flamengo, Palmeiras, Corinthians, São Paulo and Santos in South America, E.C. Maresia in the Brazil amateur tab, and the history of the game in Football culture. Pick your badge and prove you know your football.`,
+      `One hundred and forty quizzes. ${q} questions. From Wembley to Anfield, from the Premier League and the Championship to League One, League Two, the amateur game, Europe's biggest clubs, Boca Juniors, River Plate, Flamengo, Palmeiras, Corinthians, São Paulo and Santos in Latin America, E.C. Maresia in the Brazil amateur tab, and the history of the game in Football culture. Pick your badge and prove you know your football.`,
     crestAlt: "Three Lions Quiz crest: three golden lions above a red cross shield and a football",
     tabsAria: "Choose a quiz category",
     statsAria: "The site in numbers",
@@ -212,7 +212,7 @@ const STR = {
     hubKicker: "Fútbol inglés · 100 % hecho por aficionados",
     hubH1: "El bello juego,<span>club a club.</span>",
     hubLead: (n, q) =>
-      `Ciento cuarenta quizzes. ${q} preguntas. De Wembley a Anfield, de la Premier League y la Championship a la League One, la League Two, el fútbol amateur, los grandes clubes de Europa, Boca Juniors, River Plate, Flamengo, Palmeiras, Corinthians, São Paulo y Santos en Sudamérica, el E.C. Maresia en la pestaña amateur de Brasil y la historia del juego en Football culture. Elige tu escudo y demuestra cuánto sabes de fútbol.`,
+      `Ciento cuarenta quizzes. ${q} preguntas. De Wembley a Anfield, de la Premier League y la Championship a la League One, la League Two, el fútbol amateur, los grandes clubes de Europa, Boca Juniors, River Plate, Flamengo, Palmeiras, Corinthians, São Paulo y Santos en América Latina, el E.C. Maresia en la pestaña amateur de Brasil y la historia del juego en Football culture. Elige tu escudo y demuestra cuánto sabes de fútbol.`,
     crestAlt: "Escudo de Three Lions Quiz: tres leones dorados sobre un escudo con cruz roja y un balón",
     tabsAria: "Elige una categoría de quiz",
     statsAria: "El sitio en cifras",
@@ -326,7 +326,7 @@ const STR = {
     hubKicker: "Futebol inglês · 100% feito por aficionados",
     hubH1: "O belo jogo,<span>clube a clube.</span>",
     hubLead: (n, q) =>
-      `Cento e quarenta quizzes. ${q} perguntas. De Wembley a Anfield, da Premier League e da Championship à League One, à League Two, ao futebol amador, aos maiores clubes da Europa, ao Boca Juniors, ao River Plate, ao Flamengo, ao Palmeiras, ao Corinthians, ao São Paulo e ao Santos na América do Sul, ao E.C. Maresia no separador amador do Brasil e à história do jogo em Football culture. Escolhe o teu emblema e prova que percebes de futebol.`,
+      `Cento e quarenta quizzes. ${q} perguntas. De Wembley a Anfield, da Premier League e da Championship à League One, à League Two, ao futebol amador, aos maiores clubes da Europa, ao Boca Juniors, ao River Plate, ao Flamengo, ao Palmeiras, ao Corinthians, ao São Paulo e ao Santos na América Latina, ao E.C. Maresia no separador amador do Brasil e à história do jogo em Football culture. Escolhe o teu emblema e prova que percebes de futebol.`,
     crestAlt: "Emblema do Three Lions Quiz: três leões dourados sobre um escudo com uma cruz vermelha e uma bola",
     tabsAria: "Escolhe uma categoria de quiz",
     statsAria: "O site em números",
@@ -439,7 +439,7 @@ const STR = {
     hubKicker: "Football anglais · 100 % fait par des passionnés",
     hubH1: "Le beau jeu,<span>club par club.</span>",
     hubLead: (n, q) =>
-      `Cent quarante quiz. ${q} questions. De Wembley à Anfield, de la Premier League et de la Championship à la League One, à la League Two, au football amateur, aux plus grands clubs d'Europe, à Boca Juniors, à River Plate, à Flamengo, à Palmeiras, à Corinthians, à São Paulo et à Santos en Amérique du Sud, à l'E.C. Maresia dans l'onglet amateur du Brésil et à l'histoire du jeu dans Culture foot. Choisis ton écusson et montre que tu connais ton football.`,
+      `Cent quarante quiz. ${q} questions. De Wembley à Anfield, de la Premier League et de la Championship à la League One, à la League Two, au football amateur, aux plus grands clubs d'Europe, à Boca Juniors, à River Plate, à Flamengo, à Palmeiras, à Corinthians, à São Paulo et à Santos en Amérique latine, à l'E.C. Maresia dans l'onglet amateur du Brésil et à l'histoire du jeu dans Culture foot. Choisis ton écusson et montre que tu connais ton football.`,
     crestAlt: "Écusson de Three Lions Quiz : trois lions dorés au-dessus d'un écusson à croix rouge et d'un ballon",
     tabsAria: "Choisis une catégorie de quiz",
     statsAria: "Le site en chiffres",
