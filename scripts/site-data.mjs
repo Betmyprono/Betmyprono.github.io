@@ -6,7 +6,7 @@ export const site = {
   shortName: "Three Lions Quiz",
   tagline: "The England football quiz",
   description:
-    "One hundred and thirty-eight fan-made football quizzes: England, twenty Premier League clubs, twenty-four Championship clubs, twenty-four League One clubs, twenty-four League Two clubs, eleven amateur clubs, twenty-three European giants from seven countries, Boca Juniors, River Plate, Flamengo, Palmeiras, Corinthians, São Paulo and Santos in South America, E.C. Maresia in the Amateur tab for Brazil and three Football culture quizzes. 7216 questions, four formats and four ways to play.",
+    "One hundred and thirty-nine fan-made football quizzes: England, twenty Premier League clubs, twenty-four Championship clubs, twenty-four League One clubs, twenty-four League Two clubs, eleven amateur clubs, twenty-four European giants from seven countries, Boca Juniors, River Plate, Flamengo, Palmeiras, Corinthians, São Paulo and Santos in South America, E.C. Maresia in the Amateur tab for Brazil and three Football culture quizzes. 7269 questions, four formats and four ways to play.",
   url: "https://betmyprono.github.io",
   // The Cloudflare Worker on Freebuff serves rooms, visits and analytics.
   apiBase: "https://football-quizz-threelions.freebuff.site",
@@ -47,7 +47,7 @@ export const categories = [
     id: "europe",
     label: "Europe",
     aria: "European clubs",
-    blurb: "Twenty-three giants from seven countries. Pick a country, then pick your club and prove your knowledge.",
+    blurb: "Twenty-four giants from seven countries. Pick a country, then pick your club and prove your knowledge.",
   },
   {
     id: "south-america",
@@ -4580,6 +4580,41 @@ export const quizzes = [
     },
     footerName: "Bayer 04 Leverkusen",
     song: "Auf geht's Leverkusen",
+  },
+  {
+    slug: "vfb-stuttgart",
+    category: "europe",
+    country: "germany",
+    navLabel: "VfB Stuttgart",
+    badge: "VfB Stuttgart",
+    cardTitle: "The ultimate VfB Stuttgart quiz",
+    heroTop: "The ultimate quiz",
+    heroAccent: "for VfB Stuttgart",
+    since: "1893",
+    kicker: "Since 1893 · 53 questions",
+    shortLead:
+      "From the red chest ring to Stuttgart kommt: 53 questions on five German titles, the antlers on the crest, the MHPArena and the legends of Cannstatt.",
+    lead:
+      "From 1893 to today: <strong>53 questions</strong> to find out if you really know VfB Stuttgart. Play solo, in a duel, with 3 or 4 mates in Multi, or open an online room and play from your own phones.",
+    cta: "the VfB Stuttgart quiz",
+    scribble: "Stuttgart kommt!",
+    posterTag: "100% white & red",
+    posterStamp: "EST. 1893 · 5 GERMAN TITLES",
+    heroStats: [
+      { value: "5", label: "German titles" },
+      { value: "4", label: "DFB-Pokals" },
+    ],
+    imageAlt:
+      "Retro illustrated poster of Stuttgart's stadium seen from above: a wide white membrane roof held by a ring of tall white masts, white concrete walls and ramps, covered stands and a green pitch lit by floodlights, in a green park beside the river Neckar with avenues, tiny cars and low red-roofed houses; behind, the Stuttgart skyline in golden light with the slender TV tower on a wooded hill, the Stiftskirche towers, the Neues Schloss, a vineyard hill and a tall column; in front at the bottom left, a white shirt with red collar and sleeves and a round yellow badge with black stag antlers, the letters VfB and the year 1893, a white-and-red striped scarf, an old leather football, a leaping stag in a white-and-red scarf playing with a ball, and a ribbon that reads STUTTGART KOMMT!",
+    colors: {
+      primary: "#f5f1e8",
+      deep: "#1a0708",
+      accent: "#e3262a",
+      hi: "#ffb3a8",
+      on: "#141414",
+    },
+    footerName: "VfB Stuttgart",
+    song: "Stuttgart kommt",
   },
   {
     slug: "ajax",
