@@ -1,0 +1,395 @@
+{
+ "id": "arsenal-scorers",
+ "questions": [
+  {
+   "theme": "The record men",
+   "level": 1,
+   "q": "Who is Arsenal's all-time record goalscorer?",
+   "options": [
+    "Ian Wright",
+    "Cliff Bastin",
+    "Thierry Henry",
+    "John Radford"
+   ],
+   "answer": 2,
+   "fact": "Thierry Henry scored 228 goals in 377 games for Arsenal between 1999 and 2007, plus a short loan spell in 2012."
+  },
+  {
+   "theme": "The record men",
+   "level": 2,
+   "q": "How many goals did Thierry Henry score for Arsenal?",
+   "options": [
+    "200",
+    "228",
+    "185",
+    "215"
+   ],
+   "answer": 1,
+   "fact": "Henry scored 228 goals in 377 appearances, including 175 in the Premier League."
+  },
+  {
+   "theme": "The record men",
+   "level": 1,
+   "q": "Who was Arsenal's record goalscorer before Thierry Henry?",
+   "options": [
+    "Cliff Bastin",
+    "Ian Wright",
+    "Alan Smith",
+    "Robin van Persie"
+   ],
+   "answer": 1,
+   "fact": "Ian Wright scored 185 goals in 288 games between 1991 and 1998. Henry passed him in 2005."
+  },
+  {
+   "theme": "The record men",
+   "level": 2,
+   "q": "Which left winger scored 178 goals for Arsenal between 1929 and 1947?",
+   "options": [
+    "Joe Hulme",
+    "David Jack",
+    "Ted Drake",
+    "Cliff Bastin"
+   ],
+   "answer": 3,
+   "fact": "Cliff Bastin scored 178 goals in 396 appearances and won five league titles and two FA Cups with Arsenal."
+  },
+  {
+   "theme": "The record men",
+   "level": 3,
+   "q": "Which two players share fifth place on Arsenal's all-time scorers list with 139 goals each?",
+   "options": [
+    "Ted Drake and Doug Lishman",
+    "Jimmy Brain and Joe Hulme",
+    "Ted Drake and Jimmy Brain",
+    "John Radford and David Jack"
+   ],
+   "answer": 2,
+   "fact": "Ted Drake and Jimmy Brain both scored 139 goals for Arsenal; Doug Lishman is next with 137."
+  },
+  {
+   "theme": "The record men",
+   "level": 3,
+   "q": "Which Arsenal striker scored 132 goals and won the Premier League Golden Boot in 2011-12?",
+   "options": [
+    "Robin van Persie",
+    "Dennis Bergkamp",
+    "Olivier Giroud",
+    "Theo Walcott"
+   ],
+   "answer": 0,
+   "fact": "Robin van Persie scored 132 goals in 278 games between 2004 and 2012, including 30 league goals in 2011-12."
+  },
+  {
+   "theme": "Early heroes",
+   "level": 1,
+   "q": "Who scored Arsenal's first goal in their 2-0 FA Cup final win over Huddersfield in 1930?",
+   "options": [
+    "Alex James",
+    "Jack Lambert",
+    "Cliff Bastin",
+    "David Jack"
+   ],
+   "answer": 0,
+   "fact": "Alex James opened the scoring in the 16th minute and Jack Lambert added the second in the 88th as Arsenal won their first major trophy."
+  },
+  {
+   "theme": "Early heroes",
+   "level": 2,
+   "q": "Which Arsenal player scored 44 goals in the 1934-35 season, a club record?",
+   "options": [
+    "Jimmy Brain",
+    "Jack Lambert",
+    "Ted Drake",
+    "Cliff Bastin"
+   ],
+   "answer": 2,
+   "fact": "Ted Drake scored 44 goals in 1934-35, 42 of them in the league, a single-season record that still stands."
+  },
+  {
+   "theme": "Early heroes",
+   "level": 3,
+   "q": "Which Arsenal striker scored seven goals in a 7-1 win at Aston Villa in December 1935?",
+   "options": [
+    "Jack Lambert",
+    "Ted Drake",
+    "Reg Lewis",
+    "Doug Lishman"
+   ],
+   "answer": 1,
+   "fact": "Ted Drake scored all seven goals at Villa Park on 14 December 1935, still a top-flight record for one match."
+  },
+  {
+   "theme": "Early heroes",
+   "level": 2,
+   "q": "Which Arsenal winger was the youngest FA Cup finalist when he played in the 1930 final?",
+   "options": [
+    "Joe Hulme",
+    "Cliff Bastin",
+    "Alex James",
+    "Alf Kirchen"
+   ],
+   "answer": 1,
+   "fact": "Cliff Bastin was 18 when he played in the 1930 FA Cup final, a record for the youngest finalist that stood for 34 years."
+  },
+  {
+   "theme": "Early heroes",
+   "level": 1,
+   "q": "Who scored both goals in Arsenal's 2-0 FA Cup final win over Liverpool in 1950?",
+   "options": [
+    "Ted Drake",
+    "Reg Lewis",
+    "Doug Lishman",
+    "Joe Mercer"
+   ],
+   "answer": 1,
+   "fact": "Reg Lewis scored both goals as Arsenal beat Liverpool 2-0 at Wembley in 1950."
+  },
+  {
+   "theme": "Early heroes",
+   "level": 1,
+   "q": "Who scored the only goal of the 1936 FA Cup final at Wembley?",
+   "options": [
+    "Cliff Bastin",
+    "Alex James",
+    "David Jack",
+    "Ted Drake"
+   ],
+   "answer": 3,
+   "fact": "Ted Drake scored in the 74th minute as Arsenal beat Sheffield United 1-0 at Wembley in 1936."
+  },
+  {
+   "theme": "Cup final goals",
+   "level": 2,
+   "q": "Who scored the winning goal in extra time for Arsenal in the 1971 FA Cup final?",
+   "options": [
+    "Charlie George",
+    "Eddie Kelly",
+    "Steve Heighway",
+    "Ray Kennedy"
+   ],
+   "answer": 0,
+   "fact": "Charlie George scored in the 111th minute as Arsenal beat Liverpool 2-1 at Wembley; Eddie Kelly had scored Arsenal's first goal."
+  },
+  {
+   "theme": "Cup final goals",
+   "level": 1,
+   "q": "Who scored Arsenal's last-minute winner in the 1979 FA Cup final against Manchester United?",
+   "options": [
+    "Frank Stapleton",
+    "Brian Talbot",
+    "Alan Sunderland",
+    "Liam Brady"
+   ],
+   "answer": 2,
+   "fact": "Alan Sunderland scored in the 89th minute to give Arsenal a 3-2 win over Manchester United at Wembley."
+  },
+  {
+   "theme": "Cup final goals",
+   "level": 3,
+   "q": "Who scored Arsenal's winner in extra time in the 1993 FA Cup final replay against Sheffield Wednesday?",
+   "options": [
+    "Ian Wright",
+    "Paul Merson",
+    "Steve Morrow",
+    "Andy Linighan"
+   ],
+   "answer": 3,
+   "fact": "Defender Andy Linighan scored in the 119th minute to give Arsenal a 2-1 win in the replay after a 1-1 draw at Wembley."
+  },
+  {
+   "theme": "Cup final goals",
+   "level": 2,
+   "q": "Who scored Arsenal's second goal in the 2002 FA Cup final win over Chelsea?",
+   "options": [
+    "Ray Parlour",
+    "Freddie Ljungberg",
+    "Robert Pires",
+    "Thierry Henry"
+   ],
+   "answer": 1,
+   "fact": "Ray Parlour opened the scoring and Freddie Ljungberg sealed a 2-0 win at the Millennium Stadium in Cardiff."
+  },
+  {
+   "theme": "Cup final goals",
+   "level": 2,
+   "q": "Who scored Arsenal's winning goal in extra time in the 2014 FA Cup final against Hull?",
+   "options": [
+    "Santi Cazorla",
+    "Laurent Koscielny",
+    "Aaron Ramsey",
+    "Theo Walcott"
+   ],
+   "answer": 2,
+   "fact": "Aaron Ramsey scored in the 109th minute as Arsenal came from 2-0 down to beat Hull 3-2 at Wembley on 17 May 2014."
+  },
+  {
+   "theme": "Cup final goals",
+   "level": 1,
+   "q": "Who scored both goals in Arsenal's 2-1 win over Chelsea in the 2020 FA Cup final?",
+   "options": [
+    "Alexis Sánchez",
+    "Olivier Giroud",
+    "Bukayo Saka",
+    "Pierre-Emerick Aubameyang"
+   ],
+   "answer": 3,
+   "fact": "Pierre-Emerick Aubameyang scored a first-half penalty and a second-half chip as Arsenal won 2-1 at Wembley on 1 August 2020."
+  },
+  {
+   "theme": "Cup final goals",
+   "level": 2,
+   "q": "Who scored Arsenal's goal in the 2026 Champions League final against Paris Saint-Germain?",
+   "options": [
+    "Kai Havertz",
+    "Bukayo Saka",
+    "Martin Ødegaard",
+    "Viktor Gyökeres"
+   ],
+   "answer": 0,
+   "fact": "Kai Havertz scored after six minutes in Budapest on 30 May 2026, but PSG equalised and won 4-3 on penalties."
+  },
+  {
+   "theme": "Modern era",
+   "level": 1,
+   "q": "Who scored Arsenal's second goal at Anfield on 26 May 1989 to win the league title?",
+   "options": [
+    "Alan Smith",
+    "Michael Thomas",
+    "Paul Merson",
+    "Niall Quinn"
+   ],
+   "answer": 1,
+   "fact": "Michael Thomas scored in stoppage time as Arsenal won 2-0 at Liverpool on 26 May 1989; Alan Smith had scored the first."
+  },
+  {
+   "theme": "Modern era",
+   "level": 3,
+   "q": "Who scored a hat-trick for Arsenal against Manchester United at Highbury on 6 May 1991?",
+   "options": [
+    "Ian Wright",
+    "Paul Merson",
+    "Kevin Campbell",
+    "Alan Smith"
+   ],
+   "answer": 3,
+   "fact": "Alan Smith scored all three goals in a 3-1 win; Liverpool's defeat at Nottingham Forest the same night confirmed Arsenal as champions."
+  },
+  {
+   "theme": "Modern era",
+   "level": 1,
+   "q": "Who scored Arsenal's final goal in the 4-0 win over Everton on 3 May 1998 that clinched the title?",
+   "options": [
+    "Tony Adams",
+    "Marc Overmars",
+    "Nigel Winterburn",
+    "Steve Bould"
+   ],
+   "answer": 0,
+   "fact": "Tony Adams scored in the 89th minute at Highbury; Marc Overmars scored twice and Slaven Bilić scored an own goal."
+  },
+  {
+   "theme": "Modern era",
+   "level": 2,
+   "q": "Who scored the only goal at Old Trafford in May 2002 to win the league title for Arsenal?",
+   "options": [
+    "Thierry Henry",
+    "Robert Pires",
+    "Sylvain Wiltord",
+    "Freddie Ljungberg"
+   ],
+   "answer": 2,
+   "fact": "Sylvain Wiltord scored in the 57th minute as Arsenal won 1-0 at Old Trafford on 8 May 2002 to seal the Double."
+  },
+  {
+   "theme": "Modern era",
+   "level": 3,
+   "q": "Which three players shared Arsenal's top scorer award in 2022-23 with 15 goals each?",
+   "options": [
+    "Saka, Ødegaard and Martinelli",
+    "Saka, Jesus and Martinelli",
+    "Ødegaard, Havertz and Saka",
+    "Martinelli, Trossard and Saka"
+   ],
+   "answer": 0,
+   "fact": "Bukayo Saka, Martin Ødegaard and Gabriel Martinelli all scored 15 goals in all competitions in 2022-23."
+  },
+  {
+   "theme": "Modern era",
+   "level": 3,
+   "q": "Who scored a 17-minute hat-trick as Arsenal came from 2-0 down to beat Chelsea 3-2 in October 1999?",
+   "options": [
+    "Thierry Henry",
+    "Nwankwo Kanu",
+    "Dennis Bergkamp",
+    "Sylvain Wiltord"
+   ],
+   "answer": 1,
+   "fact": "Nwankwo Kanu scored in the 75th, 83rd and 90th minutes at Stamford Bridge on 23 October 1999."
+  },
+  {
+   "theme": "Henry",
+   "level": 1,
+   "q": "How many Premier League goals did Thierry Henry score for Arsenal?",
+   "options": [
+    "150",
+    "190",
+    "228",
+    "175"
+   ],
+   "answer": 3,
+   "fact": "Henry scored 175 Premier League goals for Arsenal between 1999 and 2007, a club record."
+  },
+  {
+   "theme": "Henry",
+   "level": 2,
+   "q": "How many Premier League Golden Boots did Thierry Henry win with Arsenal?",
+   "options": [
+    "Two",
+    "Three",
+    "Five",
+    "Four"
+   ],
+   "answer": 3,
+   "fact": "Henry won the Premier League Golden Boot in 2001-02, 2003-04, 2004-05 and 2005-06."
+  },
+  {
+   "theme": "Henry",
+   "level": 2,
+   "q": "How many league goals did Thierry Henry score in the 2003-04 Invincibles season?",
+   "options": [
+    "30",
+    "24",
+    "36",
+    "20"
+   ],
+   "answer": 0,
+   "fact": "Henry scored 30 goals in the Premier League in 2003-04 and 39 in all competitions."
+  },
+  {
+   "theme": "Henry",
+   "level": 3,
+   "q": "Against which team did Thierry Henry become Arsenal's all-time record scorer in October 2005?",
+   "options": [
+    "Juventus",
+    "Real Madrid",
+    "Sparta Prague",
+    "Porto"
+   ],
+   "answer": 2,
+   "fact": "Henry scored twice for Arsenal in a 2-0 Champions League win at Sparta Prague on 18 October 2005, reaching 186 goals and passing Ian Wright's record of 185."
+  },
+  {
+   "theme": "Henry",
+   "level": 3,
+   "q": "How many Champions League goals did Thierry Henry score for Arsenal?",
+   "options": [
+    "35",
+    "28",
+    "42",
+    "49"
+   ],
+   "answer": 0,
+   "fact": "Henry scored 35 Champions League goals for Arsenal, a club record; his 42 European goals are also a club record."
+  }
+ ]
+}

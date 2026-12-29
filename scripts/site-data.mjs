@@ -6,7 +6,7 @@ export const site = {
   shortName: "Three Lions Quiz",
   tagline: "The England football quiz",
   description:
-    "One hundred and thirty-six fan-made football quizzes: England, twenty Premier League clubs, twenty-four Championship clubs, twenty-four League One clubs, twenty-four League Two clubs, eleven amateur clubs, twenty-three European giants from seven countries, Boca Juniors, River Plate, Flamengo, Palmeiras, Corinthians and São Paulo in South America, E.C. Maresia in the Amateur tab for Brazil and two Football culture quizzes. 7133 questions, four formats and four ways to play.",
+    "One hundred and thirty-seven fan-made football quizzes: England, twenty Premier League clubs, twenty-four Championship clubs, twenty-four League One clubs, twenty-four League Two clubs, eleven amateur clubs, twenty-three European giants from seven countries, Boca Juniors, River Plate, Flamengo, Palmeiras, Corinthians and São Paulo in South America, E.C. Maresia in the Amateur tab for Brazil and three Football culture quizzes. 7163 questions, four formats and four ways to play.",
   url: "https://betmyprono.github.io",
   // The Cloudflare Worker on Freebuff serves rooms, visits and analytics.
   apiBase: "https://football-quizz-threelions.freebuff.site",
@@ -65,7 +65,7 @@ export const categories = [
     id: "culture-foot",
     label: "Football culture",
     aria: "Football culture quiz",
-    blurb: "The stories, traditions and legends around the game. Start with Boxing Day, then meet the Manchester City goalscorers.",
+    blurb: "The stories, traditions and legends around the game. Start with Boxing Day, then meet the Manchester City and Arsenal goalscorers.",
   },
 ];
 
@@ -4753,6 +4753,40 @@ export const quizzes = [
     },
     footerName: "Manchester City scorers",
     song: "Blue Moon",
+  },
+  {
+    slug: "arsenal-scorers",
+    category: "culture-foot",
+    navLabel: "Arsenal scorers",
+    badge: "Arsenal scorers",
+    cardTitle: "The ultimate Arsenal scorers quiz",
+    heroTop: "The ultimate quiz",
+    heroAccent: "for Arsenal goalscorers",
+    since: "1886",
+    kicker: "Since 1886 · 30 questions",
+    shortLead:
+      "From Ted Drake to Thierry Henry: 30 questions on the men who scored Arsenal's goals, from the 1930 FA Cup final to the 2026 Champions League final.",
+    lead:
+      "From Woolwich in 1886 to the Emirates Stadium: <strong>30 questions</strong> on the goalscorers who made Arsenal. Play solo, in a duel, with 3 or 4 mates in Multi, or open an online room and play from your own phones.",
+    cta: "the Arsenal scorers quiz",
+    scribble: "Goooal!",
+    posterTag: "100% red and white goals",
+    posterStamp: "EST. 1886 · ARSENAL GOALSCORERS",
+    heroStats: [
+      { value: "228", label: "Henry's Arsenal goals" },
+      { value: "44", label: "Drake's record season" },
+    ],
+    imageAlt:
+      "Retro framed cartoon poster of Arsenal goalscorers: a red Arsenal shirt with white sleeves and the number 14 on a wooden hanger in front of a goal net full of footballs, a golden trophy cup, an old brown leather laced football, a red and white scarf and a brass cannon on a wooden table, with cheering fans in red and white scarves, floodlights, a big stadium, Big Ben, the London Eye, Tower Bridge and a red double-decker bus behind, over the banner GUNNERS GOAL MACHINE!",
+    colors: {
+      primary: "#c8102e",
+      deep: "#2a0709",
+      accent: "#f5c542",
+      hi: "#ff9aa0",
+      on: "#ffffff",
+    },
+    footerName: "Arsenal scorers",
+    song: "The Angel (North London Forever)",
   },
 ];
 

@@ -1,0 +1,395 @@
+{
+ "id": "arsenal-scorers",
+ "questions": [
+  {
+   "theme": "Los máximos goleadores",
+   "level": 1,
+   "q": "¿Quién es el máximo goleador histórico del Arsenal?",
+   "options": [
+    "Ian Wright",
+    "Cliff Bastin",
+    "Thierry Henry",
+    "John Radford"
+   ],
+   "answer": 2,
+   "fact": "Thierry Henry marcó 228 goles en 377 partidos con el Arsenal entre 1999 y 2007, además de una breve cesión en 2012."
+  },
+  {
+   "theme": "Los máximos goleadores",
+   "level": 2,
+   "q": "¿Cuántos goles marcó Thierry Henry con el Arsenal?",
+   "options": [
+    "200",
+    "228",
+    "185",
+    "215"
+   ],
+   "answer": 1,
+   "fact": "Henry marcó 228 goles en 377 partidos, 175 de ellos en la Premier League."
+  },
+  {
+   "theme": "Los máximos goleadores",
+   "level": 1,
+   "q": "¿Quién era el máximo goleador histórico del Arsenal antes de Thierry Henry?",
+   "options": [
+    "Cliff Bastin",
+    "Ian Wright",
+    "Alan Smith",
+    "Robin van Persie"
+   ],
+   "answer": 1,
+   "fact": "Ian Wright marcó 185 goles en 288 partidos entre 1991 y 1998. Henry lo superó en 2005."
+  },
+  {
+   "theme": "Los máximos goleadores",
+   "level": 2,
+   "q": "¿Qué extremo izquierdo marcó 178 goles con el Arsenal entre 1929 y 1947?",
+   "options": [
+    "Joe Hulme",
+    "David Jack",
+    "Ted Drake",
+    "Cliff Bastin"
+   ],
+   "answer": 3,
+   "fact": "Cliff Bastin marcó 178 goles en 396 partidos y ganó cinco ligas y dos FA Cups con el Arsenal."
+  },
+  {
+   "theme": "Los máximos goleadores",
+   "level": 3,
+   "q": "¿Qué dos jugadores comparten la quinta posición de la tabla histórica de goleadores del Arsenal con 139 goles cada uno?",
+   "options": [
+    "Ted Drake y Doug Lishman",
+    "Jimmy Brain y Joe Hulme",
+    "Ted Drake y Jimmy Brain",
+    "John Radford y David Jack"
+   ],
+   "answer": 2,
+   "fact": "Ted Drake y Jimmy Brain marcaron 139 goles cada uno con el Arsenal; Doug Lishman es el siguiente con 137."
+  },
+  {
+   "theme": "Los máximos goleadores",
+   "level": 3,
+   "q": "¿Qué delantero del Arsenal marcó 132 goles y ganó la Bota de Oro de la Premier League en 2011-12?",
+   "options": [
+    "Robin van Persie",
+    "Dennis Bergkamp",
+    "Olivier Giroud",
+    "Theo Walcott"
+   ],
+   "answer": 0,
+   "fact": "Robin van Persie marcó 132 goles en 278 partidos entre 2004 y 2012, incluidos 30 goles de liga en 2011-12."
+  },
+  {
+   "theme": "Primeros héroes",
+   "level": 1,
+   "q": "¿Quién marcó el primer gol del Arsenal en la victoria por 2-0 ante el Huddersfield en la final de la FA Cup de 1930?",
+   "options": [
+    "Alex James",
+    "Jack Lambert",
+    "Cliff Bastin",
+    "David Jack"
+   ],
+   "answer": 0,
+   "fact": "Alex James abrió el marcador en el minuto 16 y Jack Lambert añadió el segundo en el 88: el Arsenal ganó su primer gran trofeo."
+  },
+  {
+   "theme": "Primeros héroes",
+   "level": 2,
+   "q": "¿Qué jugador del Arsenal marcó 44 goles en la temporada 1934-35, récord del club?",
+   "options": [
+    "Jimmy Brain",
+    "Jack Lambert",
+    "Ted Drake",
+    "Cliff Bastin"
+   ],
+   "answer": 2,
+   "fact": "Ted Drake marcó 44 goles en 1934-35, 42 de ellos en la liga, un récord de una temporada que aún se mantiene."
+  },
+  {
+   "theme": "Primeros héroes",
+   "level": 3,
+   "q": "¿Qué delantero del Arsenal marcó siete goles en la victoria por 7-1 en Aston Villa en diciembre de 1935?",
+   "options": [
+    "Jack Lambert",
+    "Ted Drake",
+    "Reg Lewis",
+    "Doug Lishman"
+   ],
+   "answer": 1,
+   "fact": "Ted Drake marcó los siete goles en Villa Park el 14 de diciembre de 1935, aún un récord de la máxima categoría para un partido."
+  },
+  {
+   "theme": "Primeros héroes",
+   "level": 2,
+   "q": "¿Qué extremo del Arsenal era el finalista más joven de la FA Cup al jugar la final de 1930?",
+   "options": [
+    "Joe Hulme",
+    "Cliff Bastin",
+    "Alex James",
+    "Alf Kirchen"
+   ],
+   "answer": 1,
+   "fact": "Cliff Bastin tenía 18 años en la final de la FA Cup de 1930, un récord del finalista más joven que duró 34 años."
+  },
+  {
+   "theme": "Primeros héroes",
+   "level": 1,
+   "q": "¿Quién marcó los dos goles de la victoria por 2-0 del Arsenal ante el Liverpool en la final de la FA Cup de 1950?",
+   "options": [
+    "Ted Drake",
+    "Reg Lewis",
+    "Doug Lishman",
+    "Joe Mercer"
+   ],
+   "answer": 1,
+   "fact": "Reg Lewis marcó los dos goles en el 2-0 del Arsenal al Liverpool en Wembley en 1950."
+  },
+  {
+   "theme": "Primeros héroes",
+   "level": 1,
+   "q": "¿Quién marcó el único gol de la final de la FA Cup de 1936 en Wembley?",
+   "options": [
+    "Cliff Bastin",
+    "Alex James",
+    "David Jack",
+    "Ted Drake"
+   ],
+   "answer": 3,
+   "fact": "Ted Drake marcó en el minuto 74 en la victoria por 1-0 del Arsenal ante el Sheffield United en Wembley en 1936."
+  },
+  {
+   "theme": "Goles en finales",
+   "level": 2,
+   "q": "¿Quién marcó el gol de la victoria del Arsenal en la prórroga de la final de la FA Cup de 1971?",
+   "options": [
+    "Charlie George",
+    "Eddie Kelly",
+    "Steve Heighway",
+    "Ray Kennedy"
+   ],
+   "answer": 0,
+   "fact": "Charlie George marcó en el minuto 111 en la victoria por 2-1 ante el Liverpool en Wembley; Eddie Kelly había marcado el primer gol del Arsenal."
+  },
+  {
+   "theme": "Goles en finales",
+   "level": 1,
+   "q": "¿Quién marcó el gol de la victoria del Arsenal en el último minuto de la final de la FA Cup de 1979 ante el Manchester United?",
+   "options": [
+    "Frank Stapleton",
+    "Brian Talbot",
+    "Alan Sunderland",
+    "Liam Brady"
+   ],
+   "answer": 2,
+   "fact": "Alan Sunderland marcó en el minuto 89 para dar al Arsenal un 3-2 ante el Manchester United en Wembley."
+  },
+  {
+   "theme": "Goles en finales",
+   "level": 3,
+   "q": "¿Quién marcó el gol de la victoria del Arsenal en la prórroga del desempate de la final de la FA Cup de 1993 ante el Sheffield Wednesday?",
+   "options": [
+    "Ian Wright",
+    "Paul Merson",
+    "Steve Morrow",
+    "Andy Linighan"
+   ],
+   "answer": 3,
+   "fact": "El defensa Andy Linighan marcó en el minuto 119 para dar al Arsenal un 2-1 en el desempate, tras el 1-1 en Wembley."
+  },
+  {
+   "theme": "Goles en finales",
+   "level": 2,
+   "q": "¿Quién marcó el segundo gol del Arsenal en la victoria ante el Chelsea en la final de la FA Cup de 2002?",
+   "options": [
+    "Ray Parlour",
+    "Freddie Ljungberg",
+    "Robert Pires",
+    "Thierry Henry"
+   ],
+   "answer": 1,
+   "fact": "Ray Parlour abrió el marcador y Freddie Ljungberg sentenció el 2-0 en el Millennium Stadium de Cardiff."
+  },
+  {
+   "theme": "Goles en finales",
+   "level": 2,
+   "q": "¿Quién marcó el gol de la victoria del Arsenal en la prórroga de la final de la FA Cup de 2014 ante el Hull?",
+   "options": [
+    "Santi Cazorla",
+    "Laurent Koscielny",
+    "Aaron Ramsey",
+    "Theo Walcott"
+   ],
+   "answer": 2,
+   "fact": "Aaron Ramsey marcó en el minuto 109 cuando el Arsenal, que perdía 2-0, remontó para vencer 3-2 al Hull en Wembley el 17 de mayo de 2014."
+  },
+  {
+   "theme": "Goles en finales",
+   "level": 1,
+   "q": "¿Quién marcó los dos goles de la victoria por 2-1 del Arsenal ante el Chelsea en la final de la FA Cup de 2020?",
+   "options": [
+    "Alexis Sánchez",
+    "Olivier Giroud",
+    "Bukayo Saka",
+    "Pierre-Emerick Aubameyang"
+   ],
+   "answer": 3,
+   "fact": "Pierre-Emerick Aubameyang marcó un penalti en la primera parte y luego una vaselina para dar al Arsenal un 2-1 en Wembley el 1 de agosto de 2020."
+  },
+  {
+   "theme": "Goles en finales",
+   "level": 2,
+   "q": "¿Quién marcó el gol del Arsenal en la final de la Champions League de 2026 ante el Paris Saint-Germain?",
+   "options": [
+    "Kai Havertz",
+    "Bukayo Saka",
+    "Martin Ødegaard",
+    "Viktor Gyökeres"
+   ],
+   "answer": 0,
+   "fact": "Kai Havertz marcó a los seis minutos en Budapest el 30 de mayo de 2026, pero el PSG empató y ganó 4-3 en los penales."
+  },
+  {
+   "theme": "La era moderna",
+   "level": 1,
+   "q": "¿Quién marcó el segundo gol del Arsenal en Anfield el 26 de mayo de 1989 para ganar el título?",
+   "options": [
+    "Alan Smith",
+    "Michael Thomas",
+    "Paul Merson",
+    "Niall Quinn"
+   ],
+   "answer": 1,
+   "fact": "Michael Thomas marcó en el tiempo añadido en la victoria por 2-0 del Arsenal en Liverpool el 26 de mayo de 1989; Alan Smith había marcado el primero."
+  },
+  {
+   "theme": "La era moderna",
+   "level": 3,
+   "q": "¿Quién marcó un triplete con el Arsenal ante el Manchester United en Highbury el 6 de mayo de 1991?",
+   "options": [
+    "Ian Wright",
+    "Paul Merson",
+    "Kevin Campbell",
+    "Alan Smith"
+   ],
+   "answer": 3,
+   "fact": "Alan Smith marcó los tres goles en un 3-1; la derrota del Liverpool en Nottingham Forest esa misma noche confirmó al Arsenal como campeón."
+  },
+  {
+   "theme": "La era moderna",
+   "level": 1,
+   "q": "¿Quién marcó el último gol del Arsenal en la victoria por 4-0 ante el Everton el 3 de mayo de 1998 que decidió el título?",
+   "options": [
+    "Tony Adams",
+    "Marc Overmars",
+    "Nigel Winterburn",
+    "Steve Bould"
+   ],
+   "answer": 0,
+   "fact": "Tony Adams marcó en el minuto 89 en Highbury; Marc Overmars marcó dos veces y Slaven Bilić hizo un gol en propia puerta."
+  },
+  {
+   "theme": "La era moderna",
+   "level": 2,
+   "q": "¿Quién marcó el único gol en Old Trafford en mayo de 2002 para dar el título de liga al Arsenal?",
+   "options": [
+    "Thierry Henry",
+    "Robert Pires",
+    "Sylvain Wiltord",
+    "Freddie Ljungberg"
+   ],
+   "answer": 2,
+   "fact": "Sylvain Wiltord marcó en el minuto 57 en la victoria por 1-0 del Arsenal en Old Trafford el 8 de mayo de 2002, que selló el Doblete."
+  },
+  {
+   "theme": "La era moderna",
+   "level": 3,
+   "q": "¿Qué tres jugadores compartieron el título de máximo goleador del Arsenal en 2022-23 con 15 goles cada uno?",
+   "options": [
+    "Saka, Ødegaard y Martinelli",
+    "Saka, Jesus y Martinelli",
+    "Ødegaard, Havertz y Saka",
+    "Martinelli, Trossard y Saka"
+   ],
+   "answer": 0,
+   "fact": "Bukayo Saka, Martin Ødegaard y Gabriel Martinelli marcaron 15 goles cada uno en todas las competiciones en 2022-23."
+  },
+  {
+   "theme": "La era moderna",
+   "level": 3,
+   "q": "¿Quién marcó un triplete en 17 minutos en la remontada del Arsenal, que perdía 2-0, para ganar 3-2 al Chelsea en octubre de 1999?",
+   "options": [
+    "Thierry Henry",
+    "Nwankwo Kanu",
+    "Dennis Bergkamp",
+    "Sylvain Wiltord"
+   ],
+   "answer": 1,
+   "fact": "Nwankwo Kanu marcó en los minutos 75, 83 y 90 en Stamford Bridge el 23 de octubre de 1999."
+  },
+  {
+   "theme": "Thierry Henry",
+   "level": 1,
+   "q": "¿Cuántos goles en la Premier League marcó Thierry Henry con el Arsenal?",
+   "options": [
+    "150",
+    "190",
+    "228",
+    "175"
+   ],
+   "answer": 3,
+   "fact": "Henry marcó 175 goles en la Premier League con el Arsenal entre 1999 y 2007, récord del club."
+  },
+  {
+   "theme": "Thierry Henry",
+   "level": 2,
+   "q": "¿Cuántas Botas de Oro de la Premier League ganó Thierry Henry con el Arsenal?",
+   "options": [
+    "Dos",
+    "Tres",
+    "Cinco",
+    "Cuatro"
+   ],
+   "answer": 3,
+   "fact": "Henry ganó la Bota de Oro de la Premier League en 2001-02, 2003-04, 2004-05 y 2005-06."
+  },
+  {
+   "theme": "Thierry Henry",
+   "level": 2,
+   "q": "¿Cuántos goles de liga marcó Thierry Henry en la temporada de los Invincibles 2003-04?",
+   "options": [
+    "30",
+    "24",
+    "36",
+    "20"
+   ],
+   "answer": 0,
+   "fact": "Henry marcó 30 goles en la Premier League en 2003-04 y 39 en todas las competiciones."
+  },
+  {
+   "theme": "Thierry Henry",
+   "level": 3,
+   "q": "¿Contra qué equipo se convirtió Thierry Henry en el máximo goleador histórico del Arsenal en octubre de 2005?",
+   "options": [
+    "Juventus",
+    "Real Madrid",
+    "Sparta de Praga",
+    "Porto"
+   ],
+   "answer": 2,
+   "fact": "Henry marcó dos goles en la victoria por 2-0 del Arsenal en la Champions League en el Sparta de Praga el 18 de octubre de 2005, llegando a 186 goles y superando el récord de 185 de Ian Wright."
+  },
+  {
+   "theme": "Thierry Henry",
+   "level": 3,
+   "q": "¿Cuántos goles en la Champions League marcó Thierry Henry con el Arsenal?",
+   "options": [
+    "35",
+    "28",
+    "42",
+    "49"
+   ],
+   "answer": 0,
+   "fact": "Henry marcó 35 goles en la Champions League con el Arsenal, récord del club; sus 42 goles europeos también son un récord del club."
+  }
+ ]
+}
