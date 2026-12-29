@@ -1,0 +1,694 @@
+{
+  "id": "villarreal",
+  "questions": [
+    {
+      "theme": "Club Identity",
+      "level": 1,
+      "q": "In which year was Villarreal CF founded?",
+      "options": [
+        "1923",
+        "1903",
+        "1918",
+        "1929"
+      ],
+      "answer": 0,
+      "fact": "Villarreal Club de Fútbol was founded on 10 March 1923 in Vila-real, in the province of Castellón."
+    },
+    {
+      "theme": "Club Identity",
+      "level": 1,
+      "q": "In which town is Villarreal CF based?",
+      "options": [
+        "Castellón de la Plana",
+        "Valencia",
+        "Elche",
+        "Vila-real (Villarreal)"
+      ],
+      "answer": 3,
+      "fact": "The club is based in Vila-real, in the province of Castellón; Vila-real is the official Valencian name and Villarreal the Spanish one."
+    },
+    {
+      "theme": "Club Identity",
+      "level": 1,
+      "q": "What colour is Villarreal's famous home kit?",
+      "options": [
+        "Blue and white",
+        "Green and white",
+        "Yellow",
+        "Red"
+      ],
+      "answer": 2,
+      "fact": "Villarreal have worn yellow since 1947, when white shirts and black shorts could not be found in Valencia; the yellow shirts became their signature."
+    },
+    {
+      "theme": "Club Identity",
+      "level": 1,
+      "q": "What is Villarreal's main nickname?",
+      "options": [
+        "Los Che",
+        "El Submarino Amarillo (Yellow Submarine)",
+        "Los Leones",
+        "Los Colchoneros"
+      ],
+      "answer": 1,
+      "fact": "The club is nicknamed El Submarino Amarillo (Yellow Submarine) after its yellow kit; fans also call the team Groguets, 'little yellows'."
+    },
+    {
+      "theme": "Club Identity",
+      "level": 1,
+      "q": "What is the name of Villarreal's mascot?",
+      "options": [
+        "Groguet",
+        "Pichichi",
+        "Chiquito",
+        "El Madrigal"
+      ],
+      "answer": 0,
+      "fact": "Groguet is a friendly yellow submarine mascot who made his debut on 26 October 2001; his name means 'little yellow'."
+    },
+    {
+      "theme": "Estadio de la Cerámica",
+      "level": 1,
+      "q": "What is the name of Villarreal's home stadium?",
+      "options": [
+        "Mestalla",
+        "Estadio de La Cartuja",
+        "Estadio Nueva Condomina",
+        "Estadio de la Cerámica"
+      ],
+      "answer": 3,
+      "fact": "Villarreal play at the Estadio de la Cerámica, renamed in 2017 in honour of the ceramics industry of Vila-real."
+    },
+    {
+      "theme": "Estadio de la Cerámica",
+      "level": 1,
+      "q": "What was the stadium called from 1925 to 2017?",
+      "options": [
+        "Estadio de la Cerámica",
+        "Estadio Vicente Calderón",
+        "El Madrigal",
+        "Campo del Villarreal"
+      ],
+      "answer": 2,
+      "fact": "The ground opened as Campo del Villarreal in 1923, became El Madrigal in 1925 and took its current name in January 2017."
+    },
+    {
+      "theme": "Trophies & Titles",
+      "level": 1,
+      "q": "Which European trophy did Villarreal win in 2021?",
+      "options": [
+        "UEFA Cup Winners' Cup",
+        "UEFA Europa League",
+        "UEFA Champions League",
+        "UEFA Super Cup"
+      ],
+      "answer": 1,
+      "fact": "Villarreal won the 2020-21 UEFA Europa League by beating Manchester United on penalties in the final in Gdańsk."
+    },
+    {
+      "theme": "Trophies & Titles",
+      "level": 1,
+      "q": "Which club did Villarreal beat in the 2021 Europa League final?",
+      "options": [
+        "Manchester United",
+        "Arsenal",
+        "Chelsea",
+        "Liverpool"
+      ],
+      "answer": 0,
+      "fact": "Villarreal drew 1-1 after extra time with Manchester United and won the shoot-out 11-10 in Gdańsk on 26 May 2021."
+    },
+    {
+      "theme": "European Nights",
+      "level": 1,
+      "q": "In which city was the 2021 Europa League final played?",
+      "options": [
+        "Warsaw",
+        "Seville",
+        "Budapest",
+        "Gdańsk"
+      ],
+      "answer": 3,
+      "fact": "The final was played at the Stadion Miejski in Gdańsk, Poland, on 26 May 2021, in front of 9,412 spectators due to COVID-19 restrictions."
+    },
+    {
+      "theme": "European Nights",
+      "level": 1,
+      "q": "Who scored Villarreal's goal in the 2021 Europa League final?",
+      "options": [
+        "Raúl Albiol",
+        "Paco Alcácer",
+        "Gerard Moreno",
+        "Dani Parejo"
+      ],
+      "answer": 2,
+      "fact": "Gerard Moreno put Villarreal ahead in the 29th minute after a Dani Parejo free-kick; Edinson Cavani equalised for Manchester United in the 55th."
+    },
+    {
+      "theme": "Vila-real & the City",
+      "level": 1,
+      "q": "Which Valencian province is Vila-real in?",
+      "options": [
+        "Tarragona",
+        "Castellón",
+        "Valencia",
+        "Alicante"
+      ],
+      "answer": 1,
+      "fact": "Vila-real lies in the province of Castellón, in the Valencian Community, about 7 km south of the provincial capital, Castellón de la Plana."
+    },
+    {
+      "theme": "Vila-real & the City",
+      "level": 1,
+      "q": "What does the name 'Vila-real' mean?",
+      "options": [
+        "Royal Town",
+        "Old Town",
+        "New Town",
+        "Yellow Town"
+      ],
+      "answer": 0,
+      "fact": "Vila-real means 'royal town': it was founded with royal status by King James I of Aragon on 20 February 1274."
+    },
+    {
+      "theme": "Club Culture",
+      "level": 1,
+      "q": "Which club from the provincial capital is Villarreal's historic rival?",
+      "options": [
+        "Valencia CF",
+        "Levante UD",
+        "Elche CF",
+        "CD Castellón"
+      ],
+      "answer": 3,
+      "fact": "Villarreal's historic rivalry is with CD Castellón from neighbouring Castellón de la Plana; their first match was against Castellón in 1923."
+    },
+    {
+      "theme": "Club Culture",
+      "level": 1,
+      "q": "Which Beatles song shares its name with Villarreal's nickname?",
+      "options": [
+        "Hey Jude",
+        "All You Need Is Love",
+        "Yellow Submarine",
+        "Octopus's Garden"
+      ],
+      "answer": 2,
+      "fact": "The nickname Yellow Submarine comes from the club's yellow kit and the Beatles' 1966 song and 1968 animated film of the same name."
+    },
+    {
+      "theme": "Club Culture",
+      "level": 2,
+      "q": "What colours did Villarreal wear in their first kit in 1923?",
+      "options": [
+        "Blue and white stripes",
+        "White shirts and black shorts",
+        "Yellow shirts and blue shorts",
+        "Red and white stripes"
+      ],
+      "answer": 1,
+      "fact": "Club Deportivo Villarreal began with white shirts and black shorts, reflected in its first badge; the yellow kit arrived in 1947."
+    },
+    {
+      "theme": "Club Culture",
+      "level": 2,
+      "q": "How did Villarreal end up with yellow shirts in 1947?",
+      "options": [
+        "The president's son bought yellow shirts in Valencia because white shirts were out of stock",
+        "A local tile factory donated the shirts",
+        "Players voted for yellow after a bet",
+        "They bought them from an English club on tour"
+      ],
+      "answer": 0,
+      "fact": "The accepted story says the president's son found only yellow shirts in a Valencia shop; white shorts were later dyed blue, giving Villarreal their yellow-and-blue look."
+    },
+    {
+      "theme": "Managers",
+      "level": 2,
+      "q": "Which coach led Villarreal to the 2021 Europa League title?",
+      "options": [
+        "Marcelino García Toral",
+        "Quique Setién",
+        "Manuel Pellegrini",
+        "Unai Emery"
+      ],
+      "answer": 3,
+      "fact": "Unai Emery was appointed in July 2020 and won Villarreal's first major trophy in May 2021; he left for Aston Villa in October 2022."
+    },
+    {
+      "theme": "Estadio de la Cerámica",
+      "level": 2,
+      "q": "In which year did the Estadio de la Cerámica open?",
+      "options": [
+        "1930",
+        "1947",
+        "1923",
+        "1918"
+      ],
+      "answer": 2,
+      "fact": "The stadium opened on 17 June 1923 with a match between Castellón and Cervantes; it has been Villarreal's home ever since."
+    },
+    {
+      "theme": "Estadio de la Cerámica",
+      "level": 2,
+      "q": "What is the current capacity of the Estadio de la Cerámica?",
+      "options": [
+        "41,000",
+        "23,173",
+        "15,000",
+        "32,500"
+      ],
+      "answer": 1,
+      "fact": "The stadium holds 23,173 spectators, around half the population of Vila-real, and is the fifth-largest in the Valencian Community."
+    },
+    {
+      "theme": "Estadio de la Cerámica",
+      "level": 2,
+      "q": "Which golden nickname is the Estadio de la Cerámica also known by?",
+      "options": [
+        "Feudo Amarillo (Yellow Fief)",
+        "La Catedral",
+        "La Bombonera",
+        "El Fortín"
+      ],
+      "answer": 0,
+      "fact": "La Cerámica is also nicknamed the Feudo Amarillo, the 'yellow fief', or simply La Cerámica."
+    },
+    {
+      "theme": "Trophies & Titles",
+      "level": 2,
+      "q": "How many UEFA Intertoto Cups did Villarreal win?",
+      "options": [
+        "0",
+        "1",
+        "3",
+        "2"
+      ],
+      "answer": 3,
+      "fact": "Villarreal won the Intertoto Cup in 2003, beating Heerenveen 2-1 on aggregate, and in 2004, beating Atlético Madrid 3-1 on penalties after a 2-2 aggregate draw."
+    },
+    {
+      "theme": "Trophies & Titles",
+      "level": 2,
+      "q": "What is Villarreal's best-ever La Liga finish?",
+      "options": [
+        "3rd in 2025-26",
+        "4th in 2015-16",
+        "2nd in 2007-08",
+        "1st in 2007-08"
+      ],
+      "answer": 2,
+      "fact": "Villarreal finished second to Real Madrid in 2007-08 under Manuel Pellegrini, eight points behind the champions; they were third in 2025-26."
+    },
+    {
+      "theme": "Trophies & Titles",
+      "level": 2,
+      "q": "Where did Villarreal finish in La Liga in 2025-26?",
+      "options": [
+        "5th",
+        "3rd",
+        "1st",
+        "2nd"
+      ],
+      "answer": 1,
+      "fact": "Villarreal finished third in 2025-26 with 22 wins, 6 draws and 10 defeats, scoring 72 goals under Marcelino, and returned to the Champions League."
+    },
+    {
+      "theme": "European Nights",
+      "level": 2,
+      "q": "What was the shoot-out score in the 2021 Europa League final?",
+      "options": [
+        "11-10 to Villarreal",
+        "5-4 to Villarreal",
+        "8-7 to Villarreal",
+        "10-9 to Villarreal"
+      ],
+      "answer": 0,
+      "fact": "After a 1-1 draw, Villarreal scored all 11 of their penalties; Manchester United scored 10 and David de Gea's effort was saved by Gerónimo Rulli."
+    },
+    {
+      "theme": "European Nights",
+      "level": 2,
+      "q": "Which Villarreal goalkeeper scored a penalty and saved David de Gea's in the 2021 final?",
+      "options": [
+        "Sergio Asenjo",
+        "Diego López",
+        "Mariano Barbosa",
+        "Gerónimo Rulli"
+      ],
+      "answer": 3,
+      "fact": "The Argentine Gerónimo Rulli scored Villarreal's 11th penalty and then saved David de Gea's attempt to win the trophy."
+    },
+    {
+      "theme": "European Nights",
+      "level": 2,
+      "q": "Which English club did Villarreal beat in the 2020-21 Europa League semi-final?",
+      "options": [
+        "Tottenham Hotspur",
+        "Leicester City",
+        "Arsenal",
+        "Chelsea"
+      ],
+      "answer": 2,
+      "fact": "Villarreal beat Arsenal 2-1 at home and drew 0-0 at the Emirates to reach the final, where they beat Manchester United."
+    },
+    {
+      "theme": "European Nights",
+      "level": 2,
+      "q": "Which team beat Villarreal 6-5 on penalties in the 2021 UEFA Super Cup?",
+      "options": [
+        "Bayern Munich",
+        "Chelsea",
+        "Liverpool",
+        "Manchester City"
+      ],
+      "answer": 1,
+      "fact": "Chelsea and Villarreal drew 1-1 in Belfast on 11 August 2021; Kepa Arrizabalaga saved two penalties as Chelsea won the shoot-out 6-5."
+    },
+    {
+      "theme": "European Nights",
+      "level": 2,
+      "q": "Which English club knocked Villarreal out of the Champions League semi-finals in 2006?",
+      "options": [
+        "Arsenal",
+        "Liverpool",
+        "Chelsea",
+        "Manchester United"
+      ],
+      "answer": 0,
+      "fact": "Arsenal won the 2006 semi-final 1-0 on aggregate; Jens Lehmann saved Juan Román Riquelme's late penalty in the second leg at El Madrigal."
+    },
+    {
+      "theme": "European Nights",
+      "level": 2,
+      "q": "Which team beat Villarreal in the 2021-22 Champions League semi-finals?",
+      "options": [
+        "Manchester City",
+        "Real Madrid",
+        "Bayern Munich",
+        "Liverpool"
+      ],
+      "answer": 3,
+      "fact": "Liverpool won 2-0 at Anfield and 3-2 at La Cerámica to go through 5-2 on aggregate, despite Villarreal leading 2-0 at half-time in the second leg."
+    },
+    {
+      "theme": "Legends",
+      "level": 2,
+      "q": "Who is Villarreal's all-time top scorer?",
+      "options": [
+        "Diego Forlán",
+        "Santi Cazorla",
+        "Gerard Moreno",
+        "Ayoze Pérez"
+      ],
+      "answer": 2,
+      "fact": "Gerard Moreno has scored 130 official goals for Villarreal, 98 of them in La Liga, in 321 appearances; he became club captain."
+    },
+    {
+      "theme": "Legends",
+      "level": 2,
+      "q": "Which midfielder made a record 477 appearances for Villarreal between 2012 and 2024?",
+      "options": [
+        "Mario Gaspar",
+        "Manu Trigueros",
+        "Bruno Soriano",
+        "Marcos Senna"
+      ],
+      "answer": 1,
+      "fact": "Manu Trigueros played 477 competitive matches for Villarreal, 366 in La Liga, ahead of Bruno Soriano (425) and Mario Gaspar (424)."
+    },
+    {
+      "theme": "Legends",
+      "level": 2,
+      "q": "Which Uruguayan striker won the Pichichi with 25 La Liga goals for Villarreal in 2004-05?",
+      "options": [
+        "Diego Forlán",
+        "Diego Godín",
+        "Edinson Cavani",
+        "Cristhian Stuani"
+      ],
+      "answer": 0,
+      "fact": "Diego Forlán scored 25 La Liga goals in 2004-05, his first season at Villarreal, and won the Pichichi trophy; he later joined Atlético Madrid."
+    },
+    {
+      "theme": "Legends",
+      "level": 2,
+      "q": "Which Villarreal left-back helped Spain win the 2010 World Cup?",
+      "options": [
+        "Jordi Alba",
+        "Marcos Senna",
+        "Raúl Albiol",
+        "Joan Capdevila"
+      ],
+      "answer": 3,
+      "fact": "Joan Capdevila played for Villarreal from 2007 to 2011 and was Spain's left-back when they won the 2010 World Cup in South Africa."
+    },
+    {
+      "theme": "Managers",
+      "level": 2,
+      "q": "Which Chilean coach led Villarreal to second place in La Liga in 2007-08?",
+      "options": [
+        "Unai Emery",
+        "Ernesto Valverde",
+        "Manuel Pellegrini",
+        "Marcelino García Toral"
+      ],
+      "answer": 2,
+      "fact": "Manuel Pellegrini coached Villarreal from 2004 to 2009, reaching the Champions League semi-final in 2006 and finishing La Liga runners-up in 2007-08 before joining Real Madrid."
+    },
+    {
+      "theme": "Estadio de la Cerámica",
+      "level": 3,
+      "q": "Which engineering and architecture firm designed the stadium's 2022 centenary renovation?",
+      "options": [
+        "Herzog & de Meuron",
+        "IDOM",
+        "Foster + Partners",
+        "Populous"
+      ],
+      "answer": 1,
+      "fact": "The 2022 remodelling was designed by IDOM and built by Alviben, a local company from Vila-real; it fully enclosed the stadium and covered the façade in yellow ceramic tiles."
+    },
+    {
+      "theme": "Estadio de la Cerámica",
+      "level": 3,
+      "q": "About how much did the 2022 centenary renovation cost?",
+      "options": [
+        "€35 million",
+        "€5 million",
+        "€15 million",
+        "€100 million"
+      ],
+      "answer": 0,
+      "fact": "The 2022 remodelling cost about €35 million and was the largest renovation in the stadium's history, completed for the club's centenary."
+    },
+    {
+      "theme": "Trophies & Titles",
+      "level": 3,
+      "q": "Which division did Villarreal win in 1969-70?",
+      "options": [
+        "Segunda División",
+        "Segunda División B",
+        "La Liga",
+        "Tercera División"
+      ],
+      "answer": 3,
+      "fact": "Villarreal won the Tercera División in 1969-70, the only national league title in the club's honours; they also won the Intertoto Cup in 2003 and 2004 and the Europa League in 2021."
+    },
+    {
+      "theme": "European Nights",
+      "level": 3,
+      "q": "Which Chelsea goalkeeper saved Raúl Albiol's penalty to win the 2021 UEFA Super Cup?",
+      "options": [
+        "Thibaut Courtois",
+        "Petr Čech",
+        "Kepa Arrizabalaga",
+        "Édouard Mendy"
+      ],
+      "answer": 2,
+      "fact": "Kepa replaced Édouard Mendy just before the shoot-out and saved two penalties, including Raúl Albiol's decisive kick, as Chelsea won 6-5 in Belfast."
+    },
+    {
+      "theme": "European Nights",
+      "level": 3,
+      "q": "Who scored Villarreal's late equaliser in the 1-1 draw at Bayern Munich in the 2021-22 Champions League quarter-final?",
+      "options": [
+        "Dani Parejo",
+        "Samuel Chukwueze",
+        "Arnaut Danjuma",
+        "Boulaye Dia"
+      ],
+      "answer": 1,
+      "fact": "Villarreal won the home leg 1-0 through Arnaut Danjuma and drew 1-1 in Munich, where Samuel Chukwueze scored in the 88th minute to knock Bayern out 2-1 on aggregate."
+    },
+    {
+      "theme": "Legends",
+      "level": 3,
+      "q": "Which Argentine playmaker scored 45 goals for Villarreal between 2003 and 2007?",
+      "options": [
+        "Juan Román Riquelme",
+        "Carlos Tevez",
+        "Ariel Ibagaza",
+        "Pablo Aimar"
+      ],
+      "answer": 0,
+      "fact": "Juan Román Riquelme scored 45 goals for Villarreal between 2003 and 2007 and was at the heart of their 2006 Champions League run; Jens Lehmann saved his late penalty in the semi-final."
+    },
+    {
+      "theme": "Legends",
+      "level": 3,
+      "q": "Which Italian striker scored 82 goals for Villarreal between 2007 and 2013?",
+      "options": [
+        "Alessandro Del Piero",
+        "Luca Toni",
+        "Antonio Cassano",
+        "Giuseppe Rossi"
+      ],
+      "answer": 3,
+      "fact": "Giuseppe Rossi scored 82 goals for Villarreal between 2007 and 2013, the third-highest tally in the club's history behind Gerard Moreno and Adriano García."
+    },
+    {
+      "theme": "Legends",
+      "level": 3,
+      "q": "Which Spanish midfielder returned to Villarreal in 2018 after spells at Málaga and Arsenal?",
+      "options": [
+        "Juan Mata",
+        "Isco",
+        "Santi Cazorla",
+        "David Silva"
+      ],
+      "answer": 2,
+      "fact": "Santi Cazorla played 334 matches in three spells for Villarreal (2003-06, 2007-11 and 2018-20) and scored 57 goals; he returned in 2018 after five years at Arsenal."
+    },
+    {
+      "theme": "Managers",
+      "level": 3,
+      "q": "Which coach returned to Villarreal in November 2023 and led them to third place in 2025-26?",
+      "options": [
+        "Fran Escribá",
+        "Marcelino García Toral",
+        "Javi Calleja",
+        "Quique Setién"
+      ],
+      "answer": 1,
+      "fact": "Marcelino returned for a second spell on 13 November 2023 and took Villarreal to third in La Liga in 2025-26; he had first coached the club from 2013 to 2016 and won promotion in 2013."
+    },
+    {
+      "theme": "Managers",
+      "level": 3,
+      "q": "Who was appointed Villarreal head coach on 1 June 2026?",
+      "options": [
+        "Iñigo Pérez",
+        "Unai Emery",
+        "Marcelino García Toral",
+        "Javier Calleja"
+      ],
+      "answer": 0,
+      "fact": "Iñigo Pérez, a former Athletic Club midfielder who coached Rayo Vallecano from 2024 to 2026, replaced Marcelino as Villarreal head coach on 1 June 2026."
+    },
+    {
+      "theme": "History",
+      "level": 3,
+      "q": "In the club name CAF Villarreal, used from 1950, what did the F stand for?",
+      "options": [
+        "Fútbol",
+        "Federación",
+        "Fábrica",
+        "Foghetecaz"
+      ],
+      "answer": 3,
+      "fact": "CAF Villarreal's F stood for Foghetecaz, a club formed in 1942 and named after its founders Font, Gil, Herrero, Teuler, Catalá and Zaragoza; the name Villarreal CF returned in 1954."
+    },
+    {
+      "theme": "History",
+      "level": 3,
+      "q": "Which club did Villarreal beat in the 1997-98 promotion play-off to reach La Liga for the first time?",
+      "options": [
+        "Racing de Ferrol",
+        "Celta de Vigo",
+        "SD Compostela",
+        "Deportivo de La Coruña"
+      ],
+      "answer": 2,
+      "fact": "Villarreal drew 0-0 at home and 1-1 away against SD Compostela in the 1997-98 play-off and went up on away goals, reaching La Liga for the first time."
+    },
+    {
+      "theme": "History",
+      "level": 3,
+      "q": "Which coach died of a heart attack in June 2012 shortly after being appointed Villarreal manager?",
+      "options": [
+        "Juan Carlos Garrido",
+        "Manolo Preciado",
+        "José Antonio Irulegui",
+        "Marcelino García Toral"
+      ],
+      "answer": 1,
+      "fact": "Manolo Preciado was named Villarreal coach on 6 June 2012 and died of a heart attack that same day, aged 54; Villarreal were relegated from La Liga in May 2012."
+    },
+    {
+      "theme": "Records",
+      "level": 3,
+      "q": "Which club did Villarreal beat 6-3 at home in 2003-04, their highest-scoring La Liga match?",
+      "options": [
+        "Racing de Santander",
+        "Athletic Club",
+        "Real Sociedad",
+        "Real Madrid"
+      ],
+      "answer": 0,
+      "fact": "Villarreal's 6-3 home win over Racing de Santander in 2003-04 is the club's highest-scoring La Liga match; their record home win is 5-0, achieved six times."
+    },
+    {
+      "theme": "Records",
+      "level": 3,
+      "q": "Which club did Villarreal beat 5-0 on 24 August 2025 to equal their record home league win?",
+      "options": [
+        "Levante",
+        "Celta de Vigo",
+        "Tenerife",
+        "Girona"
+      ],
+      "answer": 3,
+      "fact": "Villarreal beat Girona 5-0 at La Cerámica on 24 August 2025, matching their record home league win; Tajon Buchanan scored a hat-trick."
+    },
+    {
+      "theme": "Vila-real & the City",
+      "level": 3,
+      "q": "Which Vila-real-born composer and guitarist wrote Gran Vals, whose melody became the Nokia ringtone?",
+      "options": [
+        "Joaquín Rodrigo",
+        "Manuel de Falla",
+        "Francisco Tárrega",
+        "Isaac Albéniz"
+      ],
+      "answer": 2,
+      "fact": "Francisco Tárrega was born in Vila-real in 1852; an excerpt of his Gran Vals for solo guitar was used in the famous Nokia tune."
+    },
+    {
+      "theme": "Vila-real & the City",
+      "level": 3,
+      "q": "Which 18th-century church in Vila-real is known for its belfry tower?",
+      "options": [
+        "Catedral de Santa Maria",
+        "Església de Sant Jaume (Saint James's Church)",
+        "Basílica de Sant Pasqual",
+        "Capella de la Mare de Déu de Gràcia"
+      ],
+      "answer": 1,
+      "fact": "The Església de Sant Jaume (Saint James's Church) is an 18th-century church in Vila-real whose belfry, the Campanar, is one of the town's landmarks."
+    },
+    {
+      "theme": "Club Culture",
+      "level": 3,
+      "q": "Villarreal's 2021 Europa League win made it the smallest town to win a European trophy, breaking the record of which Belgian club?",
+      "options": [
+        "KV Mechelen",
+        "Club Brugge",
+        "RSC Anderlecht",
+        "Standard Liège"
+      ],
+      "answer": 0,
+      "fact": "Villarreal, from a town of around 50,000 people, broke the record set by KV Mechelen of Belgium, whose 1988 Cup Winners' Cup win came from a town of about 78,000 inhabitants."
+    }
+  ]
+}

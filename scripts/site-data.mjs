@@ -6,7 +6,7 @@ export const site = {
   shortName: "Three Lions Quiz",
   tagline: "The England football quiz",
   description:
-    "One hundred and forty fan-made football quizzes: England, twenty Premier League clubs, twenty-four Championship clubs, twenty-four League One clubs, twenty-four League Two clubs, eleven amateur clubs, twenty-five European giants from seven countries, Boca Juniors, River Plate, Flamengo, Palmeiras, Corinthians, São Paulo and Santos in South America, E.C. Maresia in the Amateur tab for Brazil and three Football culture quizzes. 7322 questions, four formats and four ways to play.",
+    "One hundred and forty-one fan-made football quizzes: England, twenty Premier League clubs, twenty-four Championship clubs, twenty-four League One clubs, twenty-four League Two clubs, eleven amateur clubs, twenty-six European giants from seven countries, Boca Juniors, River Plate, Flamengo, Palmeiras, Corinthians, São Paulo and Santos in South America, E.C. Maresia in the Amateur tab for Brazil and three Football culture quizzes. 7375 questions, four formats and four ways to play.",
   url: "https://betmyprono.github.io",
   // The Cloudflare Worker on Freebuff serves rooms, visits and analytics.
   apiBase: "https://football-quizz-threelions.freebuff.site",
@@ -47,7 +47,7 @@ export const categories = [
     id: "europe",
     label: "Europe",
     aria: "European clubs",
-    blurb: "Twenty-five giants from seven countries. Pick a country, then pick your club and prove your knowledge.",
+    blurb: "Twenty-six giants from seven countries. Pick a country, then pick your club and prove your knowledge.",
   },
   {
     id: "south-america",
@@ -4125,6 +4125,41 @@ export const quizzes = [
     },
     footerName: "Athletic Club",
     song: "Alirón, alirón",
+  },
+  {
+    slug: "villarreal",
+    category: "europe",
+    country: "spain",
+    navLabel: "Villarreal",
+    badge: "Villarreal CF",
+    cardTitle: "The ultimate Villarreal quiz",
+    heroTop: "The ultimate quiz",
+    heroAccent: "for Villarreal",
+    since: "1923",
+    kicker: "Since 1923 · 53 questions",
+    shortLead:
+      "From the Yellow Submarine to the Estadio de la Cerámica: 53 questions on the 2021 Europa League, Groguet, the ceramics city and the legends of Vila-real.",
+    lead:
+      "From 1923 to today: <strong>53 questions</strong> to find out if you really know Villarreal CF. Play solo, in a duel, with 3 or 4 mates in Multi, or open an online room and play from your own phones.",
+    cta: "the Villarreal quiz",
+    scribble: "Aupa Villarreal!",
+    posterTag: "100% yellow",
+    posterStamp: "EST. 1923 · EL 2021 · GROGUET",
+    heroStats: [
+      { value: "1", label: "UEFA Europa League" },
+      { value: "2", label: "Intertoto Cups" },
+    ],
+    imageAlt:
+      "Retro illustrated poster of the Estadio de la Cerámica in Vila-real: a bright yellow rounded stadium with ESTADIO DE LA CERÁMICA lettering, yellow stands and a green pitch, surrounded by red roofs, orange trees and the Mijares river; behind, the belfry of Sant Jaume, the Basílica de San Pascual dome and tower, the arcades of the Plaça Major, the Torre Motxa and a stone bridge under a warm sky; in front, a cheerful yellow submarine mascot wearing a yellow scarf, the crowned Villarreal CF crest with yellow and red stripes and VCF letters, a vintage leather football, a fringed yellow scarf, yellow ceramic tiles and a ribbon that reads AUPA VILLARREAL!",
+    colors: {
+      primary: "#f5c400",
+      deep: "#0a1a33",
+      accent: "#ffd84d",
+      hi: "#ffe680",
+      on: "#111111",
+    },
+    footerName: "Villarreal CF",
+    song: "Himno del Villarreal CF",
   },
   {
     slug: "sporting-cp",

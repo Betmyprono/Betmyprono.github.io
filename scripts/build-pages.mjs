@@ -152,7 +152,7 @@ const STR = {
     chooseGroup: "Choose a group",
     panelCount: (num, total, n) => `${num} / ${total} · ${n} ${n === 1 ? "quiz" : "quizzes"}`,
     whatsappText: (url) =>
-      `Three Lions Quiz — 140 free football quizzes. Pick your badge and prove your football knowledge: ${url}`,
+      `Three Lions Quiz — 141 free football quizzes. Pick your badge and prove your football knowledge: ${url}`,
     metaDescSuffix: (n) => `${n} questions, four formats and four game modes.`,
     heroStatsAria: "Quiz in numbers",
     matchSheet: "Match sheet",
@@ -265,7 +265,7 @@ const STR = {
     chooseGroup: "Elige un grupo",
     panelCount: (num, total, n) => `${num} / ${total} · ${n} ${n === 1 ? "quiz" : "quizzes"}`,
     whatsappText: (url) =>
-      `Three Lions Quiz — 140 quizzes de fútbol gratis. Elige tu escudo y demuestra lo que sabes de fútbol: ${url}`,
+      `Three Lions Quiz — 141 quizzes de fútbol gratis. Elige tu escudo y demuestra lo que sabes de fútbol: ${url}`,
     metaDescSuffix: (n) => `${n} preguntas, cuatro formatos y cuatro modos de juego.`,
     heroStatsAria: "El quiz en cifras",
     matchSheet: "Ficha del partido",
@@ -379,7 +379,7 @@ const STR = {
     chooseGroup: "Escolhe um grupo",
     panelCount: (num, total, n) => `${num} / ${total} · ${n} ${n === 1 ? "quiz" : "quizzes"}`,
     whatsappText: (url) =>
-      `Three Lions Quiz — 140 quizzes de futebol gratuitos. Escolhe o teu emblema e prova que percebes de futebol: ${url}`,
+      `Three Lions Quiz — 141 quizzes de futebol gratuitos. Escolhe o teu emblema e prova que percebes de futebol: ${url}`,
     metaDescSuffix: (n) => `${n} perguntas, quatro formatos e quatro modos de jogo.`,
     heroStatsAria: "O quiz em números",
     matchSheet: "Ficha do jogo",
@@ -492,7 +492,7 @@ const STR = {
     chooseGroup: "Choisis un groupe",
     panelCount: (num, total, n) => `${num} / ${total} · ${n} ${n === 1 ? "quiz" : "quiz"}`,
     whatsappText: (url) =>
-      `Three Lions Quiz — 140 quiz de foot gratuits. Choisis ton écusson et montre ce que tu sais de foot : ${url}`,
+      `Three Lions Quiz — 141 quiz de foot gratuits. Choisis ton écusson et montre ce que tu sais de foot : ${url}`,
     metaDescSuffix: (n) => `${n} questions, quatre formats et quatre modes de jeu.`,
     heroStatsAria: "Le quiz en chiffres",
     matchSheet: "Feuille de match",
