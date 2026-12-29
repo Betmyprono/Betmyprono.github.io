@@ -1,0 +1,694 @@
+{
+  "id": "athletic-bilbao",
+  "questions": [
+    {
+      "theme": "Identidade do clube",
+      "level": 1,
+      "q": "Em que ano foi fundado o Athletic Club?",
+      "options": [
+        "1898",
+        "1903",
+        "1910",
+        "1929"
+      ],
+      "answer": 0,
+      "fact": "O Athletic Club foi fundado em Bilbau em 1898, e o clube data oficialmente a sua fundação nesse ano."
+    },
+    {
+      "theme": "Identidade do clube",
+      "level": 1,
+      "q": "Em que cidade joga o Athletic Club?",
+      "options": [
+        "San Sebastián",
+        "Vitoria-Gasteiz",
+        "Pamplona",
+        "Bilbau"
+      ],
+      "answer": 3,
+      "fact": "O Athletic está sediado em Bilbau, a maior cidade do País Basco."
+    },
+    {
+      "theme": "Identidade do clube",
+      "level": 1,
+      "q": "Quais são as cores tradicionais da camisola do Athletic?",
+      "options": [
+        "Riscas vermelhas e pretas",
+        "Riscas amarelas e verdes",
+        "Riscas vermelhas e brancas",
+        "Riscas azuis e brancas"
+      ],
+      "answer": 2,
+      "fact": "O Athletic usa camisola às riscas vermelhas e brancas com calções pretos desde 1910."
+    },
+    {
+      "theme": "Identidade do clube",
+      "level": 1,
+      "q": "Qual é a alcunha do Athletic?",
+      "options": [
+        "Los Lobos (Os Lobos)",
+        "Los Leones (Os Leões)",
+        "Los Toros (Os Touros)",
+        "Los Tigres (Os Tigres)"
+      ],
+      "answer": 1,
+      "fact": "São chamados Los Leones (Lehoiak) por causa de São Mamés, lançado aos leões; o estádio tem a alcunha de La Catedral."
+    },
+    {
+      "theme": "Identidade do clube",
+      "level": 1,
+      "q": "Qual é o nome oficial do clube?",
+      "options": [
+        "Athletic Club",
+        "Atlético Bilbao",
+        "Club Deportivo Bilbao",
+        "Athletic Bilbao FC"
+      ],
+      "answer": 0,
+      "fact": "O nome oficial é Athletic Club, com a grafia inglesa; Athletic Bilbao é o nome comum em inglês."
+    },
+    {
+      "theme": "San Mamés",
+      "level": 1,
+      "q": "Como se chama o estádio do Athletic?",
+      "options": [
+        "Anoeta",
+        "La Cartuja",
+        "El Sardinero",
+        "San Mamés"
+      ],
+      "answer": 3,
+      "fact": "San Mamés foi inaugurado em 2013 ao lado do antigo estádio com o mesmo nome, junto ao Nervión."
+    },
+    {
+      "theme": "San Mamés",
+      "level": 1,
+      "q": "Qual é a alcunha de San Mamés?",
+      "options": [
+        "El Coliseo",
+        "El Templo",
+        "La Catedral (A Catedral)",
+        "La Bombonera"
+      ],
+      "answer": 2,
+      "fact": "San Mamés é conhecido como La Catedral, a Catedral, pela sua história e atmosfera."
+    },
+    {
+      "theme": "Cultura do clube",
+      "level": 1,
+      "q": "Qual é o principal rival do Athletic no dérbi basco?",
+      "options": [
+        "SD Eibar",
+        "Real Sociedad",
+        "Deportivo Alavés",
+        "Osasuna"
+      ],
+      "answer": 1,
+      "fact": "O Athletic e a Real Sociedad disputam o dérbi basco, uma das rivalidades mais antigas de Espanha."
+    },
+    {
+      "theme": "Identidade do clube",
+      "level": 1,
+      "q": "Que jogadores permite a famosa política de contratações do Athletic?",
+      "options": [
+        "Jogadores nascidos ou formados no País Basco",
+        "Qualquer jogador espanhol",
+        "Qualquer jogador europeu",
+        "Apenas jogadores com menos de 23 anos"
+      ],
+      "answer": 0,
+      "fact": "Desde 1911 o Athletic contrata apenas jogadores nascidos ou formados no futebol do País Basco, incluindo Navarra e as províncias bascas francesas."
+    },
+    {
+      "theme": "Títulos e troféus",
+      "level": 1,
+      "q": "Quantos títulos da La Liga ganhou o Athletic?",
+      "options": [
+        "4",
+        "6",
+        "10",
+        "8"
+      ],
+      "answer": 3,
+      "fact": "O Athletic ganhou a La Liga em 1929-30, 1930-31, 1933-34, 1935-36, 1942-43, 1955-56, 1982-83 e 1983-84."
+    },
+    {
+      "theme": "Títulos e troféus",
+      "level": 1,
+      "q": "Quantas Taças do Rei ganhou o Athletic?",
+      "options": [
+        "22",
+        "28",
+        "24",
+        "20"
+      ],
+      "answer": 2,
+      "fact": "O Athletic ganhou 24 Taças do Rei, só atrás do Barcelona; a 24.ª chegou em 2024."
+    },
+    {
+      "theme": "Títulos e troféus",
+      "level": 1,
+      "q": "Em que ano ganhou o Athletic a sua Taça do Rei mais recente?",
+      "options": [
+        "2021",
+        "2024",
+        "2012",
+        "2015"
+      ],
+      "answer": 1,
+      "fact": "O Athletic venceu o Maiorca 4-2 nos penáltis após o 1-1 na final de 2024 em Sevilha, a primeira Taça desde 1984."
+    },
+    {
+      "theme": "Bilbau e a cidade",
+      "level": 1,
+      "q": "Que famoso museu de arte abriu em Bilbau em 1997?",
+      "options": [
+        "Museu Guggenheim Bilbau",
+        "Museu do Prado",
+        "Museu de Belas Artes de Bilbau",
+        "Museu Thyssen-Bornemisza"
+      ],
+      "answer": 0,
+      "fact": "O Museu Guggenheim Bilbau, desenhado por Frank Gehry, abriu a 18 de outubro de 1997 junto ao Nervión."
+    },
+    {
+      "theme": "Lendas",
+      "level": 1,
+      "q": "Que antigo avançado do Athletic dá nome ao troféu Pichichi?",
+      "options": [
+        "Telmo Zarra",
+        "José Ángel Iribar",
+        "Julen Guerrero",
+        "Rafael Moreno «Pichichi»"
+      ],
+      "answer": 3,
+      "fact": "Rafael Moreno Aranzadi, conhecido como Pichichi, marcou o primeiro golo em San Mamés em 1913; o troféu de melhor marcador tem o seu nome."
+    },
+    {
+      "theme": "Lendas",
+      "level": 1,
+      "q": "Que extremo do Athletic marcou na vitória de Espanha por 2-1 sobre Inglaterra na final do Euro 2024?",
+      "options": [
+        "Dani Olmo",
+        "Lamine Yamal",
+        "Nico Williams",
+        "Iñaki Williams"
+      ],
+      "answer": 2,
+      "fact": "Nico Williams marcou aos 47 minutos em Berlim; o irmão Iñaki também joga no Athletic."
+    },
+    {
+      "theme": "Identidade do clube",
+      "level": 2,
+      "q": "Em 1909, um estudante de Bilbau comprou 50 camisolas a que clube inglês, dando ao Athletic o vermelho e branco?",
+      "options": [
+        "Portsmouth",
+        "Southampton",
+        "Sunderland",
+        "Blackburn Rovers"
+      ],
+      "answer": 1,
+      "fact": "A versão aceite diz que Juan Elorduy comprou 50 camisolas do Southampton; metade seguiu para o Atlético de Madrid. Um estudo de 2023 sugeriu o Sunderland."
+    },
+    {
+      "theme": "Recordes",
+      "level": 2,
+      "q": "Que três clubes nunca desceram da La Liga?",
+      "options": [
+        "Athletic, Real Madrid e Barcelona",
+        "Athletic, Real Sociedad e Barcelona",
+        "Athletic, Real Madrid e Atlético de Madrid",
+        "Athletic, Barcelona e Valência"
+      ],
+      "answer": 0,
+      "fact": "O Athletic é um dos três sócios fundadores da La Liga que nunca desceram, com o Real Madrid e o Barcelona."
+    },
+    {
+      "theme": "Identidade do clube",
+      "level": 2,
+      "q": "Que nome o clube teve de usar sob o regime de Franco?",
+      "options": [
+        "Club Deportivo Bilbao",
+        "Real Athletic Bilbao",
+        "Athletic Club Madrid",
+        "Atlético Bilbao"
+      ],
+      "answer": 3,
+      "fact": "A partir de 1941, o decreto de Franco impôs o nome espanhol Atlético Bilbao; o clube voltou depois a Athletic Club."
+    },
+    {
+      "theme": "Cultura do clube",
+      "level": 2,
+      "q": "Como se chama o barco que levou os vencedores da Taça de 2024 por Bilbau?",
+      "options": [
+        "La Trainera",
+        "La Chalupa",
+        "La Gabarra",
+        "La Gaviota"
+      ],
+      "answer": 2,
+      "fact": "A gabarra navegou o Nervión com a equipa em abril de 2024, como depois dos títulos de 1983 e 1984."
+    },
+    {
+      "theme": "Bilbau e a cidade",
+      "level": 2,
+      "q": "Que arquiteto desenhou o Museu Guggenheim Bilbau?",
+      "options": [
+        "César Pelli",
+        "Frank Gehry",
+        "Santiago Calatrava",
+        "Norman Foster"
+      ],
+      "answer": 1,
+      "fact": "O arquiteto canado-americano Frank Gehry desenhou o museu, revestido a titânio, calcário e vidro."
+    },
+    {
+      "theme": "Bilbau e a cidade",
+      "level": 2,
+      "q": "Que artista criou o Puppy, o cão coberto de flores junto ao Guggenheim?",
+      "options": [
+        "Jeff Koons",
+        "Louise Bourgeois",
+        "Damien Hirst",
+        "Fernando Botero"
+      ],
+      "answer": 0,
+      "fact": "Puppy (1992), de Jeff Koons, é um terrier branco de 12,4 metros coberto com 38 000 plantas, junto ao museu desde 1997."
+    },
+    {
+      "theme": "Bilbau e a cidade",
+      "level": 2,
+      "q": "Como se chama a ponte pedonal branca de Santiago Calatrava sobre o Nervión?",
+      "options": [
+        "La Salve",
+        "Vizcaya",
+        "Puente de San Antón",
+        "Zubizuri"
+      ],
+      "answer": 3,
+      "fact": "O Zubizuri («ponte branca» em basco) abriu em 1997 e liga Campo Volantín a Uribitarte."
+    },
+    {
+      "theme": "San Mamés",
+      "level": 2,
+      "q": "Que santo dá nome a San Mamés?",
+      "options": [
+        "Santo António",
+        "São Sebastião",
+        "São Mamés",
+        "São Tiago"
+      ],
+      "answer": 2,
+      "fact": "San Mamés deve o nome a São Mamés, mártir do século III lançado aos leões; a antiga igreja de San Mamés ficava ao lado do estádio."
+    },
+    {
+      "theme": "San Mamés",
+      "level": 2,
+      "q": "Em que ano abriu o novo San Mamés?",
+      "options": [
+        "2017",
+        "2013",
+        "1913",
+        "1997"
+      ],
+      "answer": 1,
+      "fact": "O novo San Mamés abriu a 16 de setembro de 2013, 102 dias depois do último jogo no antigo estádio."
+    },
+    {
+      "theme": "Títulos e troféus",
+      "level": 2,
+      "q": "Quantas vezes ganhou o Athletic a Supertaça de Espanha?",
+      "options": [
+        "3",
+        "1",
+        "2",
+        "4"
+      ],
+      "answer": 0,
+      "fact": "O Athletic ganhou a Supertaça em 1984, 2015 e 2021."
+    },
+    {
+      "theme": "Títulos e troféus",
+      "level": 2,
+      "q": "A que clube venceu o Athletic por 5-1 no total na Supertaça de Espanha de 2015?",
+      "options": [
+        "Real Madrid",
+        "Atlético de Madrid",
+        "Sevilha",
+        "Barcelona"
+      ],
+      "answer": 3,
+      "fact": "O Athletic ganhou 4-0 em San Mamés com um hat-trick de Aduriz e empatou 1-1 no Camp Nou em agosto de 2015."
+    },
+    {
+      "theme": "Títulos e troféus",
+      "level": 2,
+      "q": "A que clube venceu o Athletic na final da Taça do Rei de 2024?",
+      "options": [
+        "Real Sociedad",
+        "Valência",
+        "Maiorca",
+        "Barcelona"
+      ],
+      "answer": 2,
+      "fact": "Athletic e Maiorca empataram 1-1 após prolongamento em Sevilha; o Athletic ganhou nos penáltis por 4-2."
+    },
+    {
+      "theme": "Lendas",
+      "level": 2,
+      "q": "Quantos troféus Pichichi ganhou Telmo Zarra?",
+      "options": [
+        "8",
+        "6",
+        "2",
+        "4"
+      ],
+      "answer": 1,
+      "fact": "Zarra foi melhor marcador da La Liga seis vezes, um recorde que só Lionel Messi superou depois."
+    },
+    {
+      "theme": "Lendas",
+      "level": 2,
+      "q": "Quantos golos marcou Telmo Zarra na La Liga?",
+      "options": [
+        "251",
+        "151",
+        "201",
+        "351"
+      ],
+      "answer": 0,
+      "fact": "Zarra marcou 335 golos por todas as competições pelo Athletic, 251 deles na La Liga; foi o melhor marcador histórico da La Liga até Messi o superar em 2014."
+    },
+    {
+      "theme": "Lendas",
+      "level": 2,
+      "q": "Que guarda-redes do Athletic disputou 614 jogos oficiais pelo clube?",
+      "options": [
+        "Carmelo Cedrún",
+        "Raimundo Lezama",
+        "José Manuel Ochotorena",
+        "José Ángel Iribar"
+      ],
+      "answer": 3,
+      "fact": "Iribar, alcunhado El Chopo, jogou 18 épocas de La Liga no Athletic e ganhou duas Taças do Rei."
+    },
+    {
+      "theme": "Treinadores",
+      "level": 2,
+      "q": "Que treinador levou o Athletic ao dobre de La Liga e Taça do Rei em 1983-84?",
+      "options": [
+        "Marcelo Bielsa",
+        "Luis Fernández",
+        "Javier Clemente",
+        "Ernesto Valverde"
+      ],
+      "answer": 2,
+      "fact": "Javier Clemente treinou o Athletic de 1981 a 1986 e ganhou duas Ligas seguidas em 1982-83 e 1983-84."
+    },
+    {
+      "theme": "Treinadores",
+      "level": 2,
+      "q": "Que treinador estava no comando quando o Athletic ganhou a Taça do Rei de 2024?",
+      "options": [
+        "José Ángel Ziganda",
+        "Ernesto Valverde",
+        "Marcelo Bielsa",
+        "Marcelino García Toral"
+      ],
+      "answer": 1,
+      "fact": "Ernesto Valverde treinou o Athletic de 2013 a 2017 e de novo de 2022 a 2026, ganhando a Taça do Rei de 2024."
+    },
+    {
+      "theme": "Bilbau e a cidade",
+      "level": 2,
+      "q": "Que ponte de Bilbau, construída em 1893, é a ponte transportadora mais antiga do mundo?",
+      "options": [
+        "Ponte de Biscaia",
+        "Zubizuri",
+        "La Salve",
+        "Puente de San Antón"
+      ],
+      "answer": 0,
+      "fact": "A Ponte de Biscaia (Puente Colgante) liga Portugalete e Getxo e é Património Mundial da UNESCO desde 2006."
+    },
+    {
+      "theme": "Identidade do clube",
+      "level": 2,
+      "q": "Que dois brasões se combinam no emblema do Athletic?",
+      "options": [
+        "Madrid e Biscaia",
+        "Bilbau e Guipúscoa",
+        "Navarra e Biscaia",
+        "Bilbau e Biscaia"
+      ],
+      "answer": 3,
+      "fact": "O emblema tira de Bilbau a ponte, a igreja de San Antón e os lobos, e da Biscaia a árvore de Guernica e a cruz de Santo André."
+    },
+    {
+      "theme": "San Mamés",
+      "level": 2,
+      "q": "Que dois clubes ingleses jogaram a final da Liga Europa de 2025 em San Mamés?",
+      "options": [
+        "Chelsea e Manchester City",
+        "Manchester United e Arsenal",
+        "Tottenham e Manchester United",
+        "Liverpool e Arsenal"
+      ],
+      "answer": 2,
+      "fact": "O Tottenham venceu o Manchester United 1-0 em San Mamés a 21 de maio de 2025, com golo de Brennan Johnson."
+    },
+    {
+      "theme": "Noites europeias",
+      "level": 3,
+      "q": "Em que cidade perdeu o Athletic 3-0 com o Atlético de Madrid a final da Liga Europa de 2012?",
+      "options": [
+        "Sevilha",
+        "Bucareste",
+        "Varsóvia",
+        "Basileia"
+      ],
+      "answer": 1,
+      "fact": "O Atlético de Madrid venceu o Athletic 3-0 em Bucareste a 9 de maio de 2012, com dois golos de Radamel Falcao."
+    },
+    {
+      "theme": "Noites europeias",
+      "level": 3,
+      "q": "Que clube italiano venceu o Athletic na final da Taça UEFA de 1977 pelos golos fora de casa?",
+      "options": [
+        "Juventus",
+        "AC Milan",
+        "Inter de Milão",
+        "Torino"
+      ],
+      "answer": 0,
+      "fact": "A Juventus ganhou 1-0 em Turim; o Athletic ganhou 2-1 em San Mamés; 2-2 no total e a Juventus venceu pelos golos fora."
+    },
+    {
+      "theme": "História",
+      "level": 3,
+      "q": "Que jogador do Athletic marcou sete golos no 12-1 ao Barcelona em 1931?",
+      "options": [
+        "Telmo Zarra",
+        "Guillermo Gorostiza",
+        "Agustín Gaínza",
+        "Bata (Agustín Sauto)"
+      ],
+      "answer": 3,
+      "fact": "Agustín Sauto, «Bata», marcou sete ao Barcelona na época 1930-31; o 12-1 do Athletic continua a ser a maior vitória da La Liga."
+    },
+    {
+      "theme": "História",
+      "level": 3,
+      "q": "A que clube venceu o Athletic 2-0 na final da Taça de 1958 no Bernabéu?",
+      "options": [
+        "Atlético de Madrid",
+        "Valência",
+        "Real Madrid",
+        "Barcelona"
+      ],
+      "answer": 2,
+      "fact": "Os golos de Arieta e Mauri derrubaram 2-0 o Real Madrid de Di Stéfano em Chamartín; a imprensa chamou ao Athletic «a equipa dos onze aldeões»."
+    },
+    {
+      "theme": "História",
+      "level": 3,
+      "q": "A que clube venceu o Athletic 1-0 na final da Taça do Rei de 1984?",
+      "options": [
+        "Real Sociedad",
+        "Barcelona",
+        "Real Madrid",
+        "Atlético de Madrid"
+      ],
+      "answer": 1,
+      "fact": "O Athletic venceu 1-0 o Barcelona de Maradona e completou o dobre de 1983-84 com Javier Clemente."
+    },
+    {
+      "theme": "História",
+      "level": 3,
+      "q": "Que rival venceu o Athletic 1-0 na adiada final da Taça do Rei de 2020?",
+      "options": [
+        "Real Sociedad",
+        "Osasuna",
+        "Deportivo Alavés",
+        "SD Eibar"
+      ],
+      "answer": 0,
+      "fact": "Um penálti de Mikel Oyarzabal deu à Real Sociedad um 1-0 em La Cartuja a 3 de abril de 2021, na primeira final da Taça do dérbi basco."
+    },
+    {
+      "theme": "Lendas",
+      "level": 3,
+      "q": "Que defesa do Athletic foi alcunhado «O Carniceiro de Bilbau» depois de lesionar Diego Maradona em 1983?",
+      "options": [
+        "Andoni Iraola",
+        "Carlos Gurpegui",
+        "José María Amorrortu",
+        "Andoni Goikoetxea"
+      ],
+      "answer": 3,
+      "fact": "A entrada de Andoni Goikoetxea no Camp Nou em setembro de 1983 fraturou o tornozelo de Maradona; o Athletic venceu o Barcelona 1-0 na final da Taça de 1984."
+    },
+    {
+      "theme": "Lendas",
+      "level": 3,
+      "q": "Que avançado do Athletic marcou 199 golos oficiais pelo clube, só atrás de Zarra?",
+      "options": [
+        "Julen Guerrero",
+        "Ismael Urzaiz",
+        "Dani (Daniel Ruiz-Bazán)",
+        "Aritz Aduriz"
+      ],
+      "answer": 2,
+      "fact": "Dani marcou 199 golos pelo Athletic e ganhou as La Ligas de 1983 e 1984."
+    },
+    {
+      "theme": "Lendas",
+      "level": 3,
+      "q": "Que avançado do Athletic se retirou em 2020 com 172 golos pelo clube?",
+      "options": [
+        "Julen Guerrero",
+        "Aritz Aduriz",
+        "Fernando Llorente",
+        "Ismael Urzaiz"
+      ],
+      "answer": 1,
+      "fact": "Aduriz marcou 172 golos em três passagens pelo Athletic e venceu o Barcelona 1-0 com um pontapé de bicicleta na 1.ª jornada de 2019-20, com 38 anos."
+    },
+    {
+      "theme": "Recordes",
+      "level": 3,
+      "q": "Que jogador do Athletic estreou-se em 2009 com 16 anos, o mais jovem da história profissional do clube?",
+      "options": [
+        "Iker Muniain",
+        "Óscar de Marcos",
+        "Iñaki Williams",
+        "Nico Williams"
+      ],
+      "answer": 0,
+      "fact": "Iker Muniain estreou-se em 2009 com 16 anos e 7 meses; jogou 560 partidas pelo Athletic e ganhou a Taça do Rei de 2024 antes de sair."
+    },
+    {
+      "theme": "Recordes",
+      "level": 3,
+      "q": "Que avançado do Athletic bateu o recorde da La Liga com 251 jogos consecutivos?",
+      "options": [
+        "Iker Muniain",
+        "Nico Williams",
+        "Óscar de Marcos",
+        "Iñaki Williams"
+      ],
+      "answer": 3,
+      "fact": "Iñaki Williams jogou 251 partidas seguidas da La Liga entre 2016 e 2024, recorde do campeonato espanhol, e marcou o golo vencedor da Supertaça de 2021."
+    },
+    {
+      "theme": "San Mamés",
+      "level": 3,
+      "q": "Que médio do Athletic marcou o primeiro golo do clube no novo San Mamés em 2013?",
+      "options": [
+        "Carlos Gurpegui",
+        "Ander Herrera",
+        "Mikel San José",
+        "Óscar de Marcos"
+      ],
+      "answer": 2,
+      "fact": "Charles, do Celta, marcou o primeiro golo do novo estádio; depois Mikel San José empatou e o Athletic ganhou 3-2 a 16 de setembro de 2013."
+    },
+    {
+      "theme": "San Mamés",
+      "level": 3,
+      "q": "Que final europeia ganhou o Barcelona 2-0 em San Mamés a 25 de maio de 2024?",
+      "options": [
+        "A Supertaça Europeia",
+        "A final da Liga dos Campeões feminina",
+        "A final da Liga Europa",
+        "A final da Liga dos Campeões masculina"
+      ],
+      "answer": 1,
+      "fact": "O Barcelona venceu o Lyon 2-0 em San Mamés e ganhou a final da Liga dos Campeões feminina de 2024."
+    },
+    {
+      "theme": "Bilbau e a cidade",
+      "level": 3,
+      "q": "Que teatro de Bilbau, aberto em 1890, tem o nome de um compositor chamado «o Mozart espanhol»?",
+      "options": [
+        "Teatro Arriaga",
+        "Palacio Euskalduna",
+        "Teatro Campos Elíseos",
+        "Teatro Principal"
+      ],
+      "answer": 0,
+      "fact": "O Teatro Arriaga, neo-barroco de Joaquín Rucoba, homenageia Juan Crisóstomo de Arriaga; foi reconstruído após o incêndio de 1914 e as cheias de 1983."
+    },
+    {
+      "theme": "Bilbau e a cidade",
+      "level": 3,
+      "q": "Que torre, desenhada por César Pelli, é o edifício mais alto de Bilbau?",
+      "options": [
+        "Torre Bizkaia",
+        "Torre Europa",
+        "Torre Michelangelo",
+        "Torre Iberdrola"
+      ],
+      "answer": 3,
+      "fact": "A Torre Iberdrola tem 165 metros, 40 pisos e foi inaugurada em 2012."
+    },
+    {
+      "theme": "Bilbau e a cidade",
+      "level": 3,
+      "q": "Que funicular sobe a um miradouro panorâmico sobre Bilbau?",
+      "options": [
+        "O funicular de Montjuïc",
+        "O funicular de Sant Joan",
+        "O funicular de Artxanda",
+        "O funicular de Bulnes"
+      ],
+      "answer": 2,
+      "fact": "O funicular de Artxanda abriu em 1915 e sobe ao miradouro de Artxanda sobre a cidade."
+    },
+    {
+      "theme": "Bilbau e a cidade",
+      "level": 3,
+      "q": "Que arquiteto desenhou as entradas envidraçadas e curvas do metro de Bilbau, conhecidas como «Fosteritos»?",
+      "options": [
+        "Zaha Hadid",
+        "Norman Foster",
+        "Santiago Calatrava",
+        "Frank Gehry"
+      ],
+      "answer": 1,
+      "fact": "O metro de Bilbau abriu em 1995 com os «Fosteritos» de vidro de Norman Foster, símbolo da cidade moderna."
+    },
+    {
+      "theme": "Treinadores",
+      "level": 3,
+      "q": "Quem era o treinador do Athletic no início da época 2026-27?",
+      "options": [
+        "Edin Terzić",
+        "Marcelo Bielsa",
+        "Marcelino García Toral",
+        "Javi Calleja"
+      ],
+      "answer": 0,
+      "fact": "Edin Terzić, antigo treinador do Borussia Dortmund, assumiu em 2026-27; o Athletic era sexto após 17 jornadas da La Liga em dezembro de 2026."
+    }
+  ]
+}

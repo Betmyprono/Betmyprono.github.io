@@ -6,7 +6,7 @@ export const site = {
   shortName: "Three Lions Quiz",
   tagline: "The England football quiz",
   description:
-    "One hundred and thirty-nine fan-made football quizzes: England, twenty Premier League clubs, twenty-four Championship clubs, twenty-four League One clubs, twenty-four League Two clubs, eleven amateur clubs, twenty-four European giants from seven countries, Boca Juniors, River Plate, Flamengo, Palmeiras, Corinthians, São Paulo and Santos in South America, E.C. Maresia in the Amateur tab for Brazil and three Football culture quizzes. 7269 questions, four formats and four ways to play.",
+    "One hundred and forty fan-made football quizzes: England, twenty Premier League clubs, twenty-four Championship clubs, twenty-four League One clubs, twenty-four League Two clubs, eleven amateur clubs, twenty-five European giants from seven countries, Boca Juniors, River Plate, Flamengo, Palmeiras, Corinthians, São Paulo and Santos in South America, E.C. Maresia in the Amateur tab for Brazil and three Football culture quizzes. 7322 questions, four formats and four ways to play.",
   url: "https://betmyprono.github.io",
   // The Cloudflare Worker on Freebuff serves rooms, visits and analytics.
   apiBase: "https://football-quizz-threelions.freebuff.site",
@@ -47,7 +47,7 @@ export const categories = [
     id: "europe",
     label: "Europe",
     aria: "European clubs",
-    blurb: "Twenty-four giants from seven countries. Pick a country, then pick your club and prove your knowledge.",
+    blurb: "Twenty-five giants from seven countries. Pick a country, then pick your club and prove your knowledge.",
   },
   {
     id: "south-america",
@@ -4090,6 +4090,41 @@ export const quizzes = [
     },
     footerName: "Real Betis Balompié",
     song: "Himno del Real Betis",
+  },
+  {
+    slug: "athletic-bilbao",
+    category: "europe",
+    country: "spain",
+    navLabel: "Athletic Bilbao",
+    badge: "Athletic Club",
+    cardTitle: "The ultimate Athletic Bilbao quiz",
+    heroTop: "The ultimate quiz",
+    heroAccent: "for Athletic Bilbao",
+    since: "1898",
+    kicker: "Since 1898 · 53 questions",
+    shortLead:
+      "From San Mamés to the Guggenheim: 53 questions on the Lions, eight La Liga titles, 24 Copas del Rey and the legends of Bilbao.",
+    lead:
+      "From 1898 to today: <strong>53 questions</strong> to find out if you really know Athletic Club. Play solo, in a duel, with 3 or 4 mates in Multi, or open an online room and play from your own phones.",
+    cta: "the Athletic Bilbao quiz",
+    scribble: "Aupa Athletic!",
+    posterTag: "100% red & white",
+    posterStamp: "EST. 1898 · 8 LIGAS · 24 COPAS",
+    heroStats: [
+      { value: "8", label: "La Liga titles" },
+      { value: "24", label: "Copas del Rey" },
+    ],
+    imageAlt:
+      "Retro illustrated poster of San Mamés stadium in Bilbao seen from above: a white oval stadium with a ribbed roof ring, red-and-white seats, white ATHLETIC CLUB lettering on the stand, tall floodlights and a green pitch beside the Nervión; behind, the Guggenheim Museum Bilbao, Jeff Koons's flower Puppy, the Zubizuri footbridge, the red arches of La Salve bridge, the Torre Iberdrola and Bilbao's red roofs under a warm sky; in front, a smiling lion mascot in a red-and-white scarf holding a leather football, the Athletic Club shield with red-and-white stripes, the bridge and church of San Antón, two wolves and an oak, a fringed scarf, an old football and a ribbon that reads AUPA ATHLETIC!",
+    colors: {
+      primary: "#e0212a",
+      deep: "#2a0809",
+      accent: "#f2c14e",
+      hi: "#ff8b92",
+      on: "#ffffff",
+    },
+    footerName: "Athletic Club",
+    song: "Alirón, alirón",
   },
   {
     slug: "sporting-cp",
