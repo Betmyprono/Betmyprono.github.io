@@ -3940,7 +3940,7 @@ export const quizzes = [
       { value: "1899", label: "Founded" },
     ],
     imageAlt:
-      "Retro poster of a football and a blue-and-red scarf on the pitch in front of Camp Nou at night, its three tiers lit pink and blue under a sweeping white roof, with the Sagrada Família towers on the Barcelona skyline",
+      "Retro aerial poster of Camp Nou seen from above, inspired by an aerial photo: a great oval concrete bowl with blue and garnet stands, the big yellow letters MES QUE UN CLUB across the blue tier, a sweeping white roof over the stands, floodlight towers and a green pitch, ringed by avenues, trees and red-roofed city blocks; behind, the Barcelona skyline with the four spires of the Sagrada Família, the bullet-shaped Torre Glòries, the mosaic lizard of Park Güell on its hill and palm trees; in front, a cheerful yellow wildcat mascot with four red stripes on its forehead, dressed in a blaugrana shirt, shorts and scarf and holding a football, beside the FC Barcelona crest with the red cross of St George, the red-and-yellow Catalan stripes, blue-and-garnet stripes, a golden ball and the letters FCB, a fringed blue-and-garnet scarf and a brown leather football, above a ribbon that reads FORÇA BARÇA!",
     colors: {
       primary: "#c81e3a",
       deep: "#0c1b4a",
