@@ -6,7 +6,7 @@ export const site = {
   shortName: "Three Lions Quiz",
   tagline: "The England football quiz",
   description:
-    "One hundred and forty-one fan-made football quizzes: England, twenty Premier League clubs, twenty-four Championship clubs, twenty-four League One clubs, twenty-four League Two clubs, eleven amateur clubs, twenty-six European giants from seven countries, Boca Juniors, River Plate, Flamengo, Palmeiras, Corinthians, São Paulo and Santos in South America, E.C. Maresia in the Amateur tab for Brazil and three Football culture quizzes. 7375 questions, four formats and four ways to play.",
+    "One hundred and forty-two fan-made football quizzes: England, twenty Premier League clubs, twenty-four Championship clubs, twenty-four League One clubs, twenty-four League Two clubs, eleven amateur clubs, twenty-six European giants from seven countries, Boca Juniors, River Plate, Independiente, Flamengo, Palmeiras, Corinthians, São Paulo and Santos in South America, E.C. Maresia in the Amateur tab for Brazil and three Football culture quizzes. 7428 questions, four formats and four ways to play.",
   url: "https://betmyprono.github.io",
   // The Cloudflare Worker on Freebuff serves rooms, visits and analytics.
   apiBase: "https://football-quizz-threelions.freebuff.site",
@@ -53,7 +53,7 @@ export const categories = [
     id: "south-america",
     label: "South America",
     aria: "South American clubs",
-    blurb: "The giants of South America. Pick a country: Argentina's Boca Juniors and River Plate, or Brazil's Flamengo, Palmeiras, Corinthians, São Paulo and Santos, plus E.C. Maresia from Capão Redondo in the Amateur tab.",
+    blurb: "The giants of South America. Pick a country: Argentina's Boca Juniors, River Plate and Independiente, or Brazil's Flamengo, Palmeiras, Corinthians, São Paulo and Santos, plus E.C. Maresia from Capão Redondo in the Amateur tab.",
   },
   {
     id: "three-lions",
@@ -3704,6 +3704,41 @@ export const quizzes = [
     },
     footerName: "River Plate",
     song: "Vamos River",
+  },
+  {
+    slug: "independiente",
+    category: "south-america",
+    country: "argentina",
+    navLabel: "Independiente",
+    badge: "Independiente",
+    cardTitle: "The ultimate Independiente quiz",
+    heroTop: "The ultimate quiz",
+    heroAccent: "for Independiente",
+    since: "1905",
+    kicker: "Since 1905 · 53 questions",
+    shortLead:
+      "From the Montserrat store to the Estadio Libertadores de América: 53 questions on the Red Devils, seven Copas Libertadores, Bochini, Avellaneda and the Clásico.",
+    lead:
+      "From 1905 to today: <strong>53 questions</strong> to find out if you really know Independiente. Play solo, in a duel, with 3 or 4 mates in Multi, or open an online room and play from your own phones.",
+    cta: "the Independiente quiz",
+    scribble: "Vamos Rojo!",
+    posterTag: "100% red & white",
+    posterStamp: "EST. 1905 · AVELLANEDA, BUENOS AIRES",
+    heroStats: [
+      { value: "7", label: "Copa Libertadores" },
+      { value: "2", label: "Intercontinental Cups" },
+    ],
+    imageAlt:
+      "Retro illustrated poster of the Estadio Libertadores de América – Ricardo Enrique Bochini in Avellaneda seen from above: a bright red stadium with white columns, red stands with white CAI letters, a green pitch and INDEPENDIENTE on the facade, surrounded by pastel houses, railway tracks and a red-and-white bus; behind, the iron Puente Pueyrredón over the Riachuelo, the Teatro Roma and the Mercado de Avellaneda; in front, a cheerful little red devil mascot in a red-and-white scarf holding a vintage leather football, the white shield crest with red quarters and black C.A.I. letters, a red-and-white scarf, golden trophies and stars, a red pennant and a red ribbon that reads VAMOS ROJO!",
+    colors: {
+      primary: "#d81e2c",
+      deep: "#2a0609",
+      accent: "#f4ead2",
+      hi: "#fff3df",
+      on: "#ffffff",
+    },
+    footerName: "Independiente",
+    song: "Himno de Independiente",
   },
   {
     slug: "flamengo",

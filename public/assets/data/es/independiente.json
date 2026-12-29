@@ -1,0 +1,694 @@
+{
+  "id": "independiente",
+  "questions": [
+    {
+      "theme": "Orígenes rojos",
+      "level": 1,
+      "q": "¿En qué año se fundó oficialmente Independiente?",
+      "options": [
+        "1905",
+        "1901",
+        "1903",
+        "1911"
+      ],
+      "answer": 0,
+      "fact": "Independiente se fundó oficialmente el 1 de enero de 1905 como Independiente Foot-Ball Club, aunque el club se había formado el 4 de agosto de 1904."
+    },
+    {
+      "theme": "Orígenes rojos",
+      "level": 1,
+      "q": "¿En qué ciudad tiene su sede Independiente?",
+      "options": [
+        "Buenos Aires",
+        "La Plata",
+        "Rosario",
+        "Avellaneda"
+      ],
+      "answer": 3,
+      "fact": "El club tiene su sede en Avellaneda, en la provincia de Buenos Aires, al sur del Riachuelo."
+    },
+    {
+      "theme": "Orígenes rojos",
+      "level": 1,
+      "q": "¿Cuál es el color principal de la camiseta de Independiente?",
+      "options": [
+        "Blanco con rayas rojas",
+        "Verde y blanco",
+        "Rojo",
+        "Azul y amarillo"
+      ],
+      "answer": 2,
+      "fact": "Independiente viste de rojo desde 1908; antes, sus camisetas eran blancas con detalles azul marino."
+    },
+    {
+      "theme": "Orígenes rojos",
+      "level": 1,
+      "q": "¿Qué club es el rival de Independiente en la ciudad?",
+      "options": [
+        "San Lorenzo",
+        "Racing Club",
+        "Boca Juniors",
+        "River Plate"
+      ],
+      "answer": 1,
+      "fact": "Independiente y Racing Club disputan el Clásico de Avellaneda, el segundo clásico más importante de Argentina detrás del Superclásico."
+    },
+    {
+      "theme": "Orígenes rojos",
+      "level": 2,
+      "q": "¿Cómo se llamaba el club cuando se formó el 4 de agosto de 1904?",
+      "options": [
+        "Independiente Foot-Ball Club",
+        "Club Atlético Independiente",
+        "Independiente Fútbol Club",
+        "Atlético Independiente"
+      ],
+      "answer": 0,
+      "fact": "El club se formó como Independiente Foot-Ball Club y adoptó más tarde su nombre actual, Club Atlético Independiente."
+    },
+    {
+      "theme": "Orígenes rojos",
+      "level": 2,
+      "q": "¿Qué club inglés inspiró la camiseta roja de Independiente?",
+      "options": [
+        "Liverpool",
+        "Arsenal",
+        "Manchester United",
+        "Nottingham Forest"
+      ],
+      "answer": 3,
+      "fact": "Nottingham Forest giró por Argentina en 1905 y el presidente Arístides Langone quedó tan impresionado que Independiente adoptó el rojo en 1908."
+    },
+    {
+      "theme": "Orígenes rojos",
+      "level": 3,
+      "q": "¿En qué tienda de Buenos Aires trabajaban los jóvenes que fundaron Independiente?",
+      "options": [
+        "Gath & Chaves",
+        "Falabella",
+        "A la Ciudad de Londres",
+        "Harrods"
+      ],
+      "answer": 2,
+      "fact": "Los fundadores eran jóvenes empleados de la tienda A la Ciudad de Londres, en Montserrat; se reunieron en un bar de la calle Perú, cerca de Plaza de Mayo, y eligieron a Rosendo Degiorgi como primer presidente."
+    },
+    {
+      "theme": "El estadio Libertadores de América",
+      "level": 1,
+      "q": "¿Cómo se llama actualmente el estadio de Independiente?",
+      "options": [
+        "Estadio Monumental",
+        "Estadio Libertadores de América – Ricardo Enrique Bochini",
+        "Estadio Presidente Perón",
+        "Estadio Alberto J. Armando"
+      ],
+      "answer": 1,
+      "fact": "El estadio de Avellaneda se inauguró en 2009 y fue renombrado en homenaje a Ricardo Enrique Bochini en 2021."
+    },
+    {
+      "theme": "El estadio Libertadores de América",
+      "level": 1,
+      "q": "¿Cómo se llamaba el antiguo estadio de Independiente en el mismo lugar?",
+      "options": [
+        "La Doble Visera",
+        "El Cilindro",
+        "La Bombonera",
+        "El Gasómetro"
+      ],
+      "answer": 0,
+      "fact": "La Doble Visera se levantó en ese lugar entre 1928 y 2006; fue el primer estadio de cemento de Argentina y el tercero del mundo."
+    },
+    {
+      "theme": "El estadio Libertadores de América",
+      "level": 1,
+      "q": "¿En qué año se inauguró el Estadio Libertadores de América?",
+      "options": [
+        "1999",
+        "2005",
+        "2013",
+        "2009"
+      ],
+      "answer": 3,
+      "fact": "Se inauguró el 28 de octubre de 2009 con una victoria por 3–2 sobre Colón, y Andrés Silvera marcó el primer gol."
+    },
+    {
+      "theme": "El estadio Libertadores de América",
+      "level": 2,
+      "q": "¿A qué club venció Independiente por 3–2 en el partido inaugural del estadio en 2009?",
+      "options": [
+        "Boca Juniors",
+        "San Lorenzo",
+        "Colón",
+        "Racing Club"
+      ],
+      "answer": 2,
+      "fact": "Colón de Santa Fe fue el rival el 28 de octubre de 2009, y Andrés Silvera marcó el primer gol del nuevo estadio."
+    },
+    {
+      "theme": "El estadio Libertadores de América",
+      "level": 3,
+      "q": "¿Cómo se llaman las cuatro estructuras de las esquinas del estadio?",
+      "options": [
+        "Puentes de Avellaneda",
+        "Gargantas del Diablo",
+        "Torres del Rojo",
+        "Balcones de la Visera"
+      ],
+      "answer": 1,
+      "fact": "Las Gargantas del Diablo son las cuatro estructuras de las esquinas que albergan plateas preferenciales en el estadio de estilo inglés."
+    },
+    {
+      "theme": "El estadio Libertadores de América",
+      "level": 2,
+      "q": "En 2021, el estadio fue renombrado en homenaje a ¿qué leyenda del club?",
+      "options": [
+        "Ricardo Bochini",
+        "Arsenio Erico",
+        "José Pastoriza",
+        "Ricardo Pavoni"
+      ],
+      "answer": 0,
+      "fact": "El estadio fue renombrado el 5 de diciembre de 2021 antes de un partido contra San Lorenzo; su dirección es Ricardo Bochini 751."
+    },
+    {
+      "theme": "El estadio Libertadores de América",
+      "level": 3,
+      "q": "¿Qué tribuna de La Doble Visera se reutilizó en el nuevo estadio?",
+      "options": [
+        "Ricardo Pavoni",
+        "Miguel Ángel Santoro",
+        "Ricardo Bochini",
+        "Herminio Sande"
+      ],
+      "answer": 3,
+      "fact": "La tribuna Herminio Sande, construida en 1971, se reutilizó en el nuevo estadio; las otras tribunas llevan los nombres de Bochini, Pavoni y Santoro."
+    },
+    {
+      "theme": "Avellaneda, ciudad del fútbol",
+      "level": 1,
+      "q": "¿En qué provincia argentina está Avellaneda?",
+      "options": [
+        "Provincia de Santa Fe",
+        "Provincia de Mendoza",
+        "Provincia de Buenos Aires",
+        "Provincia de Córdoba"
+      ],
+      "answer": 2,
+      "fact": "Avellaneda está en la provincia de Buenos Aires, en el Gran Buenos Aires, al sur del Riachuelo."
+    },
+    {
+      "theme": "Avellaneda, ciudad del fútbol",
+      "level": 1,
+      "q": "¿Qué río separa Avellaneda de la ciudad de Buenos Aires?",
+      "options": [
+        "Salado",
+        "Riachuelo",
+        "Río de la Plata",
+        "Paraná"
+      ],
+      "answer": 1,
+      "fact": "Avellaneda limita al norte con la ciudad de Buenos Aires a través del Riachuelo, también llamado Río de la Matanza."
+    },
+    {
+      "theme": "Avellaneda, ciudad del fútbol",
+      "level": 2,
+      "q": "¿Cómo se llamaba originalmente Avellaneda?",
+      "options": [
+        "Barracas al Sud",
+        "Villa Constitución",
+        "Dock Sud",
+        "Crucecita"
+      ],
+      "answer": 0,
+      "fact": "La zona se llamaba originalmente Barracas al Sud y fue rebautizada como Avellaneda el 11 de enero de 1904, en homenaje al expresidente Nicolás Avellaneda."
+    },
+    {
+      "theme": "Avellaneda, ciudad del fútbol",
+      "level": 2,
+      "q": "¿Qué puente sobre el Riachuelo une Avellaneda con Buenos Aires al inicio de la avenida Mitre?",
+      "options": [
+        "Puente de la Mujer",
+        "Puente Transbordador",
+        "Puente Avellaneda",
+        "Puente Pueyrredón"
+      ],
+      "answer": 3,
+      "fact": "El Puente Pueyrredón es el cruce de mayor tránsito entre Avellaneda y Buenos Aires, y continúa en la avenida 9 de Julio."
+    },
+    {
+      "theme": "Avellaneda, ciudad del fútbol",
+      "level": 2,
+      "q": "¿Qué teatro de Avellaneda se inauguró en 1904 y acogió a figuras como Carlos Gardel?",
+      "options": [
+        "Teatro Cervantes",
+        "Teatro San Martín",
+        "Teatro Roma",
+        "Teatro Colón"
+      ],
+      "answer": 2,
+      "fact": "El Teatro Municipal Roma, antes conocido como Teatro del Sur, se inauguró en 1904 y acogió a Carlos Gardel, Lolita Torres y China Zorrilla."
+    },
+    {
+      "theme": "Avellaneda, ciudad del fútbol",
+      "level": 3,
+      "q": "Además de Avellaneda, ¿qué tres ciudades han tenido dos clubes campeones del mundo?",
+      "options": [
+        "Milán, París y Montevideo",
+        "Milán, Madrid y Montevideo",
+        "Milán, Madrid y Lisboa",
+        "Roma, Madrid y Montevideo"
+      ],
+      "answer": 1,
+      "fact": "Tras la Copa Intercontinental de Independiente en 1973 y la de Racing en 1967, Avellaneda se unió a Milán, Madrid y Montevideo como una de las cuatro ciudades con dos clubes campeones del mundo."
+    },
+    {
+      "theme": "Avellaneda, ciudad del fútbol",
+      "level": 1,
+      "q": "¿Qué ciudad argentina fue declarada Capital Nacional del Fútbol en 2020?",
+      "options": [
+        "Avellaneda",
+        "Buenos Aires",
+        "Rosario",
+        "La Plata"
+      ],
+      "answer": 0,
+      "fact": "El Senado argentino declaró al partido de Avellaneda Capital Nacional del Fútbol el 27 de noviembre de 2020; en ella juegan Independiente y Racing."
+    },
+    {
+      "theme": "Reyes de la Libertadores",
+      "level": 1,
+      "q": "¿Cuántas Copas Libertadores ha ganado Independiente?",
+      "options": [
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "answer": 3,
+      "fact": "Independiente ostenta el récord con siete Copas Libertadores, ganadas en 1964, 1965, 1972, 1973, 1974, 1975 y 1984."
+    },
+    {
+      "theme": "Reyes de la Libertadores",
+      "level": 1,
+      "q": "¿En qué año ganó Independiente su primera Copa Libertadores?",
+      "options": [
+        "1962",
+        "1965",
+        "1964",
+        "1960"
+      ],
+      "answer": 2,
+      "fact": "En 1964 Independiente se convirtió en el primer club argentino en ganar la Copa Libertadores, al vencer 1–0 a Nacional en la final con un gol de Mario Rodríguez Varela."
+    },
+    {
+      "theme": "Reyes de la Libertadores",
+      "level": 2,
+      "q": "¿En qué cuatro años consecutivos ganó Independiente la Copa Libertadores?",
+      "options": [
+        "1973–1976",
+        "1972–1975",
+        "1964–1967",
+        "1970–1973"
+      ],
+      "answer": 1,
+      "fact": "Independiente ganó cuatro Copas Libertadores consecutivas de 1972 a 1975, un récord que sigue vigente."
+    },
+    {
+      "theme": "Reyes de la Libertadores",
+      "level": 2,
+      "q": "¿A qué club brasileño venció Independiente en la final de la Copa Libertadores 1984?",
+      "options": [
+        "Grêmio",
+        "Flamengo",
+        "Boca Juniors",
+        "Peñarol"
+      ],
+      "answer": 0,
+      "fact": "Independiente venció al Grêmio y conquistó su séptima Copa Libertadores en 1984, con un gol decisivo de Jorge Burruchaga en la final."
+    },
+    {
+      "theme": "Reyes de la Libertadores",
+      "level": 2,
+      "q": "¿A qué club europeo venció Independiente por 1–0 en Roma en la Copa Intercontinental 1973?",
+      "options": [
+        "Ajax",
+        "Inter de Milán",
+        "Bayern de Múnich",
+        "Juventus"
+      ],
+      "answer": 3,
+      "fact": "Independiente venció 1–0 a la Juventus en el Estadio Olímpico de Roma el 28 de noviembre de 1973; Ricardo Bochini marcó el único gol."
+    },
+    {
+      "theme": "Reyes de la Libertadores",
+      "level": 2,
+      "q": "¿A qué club inglés venció Independiente por 1–0 en Tokio en 1984 para ser campeón del mundo?",
+      "options": [
+        "Everton",
+        "Nottingham Forest",
+        "Liverpool",
+        "Manchester United"
+      ],
+      "answer": 2,
+      "fact": "Independiente venció 1–0 al Liverpool en Tokio el 9 de diciembre de 1984 con un gol de José Percudani; la prensa los llamó Orgullo Nacional."
+    },
+    {
+      "theme": "Reyes de la Libertadores",
+      "level": 3,
+      "q": "¿A qué club brasileño venció Independiente en los penales en la final de la Copa Sudamericana 2010?",
+      "options": [
+        "Colo-Colo",
+        "Goiás",
+        "Flamengo",
+        "Boca Juniors"
+      ],
+      "answer": 1,
+      "fact": "Independiente perdió 2–0 la ida, ganó 3–1 la vuelta en casa y venció al Goiás por 5–3 en los penales el 8 de diciembre de 2010."
+    },
+    {
+      "theme": "Reyes de la Libertadores",
+      "level": 3,
+      "q": "¿A qué gigante brasileño venció Independiente en la final de la Copa Sudamericana 2017?",
+      "options": [
+        "Flamengo",
+        "Fluminense",
+        "Vasco da Gama",
+        "Santos"
+      ],
+      "answer": 0,
+      "fact": "Independiente venció al Flamengo por 3–2 en el global en la final de 2017, con la vuelta disputada en el Maracaná."
+    },
+    {
+      "theme": "Reyes de la Libertadores",
+      "level": 3,
+      "q": "¿A qué club japonés venció Independiente por 1–0 para ganar la Copa Suruga Bank 2018?",
+      "options": [
+        "Gamba Osaka",
+        "Urawa Red Diamonds",
+        "Kashima Antlers",
+        "Cerezo Osaka"
+      ],
+      "answer": 3,
+      "fact": "Independiente venció 1–0 al Cerezo Osaka en Osaka el 8 de agosto de 2018 y ganó su primera Copa Suruga Bank."
+    },
+    {
+      "theme": "Ídolos de rojo",
+      "level": 1,
+      "q": "¿Qué leyenda de Independiente ostenta el récord de partidos con el club?",
+      "options": [
+        "Arsenio Erico",
+        "Hugo Villaverde",
+        "Ricardo Bochini",
+        "Ricardo Pavoni"
+      ],
+      "answer": 2,
+      "fact": "Ricardo Bochini, 'El Bocha', jugó 714 partidos con Independiente entre 1972 y 1991, a lo largo de 19 temporadas."
+    },
+    {
+      "theme": "Ídolos de rojo",
+      "level": 1,
+      "q": "¿Quién es el máximo goleador histórico de Independiente?",
+      "options": [
+        "Antonio Sastre",
+        "Arsenio Erico",
+        "Manuel Seoane",
+        "Raimundo Orsi"
+      ],
+      "answer": 1,
+      "fact": "Arsenio Erico marcó 295 goles con Independiente y sigue siendo el máximo goleador histórico de la Primera División argentina."
+    },
+    {
+      "theme": "Ídolos de rojo",
+      "level": 2,
+      "q": "¿Qué estrella argentina dijo ser hincha de Independiente por Ricardo Bochini?",
+      "options": [
+        "Diego Maradona",
+        "Lionel Messi",
+        "Juan Román Riquelme",
+        "Carlos Tévez"
+      ],
+      "answer": 0,
+      "fact": "Diego Maradona idolatraba a Bochini, lo llamaba 'maestro' y en 1986 lo recibió con la frase 'Pase maestro, lo estábamos esperando'."
+    },
+    {
+      "theme": "Ídolos de rojo",
+      "level": 2,
+      "q": "¿Quién marcó el único gol de Independiente en la Copa Intercontinental 1984 ante el Liverpool?",
+      "options": [
+        "Ricardo Bochini",
+        "Claudio Marangoni",
+        "Alejandro Barberón",
+        "José Percudani"
+      ],
+      "answer": 3,
+      "fact": "José Percudani marcó en el minuto seis en Tokio tras un pase de Claudio Marangoni, y Independiente venció 1–0 al Liverpool."
+    },
+    {
+      "theme": "Ídolos de rojo",
+      "level": 3,
+      "q": "¿Qué delantero de Independiente marcó 55 goles en el campeonato de Primera División de 1922, récord en una sola temporada?",
+      "options": [
+        "Vicente de la Mata",
+        "Raimundo Orsi",
+        "Manuel Seoane",
+        "Arsenio Erico"
+      ],
+      "answer": 2,
+      "fact": "Manuel Seoane marcó 55 de los 97 goles de Independiente en el campeonato de 1922, récord para un jugador en una sola temporada de Primera División."
+    },
+    {
+      "theme": "Ídolos de rojo",
+      "level": 2,
+      "q": "¿Qué canterano de Independiente se convirtió en el debutante más joven de la historia de la Primera División argentina en 2003?",
+      "options": [
+        "Diego Maradona",
+        "Sergio Agüero",
+        "Lionel Messi",
+        "Carlos Tévez"
+      ],
+      "answer": 1,
+      "fact": "Sergio Agüero, 'El Kun', debutó con 15 años y 35 días en 2003, batiendo el récord de Diego Maradona; fue traspasado al Atlético de Madrid en 2006."
+    },
+    {
+      "theme": "Ídolos de rojo",
+      "level": 2,
+      "q": "¿Qué canterano de Independiente fue portero de Argentina en la final del Mundial 2022?",
+      "options": [
+        "Emiliano Martínez",
+        "Sergio Romero",
+        "Franco Armani",
+        "Gerónimo Rulli"
+      ],
+      "answer": 0,
+      "fact": "Emiliano Martínez, 'Dibu', salió de las inferiores de Independiente y ganó el Mundial 2022 y dos Copas América con Argentina."
+    },
+    {
+      "theme": "Ídolos de rojo",
+      "level": 3,
+      "q": "¿Qué canterano de Independiente marcó el gol de la victoria de Argentina en la final del Mundial 1986?",
+      "options": [
+        "Daniel Bertoni",
+        "Diego Maradona",
+        "Mario Kempes",
+        "Jorge Burruchaga"
+      ],
+      "answer": 3,
+      "fact": "Jorge Burruchaga, formado en las inferiores de Independiente, marcó el 3–2 definitivo ante Alemania Federal en 1986 y también había marcado en la final de la Copa Libertadores 1984."
+    },
+    {
+      "theme": "Ídolos de rojo",
+      "level": 3,
+      "q": "¿Qué extremo de Independiente ganó el Premio Puskás de la FIFA 2025 por una chilena contra Independiente Rivadavia?",
+      "options": [
+        "Esequiel Barco",
+        "Federico Mancuello",
+        "Santiago Montiel",
+        "Alejandro Garnacho"
+      ],
+      "answer": 2,
+      "fact": "Santiago Montiel ganó el Premio Puskás de la FIFA 2025 el 16 de diciembre de 2025 por su gol de chilena contra Independiente Rivadavia."
+    },
+    {
+      "theme": "Entrenadores, presidentes y el Clásico",
+      "level": 3,
+      "q": "¿Qué entrenador de Independiente ganó más títulos con el club?",
+      "options": [
+        "Roberto Ferreiro",
+        "Guillermo Ronzoni",
+        "José Pastoriza",
+        "Ariel Holan"
+      ],
+      "answer": 1,
+      "fact": "Guillermo Ronzoni ganó siete títulos como entrenador de Independiente, incluidos dos tripletes, después de también ganar títulos como jugador."
+    },
+    {
+      "theme": "Entrenadores, presidentes y el Clásico",
+      "level": 1,
+      "q": "¿Cómo se llama el clásico entre Independiente y Racing Club?",
+      "options": [
+        "Clásico de Avellaneda",
+        "Superclásico",
+        "Clásico Rosarino",
+        "Clásico Platense"
+      ],
+      "answer": 0,
+      "fact": "El Clásico de Avellaneda es el segundo clásico más importante del fútbol argentino, detrás del Superclásico entre Boca Juniors y River Plate."
+    },
+    {
+      "theme": "Entrenadores, presidentes y el Clásico",
+      "level": 2,
+      "q": "¿Qué entrenador llevó a Independiente a ganar la Copa Sudamericana 2017 y la Copa Suruga Bank 2018?",
+      "options": [
+        "José Pastoriza",
+        "Guillermo Ronzoni",
+        "Julio Vaccari",
+        "Ariel Holan"
+      ],
+      "answer": 3,
+      "fact": "Ariel Holan fue el entrenador de Independiente en los títulos de la Copa Sudamericana 2017 y la Copa Suruga Bank 2018, los últimos trofeos del club hasta la fecha."
+    },
+    {
+      "theme": "Entrenadores, presidentes y el Clásico",
+      "level": 2,
+      "q": "¿Quién fue el entrenador de Independiente durante las cuatro Copas Libertadores consecutivas de 1972 a 1975?",
+      "options": [
+        "Roberto Ferreiro",
+        "Osvaldo Zubeldía",
+        "José Pastoriza",
+        "Guillermo Ronzoni"
+      ],
+      "answer": 2,
+      "fact": "José Pastoriza dirigió a Independiente en el ciclo de Copas Libertadores de 1972–1975 y también ganó la Copa Intercontinental 1984; es el entrenador con más partidos del club."
+    },
+    {
+      "theme": "Entrenadores, presidentes y el Clásico",
+      "level": 2,
+      "q": "¿Qué exdelantero de Argentina dirigió a Independiente en 2023 y mantuvo al club en Primera División?",
+      "options": [
+        "Eduardo Domínguez",
+        "Carlos Tévez",
+        "Julio Vaccari",
+        "Gustavo Quinteros"
+      ],
+      "answer": 1,
+      "fact": "Carlos Tévez asumió en 2023, salvó a Independiente del descenso y dejó el club en mayo de 2024."
+    },
+    {
+      "theme": "Entrenadores, presidentes y el Clásico",
+      "level": 3,
+      "q": "¿Quién fue el primer presidente de Independiente?",
+      "options": [
+        "Rosendo Degiorgi",
+        "Arístides Langone",
+        "Julio Comparada",
+        "Hugo Moyano"
+      ],
+      "answer": 0,
+      "fact": "Rosendo Degiorgi, uno de los fundadores, dio nombre al club y fue presidente provisional desde el 1 de enero de 1905; Arístides Langone fue el primer presidente electo."
+    },
+    {
+      "theme": "Entrenadores, presidentes y el Clásico",
+      "level": 3,
+      "q": "¿Quién fue el primer entrenador oficial de Independiente tras el profesionalismo del fútbol argentino en 1932?",
+      "options": [
+        "Guillermo Ronzoni",
+        "Fernando Bello",
+        "José Pastoriza",
+        "Zoilo Canavery"
+      ],
+      "answer": 3,
+      "fact": "Zoilo Canavery, que se retiró en 1930 tras vestir la camiseta roja, fue nombrado primer entrenador oficial de Independiente en 1932."
+    },
+    {
+      "theme": "Entrenadores, presidentes y el Clásico",
+      "level": 2,
+      "q": "¿Cuál fue el resultado de la mayor goleada de Independiente en el Clásico de Avellaneda, ante Racing en 1940?",
+      "options": [
+        "6–0",
+        "8–1",
+        "7–0",
+        "5–0"
+      ],
+      "answer": 2,
+      "fact": "Independiente venció 7–0 a Racing en 1940, con dobletes de Zorrilla, Erico y De la Mata y un gol de Leguizamón; ese día la reserva ganó 10–0."
+    },
+    {
+      "theme": "Récords, tiempos duros y actualidad",
+      "level": 3,
+      "q": "¿Qué le pasó a Racing Club en la última fecha del Metropolitano 1983, cuando Independiente salió campeón?",
+      "options": [
+        "Racing venció 2–0 a Independiente",
+        "Racing descendió por primera vez a la Primera B",
+        "Racing salió campeón",
+        "Racing se clasificó para la Copa Libertadores"
+      ],
+      "answer": 1,
+      "fact": "Independiente ganó el Metropolitano 1983 y provocó el primer descenso de Racing a la Primera B de su historia."
+    },
+    {
+      "theme": "Récords, tiempos duros y actualidad",
+      "level": 2,
+      "q": "¿En qué año descendió Independiente a la Primera B Nacional por primera vez?",
+      "options": [
+        "2013",
+        "2007",
+        "2011",
+        "2014"
+      ],
+      "answer": 0,
+      "fact": "Independiente descendió en 2013 tras 101 años en Primera División, con una derrota por 0–1 ante San Lorenzo; el club volvió a Primera en 2014."
+    },
+    {
+      "theme": "Récords, tiempos duros y actualidad",
+      "level": 3,
+      "q": "¿Cuál fue el peor puesto de Independiente en la liga, en la temporada 2023?",
+      "options": [
+        "14.º",
+        "18.º",
+        "20.º",
+        "24.º"
+      ],
+      "answer": 3,
+      "fact": "Independiente terminó 24.º en 2023, la peor campaña de Primera División de su historia."
+    },
+    {
+      "theme": "Récords, tiempos duros y actualidad",
+      "level": 3,
+      "q": "¿Cuánto recaudaron los hinchas de Independiente en 2023 para ayudar a levantar un embargo que impedía fichar?",
+      "options": [
+        "10 millones de dólares",
+        "25 millones de dólares",
+        "3,5 millones de dólares",
+        "1 millón de dólares"
+      ],
+      "answer": 2,
+      "fact": "Hinchas y otros donantes recaudaron 3,5 millones de dólares mediante una billetera digital, lo que ayudó al club a levantar un embargo del TAS por su deuda con el Club América de México."
+    },
+    {
+      "theme": "Récords, tiempos duros y actualidad",
+      "level": 3,
+      "q": "¿Qué tres astronautas del Apolo 11 fueron nombrados socios honorarios de Independiente en 1969?",
+      "options": [
+        "Neil Armstrong, Jim Lovell y Jack Swigert",
+        "Neil Armstrong, Buzz Aldrin y Michael Collins",
+        "John Glenn, Alan Shepard y Gus Grissom",
+        "Yuri Gagarin, Valentina Tereshkova y Alexei Leonov"
+      ],
+      "answer": 1,
+      "fact": "Neil Armstrong, Buzz Aldrin y Michael Collins fueron nombrados socios en 1969; Armstrong confirmó que había llevado un banderín de Independiente a la Luna en una cápsula como cábala."
+    },
+    {
+      "theme": "Récords, tiempos duros y actualidad",
+      "level": 3,
+      "q": "¿Cuál fue el resultado de la victoria de Independiente ante Racing en el Clásico de Avellaneda del Apertura 2026?",
+      "options": [
+        "1–0",
+        "2–0",
+        "2–1",
+        "3–2"
+      ],
+      "answer": 0,
+      "fact": "Independiente venció 1–0 a Racing en el Torneo Apertura 2026, uno de los puntos altos de una temporada en la que también se clasificó a octavos."
+    }
+  ]
+}
