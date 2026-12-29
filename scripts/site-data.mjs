@@ -4185,7 +4185,7 @@ export const quizzes = [
       { value: "2", label: "Intertoto Cups" },
     ],
     imageAlt:
-      "Retro illustrated poster of the Estadio de la Cerámica in Vila-real: a bright yellow rounded stadium with ESTADIO DE LA CERÁMICA lettering, yellow stands and a green pitch, surrounded by red roofs, orange trees and the Mijares river; behind, the belfry of Sant Jaume, the Basílica de San Pascual dome and tower, the arcades of the Plaça Major, the Torre Motxa and a stone bridge under a warm sky; in front, a cheerful yellow submarine mascot wearing a yellow scarf, the crowned Villarreal CF crest with yellow and red stripes and VCF letters, a vintage leather football, a fringed yellow scarf, yellow ceramic tiles and a ribbon that reads AUPA VILLARREAL!",
+      "Retro illustrated aerial poster of the Estadio de la Cerámica in Vila-real, matching the photo: a bright yellow rectangular stadium with rounded corners and a flat yellow roof around a rectangular opening, yellow stands and a green pitch, dark navy ESTADIO DE LA CERÁMICA lettering on the front and a wavy navy band below it, a wide grey esplanade in front, low pale houses with red and terracotta roofs, orange trees along a tree-lined avenue, blue hills on the horizon and a pale blue sky; in front, a cheerful yellow submarine mascot wearing a yellow scarf, the crowned Villarreal CF crest with yellow and red stripes and VCF letters, a vintage brown leather football, a fringed yellow scarf, yellow ceramic tiles and a cream ribbon that reads AUPA VILLARREAL!",
     colors: {
       primary: "#f5c400",
       deep: "#0a1a33",
