@@ -4045,7 +4045,7 @@ export const quizzes = [
       { value: "5", label: "Copa del Rey" },
     ],
     imageAlt:
-      "Retro poster of a round football and a red-and-white scarf in front of the Ramón Sánchez-Pizjuán stadium, with orange trees and a Seville brick bell tower under a warm Andalusian sky",
+      "Retro aerial poster of the Ramón Sánchez-Pizjuán stadium seen from above, inspired by an aerial photo: steep crimson-red stands striped in white, the far stand with huge white SEVILLA FC seat lettering, white roof canopies, tall floodlight towers and a green striped pitch, ringed by orange trees and palms; behind, the Giralda and the cathedral, the Plaza de España with its towers and canal, the Torre del Oro on the Guadalquivir and the Triana bridge under a golden sunset; in front, a cheerful red heart mascot shaped like the club shield, wearing a red-and-white scarf and kicking a football beside the Sevilla crest (heart-shaped white shield with three seated saints, black SFC letters, red-and-white stripes and an old leather ball), a fringed scarf, a brown leather football and a ribbon that reads ¡VAMOS MI SEVILLA!",
     colors: {
       primary: "#d81e2c",
       deep: "#5c0a12",
