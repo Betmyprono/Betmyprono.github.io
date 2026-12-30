@@ -1,0 +1,694 @@
+{
+  "id": "lyon",
+  "questions": [
+    {
+      "theme": "Aux origines de l'Olympique Lyonnais",
+      "level": 1,
+      "q": "En quelle année l'Olympique Lyonnais a-t-il été fondé ?",
+      "options": [
+        "1950",
+        "1899",
+        "1926",
+        "1968"
+      ],
+      "answer": 0,
+      "fact": "L'OL a été fondé le 3 août 1950, en reprenant la section football du Lyon Olympique Universitaire (LOU)."
+    },
+    {
+      "theme": "Aux origines de l'Olympique Lyonnais",
+      "level": 1,
+      "q": "Dans quelle ville l'Olympique Lyonnais est-il basé ?",
+      "options": [
+        "Saint-Étienne",
+        "Marseille",
+        "Grenoble",
+        "Lyon"
+      ],
+      "answer": 3,
+      "fact": "L'OL représente Lyon, la ville où se rencontrent le Rhône et la Saône, surnommée la capitale des Gaules."
+    },
+    {
+      "theme": "Aux origines de l'Olympique Lyonnais",
+      "level": 1,
+      "q": "Quel est le surnom de l'OL en parler lyonnais ?",
+      "options": [
+        "Les Dogues",
+        "Les Merlus",
+        "Les Gones",
+        "Les Canaris"
+      ],
+      "answer": 2,
+      "fact": "Gone signifie « gamin » en parler lyonnais, et les supporters de l'OL appellent toujours leur équipe les Gones."
+    },
+    {
+      "theme": "Aux origines de l'Olympique Lyonnais",
+      "level": 2,
+      "q": "De quel club l'Olympique Lyonnais est-il issu en 1950 ?",
+      "options": [
+        "ASVEL",
+        "Lyon Olympique Universitaire (LOU)",
+        "FC Lyon",
+        "Lyon La Duchère"
+      ],
+      "answer": 1,
+      "fact": "Le Lyon Olympique Universitaire (LOU) était un club omnisports ; sa section football est devenue l'Olympique Lyonnais en 1950."
+    },
+    {
+      "theme": "Aux origines de l'Olympique Lyonnais",
+      "level": 2,
+      "q": "En quelle année Jean-Michel Aulas est-il devenu président de l'OL ?",
+      "options": [
+        "1987",
+        "1983",
+        "1991",
+        "1995"
+      ],
+      "answer": 0,
+      "fact": "Jean-Michel Aulas a présidé l'OL de 1987 à 2023, transformant un club de deuxième division en habitué de l'Europe et faisant construire un nouveau stade."
+    },
+    {
+      "theme": "Aux origines de l'Olympique Lyonnais",
+      "level": 2,
+      "q": "En quelle année l'OL a-t-il été relégué en deuxième division pour la dernière fois ?",
+      "options": [
+        "1963",
+        "1975",
+        "1989",
+        "1983"
+      ],
+      "answer": 3,
+      "fact": "L'OL est descendu en 1983 et n'est remonté en première division qu'en 1989."
+    },
+    {
+      "theme": "Aux origines de l'Olympique Lyonnais",
+      "level": 3,
+      "q": "À quelle date l'Olympique Lyonnais a-t-il été fondé ?",
+      "options": [
+        "25 mars 1950",
+        "1er janvier 1950",
+        "3 août 1950",
+        "14 juillet 1950"
+      ],
+      "answer": 2,
+      "fact": "L'OL a été officiellement fondé le 3 août 1950 ; son premier titre de Ligue 1 est arrivé 52 ans plus tard, en 2002."
+    },
+    {
+      "theme": "Gerland et le Groupama Stadium",
+      "level": 1,
+      "q": "Dans quel stade l'OL joue-t-il depuis janvier 2016 ?",
+      "options": [
+        "Stade de la Beaujoire",
+        "Groupama Stadium",
+        "Stade de Gerland",
+        "Stade Geoffroy-Guichard"
+      ],
+      "answer": 1,
+      "fact": "Le Groupama Stadium, aussi appelé Parc OL, se situe à Décines-Charpieu et compte environ 59 000 places."
+    },
+    {
+      "theme": "Gerland et le Groupama Stadium",
+      "level": 1,
+      "q": "Dans quelle commune près de Lyon se trouve le stade de l'OL ?",
+      "options": [
+        "Décines-Charpieu",
+        "Villeurbanne",
+        "Bron",
+        "Vénissieux"
+      ],
+      "answer": 0,
+      "fact": "Le stade est situé à Décines-Charpieu, dans la Métropole de Lyon, à côté du centre d'entraînement du club."
+    },
+    {
+      "theme": "Gerland et le Groupama Stadium",
+      "level": 2,
+      "q": "En quelle année le nouveau stade de l'OL a-t-il été inauguré ?",
+      "options": [
+        "2012",
+        "2014",
+        "2018",
+        "2016"
+      ],
+      "answer": 3,
+      "fact": "Le premier match du nouveau stade a opposé l'OL à Troyes le 9 janvier 2016."
+    },
+    {
+      "theme": "Gerland et le Groupama Stadium",
+      "level": 2,
+      "q": "Quelle agence d'architecture a conçu le nouveau stade de l'OL ?",
+      "options": [
+        "Herzog & de Meuron",
+        "Foster + Partners",
+        "Populous",
+        "Zaha Hadid Architects"
+      ],
+      "answer": 2,
+      "fact": "L'agence Populous, auteure de plusieurs grands stades, a conçu le Groupama Stadium et son spectaculaire toit blanc."
+    },
+    {
+      "theme": "Gerland et le Groupama Stadium",
+      "level": 2,
+      "q": "Quel club l'OL a-t-il reçu pour le premier match de son nouveau stade, en janvier 2016 ?",
+      "options": [
+        "Marseille",
+        "Troyes",
+        "Nantes",
+        "Saint-Étienne"
+      ],
+      "answer": 1,
+      "fact": "L'OL a reçu Troyes en Ligue 1 le 9 janvier 2016 pour le premier match du Groupama Stadium."
+    },
+    {
+      "theme": "Gerland et le Groupama Stadium",
+      "level": 3,
+      "q": "Quelle demi-finale de l'Euro 2016 a été jouée dans le stade de l'OL ?",
+      "options": [
+        "Portugal - Pays de Galles",
+        "France - Allemagne",
+        "Allemagne - Italie",
+        "Pays de Galles - Belgique"
+      ],
+      "answer": 0,
+      "fact": "Le Portugal a battu le pays de Galles 2-0 à Lyon le 6 juillet 2016 pour atteindre la finale de l'Euro 2016."
+    },
+    {
+      "theme": "Gerland et le Groupama Stadium",
+      "level": 3,
+      "q": "Quelle finale européenne a été jouée dans le stade de l'OL en mai 2018 ?",
+      "options": [
+        "Finale de la Ligue des champions",
+        "Finale de la Coupe des vainqueurs de coupe",
+        "Finale de la Ligue des champions féminine",
+        "Finale de la Ligue Europa"
+      ],
+      "answer": 3,
+      "fact": "L'Atlético de Madrid a battu Marseille 3-0 en finale de la Ligue Europa 2018 au Groupama Stadium."
+    },
+    {
+      "theme": "Gerland et le Groupama Stadium",
+      "level": 3,
+      "q": "Quelle équipe a remporté la finale de la Coupe du monde féminine 2019 dans le stade de l'OL ?",
+      "options": [
+        "France",
+        "Angleterre",
+        "États-Unis",
+        "Pays-Bas"
+      ],
+      "answer": 2,
+      "fact": "Les États-Unis ont battu les Pays-Bas 2-0 en finale de la Coupe du monde féminine 2019 au Groupama Stadium."
+    },
+    {
+      "theme": "Sept titres de suite",
+      "level": 1,
+      "q": "Combien de titres de Ligue 1 l'OL a-t-il gagnés d'affilée entre 2002 et 2008 ?",
+      "options": [
+        "8",
+        "7",
+        "5",
+        "6"
+      ],
+      "answer": 1,
+      "fact": "L'OL a remporté sept titres consécutifs de champion de France entre 2002 et 2008, un record en Ligue 1."
+    },
+    {
+      "theme": "Sept titres de suite",
+      "level": 1,
+      "q": "Quel entraîneur a mené l'OL à son premier titre de Ligue 1 en 2002 ?",
+      "options": [
+        "Jacques Santini",
+        "Paul Le Guen",
+        "Gérard Houllier",
+        "Alain Perrin"
+      ],
+      "answer": 0,
+      "fact": "Jacques Santini a remporté le titre 2001-02, puis Paul Le Guen (trois), Gérard Houllier (deux) et Alain Perrin (un) ont poursuivi la série."
+    },
+    {
+      "theme": "Sept titres de suite",
+      "level": 2,
+      "q": "Quel club a mis fin à la série de l'OL en remportant la Ligue 1 2008-09 ?",
+      "options": [
+        "Marseille",
+        "Lille",
+        "Monaco",
+        "Bordeaux"
+      ],
+      "answer": 3,
+      "fact": "Bordeaux, entraîné par Laurent Blanc, a remporté le titre 2008-09 après sept années de domination de l'OL."
+    },
+    {
+      "theme": "Sept titres de suite",
+      "level": 2,
+      "q": "Quel milieu brésilien, célèbre pour ses coups francs, a remporté les sept titres ?",
+      "options": [
+        "Sonny Anderson",
+        "Fred",
+        "Juninho",
+        "Cris"
+      ],
+      "answer": 2,
+      "fact": "Juninho Pernambucano a marqué 100 buts avec l'OL et remporté sept titres de Ligue 1 entre 2002 et 2008."
+    },
+    {
+      "theme": "Sept titres de suite",
+      "level": 2,
+      "q": "Qui a marqué l'unique but de la victoire de l'OL face au Paris Saint-Germain en finale de la Coupe de France 2008 ?",
+      "options": [
+        "Fred",
+        "Sidney Govou",
+        "Juninho",
+        "Karim Benzema"
+      ],
+      "answer": 1,
+      "fact": "Le but de Sidney Govou a offert à l'OL une victoire 1-0 contre le PSG en finale 2008 et le doublé championnat-coupe."
+    },
+    {
+      "theme": "Sept titres de suite",
+      "level": 3,
+      "q": "Lors de quelle saison l'OL a-t-il réussi son premier doublé Ligue 1 - Coupe de France ?",
+      "options": [
+        "2007-08",
+        "2004-05",
+        "2005-06",
+        "2001-02"
+      ],
+      "answer": 0,
+      "fact": "En 2007-08, sous Alain Perrin, l'OL a remporté la Ligue 1 et la Coupe de France."
+    },
+    {
+      "theme": "Sept titres de suite",
+      "level": 3,
+      "q": "Quel gardien était titulaire lors des sept saisons de titre ?",
+      "options": [
+        "Hugo Lloris",
+        "Rémy Vercoutre",
+        "Mathieu Valverde",
+        "Grégory Coupet"
+      ],
+      "answer": 3,
+      "fact": "Grégory Coupet est arrivé à l'OL en 1997, a remporté sept titres de Ligue 1 et est parti à l'Atlético de Madrid en 2008."
+    },
+    {
+      "theme": "Sept titres de suite",
+      "level": 3,
+      "q": "Quel futur Ballon d'Or a été le meilleur buteur de l'OL lors de la saison du titre 2007-08 ?",
+      "options": [
+        "Sidney Govou",
+        "Fred",
+        "Karim Benzema",
+        "Hatem Ben Arfa"
+      ],
+      "answer": 2,
+      "fact": "Karim Benzema, né à Bron près de Lyon, est sorti du centre de formation de l'OL et a remporté le Ballon d'Or 2022."
+    },
+    {
+      "theme": "Coupes et soirées européennes",
+      "level": 1,
+      "q": "Combien de fois l'OL a-t-il remporté la Coupe de France ?",
+      "options": [
+        "9",
+        "5",
+        "3",
+        "7"
+      ],
+      "answer": 1,
+      "fact": "L'OL a remporté la Coupe de France en 1964, 1967, 1973, 2008 et 2012."
+    },
+    {
+      "theme": "Coupes et soirées européennes",
+      "level": 1,
+      "q": "Dans quelle compétition l'OL a-t-il battu Monaco en finale en 2001 ?",
+      "options": [
+        "Coupe de la Ligue",
+        "Coupe de France",
+        "Trophée des Champions",
+        "Coupe de l'UEFA"
+      ],
+      "answer": 0,
+      "fact": "L'OL a remporté son unique Coupe de la Ligue en 2001, en battant Monaco en finale."
+    },
+    {
+      "theme": "Coupes et soirées européennes",
+      "level": 2,
+      "q": "Quel club l'OL a-t-il battu en finale de la Coupe de France 2012 ?",
+      "options": [
+        "Nantes",
+        "Rennes",
+        "Bordeaux",
+        "Quevilly"
+      ],
+      "answer": 3,
+      "fact": "Lisandro López a marqué l'unique but de la victoire de l'OL 1-0 face à Quevilly au Stade de France en 2012."
+    },
+    {
+      "theme": "Coupes et soirées européennes",
+      "level": 2,
+      "q": "Quel club l'OL a-t-il éliminé en huitièmes de finale de la Ligue des champions 2010 ?",
+      "options": [
+        "Bayern Munich",
+        "Manchester United",
+        "Real Madrid",
+        "Barcelona"
+      ],
+      "answer": 2,
+      "fact": "L'OL a battu le Real Madrid 1-0 à domicile et fait 1-1 au Bernabéu pour atteindre les quarts de finale 2010."
+    },
+    {
+      "theme": "Coupes et soirées européennes",
+      "level": 2,
+      "q": "En quelle année l'OL a-t-il remporté sa première Coupe de France ?",
+      "options": [
+        "1973",
+        "1964",
+        "1958",
+        "1967"
+      ],
+      "answer": 1,
+      "fact": "L'OL a remporté sa première Coupe de France en 1964, en battant Bordeaux 2-0 en finale."
+    },
+    {
+      "theme": "Coupes et soirées européennes",
+      "level": 3,
+      "q": "Quel club l'OL a-t-il battu en finale de la Coupe de France 1967 ?",
+      "options": [
+        "Sochaux",
+        "Nantes",
+        "Bordeaux",
+        "Saint-Étienne"
+      ],
+      "answer": 0,
+      "fact": "L'OL a battu Sochaux 3-1 en finale 1967, trois ans après sa première Coupe de France en 1964."
+    },
+    {
+      "theme": "Coupes et soirées européennes",
+      "level": 3,
+      "q": "Quel club a éliminé l'OL en demi-finale de la Ligue des champions 2010 ?",
+      "options": [
+        "Inter Milan",
+        "Barcelona",
+        "Bordeaux",
+        "Bayern Munich"
+      ],
+      "answer": 3,
+      "fact": "Le Bayern Munich a éliminé l'OL 4-0 au total en demi-finale 2010, avec un triplé d'Olić à Lyon."
+    },
+    {
+      "theme": "Coupes et soirées européennes",
+      "level": 3,
+      "q": "Quel club anglais l'OL a-t-il battu 3-1 en quart de finale de la Ligue des champions 2020 à Lisbonne ?",
+      "options": [
+        "Chelsea",
+        "Tottenham Hotspur",
+        "Manchester City",
+        "Liverpool"
+      ],
+      "answer": 2,
+      "fact": "L'OL a battu Manchester City 3-1 en match sec à Lisbonne en août 2020 pour atteindre les demi-finales."
+    },
+    {
+      "theme": "Idoles de Gerland",
+      "level": 1,
+      "q": "Qui est le meilleur buteur de l'histoire de l'OL ?",
+      "options": [
+        "Bernard Lacombe",
+        "Fleury Di Nallo",
+        "Serge Chiesa",
+        "Juninho"
+      ],
+      "answer": 1,
+      "fact": "Fleury Di Nallo a marqué plus de 220 buts sous le maillot de l'OL entre 1960 et 1975."
+    },
+    {
+      "theme": "Idoles de Gerland",
+      "level": 1,
+      "q": "Quel joueur formé à l'OL a remporté le Ballon d'Or 2022 ?",
+      "options": [
+        "Karim Benzema",
+        "Alexandre Lacazette",
+        "Nabil Fekir",
+        "Hatem Ben Arfa"
+      ],
+      "answer": 0,
+      "fact": "Karim Benzema a grandi à Bron, est sorti du centre de formation de l'OL et est parti au Real Madrid en 2009."
+    },
+    {
+      "theme": "Idoles de Gerland",
+      "level": 2,
+      "q": "Quel milieu a disputé le plus de matches dans l'histoire de l'OL ?",
+      "options": [
+        "Fleury Di Nallo",
+        "Juninho",
+        "Sidney Govou",
+        "Serge Chiesa"
+      ],
+      "answer": 3,
+      "fact": "Serge Chiesa a joué plus de 500 matches avec l'OL entre 1969 et 1983."
+    },
+    {
+      "theme": "Idoles de Gerland",
+      "level": 2,
+      "q": "Quel futur sélectionneur champion du monde avec la France a entraîné l'OL de 1976 à 1980 ?",
+      "options": [
+        "Raymond Domenech",
+        "Laurent Blanc",
+        "Aimé Jacquet",
+        "Didier Deschamps"
+      ],
+      "answer": 2,
+      "fact": "Aimé Jacquet a entraîné l'OL avant de mener la France au titre de champion du monde en 1998."
+    },
+    {
+      "theme": "Idoles de Gerland",
+      "level": 2,
+      "q": "Quel attaquant brésilien menait l'attaque de l'OL lors du premier titre de Ligue 1 en 2002 ?",
+      "options": [
+        "Cris",
+        "Sonny Anderson",
+        "Fred",
+        "Juninho"
+      ],
+      "answer": 1,
+      "fact": "Sonny Anderson a joué à l'OL au début des années 2000 et remporté les titres de champion 2002 et 2003."
+    },
+    {
+      "theme": "Idoles de Gerland",
+      "level": 3,
+      "q": "Quel milieu de l'OL a été élu joueur de l'année de Ligue 1 en 2005 avant de rejoindre Chelsea ?",
+      "options": [
+        "Michael Essien",
+        "Juninho",
+        "Mahamadou Diarra",
+        "Florent Malouda"
+      ],
+      "answer": 0,
+      "fact": "Michael Essien a remporté le trophée UNFP de joueur de l'année de Ligue 1 en 2005 et rejoint Chelsea à l'été."
+    },
+    {
+      "theme": "Idoles de Gerland",
+      "level": 3,
+      "q": "Quel club anglais Alexandre Lacazette a-t-il rejoint en quittant l'OL en 2017 ?",
+      "options": [
+        "Tottenham Hotspur",
+        "Liverpool",
+        "Chelsea",
+        "Arsenal"
+      ],
+      "answer": 3,
+      "fact": "Alexandre Lacazette a rejoint Arsenal en 2017 puis est revenu à l'OL en 2022."
+    },
+    {
+      "theme": "Idoles de Gerland",
+      "level": 3,
+      "q": "Quel joueur de l'OL a marqué le but de l'égalisation lors du 1-1 au Bernabéu en huitième de finale de la Ligue des champions 2010 ?",
+      "options": [
+        "Sidney Govou",
+        "Lisandro López",
+        "Miralem Pjanić",
+        "Juninho"
+      ],
+      "answer": 2,
+      "fact": "Le but de Miralem Pjanić au Bernabéu a aidé l'OL à éliminer le Real Madrid en 2010."
+    },
+    {
+      "theme": "L'OL Féminin, reines d'Europe",
+      "level": 1,
+      "q": "Combien de titres de champion de France consécutifs l'équipe féminine de l'OL a-t-elle gagnés de 2007 à 2020 ?",
+      "options": [
+        "17",
+        "14",
+        "8",
+        "10"
+      ],
+      "answer": 1,
+      "fact": "L'équipe féminine de l'OL a remporté 14 titres consécutifs de championne de France de 2007 à 2020, avant que le PSG ne prenne celui de 2020-21."
+    },
+    {
+      "theme": "L'OL Féminin, reines d'Europe",
+      "level": 1,
+      "q": "Quelle attaquante norvégienne, première lauréate du Ballon d'Or féminin, a joué à l'OL ?",
+      "options": [
+        "Ada Hegerberg",
+        "Megan Rapinoe",
+        "Sam Kerr",
+        "Alex Morgan"
+      ],
+      "answer": 0,
+      "fact": "Ada Hegerberg a rejoint l'OL en 2014 et remporté le premier Ballon d'Or féminin en 2018."
+    },
+    {
+      "theme": "L'OL Féminin, reines d'Europe",
+      "level": 2,
+      "q": "Quel club a mis fin à la série de 14 ans de l'OL en remportant le championnat de France 2020-21 ?",
+      "options": [
+        "Lille",
+        "Bordeaux",
+        "Montpellier",
+        "Paris Saint-Germain"
+      ],
+      "answer": 3,
+      "fact": "Le Paris Saint-Germain a remporté le titre de Division 1 Féminine 2020-21, mettant fin à la longue série de l'OL."
+    },
+    {
+      "theme": "L'OL Féminin, reines d'Europe",
+      "level": 2,
+      "q": "Quelle ancienne joueuse de l'OL a entraîné l'équipe féminine jusqu'au titre en Ligue des champions 2022 ?",
+      "options": [
+        "Sandrine Soubeyrand",
+        "Camille Abily",
+        "Sonia Bompastor",
+        "Corinne Diacre"
+      ],
+      "answer": 2,
+      "fact": "Sonia Bompastor, ancienne capitaine de l'OL, a mené l'équipe à une victoire 3-1 contre Barcelone en finale 2022."
+    },
+    {
+      "theme": "L'OL Féminin, reines d'Europe",
+      "level": 3,
+      "q": "Combien de Ligues des champions féminines l'OL avait-il remportées fin 2023 ?",
+      "options": [
+        "10",
+        "8",
+        "5",
+        "6"
+      ],
+      "answer": 1,
+      "fact": "L'OL a remporté la Ligue des champions féminine en 2011, 2012, 2016, 2017, 2018, 2019, 2020 et 2022."
+    },
+    {
+      "theme": "L'OL Féminin, reines d'Europe",
+      "level": 3,
+      "q": "En quelle année l'OL a-t-il absorbé l'équipe féminine du FC Lyon ?",
+      "options": [
+        "2004",
+        "1999",
+        "2007",
+        "2010"
+      ],
+      "answer": 0,
+      "fact": "L'OL a absorbé le FC Lyon en 2004 et remporté son premier titre de championne de France sous le nom de l'OL en 2007."
+    },
+    {
+      "theme": "L'OL Féminin, reines d'Europe",
+      "level": 3,
+      "q": "Quelle défenseure a été capitaine de l'équipe féminine de l'OL pendant son règne en Ligue des champions ?",
+      "options": [
+        "Camille Abily",
+        "Sarah Bouhaddi",
+        "Eugénie Le Sommer",
+        "Wendie Renard"
+      ],
+      "answer": 3,
+      "fact": "Wendie Renard a rejoint l'OL en 2006 et remporté huit Ligues des champions féminines avec le club."
+    },
+    {
+      "theme": "Derby, tribunes et la ville de Lyon",
+      "level": 1,
+      "q": "Quel club est le rival historique de l'OL ?",
+      "options": [
+        "Olympique de Marseille",
+        "FC Nantes",
+        "AS Saint-Étienne",
+        "Paris Saint-Germain"
+      ],
+      "answer": 2,
+      "fact": "L'OL et l'AS Saint-Étienne disputent l'un des derbies les plus chauds de France."
+    },
+    {
+      "theme": "Derby, tribunes et la ville de Lyon",
+      "level": 1,
+      "q": "Quel animal figure sur l'écusson de l'Olympique Lyonnais ?",
+      "options": [
+        "Taureau",
+        "Lion",
+        "Aigle",
+        "Loup"
+      ],
+      "answer": 1,
+      "fact": "Le lion est le symbole de la ville de Lyon et figure sur l'écusson de l'OL aux côtés des initiales du club."
+    },
+    {
+      "theme": "Derby, tribunes et la ville de Lyon",
+      "level": 2,
+      "q": "Quel groupe de supporters fondé en 1987 est le groupe ultra le plus connu de l'OL ?",
+      "options": [
+        "Bad Gones",
+        "Lyon 1950",
+        "Les Canaris",
+        "Les Dogues"
+      ],
+      "answer": 0,
+      "fact": "Les Bad Gones ont été fondés en 1987 et soutiennent l'équipe depuis le Virage Nord."
+    },
+    {
+      "theme": "Derby, tribunes et la ville de Lyon",
+      "level": 2,
+      "q": "Quelle basilique domine Lyon depuis la colline de Fourvière ?",
+      "options": [
+        "Cathédrale Saint-Jean",
+        "Basilique Saint-Martin d'Ainay",
+        "Église Saint-Bonaventure",
+        "Notre-Dame de Fourvière"
+      ],
+      "answer": 3,
+      "fact": "Notre-Dame de Fourvière, construite à la fin du XIXe siècle, est l'un des monuments les plus célèbres de Lyon."
+    },
+    {
+      "theme": "Derby, tribunes et la ville de Lyon",
+      "level": 2,
+      "q": "Quels deux fleuves se rejoignent à Lyon ?",
+      "options": [
+        "Loire et Allier",
+        "Garonne et Dordogne",
+        "Rhône et Saône",
+        "Seine et Marne"
+      ],
+      "answer": 2,
+      "fact": "Lyon s'est développée sur la Presqu'île, entre le Rhône et la Saône."
+    },
+    {
+      "theme": "Derby, tribunes et la ville de Lyon",
+      "level": 3,
+      "q": "Quel architecte lyonnais a conçu le Stade de Gerland d'origine dans les années 1920 ?",
+      "options": [
+        "Jean Nouvel",
+        "Tony Garnier",
+        "Gustave Eiffel",
+        "Le Corbusier"
+      ],
+      "answer": 1,
+      "fact": "Le Stade de Gerland a ouvert en 1926 et a été conçu par Tony Garnier ; l'OL y a joué de 1950 à 2015."
+    },
+    {
+      "theme": "Derby, tribunes et la ville de Lyon",
+      "level": 3,
+      "q": "Quel sculpteur a réalisé la fontaine de la place des Terreaux à Lyon ?",
+      "options": [
+        "Frédéric Auguste Bartholdi",
+        "Auguste Rodin",
+        "Jean-Baptiste Carpeaux",
+        "Antoine Coysevox"
+      ],
+      "answer": 0,
+      "fact": "Bartholdi, le sculpteur de la statue de la Liberté, a créé la fontaine devant l'hôtel de ville de Lyon."
+    }
+  ]
+}

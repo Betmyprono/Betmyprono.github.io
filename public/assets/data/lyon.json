@@ -1,0 +1,694 @@
+{
+  "id": "lyon",
+  "questions": [
+    {
+      "theme": "Origins of Olympique Lyonnais",
+      "level": 1,
+      "q": "In which year was Olympique Lyonnais founded?",
+      "options": [
+        "1950",
+        "1899",
+        "1926",
+        "1968"
+      ],
+      "answer": 0,
+      "fact": "OL were founded on 3 August 1950, taking over the football section of Lyon Olympique Universitaire (LOU)."
+    },
+    {
+      "theme": "Origins of Olympique Lyonnais",
+      "level": 1,
+      "q": "In which city is Olympique Lyonnais based?",
+      "options": [
+        "Saint-Étienne",
+        "Marseille",
+        "Grenoble",
+        "Lyon"
+      ],
+      "answer": 3,
+      "fact": "OL play for Lyon, the city at the confluence of the Rhône and the Saône, often called the capital of the Gauls."
+    },
+    {
+      "theme": "Origins of Olympique Lyonnais",
+      "level": 1,
+      "q": "What is OL's nickname in Lyonnais dialect?",
+      "options": [
+        "Les Dogues",
+        "Les Merlus",
+        "Les Gones",
+        "Les Canaris"
+      ],
+      "answer": 2,
+      "fact": "Gone means 'kid' in Lyonnais dialect, and OL's supporters still call the club Les Gones."
+    },
+    {
+      "theme": "Origins of Olympique Lyonnais",
+      "level": 2,
+      "q": "From which club did Olympique Lyonnais emerge in 1950?",
+      "options": [
+        "ASVEL",
+        "Lyon Olympique Universitaire (LOU)",
+        "FC Lyon",
+        "Lyon La Duchère"
+      ],
+      "answer": 1,
+      "fact": "Lyon Olympique Universitaire (LOU) was a multi-sports club; its football section became Olympique Lyonnais in 1950."
+    },
+    {
+      "theme": "Origins of Olympique Lyonnais",
+      "level": 2,
+      "q": "In which year did Jean-Michel Aulas become president of OL?",
+      "options": [
+        "1987",
+        "1983",
+        "1991",
+        "1995"
+      ],
+      "answer": 0,
+      "fact": "Aulas led OL from 1987 to 2023, turning a second-division club into a European regular and building a new stadium."
+    },
+    {
+      "theme": "Origins of Olympique Lyonnais",
+      "level": 2,
+      "q": "In which year was OL relegated to the second division for the last time?",
+      "options": [
+        "1963",
+        "1975",
+        "1989",
+        "1983"
+      ],
+      "answer": 3,
+      "fact": "OL were relegated in 1983 and did not return to the top flight until 1989."
+    },
+    {
+      "theme": "Origins of Olympique Lyonnais",
+      "level": 3,
+      "q": "On which date was Olympique Lyonnais founded?",
+      "options": [
+        "25 March 1950",
+        "1 January 1950",
+        "3 August 1950",
+        "14 July 1950"
+      ],
+      "answer": 2,
+      "fact": "OL were officially founded on 3 August 1950; their first Ligue 1 title came 52 years later, in 2002."
+    },
+    {
+      "theme": "Gerland and Groupama Stadium",
+      "level": 1,
+      "q": "Which stadium has OL played in since January 2016?",
+      "options": [
+        "Stade de la Beaujoire",
+        "Groupama Stadium",
+        "Stade de Gerland",
+        "Stade Geoffroy-Guichard"
+      ],
+      "answer": 1,
+      "fact": "Groupama Stadium, also called Parc OL, stands in Décines-Charpieu and holds around 59,000 fans."
+    },
+    {
+      "theme": "Gerland and Groupama Stadium",
+      "level": 1,
+      "q": "In which town near Lyon is OL's stadium located?",
+      "options": [
+        "Décines-Charpieu",
+        "Villeurbanne",
+        "Bron",
+        "Vénissieux"
+      ],
+      "answer": 0,
+      "fact": "The stadium is in Décines-Charpieu, in the Métropole de Lyon, next to the club's training centre."
+    },
+    {
+      "theme": "Gerland and Groupama Stadium",
+      "level": 2,
+      "q": "In which year was OL's new stadium inaugurated?",
+      "options": [
+        "2012",
+        "2014",
+        "2018",
+        "2016"
+      ],
+      "answer": 3,
+      "fact": "The first match at the new stadium was OL against Troyes on 9 January 2016."
+    },
+    {
+      "theme": "Gerland and Groupama Stadium",
+      "level": 2,
+      "q": "Which architecture firm designed OL's new stadium?",
+      "options": [
+        "Herzog & de Meuron",
+        "Foster + Partners",
+        "Populous",
+        "Zaha Hadid Architects"
+      ],
+      "answer": 2,
+      "fact": "Populous, the firm behind several major stadiums, designed the Groupama Stadium with its striking white roof."
+    },
+    {
+      "theme": "Gerland and Groupama Stadium",
+      "level": 2,
+      "q": "Which club did OL host in the first match at their new stadium in January 2016?",
+      "options": [
+        "Marseille",
+        "Troyes",
+        "Nantes",
+        "Saint-Étienne"
+      ],
+      "answer": 1,
+      "fact": "OL hosted Troyes in Ligue 1 on 9 January 2016 for the first match at the Groupama Stadium."
+    },
+    {
+      "theme": "Gerland and Groupama Stadium",
+      "level": 3,
+      "q": "Which Euro 2016 semi-final was played at OL's stadium?",
+      "options": [
+        "Portugal vs Wales",
+        "France vs Germany",
+        "Germany vs Italy",
+        "Wales vs Belgium"
+      ],
+      "answer": 0,
+      "fact": "Portugal beat Wales 2-0 in Lyon on 6 July 2016 to reach the Euro 2016 final."
+    },
+    {
+      "theme": "Gerland and Groupama Stadium",
+      "level": 3,
+      "q": "Which European final was played at OL's stadium in May 2018?",
+      "options": [
+        "Champions League final",
+        "Cup Winners' Cup final",
+        "Women's Champions League final",
+        "Europa League final"
+      ],
+      "answer": 3,
+      "fact": "Atlético Madrid beat Marseille 3-0 in the 2018 Europa League final at Groupama Stadium."
+    },
+    {
+      "theme": "Gerland and Groupama Stadium",
+      "level": 3,
+      "q": "Which team won the 2019 Women's World Cup final at OL's stadium?",
+      "options": [
+        "France",
+        "England",
+        "United States",
+        "Netherlands"
+      ],
+      "answer": 2,
+      "fact": "The United States beat the Netherlands 2-0 in the 2019 Women's World Cup final at Groupama Stadium."
+    },
+    {
+      "theme": "Seven titles in a row",
+      "level": 1,
+      "q": "How many Ligue 1 titles did OL win in a row between 2002 and 2008?",
+      "options": [
+        "8",
+        "7",
+        "5",
+        "6"
+      ],
+      "answer": 1,
+      "fact": "OL won seven consecutive French league titles from 2002 to 2008, a record in Ligue 1."
+    },
+    {
+      "theme": "Seven titles in a row",
+      "level": 1,
+      "q": "Which coach led OL to their first Ligue 1 title in 2002?",
+      "options": [
+        "Jacques Santini",
+        "Paul Le Guen",
+        "Gérard Houllier",
+        "Alain Perrin"
+      ],
+      "answer": 0,
+      "fact": "Jacques Santini won the 2001-02 title, then Paul Le Guen (three), Gérard Houllier (two) and Alain Perrin (one) kept the run going."
+    },
+    {
+      "theme": "Seven titles in a row",
+      "level": 2,
+      "q": "Which club ended OL's streak by winning the 2008-09 Ligue 1 title?",
+      "options": [
+        "Marseille",
+        "Lille",
+        "Monaco",
+        "Bordeaux"
+      ],
+      "answer": 3,
+      "fact": "Bordeaux, coached by Laurent Blanc, won the 2008-09 title after seven years of OL dominance."
+    },
+    {
+      "theme": "Seven titles in a row",
+      "level": 2,
+      "q": "Which Brazilian midfielder, famous for his free kicks, won all seven titles?",
+      "options": [
+        "Sonny Anderson",
+        "Fred",
+        "Juninho",
+        "Cris"
+      ],
+      "answer": 2,
+      "fact": "Juninho Pernambucano scored 100 goals for OL and won seven Ligue 1 titles between 2002 and 2008."
+    },
+    {
+      "theme": "Seven titles in a row",
+      "level": 2,
+      "q": "Who scored the only goal as OL beat Paris Saint-Germain in the 2008 Coupe de France final?",
+      "options": [
+        "Fred",
+        "Sidney Govou",
+        "Juninho",
+        "Karim Benzema"
+      ],
+      "answer": 1,
+      "fact": "Sidney Govou's goal gave OL a 1-0 win over PSG in the 2008 final and completed the league and cup double."
+    },
+    {
+      "theme": "Seven titles in a row",
+      "level": 3,
+      "q": "Which season did OL win their first Ligue 1 and Coupe de France double?",
+      "options": [
+        "2007-08",
+        "2004-05",
+        "2005-06",
+        "2001-02"
+      ],
+      "answer": 0,
+      "fact": "In 2007-08, under Alain Perrin, OL won both Ligue 1 and the Coupe de France."
+    },
+    {
+      "theme": "Seven titles in a row",
+      "level": 3,
+      "q": "Which goalkeeper was first choice for all seven title seasons?",
+      "options": [
+        "Hugo Lloris",
+        "Rémy Vercoutre",
+        "Mathieu Valverde",
+        "Grégory Coupet"
+      ],
+      "answer": 3,
+      "fact": "Grégory Coupet joined OL in 1997, won seven Ligue 1 titles and left for Atlético Madrid in 2008."
+    },
+    {
+      "theme": "Seven titles in a row",
+      "level": 3,
+      "q": "Which future Ballon d'Or winner was OL's top scorer in the 2007-08 title season?",
+      "options": [
+        "Sidney Govou",
+        "Fred",
+        "Karim Benzema",
+        "Hatem Ben Arfa"
+      ],
+      "answer": 2,
+      "fact": "Karim Benzema, born in Bron near Lyon, came through OL's academy and later won the 2022 Ballon d'Or."
+    },
+    {
+      "theme": "Cups and European nights",
+      "level": 1,
+      "q": "How many times has OL won the Coupe de France?",
+      "options": [
+        "9",
+        "5",
+        "3",
+        "7"
+      ],
+      "answer": 1,
+      "fact": "OL won the Coupe de France in 1964, 1967, 1973, 2008 and 2012."
+    },
+    {
+      "theme": "Cups and European nights",
+      "level": 1,
+      "q": "In which competition did OL beat Monaco in the 2001 final?",
+      "options": [
+        "Coupe de la Ligue",
+        "Coupe de France",
+        "Trophée des Champions",
+        "UEFA Cup"
+      ],
+      "answer": 0,
+      "fact": "OL won their only Coupe de la Ligue in 2001, beating Monaco in the final."
+    },
+    {
+      "theme": "Cups and European nights",
+      "level": 2,
+      "q": "Which club did OL beat in the 2012 Coupe de France final?",
+      "options": [
+        "Nantes",
+        "Rennes",
+        "Bordeaux",
+        "Quevilly"
+      ],
+      "answer": 3,
+      "fact": "Lisandro López scored the only goal as OL beat Quevilly 1-0 at the Stade de France in 2012."
+    },
+    {
+      "theme": "Cups and European nights",
+      "level": 2,
+      "q": "Which club did OL beat in the 2010 Champions League round of 16?",
+      "options": [
+        "Bayern Munich",
+        "Manchester United",
+        "Real Madrid",
+        "Barcelona"
+      ],
+      "answer": 2,
+      "fact": "OL beat Real Madrid 1-0 at home and drew 1-1 at the Bernabéu to reach the 2010 quarter-finals."
+    },
+    {
+      "theme": "Cups and European nights",
+      "level": 2,
+      "q": "In which year did OL win their first Coupe de France?",
+      "options": [
+        "1973",
+        "1964",
+        "1958",
+        "1967"
+      ],
+      "answer": 1,
+      "fact": "OL won their first Coupe de France in 1964, beating Bordeaux 2-0 in the final."
+    },
+    {
+      "theme": "Cups and European nights",
+      "level": 3,
+      "q": "Which club did OL beat in the 1967 Coupe de France final?",
+      "options": [
+        "Sochaux",
+        "Nantes",
+        "Bordeaux",
+        "Saint-Étienne"
+      ],
+      "answer": 0,
+      "fact": "OL beat Sochaux 3-1 in the 1967 final, three years after their first Coupe de France win in 1964."
+    },
+    {
+      "theme": "Cups and European nights",
+      "level": 3,
+      "q": "Which club knocked OL out in the 2010 Champions League semi-final?",
+      "options": [
+        "Inter Milan",
+        "Barcelona",
+        "Bordeaux",
+        "Bayern Munich"
+      ],
+      "answer": 3,
+      "fact": "Bayern Munich beat OL 4-0 on aggregate in the 2010 semi-final, with Olić scoring a hat-trick in Lyon."
+    },
+    {
+      "theme": "Cups and European nights",
+      "level": 3,
+      "q": "Which English club did OL beat 3-1 in the 2020 Champions League quarter-final in Lisbon?",
+      "options": [
+        "Chelsea",
+        "Tottenham Hotspur",
+        "Manchester City",
+        "Liverpool"
+      ],
+      "answer": 2,
+      "fact": "OL beat Manchester City 3-1 in a single match in Lisbon in August 2020 to reach the semi-finals."
+    },
+    {
+      "theme": "Idols of Gerland",
+      "level": 1,
+      "q": "Who is OL's all-time top scorer?",
+      "options": [
+        "Bernard Lacombe",
+        "Fleury Di Nallo",
+        "Serge Chiesa",
+        "Juninho"
+      ],
+      "answer": 1,
+      "fact": "Fleury Di Nallo scored more than 220 goals for OL between 1960 and 1975."
+    },
+    {
+      "theme": "Idols of Gerland",
+      "level": 1,
+      "q": "Which OL academy graduate won the 2022 Ballon d'Or?",
+      "options": [
+        "Karim Benzema",
+        "Alexandre Lacazette",
+        "Nabil Fekir",
+        "Hatem Ben Arfa"
+      ],
+      "answer": 0,
+      "fact": "Karim Benzema grew up in Bron, came through OL's academy and left for Real Madrid in 2009."
+    },
+    {
+      "theme": "Idols of Gerland",
+      "level": 2,
+      "q": "Which midfielder made the most appearances in OL's history?",
+      "options": [
+        "Fleury Di Nallo",
+        "Juninho",
+        "Sidney Govou",
+        "Serge Chiesa"
+      ],
+      "answer": 3,
+      "fact": "Serge Chiesa played more than 500 matches for OL between 1969 and 1983."
+    },
+    {
+      "theme": "Idols of Gerland",
+      "level": 2,
+      "q": "Which future France World Cup-winning coach managed OL from 1976 to 1980?",
+      "options": [
+        "Raymond Domenech",
+        "Laurent Blanc",
+        "Aimé Jacquet",
+        "Didier Deschamps"
+      ],
+      "answer": 2,
+      "fact": "Aimé Jacquet coached OL before leading France to the 1998 World Cup title."
+    },
+    {
+      "theme": "Idols of Gerland",
+      "level": 2,
+      "q": "Which Brazilian striker led OL's attack when they won their first Ligue 1 title in 2002?",
+      "options": [
+        "Cris",
+        "Sonny Anderson",
+        "Fred",
+        "Juninho"
+      ],
+      "answer": 1,
+      "fact": "Sonny Anderson played for OL in the early 2000s and won the 2002 and 2003 league titles."
+    },
+    {
+      "theme": "Idols of Gerland",
+      "level": 3,
+      "q": "Which OL midfielder was named Ligue 1 Player of the Year in 2005 before joining Chelsea?",
+      "options": [
+        "Michael Essien",
+        "Juninho",
+        "Mahamadou Diarra",
+        "Florent Malouda"
+      ],
+      "answer": 0,
+      "fact": "Michael Essien won the UNFP Ligue 1 Player of the Year award in 2005 and joined Chelsea that summer."
+    },
+    {
+      "theme": "Idols of Gerland",
+      "level": 3,
+      "q": "Which English club did Alexandre Lacazette join when he left OL in 2017?",
+      "options": [
+        "Tottenham Hotspur",
+        "Liverpool",
+        "Chelsea",
+        "Arsenal"
+      ],
+      "answer": 3,
+      "fact": "Alexandre Lacazette joined Arsenal in 2017 and returned to OL in 2022."
+    },
+    {
+      "theme": "Idols of Gerland",
+      "level": 3,
+      "q": "Which OL player scored the equaliser in the 1-1 draw at Real Madrid in the 2010 Champions League round of 16?",
+      "options": [
+        "Sidney Govou",
+        "Lisandro López",
+        "Miralem Pjanić",
+        "Juninho"
+      ],
+      "answer": 2,
+      "fact": "Miralem Pjanić's goal at the Bernabéu helped OL knock Real Madrid out in 2010."
+    },
+    {
+      "theme": "OL Féminin: queens of Europe",
+      "level": 1,
+      "q": "How many French league titles in a row did OL's women's team win from 2007 to 2020?",
+      "options": [
+        "17",
+        "14",
+        "8",
+        "10"
+      ],
+      "answer": 1,
+      "fact": "OL's women won 14 consecutive French league titles from 2007 to 2020 before PSG took the 2020-21 title."
+    },
+    {
+      "theme": "OL Féminin: queens of Europe",
+      "level": 1,
+      "q": "Which Norwegian striker, the first Women's Ballon d'Or winner, played for OL?",
+      "options": [
+        "Ada Hegerberg",
+        "Megan Rapinoe",
+        "Sam Kerr",
+        "Alex Morgan"
+      ],
+      "answer": 0,
+      "fact": "Ada Hegerberg joined OL in 2014 and won the first Women's Ballon d'Or in 2018."
+    },
+    {
+      "theme": "OL Féminin: queens of Europe",
+      "level": 2,
+      "q": "Which club ended OL's 14-year run by winning the 2020-21 French league title?",
+      "options": [
+        "Lille",
+        "Bordeaux",
+        "Montpellier",
+        "Paris Saint-Germain"
+      ],
+      "answer": 3,
+      "fact": "Paris Saint-Germain won the 2020-21 Division 1 Féminine title, ending OL's long streak."
+    },
+    {
+      "theme": "OL Féminin: queens of Europe",
+      "level": 2,
+      "q": "Which former OL player coached the women's team to the 2022 Champions League title?",
+      "options": [
+        "Sandrine Soubeyrand",
+        "Camille Abily",
+        "Sonia Bompastor",
+        "Corinne Diacre"
+      ],
+      "answer": 2,
+      "fact": "Sonia Bompastor, a former OL captain, led the team to a 3-1 win over Barcelona in the 2022 final."
+    },
+    {
+      "theme": "OL Féminin: queens of Europe",
+      "level": 3,
+      "q": "How many Women's Champions League titles had OL won by the end of 2023?",
+      "options": [
+        "10",
+        "8",
+        "5",
+        "6"
+      ],
+      "answer": 1,
+      "fact": "OL won the Women's Champions League in 2011, 2012, 2016, 2017, 2018, 2019, 2020 and 2022."
+    },
+    {
+      "theme": "OL Féminin: queens of Europe",
+      "level": 3,
+      "q": "In which year did OL take over FC Lyon's women's team?",
+      "options": [
+        "2004",
+        "1999",
+        "2007",
+        "2010"
+      ],
+      "answer": 0,
+      "fact": "OL absorbed FC Lyon in 2004 and won their first French league title as OL in 2007."
+    },
+    {
+      "theme": "OL Féminin: queens of Europe",
+      "level": 3,
+      "q": "Which defender captained OL's women's team through their Champions League run?",
+      "options": [
+        "Camille Abily",
+        "Sarah Bouhaddi",
+        "Eugénie Le Sommer",
+        "Wendie Renard"
+      ],
+      "answer": 3,
+      "fact": "Wendie Renard joined OL in 2006 and won eight Women's Champions League titles with the club."
+    },
+    {
+      "theme": "Derby, stands and the city of Lyon",
+      "level": 1,
+      "q": "Which club is OL's historic rival?",
+      "options": [
+        "Olympique de Marseille",
+        "FC Nantes",
+        "AS Saint-Étienne",
+        "Paris Saint-Germain"
+      ],
+      "answer": 2,
+      "fact": "OL and AS Saint-Étienne contest one of France's fiercest derbies."
+    },
+    {
+      "theme": "Derby, stands and the city of Lyon",
+      "level": 1,
+      "q": "Which animal appears on the Olympique Lyonnais crest?",
+      "options": [
+        "Bull",
+        "Lion",
+        "Eagle",
+        "Wolf"
+      ],
+      "answer": 1,
+      "fact": "The lion is the symbol of the city of Lyon and features on the OL badge, alongside the club's initials."
+    },
+    {
+      "theme": "Derby, stands and the city of Lyon",
+      "level": 2,
+      "q": "Which supporters' group founded in 1987 is OL's best-known ultras group?",
+      "options": [
+        "Bad Gones",
+        "Lyon 1950",
+        "Les Canaris",
+        "Les Dogues"
+      ],
+      "answer": 0,
+      "fact": "Bad Gones were founded in 1987 and support the team from the Virage Nord."
+    },
+    {
+      "theme": "Derby, stands and the city of Lyon",
+      "level": 2,
+      "q": "Which basilica overlooks Lyon from the Fourvière hill?",
+      "options": [
+        "Cathédrale Saint-Jean",
+        "Basilique Saint-Martin d'Ainay",
+        "Église Saint-Bonaventure",
+        "Notre-Dame de Fourvière"
+      ],
+      "answer": 3,
+      "fact": "Notre-Dame de Fourvière, built in the late 19th century, is one of Lyon's most famous landmarks."
+    },
+    {
+      "theme": "Derby, stands and the city of Lyon",
+      "level": 2,
+      "q": "Which two rivers meet in Lyon?",
+      "options": [
+        "Loire and Allier",
+        "Garonne and Dordogne",
+        "Rhône and Saône",
+        "Seine and Marne"
+      ],
+      "answer": 2,
+      "fact": "Lyon grew on the Presqu'île between the Rhône and the Saône."
+    },
+    {
+      "theme": "Derby, stands and the city of Lyon",
+      "level": 3,
+      "q": "Which Lyonnais architect designed the original Stade de Gerland in the 1920s?",
+      "options": [
+        "Jean Nouvel",
+        "Tony Garnier",
+        "Gustave Eiffel",
+        "Le Corbusier"
+      ],
+      "answer": 1,
+      "fact": "Stade de Gerland opened in 1926 and was designed by Tony Garnier; OL played there from 1950 to 2015."
+    },
+    {
+      "theme": "Derby, stands and the city of Lyon",
+      "level": 3,
+      "q": "Which sculptor made the fountain on Place des Terreaux in Lyon?",
+      "options": [
+        "Frédéric Auguste Bartholdi",
+        "Auguste Rodin",
+        "Jean-Baptiste Carpeaux",
+        "Antoine Coysevox"
+      ],
+      "answer": 0,
+      "fact": "Bartholdi, the sculptor of the Statue of Liberty, created the fountain in front of Lyon's Hôtel de Ville."
+    }
+  ]
+}

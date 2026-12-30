@@ -6,7 +6,7 @@ export const site = {
   shortName: "Three Lions Quiz",
   tagline: "The England football quiz",
   description:
-    "One hundred and forty-four fan-made football quizzes: England, twenty Premier League clubs, twenty-four Championship clubs, twenty-four League One clubs, twenty-four League Two clubs, eleven amateur clubs, twenty-six European giants from seven countries, Boca Juniors, River Plate, Independiente, Racing Club, Flamengo, Palmeiras, Corinthians, São Paulo, Santos and Peñarol in Latin America, E.C. Maresia in the Amateur tab for Brazil and three Football culture quizzes. 7534 questions, four formats and four ways to play.",
+    "One hundred and forty-five fan-made football quizzes: England, twenty Premier League clubs, twenty-four Championship clubs, twenty-four League One clubs, twenty-four League Two clubs, eleven amateur clubs, twenty-seven European giants from seven countries, Boca Juniors, River Plate, Independiente, Racing Club, Flamengo, Palmeiras, Corinthians, São Paulo, Santos and Peñarol in Latin America, E.C. Maresia in the Amateur tab for Brazil and three Football culture quizzes. 7587 questions, four formats and four ways to play.",
   url: "https://betmyprono.github.io",
   // The Cloudflare Worker on Freebuff serves rooms, visits and analytics.
   apiBase: "https://football-quizz-threelions.freebuff.site",
@@ -47,7 +47,7 @@ export const categories = [
     id: "europe",
     label: "Europe",
     aria: "European clubs",
-    blurb: "Twenty-six giants from seven countries. Pick a country, then pick your club and prove your knowledge.",
+    blurb: "Twenty-seven giants from seven countries. Pick a country, then pick your club and prove your knowledge.",
   },
   {
     id: "south-america",
@@ -4476,6 +4476,41 @@ export const quizzes = [
     },
     footerName: "FC Nantes",
     song: "Allez les Canaris",
+  },
+  {
+    slug: "lyon",
+    category: "europe",
+    country: "france",
+    navLabel: "Lyon",
+    badge: "Olympique Lyonnais",
+    cardTitle: "The ultimate Olympique Lyonnais quiz",
+    heroTop: "The ultimate quiz",
+    heroAccent: "for Olympique Lyonnais",
+    since: "1950",
+    kicker: "Since 1950 · 53 questions",
+    shortLead:
+      "From Gerland to Groupama Stadium: 53 questions on OL, seven titles in a row, Juninho, the derby against Saint-Étienne, OL Féminin and the landmarks of Lyon.",
+    lead:
+      "From 1950 to today: <strong>53 questions</strong> to find out if you really know Olympique Lyonnais. Play solo, in a duel, with 3 or 4 mates in Multi, or open an online room and play from your own phones.",
+    cta: "the Olympique Lyonnais quiz",
+    scribble: "Allez l'OL !",
+    posterTag: "100% blue, white & red",
+    posterStamp: "EST. 1950 · DÉCINES, LYON",
+    heroStats: [
+      { value: "7", label: "Titles in a row" },
+      { value: "8", label: "Women's Champions Leagues" },
+    ],
+    imageAlt:
+      "Retro illustrated poster of Groupama Stadium near Lyon seen from above: a huge modern stadium with a white roof of radiating pleated panels around an open bowl of blue seats and a strip of green pitch, surrounded by walkways with tiny fans, car parks, a blue tram on the left and a grey tram on the right; behind, a green park with a lake, a wide river with stone bridges, the Fourvière hill crowned by the white basilica with its domes and towers, pastel Lyonnais houses with terracotta roofs and the city skyline; in front, a cheerful boy in a white Olympique Lyonnais shirt with blue and red trim and a blue-white-red scarf holding a vintage leather football, a big vintage ball, a blue-white-red pennant with a gold star, a golden trophy, gold stars, a cream crest with red and white stripes and a golden lion reading OLYMPIQUE LYONNAIS, a cream label that reads 100% BLUE, WHITE & RED, a ribbon that reads ALLEZ L'OL ! and a dark caption that reads EST. 1950 · DÉCINES, LYON.",
+    colors: {
+      primary: "#1f5bd0",
+      deep: "#071a3a",
+      accent: "#e8b84b",
+      hi: "#9cc4ff",
+      on: "#ffffff",
+    },
+    footerName: "Olympique Lyonnais",
+    song: "Allez l'OL !",
   },
   {
     slug: "ac-milan",

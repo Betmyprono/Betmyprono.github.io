@@ -1,0 +1,694 @@
+{
+  "id": "lyon",
+  "questions": [
+    {
+      "theme": "Orígenes del Olympique de Lyon",
+      "level": 1,
+      "q": "¿En qué año se fundó el Olympique de Lyon?",
+      "options": [
+        "1950",
+        "1899",
+        "1926",
+        "1968"
+      ],
+      "answer": 0,
+      "fact": "El Olympique de Lyon se fundó el 3 de agosto de 1950, recogiendo la sección de fútbol del Lyon Olympique Universitaire (LOU)."
+    },
+    {
+      "theme": "Orígenes del Olympique de Lyon",
+      "level": 1,
+      "q": "¿En qué ciudad tiene su sede el Olympique de Lyon?",
+      "options": [
+        "Saint-Étienne",
+        "Marseille",
+        "Grenoble",
+        "Lyon"
+      ],
+      "answer": 3,
+      "fact": "El Olympique de Lyon representa a Lyon, la ciudad donde se unen el Ródano y el Saona, conocida como la capital de las Galias."
+    },
+    {
+      "theme": "Orígenes del Olympique de Lyon",
+      "level": 1,
+      "q": "¿Cuál es el apodo del Olympique de Lyon en el dialecto lionés?",
+      "options": [
+        "Les Dogues",
+        "Les Merlus",
+        "Les Gones",
+        "Les Canaris"
+      ],
+      "answer": 2,
+      "fact": "Gone significa 'niño' en el dialecto lionés, y los aficionados del Olympique de Lyon siguen llamando al equipo Les Gones."
+    },
+    {
+      "theme": "Orígenes del Olympique de Lyon",
+      "level": 2,
+      "q": "¿De qué club nació el Olympique de Lyon en 1950?",
+      "options": [
+        "ASVEL",
+        "Lyon Olympique Universitaire (LOU)",
+        "FC Lyon",
+        "Lyon La Duchère"
+      ],
+      "answer": 1,
+      "fact": "El Lyon Olympique Universitaire (LOU) era un club polideportivo; su sección de fútbol se convirtió en el Olympique de Lyon en 1950."
+    },
+    {
+      "theme": "Orígenes del Olympique de Lyon",
+      "level": 2,
+      "q": "¿En qué año se convirtió Jean-Michel Aulas en presidente del Olympique de Lyon?",
+      "options": [
+        "1987",
+        "1983",
+        "1991",
+        "1995"
+      ],
+      "answer": 0,
+      "fact": "Aulas dirigió el Olympique de Lyon de 1987 a 2023 y transformó un club de segunda división en un habitual de Europa, además de construir un nuevo estadio."
+    },
+    {
+      "theme": "Orígenes del Olympique de Lyon",
+      "level": 2,
+      "q": "¿En qué año descendió el Olympique de Lyon a la segunda división por última vez?",
+      "options": [
+        "1963",
+        "1975",
+        "1989",
+        "1983"
+      ],
+      "answer": 3,
+      "fact": "El Olympique de Lyon bajó en 1983 y no regresó a la primera división hasta 1989."
+    },
+    {
+      "theme": "Orígenes del Olympique de Lyon",
+      "level": 3,
+      "q": "¿En qué fecha se fundó el Olympique de Lyon?",
+      "options": [
+        "25 de marzo de 1950",
+        "1 de enero de 1950",
+        "3 de agosto de 1950",
+        "14 de julio de 1950"
+      ],
+      "answer": 2,
+      "fact": "El Olympique de Lyon se fundó oficialmente el 3 de agosto de 1950; su primer título de la Ligue 1 llegó 52 años después, en 2002."
+    },
+    {
+      "theme": "Gerland y el Groupama Stadium",
+      "level": 1,
+      "q": "¿En qué estadio juega el Olympique de Lyon desde enero de 2016?",
+      "options": [
+        "Stade de la Beaujoire",
+        "Groupama Stadium",
+        "Stade de Gerland",
+        "Stade Geoffroy-Guichard"
+      ],
+      "answer": 1,
+      "fact": "El Groupama Stadium, también llamado Parc OL, está en Décines-Charpieu y tiene una capacidad de unos 59.000 espectadores."
+    },
+    {
+      "theme": "Gerland y el Groupama Stadium",
+      "level": 1,
+      "q": "¿En qué localidad cercana a Lyon se encuentra el estadio del Olympique de Lyon?",
+      "options": [
+        "Décines-Charpieu",
+        "Villeurbanne",
+        "Bron",
+        "Vénissieux"
+      ],
+      "answer": 0,
+      "fact": "El estadio está en Décines-Charpieu, en la Metrópoli de Lyon, junto al centro de entrenamiento del club."
+    },
+    {
+      "theme": "Gerland y el Groupama Stadium",
+      "level": 2,
+      "q": "¿En qué año se inauguró el nuevo estadio del Olympique de Lyon?",
+      "options": [
+        "2012",
+        "2014",
+        "2018",
+        "2016"
+      ],
+      "answer": 3,
+      "fact": "El primer partido en el nuevo estadio fue el Olympique de Lyon contra el Troyes el 9 de enero de 2016."
+    },
+    {
+      "theme": "Gerland y el Groupama Stadium",
+      "level": 2,
+      "q": "¿Qué estudio de arquitectura diseñó el nuevo estadio del Olympique de Lyon?",
+      "options": [
+        "Herzog & de Meuron",
+        "Foster + Partners",
+        "Populous",
+        "Zaha Hadid Architects"
+      ],
+      "answer": 2,
+      "fact": "Populous, estudio responsable de varios estadios importantes, diseñó el Groupama Stadium y su llamativo techo blanco."
+    },
+    {
+      "theme": "Gerland y el Groupama Stadium",
+      "level": 2,
+      "q": "¿A qué club recibió el Olympique de Lyon en el primer partido de su nuevo estadio, en enero de 2016?",
+      "options": [
+        "Marseille",
+        "Troyes",
+        "Nantes",
+        "Saint-Étienne"
+      ],
+      "answer": 1,
+      "fact": "El Olympique de Lyon recibió al Troyes en la Ligue 1 el 9 de enero de 2016 en el primer partido del Groupama Stadium."
+    },
+    {
+      "theme": "Gerland y el Groupama Stadium",
+      "level": 3,
+      "q": "¿Qué semifinal de la Eurocopa 2016 se jugó en el estadio del Olympique de Lyon?",
+      "options": [
+        "Portugal vs Gales",
+        "Francia vs Alemania",
+        "Alemania vs Italia",
+        "Gales vs Bélgica"
+      ],
+      "answer": 0,
+      "fact": "Portugal ganó 2-0 a Gales en Lyon el 6 de julio de 2016 y se clasificó para la final de la Eurocopa."
+    },
+    {
+      "theme": "Gerland y el Groupama Stadium",
+      "level": 3,
+      "q": "¿Qué final europea se disputó en el estadio del Olympique de Lyon en mayo de 2018?",
+      "options": [
+        "Final de la Champions League",
+        "Final de la Recopa de Europa",
+        "Final de la Champions League femenina",
+        "Final de la Europa League"
+      ],
+      "answer": 3,
+      "fact": "El Atlético de Madrid ganó 3-0 al Marsella en la final de la Europa League de 2018 en el Groupama Stadium."
+    },
+    {
+      "theme": "Gerland y el Groupama Stadium",
+      "level": 3,
+      "q": "¿Qué selección ganó la final del Mundial femenino de 2019 en el estadio del Olympique de Lyon?",
+      "options": [
+        "Francia",
+        "Inglaterra",
+        "Estados Unidos",
+        "Países Bajos"
+      ],
+      "answer": 2,
+      "fact": "Estados Unidos ganó 2-0 a Países Bajos en la final del Mundial femenino de 2019 en el Groupama Stadium."
+    },
+    {
+      "theme": "Siete títulos seguidos",
+      "level": 1,
+      "q": "¿Cuántos títulos de la Ligue 1 ganó el Olympique de Lyon seguidos entre 2002 y 2008?",
+      "options": [
+        "8",
+        "7",
+        "5",
+        "6"
+      ],
+      "answer": 1,
+      "fact": "El Olympique de Lyon ganó siete títulos consecutivos de la liga francesa de 2002 a 2008, un récord en la Ligue 1."
+    },
+    {
+      "theme": "Siete títulos seguidos",
+      "level": 1,
+      "q": "¿Qué entrenador llevó al Olympique de Lyon a su primer título de la Ligue 1 en 2002?",
+      "options": [
+        "Jacques Santini",
+        "Paul Le Guen",
+        "Gérard Houllier",
+        "Alain Perrin"
+      ],
+      "answer": 0,
+      "fact": "Jacques Santini ganó el título de 2001-02; después, Paul Le Guen (tres), Gérard Houllier (dos) y Alain Perrin (uno) prolongaron la racha."
+    },
+    {
+      "theme": "Siete títulos seguidos",
+      "level": 2,
+      "q": "¿Qué club acabó con la racha del Olympique de Lyon al ganar la Ligue 1 2008-09?",
+      "options": [
+        "Marsella",
+        "Lille",
+        "Mónaco",
+        "Burdeos"
+      ],
+      "answer": 3,
+      "fact": "El Burdeos, entrenado por Laurent Blanc, ganó el título de 2008-09 tras siete años de dominio del Olympique de Lyon."
+    },
+    {
+      "theme": "Siete títulos seguidos",
+      "level": 2,
+      "q": "¿Qué centrocampista brasileño, famoso por sus tiros libres, ganó los siete títulos?",
+      "options": [
+        "Sonny Anderson",
+        "Fred",
+        "Juninho",
+        "Cris"
+      ],
+      "answer": 2,
+      "fact": "Juninho Pernambucano marcó 100 goles con el Olympique de Lyon y ganó siete títulos de la Ligue 1 entre 2002 y 2008."
+    },
+    {
+      "theme": "Siete títulos seguidos",
+      "level": 2,
+      "q": "¿Quién marcó el único gol en la victoria del Olympique de Lyon ante el Paris Saint-Germain en la final de la Copa de Francia de 2008?",
+      "options": [
+        "Fred",
+        "Sidney Govou",
+        "Juninho",
+        "Karim Benzema"
+      ],
+      "answer": 1,
+      "fact": "El gol de Sidney Govou dio al Olympique de Lyon una victoria por 1-0 sobre el PSG en la final de 2008 y completó el doblete de liga y copa."
+    },
+    {
+      "theme": "Siete títulos seguidos",
+      "level": 3,
+      "q": "¿En qué temporada ganó el Olympique de Lyon su primer doblete de Ligue 1 y Copa de Francia?",
+      "options": [
+        "2007-08",
+        "2004-05",
+        "2005-06",
+        "2001-02"
+      ],
+      "answer": 0,
+      "fact": "En 2007-08, con Alain Perrin, el Olympique de Lyon ganó la Ligue 1 y la Copa de Francia."
+    },
+    {
+      "theme": "Siete títulos seguidos",
+      "level": 3,
+      "q": "¿Qué portero fue titular en las siete temporadas de título?",
+      "options": [
+        "Hugo Lloris",
+        "Rémy Vercoutre",
+        "Mathieu Valverde",
+        "Grégory Coupet"
+      ],
+      "answer": 3,
+      "fact": "Grégory Coupet llegó al Olympique de Lyon en 1997, ganó siete títulos de la Ligue 1 y se marchó al Atlético de Madrid en 2008."
+    },
+    {
+      "theme": "Siete títulos seguidos",
+      "level": 3,
+      "q": "¿Qué futuro ganador del Balón de Oro fue el máximo goleador del Olympique de Lyon en la temporada del título 2007-08?",
+      "options": [
+        "Sidney Govou",
+        "Fred",
+        "Karim Benzema",
+        "Hatem Ben Arfa"
+      ],
+      "answer": 2,
+      "fact": "Karim Benzema, nacido en Bron, cerca de Lyon, salió de la cantera del Olympique de Lyon y ganó el Balón de Oro en 2022."
+    },
+    {
+      "theme": "Copas y noches europeas",
+      "level": 1,
+      "q": "¿Cuántas veces ha ganado el Olympique de Lyon la Copa de Francia?",
+      "options": [
+        "9",
+        "5",
+        "3",
+        "7"
+      ],
+      "answer": 1,
+      "fact": "El Olympique de Lyon ganó la Copa de Francia en 1964, 1967, 1973, 2008 y 2012."
+    },
+    {
+      "theme": "Copas y noches europeas",
+      "level": 1,
+      "q": "¿En qué competición ganó el Olympique de Lyon al Mónaco en la final de 2001?",
+      "options": [
+        "Copa de la Liga francesa",
+        "Copa de Francia",
+        "Trofeo de Campeones",
+        "Copa de la UEFA"
+      ],
+      "answer": 0,
+      "fact": "El Olympique de Lyon ganó su única Copa de la Liga francesa en 2001, venciendo al Mónaco en la final."
+    },
+    {
+      "theme": "Copas y noches europeas",
+      "level": 2,
+      "q": "¿A qué club ganó el Olympique de Lyon en la final de la Copa de Francia de 2012?",
+      "options": [
+        "Nantes",
+        "Rennes",
+        "Burdeos",
+        "Quevilly"
+      ],
+      "answer": 3,
+      "fact": "Lisandro López marcó el único gol en la victoria del Olympique de Lyon por 1-0 ante el Quevilly en el Stade de France en 2012."
+    },
+    {
+      "theme": "Copas y noches europeas",
+      "level": 2,
+      "q": "¿A qué club eliminó el Olympique de Lyon en los octavos de final de la Champions League de 2010?",
+      "options": [
+        "Bayern de Múnich",
+        "Manchester United",
+        "Real Madrid",
+        "Barcelona"
+      ],
+      "answer": 2,
+      "fact": "El Olympique de Lyon ganó 1-0 al Real Madrid en casa y empató 1-1 en el Bernabéu para llegar a los cuartos de final de 2010."
+    },
+    {
+      "theme": "Copas y noches europeas",
+      "level": 2,
+      "q": "¿En qué año ganó el Olympique de Lyon su primera Copa de Francia?",
+      "options": [
+        "1973",
+        "1964",
+        "1958",
+        "1967"
+      ],
+      "answer": 1,
+      "fact": "El Olympique de Lyon ganó su primera Copa de Francia en 1964, venciendo 2-0 al Burdeos en la final."
+    },
+    {
+      "theme": "Copas y noches europeas",
+      "level": 3,
+      "q": "¿A qué club ganó el Olympique de Lyon en la final de la Copa de Francia de 1967?",
+      "options": [
+        "Sochaux",
+        "Nantes",
+        "Burdeos",
+        "Saint-Étienne"
+      ],
+      "answer": 0,
+      "fact": "El Olympique de Lyon ganó 3-1 al Sochaux en la final de 1967, tres años después de su primera Copa de Francia en 1964."
+    },
+    {
+      "theme": "Copas y noches europeas",
+      "level": 3,
+      "q": "¿Qué club eliminó al Olympique de Lyon en la semifinal de la Champions League de 2010?",
+      "options": [
+        "Inter de Milán",
+        "Barcelona",
+        "Burdeos",
+        "Bayern de Múnich"
+      ],
+      "answer": 3,
+      "fact": "El Bayern de Múnich eliminó al Olympique de Lyon por 4-0 en el global de la semifinal de 2010, con un triplete de Olić en Lyon."
+    },
+    {
+      "theme": "Copas y noches europeas",
+      "level": 3,
+      "q": "¿A qué club inglés ganó el Olympique de Lyon por 3-1 en los cuartos de final de la Champions League de 2020 en Lisboa?",
+      "options": [
+        "Chelsea",
+        "Tottenham Hotspur",
+        "Manchester City",
+        "Liverpool"
+      ],
+      "answer": 2,
+      "fact": "El Olympique de Lyon ganó 3-1 al Manchester City en un partido único en Lisboa en agosto de 2020 y se clasificó para las semifinales."
+    },
+    {
+      "theme": "Ídolos de Gerland",
+      "level": 1,
+      "q": "¿Quién es el máximo goleador histórico del Olympique de Lyon?",
+      "options": [
+        "Bernard Lacombe",
+        "Fleury Di Nallo",
+        "Serge Chiesa",
+        "Juninho"
+      ],
+      "answer": 1,
+      "fact": "Fleury Di Nallo marcó más de 220 goles con el Olympique de Lyon entre 1960 y 1975."
+    },
+    {
+      "theme": "Ídolos de Gerland",
+      "level": 1,
+      "q": "¿Qué canterano del Olympique de Lyon ganó el Balón de Oro de 2022?",
+      "options": [
+        "Karim Benzema",
+        "Alexandre Lacazette",
+        "Nabil Fekir",
+        "Hatem Ben Arfa"
+      ],
+      "answer": 0,
+      "fact": "Karim Benzema creció en Bron, salió de la cantera del Olympique de Lyon y se fue al Real Madrid en 2009."
+    },
+    {
+      "theme": "Ídolos de Gerland",
+      "level": 2,
+      "q": "¿Qué centrocampista es el jugador con más partidos en la historia del Olympique de Lyon?",
+      "options": [
+        "Fleury Di Nallo",
+        "Juninho",
+        "Sidney Govou",
+        "Serge Chiesa"
+      ],
+      "answer": 3,
+      "fact": "Serge Chiesa jugó más de 500 partidos con el Olympique de Lyon entre 1969 y 1983."
+    },
+    {
+      "theme": "Ídolos de Gerland",
+      "level": 2,
+      "q": "¿Qué futuro seleccionador campeón del mundo con Francia dirigió al Olympique de Lyon de 1976 a 1980?",
+      "options": [
+        "Raymond Domenech",
+        "Laurent Blanc",
+        "Aimé Jacquet",
+        "Didier Deschamps"
+      ],
+      "answer": 2,
+      "fact": "Aimé Jacquet entrenó al Olympique de Lyon antes de llevar a Francia al título del Mundial de 1998."
+    },
+    {
+      "theme": "Ídolos de Gerland",
+      "level": 2,
+      "q": "¿Qué delantero brasileño lideraba el ataque del Olympique de Lyon cuando ganó su primer título de la Ligue 1 en 2002?",
+      "options": [
+        "Cris",
+        "Sonny Anderson",
+        "Fred",
+        "Juninho"
+      ],
+      "answer": 1,
+      "fact": "Sonny Anderson jugó en el Olympique de Lyon a principios de los 2000 y ganó los títulos de liga de 2002 y 2003."
+    },
+    {
+      "theme": "Ídolos de Gerland",
+      "level": 3,
+      "q": "¿Qué centrocampista del Olympique de Lyon fue elegido Jugador del Año de la Ligue 1 en 2005 antes de fichar por el Chelsea?",
+      "options": [
+        "Michael Essien",
+        "Juninho",
+        "Mahamadou Diarra",
+        "Florent Malouda"
+      ],
+      "answer": 0,
+      "fact": "Michael Essien ganó el premio UNFP al Jugador del Año de la Ligue 1 en 2005 y fichó por el Chelsea ese verano."
+    },
+    {
+      "theme": "Ídolos de Gerland",
+      "level": 3,
+      "q": "¿A qué club inglés fichó Alexandre Lacazette cuando dejó el Olympique de Lyon en 2017?",
+      "options": [
+        "Tottenham Hotspur",
+        "Liverpool",
+        "Chelsea",
+        "Arsenal"
+      ],
+      "answer": 3,
+      "fact": "Alexandre Lacazette fichó por el Arsenal en 2017 y regresó al Olympique de Lyon en 2022."
+    },
+    {
+      "theme": "Ídolos de Gerland",
+      "level": 3,
+      "q": "¿Qué jugador del Olympique de Lyon marcó el gol del empate en el 1-1 en el Bernabéu en los octavos de final de la Champions League de 2010?",
+      "options": [
+        "Sidney Govou",
+        "Lisandro López",
+        "Miralem Pjanić",
+        "Juninho"
+      ],
+      "answer": 2,
+      "fact": "El gol de Miralem Pjanić en el Bernabéu ayudó al Olympique de Lyon a eliminar al Real Madrid en 2010."
+    },
+    {
+      "theme": "OL Féminin: reinas de Europa",
+      "level": 1,
+      "q": "¿Cuántos títulos de liga francesa seguidos ganó el equipo femenino del Olympique de Lyon entre 2007 y 2020?",
+      "options": [
+        "17",
+        "14",
+        "8",
+        "10"
+      ],
+      "answer": 1,
+      "fact": "El equipo femenino del Olympique de Lyon ganó 14 títulos consecutivos de la liga francesa de 2007 a 2020, antes de que el PSG se llevara el de 2020-21."
+    },
+    {
+      "theme": "OL Féminin: reinas de Europa",
+      "level": 1,
+      "q": "¿Qué delantera noruega, primera ganadora del Balón de Oro femenino, jugó en el Olympique de Lyon?",
+      "options": [
+        "Ada Hegerberg",
+        "Megan Rapinoe",
+        "Sam Kerr",
+        "Alex Morgan"
+      ],
+      "answer": 0,
+      "fact": "Ada Hegerberg llegó al Olympique de Lyon en 2014 y ganó el primer Balón de Oro femenino en 2018."
+    },
+    {
+      "theme": "OL Féminin: reinas de Europa",
+      "level": 2,
+      "q": "¿Qué club acabó con la racha de 14 años del Olympique de Lyon al ganar la liga francesa 2020-21?",
+      "options": [
+        "Lille",
+        "Burdeos",
+        "Montpellier",
+        "Paris Saint-Germain"
+      ],
+      "answer": 3,
+      "fact": "El Paris Saint-Germain ganó el título de la Division 1 Féminine 2020-21 y puso fin a la larga racha del Olympique de Lyon."
+    },
+    {
+      "theme": "OL Féminin: reinas de Europa",
+      "level": 2,
+      "q": "¿Qué exjugadora del Olympique de Lyon entrenó al equipo femenino hasta el título de la Champions League de 2022?",
+      "options": [
+        "Sandrine Soubeyrand",
+        "Camille Abily",
+        "Sonia Bompastor",
+        "Corinne Diacre"
+      ],
+      "answer": 2,
+      "fact": "Sonia Bompastor, ex capitana del Olympique de Lyon, llevó al equipo a ganar 3-1 al Barcelona en la final de 2022."
+    },
+    {
+      "theme": "OL Féminin: reinas de Europa",
+      "level": 3,
+      "q": "¿Cuántas Champions League femeninas había ganado el Olympique de Lyon a finales de 2023?",
+      "options": [
+        "10",
+        "8",
+        "5",
+        "6"
+      ],
+      "answer": 1,
+      "fact": "El Olympique de Lyon ganó la Champions League femenina en 2011, 2012, 2016, 2017, 2018, 2019, 2020 y 2022."
+    },
+    {
+      "theme": "OL Féminin: reinas de Europa",
+      "level": 3,
+      "q": "¿En qué año absorbió el Olympique de Lyon al equipo femenino del FC Lyon?",
+      "options": [
+        "2004",
+        "1999",
+        "2007",
+        "2010"
+      ],
+      "answer": 0,
+      "fact": "El Olympique de Lyon absorbió al FC Lyon en 2004 y ganó su primer título de liga francesa como Olympique de Lyon en 2007."
+    },
+    {
+      "theme": "OL Féminin: reinas de Europa",
+      "level": 3,
+      "q": "¿Qué defensa fue capitana del equipo femenino del Olympique de Lyon durante su era en la Champions League?",
+      "options": [
+        "Camille Abily",
+        "Sarah Bouhaddi",
+        "Eugénie Le Sommer",
+        "Wendie Renard"
+      ],
+      "answer": 3,
+      "fact": "Wendie Renard llegó al Olympique de Lyon en 2006 y ganó ocho Champions League femeninas con el club."
+    },
+    {
+      "theme": "Derbi, gradas y la ciudad de Lyon",
+      "level": 1,
+      "q": "¿Qué club es el rival histórico del Olympique de Lyon?",
+      "options": [
+        "Olympique de Marsella",
+        "FC Nantes",
+        "AS Saint-Étienne",
+        "Paris Saint-Germain"
+      ],
+      "answer": 2,
+      "fact": "El Olympique de Lyon y el AS Saint-Étienne disputan uno de los derbis más feroces de Francia."
+    },
+    {
+      "theme": "Derbi, gradas y la ciudad de Lyon",
+      "level": 1,
+      "q": "¿Qué animal aparece en el escudo del Olympique de Lyon?",
+      "options": [
+        "Toro",
+        "León",
+        "Águila",
+        "Lobo"
+      ],
+      "answer": 1,
+      "fact": "El león es el símbolo de la ciudad de Lyon y aparece en el escudo del Olympique de Lyon junto a las iniciales del club."
+    },
+    {
+      "theme": "Derbi, gradas y la ciudad de Lyon",
+      "level": 2,
+      "q": "¿Qué grupo de aficionados fundado en 1987 es el grupo ultra más conocido del Olympique de Lyon?",
+      "options": [
+        "Bad Gones",
+        "Lyon 1950",
+        "Les Canaris",
+        "Les Dogues"
+      ],
+      "answer": 0,
+      "fact": "Bad Gones se fundó en 1987 y apoya al equipo desde el Virage Nord."
+    },
+    {
+      "theme": "Derbi, gradas y la ciudad de Lyon",
+      "level": 2,
+      "q": "¿Qué basílica domina Lyon desde la colina de Fourvière?",
+      "options": [
+        "Cathédrale Saint-Jean",
+        "Basilique Saint-Martin d'Ainay",
+        "Église Saint-Bonaventure",
+        "Notre-Dame de Fourvière"
+      ],
+      "answer": 3,
+      "fact": "Notre-Dame de Fourvière, construida a finales del siglo XIX, es uno de los monumentos más famosos de Lyon."
+    },
+    {
+      "theme": "Derbi, gradas y la ciudad de Lyon",
+      "level": 2,
+      "q": "¿Qué dos ríos se unen en Lyon?",
+      "options": [
+        "Loira y Allier",
+        "Garona y Dordoña",
+        "Ródano y Saona",
+        "Sena y Marne"
+      ],
+      "answer": 2,
+      "fact": "Lyon creció en la Presqu'île, entre el Ródano y el Saona."
+    },
+    {
+      "theme": "Derbi, gradas y la ciudad de Lyon",
+      "level": 3,
+      "q": "¿Qué arquitecto lionés diseñó el Stade de Gerland original en los años 1920?",
+      "options": [
+        "Jean Nouvel",
+        "Tony Garnier",
+        "Gustave Eiffel",
+        "Le Corbusier"
+      ],
+      "answer": 1,
+      "fact": "El Stade de Gerland se inauguró en 1926 y fue diseñado por Tony Garnier; el Olympique de Lyon jugó allí de 1950 a 2015."
+    },
+    {
+      "theme": "Derbi, gradas y la ciudad de Lyon",
+      "level": 3,
+      "q": "¿Qué escultor realizó la fuente de la Place des Terreaux de Lyon?",
+      "options": [
+        "Frédéric Auguste Bartholdi",
+        "Auguste Rodin",
+        "Jean-Baptiste Carpeaux",
+        "Antoine Coysevox"
+      ],
+      "answer": 0,
+      "fact": "Bartholdi, el escultor de la Estatua de la Libertad, creó la fuente frente al Hôtel de Ville de Lyon."
+    }
+  ]
+}
