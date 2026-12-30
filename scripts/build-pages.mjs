@@ -100,7 +100,7 @@ const STR = {
     hubKicker: "English football · 100% fan-made",
     hubH1: "The beautiful game,<span>club by club.</span>",
     hubLead: (n, q) =>
-      `One hundred and forty-three quizzes. ${q} questions. From Wembley to Anfield, from the Premier League and the Championship to League One, League Two, the amateur game, Europe's biggest clubs, Boca Juniors, River Plate, Independiente, Flamengo, Palmeiras, Corinthians, São Paulo, Santos and Peñarol in Latin America, E.C. Maresia in the Brazil amateur tab, and the history of the game in Football culture. Pick your badge and prove you know your football.`,
+      `One hundred and forty-four quizzes. ${q} questions. From Wembley to Anfield, from the Premier League and the Championship to League One, League Two, the amateur game, Europe's biggest clubs, Boca Juniors, River Plate, Independiente, Racing Club, Flamengo, Palmeiras, Corinthians, São Paulo, Santos and Peñarol in Latin America, E.C. Maresia in the Brazil amateur tab, and the history of the game in Football culture. Pick your badge and prove you know your football.`,
     crestAlt: "Three Lions Quiz crest: three golden lions above a red cross shield and a football",
     tabsAria: "Choose a quiz category",
     statsAria: "The site in numbers",
@@ -135,7 +135,7 @@ const STR = {
     feature3Title: "A story with every answer",
     feature3Text:
       "Every question comes with a short, checked fact. Learn something new, settle an argument, and come back for a place in your club's local hall of fame.",
-    signoff: "One hundred and forty-three quizzes. Ten countries. <span>Pick your quiz and sing your song.</span>",
+    signoff: "One hundred and forty-four quizzes. Ten countries. <span>Pick your quiz and sing your song.</span>",
     footerHub:
       "Three Lions Quiz — an unofficial quiz made by fans. Not linked to the FA, the Premier League, the EFL or any club.",
     footerHand: "Made with love in England.",
@@ -152,7 +152,7 @@ const STR = {
     chooseGroup: "Choose a group",
     panelCount: (num, total, n) => `${num} / ${total} · ${n} ${n === 1 ? "quiz" : "quizzes"}`,
     whatsappText: (url) =>
-      `Three Lions Quiz — 143 free football quizzes. Pick your badge and prove your football knowledge: ${url}`,
+      `Three Lions Quiz — 144 free football quizzes. Pick your badge and prove your football knowledge: ${url}`,
     metaDescSuffix: (n) => `${n} questions, four formats and four game modes.`,
     heroStatsAria: "Quiz in numbers",
     matchSheet: "Match sheet",
@@ -212,7 +212,7 @@ const STR = {
     hubKicker: "Fútbol inglés · 100 % hecho por aficionados",
     hubH1: "El bello juego,<span>club a club.</span>",
     hubLead: (n, q) =>
-      `Ciento cuarenta y tres quizzes. ${q} preguntas. De Wembley a Anfield, de la Premier League y la Championship a la League One, la League Two, el fútbol amateur, los grandes clubes de Europa, Boca Juniors, River Plate, Independiente, Flamengo, Palmeiras, Corinthians, São Paulo, Santos y Peñarol en América Latina, el E.C. Maresia en la pestaña amateur de Brasil y la historia del juego en Football culture. Elige tu escudo y demuestra cuánto sabes de fútbol.`,
+      `Ciento cuarenta y cuatro quizzes. ${q} preguntas. De Wembley a Anfield, de la Premier League y la Championship a la League One, la League Two, el fútbol amateur, los grandes clubes de Europa, Boca Juniors, River Plate, Independiente, Racing Club, Flamengo, Palmeiras, Corinthians, São Paulo, Santos y Peñarol en América Latina, el E.C. Maresia en la pestaña amateur de Brasil y la historia del juego en Football culture. Elige tu escudo y demuestra cuánto sabes de fútbol.`,
     crestAlt: "Escudo de Three Lions Quiz: tres leones dorados sobre un escudo con cruz roja y un balón",
     tabsAria: "Elige una categoría de quiz",
     statsAria: "El sitio en cifras",
@@ -247,7 +247,7 @@ const STR = {
     feature3Title: "Una historia en cada respuesta",
     feature3Text:
       "Cada pregunta incluye un dato breve y comprobado. Aprende algo nuevo, resuelve una discusión y vuelve a por un puesto en el salón de la fama de tu club.",
-    signoff: "Ciento cuarenta y tres quizzes. Diez países. <span>Elige tu quiz y canta tu canción.</span>",
+    signoff: "Ciento cuarenta y cuatro quizzes. Diez países. <span>Elige tu quiz y canta tu canción.</span>",
     footerHub:
       "Three Lions Quiz — un quiz no oficial hecho por aficionados. Sin vínculo con la FA, la Premier League, la EFL ni ningún club.",
     footerHand: "Hecho con cariño en Inglaterra.",
@@ -265,7 +265,7 @@ const STR = {
     chooseGroup: "Elige un grupo",
     panelCount: (num, total, n) => `${num} / ${total} · ${n} ${n === 1 ? "quiz" : "quizzes"}`,
     whatsappText: (url) =>
-      `Three Lions Quiz — 143 quizzes de fútbol gratis. Elige tu escudo y demuestra lo que sabes de fútbol: ${url}`,
+      `Three Lions Quiz — 144 quizzes de fútbol gratis. Elige tu escudo y demuestra lo que sabes de fútbol: ${url}`,
     metaDescSuffix: (n) => `${n} preguntas, cuatro formatos y cuatro modos de juego.`,
     heroStatsAria: "El quiz en cifras",
     matchSheet: "Ficha del partido",
@@ -326,7 +326,7 @@ const STR = {
     hubKicker: "Futebol inglês · 100% feito por aficionados",
     hubH1: "O belo jogo,<span>clube a clube.</span>",
     hubLead: (n, q) =>
-      `Cento e quarenta e três quizzes. ${q} perguntas. De Wembley a Anfield, da Premier League e da Championship à League One, à League Two, ao futebol amador, aos maiores clubes da Europa, ao Boca Juniors, ao River Plate, ao Independiente, ao Flamengo, ao Palmeiras, ao Corinthians, ao São Paulo, ao Santos e ao Peñarol na América Latina, ao E.C. Maresia no separador amador do Brasil e à história do jogo em Football culture. Escolhe o teu emblema e prova que percebes de futebol.`,
+      `Cento e quarenta e quatro quizzes. ${q} perguntas. De Wembley a Anfield, da Premier League e da Championship à League One, à League Two, ao futebol amador, aos maiores clubes da Europa, ao Boca Juniors, ao River Plate, ao Independiente, ao Racing Club, ao Flamengo, ao Palmeiras, ao Corinthians, ao São Paulo, ao Santos e ao Peñarol na América Latina, ao E.C. Maresia no separador amador do Brasil e à história do jogo em Football culture. Escolhe o teu emblema e prova que percebes de futebol.`,
     crestAlt: "Emblema do Three Lions Quiz: três leões dourados sobre um escudo com uma cruz vermelha e uma bola",
     tabsAria: "Escolhe uma categoria de quiz",
     statsAria: "O site em números",
@@ -362,7 +362,7 @@ const STR = {
     feature3Title: "Uma história em cada resposta",
     feature3Text:
       "Cada pergunta vem com um facto curto e verificado. Aprende algo novo, resolve uma discussão e volta para conquistar um lugar no salão da fama do teu clube.",
-    signoff: "Cento e quarenta e três quizzes. Dez países. <span>Escolhe o teu quiz e canta o teu hino.</span>",
+    signoff: "Cento e quarenta e quatro quizzes. Dez países. <span>Escolhe o teu quiz e canta o teu hino.</span>",
     footerHub:
       "Three Lions Quiz — um quiz não oficial feito por aficionados. Sem ligação à FA, à Premier League, à EFL ou a qualquer clube.",
     footerHand: "Feito com amor em Inglaterra.",
@@ -379,7 +379,7 @@ const STR = {
     chooseGroup: "Escolhe um grupo",
     panelCount: (num, total, n) => `${num} / ${total} · ${n} ${n === 1 ? "quiz" : "quizzes"}`,
     whatsappText: (url) =>
-      `Three Lions Quiz — 143 quizzes de futebol gratuitos. Escolhe o teu emblema e prova que percebes de futebol: ${url}`,
+      `Three Lions Quiz — 144 quizzes de futebol gratuitos. Escolhe o teu emblema e prova que percebes de futebol: ${url}`,
     metaDescSuffix: (n) => `${n} perguntas, quatro formatos e quatro modos de jogo.`,
     heroStatsAria: "O quiz em números",
     matchSheet: "Ficha do jogo",
@@ -439,7 +439,7 @@ const STR = {
     hubKicker: "Football anglais · 100 % fait par des passionnés",
     hubH1: "Le beau jeu,<span>club par club.</span>",
     hubLead: (n, q) =>
-      `Cent quarante-trois quiz. ${q} questions. De Wembley à Anfield, de la Premier League et de la Championship à la League One, à la League Two, au football amateur, aux plus grands clubs d'Europe, à Boca Juniors, à River Plate, à Independiente, à Flamengo, à Palmeiras, à Corinthians, à São Paulo, à Santos et à Peñarol en Amérique latine, à l'E.C. Maresia dans l'onglet amateur du Brésil et à l'histoire du jeu dans Culture foot. Choisis ton écusson et montre que tu connais ton football.`,
+      `Cent quarante-quatre quiz. ${q} questions. De Wembley à Anfield, de la Premier League et de la Championship à la League One, à la League Two, au football amateur, aux plus grands clubs d'Europe, à Boca Juniors, à River Plate, à Independiente, à Racing Club, à Flamengo, à Palmeiras, à Corinthians, à São Paulo, à Santos et à Peñarol en Amérique latine, à l'E.C. Maresia dans l'onglet amateur du Brésil et à l'histoire du jeu dans Culture foot. Choisis ton écusson et montre que tu connais ton football.`,
     crestAlt: "Écusson de Three Lions Quiz : trois lions dorés au-dessus d'un écusson à croix rouge et d'un ballon",
     tabsAria: "Choisis une catégorie de quiz",
     statsAria: "Le site en chiffres",
@@ -475,7 +475,7 @@ const STR = {
     feature3Title: "Une histoire dans chaque réponse",
     feature3Text:
       "Chaque question vient avec un fait court et vérifié. Apprends quelque chose de nouveau, tranche un débat et reviens conquérir une place dans le panthéon de ton club.",
-    signoff: "Cent quarante-trois quiz. Dix pays. <span>Choisis ton quiz et chante ton hymne.</span>",
+    signoff: "Cent quarante-quatre quiz. Dix pays. <span>Choisis ton quiz et chante ton hymne.</span>",
     footerHub:
       "Three Lions Quiz — un quiz non officiel fait par des passionnés. Sans lien avec la FA, la Premier League, l'EFL ni aucun club.",
     footerHand: "Fait avec amour en Angleterre.",
@@ -492,7 +492,7 @@ const STR = {
     chooseGroup: "Choisis un groupe",
     panelCount: (num, total, n) => `${num} / ${total} · ${n} ${n === 1 ? "quiz" : "quiz"}`,
     whatsappText: (url) =>
-      `Three Lions Quiz — 143 quiz de foot gratuits. Choisis ton écusson et montre ce que tu sais de foot : ${url}`,
+      `Three Lions Quiz — 144 quiz de foot gratuits. Choisis ton écusson et montre ce que tu sais de foot : ${url}`,
     metaDescSuffix: (n) => `${n} questions, quatre formats et quatre modes de jeu.`,
     heroStatsAria: "Le quiz en chiffres",
     matchSheet: "Feuille de match",

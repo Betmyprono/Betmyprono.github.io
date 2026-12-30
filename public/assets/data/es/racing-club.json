@@ -1,0 +1,694 @@
+{
+  "id": "racing-club",
+  "questions": [
+    {
+      "theme": "Orígenes de La Academia",
+      "level": 1,
+      "q": "¿En qué año se fundó el Racing Club?",
+      "options": [
+        "1903",
+        "1899",
+        "1901",
+        "1905"
+      ],
+      "answer": 0,
+      "fact": "El Racing se fundó el 25 de marzo de 1903 en Barracas, Buenos Aires, y más tarde cruzó el Riachuelo para instalarse en Avellaneda."
+    },
+    {
+      "theme": "Orígenes de La Academia",
+      "level": 1,
+      "q": "¿Cuáles son los colores del Racing?",
+      "options": [
+        "Rojo y blanco",
+        "Azul y amarillo",
+        "Verde y blanco",
+        "Celeste y blanco"
+      ],
+      "answer": 3,
+      "fact": "El Racing viste rayas verticales celestes y blancas, los colores de la bandera argentina, y es apodado La Academia."
+    },
+    {
+      "theme": "Orígenes de La Academia",
+      "level": 1,
+      "q": "¿En qué ciudad tiene su sede el Racing?",
+      "options": [
+        "La Plata",
+        "Rosario",
+        "Avellaneda",
+        "Buenos Aires"
+      ],
+      "answer": 2,
+      "fact": "El Racing tiene su sede en Avellaneda, en la provincia de Buenos Aires, al sur del Riachuelo."
+    },
+    {
+      "theme": "Orígenes de La Academia",
+      "level": 1,
+      "q": "¿Cuál es el apodo más conocido del Racing?",
+      "options": [
+        "La Mitad Más Uno",
+        "La Academia",
+        "El Rojo",
+        "El Ciclón"
+      ],
+      "answer": 1,
+      "fact": "Al Racing se le llama La Academia por su fútbol elegante y dominante, sobre todo el de los equipos amateur de la década de 1910."
+    },
+    {
+      "theme": "Orígenes de La Academia",
+      "level": 1,
+      "q": "¿Qué club es el rival del Racing en la ciudad?",
+      "options": [
+        "Independiente",
+        "Boca Juniors",
+        "River Plate",
+        "San Lorenzo"
+      ],
+      "answer": 0,
+      "fact": "El Racing y el Independiente disputan el Clásico de Avellaneda, el segundo clásico más importante de Argentina detrás del Superclásico."
+    },
+    {
+      "theme": "Orígenes de La Academia",
+      "level": 2,
+      "q": "¿En qué barrio de Buenos Aires se fundó el Racing en 1903?",
+      "options": [
+        "La Boca",
+        "Núñez",
+        "Montserrat",
+        "Barracas"
+      ],
+      "answer": 3,
+      "fact": "El Racing se fundó en Barracas, en la orilla norte del Riachuelo, antes de mudarse a Avellaneda."
+    },
+    {
+      "theme": "Orígenes de La Academia",
+      "level": 2,
+      "q": "¿En qué fecha celebra el Racing su fundación?",
+      "options": [
+        "25 de mayo",
+        "9 de julio",
+        "25 de marzo",
+        "1 de enero"
+      ],
+      "answer": 2,
+      "fact": "El Racing se fundó el 25 de marzo de 1903 y celebra su aniversario cada 25 de marzo."
+    },
+    {
+      "theme": "Orígenes de La Academia",
+      "level": 3,
+      "q": "¿Qué año aparece en el escudo del Racing?",
+      "options": [
+        "1913",
+        "1903",
+        "1901",
+        "1905"
+      ],
+      "answer": 1,
+      "fact": "El escudo del Racing muestra el año de fundación del club, 1903, junto a las rayas celestes y blancas."
+    },
+    {
+      "theme": "El Cilindro y Avellaneda",
+      "level": 1,
+      "q": "¿Cuál es el apodo del estadio del Racing?",
+      "options": [
+        "El Cilindro",
+        "La Bombonera",
+        "El Monumental",
+        "La Doble Visera"
+      ],
+      "answer": 0,
+      "fact": "El estadio del Racing es apodado El Cilindro por su forma redonda, sin esquinas."
+    },
+    {
+      "theme": "El Cilindro y Avellaneda",
+      "level": 1,
+      "q": "¿Cómo se llama oficialmente el estadio del Racing?",
+      "options": [
+        "Estadio Libertadores de América",
+        "Estadio Alberto J. Armando",
+        "Estadio Monumental",
+        "Estadio Presidente Perón"
+      ],
+      "answer": 3,
+      "fact": "El estadio de Avellaneda se llama oficialmente Estadio Presidente Perón, en honor al presidente argentino Juan Domingo Perón."
+    },
+    {
+      "theme": "El Cilindro y Avellaneda",
+      "level": 1,
+      "q": "¿Qué río separa Avellaneda de Buenos Aires?",
+      "options": [
+        "Paraná",
+        "Salado",
+        "Riachuelo",
+        "Río de la Plata"
+      ],
+      "answer": 2,
+      "fact": "Avellaneda está en la orilla sur del Riachuelo, frente a los barrios porteños de Barracas y La Boca."
+    },
+    {
+      "theme": "El Cilindro y Avellaneda",
+      "level": 1,
+      "q": "¿Qué puente sobre el Riachuelo une Buenos Aires con Avellaneda?",
+      "options": [
+        "Puente de la Noria",
+        "Puente Pueyrredón",
+        "Puente de la Mujer",
+        "Puente Transbordador"
+      ],
+      "answer": 1,
+      "fact": "El Puente Pueyrredón sobre el Riachuelo lleva el tráfico desde Barracas, Buenos Aires, hasta Avellaneda."
+    },
+    {
+      "theme": "El Cilindro y Avellaneda",
+      "level": 2,
+      "q": "¿En qué año se inauguró El Cilindro del Racing?",
+      "options": [
+        "1950",
+        "1935",
+        "1967",
+        "1978"
+      ],
+      "answer": 0,
+      "fact": "El Cilindro se inauguró el 3 de septiembre de 1950 y se llama oficialmente Estadio Presidente Perón."
+    },
+    {
+      "theme": "El Cilindro y Avellaneda",
+      "level": 2,
+      "q": "¿Qué presidente argentino da nombre al estadio del Racing?",
+      "options": [
+        "Nicolás Avellaneda",
+        "Hipólito Yrigoyen",
+        "Julio Argentino Roca",
+        "Juan Domingo Perón"
+      ],
+      "answer": 3,
+      "fact": "El estadio se inauguró en 1950 como Estadio Presidente Perón, durante la presidencia de Juan Domingo Perón."
+    },
+    {
+      "theme": "El Cilindro y Avellaneda",
+      "level": 3,
+      "q": "¿Cómo se llamaba Avellaneda antes de 1904?",
+      "options": [
+        "Quilmes",
+        "Lanús",
+        "Barracas al Sud",
+        "Villa Sarmiento"
+      ],
+      "answer": 2,
+      "fact": "Avellaneda se llamó Barracas al Sud hasta 1904, cuando pasó a llevar el nombre del presidente Nicolás Avellaneda."
+    },
+    {
+      "theme": "El Cilindro y Avellaneda",
+      "level": 3,
+      "q": "¿Qué partido fue declarado 'Capital Nacional del Fútbol' por el Senado argentino en 2020?",
+      "options": [
+        "Quilmes",
+        "Avellaneda",
+        "Lanús",
+        "La Plata"
+      ],
+      "answer": 1,
+      "fact": "El Senado argentino declaró el partido de Avellaneda Capital Nacional del Fútbol el 27 de noviembre de 2020; allí juegan el Racing y el Independiente."
+    },
+    {
+      "theme": "Siete de siete",
+      "level": 1,
+      "q": "¿En qué año ganó el Racing su primer título de Primera División?",
+      "options": [
+        "1913",
+        "1903",
+        "1910",
+        "1921"
+      ],
+      "answer": 0,
+      "fact": "El Racing ganó su primer título de liga en 1913, el primero de siete campeonatos consecutivos."
+    },
+    {
+      "theme": "Siete de siete",
+      "level": 1,
+      "q": "¿Cuántos títulos de liga consecutivos ganó el Racing entre 1913 y 1919?",
+      "options": [
+        "Tres",
+        "Cinco",
+        "Nueve",
+        "Siete"
+      ],
+      "answer": 3,
+      "fact": "El Racing ganó siete títulos de Primera División seguidos entre 1913 y 1919, un récord argentino que sigue vigente."
+    },
+    {
+      "theme": "Siete de siete",
+      "level": 2,
+      "q": "¿Cuántos títulos de liga seguidos ganó el Racing entre 1949 y 1951?",
+      "options": [
+        "Cuatro",
+        "Cinco",
+        "Tres",
+        "Dos"
+      ],
+      "answer": 2,
+      "fact": "El Racing ganó tres títulos de liga seguidos en 1949, 1950 y 1951, una época dorada para La Academia."
+    },
+    {
+      "theme": "Siete de siete",
+      "level": 3,
+      "q": "¿Qué delantero del Racing de la era amateur es el máximo goleador histórico del club?",
+      "options": [
+        "Diego Milito",
+        "Alberto Ohaco",
+        "Antonio Sastre",
+        "Oreste Corbatta"
+      ],
+      "answer": 1,
+      "fact": "Alberto Ohaco fue el prolífico centrodelantero del Racing de la década de 1910 y es recordado como el máximo goleador histórico del club."
+    },
+    {
+      "theme": "Siete de siete",
+      "level": 3,
+      "q": "¿Qué interior del Racing de los años 1930 y 1940 era conocido como 'El Maestro'?",
+      "options": [
+        "Antonio Sastre",
+        "Alberto Ohaco",
+        "Oreste Corbatta",
+        "José Sand"
+      ],
+      "answer": 0,
+      "fact": "Antonio Sastre, 'El Maestro', fue el elegante cerebro del Racing y más tarde se marchó al São Paulo de Brasil."
+    },
+    {
+      "theme": "Siete de siete",
+      "level": 3,
+      "q": "¿Qué extremo derecho del Racing de los años 1950 era apodado 'El Dueño de la Derecha'?",
+      "options": [
+        "Humberto Maschio",
+        "Norberto Raffo",
+        "Alberto Ohaco",
+        "Oreste Corbatta"
+      ],
+      "answer": 3,
+      "fact": "Oreste Corbatta, 'El Dueño de la Derecha', brilló en el Racing de los años 1950 y más tarde jugó en Boca Juniors."
+    },
+    {
+      "theme": "Siete de siete",
+      "level": 3,
+      "q": "¿En qué año ganó el Racing el título de liga que terminó con su larga espera desde 1925?",
+      "options": [
+        "1945",
+        "1958",
+        "1949",
+        "1937"
+      ],
+      "answer": 2,
+      "fact": "El título de 1949 fue el primer campeonato de liga del Racing desde 1925 e inició el tricampeonato de 1949–1951."
+    },
+    {
+      "theme": "Siete de siete",
+      "level": 3,
+      "q": "¿Cuál de los 'Cinco Grandes' de Argentina ganó primero un título de Primera División?",
+      "options": [
+        "San Lorenzo",
+        "Racing",
+        "Boca Juniors",
+        "River Plate"
+      ],
+      "answer": 1,
+      "fact": "El Racing ganó el campeonato de 1913 antes que Boca Juniors, River Plate, Independiente y San Lorenzo, y es uno de los Cinco Grandes."
+    },
+    {
+      "theme": "1967: reyes del mundo",
+      "level": 2,
+      "q": "¿Quién dirigió al Racing en la Copa Libertadores y la Copa Intercontinental de 1967?",
+      "options": [
+        "Juan José Pizzuti",
+        "Alfio Basile",
+        "Diego Cocca",
+        "Reinaldo Merlo"
+      ],
+      "answer": 0,
+      "fact": "Juan José Pizzuti dirigió al Racing en el título de liga de 1966, la Copa Libertadores de 1967 y la Copa Intercontinental de 1967."
+    },
+    {
+      "theme": "1967: reyes del mundo",
+      "level": 2,
+      "q": "¿Cómo se apodaba al equipo del Racing de 1967?",
+      "options": [
+        "La Máquina",
+        "El Ciclón",
+        "Los Carasucias",
+        "El Equipo de José"
+      ],
+      "answer": 3,
+      "fact": "Aquel equipo de 1967 se llamaba El Equipo de José, un juego de palabras con el nombre del entrenador Juan José Pizzuti."
+    },
+    {
+      "theme": "1967: reyes del mundo",
+      "level": 3,
+      "q": "¿A qué club uruguayo venció el Racing en la final de la Copa Libertadores de 1967?",
+      "options": [
+        "Cerro",
+        "Danubio",
+        "Nacional",
+        "Peñarol"
+      ],
+      "answer": 2,
+      "fact": "El Racing venció al Nacional de Montevideo para ganar la Copa Libertadores de 1967, su único título en la competición."
+    },
+    {
+      "theme": "1967: reyes del mundo",
+      "level": 1,
+      "q": "¿A qué club escocés se enfrentó el Racing en la Copa Intercontinental de 1967?",
+      "options": [
+        "Hearts",
+        "Celtic",
+        "Rangers",
+        "Aberdeen"
+      ],
+      "answer": 1,
+      "fact": "El Racing jugó contra el Celtic, campeón de la Copa de Europa de 1967, en la Copa Intercontinental."
+    },
+    {
+      "theme": "1967: reyes del mundo",
+      "level": 2,
+      "q": "¿Quién marcó el único gol en el desempate de la Copa Intercontinental de 1967 ante el Celtic?",
+      "options": [
+        "Juan Carlos Cárdenas",
+        "Norberto Raffo",
+        "Humberto Maschio",
+        "João Cardoso"
+      ],
+      "answer": 0,
+      "fact": "Juan Carlos 'Chango' Cárdenas marcó el único gol en la victoria por 1–0 del Racing ante el Celtic en el partido decisivo de Montevideo."
+    },
+    {
+      "theme": "1967: reyes del mundo",
+      "level": 3,
+      "q": "¿En qué ciudad se jugó el desempate de la Copa Intercontinental de 1967 ante el Celtic?",
+      "options": [
+        "Lima",
+        "Santiago",
+        "Buenos Aires",
+        "Montevideo"
+      ],
+      "answer": 3,
+      "fact": "El partido de desempate se jugó en el Estadio Centenario de Montevideo, después de que las dos finales acabaran empatadas en el global."
+    },
+    {
+      "theme": "1967: reyes del mundo",
+      "level": 2,
+      "q": "¿En qué se convirtió el Racing en 1967 al vencer al Celtic?",
+      "options": [
+        "El primer club argentino en ganar la Copa Libertadores",
+        "El primer club argentino en ganar tres ligas seguidas",
+        "El primer campeón del mundo argentino",
+        "El primer club argentino en ganar la Copa Sudamericana"
+      ],
+      "answer": 2,
+      "fact": "El Racing fue el primer club argentino en ganar la Copa Intercontinental, por eso se le llama El Primer Grande."
+    },
+    {
+      "theme": "1967: reyes del mundo",
+      "level": 3,
+      "q": "¿Qué centrocampista del Racing de 1967 dirigió después a Argentina en el Mundial de 1994?",
+      "options": [
+        "Alejandro Sabella",
+        "Alfio Basile",
+        "Carlos Bilardo",
+        "César Luis Menotti"
+      ],
+      "answer": 1,
+      "fact": "Alfio Basile ganó la Copa Libertadores con el Racing en 1967 y después dirigió a Argentina, con la que ganó las Copas América de 1991 y 1993 y jugó el Mundial de 1994."
+    },
+    {
+      "theme": "1967: reyes del mundo",
+      "level": 3,
+      "q": "¿Qué defensa del Racing de 1967 nació en Sarandí, jugó después en Cruzeiro y fue al Mundial de 1974?",
+      "options": [
+        "Roberto Perfumo",
+        "Oscar Martín",
+        "Rubén Díaz",
+        "Juan Carlos Rulli"
+      ],
+      "answer": 0,
+      "fact": "Roberto Perfumo salió de la cantera del Racing, ganó la Copa Libertadores de 1967 y después jugó en Cruzeiro y con Argentina en los Mundiales de 1966 y 1974."
+    },
+    {
+      "theme": "Ídolos en celeste y blanco",
+      "level": 1,
+      "q": "¿Qué delantero del Racing es apodado 'El Príncipe'?",
+      "options": [
+        "Lisandro López",
+        "Carlos Tévez",
+        "Gabriel Batistuta",
+        "Diego Milito"
+      ],
+      "answer": 3,
+      "fact": "Diego Milito, El Príncipe, volvió al Racing en 2014 y ganó el título de liga con el club de su vida."
+    },
+    {
+      "theme": "Ídolos en celeste y blanco",
+      "level": 2,
+      "q": "¿De qué club volvió Diego Milito al Racing en 2014?",
+      "options": [
+        "Real Madrid",
+        "Manchester City",
+        "Inter de Milán",
+        "AC Milan"
+      ],
+      "answer": 2,
+      "fact": "Milito volvió al Racing desde el Inter de Milán en 2014 y se retiró en el club en 2016."
+    },
+    {
+      "theme": "Ídolos en celeste y blanco",
+      "level": 2,
+      "q": "¿Qué portero del Racing ganó títulos de liga con el club en 2001 y 2014?",
+      "options": [
+        "Carlos Navarro Montoya",
+        "Sebastián Saja",
+        "Agustín Cejas",
+        "Marcelo Barovero"
+      ],
+      "answer": 1,
+      "fact": "Sebastián Saja salió de la cantera del Racing y fue el portero en los títulos del Apertura 2001 y la Transición 2014."
+    },
+    {
+      "theme": "Ídolos en celeste y blanco",
+      "level": 2,
+      "q": "¿Qué delantero de la cantera del Racing fichó por el Inter de Milán en 2018 y después ganó el Mundial con Argentina?",
+      "options": [
+        "Lautaro Martínez",
+        "Gonzalo Higuaín",
+        "Mauro Icardi",
+        "Julián Álvarez"
+      ],
+      "answer": 0,
+      "fact": "Lautaro Martínez salió de la cantera del Racing, fichó por el Inter de Milán en 2018 y ganó el Mundial de 2022 con Argentina."
+    },
+    {
+      "theme": "Ídolos en celeste y blanco",
+      "level": 2,
+      "q": "¿Qué delantero fue el capitán del Racing en el título de la Superliga 2019?",
+      "options": [
+        "Diego Milito",
+        "Sebastián Saja",
+        "Gustavo Bou",
+        "Lisandro López"
+      ],
+      "answer": 3,
+      "fact": "Lisandro López, en su tercera etapa en el Racing, fue el capitán de La Academia en el título de la Superliga 2019."
+    },
+    {
+      "theme": "Ídolos en celeste y blanco",
+      "level": 3,
+      "q": "¿Qué jugador formado en el Racing fue el lateral izquierdo de Argentina en el Mundial de 2022?",
+      "options": [
+        "Lisandro Martínez",
+        "Gonzalo Montiel",
+        "Marcos Acuña",
+        "Nicolás Tagliafico"
+      ],
+      "answer": 2,
+      "fact": "Marcos 'El Huevo' Acuña jugó en el Racing entre 2014 y 2017 y fue el lateral izquierdo de Argentina en el Mundial de 2022."
+    },
+    {
+      "theme": "La Academia moderna",
+      "level": 3,
+      "q": "¿En qué año descendió el Racing a la Primera B por primera vez?",
+      "options": [
+        "1991",
+        "1983",
+        "1979",
+        "1987"
+      ],
+      "answer": 1,
+      "fact": "El Racing descendió a la Primera B por primera vez en 1983, en la última jornada del Metropolitano que ganó Independiente."
+    },
+    {
+      "theme": "La Academia moderna",
+      "level": 2,
+      "q": "¿En qué año ganó el Racing la Supercopa Sudamericana?",
+      "options": [
+        "1988",
+        "1978",
+        "1992",
+        "1997"
+      ],
+      "answer": 0,
+      "fact": "El Racing venció al Cruzeiro de Brasil para ganar la Supercopa Sudamericana de 1988, 21 años después de su doblete de 1967."
+    },
+    {
+      "theme": "La Academia moderna",
+      "level": 3,
+      "q": "¿A qué club brasileño venció el Racing en las finales de la Supercopa Sudamericana de 1988 y de la Copa Sudamericana de 2024?",
+      "options": [
+        "Flamengo",
+        "Palmeiras",
+        "São Paulo",
+        "Cruzeiro"
+      ],
+      "answer": 3,
+      "fact": "El Cruzeiro cayó ante el Racing en las dos finales: La Academia lo venció en la Supercopa Sudamericana de 1988 y otra vez, por 3–1, en la Copa Sudamericana de 2024."
+    },
+    {
+      "theme": "La Academia moderna",
+      "level": 2,
+      "q": "¿Qué entrenador llevó al Racing al título del Apertura 2001?",
+      "options": [
+        "Eduardo Coudet",
+        "Juan José Pizzuti",
+        "Reinaldo Merlo",
+        "Diego Cocca"
+      ],
+      "answer": 2,
+      "fact": "Reinaldo 'Mostaza' Merlo dirigió al Racing en el Apertura 2001, el primer título de liga del club desde 1966."
+    },
+    {
+      "theme": "La Academia moderna",
+      "level": 2,
+      "q": "¿Qué entrenador llevó al Racing al Torneo de Transición 2014?",
+      "options": [
+        "Gustavo Alfaro",
+        "Diego Cocca",
+        "Eduardo Coudet",
+        "Reinaldo Merlo"
+      ],
+      "answer": 1,
+      "fact": "Diego Cocca dirigió al Racing en el Torneo de Transición 2014, su primer título desde 2001."
+    },
+    {
+      "theme": "La Academia moderna",
+      "level": 2,
+      "q": "¿Qué entrenador llevó al Racing al título de la Superliga 2019?",
+      "options": [
+        "Eduardo Coudet",
+        "Diego Cocca",
+        "Reinaldo Merlo",
+        "Marcelo Gallardo"
+      ],
+      "answer": 0,
+      "fact": "Eduardo 'Chacho' Coudet dirigió al Racing en el título de la Superliga 2019."
+    },
+    {
+      "theme": "La Academia moderna",
+      "level": 2,
+      "q": "¿Cuántos años separaron los títulos de liga del Racing de 1966 y 2001?",
+      "options": [
+        "23",
+        "28",
+        "41",
+        "35"
+      ],
+      "answer": 3,
+      "fact": "El Racing esperó 35 años entre el título de Primera División de 1966 y el Apertura 2001."
+    },
+    {
+      "theme": "La Academia moderna",
+      "level": 2,
+      "q": "¿Qué exjugador del Racing dirigió al club en la conquista de la Copa Sudamericana de 2024?",
+      "options": [
+        "Eduardo Coudet",
+        "Reinaldo Merlo",
+        "Gustavo Costas",
+        "Diego Cocca"
+      ],
+      "answer": 2,
+      "fact": "Gustavo Costas, hincha del Racing y exjugador del club, dirigió a La Academia en la Copa Sudamericana de 2024, su primer título internacional desde 1988."
+    },
+    {
+      "theme": "Clásico, hinchada y ciudad",
+      "level": 1,
+      "q": "¿Cómo se llama el clásico entre el Racing y el Independiente?",
+      "options": [
+        "Clásico de La Plata",
+        "Clásico de Avellaneda",
+        "Superclásico",
+        "Clásico Rosarino"
+      ],
+      "answer": 1,
+      "fact": "El Clásico de Avellaneda entre el Racing y el Independiente es el segundo clásico más importante de Argentina detrás del Superclásico."
+    },
+    {
+      "theme": "Clásico, hinchada y ciudad",
+      "level": 3,
+      "q": "¿Cómo se llama el grupo de hinchas más conocido del Racing?",
+      "options": [
+        "La Guardia Imperial",
+        "Los Borrachos del Tablón",
+        "La Doce",
+        "El Jugador Número 12"
+      ],
+      "answer": 0,
+      "fact": "La Guardia Imperial es el nombre del principal grupo de hinchas del Racing, el que lleva el canto en la popular."
+    },
+    {
+      "theme": "Clásico, hinchada y ciudad",
+      "level": 3,
+      "q": "¿Qué histórico teatro de Avellaneda es un emblema de la ciudad?",
+      "options": [
+        "Teatro Colón",
+        "Teatro Solís",
+        "Teatro Gran Rex",
+        "Teatro Roma"
+      ],
+      "answer": 3,
+      "fact": "El Teatro Roma es el teatro histórico de Avellaneda, a pocos pasos del estadio del Racing."
+    },
+    {
+      "theme": "Clásico, hinchada y ciudad",
+      "level": 1,
+      "q": "¿Qué monumento de Buenos Aires se alza en la Avenida 9 de Julio?",
+      "options": [
+        "La Bombonera",
+        "El Teatro Colón",
+        "El Obelisco",
+        "La Casa Rosada"
+      ],
+      "answer": 2,
+      "fact": "El Obelisco se construyó en la Avenida 9 de Julio en 1936 para conmemorar el 400 aniversario de Buenos Aires."
+    },
+    {
+      "theme": "Clásico, hinchada y ciudad",
+      "level": 2,
+      "q": "¿Qué barrio de Buenos Aires, famoso por Caminito y el tango, está enfrente de Avellaneda, al otro lado del Riachuelo?",
+      "options": [
+        "Recoleta",
+        "La Boca",
+        "Núñez",
+        "Palermo"
+      ],
+      "answer": 1,
+      "fact": "La Boca, cuna de Caminito y del Boca Juniors, está al otro lado del Riachuelo desde Avellaneda y cerca de donde se fundó el Racing, en Barracas."
+    },
+    {
+      "theme": "Clásico, hinchada y ciudad",
+      "level": 3,
+      "q": "¿En la cancha de qué club se jugó el primer Superclásico oficial, en 1913?",
+      "options": [
+        "Racing",
+        "Independiente",
+        "Vélez Sarsfield",
+        "Estudiantes"
+      ],
+      "answer": 0,
+      "fact": "River venció 2–1 a Boca en la cancha del Racing el 24 de agosto de 1913, en el primer Superclásico oficial."
+    }
+  ]
+}

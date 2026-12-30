@@ -6,7 +6,7 @@ export const site = {
   shortName: "Three Lions Quiz",
   tagline: "The England football quiz",
   description:
-    "One hundred and forty-three fan-made football quizzes: England, twenty Premier League clubs, twenty-four Championship clubs, twenty-four League One clubs, twenty-four League Two clubs, eleven amateur clubs, twenty-six European giants from seven countries, Boca Juniors, River Plate, Independiente, Flamengo, Palmeiras, Corinthians, São Paulo, Santos and Peñarol in Latin America, E.C. Maresia in the Amateur tab for Brazil and three Football culture quizzes. 7481 questions, four formats and four ways to play.",
+    "One hundred and forty-four fan-made football quizzes: England, twenty Premier League clubs, twenty-four Championship clubs, twenty-four League One clubs, twenty-four League Two clubs, eleven amateur clubs, twenty-six European giants from seven countries, Boca Juniors, River Plate, Independiente, Racing Club, Flamengo, Palmeiras, Corinthians, São Paulo, Santos and Peñarol in Latin America, E.C. Maresia in the Amateur tab for Brazil and three Football culture quizzes. 7534 questions, four formats and four ways to play.",
   url: "https://betmyprono.github.io",
   // The Cloudflare Worker on Freebuff serves rooms, visits and analytics.
   apiBase: "https://football-quizz-threelions.freebuff.site",
@@ -53,7 +53,7 @@ export const categories = [
     id: "south-america",
     label: "Latin America",
     aria: "Latin American clubs",
-    blurb: "The giants of Latin America. Pick a country: Argentina's Boca Juniors, River Plate and Independiente, or Brazil's Flamengo, Palmeiras, Corinthians, São Paulo and Santos, plus E.C. Maresia from Capão Redondo in the Amateur tab.",
+    blurb: "The giants of Latin America. Pick a country: Argentina's Boca Juniors, River Plate, Independiente and Racing Club, or Brazil's Flamengo, Palmeiras, Corinthians, São Paulo and Santos, plus E.C. Maresia from Capão Redondo in the Amateur tab.",
   },
   {
     id: "three-lions",
@@ -3740,6 +3740,41 @@ export const quizzes = [
     },
     footerName: "Independiente",
     song: "Himno de Independiente",
+  },
+  {
+    slug: "racing-club",
+    category: "south-america",
+    country: "argentina",
+    navLabel: "Racing Club",
+    badge: "Racing Club",
+    cardTitle: "The ultimate Racing Club quiz",
+    heroTop: "The ultimate quiz",
+    heroAccent: "for Racing Club",
+    since: "1903",
+    kicker: "Since 1903 · 53 questions",
+    shortLead:
+      "From Barracas to El Cilindro: 53 questions on La Academia, the seven titles in a row, the 1967 world champions, Milito, Lautaro and the Clásico de Avellaneda.",
+    lead:
+      "From 1903 to today: <strong>53 questions</strong> to find out if you really know Racing Club. Play solo, in a duel, with 3 or 4 mates in Multi, or open an online room and play from your own phones.",
+    cta: "the Racing Club quiz",
+    scribble: "¡Dale Academia!",
+    posterTag: "100% light blue & white",
+    posterStamp: "EST. 1903 · AVELLANEDA, BUENOS AIRES",
+    heroStats: [
+      { value: "7", label: "Titles in a row" },
+      { value: "1967", label: "World champions" },
+    ],
+    imageAlt:
+      "Retro illustrated poster of El Cilindro, the Estadio Presidente Perón in Avellaneda, seen from above: a huge circular stadium with a flat grey-brown ring roof, a white and light-blue cylindrical facade and light-blue and white striped stands around a green pitch, surrounded by pastel houses with red roofs, streets, tiny fans and railway tracks; behind, the Riachuelo river with the iron Puente Pueyrredón, the Teatro Roma with its dome and columns, and the Buenos Aires skyline with the Obelisco; in front, a cheerful boy in a light-blue and white striped Racing shirt and scarf holding a vintage leather football, a big vintage ball, the Racing Club crest with light-blue and white stripes, RACING CLUB and 1903, a gold star, a scarf, golden trophies, a light-blue pennant and a light-blue ribbon that reads ¡DALE ACADEMIA!.",
+    colors: {
+      primary: "#69c5f2",
+      deep: "#08243a",
+      accent: "#f2c14e",
+      hi: "#8fdcff",
+      on: "#04233d",
+    },
+    footerName: "Racing Club",
+    song: "Himno de Racing Club",
   },
   {
     slug: "flamengo",
