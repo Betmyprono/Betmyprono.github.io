@@ -1,0 +1,694 @@
+{
+  "id": "vasco-da-gama",
+  "questions": [
+    {
+      "theme": "Um clube português no Rio",
+      "level": 1,
+      "q": "Em que ano foi fundado o Vasco da Gama?",
+      "options": [
+        "1898",
+        "1895",
+        "1902",
+        "1904"
+      ],
+      "answer": 0,
+      "fact": "O Vasco da Gama foi fundado a 21 de agosto de 1898 como clube de remo, quatrocentos anos depois da primeira viagem do navegador à Índia."
+    },
+    {
+      "theme": "Um clube português no Rio",
+      "level": 1,
+      "q": "Em que cidade foi fundado o Vasco da Gama?",
+      "options": [
+        "São Paulo",
+        "Belo Horizonte",
+        "Salvador",
+        "Rio de Janeiro"
+      ],
+      "answer": 3,
+      "fact": "O Vasco nasceu no Rio de Janeiro, numa comunidade de imigrantes portugueses e dos seus descendentes."
+    },
+    {
+      "theme": "Um clube português no Rio",
+      "level": 1,
+      "q": "Com que desporto começou o Vasco da Gama em 1898?",
+      "options": [
+        "Natação",
+        "Basquetebol",
+        "Remo",
+        "Futebol"
+      ],
+      "answer": 2,
+      "fact": "O Vasco foi primeiro um clube de remo, junto à baía de Guanabara. A secção de futebol chegou depois, em 1915."
+    },
+    {
+      "theme": "Um clube português no Rio",
+      "level": 1,
+      "q": "Como se chama o navegador que deu nome ao clube?",
+      "options": [
+        "Cristóvão Colombo",
+        "Vasco da Gama",
+        "Pedro Álvares Cabral",
+        "Fernão de Magalhães"
+      ],
+      "answer": 1,
+      "fact": "O navegador português Vasco da Gama chegou à Índia por mar em 1498, e o clube adoptou o seu nome para o quarto centenário."
+    },
+    {
+      "theme": "Um clube português no Rio",
+      "level": 2,
+      "q": "Em que ano nasceu a secção de futebol do Vasco?",
+      "options": [
+        "1915",
+        "1898",
+        "1908",
+        "1922"
+      ],
+      "answer": 0,
+      "fact": "A secção de futebol foi criada em 1915, e o clube ganhou o seu primeiro Campeonato Carioca apenas oito anos depois."
+    },
+    {
+      "theme": "Um clube português no Rio",
+      "level": 3,
+      "q": "Em que ano ganhou o Vasco o seu primeiro Campeonato Carioca?",
+      "options": [
+        "1915",
+        "1926",
+        "1929",
+        "1923"
+      ],
+      "answer": 3,
+      "fact": "O Vasco ganhou o Carioca de 1923 com jogadores negros e de classe trabalhadora, algo inédito no futebol amador de elite do Rio."
+    },
+    {
+      "theme": "Um clube português no Rio",
+      "level": 3,
+      "q": "O que foi a 'Resposta Histórica' de 1924?",
+      "options": [
+        "Os primeiros estatutos do clube",
+        "Um protesto contra uma decisão de arbitragem",
+        "A carta do Vasco em que recusou expulsar os seus jogadores negros e pobres",
+        "Uma carta a pedir a entrada no campeonato Carioca"
+      ],
+      "answer": 2,
+      "fact": "Em 1924 os clubes de elite pediram ao Vasco que dispensasse doze jogadores; o Vasco recusou numa carta hoje vista como um marco na luta contra o racismo."
+    },
+    {
+      "theme": "Um clube português no Rio",
+      "level": 3,
+      "q": "Quem assinou a 'Resposta Histórica' em 1924 como presidente do clube?",
+      "options": [
+        "Pedrinho",
+        "José Augusto Prestes",
+        "Eurico Miranda",
+        "Roberto Dinamite"
+      ],
+      "answer": 1,
+      "fact": "O presidente José Augusto Prestes assinou a carta a 7 de abril de 1924, ao lado dos seus jogadores negros e pobres."
+    },
+    {
+      "theme": "São Januário, a Colina",
+      "level": 1,
+      "q": "Por que nome popular é conhecido o Estádio Vasco da Gama?",
+      "options": [
+        "São Januário",
+        "Maracanã",
+        "Engenhão",
+        "Nilton Santos"
+      ],
+      "answer": 0,
+      "fact": "Os adeptos chamam São Januário ao estádio, um dos mais antigos campos de futebol do Rio."
+    },
+    {
+      "theme": "São Januário, a Colina",
+      "level": 1,
+      "q": "Em que bairro do Rio fica São Januário?",
+      "options": [
+        "Copacabana",
+        "Tijuca",
+        "Urca",
+        "São Cristóvão"
+      ],
+      "answer": 3,
+      "fact": "São Januário fica em São Cristóvão, na Colina Histórica, junto ao parque da Quinta da Boa Vista."
+    },
+    {
+      "theme": "São Januário, a Colina",
+      "level": 2,
+      "q": "Que alcunha deve o Vasco à colina de São Cristóvão?",
+      "options": [
+        "Campeão de Terra e Mar",
+        "Bacalhau",
+        "Gigante da Colina",
+        "Expresso da Vitória"
+      ],
+      "answer": 2,
+      "fact": "O Vasco é o Gigante da Colina, graças à colina de São Cristóvão onde o clube nasceu e ainda joga."
+    },
+    {
+      "theme": "São Januário, a Colina",
+      "level": 2,
+      "q": "Em que ano foi inaugurado São Januário?",
+      "options": [
+        "1950",
+        "1927",
+        "1923",
+        "1934"
+      ],
+      "answer": 1,
+      "fact": "São Januário foi inaugurado a 21 de abril de 1927, construído em poucos meses com dinheiro e trabalho dos sócios."
+    },
+    {
+      "theme": "São Januário, a Colina",
+      "level": 3,
+      "q": "Que parque do Rio fica ao lado de São Januário?",
+      "options": [
+        "Quinta da Boa Vista",
+        "Parque Lage",
+        "Aterro do Flamengo",
+        "Jardim Botânico"
+      ],
+      "answer": 0,
+      "fact": "A Quinta da Boa Vista foi uma propriedade imperial, e o Paço de São Cristóvão que aí se encontra albergou o Museu Nacional do Brasil."
+    },
+    {
+      "theme": "São Januário, a Colina",
+      "level": 2,
+      "q": "O que representa a cruz vermelha na faixa branca do Vasco?",
+      "options": [
+        "A bandeira do Rio de Janeiro",
+        "A cruz de São Jorge",
+        "Um remo do clube de remo",
+        "A Cruz da Ordem de Cristo"
+      ],
+      "answer": 3,
+      "fact": "A cruz vermelha na faixa diagonal branca é a Cruz da Ordem de Cristo, símbolo marítimo português ligado às viagens de Vasco da Gama."
+    },
+    {
+      "theme": "São Januário, a Colina",
+      "level": 3,
+      "q": "Que museu nacional ficava no palácio da Quinta da Boa Vista, perto de São Januário?",
+      "options": [
+        "Museu de Arte de São Paulo",
+        "Museu Imperial",
+        "Museu Nacional",
+        "Museu do Amanhã"
+      ],
+      "answer": 2,
+      "fact": "O Museu Nacional ocupava o Paço de São Cristóvão até que um incêndio destruiu grande parte do seu acervo em setembro de 2018."
+    },
+    {
+      "theme": "São Januário, a Colina",
+      "level": 3,
+      "q": "Qual é o nome oficial de São Januário?",
+      "options": [
+        "Estádio Municipal do Rio de Janeiro",
+        "Estádio Vasco da Gama",
+        "Estádio Jornalista Mário Filho",
+        "Estádio Olímpico Nilton Santos"
+      ],
+      "answer": 1,
+      "fact": "O nome oficial é Estádio Vasco da Gama, mas toda a gente diz São Januário."
+    },
+    {
+      "theme": "O Expresso da Vitória",
+      "level": 2,
+      "q": "Que alcunha tinha a grande equipa do Vasco de 1945 a 1953?",
+      "options": [
+        "Expresso da Vitória",
+        "Máquina Tricolor",
+        "Time dos Sonhos",
+        "Esquadrão de Aço"
+      ],
+      "answer": 0,
+      "fact": "O Expresso da Vitória venceu o Campeonato Carioca em 1945, 1947, 1949, 1950 e 1952."
+    },
+    {
+      "theme": "O Expresso da Vitória",
+      "level": 1,
+      "q": "Que avançado do Vasco foi o melhor marcador do Mundial de 1950?",
+      "options": [
+        "Vavá",
+        "Bebeto",
+        "Romário",
+        "Ademir de Menezes"
+      ],
+      "answer": 3,
+      "fact": "Ademir de Menezes, o nove do Vasco, terminou como melhor marcador do Mundial de 1950 em casa."
+    },
+    {
+      "theme": "O Expresso da Vitória",
+      "level": 2,
+      "q": "Que guarda-redes do Vasco defendeu a baliza do Brasil no Mundial de 1950?",
+      "options": [
+        "Taffarel",
+        "Dida",
+        "Barbosa",
+        "Gilmar"
+      ],
+      "answer": 2,
+      "fact": "Moacir Barbosa jogou no Vasco de 1945 a 1955 e foi o guarda-redes do Brasil no Mundial de 1950."
+    },
+    {
+      "theme": "O Expresso da Vitória",
+      "level": 2,
+      "q": "Em que cidade ganhou o Vasco o Campeonato Sul-Americano de Campeões de 1948?",
+      "options": [
+        "Lima",
+        "Santiago",
+        "Buenos Aires",
+        "Montevidéu"
+      ],
+      "answer": 1,
+      "fact": "Em 1948 o Vasco venceu o Campeonato Sul-Americano de Campeões em Santiago do Chile, hoje visto como o antecessor da Copa Libertadores."
+    },
+    {
+      "theme": "O Expresso da Vitória",
+      "level": 3,
+      "q": "Que defesa do Vasco foi capitão do Brasil no título do Mundial de 1958?",
+      "options": [
+        "Bellini",
+        "Djalma Santos",
+        "Nílton Santos",
+        "Danilo Alvim"
+      ],
+      "answer": 0,
+      "fact": "Bellini, o capitão do Brasil em 1958, jogou no Vasco de 1952 a 1961."
+    },
+    {
+      "theme": "O Expresso da Vitória",
+      "level": 2,
+      "q": "Que avançado do Vasco marcou nas finais dos Mundiais de 1958 e de 1962?",
+      "options": [
+        "Ademir",
+        "Julio César",
+        "Roberto Dinamite",
+        "Vavá"
+      ],
+      "answer": 3,
+      "fact": "Vavá marcou dois golos na final de 1958 e um na de 1962, e vestiu a camisola do Vasco entretanto."
+    },
+    {
+      "theme": "O Expresso da Vitória",
+      "level": 3,
+      "q": "Como se chama o título continental que o Vasco ganhou no Chile em 1948?",
+      "options": [
+        "Copa Mercosul",
+        "Copa Rio",
+        "Campeonato Sul-Americano de Campeões",
+        "Copa Libertadores"
+      ],
+      "answer": 2,
+      "fact": "O Campeonato Sul-Americano de Campeões reuniu os campeões das ligas sul-americanas, e a CONMEBOL reconheceu-o depois como antecessor da Libertadores."
+    },
+    {
+      "theme": "Títulos e noites históricas",
+      "level": 1,
+      "q": "Em que ano ganhou o Vasco o seu primeiro Campeonato Brasileiro?",
+      "options": [
+        "1989",
+        "1974",
+        "1950",
+        "1968"
+      ],
+      "answer": 1,
+      "fact": "O Vasco conquistou o seu primeiro título de campeão brasileiro em 1974."
+    },
+    {
+      "theme": "Títulos e noites históricas",
+      "level": 1,
+      "q": "Em que ano ganhou o Vasco a Copa Libertadores?",
+      "options": [
+        "1998",
+        "1989",
+        "1997",
+        "2000"
+      ],
+      "answer": 0,
+      "fact": "O Vasco ganhou a sua única Copa Libertadores em 1998, e no mesmo ano disputou a Taça Intercontinental contra o Real Madrid."
+    },
+    {
+      "theme": "Títulos e noites históricas",
+      "level": 2,
+      "q": "Qual clube equatoriano venceu o Vasco na final da Copa Libertadores de 1998?",
+      "options": [
+        "Emelec",
+        "LDU Quito",
+        "Independiente del Valle",
+        "Barcelona SC"
+      ],
+      "answer": 3,
+      "fact": "O Vasco venceu o Barcelona Sporting Club de Guayaquil na final de 1998 e levantou a sua primeira Copa Libertadores."
+    },
+    {
+      "theme": "Títulos e noites históricas",
+      "level": 3,
+      "q": "Que clube venceu o Vasco na final da Copa do Brasil de 2011?",
+      "options": [
+        "Palmeiras",
+        "Santos",
+        "Coritiba",
+        "Flamengo"
+      ],
+      "answer": 2,
+      "fact": "O Vasco ganhou a Copa do Brasil de 2011 contra o Coritiba, o seu único título nesta competição."
+    },
+    {
+      "theme": "Títulos e noites históricas",
+      "level": 2,
+      "q": "Que troféu de 2000 ganhou o Vasco nos penáltis contra o Palmeiras?",
+      "options": [
+        "Copa Rio",
+        "Copa Mercosul",
+        "Copa do Brasil",
+        "Copa Libertadores"
+      ],
+      "answer": 1,
+      "fact": "O Vasco venceu o Palmeiras nos penáltis na final da Copa Mercosul de 2000, com Romário na equipa."
+    },
+    {
+      "theme": "Títulos e noites históricas",
+      "level": 2,
+      "q": "Como se chamava o campeonato brasileiro de 2000 ganho pelo Vasco?",
+      "options": [
+        "Copa João Havelange",
+        "Copa União",
+        "Copa Roberto Dinamite",
+        "Copa Mercosul"
+      ],
+      "answer": 0,
+      "fact": "O campeonato brasileiro de 2000 chamou-se Copa João Havelange, e o Vasco ganhou-a para conquistar o seu quarto título brasileiro."
+    },
+    {
+      "theme": "Títulos e noites históricas",
+      "level": 3,
+      "q": "Que clube europeu venceu o Vasco na Taça Intercontinental de 1998?",
+      "options": [
+        "AC Milan",
+        "Manchester United",
+        "Juventus",
+        "Real Madrid"
+      ],
+      "answer": 3,
+      "fact": "O Real Madrid venceu o Vasco por 2-1 em Tóquio a 1 de dezembro de 1998, na Taça Intercontinental entre os campeões da Europa e da América do Sul."
+    },
+    {
+      "theme": "Títulos e noites históricas",
+      "level": 3,
+      "q": "Que clube venceu o Vasco na final do Campeonato Brasileiro de 1989?",
+      "options": [
+        "Corinthians",
+        "Cruzeiro",
+        "São Paulo",
+        "Palmeiras"
+      ],
+      "answer": 2,
+      "fact": "O Vasco venceu o São Paulo na final de 1989 e ganhou o seu segundo título de campeão brasileiro."
+    },
+    {
+      "theme": "Ídolos da Colina",
+      "level": 1,
+      "q": "Quem é o melhor marcador de sempre do Vasco?",
+      "options": [
+        "Bebeto",
+        "Roberto Dinamite",
+        "Romário",
+        "Edmundo"
+      ],
+      "answer": 1,
+      "fact": "Roberto Dinamite marcou mais golos pelo Vasco do que qualquer outro jogador, e os adeptos continuam a cantar o seu nome."
+    },
+    {
+      "theme": "Ídolos da Colina",
+      "level": 1,
+      "q": "Que avançado voltou ao Vasco em 2000 e marcou o seu 1.000.º golo pelo clube em 2007?",
+      "options": [
+        "Romário",
+        "Edmundo",
+        "Bebeto",
+        "Juninho Pernambucano"
+      ],
+      "answer": 0,
+      "fact": "Romário marcou o seu golo número 1.000 a 20 de maio de 2007, de penálti em São Januário contra o Sport."
+    },
+    {
+      "theme": "Ídolos da Colina",
+      "level": 1,
+      "q": "Qual é a alcunha de Edmundo?",
+      "options": [
+        "O Fenômeno",
+        "O Rei",
+        "O Peixe",
+        "O Animal"
+      ],
+      "answer": 3,
+      "fact": "Edmundo era conhecido como O Animal e foi o melhor marcador do Campeonato Brasileiro de 1997 com 29 golos."
+    },
+    {
+      "theme": "Ídolos da Colina",
+      "level": 3,
+      "q": "Quantos golos marcou Roberto Dinamite no Campeonato Brasileiro, um recorde?",
+      "options": [
+        "220",
+        "260",
+        "190",
+        "150"
+      ],
+      "answer": 2,
+      "fact": "Os 190 golos de Roberto Dinamite continuam a ser o recorde do Campeonato Brasileiro."
+    },
+    {
+      "theme": "Ídolos da Colina",
+      "level": 2,
+      "q": "Para que clube francês deixou Juninho Pernambucano o Vasco em 2001?",
+      "options": [
+        "Bordéus",
+        "Lyon",
+        "Marselha",
+        "Paris Saint-Germain"
+      ],
+      "answer": 1,
+      "fact": "Juninho saiu do Vasco para o Lyon em 2001, tornou-se lá lenda dos livres e voltou à Colina em 2011."
+    },
+    {
+      "theme": "Ídolos da Colina",
+      "level": 2,
+      "q": "Que clube italiano contratou Philippe Coutinho ao Vasco em 2010?",
+      "options": [
+        "Inter de Milão",
+        "AC Milan",
+        "Juventus",
+        "Roma"
+      ],
+      "answer": 0,
+      "fact": "Philippe Coutinho saiu da formação do Vasco e rumou ao Inter de Milão em 2010."
+    },
+    {
+      "theme": "Ídolos da Colina",
+      "level": 3,
+      "q": "Que jovem estrela do Vasco morreu num acidente de carro em 1994 aos 23 anos?",
+      "options": [
+        "Zico",
+        "Sócrates",
+        "Felipe",
+        "Dener"
+      ],
+      "answer": 3,
+      "fact": "Dener, uma das maiores promessas do futebol brasileiro, morreu a 15 de abril de 1994 num acidente de carro."
+    },
+    {
+      "theme": "Ídolos da Colina",
+      "level": 3,
+      "q": "Quantos golos marcou Roberto Dinamite pelo Vasco?",
+      "options": [
+        "650",
+        "801",
+        "708",
+        "512"
+      ],
+      "answer": 2,
+      "fact": "Roberto Dinamite soma 708 golos pelo Vasco, em mais de mil jogos entre 1971 e 1992."
+    },
+    {
+      "theme": "Rebaixamentos e era moderna",
+      "level": 1,
+      "q": "Em que ano desceu o Vasco à Série B pela primeira vez?",
+      "options": [
+        "2013",
+        "2008",
+        "1998",
+        "2003"
+      ],
+      "answer": 1,
+      "fact": "O Vasco caiu pela primeira vez na sua história em 2008 e ganhou a Série B em 2009 para voltar logo."
+    },
+    {
+      "theme": "Rebaixamentos e era moderna",
+      "level": 2,
+      "q": "Como se chama o campeonato do estado do Rio de Janeiro?",
+      "options": [
+        "Campeonato Carioca",
+        "Campeonato Paulista",
+        "Campeonato Mineiro",
+        "Campeonato Gaúcho"
+      ],
+      "answer": 0,
+      "fact": "O Campeonato Carioca é a liga do estado do Rio de Janeiro, e o Vasco ganhou-o muitas vezes, entre elas em 2015 e 2016."
+    },
+    {
+      "theme": "Rebaixamentos e era moderna",
+      "level": 2,
+      "q": "Que título ganhou o Vasco em 2009, no ano seguinte ao primeiro descenso?",
+      "options": [
+        "Copa do Brasil",
+        "Campeonato Carioca",
+        "Copa Libertadores",
+        "Série B"
+      ],
+      "answer": 3,
+      "fact": "O Vasco ganhou a Série B em 2009 e voltou directamente à primeira divisão."
+    },
+    {
+      "theme": "Rebaixamentos e era moderna",
+      "level": 3,
+      "q": "Quantas vezes desceu o Vasco à Série B no século XXI?",
+      "options": [
+        "Três",
+        "Cinco",
+        "Quatro",
+        "Duas"
+      ],
+      "answer": 2,
+      "fact": "O Vasco caiu em 2008, 2013, 2015 e 2020, e voltou a subir de cada vez."
+    },
+    {
+      "theme": "Rebaixamentos e era moderna",
+      "level": 2,
+      "q": "Que grupo comprou 70% da sociedade de futebol do Vasco (SAF) em 2022?",
+      "options": [
+        "Eagle Football",
+        "777 Partners",
+        "Red Bull",
+        "City Football Group"
+      ],
+      "answer": 1,
+      "fact": "Em 2022 o clube vendeu 70% do Vasco SAF, a sua sociedade de futebol, ao grupo investidor norte-americano 777 Partners."
+    },
+    {
+      "theme": "Rebaixamentos e era moderna",
+      "level": 3,
+      "q": "Em que ano voltou o Vasco à Série A depois do descenso de 2020?",
+      "options": [
+        "2023",
+        "2021",
+        "2022",
+        "2024"
+      ],
+      "answer": 0,
+      "fact": "O Vasco subiu da Série B em 2022 e disputou a Série A de 2023."
+    },
+    {
+      "theme": "Rebaixamentos e era moderna",
+      "level": 3,
+      "q": "Que antigo avançado do Vasco se tornou presidente do clube em 2024?",
+      "options": [
+        "Romário",
+        "Roberto Dinamite",
+        "Juninho Pernambucano",
+        "Pedrinho"
+      ],
+      "answer": 3,
+      "fact": "Pedrinho, antigo número dez do Vasco, foi eleito presidente e tomou posse em 2024."
+    },
+    {
+      "theme": "Monumentos do Rio e clássicos",
+      "level": 1,
+      "q": "Em que morro do Rio fica o Cristo Redentor?",
+      "options": [
+        "Pedra da Gávea",
+        "Morro da Urca",
+        "Corcovado",
+        "Pão de Açúcar"
+      ],
+      "answer": 2,
+      "fact": "O Cristo Redentor vigia o Rio a partir do Corcovado, no Parque Nacional da Tijuca."
+    },
+    {
+      "theme": "Monumentos do Rio e clássicos",
+      "level": 2,
+      "q": "Que monte do Rio é famoso pelo seu teleférico, o bondinho?",
+      "options": [
+        "Morro da Mangueira",
+        "Pão de Açúcar",
+        "Corcovado",
+        "Pedra da Gávea"
+      ],
+      "answer": 1,
+      "fact": "O teleférico do Pão de Açúcar abriu em 1912, o primeiro do Brasil, e sobe da Urca até ao cume de 396 metros."
+    },
+    {
+      "theme": "Monumentos do Rio e clássicos",
+      "level": 1,
+      "q": "Em que estádio foi disputada a final do Mundial de 2014?",
+      "options": [
+        "Maracanã",
+        "São Januário",
+        "Mineirão",
+        "Arena Corinthians"
+      ],
+      "answer": 0,
+      "fact": "A Alemanha venceu a Argentina por 1-0 na final do Mundial de 2014 no Maracanã, no Rio de Janeiro."
+    },
+    {
+      "theme": "Monumentos do Rio e clássicos",
+      "level": 2,
+      "q": "Em que ano foi inaugurado o Cristo Redentor?",
+      "options": [
+        "1922",
+        "1926",
+        "1940",
+        "1931"
+      ],
+      "answer": 3,
+      "fact": "A estátua do Cristo Redentor foi inaugurada a 12 de outubro de 1931."
+    },
+    {
+      "theme": "Monumentos do Rio e clássicos",
+      "level": 2,
+      "q": "Qual foi o resultado do jogo decisivo do Mundial de 1950 no Maracanã, Uruguai contra Brasil?",
+      "options": [
+        "Brasil 2-1 Uruguai",
+        "Uruguai 3-1 Brasil",
+        "Uruguai 2-1 Brasil",
+        "Uruguai 1-0 Brasil"
+      ],
+      "answer": 2,
+      "fact": "O Uruguai venceu por 2-1 a 16 de julho de 1950 diante de cerca de 200.000 adeptos, num jogo conhecido como Maracanazo."
+    },
+    {
+      "theme": "Monumentos do Rio e clássicos",
+      "level": 2,
+      "q": "Que arquitecto desenhou o Museu do Amanhã na zona portuária do Rio?",
+      "options": [
+        "Renzo Piano",
+        "Santiago Calatrava",
+        "Oscar Niemeyer",
+        "Zaha Hadid"
+      ],
+      "answer": 1,
+      "fact": "O Museu do Amanhã abriu em 2015 na Praça Mauá, na zona do Porto Maravilha, e foi desenhado por Santiago Calatrava."
+    },
+    {
+      "theme": "Monumentos do Rio e clássicos",
+      "level": 3,
+      "q": "Contra que clube disputa o Vasco o Clássico dos Gigantes?",
+      "options": [
+        "Flamengo",
+        "Fluminense",
+        "Botafogo",
+        "Bangu"
+      ],
+      "answer": 0,
+      "fact": "O Vasco contra o Flamengo é o Clássico dos Gigantes; o Vasco contra o Fluminense é o Clássico da Amizade."
+    }
+  ]
+}

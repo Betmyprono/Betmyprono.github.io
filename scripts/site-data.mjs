@@ -6,7 +6,7 @@ export const site = {
   shortName: "Three Lions Quiz",
   tagline: "The England football quiz",
   description:
-    "One hundred and forty-five fan-made football quizzes: England, twenty Premier League clubs, twenty-four Championship clubs, twenty-four League One clubs, twenty-four League Two clubs, eleven amateur clubs, twenty-seven European giants from seven countries, Boca Juniors, River Plate, Independiente, Racing Club, Flamengo, Palmeiras, Corinthians, São Paulo, Santos and Peñarol in Latin America, E.C. Maresia in the Amateur tab for Brazil and three Football culture quizzes. 7587 questions, four formats and four ways to play.",
+    "One hundred and forty-six fan-made football quizzes: England, twenty Premier League clubs, twenty-four Championship clubs, twenty-four League One clubs, twenty-four League Two clubs, eleven amateur clubs, twenty-seven European giants from seven countries, Boca Juniors, River Plate, Independiente, Racing Club, Flamengo, Palmeiras, Corinthians, São Paulo, Vasco da Gama, Santos and Peñarol in Latin America, E.C. Maresia in the Amateur tab for Brazil and three Football culture quizzes. 7640 questions, four formats and four ways to play.",
   url: "https://betmyprono.github.io",
   // The Cloudflare Worker on Freebuff serves rooms, visits and analytics.
   apiBase: "https://football-quizz-threelions.freebuff.site",
@@ -53,7 +53,7 @@ export const categories = [
     id: "south-america",
     label: "Latin America",
     aria: "Latin American clubs",
-    blurb: "The giants of Latin America. Pick a country: Argentina's Boca Juniors, River Plate, Independiente and Racing Club, or Brazil's Flamengo, Palmeiras, Corinthians, São Paulo and Santos, plus E.C. Maresia from Capão Redondo in the Amateur tab.",
+    blurb: "The giants of Latin America. Pick a country: Argentina's Boca Juniors, River Plate, Independiente and Racing Club, or Brazil's Flamengo, Palmeiras, Corinthians, São Paulo, Vasco da Gama and Santos, plus E.C. Maresia from Capão Redondo in the Amateur tab.",
   },
   {
     id: "three-lions",
@@ -3950,6 +3950,41 @@ export const quizzes = [
     },
     footerName: "Santos Futebol Clube",
     song: "Sou Alvinegro da Vila Belmiro",
+  },
+  {
+    slug: "vasco-da-gama",
+    category: "south-america",
+    country: "brazil",
+    navLabel: "Vasco",
+    badge: "Vasco da Gama",
+    cardTitle: "The ultimate Vasco da Gama quiz",
+    heroTop: "The ultimate quiz",
+    heroAccent: "for Vasco da Gama",
+    since: "1898",
+    kicker: "Since 1898 · 53 questions",
+    shortLead:
+      "From a rowing club on Guanabara Bay to the Colina: 53 questions on São Januário, the 1923 Black Shirts, the Expresso da Vitória, Roberto Dinamite, Romário, 1998 and the landmarks of Rio.",
+    lead:
+      "From 1898 to today: <strong>53 questions</strong> to find out if you really know Vasco da Gama. Play solo, in a duel, with 3 or 4 mates in Multi, or open an online room and play from your own phones.",
+    cta: "the Vasco da Gama quiz",
+    scribble: "Vamos, Vasco!",
+    posterTag: "100% black, white & red",
+    posterStamp: "EST. 1898 · SÃO CRISTÓVÃO, RIO",
+    heroStats: [
+      { value: "4", label: "Brazilian league titles" },
+      { value: "708", label: "Roberto Dinamite goals" },
+    ],
+    imageAlt:
+      "Retro illustrated poster of Estádio São Januário in São Cristóvão, Rio de Janeiro, seen from above: a curved white stadium with the red cross of the Order of Christ on its roof, huge white VASCO letters on the dark far stand, a bright green pitch with tiny players in white, black and red, a black scoreboard on a corner; behind, the low terracotta-roofed houses of São Cristóvão, palm trees, Guanabara Bay with boats, Christ the Redeemer on Corcovado and Sugarloaf Mountain with its cable car under a warm sun; in front, a vintage leather football, a black-and-white scarf, a black shield crest with a white sash and a red cross, a golden ribbon that reads VAMOS, VASCO! and a dark caption that reads EST. 1898 · SÃO CRISTÓVÃO, RIO.",
+    colors: {
+      primary: "#ededed",
+      deep: "#0a0a0a",
+      accent: "#e02b3d",
+      hi: "#ffd5da",
+      on: "#111111",
+    },
+    footerName: "Club de Regatas Vasco da Gama",
+    song: "Hino do Vasco da Gama",
   },
   {
     slug: "maresia",

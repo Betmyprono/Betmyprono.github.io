@@ -7,7 +7,7 @@ export const siteFr = {
   shortName: "Three Lions Quiz",
   tagline: "Le quiz de foot anglais",
   description:
-    "Cent quarante-cinq quiz de football faits par des passionnés : l'Angleterre, vingt clubs de Premier League, vingt-quatre de Championship, vingt-quatre de League One, vingt-quatre de League Two, onze clubs amateurs, vingt-sept géants européens de sept pays, Boca Juniors, River Plate, Independiente, Racing Club, Flamengo, Palmeiras, Corinthians, São Paulo, Santos et Peñarol en Amérique latine, l'E.C. Maresia dans l'onglet Amateur du Brésil et trois quiz de culture foot. 7587 questions, quatre formats et quatre modes de jeu.",
+    "Cent quarante-six quiz de football faits par des passionnés : l'Angleterre, vingt clubs de Premier League, vingt-quatre de Championship, vingt-quatre de League One, vingt-quatre de League Two, onze clubs amateurs, vingt-sept géants européens de sept pays, Boca Juniors, River Plate, Independiente, Racing Club, Flamengo, Palmeiras, Corinthians, São Paulo, Vasco da Gama, Santos et Peñarol en Amérique latine, l'E.C. Maresia dans l'onglet Amateur du Brésil et trois quiz de culture foot. 7640 questions, quatre formats et quatre modes de jeu.",
 };
 
 export const categoriesFr = [
@@ -52,7 +52,7 @@ export const categoriesFr = [
     id: "south-america",
     label: "Amérique Latine",
     aria: "Clubs latino-américains",
-    blurb: "Les géants de l'Amérique latine. Choisis un pays: Boca Juniors, River Plate, Independiente et Racing Club en Argentine, ou Flamengo, Palmeiras, Corinthians, São Paulo et Santos au Brésil, plus l'E.C. Maresia de Capão Redondo dans l'onglet Amateur.",
+    blurb: "Les géants de l'Amérique latine. Choisis un pays: Boca Juniors, River Plate, Independiente et Racing Club en Argentine, ou Flamengo, Palmeiras, Corinthians, São Paulo, Vasco da Gama et Santos au Brésil, plus l'E.C. Maresia de Capão Redondo dans l'onglet Amateur.",
   },
   {
     id: "three-lions",

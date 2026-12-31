@@ -7,7 +7,7 @@ export const sitePt = {
   shortName: "Three Lions Quiz",
   tagline: "O quiz de futebol de Inglaterra",
   description:
-    "Cento e quarenta e cinco quizzes de futebol feitos por aficionados: Inglaterra, vinte clubes da Premier League, vinte e quatro da Championship, vinte e quatro da League One, vinte e quatro da League Two, onze clubes amadores, vinte e sete gigantes europeus de sete países, o Boca Juniors, o River Plate, o Independiente, o Racing Club, o Flamengo, o Palmeiras, o Corinthians, o São Paulo, o Santos e o Peñarol na América Latina, o E.C. Maresia no separador Amador do Brasil e três quizzes de Football culture. 7587 perguntas, quatro formatos e quatro modos de jogo.",
+    "Cento e quarenta e seis quizzes de futebol feitos por aficionados: Inglaterra, vinte clubes da Premier League, vinte e quatro da Championship, vinte e quatro da League One, vinte e quatro da League Two, onze clubes amadores, vinte e sete gigantes europeus de sete países, o Boca Juniors, o River Plate, o Independiente, o Racing Club, o Flamengo, o Palmeiras, o Corinthians, o São Paulo, o Vasco da Gama, o Santos e o Peñarol na América Latina, o E.C. Maresia no separador Amador do Brasil e três quizzes de Football culture. 7640 perguntas, quatro formatos e quatro modos de jogo.",
 };
 
 export const categoriesPt = [
@@ -51,7 +51,7 @@ export const categoriesPt = [
     id: "south-america",
     label: "América Latina",
     aria: "Clubes latino-americanos",
-    blurb: "Os gigantes da América Latina. Escolhe um país: o Boca Juniors, o River Plate, o Independiente e o Racing Club na Argentina, ou o Flamengo, o Palmeiras, o Corinthians, o São Paulo e o Santos no Brasil, mais o E.C. Maresia do Capão Redondo no separador Amador.",
+    blurb: "Os gigantes da América Latina. Escolhe um país: o Boca Juniors, o River Plate, o Independiente e o Racing Club na Argentina, ou o Flamengo, o Palmeiras, o Corinthians, o São Paulo, o Vasco da Gama e o Santos no Brasil, mais o E.C. Maresia do Capão Redondo no separador Amador.",
   },
   {
     id: "three-lions",

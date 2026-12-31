@@ -7,7 +7,7 @@ export const siteEs = {
   shortName: "Three Lions Quiz",
   tagline: "El quiz de fútbol de Inglaterra",
   description:
-    "Ciento cuarenta y cinco quizzes de fútbol hechos por aficionados: Inglaterra, veinte clubes de la Premier League, veinticuatro de la Championship, veinticuatro de la League One, veinticuatro de la League Two, once clubes amateur, veintisiete gigantes europeos de siete países, Boca Juniors, River Plate, Independiente, Racing Club, Flamengo, Palmeiras, Corinthians, São Paulo, Santos y Peñarol en América Latina, el E.C. Maresia en la pestaña Amateur de Brasil y tres quizzes de Football culture. 7587 preguntas, cuatro formatos y cuatro modos de juego.",
+    "Ciento cuarenta y seis quizzes de fútbol hechos por aficionados: Inglaterra, veinte clubes de la Premier League, veinticuatro de la Championship, veinticuatro de la League One, veinticuatro de la League Two, once clubes amateur, veintisiete gigantes europeos de siete países, Boca Juniors, River Plate, Independiente, Racing Club, Flamengo, Palmeiras, Corinthians, São Paulo, Vasco da Gama, Santos y Peñarol en América Latina, el E.C. Maresia en la pestaña Amateur de Brasil y tres quizzes de Football culture. 7640 preguntas, cuatro formatos y cuatro modos de juego.",
 };
 
 export const categoriesEs = [
@@ -51,7 +51,7 @@ export const categoriesEs = [
     id: "south-america",
     label: "América Latina",
     aria: "Clubes latinoamericanos",
-    blurb: "Los gigantes de América Latina. Elige un país: Boca Juniors, River Plate, Independiente y Racing Club en Argentina, o el Flamengo, el Palmeiras, el Corinthians, el São Paulo y el Santos en Brasil, además del E.C. Maresia de Capão Redondo en la pestaña Amateur.",
+    blurb: "Los gigantes de América Latina. Elige un país: Boca Juniors, River Plate, Independiente y Racing Club en Argentina, o el Flamengo, el Palmeiras, el Corinthians, el São Paulo, el Vasco da Gama y el Santos en Brasil, además del E.C. Maresia de Capão Redondo en la pestaña Amateur.",
   },
   {
     id: "three-lions",
