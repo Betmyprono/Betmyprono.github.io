@@ -133,10 +133,10 @@
   if (whatsappBtn) {
     const siteUrl = window.location.origin + HOME_PATH;
     const text = L(
-      `Three Lions Quiz — 146 free football quizzes. Pick your badge and prove your football knowledge: ${siteUrl}`,
-      `Three Lions Quiz — 146 quizzes de fútbol gratis. Elige tu escudo y demuestra lo que sabes de fútbol: ${siteUrl}`,
-      `Three Lions Quiz — 146 quizzes de futebol gratuitos. Escolhe o teu emblema e prova que percebes de futebol: ${siteUrl}`,
-      `Three Lions Quiz — 146 quiz de foot gratuits. Choisis ton écusson et montre ce que tu sais de foot : ${siteUrl}`,
+      `Three Lions Quiz — 147 free football quizzes. Pick your badge and prove your football knowledge: ${siteUrl}`,
+      `Three Lions Quiz — 147 quizzes de fútbol gratis. Elige tu escudo y demuestra lo que sabes de fútbol: ${siteUrl}`,
+      `Three Lions Quiz — 147 quizzes de futebol gratuitos. Escolhe o teu emblema e prova que percebes de futebol: ${siteUrl}`,
+      `Three Lions Quiz — 147 quiz de foot gratuits. Choisis ton écusson et montre ce que tu sais de foot : ${siteUrl}`,
     );
     whatsappBtn.href = `https://wa.me/?text=${encodeURIComponent(text)}`;
   }

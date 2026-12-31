@@ -534,6 +534,38 @@
     if (enteredLobby) refs.lobbyTitle.focus({ preventScroll: true });
   }
 
+  function ensureMediaBox() {
+    let figure = $("#q-media");
+    if (!figure) {
+      figure = document.createElement("figure");
+      figure.className = "qcard__media";
+      figure.id = "q-media";
+      figure.hidden = true;
+      const img = document.createElement("img");
+      img.id = "q-media-img";
+      img.alt = "";
+      img.width = 1184;
+      img.height = 880;
+      img.decoding = "async";
+      figure.appendChild(img);
+      refs.qQuestion.parentNode.insertBefore(figure, refs.qQuestion);
+    }
+    return figure;
+  }
+
+  function renderQuestionMedia(src) {
+    const figure = ensureMediaBox();
+    const img = $("img", figure);
+    if (!src) {
+      figure.hidden = true;
+      img.removeAttribute("src");
+      return;
+    }
+    img.alt = L("Mystery stadium: which ground is this?", "Estadio misterioso: ¿qué campo es este?", "Estádio misterioso: qual é este campo?", "Stade mystère : quel est ce stade ?");
+    if (img.getAttribute("src") !== src) img.src = src;
+    figure.hidden = false;
+  }
+
   function renderQuestionBase(view) {
     refs.qFormulaLabel.textContent = `${formulaLabel(view)} · ${view.seconds} s`;
     refs.progressTrack.setAttribute("aria-valuemax", String(view.totalQuestions));
@@ -544,6 +576,7 @@
     refs.qTurn.hidden = true;
     refs.qCounter.textContent = L(`Question ${view.index + 1} / ${view.totalQuestions}`, `Pregunta ${view.index + 1} / ${view.totalQuestions}`, `Pergunta ${view.index + 1} / ${view.totalQuestions}`, `Question ${view.index + 1} / ${view.totalQuestions}`);
     refs.qQuestion.textContent = view.q;
+    renderQuestionMedia(view.image);
     refs.answers.innerHTML = view.options
       .map(
         (option, index) =>

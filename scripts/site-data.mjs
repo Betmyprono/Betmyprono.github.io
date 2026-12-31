@@ -6,7 +6,7 @@ export const site = {
   shortName: "Three Lions Quiz",
   tagline: "The England football quiz",
   description:
-    "One hundred and forty-six fan-made football quizzes: England, twenty Premier League clubs, twenty-four Championship clubs, twenty-four League One clubs, twenty-four League Two clubs, eleven amateur clubs, twenty-seven European giants from seven countries, Boca Juniors, River Plate, Independiente, Racing Club, Flamengo, Palmeiras, Corinthians, São Paulo, Vasco da Gama, Santos and Peñarol in Latin America, E.C. Maresia in the Amateur tab for Brazil and three Football culture quizzes. 7640 questions, four formats and four ways to play.",
+    "One hundred and forty-seven fan-made football quizzes: England, twenty Premier League clubs, twenty-four Championship clubs, twenty-four League One clubs, twenty-four League Two clubs, eleven amateur clubs, twenty-seven European giants from seven countries, Boca Juniors, River Plate, Independiente, Racing Club, Flamengo, Palmeiras, Corinthians, São Paulo, Vasco da Gama, Santos and Peñarol in Latin America, E.C. Maresia in the Amateur tab for Brazil and four Football culture quizzes. 7670 questions, four formats and four ways to play.",
   url: "https://betmyprono.github.io",
   // The Cloudflare Worker on Freebuff serves rooms, visits and analytics.
   apiBase: "https://football-quizz-threelions.freebuff.site",
@@ -65,7 +65,7 @@ export const categories = [
     id: "culture-foot",
     label: "Football culture",
     aria: "Football culture quiz",
-    blurb: "The stories, traditions and legends around the game. Start with Boxing Day, then meet the Manchester City and Arsenal goalscorers.",
+    blurb: "The stories, traditions and legends around the game. Start with Boxing Day, test yourself on the stadiums, then meet the Manchester City and Arsenal goalscorers.",
   },
 ];
 
@@ -5103,6 +5103,40 @@ export const quizzes = [
     },
     footerName: "Arsenal scorers",
     song: "The Angel (North London Forever)",
+  },
+  {
+    slug: "stadiums",
+    category: "culture-foot",
+    navLabel: "Stadiums",
+    badge: "Stadiums",
+    cardTitle: "The ultimate stadiums quiz",
+    heroTop: "The ultimate quiz",
+    heroAccent: "for ground hoppers",
+    since: "1877",
+    kicker: "30 stadiums · 30 questions",
+    shortLead:
+      "From Wembley to Prenton Park: 30 retro stadium pictures. Name the ground before the clock runs out.",
+    lead:
+      "A picture, four names, one ground: <strong>30 questions</strong> on the stadiums of England, Europe and Latin America, from Wembley and the Bernabéu to Loftus Road and Prenton Park. Play solo, in a duel, with 3 or 4 mates in Multi, or open an online room and play from your own phones.",
+    cta: "the Stadiums quiz",
+    scribble: "I've been to that ground!",
+    posterTag: "30 grounds · 4 names",
+    posterStamp: "FROM WEMBLEY TO PRENTON PARK",
+    heroStats: [
+      { value: "30", label: "Stadiums to name" },
+      { value: "7", label: "Leagues and continents" },
+    ],
+    imageAlt:
+      "Retro framed cartoon poster of a floodlit stadium at night with a giant golden question mark floating over the pitch, four blank wooden easels in front, a golden trophy, two old leather footballs, a whistle and a navy-and-gold scarf on a table, a crescent moon and stars above, and a banner that reads GUESS THE STADIUM!",
+    colors: {
+      primary: "#2c6fd1",
+      deep: "#08142e",
+      accent: "#ffd24a",
+      hi: "#9cc4ff",
+      on: "#ffffff",
+    },
+    footerName: "the stadiums quiz",
+    song: "The Liquidator",
   },
 ];
 

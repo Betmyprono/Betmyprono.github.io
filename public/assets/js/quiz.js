@@ -469,6 +469,7 @@
           level: question.level,
           q: question.q,
           fact: question.fact,
+          image: question.image,
           options,
           correctIndex: options.indexOf(correctText),
           sourceOptions: question.options,
@@ -625,6 +626,38 @@
         .join("");
     }
 
+    function ensureMediaBox() {
+      let figure = $("#q-media");
+      if (!figure) {
+        figure = document.createElement("figure");
+        figure.className = "qcard__media";
+        figure.id = "q-media";
+        figure.hidden = true;
+        const img = document.createElement("img");
+        img.id = "q-media-img";
+        img.alt = "";
+        img.width = 1184;
+        img.height = 880;
+        img.decoding = "async";
+        figure.appendChild(img);
+        refs.qQuestion.parentNode.insertBefore(figure, refs.qQuestion);
+      }
+      return figure;
+    }
+
+    function renderQuestionMedia(src) {
+      const figure = ensureMediaBox();
+      const img = $("img", figure);
+      if (!src) {
+        figure.hidden = true;
+        img.removeAttribute("src");
+        return;
+      }
+      img.alt = L("Mystery stadium: which ground is this?", "Estadio misterioso: ¿qué campo es este?", "Estádio misterioso: qual é este campo?", "Stade mystère : quel est ce stade ?");
+      if (img.getAttribute("src") !== src) img.src = src;
+      figure.hidden = false;
+    }
+
     function renderQuestion() {
       if (!currentAttempt || !state) return;
       const question = currentAttempt.question;
@@ -639,6 +672,12 @@
         ? L(`Question ${state.questionIndex + 1} / ${state.totalQuestions} · ${player.name}`, `Pregunta ${state.questionIndex + 1} / ${state.totalQuestions} · ${player.name}`, `Pergunta ${state.questionIndex + 1} / ${state.totalQuestions} · ${player.name}`, `Question ${state.questionIndex + 1} / ${state.totalQuestions} · ${player.name}`)
         : L(`Question ${state.questionIndex + 1} / ${state.totalQuestions}`, `Pregunta ${state.questionIndex + 1} / ${state.totalQuestions}`, `Pergunta ${state.questionIndex + 1} / ${state.totalQuestions}`, `Question ${state.questionIndex + 1} / ${state.totalQuestions}`);
       refs.qQuestion.textContent = question.q;
+      renderQuestionMedia(question.image);
+      const upcoming = state.questions[state.questionIndex + 1];
+      if (upcoming && upcoming.image) {
+        const preload = new Image();
+        preload.src = upcoming.image;
+      }
 
       refs.answers.innerHTML = question.options
         .map(

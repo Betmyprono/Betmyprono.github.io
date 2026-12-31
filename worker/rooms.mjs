@@ -74,6 +74,7 @@ function pickQuestions(bankQuestions, formula, count) {
       level: question.level,
       q: question.q,
       fact: question.fact,
+      image: question.image,
       options,
       correctIndex: options.indexOf(correctText),
     };
@@ -278,6 +279,7 @@ function buildView(room, player, now) {
     view.theme = question.theme;
     view.level = question.level;
     view.q = question.q;
+    view.image = question.image;
     view.options = question.options;
     view.endsAt = room.questionEndsAt;
     view.answered = !!myAnswer;
@@ -290,6 +292,7 @@ function buildView(room, player, now) {
     view.theme = question.theme;
     view.level = question.level;
     view.q = question.q;
+    view.image = question.image;
     view.options = question.options;
     view.correctIndex = question.correctIndex;
     view.answer = question.options[question.correctIndex];
@@ -323,6 +326,7 @@ function buildView(room, player, now) {
       theme: entry.question.theme,
       level: entry.question.level,
       q: entry.question.q,
+      image: entry.question.image,
       options: entry.question.options,
       correctIndex: entry.question.correctIndex,
       fact: entry.question.fact,

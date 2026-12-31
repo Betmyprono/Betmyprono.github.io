@@ -7,7 +7,7 @@ export const siteEs = {
   shortName: "Three Lions Quiz",
   tagline: "El quiz de fútbol de Inglaterra",
   description:
-    "Ciento cuarenta y seis quizzes de fútbol hechos por aficionados: Inglaterra, veinte clubes de la Premier League, veinticuatro de la Championship, veinticuatro de la League One, veinticuatro de la League Two, once clubes amateur, veintisiete gigantes europeos de siete países, Boca Juniors, River Plate, Independiente, Racing Club, Flamengo, Palmeiras, Corinthians, São Paulo, Vasco da Gama, Santos y Peñarol en América Latina, el E.C. Maresia en la pestaña Amateur de Brasil y tres quizzes de Football culture. 7640 preguntas, cuatro formatos y cuatro modos de juego.",
+    "Ciento cuarenta y siete quizzes de fútbol hechos por aficionados: Inglaterra, veinte clubes de la Premier League, veinticuatro de la Championship, veinticuatro de la League One, veinticuatro de la League Two, once clubes amateur, veintisiete gigantes europeos de siete países, Boca Juniors, River Plate, Independiente, Racing Club, Flamengo, Palmeiras, Corinthians, São Paulo, Vasco da Gama, Santos y Peñarol en América Latina, el E.C. Maresia en la pestaña Amateur de Brasil y cuatro quizzes de Football culture. 7670 preguntas, cuatro formatos y cuatro modos de juego.",
 };
 
 export const categoriesEs = [
@@ -63,7 +63,7 @@ export const categoriesEs = [
     id: "culture-foot",
     label: "Football culture",
     aria: "Quiz de cultura futbolística",
-    blurb: "Las historias, tradiciones y leyendas del fútbol. Empieza por el Boxing Day y sigue con los goleadores del Manchester City y del Arsenal.",
+    blurb: "Las historias, tradiciones y leyendas del fútbol. Empieza por el Boxing Day, pon a prueba tu vista con los estadios y sigue con los goleadores del Manchester City y del Arsenal.",
   },
 ];
 

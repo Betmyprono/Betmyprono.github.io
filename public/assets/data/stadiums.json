@@ -1,0 +1,425 @@
+{
+ "id": "stadiums",
+ "questions": [
+  {
+   "theme": "Three Lions",
+   "level": 1,
+   "q": "The Three Lions play their home games here: which stadium is this?",
+   "image": "/assets/img/stadiums/wembley.jpg",
+   "options": [
+    "Wembley Stadium",
+    "Old Trafford",
+    "Principality Stadium",
+    "Hampden Park"
+   ],
+   "answer": 0,
+   "fact": "Wembley Stadium opened in 2007 on the site of the old Wembley and holds 90,000 fans under its 133-metre arch."
+  },
+  {
+   "theme": "Premier League",
+   "level": 1,
+   "q": "The Red Devils have played here since 1910: which stadium is this?",
+   "image": "/assets/img/stadiums/old-trafford.jpg",
+   "options": [
+    "Etihad Stadium",
+    "Old Trafford",
+    "Anfield",
+    "Villa Park"
+   ],
+   "answer": 1,
+   "fact": "Old Trafford has been Manchester United's home since 1910 and holds about 74,000 fans."
+  },
+  {
+   "theme": "Premier League",
+   "level": 1,
+   "q": "The home of the Reds, famous for its Kop: which stadium is this?",
+   "image": "/assets/img/stadiums/anfield.jpg",
+   "options": [
+    "Goodison Park",
+    "Old Trafford",
+    "Anfield",
+    "Elland Road"
+   ],
+   "answer": 2,
+   "fact": "Liverpool have played at Anfield since 1892, and the ground now holds about 61,000 fans."
+  },
+  {
+   "theme": "Premier League",
+   "level": 1,
+   "q": "The Gunners moved here from Highbury in 2006: which stadium is this?",
+   "image": "/assets/img/stadiums/emirates.jpg",
+   "options": [
+    "Stamford Bridge",
+    "Tottenham Hotspur Stadium",
+    "London Stadium",
+    "Emirates Stadium"
+   ],
+   "answer": 3,
+   "fact": "The Emirates Stadium replaced Highbury in 2006 and holds 60,704 fans."
+  },
+  {
+   "theme": "Europe",
+   "level": 1,
+   "q": "The home of Real Madrid, rebuilt with a shiny silver skin: which stadium is this?",
+   "image": "/assets/img/stadiums/bernabeu.jpg",
+   "options": [
+    "Santiago Bernabéu",
+    "Camp Nou",
+    "Metropolitano",
+    "Mestalla"
+   ],
+   "answer": 0,
+   "fact": "The Santiago Bernabéu has been Real Madrid's home since 1947 and was rebuilt with a shiny metallic wrap and a retractable roof."
+  },
+  {
+   "theme": "Europe",
+   "level": 1,
+   "q": "The biggest stadium in Spain, opened in 1957: which stadium is this?",
+   "image": "/assets/img/stadiums/camp-nou.jpg",
+   "options": [
+    "Santiago Bernabéu",
+    "Camp Nou",
+    "San Mamés",
+    "Estadi Olímpic Lluís Companys"
+   ],
+   "answer": 1,
+   "fact": "Camp Nou opened in 1957 and is the biggest stadium in Spain."
+  },
+  {
+   "theme": "Europe",
+   "level": 1,
+   "q": "Milan and Inter share this ground: which stadium is this?",
+   "image": "/assets/img/stadiums/san-siro.jpg",
+   "options": [
+    "Allianz Stadium",
+    "Stadio Olimpico",
+    "San Siro",
+    "Stadio Diego Armando Maradona"
+   ],
+   "answer": 2,
+   "fact": "San Siro has been shared by AC Milan and Inter since 1947 and holds about 75,000 fans."
+  },
+  {
+   "theme": "Latin America",
+   "level": 1,
+   "q": "Boca Juniors' famous ground in Buenos Aires: which stadium is this?",
+   "image": "/assets/img/stadiums/la-bombonera.jpg",
+   "options": [
+    "Estadio Monumental",
+    "Estadio Presidente Perón",
+    "Estadio Libertadores de América",
+    "La Bombonera"
+   ],
+   "answer": 3,
+   "fact": "La Bombonera has been Boca Juniors' home since 1940 and holds about 54,000 fans."
+  },
+  {
+   "theme": "Premier League",
+   "level": 2,
+   "q": "Aston Villa's home since 1897, with claret and blue seats: which stadium is this?",
+   "image": "/assets/img/stadiums/villa-park.jpg",
+   "options": [
+    "Villa Park",
+    "Molineux",
+    "The Hawthorns",
+    "King Power Stadium"
+   ],
+   "answer": 0,
+   "fact": "Aston Villa have played at Villa Park since 1897 and the ground holds about 42,900 fans."
+  },
+  {
+   "theme": "Premier League",
+   "level": 2,
+   "q": "Chelsea's London home, right beside the Thames: which stadium is this?",
+   "image": "/assets/img/stadiums/stamford-bridge.jpg",
+   "options": [
+    "Craven Cottage",
+    "Stamford Bridge",
+    "Selhurst Park",
+    "Loftus Road"
+   ],
+   "answer": 1,
+   "fact": "Chelsea have played at Stamford Bridge since 1905 and the ground holds about 40,300 fans."
+  },
+  {
+   "theme": "Premier League",
+   "level": 2,
+   "q": "Manchester City's home, built for the 2002 Commonwealth Games: which stadium is this?",
+   "image": "/assets/img/stadiums/etihad.jpg",
+   "options": [
+    "Old Trafford",
+    "Anfield",
+    "Etihad Stadium",
+    "Elland Road"
+   ],
+   "answer": 2,
+   "fact": "Manchester City moved into the Etihad Stadium in 2003, after it was built for the 2002 Commonwealth Games."
+  },
+  {
+   "theme": "Premier League",
+   "level": 2,
+   "q": "Newcastle's huge ground up on the hill: which stadium is this?",
+   "image": "/assets/img/stadiums/st-james-park.jpg",
+   "options": [
+    "Stadium of Light",
+    "Riverside Stadium",
+    "Elland Road",
+    "St James' Park"
+   ],
+   "answer": 3,
+   "fact": "Newcastle United have played at St James' Park since 1892 and it holds about 52,000 fans."
+  },
+  {
+   "theme": "Europe",
+   "level": 2,
+   "q": "The home of Paris Saint-Germain in the west of Paris: which stadium is this?",
+   "image": "/assets/img/stadiums/parc-des-princes.jpg",
+   "options": [
+    "Parc des Princes",
+    "Stade de France",
+    "Stade Vélodrome",
+    "Groupama Stadium"
+   ],
+   "answer": 0,
+   "fact": "The Parc des Princes has been Paris Saint-Germain's home since 1974 and holds about 48,000 fans."
+  },
+  {
+   "theme": "Europe",
+   "level": 2,
+   "q": "Bayern Munich's glowing home in the north of the city: which stadium is this?",
+   "image": "/assets/img/stadiums/allianz-arena.jpg",
+   "options": [
+    "Signal Iduna Park",
+    "Allianz Arena",
+    "Olympiastadion",
+    "Mercedes-Benz Arena"
+   ],
+   "answer": 1,
+   "fact": "The Allianz Arena opened in 2005 and its diamond panels glow red on Bayern Munich match nights."
+  },
+  {
+   "theme": "Europe",
+   "level": 2,
+   "q": "Borussia Dortmund's ground, home of the Yellow Wall: which stadium is this?",
+   "image": "/assets/img/stadiums/signal-iduna-park.jpg",
+   "options": [
+    "Allianz Arena",
+    "BayArena",
+    "Signal Iduna Park",
+    "Red Bull Arena"
+   ],
+   "answer": 2,
+   "fact": "Borussia Dortmund's Signal Iduna Park holds about 81,000 fans and is famous for its Yellow Wall."
+  },
+  {
+   "theme": "Europe",
+   "level": 2,
+   "q": "Benfica's Lisbon home, where Euro 2004 ended: which stadium is this?",
+   "image": "/assets/img/stadiums/estadio-da-luz.jpg",
+   "options": [
+    "Estádio do Dragão",
+    "Estádio José Alvalade",
+    "Estádio Municipal de Braga",
+    "Estádio da Luz"
+   ],
+   "answer": 3,
+   "fact": "Benfica's Estádio da Luz opened in 2003, hosted the Euro 2004 final and holds about 64,600 fans."
+  },
+  {
+   "theme": "Latin America",
+   "level": 2,
+   "q": "The giant Rio bowl that hosted two World Cup finals: which stadium is this?",
+   "image": "/assets/img/stadiums/maracana.jpg",
+   "options": [
+    "Maracanã",
+    "Morumbi",
+    "Allianz Parque",
+    "Neo Química Arena"
+   ],
+   "answer": 0,
+   "fact": "The Maracanã in Rio opened for the 1950 World Cup and hosted the 2014 World Cup final."
+  },
+  {
+   "theme": "Latin America",
+   "level": 2,
+   "q": "São Paulo FC's big old ground in the west of the city: which stadium is this?",
+   "image": "/assets/img/stadiums/morumbi.jpg",
+   "options": [
+    "Maracanã",
+    "Morumbi",
+    "Neo Química Arena",
+    "Allianz Parque"
+   ],
+   "answer": 1,
+   "fact": "Morumbi opened in 1960 and it is the home of São Paulo FC."
+  },
+  {
+   "theme": "League One",
+   "level": 2,
+   "q": "Leicester City's home since 2002, once called the Walkers Stadium: which stadium is this?",
+   "image": "/assets/img/stadiums/king-power-stadium.jpg",
+   "options": [
+    "City Ground",
+    "Pride Park",
+    "King Power Stadium",
+    "Riverside Stadium"
+   ],
+   "answer": 2,
+   "fact": "Leicester City's King Power Stadium opened in 2002 as the Walkers Stadium."
+  },
+  {
+   "theme": "League One",
+   "level": 2,
+   "q": "Sheffield Wednesday's home, one of the oldest grounds in England: which stadium is this?",
+   "image": "/assets/img/stadiums/hillsborough.jpg",
+   "options": [
+    "Bramall Lane",
+    "Elland Road",
+    "Valley Parade",
+    "Hillsborough"
+   ],
+   "answer": 3,
+   "fact": "Hillsborough has been Sheffield Wednesday's home since 1899 and holds about 39,700 fans."
+  },
+  {
+   "theme": "Championship",
+   "level": 3,
+   "q": "West Bromwich Albion's ground in the West Midlands: which stadium is this?",
+   "image": "/assets/img/stadiums/the-hawthorns.jpg",
+   "options": [
+    "The Hawthorns",
+    "Molineux",
+    "Villa Park",
+    "St Andrew's"
+   ],
+   "answer": 0,
+   "fact": "The Hawthorns has been West Bromwich Albion's home since 1900."
+  },
+  {
+   "theme": "Championship",
+   "level": 3,
+   "q": "Norwich City's home beside the River Wensum: which stadium is this?",
+   "image": "/assets/img/stadiums/carrow-road.jpg",
+   "options": [
+    "Portman Road",
+    "Carrow Road",
+    "London Road",
+    "Sixfields"
+   ],
+   "answer": 1,
+   "fact": "Norwich City have played at Carrow Road since 1935."
+  },
+  {
+   "theme": "Championship",
+   "level": 3,
+   "q": "QPR's tiny ground squeezed into west London: which stadium is this?",
+   "image": "/assets/img/stadiums/loftus-road.jpg",
+   "options": [
+    "Craven Cottage",
+    "Selhurst Park",
+    "Loftus Road",
+    "The Den"
+   ],
+   "answer": 2,
+   "fact": "Loftus Road is one of the tightest grounds in the English leagues, with about 18,400 seats."
+  },
+  {
+   "theme": "Championship",
+   "level": 3,
+   "q": "Wrexham's old ground, home of Welsh international football since 1877: which stadium is this?",
+   "image": "/assets/img/stadiums/racecourse-ground.jpg",
+   "options": [
+    "Cardiff City Stadium",
+    "Swansea.com Stadium",
+    "Rodney Parade",
+    "Racecourse Ground"
+   ],
+   "answer": 3,
+   "fact": "Wrexham's Racecourse Ground has staged Wales internationals since 1877."
+  },
+  {
+   "theme": "Championship",
+   "level": 3,
+   "q": "Middlesbrough's ground by the Tees, opened in 1995: which stadium is this?",
+   "image": "/assets/img/stadiums/riverside-stadium.jpg",
+   "options": [
+    "Riverside Stadium",
+    "Stadium of Light",
+    "St James' Park",
+    "Elland Road"
+   ],
+   "answer": 0,
+   "fact": "Middlesbrough left Ayresome Park for the Riverside Stadium in 1995."
+  },
+  {
+   "theme": "League One",
+   "level": 3,
+   "q": "Plymouth Argyle's ground down in Devon: which stadium is this?",
+   "image": "/assets/img/stadiums/home-park.jpg",
+   "options": [
+    "Kenilworth Road",
+    "Home Park",
+    "Adams Park",
+    "Abbey Stadium"
+   ],
+   "answer": 1,
+   "fact": "Home Park has been Plymouth Argyle's home since 1893."
+  },
+  {
+   "theme": "League One",
+   "level": 3,
+   "q": "Bradford City's ground, opened in 1886: which stadium is this?",
+   "image": "/assets/img/stadiums/valley-parade.jpg",
+   "options": [
+    "Elland Road",
+    "Hillsborough",
+    "Valley Parade",
+    "Oakwell"
+   ],
+   "answer": 2,
+   "fact": "Bradford City's Valley Parade opened in 1886 and holds about 25,000 fans."
+  },
+  {
+   "theme": "League One",
+   "level": 3,
+   "q": "Wigan's ground, shared with the Wigan Warriors rugby league team: which stadium is this?",
+   "image": "/assets/img/stadiums/dw-stadium.jpg",
+   "options": [
+    "Edgeley Park",
+    "Prenton Park",
+    "Bloomfield Road",
+    "DW Stadium"
+   ],
+   "answer": 3,
+   "fact": "Wigan Athletic moved into the DW Stadium in 1999; it is also home to Wigan Warriors rugby league club."
+  },
+  {
+   "theme": "League Two",
+   "level": 3,
+   "q": "Rotherham United's ground, built on an old steelworks in 2012: which stadium is this?",
+   "image": "/assets/img/stadiums/new-york-stadium.jpg",
+   "options": [
+    "New York Stadium",
+    "Boundary Park",
+    "Spotland",
+    "Vale Park"
+   ],
+   "answer": 0,
+   "fact": "Rotherham United opened the New York Stadium in 2012, on the site of an old steelworks."
+  },
+  {
+   "theme": "League Two",
+   "level": 3,
+   "q": "Tranmere Rovers' ground in Birkenhead, across the Mersey from Liverpool: which stadium is this?",
+   "image": "/assets/img/stadiums/prenton-park.jpg",
+   "options": [
+    "The Hive",
+    "Prenton Park",
+    "Moor Lane",
+    "Wham Stadium"
+   ],
+   "answer": 1,
+   "fact": "Prenton Park is Tranmere Rovers' home in Birkenhead, across the Mersey from Liverpool."
+  }
+ ]
+}

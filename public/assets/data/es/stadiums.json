@@ -1,0 +1,425 @@
+{
+ "id": "stadiums",
+ "questions": [
+  {
+   "theme": "Three Lions",
+   "level": 1,
+   "q": "La selección inglesa juega aquí sus partidos en casa: ¿qué estadio es?",
+   "image": "/assets/img/stadiums/wembley.jpg",
+   "options": [
+    "Wembley Stadium",
+    "Old Trafford",
+    "Principality Stadium",
+    "Hampden Park"
+   ],
+   "answer": 0,
+   "fact": "El estadio de Wembley se inauguró en 2007 sobre el antiguo Wembley y acoge a 90.000 aficionados bajo su arco de 133 metros."
+  },
+  {
+   "theme": "Premier League",
+   "level": 1,
+   "q": "Los Diablos Rojos juegan aquí desde 1910: ¿qué estadio es?",
+   "image": "/assets/img/stadiums/old-trafford.jpg",
+   "options": [
+    "Etihad Stadium",
+    "Old Trafford",
+    "Anfield",
+    "Villa Park"
+   ],
+   "answer": 1,
+   "fact": "Old Trafford es el campo del Manchester United desde 1910 y tiene unas 74.000 localidades."
+  },
+  {
+   "theme": "Premier League",
+   "level": 1,
+   "q": "La casa de los Reds, famosa por el Kop: ¿qué estadio es?",
+   "image": "/assets/img/stadiums/anfield.jpg",
+   "options": [
+    "Goodison Park",
+    "Old Trafford",
+    "Anfield",
+    "Elland Road"
+   ],
+   "answer": 2,
+   "fact": "El Liverpool juega en Anfield desde 1892 y el estadio tiene ahora unas 61.000 localidades."
+  },
+  {
+   "theme": "Premier League",
+   "level": 1,
+   "q": "Los Gunners se mudaron aquí desde Highbury en 2006: ¿qué estadio es?",
+   "image": "/assets/img/stadiums/emirates.jpg",
+   "options": [
+    "Stamford Bridge",
+    "Tottenham Hotspur Stadium",
+    "London Stadium",
+    "Emirates Stadium"
+   ],
+   "answer": 3,
+   "fact": "El Emirates Stadium sustituyó a Highbury en 2006 y tiene 60.704 localidades."
+  },
+  {
+   "theme": "Europa",
+   "level": 1,
+   "q": "La casa del Real Madrid, reconstruida con una piel plateada: ¿qué estadio es?",
+   "image": "/assets/img/stadiums/bernabeu.jpg",
+   "options": [
+    "Santiago Bernabéu",
+    "Camp Nou",
+    "Metropolitano",
+    "Mestalla"
+   ],
+   "answer": 0,
+   "fact": "El Santiago Bernabéu es el campo del Real Madrid desde 1947 y se reconstruyó con una piel metálica brillante y una cubierta retráctil."
+  },
+  {
+   "theme": "Europa",
+   "level": 1,
+   "q": "El estadio más grande de España, inaugurado en 1957: ¿qué estadio es?",
+   "image": "/assets/img/stadiums/camp-nou.jpg",
+   "options": [
+    "Santiago Bernabéu",
+    "Camp Nou",
+    "San Mamés",
+    "Estadi Olímpic Lluís Companys"
+   ],
+   "answer": 1,
+   "fact": "El Camp Nou se inauguró en 1957 y es el estadio más grande de España."
+  },
+  {
+   "theme": "Europa",
+   "level": 1,
+   "q": "El Milan y el Inter comparten este campo: ¿qué estadio es?",
+   "image": "/assets/img/stadiums/san-siro.jpg",
+   "options": [
+    "Allianz Stadium",
+    "Stadio Olimpico",
+    "San Siro",
+    "Stadio Diego Armando Maradona"
+   ],
+   "answer": 2,
+   "fact": "San Siro lo comparten el AC Milan y el Inter desde 1947 y tiene unas 75.000 localidades."
+  },
+  {
+   "theme": "América Latina",
+   "level": 1,
+   "q": "El famoso campo de Boca Juniors en Buenos Aires: ¿qué estadio es?",
+   "image": "/assets/img/stadiums/la-bombonera.jpg",
+   "options": [
+    "Estadio Monumental",
+    "Estadio Presidente Perón",
+    "Estadio Libertadores de América",
+    "La Bombonera"
+   ],
+   "answer": 3,
+   "fact": "La Bombonera es el campo de Boca Juniors desde 1940 y tiene unas 54.000 localidades."
+  },
+  {
+   "theme": "Premier League",
+   "level": 2,
+   "q": "El campo del Aston Villa desde 1897, con asientos granates y azules: ¿qué estadio es?",
+   "image": "/assets/img/stadiums/villa-park.jpg",
+   "options": [
+    "Villa Park",
+    "Molineux",
+    "The Hawthorns",
+    "King Power Stadium"
+   ],
+   "answer": 0,
+   "fact": "El Aston Villa juega en Villa Park desde 1897 y el estadio tiene unas 42.900 localidades."
+  },
+  {
+   "theme": "Premier League",
+   "level": 2,
+   "q": "El campo del Chelsea en Londres, junto al Támesis: ¿qué estadio es?",
+   "image": "/assets/img/stadiums/stamford-bridge.jpg",
+   "options": [
+    "Craven Cottage",
+    "Stamford Bridge",
+    "Selhurst Park",
+    "Loftus Road"
+   ],
+   "answer": 1,
+   "fact": "El Chelsea juega en Stamford Bridge desde 1905 y el estadio tiene unas 40.300 localidades."
+  },
+  {
+   "theme": "Premier League",
+   "level": 2,
+   "q": "El campo del Manchester City, construido para los Juegos de la Commonwealth de 2002: ¿qué estadio es?",
+   "image": "/assets/img/stadiums/etihad.jpg",
+   "options": [
+    "Old Trafford",
+    "Anfield",
+    "Etihad Stadium",
+    "Elland Road"
+   ],
+   "answer": 2,
+   "fact": "El Manchester City se mudó al Etihad Stadium en 2003, después de que se construyera para los Juegos de la Commonwealth de 2002."
+  },
+  {
+   "theme": "Premier League",
+   "level": 2,
+   "q": "El enorme campo del Newcastle en lo alto de la colina: ¿qué estadio es?",
+   "image": "/assets/img/stadiums/st-james-park.jpg",
+   "options": [
+    "Stadium of Light",
+    "Riverside Stadium",
+    "Elland Road",
+    "St James' Park"
+   ],
+   "answer": 3,
+   "fact": "El Newcastle United juega en St James' Park desde 1892 y tiene unas 52.000 localidades."
+  },
+  {
+   "theme": "Europa",
+   "level": 2,
+   "q": "La casa del Paris Saint-Germain al oeste de París: ¿qué estadio es?",
+   "image": "/assets/img/stadiums/parc-des-princes.jpg",
+   "options": [
+    "Parc des Princes",
+    "Stade de France",
+    "Stade Vélodrome",
+    "Groupama Stadium"
+   ],
+   "answer": 0,
+   "fact": "El Parc des Princes es el campo del Paris Saint-Germain desde 1974 y tiene unas 48.000 localidades."
+  },
+  {
+   "theme": "Europa",
+   "level": 2,
+   "q": "La casa resplandeciente del Bayern en el norte de la ciudad: ¿qué estadio es?",
+   "image": "/assets/img/stadiums/allianz-arena.jpg",
+   "options": [
+    "Signal Iduna Park",
+    "Allianz Arena",
+    "Olympiastadion",
+    "Mercedes-Benz Arena"
+   ],
+   "answer": 1,
+   "fact": "El Allianz Arena se inauguró en 2005 y sus paneles de rombos brillan en rojo en las noches de partido del Bayern de Múnich."
+  },
+  {
+   "theme": "Europa",
+   "level": 2,
+   "q": "El campo del Borussia Dortmund, hogar del Muro Amarillo: ¿qué estadio es?",
+   "image": "/assets/img/stadiums/signal-iduna-park.jpg",
+   "options": [
+    "Allianz Arena",
+    "BayArena",
+    "Signal Iduna Park",
+    "Red Bull Arena"
+   ],
+   "answer": 2,
+   "fact": "El Signal Iduna Park del Borussia Dortmund tiene unas 81.000 localidades y es famoso por su Muro Amarillo."
+  },
+  {
+   "theme": "Europa",
+   "level": 2,
+   "q": "La casa del Benfica en Lisboa, donde terminó la Eurocopa 2004: ¿qué estadio es?",
+   "image": "/assets/img/stadiums/estadio-da-luz.jpg",
+   "options": [
+    "Estádio do Dragão",
+    "Estádio José Alvalade",
+    "Estádio Municipal de Braga",
+    "Estádio da Luz"
+   ],
+   "answer": 3,
+   "fact": "El Estádio da Luz del Benfica se inauguró en 2003, acogió la final de la Eurocopa 2004 y tiene unas 64.600 localidades."
+  },
+  {
+   "theme": "América Latina",
+   "level": 2,
+   "q": "El enorme coliseo de Río que acogió dos finales de Mundial: ¿qué estadio es?",
+   "image": "/assets/img/stadiums/maracana.jpg",
+   "options": [
+    "Maracanã",
+    "Morumbi",
+    "Allianz Parque",
+    "Neo Química Arena"
+   ],
+   "answer": 0,
+   "fact": "El Maracaná de Río se inauguró para el Mundial de 1950 y acogió la final del Mundial de 2014."
+  },
+  {
+   "theme": "América Latina",
+   "level": 2,
+   "q": "El gran y viejo campo del São Paulo FC al oeste de la ciudad: ¿qué estadio es?",
+   "image": "/assets/img/stadiums/morumbi.jpg",
+   "options": [
+    "Maracanã",
+    "Morumbi",
+    "Neo Química Arena",
+    "Allianz Parque"
+   ],
+   "answer": 1,
+   "fact": "Morumbi se inauguró en 1960 y es el campo del São Paulo FC."
+  },
+  {
+   "theme": "League One",
+   "level": 2,
+   "q": "El campo del Leicester City desde 2002, antes Walkers Stadium: ¿qué estadio es?",
+   "image": "/assets/img/stadiums/king-power-stadium.jpg",
+   "options": [
+    "City Ground",
+    "Pride Park",
+    "King Power Stadium",
+    "Riverside Stadium"
+   ],
+   "answer": 2,
+   "fact": "El King Power Stadium del Leicester City se inauguró en 2002 como Walkers Stadium."
+  },
+  {
+   "theme": "League One",
+   "level": 2,
+   "q": "El campo del Sheffield Wednesday, uno de los más antiguos de Inglaterra: ¿qué estadio es?",
+   "image": "/assets/img/stadiums/hillsborough.jpg",
+   "options": [
+    "Bramall Lane",
+    "Elland Road",
+    "Valley Parade",
+    "Hillsborough"
+   ],
+   "answer": 3,
+   "fact": "Hillsborough es el campo del Sheffield Wednesday desde 1899 y tiene unas 39.700 localidades."
+  },
+  {
+   "theme": "Championship",
+   "level": 3,
+   "q": "El campo del West Bromwich Albion en las Midlands Occidentales: ¿qué estadio es?",
+   "image": "/assets/img/stadiums/the-hawthorns.jpg",
+   "options": [
+    "The Hawthorns",
+    "Molineux",
+    "Villa Park",
+    "St Andrew's"
+   ],
+   "answer": 0,
+   "fact": "The Hawthorns es el campo del West Bromwich Albion desde 1900."
+  },
+  {
+   "theme": "Championship",
+   "level": 3,
+   "q": "La casa del Norwich City junto al río Wensum: ¿qué estadio es?",
+   "image": "/assets/img/stadiums/carrow-road.jpg",
+   "options": [
+    "Portman Road",
+    "Carrow Road",
+    "London Road",
+    "Sixfields"
+   ],
+   "answer": 1,
+   "fact": "El Norwich City juega en Carrow Road desde 1935."
+  },
+  {
+   "theme": "Championship",
+   "level": 3,
+   "q": "El pequeño campo del QPR apretado en el oeste de Londres: ¿qué estadio es?",
+   "image": "/assets/img/stadiums/loftus-road.jpg",
+   "options": [
+    "Craven Cottage",
+    "Selhurst Park",
+    "Loftus Road",
+    "The Den"
+   ],
+   "answer": 2,
+   "fact": "Loftus Road es uno de los estadios más apretados de las ligas inglesas, con unas 18.400 localidades."
+  },
+  {
+   "theme": "Championship",
+   "level": 3,
+   "q": "El viejo campo del Wrexham, casa del fútbol internacional galés desde 1877: ¿qué estadio es?",
+   "image": "/assets/img/stadiums/racecourse-ground.jpg",
+   "options": [
+    "Cardiff City Stadium",
+    "Swansea.com Stadium",
+    "Rodney Parade",
+    "Racecourse Ground"
+   ],
+   "answer": 3,
+   "fact": "El Racecourse Ground del Wrexham acoge partidos internacionales de Gales desde 1877."
+  },
+  {
+   "theme": "Championship",
+   "level": 3,
+   "q": "El campo del Middlesbrough junto al Tees, inaugurado en 1995: ¿qué estadio es?",
+   "image": "/assets/img/stadiums/riverside-stadium.jpg",
+   "options": [
+    "Riverside Stadium",
+    "Stadium of Light",
+    "St James' Park",
+    "Elland Road"
+   ],
+   "answer": 0,
+   "fact": "El Middlesbrough dejó Ayresome Park por el Riverside Stadium en 1995."
+  },
+  {
+   "theme": "League One",
+   "level": 3,
+   "q": "El campo del Plymouth Argyle en Devon: ¿qué estadio es?",
+   "image": "/assets/img/stadiums/home-park.jpg",
+   "options": [
+    "Kenilworth Road",
+    "Home Park",
+    "Adams Park",
+    "Abbey Stadium"
+   ],
+   "answer": 1,
+   "fact": "Home Park es el campo del Plymouth Argyle desde 1893."
+  },
+  {
+   "theme": "League One",
+   "level": 3,
+   "q": "El campo del Bradford City, inaugurado en 1886: ¿qué estadio es?",
+   "image": "/assets/img/stadiums/valley-parade.jpg",
+   "options": [
+    "Elland Road",
+    "Hillsborough",
+    "Valley Parade",
+    "Oakwell"
+   ],
+   "answer": 2,
+   "fact": "Valley Parade, del Bradford City, se inauguró en 1886 y tiene unas 25.000 localidades."
+  },
+  {
+   "theme": "League One",
+   "level": 3,
+   "q": "El campo del Wigan, compartido con el equipo de rugby league Wigan Warriors: ¿qué estadio es?",
+   "image": "/assets/img/stadiums/dw-stadium.jpg",
+   "options": [
+    "Edgeley Park",
+    "Prenton Park",
+    "Bloomfield Road",
+    "DW Stadium"
+   ],
+   "answer": 3,
+   "fact": "El Wigan Athletic se mudó al DW Stadium en 1999; también es la casa del club de rugby league Wigan Warriors."
+  },
+  {
+   "theme": "League Two",
+   "level": 3,
+   "q": "El campo del Rotherham United, construido en 2012 sobre una antigua acería: ¿qué estadio es?",
+   "image": "/assets/img/stadiums/new-york-stadium.jpg",
+   "options": [
+    "New York Stadium",
+    "Boundary Park",
+    "Spotland",
+    "Vale Park"
+   ],
+   "answer": 0,
+   "fact": "El Rotherham United inauguró el New York Stadium en 2012, en el solar de una antigua acería."
+  },
+  {
+   "theme": "League Two",
+   "level": 3,
+   "q": "El campo del Tranmere Rovers en Birkenhead, al otro lado del Mersey: ¿qué estadio es?",
+   "image": "/assets/img/stadiums/prenton-park.jpg",
+   "options": [
+    "The Hive",
+    "Prenton Park",
+    "Moor Lane",
+    "Wham Stadium"
+   ],
+   "answer": 1,
+   "fact": "Prenton Park es el campo del Tranmere Rovers en Birkenhead, al otro lado del Mersey desde Liverpool."
+  }
+ ]
+}
