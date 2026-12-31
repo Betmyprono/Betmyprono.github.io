@@ -853,6 +853,113 @@ figure {
   }
 }
 
+/* Weglot language switcher and translation consent (shown only when a public ID is set). */
+.weglot-switcher {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  flex: none;
+  margin-left: 6px;
+  padding-left: 6px;
+  border-left: 1px solid rgba(255, 245, 228, 0.16);
+}
+
+.weglot-switch {
+  display: inline-flex;
+  align-items: center;
+  padding: 6px 12px;
+  border: 1px solid rgba(255, 245, 228, 0.22);
+  border-radius: 999px;
+  background: rgba(255, 245, 228, 0.05);
+  color: var(--cream);
+  font: inherit;
+  font-size: 0.78rem;
+  font-weight: 700;
+  line-height: 1.2;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: background 0.18s ease, border-color 0.18s ease, transform 0.18s ease;
+}
+
+.weglot-switch:hover {
+  background: rgba(255, 245, 228, 0.12);
+  border-color: rgba(255, 245, 228, 0.55);
+  transform: translateY(-1px);
+}
+
+.weglot-switch[aria-pressed="true"] {
+  border-color: var(--gold);
+  background: rgba(242, 193, 78, 0.22);
+  cursor: default;
+  transform: none;
+}
+
+.weglot-consent {
+  position: fixed;
+  left: 50%;
+  bottom: 16px;
+  z-index: 80;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  width: min(680px, calc(100% - 24px));
+  padding: 14px 16px;
+  border: 1px solid rgba(242, 193, 78, 0.55);
+  border-radius: 16px;
+  background: rgba(4, 9, 19, 0.94);
+  color: var(--cream);
+  box-shadow: 0 18px 50px -18px rgba(0, 0, 0, 0.9);
+  transform: translateX(-50%);
+  -webkit-backdrop-filter: blur(14px);
+  backdrop-filter: blur(14px);
+}
+
+.weglot-consent__text {
+  margin: 0;
+  font-size: 0.85rem;
+  line-height: 1.35;
+}
+
+.weglot-consent__actions {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  flex: none;
+}
+
+.weglot-consent__accept,
+.weglot-consent__decline {
+  padding: 8px 14px;
+  border: 1px solid rgba(255, 245, 228, 0.22);
+  border-radius: 999px;
+  background: rgba(255, 245, 228, 0.06);
+  color: var(--cream);
+  font: inherit;
+  font-size: 0.78rem;
+  font-weight: 700;
+  line-height: 1.2;
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+.weglot-consent__accept {
+  border-color: var(--gold);
+  background: rgba(242, 193, 78, 0.22);
+}
+
+@media (max-width: 700px) {
+  .weglot-switcher {
+    margin-left: 0;
+    padding-left: 4px;
+  }
+
+  .weglot-switch {
+    padding: 5px 9px;
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
