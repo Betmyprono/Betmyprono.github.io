@@ -7,7 +7,7 @@ export const siteFr = {
   shortName: "Three Lions Quiz",
   tagline: "Le quiz de foot anglais",
   description:
-    "Cent quarante-sept quiz de football faits par des passionnés : l'Angleterre, vingt clubs de Premier League, vingt-quatre de Championship, vingt-quatre de League One, vingt-quatre de League Two, onze clubs amateurs, vingt-sept géants européens de sept pays, Boca Juniors, River Plate, Independiente, Racing Club, Flamengo, Palmeiras, Corinthians, São Paulo, Vasco da Gama, Santos et Peñarol en Amérique latine, l'E.C. Maresia dans l'onglet Amateur du Brésil et quatre quiz de culture foot. 7670 questions, quatre formats et quatre modes de jeu.",
+    "Cent quarante-huit quiz de football faits par des passionnés : l'Angleterre, vingt clubs de Premier League, vingt-quatre de Championship, vingt-quatre de League One, vingt-quatre de League Two, douze clubs amateurs, vingt-sept géants européens de sept pays, Boca Juniors, River Plate, Independiente, Racing Club, Flamengo, Palmeiras, Corinthians, São Paulo, Vasco da Gama, Santos et Peñarol en Amérique latine, l'E.C. Maresia dans l'onglet Amateur du Brésil et quatre quiz de culture foot. 7723 questions, quatre formats et quatre modes de jeu.",
 };
 
 export const categoriesFr = [

@@ -6,7 +6,7 @@ export const site = {
   shortName: "Three Lions Quiz",
   tagline: "The England football quiz",
   description:
-    "One hundred and forty-seven fan-made football quizzes: England, twenty Premier League clubs, twenty-four Championship clubs, twenty-four League One clubs, twenty-four League Two clubs, eleven amateur clubs, twenty-seven European giants from seven countries, Boca Juniors, River Plate, Independiente, Racing Club, Flamengo, Palmeiras, Corinthians, São Paulo, Vasco da Gama, Santos and Peñarol in Latin America, E.C. Maresia in the Amateur tab for Brazil and four Football culture quizzes. 7670 questions, four formats and four ways to play.",
+    "One hundred and forty-eight fan-made football quizzes: England, twenty Premier League clubs, twenty-four Championship clubs, twenty-four League One clubs, twenty-four League Two clubs, twelve amateur clubs, twenty-seven European giants from seven countries, Boca Juniors, River Plate, Independiente, Racing Club, Flamengo, Palmeiras, Corinthians, São Paulo, Vasco da Gama, Santos and Peñarol in Latin America, E.C. Maresia in the Amateur tab for Brazil and four Football culture quizzes. 7723 questions, four formats and four ways to play.",
   url: "https://betmyprono.github.io",
   // The Cloudflare Worker on Freebuff serves rooms, visits and analytics.
   apiBase: "https://football-quizz-threelions.freebuff.site",
@@ -3635,6 +3635,40 @@ export const quizzes = [
     },
     footerName: "Lyndhurst FC",
     song: "Come on Lyndhurst",
+  },
+  {
+    slug: "cobham",
+    category: "amateur-club",
+    navLabel: "Cobham",
+    badge: "Cobham FC",
+    cardTitle: "The ultimate Cobham FC quiz",
+    heroTop: "The ultimate quiz",
+    heroAccent: "for the Hammers",
+    since: "1886",
+    kicker: "Since 1886 · 53 questions",
+    shortLead:
+      "From a village coffee tavern in 1886 to the Isthmian League: 53 questions on the Hammers, Leg O'Mutton Field, Bob Willis, the Moody Blues and the landmarks of Cobham.",
+    lead:
+      "From 1886 to today: <strong>53 questions</strong> to find out if you really know Cobham FC. Play solo, in a duel, with 3 or 4 mates in Multi, or open an online room and play from your own phones.",
+    cta: "the Cobham FC quiz",
+    scribble: "Come on you Hammers!",
+    posterTag: "100% red & black",
+    posterStamp: "EST. 1886 · COBHAM, SURREY",
+    heroStats: [
+      { value: "1886", label: "Founded" },
+      { value: "95", label: "Points in 2025–26" },
+    ],
+    imageAlt:
+      "Retro illustrated poster of Cobham's Leg O'Mutton Field seen from above: a green pitch with a long low dark-roofed stand with red seats and small red flags, a low wall and tall hedge around the pitch, allotments with sheds and greenhouses behind and bare winter trees; behind, St Andrew's Church with its square stone tower, the red-brick Cobham Mill with its waterwheel beside the River Mole, Painshill's white Gothic Temple on a hill and the red-brick semaphore tower at sunset; in front, a smiling young hammer mascot in a steel hammer hat and a red-and-black scarf holding a hammer and a vintage leather football beside a classic football and a folded red-and-black scarf, a red-and-black shield crest with two crossed hammers reading COBHAM F.C., gold trophies, and a golden banner that reads COME ON YOU HAMMERS! above a dark strip that reads EST. 1886 · COBHAM, SURREY.",
+    colors: {
+      primary: "#e02434",
+      deep: "#0d0507",
+      accent: "#f2c14e",
+      hi: "#ff9a9e",
+      on: "#ffffff",
+    },
+    footerName: "Cobham FC",
+    song: "Come On You Hammers",
   },
   {
     slug: "boca-juniors",
