@@ -7,7 +7,7 @@ export const siteFr = {
   shortName: "Three Lions Quiz",
   tagline: "Le quiz de foot anglais",
   description:
-    "Cent quarante-huit quiz de football faits par des passionnés : l'Angleterre, vingt clubs de Premier League, vingt-quatre de Championship, vingt-quatre de League One, vingt-quatre de League Two, douze clubs amateurs, vingt-sept géants européens de sept pays, Boca Juniors, River Plate, Independiente, Racing Club, Flamengo, Palmeiras, Corinthians, São Paulo, Vasco da Gama, Santos et Peñarol en Amérique latine, l'E.C. Maresia dans l'onglet Amateur du Brésil et quatre quiz de culture foot. 7723 questions, quatre formats et quatre modes de jeu.",
+    "Cent quarante-neuf quiz de football faits par des passionnés : l'Angleterre, vingt clubs de Premier League, vingt-quatre de Championship, vingt-quatre de League One, vingt-quatre de League Two, treize clubs amateurs, vingt-sept géants européens de sept pays, Boca Juniors, River Plate, Independiente, Racing Club, Flamengo, Palmeiras, Corinthians, São Paulo, Vasco da Gama, Santos et Peñarol en Amérique latine, l'E.C. Maresia dans l'onglet Amateur du Brésil et quatre quiz de culture foot. 7743 questions, quatre formats et quatre modes de jeu.",
 };
 
 export const categoriesFr = [
@@ -40,7 +40,7 @@ export const categoriesFr = [
     label: "Football amateur",
     aria: "Clubs de football amateur",
     blurb:
-      "Clubs semi-professionnels et ligues non professionnelles de la pyramide anglaise. Choisis ton écusson et montre ce que tu sais.",
+      "Clubs semi-professionnels et amateurs de la pyramide anglaise et d'ailleurs. Choisis ton écusson et montre ce que tu sais.",
   },
   {
     id: "europe",

@@ -1,11 +1,11 @@
 # Three Lions Quiz
 
-A football quiz site with an England-inspired look: 148 quizzes, 7723
+A football quiz site with an England-inspired look: 149 quizzes, 7743
 questions, four formats and four game modes. The site is available in English,
-in Spanish, in Portuguese and in French (all 148 quizzes and the whole interface are translated). All twenty Premier League clubs,
-all twenty-four Championship clubs, all twenty-four League One clubs, all twenty-four League Two clubs, the twelve amateur clubs (South Liverpool,
-Moorside Rangers, Heaton Stannington, Abbey Hey, Headingley AFC, Maltby Main, AFC Totton, Romsey Town, Fordingbridge Turks, Wareham Rangers, Lyndhurst and Cobham FC), Boca Juniors, River Plate, Independiente, Racing Club, Flamengo, Palmeiras, Corinthians, São Paulo, Vasco da Gama, Santos and Peñarol in Latin America, E.C. Maresia (Capão Redondo, in the Brazil Amateur sub-tab) and the twenty-seven European clubs from
-seven countries have 53 questions; the Boxing Day quiz, the stadiums quiz, the Manchester City scorers quiz and the Arsenal scorers quiz (Football culture) have 30, and the England quiz has 24.
+in Spanish, in Portuguese and in French (all 149 quizzes and the whole interface are translated). All twenty Premier League clubs,
+all twenty-four Championship clubs, all twenty-four League One clubs, all twenty-four League Two clubs, the thirteen amateur clubs (South Liverpool,
+Moorside Rangers, Heaton Stannington, Abbey Hey, Headingley AFC, Maltby Main, AFC Totton, Romsey Town, Fordingbridge Turks, Wareham Rangers, Lyndhurst, Cobham FC and Nottingham Forest FC de Macul), Boca Juniors, River Plate, Independiente, Racing Club, Flamengo, Palmeiras, Corinthians, São Paulo, Vasco da Gama, Santos and Peñarol in Latin America, E.C. Maresia (Capão Redondo, in the Brazil Amateur sub-tab) and the twenty-seven European clubs from
+seven countries have 53 questions; the Boxing Day quiz, the stadiums quiz, the Manchester City scorers quiz and the Arsenal scorers quiz (Football culture) have 30, the England quiz has 24 and the Nottingham Forest FC de Macul quiz has 20.
 
 ## What is inside
 
@@ -22,7 +22,7 @@ seven countries have 53 questions; the Boxing Day quiz, the stadiums quiz, the M
   - Starter: 10 questions, 20 s, 3 easy / 4 medium / 3 expert.
   - Legend: 12 questions, 15 s, 1 easy / 4 medium / 7 expert.
   - Marathon: 30 questions, 20 s, 8 easy / 12 medium / 10 expert. On the
-    24-question banks it is capped at 24 questions.
+    24-question and 20-question banks it is capped at the size of the bank.
 - Four game modes:
   - Solo: one player, with a countdown and speed bonus.
   - Duel: two players on one phone, taking alternate questions.

@@ -7,7 +7,7 @@ export const siteEs = {
   shortName: "Three Lions Quiz",
   tagline: "El quiz de fútbol de Inglaterra",
   description:
-    "Ciento cuarenta y ocho quizzes de fútbol hechos por aficionados: Inglaterra, veinte clubes de la Premier League, veinticuatro de la Championship, veinticuatro de la League One, veinticuatro de la League Two, doce clubes amateur, veintisiete gigantes europeos de siete países, Boca Juniors, River Plate, Independiente, Racing Club, Flamengo, Palmeiras, Corinthians, São Paulo, Vasco da Gama, Santos y Peñarol en América Latina, el E.C. Maresia en la pestaña Amateur de Brasil y cuatro quizzes de Football culture. 7723 preguntas, cuatro formatos y cuatro modos de juego.",
+    "Ciento cuarenta y nueve quizzes de fútbol hechos por aficionados: Inglaterra, veinte clubes de la Premier League, veinticuatro de la Championship, veinticuatro de la League One, veinticuatro de la League Two, trece clubes amateur, veintisiete gigantes europeos de siete países, Boca Juniors, River Plate, Independiente, Racing Club, Flamengo, Palmeiras, Corinthians, São Paulo, Vasco da Gama, Santos y Peñarol en América Latina, el E.C. Maresia en la pestaña Amateur de Brasil y cuatro quizzes de Football culture. 7743 preguntas, cuatro formatos y cuatro modos de juego.",
 };
 
 export const categoriesEs = [
@@ -39,7 +39,7 @@ export const categoriesEs = [
     id: "amateur-club",
     label: "Fútbol amateur",
     aria: "Clubes de fútbol amateur",
-    blurb: "Clubes semiprofesionales y de las ligas no profesionales de la pirámide inglesa. Elige tu escudo y demuestra lo que sabes.",
+    blurb: "Clubes semiprofesionales y amateur de la pirámide inglesa y de más allá. Elige tu escudo y demuestra lo que sabes.",
   },
   {
     id: "europe",

@@ -1,0 +1,265 @@
+{
+  "id": "nottingham-forest-macul",
+  "questions": [
+    {
+      "theme": "Identidad del club",
+      "level": 1,
+      "q": "¿En qué país juega el Nottingham Forest FC de Macul?",
+      "options": [
+        "Chile",
+        "Argentina",
+        "Perú",
+        "Bolivia"
+      ],
+      "answer": 0,
+      "fact": "El Nottingham Forest FC de Macul es un club de fútbol amateur de Chile, en Sudamérica."
+    },
+    {
+      "theme": "Identidad del club",
+      "level": 1,
+      "q": "¿En qué ciudad está el club?",
+      "options": [
+        "Valparaíso",
+        "Concepción",
+        "Antofagasta",
+        "Santiago"
+      ],
+      "answer": 3,
+      "fact": "El club es de Macul, una comuna de Santiago de Chile, la capital del país."
+    },
+    {
+      "theme": "Identidad del club",
+      "level": 2,
+      "q": "¿Cuál es el nombre completo del club?",
+      "options": [
+        "Nottingham Forest FC de Ñuñoa",
+        "Nottingham Forest FC de Chile",
+        "Nottingham Forest FC de Macul",
+        "Nottingham Forest FC de La Florida"
+      ],
+      "answer": 2,
+      "fact": "El club se llama Nottingham Forest FC de Macul, por su comuna."
+    },
+    {
+      "theme": "Identidad del club",
+      "level": 2,
+      "q": "¿En qué puesto terminó el Forest en el último campeonato?",
+      "options": [
+        "Cuarto",
+        "Subcampeón",
+        "Campeón",
+        "Tercero"
+      ],
+      "answer": 1,
+      "fact": "El Forest acabó segundo en la última temporada de la Liga Manutara."
+    },
+    {
+      "theme": "Identidad del club",
+      "level": 2,
+      "q": "¿Quién es el máximo goleador del club?",
+      "options": [
+        "Cristian Arellano",
+        "Matías Fuentes",
+        "Diego Rojas",
+        "Jorge Cáceres"
+      ],
+      "answer": 0,
+      "fact": "Cristian Arellano es el máximo goleador del Nottingham Forest FC de Macul."
+    },
+    {
+      "theme": "Identidad del club",
+      "level": 2,
+      "q": "¿Cuántos goles marcó Cristian Arellano?",
+      "options": [
+        "11",
+        "14",
+        "21",
+        "17"
+      ],
+      "answer": 3,
+      "fact": "Arellano es el máximo goleador del Forest con 17 goles."
+    },
+    {
+      "theme": "Identidad del club",
+      "level": 3,
+      "q": "El Nottingham Forest inglés ganó la Copa de Europa en 1979 y ¿en qué otro año?",
+      "options": [
+        "1981",
+        "1982",
+        "1980",
+        "1977"
+      ],
+      "answer": 2,
+      "fact": "El Nottingham Forest, fundado en 1865, ganó la Copa de Europa en 1979 y 1980 con Brian Clough; su escudo muestra un árbol sobre el río Trent."
+    },
+    {
+      "theme": "La Liga Manutara",
+      "level": 1,
+      "q": "¿En qué liga juega el Nottingham Forest FC de Macul?",
+      "options": [
+        "La Tercera División A",
+        "La Liga Manutara",
+        "La Primera División",
+        "La Primera B"
+      ],
+      "answer": 1,
+      "fact": "El Forest juega en la Liga Manutara, una liga amateur de Santiago."
+    },
+    {
+      "theme": "La Liga Manutara",
+      "level": 1,
+      "q": "¿En qué comuna se juega la Liga Manutara?",
+      "options": [
+        "La Florida",
+        "Macul",
+        "Ñuñoa",
+        "Maipú"
+      ],
+      "answer": 0,
+      "fact": "La Liga Manutara se juega en La Florida, en Santiago, mientras que el Forest es de la vecina Macul."
+    },
+    {
+      "theme": "Escudo y camiseta",
+      "level": 1,
+      "q": "¿De qué color es la camiseta del Forest?",
+      "options": [
+        "Azul",
+        "Verde",
+        "Amarilla",
+        "Roja"
+      ],
+      "answer": 3,
+      "fact": "El Forest viste camiseta roja con detalles blancos; en la foto, la camiseta número 4 lleva FOREST en blanco en la espalda."
+    },
+    {
+      "theme": "Escudo y camiseta",
+      "level": 2,
+      "q": "¿Qué fecha aparece en la parte inferior del escudo?",
+      "options": [
+        "28/07/2024",
+        "08/06/2024",
+        "28/06/2024",
+        "28/06/2020"
+      ],
+      "answer": 2,
+      "fact": "El escudo lleva la fecha 28/06/2024 bajo la cinta dorada de MACUL."
+    },
+    {
+      "theme": "Escudo y camiseta",
+      "level": 2,
+      "q": "¿Qué animal aparece dos veces en el escudo?",
+      "options": [
+        "Un cóndor",
+        "Un ciervo",
+        "Un león",
+        "Un caballo"
+      ],
+      "answer": 1,
+      "fact": "Dos ciervos rojos se miran en el escudo, uno a cada lado del árbol blanco; el antiguo escudo del Nottingham Forest inglés también tenía dos ciervos."
+    },
+    {
+      "theme": "Escudo y camiseta",
+      "level": 3,
+      "q": "¿Qué hay justo encima del árbol blanco en el centro del escudo?",
+      "options": [
+        "Un balón",
+        "Una corona",
+        "Un trofeo dorado",
+        "Un sol"
+      ],
+      "answer": 0,
+      "fact": "Un balón clásico está sobre el árbol blanco, entre los dos ciervos rojos y bajo el nombre NOTTINGHAM FOREST."
+    },
+    {
+      "theme": "Macul y La Florida",
+      "level": 2,
+      "q": "¿Qué club santiaguino juega en el Estadio Monumental de Macul?",
+      "options": [
+        "Universidad de Chile",
+        "Universidad Católica",
+        "Audax Italiano",
+        "Colo-Colo"
+      ],
+      "answer": 3,
+      "fact": "Colo-Colo, fundado en 1925, juega en el Estadio Monumental David Arellano, en la Avenida Marathon 5300, en Macul."
+    },
+    {
+      "theme": "Macul y La Florida",
+      "level": 3,
+      "q": "¿En qué año se inauguró el Estadio Monumental de Macul?",
+      "options": [
+        "1986",
+        "1994",
+        "1975",
+        "1962"
+      ],
+      "answer": 2,
+      "fact": "El Estadio Monumental David Arellano se inauguró el 20 de abril de 1975; su cancha lleva el nombre del fundador de Colo-Colo, David Arellano."
+    },
+    {
+      "theme": "Macul y La Florida",
+      "level": 3,
+      "q": "¿Qué club, fundado en 1910, juega en el Estadio Bicentenario de La Florida?",
+      "options": [
+        "Deportes La Serena",
+        "Audax Italiano",
+        "Unión Española",
+        "Santiago Morning"
+      ],
+      "answer": 1,
+      "fact": "Audax Italiano, fundado el 30 de noviembre de 1910, juega en el Estadio Bicentenario de La Florida, inaugurado en 1986 y reconstruido en 2008."
+    },
+    {
+      "theme": "Monumentos de Santiago",
+      "level": 1,
+      "q": "¿Qué cordillera se alza detrás de Santiago?",
+      "options": [
+        "Los Andes",
+        "Los Alpes",
+        "Los Pirineos",
+        "Las Rocosas"
+      ],
+      "answer": 0,
+      "fact": "Santiago está en un valle con los Andes nevados al este."
+    },
+    {
+      "theme": "Monumentos de Santiago",
+      "level": 3,
+      "q": "¿Cuánto mide la Gran Torre Santiago, la torre más alta de Sudamérica?",
+      "options": [
+        "180 metros",
+        "240 metros",
+        "360 metros",
+        "300 metros"
+      ],
+      "answer": 3,
+      "fact": "La Gran Torre Santiago, en el Costanera Center, mide 300 metros; el mirador Sky Costanera ocupa los pisos 61 y 62."
+    },
+    {
+      "theme": "Monumentos de Santiago",
+      "level": 3,
+      "q": "¿Para qué se construyó originalmente el Palacio de La Moneda?",
+      "options": [
+        "Para ser una catedral",
+        "Para ser un parlamento",
+        "Para ser una casa de moneda",
+        "Para ser un palacio real"
+      ],
+      "answer": 2,
+      "fact": "Joaquín Toesca diseñó el edificio como Real Casa de Moneda; se inauguró en 1805 y hoy es la sede del Gobierno de Chile."
+    },
+    {
+      "theme": "Monumentos de Santiago",
+      "level": 3,
+      "q": "¿Al pie de qué cerro fundó Pedro de Valdivia Santiago en 1541?",
+      "options": [
+        "El cerro Manquehue",
+        "El cerro Santa Lucía",
+        "El cerro San Cristóbal",
+        "El cerro Renca"
+      ],
+      "answer": 1,
+      "fact": "Pedro de Valdivia fundó Santiago el 12 de febrero de 1541 al pie del cerro Santa Lucía, que los mapuches llamaban Huelén."
+    }
+  ]
+}
