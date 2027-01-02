@@ -1,0 +1,265 @@
+{
+  "id": "man-city-vs-tottenham",
+  "questions": [
+    {
+      "theme": "O jogo",
+      "level": 1,
+      "q": "Em que competição se joga o Manchester City-Tottenham deste domingo?",
+      "options": [
+        "A Premier League",
+        "A Taça de Inglaterra",
+        "A Taça da Liga inglesa",
+        "A Liga dos Campeões"
+      ],
+      "answer": 0,
+      "fact": "É a jornada 19 da Premier League, no Etihad Stadium."
+    },
+    {
+      "theme": "O jogo",
+      "level": 1,
+      "q": "Em que dia se joga o jogo?",
+      "options": [
+        "No sábado, 2 de janeiro de 2027",
+        "Na segunda-feira, 4 de janeiro de 2027",
+        "Na terça-feira, 29 de dezembro de 2026",
+        "No domingo, 3 de janeiro de 2027"
+      ],
+      "answer": 3,
+      "fact": "O jogo é no domingo, 3 de janeiro de 2027, no Etihad Stadium, em Manchester."
+    },
+    {
+      "theme": "O jogo",
+      "level": 2,
+      "q": "A que horas (hora britânica) começa o jogo?",
+      "options": [
+        "Às 15:00",
+        "Às 17:30",
+        "Às 16:30",
+        "Às 14:00"
+      ],
+      "answer": 2,
+      "fact": "O jogo começa às 16:30 GMT e passa em direto na Sky Sports."
+    },
+    {
+      "theme": "O jogo",
+      "level": 3,
+      "q": "Quem é o árbitro do jogo de domingo?",
+      "options": [
+        "Simon Hooper",
+        "Andy Madley",
+        "Michael Oliver",
+        "Anthony Taylor"
+      ],
+      "answer": 1,
+      "fact": "O árbitro é Andy Madley: é o seu 20.º jogo do Manchester City e 14 dos primeiros 19 acabaram em vitória do City."
+    },
+    {
+      "theme": "O City esta época",
+      "level": 1,
+      "q": "Quem é o treinador do Manchester City?",
+      "options": [
+        "Enzo Maresca",
+        "Pep Guardiola",
+        "Unai Emery",
+        "David Moyes"
+      ],
+      "answer": 0,
+      "fact": "Enzo Maresca treina o City; defronta Roberto De Zerbi pela primeira vez como treinador, depois de terem jogado juntos na formação do Milan."
+    },
+    {
+      "theme": "O City esta época",
+      "level": 2,
+      "q": "Em que lugar está o City na Premier League antes do jogo?",
+      "options": [
+        "Primeiro, igualado em pontos com o Arsenal",
+        "Terceiro, a um ponto do Arsenal",
+        "Quarto, a seis pontos do Arsenal",
+        "Segundo, a seis pontos do Arsenal"
+      ],
+      "answer": 3,
+      "fact": "O City tem 35 pontos em 18 jogos; o líder, o Arsenal, tem 41."
+    },
+    {
+      "theme": "O City esta época",
+      "level": 3,
+      "q": "Em quantos jogos da Premier League está o City invicto antes de receber o Tottenham?",
+      "options": [
+        "Em seis",
+        "Em doze",
+        "Em oito",
+        "Em quatro"
+      ],
+      "answer": 2,
+      "fact": "O City está invicto há oito jornadas da liga; a sua única derrota em dezembro foi em Barcelona, na Liga dos Campeões."
+    },
+    {
+      "theme": "O City esta época",
+      "level": 3,
+      "q": "Que guarda-redes não sofreu golos na estreia na Premier League no 0-0 do City em Everton?",
+      "options": [
+        "Stefan Ortega",
+        "Gerónimo Rulli",
+        "Gianluigi Donnarumma",
+        "Ederson"
+      ],
+      "answer": 1,
+      "fact": "Gerónimo Rulli, 34 anos, tornou-se o terceiro guarda-redes mais velho a não sofrer golos na estreia na Premier League, com Gianluigi Donnarumma no banco."
+    },
+    {
+      "theme": "O Tottenham esta época",
+      "level": 1,
+      "q": "Quem é o treinador do Tottenham?",
+      "options": [
+        "Roberto De Zerbi",
+        "Enzo Maresca",
+        "Ange Postecoglou",
+        "Unai Emery"
+      ],
+      "answer": 0,
+      "fact": "Roberto De Zerbi treina o Tottenham desde a época passada, depois de passagens pelo Shakhtar Donetsk, Brighton e Marselha."
+    },
+    {
+      "theme": "O Tottenham esta época",
+      "level": 2,
+      "q": "Em que lugar está o Tottenham antes da viagem a Manchester?",
+      "options": [
+        "6.º",
+        "9.º",
+        "16.º",
+        "12.º"
+      ],
+      "answer": 3,
+      "fact": "O Tottenham está em 12.º com 24 pontos em 18 jogos: seis vitórias, seis empates e seis derrotas."
+    },
+    {
+      "theme": "O Tottenham esta época",
+      "level": 2,
+      "q": "Quem é o melhor marcador do Tottenham na Premier League esta época?",
+      "options": [
+        "Mohammed Kudus",
+        "Omar Marmoush",
+        "James Maddison",
+        "Dominic Solanke"
+      ],
+      "answer": 2,
+      "fact": "James Maddison tem cinco golos na liga; Dominic Solanke e Omar Marmoush têm dois cada."
+    },
+    {
+      "theme": "O Tottenham esta época",
+      "level": 3,
+      "q": "Por que não pode Omar Marmoush jogar contra o City?",
+      "options": [
+        "Não está inscrito na Premier League",
+        "Está emprestado pelo Manchester City",
+        "Está castigado",
+        "Está lesionado"
+      ],
+      "answer": 1,
+      "fact": "Omar Marmoush está emprestado por uma época pelo City, com obrigação de compra condicional, por isso não pode defrontar o clube-mãe."
+    },
+    {
+      "theme": "História do duelo",
+      "level": 2,
+      "q": "Quem marcou o famoso golo em solitário do Tottenham no desempate da final da Taça de Inglaterra de 1981 em Wembley?",
+      "options": [
+        "Ricky Villa",
+        "Ossie Ardiles",
+        "Garth Crooks",
+        "Glenn Hoddle"
+      ],
+      "answer": 0,
+      "fact": "Ricky Villa marcou dois golos na vitória por 3-2 sobre o City em 14 de maio de 1981; a primeira final terminou 1-1, com Tommy Hutchison a marcar nas duas balizas."
+    },
+    {
+      "theme": "História do duelo",
+      "level": 3,
+      "q": "Em fevereiro de 2004, o City, com dez jogadores, venceu 4-3 em Tottenham na Taça de Inglaterra depois de estar a perder 3-0. Quem marcou de cabeça o golo da vitória?",
+      "options": [
+        "Paul Bosvelt",
+        "Shaun Wright-Phillips",
+        "Sylvain Distin",
+        "Jon Macken"
+      ],
+      "answer": 3,
+      "fact": "Jon Macken cabeceou um cruzamento de Michael Tarnat no tempo de compensação para completar a remontada em White Hart Lane, no desempate da quarta ronda."
+    },
+    {
+      "theme": "História do duelo",
+      "level": 3,
+      "q": "Em abril de 2019, o Tottenham perdeu 4-3 no Etihad mas passou na Liga dos Campeões. Quem marcou o golo do Tottenham nesse jogo?",
+      "options": [
+        "Lucas Moura",
+        "Christian Eriksen",
+        "Fernando Llorente",
+        "Heung-min Son"
+      ],
+      "answer": 2,
+      "fact": "Son já tinha marcado dois golos; Llorente empurrou o canto de Kieran Trippier aos 73 minutos para apurar o Tottenham pela regra dos golos fora de casa (4-4 no total)."
+    },
+    {
+      "theme": "História do duelo",
+      "level": 1,
+      "q": "O Tottenham ganhou no Etihad em novembro de 2024 e também na época passada. Qual foi o resultado da vitória de novembro de 2024?",
+      "options": [
+        "1-0",
+        "4-0",
+        "2-0",
+        "3-1"
+      ],
+      "answer": 1,
+      "fact": "O Tottenham venceu 4-0 no Etihad a 23 de novembro de 2024, com dois golos de James Maddison, um de Pedro Porro e um de Brennan Johnson; em 2025-26 ganhou 2-0 lá."
+    },
+    {
+      "theme": "História do duelo",
+      "level": 3,
+      "q": "O Tottenham ganhou as suas duas últimas visitas ao Etihad no campeonato. Qual foi a última equipa a ganhar três jogos de campeonato seguidos ali como visitante, em 2010?",
+      "options": [
+        "O Everton",
+        "O Liverpool",
+        "O Arsenal",
+        "O Chelsea"
+      ],
+      "answer": 0,
+      "fact": "O Everton foi a última equipa a ganhar três jogos seguidos no Etihad, entre 2008 e 2010; o Tottenham ganhou os dois últimos, 4-0 e 2-0."
+    },
+    {
+      "theme": "Lendas e recordes",
+      "level": 1,
+      "q": "Que avançado do City marcou quatro golos no 4-1 ao Tottenham em outubro de 2014?",
+      "options": [
+        "Carlos Tevez",
+        "Edin Džeko",
+        "Gabriel Jesus",
+        "Sergio Agüero"
+      ],
+      "answer": 3,
+      "fact": "Sergio Agüero marcou quatro golos no Etihad a 18 de outubro de 2014 e ainda falhou um penálti."
+    },
+    {
+      "theme": "Lendas e recordes",
+      "level": 2,
+      "q": "O 200.º golo de Harry Kane na Premier League surgiu na vitória do Tottenham em casa sobre o City em fevereiro de 2023. Qual foi o resultado?",
+      "options": [
+        "2-1",
+        "1-1",
+        "1-0",
+        "2-0"
+      ],
+      "answer": 2,
+      "fact": "Kane marcou aos 15 minutos no 1-0 de 5 de fevereiro de 2023 e tornou-se o terceiro jogador a chegar aos 200 golos na Premier League, depois de Alan Shearer e Wayne Rooney."
+    },
+    {
+      "theme": "Lendas e recordes",
+      "level": 2,
+      "q": "Antes do jogo de domingo, o City tinha ganho 19 confrontos da Premier League com o Tottenham. Quantos tinha ganho o Tottenham?",
+      "options": [
+        "35",
+        "30",
+        "19",
+        "24"
+      ],
+      "answer": 1,
+      "fact": "Nos 58 confrontos da Premier League antes deste jogo, o Tottenham somava 30 vitórias contra 19 do City e nove empates; o City tinha marcado 82 golos e o Tottenham 85."
+    }
+  ]
+}

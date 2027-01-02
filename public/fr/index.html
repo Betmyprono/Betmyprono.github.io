@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Three Lions Quiz — Le beau jeu, club par club.</title>
-  <meta name="description" content="Cent quarante-neuf quiz de football faits par des passionnés : l'Angleterre, vingt clubs de Premier League, vingt-quatre de Championship, vingt-quatre de League One, vingt-quatre de League Two, douze clubs amateurs, vingt-sept géants européens de sept pays, Boca Juniors, River Plate, Independiente, Racing Club, Flamengo, Palmeiras, Corinthians, São Paulo, Vasco da Gama, Santos, Peñarol et Nottingham Forest FC de Macul en Amérique latine, l'E.C. Maresia dans l'onglet Amateur du Brésil et quatre quiz de culture foot. 7743 questions, quatre formats et quatre modes de jeu.">
+  <meta name="description" content="Cent cinquante quiz de football faits par des passionnés : l'Angleterre, vingt clubs de Premier League, vingt-quatre de Championship, vingt-quatre de League One, vingt-quatre de League Two, douze clubs amateurs, vingt-sept géants européens de sept pays, Boca Juniors, River Plate, Independiente, Racing Club, Flamengo, Palmeiras, Corinthians, São Paulo, Vasco da Gama, Santos, Peñarol et Nottingham Forest FC de Macul en Amérique latine, l'E.C. Maresia dans l'onglet Amateur du Brésil, quatre quiz de culture foot et un quiz d'actualité sur Manchester City-Tottenham dans l'onglet News. 7763 questions, quatre formats et quatre modes de jeu.">
   <meta name="theme-color" content="#060b17">
   <link rel="icon" type="image/png" sizes="32x32" href="/assets/img/icons/favicon-32.png">
   <link rel="icon" type="image/png" sizes="192x192" href="/assets/img/icons/icon-192.png">
@@ -76,10 +76,11 @@
         <p class="hub__tagline"><span aria-hidden="true">✦</span> Le quiz de foot anglais <span aria-hidden="true">✦</span></p>
         <p class="kicker">Football anglais · 100 % fait par des passionnés</p>
         <h1 class="hub__title" id="hub-title">Le beau jeu,<span>club par club.</span></h1>
-        <p class="hub__lead">Cent quarante-six quiz. 7743 questions. De Wembley à Anfield, de la Premier League et de la Championship à la League One, à la League Two, au football amateur, aux plus grands clubs d'Europe, à Boca Juniors, à River Plate, à Independiente, à Racing Club, à Flamengo, à Palmeiras, à Corinthians, à São Paulo, à Vasco da Gama, à Santos et à Peñarol en Amérique latine, à l'E.C. Maresia dans l'onglet amateur du Brésil et à l'histoire du jeu dans Culture foot. Choisis ton écusson et montre que tu connais ton football.</p>
+        <p class="hub__lead">Cent quarante-six quiz. 7763 questions. De Wembley à Anfield, de la Premier League et de la Championship à la League One, à la League Two, au football amateur, aux plus grands clubs d'Europe, à Boca Juniors, à River Plate, à Independiente, à Racing Club, à Flamengo, à Palmeiras, à Corinthians, à São Paulo, à Vasco da Gama, à Santos et à Peñarol en Amérique latine, à l'E.C. Maresia dans l'onglet amateur du Brésil et à l'histoire du jeu dans Culture foot. Choisis ton écusson et montre que tu connais ton football.</p>
 
         <div class="hub__tabs" role="tablist" aria-label="Choisis une catégorie de quiz">
-          <button type="button" class="hub__tab is-active" id="hub-tab-premier-league" role="tab" aria-selected="true" aria-controls="hub-panel-premier-league" tabindex="0" data-hub-tab="premier-league">Premier League<span class="hub__tab-count" aria-hidden="true">20</span><span class="visually-hidden">, 20 quiz</span></button>
+          <button type="button" class="hub__tab is-active" id="hub-tab-news" role="tab" aria-selected="true" aria-controls="hub-panel-news" tabindex="0" data-hub-tab="news">News<span class="hub__tab-count" aria-hidden="true">1</span><span class="visually-hidden">, 1 quiz</span></button>
+          <button type="button" class="hub__tab" id="hub-tab-premier-league" role="tab" aria-selected="false" aria-controls="hub-panel-premier-league" tabindex="-1" data-hub-tab="premier-league">Premier League<span class="hub__tab-count" aria-hidden="true">20</span><span class="visually-hidden">, 20 quiz</span></button>
           <button type="button" class="hub__tab" id="hub-tab-championship" role="tab" aria-selected="false" aria-controls="hub-panel-championship" tabindex="-1" data-hub-tab="championship">Championship<span class="hub__tab-count" aria-hidden="true">24</span><span class="visually-hidden">, 24 quiz</span></button>
           <button type="button" class="hub__tab" id="hub-tab-league-one" role="tab" aria-selected="false" aria-controls="hub-panel-league-one" tabindex="-1" data-hub-tab="league-one">League One<span class="hub__tab-count" aria-hidden="true">24</span><span class="visually-hidden">, 24 quiz</span></button>
           <button type="button" class="hub__tab" id="hub-tab-league-two" role="tab" aria-selected="false" aria-controls="hub-panel-league-two" tabindex="-1" data-hub-tab="league-two">League Two<span class="hub__tab-count" aria-hidden="true">24</span><span class="visually-hidden">, 24 quiz</span></button>
@@ -91,8 +92,8 @@
         </div>
 
         <ul class="hub__stats" aria-label="Le site en chiffres">
-          <li><strong>149</strong><span>quiz</span></li>
-          <li><strong>7743</strong><span>questions</span></li>
+          <li><strong>150</strong><span>quiz</span></li>
+          <li><strong>7763</strong><span>questions</span></li>
           <li><strong>4</strong><span>formats</span></li>
           <li><strong>4</strong><span>modes de jeu</span></li>
         </ul>
@@ -113,10 +114,43 @@
       </div>
 
       <div class="hub__panels" id="quiz-grid">
-      <section class="hub__panel" id="hub-panel-premier-league" role="tabpanel" aria-labelledby="hub-tab-premier-league" data-hub-panel="premier-league">
+      <section class="hub__panel" id="hub-panel-news" role="tabpanel" aria-labelledby="hub-tab-news" data-hub-panel="news">
         <div class="hub__panel-head">
           <div>
-            <p class="hub__panel-kicker">01 / 09 · 20 quiz</p>
+            <p class="hub__panel-kicker">01 / 10 · 1 quiz</p>
+            <h2 class="hub__panel-title">News</h2>
+          </div>
+          <p class="hub__panel-blurb">Le grand match du week-end. 20 questions sur la rencontre à venir et l'histoire de l'affiche, de la présentation des équipes aux plus belles nuits du duel.</p>
+        </div>
+        <nav class="hub__club-links" aria-label="Aller à un quiz : Quizzes d'actualité">
+            <a class="hub__club-link" href="#card-man-city-vs-tottenham" style="--dot:#6cabdd"><span class="hub__club-dot" aria-hidden="true"></span>City - Spurs</a>
+        </nav>
+        <div class="quiz-grid" data-count="1">
+          
+        <a class="quiz-card" id="card-man-city-vs-tottenham" href="/fr/quiz/man-city-vs-tottenham/" style="--c-primary:#6cabdd;--c-deep:#081527;--c-accent:#f2c14e;--c-hi:#d6ebff;--c-on:#081527" aria-label="Jouer : Le grand quiz Manchester City - Tottenham">
+          <span class="quiz-card__media">
+            <img src="/assets/img/quizzes/man-city-vs-tottenham.jpg" alt="Affiche de match illustrée et humoristique coupée en deux : à gauche, le bleu ciel de Manchester City avec un écusson bleu clair portant un navire doré et des rayures bleu ciel, un attaquant de dessin animé en maillot bleu ciel au numéro 9 blanc qui court vers le centre, un stade bleu aux grandes tribunes et projecteurs, une cheminée d'usine et une péniche sur un canal ; à droite, le blanc de Tottenham avec un meneur de jeu de dessin animé en maillot blanc au numéro 10 marine qui court vers le centre, un coq marine à crête rouge posé sur son épaule, un stade blanc au toit arrondi et une silhouette de Londres avec un bus rouge à impériale ; au centre, un ballon noir et blanc posé sur un éclair avec des étincelles et des étoiles dorées ; en haut, de grandes lettres marine disent CITY v SPURS ; en bas, un ruban sombre dit SUNDAY 3 JANUARY · 16:30 · ETIHAD et une pièce dorée dit MATCHWEEK 19." width="1184" height="880" loading="lazy" decoding="async">
+            <span class="quiz-card__badge">City - Spurs</span>
+            <span class="quiz-card__count">20 questions</span>
+          </span>
+          <span class="quiz-card__body">
+            <span class="quiz-card__kicker">Depuis 2027 · 20 questions</span>
+            <span class="quiz-card__title">Le grand quiz Manchester City - Tottenham</span>
+            <span class="quiz-card__lead">Du choc de l'Etihad du dimanche 3 janvier à Ricky Villa, Macken et Llorente : 20 questions sur l'affiche du week-end, la saison des deux équipes et l'histoire de ce duel.</span>
+            <span class="quiz-card__meta">
+              <span><strong>20</strong> questions</span>
+              <span><strong>4</strong> formats</span>
+              <span><strong>4</strong> modes de jeu</span>
+            </span>
+            <span class="quiz-card__cta">Jouer le grand quiz Manchester City - Tottenham <svg class="quiz-card__arrow" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M5 12h13M12 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+          </span>
+        </a>
+        </div>
+      </section>
+      <section class="hub__panel" id="hub-panel-premier-league" role="tabpanel" aria-labelledby="hub-tab-premier-league" data-hub-panel="premier-league" hidden>
+        <div class="hub__panel-head">
+          <div>
+            <p class="hub__panel-kicker">02 / 10 · 20 quiz</p>
             <h2 class="hub__panel-title">Premier League</h2>
           </div>
           <p class="hub__panel-blurb">Vingt clubs de première division anglaise. Choisis ton écusson et montre ce que tu sais.</p>
@@ -510,7 +544,7 @@
       <section class="hub__panel" id="hub-panel-championship" role="tabpanel" aria-labelledby="hub-tab-championship" data-hub-panel="championship" hidden>
         <div class="hub__panel-head">
           <div>
-            <p class="hub__panel-kicker">02 / 09 · 24 quiz</p>
+            <p class="hub__panel-kicker">03 / 10 · 24 quiz</p>
             <h2 class="hub__panel-title">Championship</h2>
           </div>
           <p class="hub__panel-blurb">Vingt-quatre clubs de deuxième division. Choisis ton écusson et montre ce que tu sais.</p>
@@ -980,7 +1014,7 @@
       <section class="hub__panel" id="hub-panel-league-one" role="tabpanel" aria-labelledby="hub-tab-league-one" data-hub-panel="league-one" hidden>
         <div class="hub__panel-head">
           <div>
-            <p class="hub__panel-kicker">03 / 09 · 24 quiz</p>
+            <p class="hub__panel-kicker">04 / 10 · 24 quiz</p>
             <h2 class="hub__panel-title">League One</h2>
           </div>
           <p class="hub__panel-blurb">Vingt-quatre clubs de troisième division. Choisis ton écusson et montre ce que tu sais.</p>
@@ -1450,7 +1484,7 @@
       <section class="hub__panel" id="hub-panel-league-two" role="tabpanel" aria-labelledby="hub-tab-league-two" data-hub-panel="league-two" hidden>
         <div class="hub__panel-head">
           <div>
-            <p class="hub__panel-kicker">04 / 09 · 24 quiz</p>
+            <p class="hub__panel-kicker">05 / 10 · 24 quiz</p>
             <h2 class="hub__panel-title">League Two</h2>
           </div>
           <p class="hub__panel-blurb">Vingt-quatre clubs de quatrième division. Choisis ton écusson et montre ce que tu sais.</p>
@@ -1920,7 +1954,7 @@
       <section class="hub__panel" id="hub-panel-amateur-club" role="tabpanel" aria-labelledby="hub-tab-amateur-club" data-hub-panel="amateur-club" hidden>
         <div class="hub__panel-head">
           <div>
-            <p class="hub__panel-kicker">05 / 09 · 12 quiz</p>
+            <p class="hub__panel-kicker">06 / 10 · 12 quiz</p>
             <h2 class="hub__panel-title">Football amateur</h2>
           </div>
           <p class="hub__panel-blurb">Clubs semi-professionnels et ligues non professionnelles de la pyramide anglaise. Choisis ton écusson et montre ce que tu sais.</p>
@@ -2162,7 +2196,7 @@
       <section class="hub__panel" id="hub-panel-europe" role="tabpanel" aria-labelledby="hub-tab-europe" data-hub-panel="europe" hidden>
         <div class="hub__panel-head">
           <div>
-            <p class="hub__panel-kicker">06 / 09 · 27 quiz</p>
+            <p class="hub__panel-kicker">07 / 10 · 27 quiz</p>
             <h2 class="hub__panel-title">Europe</h2>
           </div>
           <p class="hub__panel-blurb">Vingt-sept géants de sept pays. Choisis un pays, puis ton club, et montre ce que tu sais.</p>
@@ -2737,7 +2771,7 @@
       <section class="hub__panel" id="hub-panel-south-america" role="tabpanel" aria-labelledby="hub-tab-south-america" data-hub-panel="south-america" hidden>
         <div class="hub__panel-head">
           <div>
-            <p class="hub__panel-kicker">07 / 09 · 13 quiz</p>
+            <p class="hub__panel-kicker">08 / 10 · 13 quiz</p>
             <h2 class="hub__panel-title">Amérique Latine</h2>
           </div>
           <p class="hub__panel-blurb">Les géants de l'Amérique latine. Choisis un pays : Boca Juniors, River Plate, Independiente et Racing Club en Argentine, Flamengo, Palmeiras, Corinthians, São Paulo, Vasco da Gama, Santos et l'E.C. Maresia de Capão Redondo dans l'onglet Amateur au Brésil, Peñarol en Uruguay et Nottingham Forest FC de Macul, de la commune de Macul, au Chili.</p>
@@ -3041,7 +3075,7 @@
       <section class="hub__panel" id="hub-panel-three-lions" role="tabpanel" aria-labelledby="hub-tab-three-lions" data-hub-panel="three-lions" hidden>
         <div class="hub__panel-head">
           <div>
-            <p class="hub__panel-kicker">08 / 09 · 1 quiz</p>
+            <p class="hub__panel-kicker">09 / 10 · 1 quiz</p>
             <h2 class="hub__panel-title">Three Lions</h2>
           </div>
           <p class="hub__panel-blurb">La sélection, les grands tournois et les soirées qui arrêtent le pays.</p>
@@ -3074,7 +3108,7 @@
       <section class="hub__panel" id="hub-panel-culture-foot" role="tabpanel" aria-labelledby="hub-tab-culture-foot" data-hub-panel="culture-foot" hidden>
         <div class="hub__panel-head">
           <div>
-            <p class="hub__panel-kicker">09 / 09 · 4 quiz</p>
+            <p class="hub__panel-kicker">10 / 10 · 4 quiz</p>
             <h2 class="hub__panel-title">Culture foot</h2>
           </div>
           <p class="hub__panel-blurb">Les histoires, traditions et légendes autour du jeu. Commence par le Boxing Day, mets-toi au défi des stades, puis découvre les buteurs de Manchester City et d'Arsenal.</p>

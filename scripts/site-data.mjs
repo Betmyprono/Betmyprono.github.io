@@ -6,13 +6,20 @@ export const site = {
   shortName: "Three Lions Quiz",
   tagline: "The England football quiz",
   description:
-    "One hundred and forty-nine fan-made football quizzes: England, twenty Premier League clubs, twenty-four Championship clubs, twenty-four League One clubs, twenty-four League Two clubs, twelve amateur clubs, twenty-seven European giants from seven countries, Boca Juniors, River Plate, Independiente, Racing Club, Flamengo, Palmeiras, Corinthians, São Paulo, Vasco da Gama, Santos, Peñarol and Nottingham Forest FC de Macul in Latin America, E.C. Maresia in the Amateur tab for Brazil and four Football culture quizzes. 7743 questions, four formats and four ways to play.",
+    "One hundred and fifty fan-made football quizzes: England, twenty Premier League clubs, twenty-four Championship clubs, twenty-four League One clubs, twenty-four League Two clubs, twelve amateur clubs, twenty-seven European giants from seven countries, Boca Juniors, River Plate, Independiente, Racing Club, Flamengo, Palmeiras, Corinthians, São Paulo, Vasco da Gama, Santos, Peñarol and Nottingham Forest FC de Macul in Latin America, E.C. Maresia in the Amateur tab for Brazil, four Football culture quizzes and a Manchester City vs Tottenham matchday quiz in the News tab. 7763 questions, four formats and four ways to play.",
   url: "https://betmyprono.github.io",
   // The Cloudflare Worker on Freebuff serves rooms, visits and analytics.
   apiBase: "https://football-quizz-threelions.freebuff.site",
 };
 
 export const categories = [
+  {
+    id: "news",
+    label: "News",
+    aria: "Match preview quizzes",
+    blurb:
+      "The big match of the weekend. 20 questions on the upcoming fixture and the history of the clash, from the team news to the greatest nights of the rivalry.",
+  },
   {
     id: "premier-league",
     label: "Premier League",
@@ -101,6 +108,40 @@ export const formats = [
 ];
 
 export const quizzes = [
+  {
+    slug: "man-city-vs-tottenham",
+    category: "news",
+    navLabel: "City v Spurs",
+    badge: "City v Spurs",
+    cardTitle: "The ultimate Manchester City vs Tottenham quiz",
+    heroTop: "The ultimate quiz",
+    heroAccent: "for City v Spurs",
+    since: "2027",
+    kicker: "Matchweek 19 · 20 questions",
+    shortLead:
+      "From Sunday's clash at the Etihad to Ricky Villa, Macken and Llorente: 20 questions on the weekend's big match, the two teams' season and the history of this fixture.",
+    lead:
+      "From Sunday's Premier League clash at the Etihad to the greatest nights of this fixture: <strong>20 questions</strong> on Manchester City v Tottenham. Play solo, in a duel, with 3 or 4 mates in Multi, or open an online room and play from your own phones.",
+    cta: "the Manchester City vs Tottenham quiz",
+    scribble: "City v Spurs!",
+    posterTag: "100% matchday",
+    posterStamp: "SUN 3·01·2027 · ETIHAD, MANCHESTER",
+    heroStats: [
+      { value: "3 Jan", label: "Matchday" },
+      { value: "16:30", label: "Kick-off (UK)" },
+    ],
+    imageAlt:
+      "Humorous cartoon matchday poster split into two halves: the left side in sky blue for Manchester City, with a light-blue shield badge showing a golden ship and sky-blue stripes, a cartoon striker in a sky-blue shirt with the white number 9 running towards the centre, a blue stadium with towering stands and floodlights, a mill chimney and a canal barge; the right side in white for Tottenham, with a cartoon playmaker in a white shirt with the navy number 10 running towards the centre, a navy cockerel with a red comb perched on his shoulder, a white stadium with a sweeping roof and a London skyline with a red double-decker bus; in the middle a classic black-and-white football sits on a lightning bolt with sparks and gold stars; across the top, big navy lettering reads CITY v SPURS; at the bottom, a dark ribbon reads SUNDAY 3 JANUARY · 16:30 · ETIHAD and a gold coin badge reads MATCHWEEK 19.",
+    colors: {
+      primary: "#6cabdd",
+      deep: "#081527",
+      accent: "#f2c14e",
+      hi: "#d6ebff",
+      on: "#081527",
+    },
+    footerName: "Manchester City vs Tottenham",
+    song: "Blue Moon",
+  },
   {
     slug: "england",
     category: "three-lions",

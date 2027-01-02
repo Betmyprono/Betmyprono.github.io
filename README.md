@@ -1,15 +1,15 @@
 # Three Lions Quiz
 
-A football quiz site with an England-inspired look: 149 quizzes, 7743
+A football quiz site with an England-inspired look: 150 quizzes, 7763
 questions, four formats and four game modes. The site is available in English,
-in Spanish, in Portuguese and in French (all 149 quizzes and the whole interface are translated). All twenty Premier League clubs,
+in Spanish, in Portuguese and in French (all 150 quizzes and the whole interface are translated). All twenty Premier League clubs,
 all twenty-four Championship clubs, all twenty-four League One clubs, all twenty-four League Two clubs, the twelve amateur clubs (South Liverpool,
 Moorside Rangers, Heaton Stannington, Abbey Hey, Headingley AFC, Maltby Main, AFC Totton, Romsey Town, Fordingbridge Turks, Wareham Rangers, Lyndhurst and Cobham FC), Boca Juniors, River Plate, Independiente, Racing Club, Flamengo, Palmeiras, Corinthians, São Paulo, Vasco da Gama, Santos, Peñarol and Nottingham Forest FC de Macul in Latin America, E.C. Maresia (Capão Redondo, in the Brazil Amateur sub-tab) and the twenty-seven European clubs from
-seven countries have 53 questions; the Boxing Day quiz, the stadiums quiz, the Manchester City scorers quiz and the Arsenal scorers quiz (Football culture) have 30, the England quiz has 24 and the Nottingham Forest FC de Macul quiz has 20.
+seven countries have 53 questions; the Boxing Day quiz, the stadiums quiz, the Manchester City scorers quiz and the Arsenal scorers quiz (Football culture) have 30, the England quiz has 24, and the Nottingham Forest FC de Macul quiz and the Manchester City vs Tottenham quiz (News) have 20.
 
 ## What is inside
 
-  - `/` — English hub page with tabs for Premier League, Championship, League One, League Two, Amateur Club, Europe, Latin America and Three Lions. The Europe tab has one sub-tab per country (Spain, Portugal, France, Italy, Germany, Netherlands, Scotland); the Latin America tab has four sub-tabs (Argentina: Boca Juniors, River Plate, Independiente and Racing Club; Brazil: Pro — Flamengo, Palmeiras, Corinthians, São Paulo, Vasco da Gama and Santos — and Amateur — E.C. Maresia; Uruguay: Peñarol; Chile: Nottingham Forest FC de Macul).
+  - `/` — English hub page with tabs for News, Premier League, Championship, League One, League Two, Amateur Club, Europe, Latin America, Three Lions and Football culture. The News tab holds the matchday quiz on the big Premier League game of the weekend (Manchester City vs Tottenham, 3 January 2027). The Europe tab has one sub-tab per country (Spain, Portugal, France, Italy, Germany, Netherlands, Scotland); the Latin America tab has four sub-tabs (Argentina: Boca Juniors, River Plate, Independiente and Racing Club; Brazil: Pro — Flamengo, Palmeiras, Corinthians, São Paulo, Vasco da Gama and Santos — and Amateur — E.C. Maresia; Uruguay: Peñarol; Chile: Nottingham Forest FC de Macul).
 - `/es/` — Spanish hub page (same tabs and countries).
 - `/pt/` — Portuguese hub page (same tabs and countries).
 - `/fr/` — French hub page (same tabs and countries). Four flag buttons in the top bar (English, Español, Português, Français) switch language on the hub and on every quiz page.

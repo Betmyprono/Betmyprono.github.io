@@ -7,10 +7,17 @@ export const siteFr = {
   shortName: "Three Lions Quiz",
   tagline: "Le quiz de foot anglais",
   description:
-    "Cent quarante-neuf quiz de football faits par des passionnés : l'Angleterre, vingt clubs de Premier League, vingt-quatre de Championship, vingt-quatre de League One, vingt-quatre de League Two, douze clubs amateurs, vingt-sept géants européens de sept pays, Boca Juniors, River Plate, Independiente, Racing Club, Flamengo, Palmeiras, Corinthians, São Paulo, Vasco da Gama, Santos, Peñarol et Nottingham Forest FC de Macul en Amérique latine, l'E.C. Maresia dans l'onglet Amateur du Brésil et quatre quiz de culture foot. 7743 questions, quatre formats et quatre modes de jeu.",
+    "Cent cinquante quiz de football faits par des passionnés : l'Angleterre, vingt clubs de Premier League, vingt-quatre de Championship, vingt-quatre de League One, vingt-quatre de League Two, douze clubs amateurs, vingt-sept géants européens de sept pays, Boca Juniors, River Plate, Independiente, Racing Club, Flamengo, Palmeiras, Corinthians, São Paulo, Vasco da Gama, Santos, Peñarol et Nottingham Forest FC de Macul en Amérique latine, l'E.C. Maresia dans l'onglet Amateur du Brésil, quatre quiz de culture foot et un quiz d'actualité sur Manchester City-Tottenham dans l'onglet News. 7763 questions, quatre formats et quatre modes de jeu.",
 };
 
 export const categoriesFr = [
+  {
+    id: "news",
+    label: "News",
+    aria: "Quizzes d'actualité",
+    blurb:
+      "Le grand match du week-end. 20 questions sur la rencontre à venir et l'histoire de l'affiche, de la présentation des équipes aux plus belles nuits du duel.",
+  },
   {
     id: "premier-league",
     label: "Premier League",
