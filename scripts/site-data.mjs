@@ -6,7 +6,7 @@ export const site = {
   shortName: "Three Lions Quiz",
   tagline: "The England football quiz",
   description:
-    "One hundred and forty-nine fan-made football quizzes: England, twenty Premier League clubs, twenty-four Championship clubs, twenty-four League One clubs, twenty-four League Two clubs, thirteen amateur clubs, twenty-seven European giants from seven countries, Boca Juniors, River Plate, Independiente, Racing Club, Flamengo, Palmeiras, Corinthians, São Paulo, Vasco da Gama, Santos and Peñarol in Latin America, E.C. Maresia in the Amateur tab for Brazil and four Football culture quizzes. 7743 questions, four formats and four ways to play.",
+    "One hundred and forty-nine fan-made football quizzes: England, twenty Premier League clubs, twenty-four Championship clubs, twenty-four League One clubs, twenty-four League Two clubs, twelve amateur clubs, twenty-seven European giants from seven countries, Boca Juniors, River Plate, Independiente, Racing Club, Flamengo, Palmeiras, Corinthians, São Paulo, Vasco da Gama, Santos, Peñarol and Nottingham Forest FC de Macul in Latin America, E.C. Maresia in the Amateur tab for Brazil and four Football culture quizzes. 7743 questions, four formats and four ways to play.",
   url: "https://betmyprono.github.io",
   // The Cloudflare Worker on Freebuff serves rooms, visits and analytics.
   apiBase: "https://football-quizz-threelions.freebuff.site",
@@ -41,7 +41,7 @@ export const categories = [
     id: "amateur-club",
     label: "Amateur Club",
     aria: "Amateur football clubs",
-    blurb: "Semi-pro and grassroots clubs from the English pyramid and beyond. Pick your badge and prove your knowledge.",
+    blurb: "Semi-pro and non-league clubs from the English pyramid. Pick your badge and prove your knowledge.",
   },
   {
     id: "europe",
@@ -53,7 +53,7 @@ export const categories = [
     id: "south-america",
     label: "Latin America",
     aria: "Latin American clubs",
-    blurb: "The giants of Latin America. Pick a country: Argentina's Boca Juniors, River Plate, Independiente and Racing Club, or Brazil's Flamengo, Palmeiras, Corinthians, São Paulo, Vasco da Gama and Santos, plus E.C. Maresia from Capão Redondo in the Amateur tab.",
+    blurb: "The giants of Latin America. Pick a country: Argentina's Boca Juniors, River Plate, Independiente and Racing Club, Brazil's Flamengo, Palmeiras, Corinthians, São Paulo, Vasco da Gama, Santos and E.C. Maresia from Capão Redondo in the Amateur tab, Uruguay's Peñarol and Chile's Nottingham Forest FC de Macul from Macul, Santiago.",
   },
   {
     id: "three-lions",
@@ -90,6 +90,7 @@ export const southAmericaCountries = [
     ],
   },
   { id: "uruguay", label: "Uruguay" },
+  { id: "chile", label: "Chile" },
 ];
 
 export const formats = [
@@ -3671,40 +3672,6 @@ export const quizzes = [
     song: "Come On You Hammers",
   },
   {
-    slug: "nottingham-forest-macul",
-    category: "amateur-club",
-    navLabel: "Forest de Macul",
-    badge: "Forest de Macul",
-    cardTitle: "The ultimate Nottingham Forest FC de Macul quiz",
-    heroTop: "The ultimate quiz",
-    heroAccent: "for Forest de Macul",
-    since: "2024",
-    kicker: "Since 2024 · 20 questions",
-    shortLead:
-      "From the floodlit pitches of Macul to the Liga Manutara: 20 questions on Forest's runners-up season, Cristian Arellano's 17 goals, the two stags on the badge and the landmarks of Santiago.",
-    lead:
-      "From 28 June 2024 to today: <strong>20 questions</strong> to find out if you really know Nottingham Forest FC de Macul. Play solo, in a duel, with 3 or 4 mates in Multi, or open an online room and play from your own phones.",
-    cta: "the Nottingham Forest FC de Macul quiz",
-    scribble: "¿Quién dijo correr un poco?",
-    posterTag: "100% red & white",
-    posterStamp: "EST. 28·06·2024 · MACUL, SANTIAGO",
-    heroStats: [
-      { value: "2024", label: "Founded" },
-      { value: "17", label: "Arellano's goals" },
-    ],
-    imageAlt:
-      "Humorous cartoon poster of a floodlit night pitch in Macul, Santiago de Chile: a weary amateur footballer in a red shirt with the white number 4 and the word FOREST on the back kneels on the green turf while a white ball rolls beside him, and a diagonal black banner across the top left asks ¿QUIÉN DIJO CORRER UN POCO?; behind the pitch, a wooden roofed terrace with a green metal frame holds three cheerful friends in grey and black hoodies, smiling and pointing at the sky; bottom right, a big red-and-gold shield crest with a gold star on top, two red stags, a white tree above blue wavy water lines, a white ribbon reading NOTTINGHAM FOREST, a gold ribbon reading MACUL and the date 28/06/2024, beside a big classic football, a small Chilean flag and a red-and-white scarf; behind, tall floodlight pylons, red-roofed houses, the Gran Torre Santiago tower, the white Virgin statue on Cerro San Cristóbal and the snow-capped Andes at sunset; at the bottom, a golden banner reads ¡VAMOS FOREST! above a dark strip that reads EST. 28·06·2024 · MACUL, SANTIAGO.",
-    colors: {
-      primary: "#d2232a",
-      deep: "#12060a",
-      accent: "#f2c14e",
-      hi: "#ffb3b0",
-      on: "#ffffff",
-    },
-    footerName: "Nottingham Forest FC de Macul",
-    song: "¡Vamos Forest!",
-  },
-  {
     slug: "boca-juniors",
     category: "south-america",
     country: "argentina",
@@ -4124,6 +4091,41 @@ export const quizzes = [
     },
     footerName: "Club Atlético Peñarol",
     song: "Himno del Club Atlético Peñarol",
+  },
+  {
+    slug: "nottingham-forest-macul",
+    category: "south-america",
+    country: "chile",
+    navLabel: "Forest de Macul",
+    badge: "Forest de Macul",
+    cardTitle: "The ultimate Nottingham Forest FC de Macul quiz",
+    heroTop: "The ultimate quiz",
+    heroAccent: "for Forest de Macul",
+    since: "2024",
+    kicker: "Since 2024 · 20 questions",
+    shortLead:
+      "From the floodlit pitches of Macul to the Liga Manutara: 20 questions on Forest's runners-up season, Cristian Arellano's 17 goals, the two stags on the badge and the landmarks of Santiago.",
+    lead:
+      "From 28 June 2024 to today: <strong>20 questions</strong> to find out if you really know Nottingham Forest FC de Macul. Play solo, in a duel, with 3 or 4 mates in Multi, or open an online room and play from your own phones.",
+    cta: "the Nottingham Forest FC de Macul quiz",
+    scribble: "¿Quién dijo correr un poco?",
+    posterTag: "100% red & white",
+    posterStamp: "EST. 28·06·2024 · MACUL, SANTIAGO",
+    heroStats: [
+      { value: "2024", label: "Founded" },
+      { value: "17", label: "Arellano's goals" },
+    ],
+    imageAlt:
+      "Humorous cartoon poster of a floodlit night pitch in Macul, Santiago de Chile: a weary amateur footballer in a red shirt with the white number 4 and the word FOREST on the back kneels on the green turf while a white ball rolls beside him, and a diagonal black banner across the top left asks ¿QUIÉN DIJO CORRER UN POCO?; behind the pitch, a wooden roofed terrace with a green metal frame holds three cheerful friends in grey and black hoodies, smiling and pointing at the sky; bottom right, a big red-and-gold shield crest with a gold star on top, two red stags, a white tree above blue wavy water lines, a white ribbon reading NOTTINGHAM FOREST, a gold ribbon reading MACUL and the date 28/06/2024, beside a big classic football, a small Chilean flag and a red-and-white scarf; behind, tall floodlight pylons, red-roofed houses, the Gran Torre Santiago tower, the white Virgin statue on Cerro San Cristóbal and the snow-capped Andes at sunset; at the bottom, a golden banner reads ¡VAMOS FOREST! above a dark strip that reads EST. 28·06·2024 · MACUL, SANTIAGO.",
+    colors: {
+      primary: "#d2232a",
+      deep: "#12060a",
+      accent: "#f2c14e",
+      hi: "#ffb3b0",
+      on: "#ffffff",
+    },
+    footerName: "Nottingham Forest FC de Macul",
+    song: "¡Vamos Forest!",
   },
   {
     slug: "barcelona",

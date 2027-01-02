@@ -7,7 +7,7 @@ export const siteFr = {
   shortName: "Three Lions Quiz",
   tagline: "Le quiz de foot anglais",
   description:
-    "Cent quarante-neuf quiz de football faits par des passionnés : l'Angleterre, vingt clubs de Premier League, vingt-quatre de Championship, vingt-quatre de League One, vingt-quatre de League Two, treize clubs amateurs, vingt-sept géants européens de sept pays, Boca Juniors, River Plate, Independiente, Racing Club, Flamengo, Palmeiras, Corinthians, São Paulo, Vasco da Gama, Santos et Peñarol en Amérique latine, l'E.C. Maresia dans l'onglet Amateur du Brésil et quatre quiz de culture foot. 7743 questions, quatre formats et quatre modes de jeu.",
+    "Cent quarante-neuf quiz de football faits par des passionnés : l'Angleterre, vingt clubs de Premier League, vingt-quatre de Championship, vingt-quatre de League One, vingt-quatre de League Two, douze clubs amateurs, vingt-sept géants européens de sept pays, Boca Juniors, River Plate, Independiente, Racing Club, Flamengo, Palmeiras, Corinthians, São Paulo, Vasco da Gama, Santos, Peñarol et Nottingham Forest FC de Macul en Amérique latine, l'E.C. Maresia dans l'onglet Amateur du Brésil et quatre quiz de culture foot. 7743 questions, quatre formats et quatre modes de jeu.",
 };
 
 export const categoriesFr = [
@@ -40,7 +40,7 @@ export const categoriesFr = [
     label: "Football amateur",
     aria: "Clubs de football amateur",
     blurb:
-      "Clubs semi-professionnels et amateurs de la pyramide anglaise et d'ailleurs. Choisis ton écusson et montre ce que tu sais.",
+      "Clubs semi-professionnels et ligues non professionnelles de la pyramide anglaise. Choisis ton écusson et montre ce que tu sais.",
   },
   {
     id: "europe",
@@ -52,7 +52,7 @@ export const categoriesFr = [
     id: "south-america",
     label: "Amérique Latine",
     aria: "Clubs latino-américains",
-    blurb: "Les géants de l'Amérique latine. Choisis un pays: Boca Juniors, River Plate, Independiente et Racing Club en Argentine, ou Flamengo, Palmeiras, Corinthians, São Paulo, Vasco da Gama et Santos au Brésil, plus l'E.C. Maresia de Capão Redondo dans l'onglet Amateur.",
+    blurb: "Les géants de l'Amérique latine. Choisis un pays : Boca Juniors, River Plate, Independiente et Racing Club en Argentine, Flamengo, Palmeiras, Corinthians, São Paulo, Vasco da Gama, Santos et l'E.C. Maresia de Capão Redondo dans l'onglet Amateur au Brésil, Peñarol en Uruguay et Nottingham Forest FC de Macul, de la commune de Macul, au Chili.",
   },
   {
     id: "three-lions",
@@ -80,6 +80,7 @@ export const southAmericaCountriesFr = [
     ],
   },
   { id: "uruguay", label: "Uruguay" },
+  { id: "chile", label: "Chili" },
 ];
 
 export const europeCountriesFr = [
